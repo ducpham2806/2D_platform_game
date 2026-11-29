@@ -1,0 +1,2 @@
+# V-C → Bramble thử 3D
+Tài liệu đặt CP3 trước Bramble, sau phòng khóa. Vòng này nối hai bản tập: chỉ hiện nút đi tiếp ở mốc CP3 đã kích hoạt; phải đứng trên sàn trong vùng mốc. Chuyển chứng nhận CP3 và cờ nhật ký nếu có; không mang tọa độ, vận tốc, nhịp cảnh báo, trạng thái pause hoặc số rơi. Mỗi phiếu tab dùng một lần. Mở Bramble trực tiếp là tập riêng, không có tiến độ giả. Phòng mới luôn bắt đầu ở lối vào, trước nhịp sóng; nhịp thử không gây sát thương và giữ nguyên khi pause. Không ghi chiến dịch, cấp thưởng hay nối V-D.

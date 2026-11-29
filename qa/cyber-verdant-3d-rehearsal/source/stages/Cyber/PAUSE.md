@@ -1,0 +1,2 @@
+# Bramble · ngắt nhịp giữa một lượt
+Nguồn 12:00: dải cảnh báo và hai sóng đã lấy pha/vị trí từ bước mô phỏng, không tự lấy giờ RAF. Bản mới vá chỗ bản tập chưa thật sự tạm dừng khi mất focus/ẩn. Cả phòng, đồng hồ và lớp vẽ chỉ dấu giữ nguyên tới khi người chơi bấm Tiếp tục; xóa đầu vào, bỏ khoảng thời gian nền và lần tích lũy đang dở. Phím giữ lặp không tự lấy lại hướng. Không đổi 42 bước báo, hai dải, sát thương hay cân bằng. Xác minh mô phỏng RAF giả và trạng thái ảnh chiếu; chưa chạy app switch trên trình duyệt/điện thoại.

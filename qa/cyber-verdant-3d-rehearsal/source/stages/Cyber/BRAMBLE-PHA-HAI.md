@@ -1,0 +1,3 @@
+# Bramble · Pha 2 trong phòng tập 3D
+Nguồn: GDD Stage 1, main 99c196d0: ba hạt nổ (báo 0,7 giây), rồi lao bốn tile (báo 0,5 giây). Bản tập riêng: 42 tick đánh dấu ba vòng tròn, 6 tick kích hoạt, 30 tick đánh dấu làn thẳng, rồi khối thử di chuyển liên tục 4 đơn vị thử (1 tile = 1 đơn vị quy ước của fixture, không phải tỷ lệ chính thức). Màu và hướng khác nhau; vòng giữa chặn đứng yên, đường lùi hoặc sang bên để đọc nhịp. Giữ điều kiện đứng trên sàn ở vòng vàng, nhịp theo clock dùng chung và không chạy khi tạm dừng.
+Chỉ hiện có/không va chạm. Không trừ máu, hành vi boss, thắng trận, cấp phiếu hay mở phòng bơm. Giữ chuyển CP3 và nhật ký cũ. Kích thước, đường đi và hiệu ứng là tạm. Cần kiểm camera và cảm giác né trên bản trình duyệt, không suy luận từ test hình học.

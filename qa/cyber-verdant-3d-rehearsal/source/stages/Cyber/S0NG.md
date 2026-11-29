@@ -1,0 +1,2 @@
+# Bramble · thử sóng hai bên
+Từ dự thảo sân sau CP3 (5/5 trước đó), lần này thử một vệt cảnh báo dẫn tới hai dải sóng đối xứng. Mốc đọc ở giữa; nhịp báo giữ 42 tick để đối chiếu GDD. Khi kích hoạt, hai dải đi ngang từ giữa, kết thúc trước mép sân. Phạm vi trong chiều sâu từ −4 đến +1; người chơi có thể lùi tới xấp xỉ z=2. Khoảng chạy ngang của dải tĩnh không mặc định là lối né sóng động. Thông số dịch chuyển chỉ là giá trị thử. Đếm chạm một lần mỗi lượt, không gây sát thương. Không đấu thật, HP, mở cửa, tăng thưởng hay nối CP3 chính thức.

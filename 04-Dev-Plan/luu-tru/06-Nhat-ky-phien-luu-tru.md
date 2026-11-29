@@ -4,6 +4,85 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-29 16:23 ICT: VFX 3D vỏ hạt Bramble
+
+- **Nhánh:** bản tập Bramble 3D cục bộ trên gói 16:00; nền tài liệu exact main `99c196d0`.
+- **Mục tiêu:** phân biệt hạt đang nổ với vòng báo và làn lao mà không đổi thời điểm né.
+- **Đã làm:** thử `seedburst=1` để thấy 4 mảnh vỏ 3D mỗi hạt trong đúng 6 bước mô phỏng. Một mesh opaque, giảm chuyển động dùng một tư thế đứng yên; giữ đĩa, tiếp xúc, trạng thái và điều khiển cũ.
+- **Kiểm:** actual entry với DOM/GPU/RAF giả lập qua pause, reset, giảm chuyển động, giữ vé CP3; mesh nằm trong vòng. 57/57 mục tiêu; baseline 54/57; 202/202 tổng; TS strict, 23 tệp dựng lại khớp.
+- **File:** `bramble-seed-burst.ts`, `bramble-page.ts`, `seeds-charge.ts`, `rehearsal-route.ts` và test. Không đổi Kai, campaign, mặc định hay remote.
+- **Còn dở/Tiếp theo:** đọc thị giác trên WebGL thật ở góc chơi và màn nhỏ 600–700 px trước khi cân nhắc mặc định; chưa kiểm người chơi/thiết bị.
+
+## 2026-11-29 16:00 ICT: Ẩn tab dừng nhịp bản tập Verdant V-B
+
+- **Nhánh:** Verdant V-B 3D cục bộ trên bản giao 15:34; tài liệu exact main `99c196d0`.
+- **Mục tiêu:** chuyển tab không làm nhân vật tự bước tiếp hoặc van chạy bù; trở lại cần đầu vào mới.
+- **Đã làm:** khi ẩn, chặn bước/vẽ và tắt nhận điều khiển, xóa phím/cần; khi quay lại, đặt lại đồng hồ, không ăn thời gian nền. Phím tự lặp của hệ điều hành không khôi phục chuyển động đã xóa.
+- **Kiểm:** 2 ca mới từ trang thực với DOM/GPU/RAF giả lập: đang ở đường cao/van chạy khi ẩn (12 s + khoảng trống 7 s) và mở thẳng lúc ẩn rồi dùng cần mới. Bản cũ 13/15, bản vá 15/15. Toàn bộ 198/198, TS strict, 23 tệp build khớp.
+- **File:** `preview.ts`, `preview.test.ts`. Giữ luật/cue/đường/Kai/chướng ngại hoặc tiến trình cũ; không đổi khu khác hay bản phát hành.
+- **Còn dở/Tiếp theo:** kiểm chuyển tab và lặp phím vật lý trên trình duyệt/điện thoại khi có môi trường phù hợp.
+
+## 2026-11-29 15:34 ICT: Space chọn đường trong bản tập Verdant V-B
+
+- **Nhánh:** bản tập 3D trên gói 15:21; tài liệu nền exact main `99c196d0`.
+- **Mục tiêu:** giữ kích hoạt nút native bằng Space khi đang focus, không tạo thêm cú nhảy.
+- **Lỗi:** bộ điều khiển toàn trang bắt Space và hủy hành vi mặc định ngay trên nút đường cao/thấp hoặc Chơi lại.
+- **Đã làm:** giữ Space cho nút hành động được focus, giữ nhảy khi điều khiển sân. Nút chưa hiện không kích hoạt, không gửi vé.
+- **Kiểm:** hai ca chọn cao/thấp qua entry 3D với DOM, GPU và mặc định trình duyệt giả lập: bản cũ 11/13, bản vá 13/13. Sau chọn vẫn đứng sàn; Chơi lại xóa lựa chọn, Space ở sân vẫn nhảy. Tổng 196/196, TS strict, 23 tệp build khớp.
+- **File:** `preview.ts`, `preview.test.ts`. Không đổi luật chọn đường, checkpoint, vé, art, Kai, map hoặc bản phát hành.
+- **Còn dở/Tiếp theo:** xác nhận Tab/Space trên trình duyệt/thiết bị khi có môi trường thích hợp.
+
+## 2026-11-29 15:21 ICT: Mở lại phòng bơm V-D sau lỗi khởi động
+
+- **Nhánh:** bản tập cục bộ phòng bơm 3D trên bản giao 15:00; tài liệu exact main `99c196d0`.
+- **Mục tiêu:** nếu không tải được model bắt buộc hoặc không vẽ được khung đầu, báo lỗi và cho mở lại cùng tab; không chạy đồng hồ hoặc bật điều khiển trước khi vẽ thành công.
+- **Đã làm:** tận dụng hành động mở lại cùng tab; xác minh context ngay trước và sau khung đầu. Nút chỉ xuất hiện khi lỗi. Lần mở lại thành công bắt đầu ở lối vào, không đánh dấu sẵn CP4.
+- **Lỗi:** bản cũ không có hành động mở lại khi thiếu model; lỗi khung đầu xảy ra sau khi đã đặt callback nên không đi qua báo lỗi khởi động.
+- **Kiểm tra:** 3 lỗi tiêm (model, vẽ ném lỗi, mất context im lặng) đều bị phát hiện; bản cũ 16/19, bản vá 19/19; Vitest 194/194, TS strict, 23 tệp dựng lại khớp. Nút native và reload được kiểm dưới DOM, RAF, WebGL giả lập.
+- **File:** `pump.html`, `pump-page.ts`, `pump-page.test.ts`. Không đổi map, art, Kai, checkpoint, lướt, chiến dịch hoặc bản phát hành.
+- **Còn lại/Tiếp theo:** chưa tái hiện WebGL hay thao tác trên trình duyệt/điện thoại thật. Không suy ra khả năng phục hồi khi context mất sau lúc chơi.
+
+## 2026-11-29 15:00 ICT: Chặn gửi lặp khi sang nhà kính 3D
+
+- **Nhánh:** bản tập cục bộ Verdant V-B trên bản giao 13:54; nền tài liệu exact main `99c196d0`.
+- **Mục tiêu:** tại cửa V-C, một lần chuyển thành công chỉ ghi một vé CP2 và yêu cầu điều hướng một lần, kể cả nút nhận thao tác lặp nhanh.
+- **Đã làm:** khóa nút trong lúc bắt đầu gửi và giữ khóa sau khi đã chuyển; nếu lỗi, giữ cửa, báo lỗi, khôi phục vé như cũ và cho thử lại. Chơi lại mở khóa cho lượt mới.
+- **Kiểm:** 4 đường thử (cao/thấp × art mặc định/tùy chọn): bản cũ gọi điều hướng 3 lần với cùng vé, bản vá chỉ 1. Đường thấp vẫn giữ nhật ký 0/1, đường cao 1/1. Vitest 191/191, TS strict, 23 tệp dựng lại khớp; DOM/GPU/điều hướng giả lập.
+- **File:** `preview.ts`, `preview.test.ts`. Không đổi Kai, art, vật lý, cổng, hợp đồng vé hay bản phát hành.
+- **Còn lại/Tiếp theo:** chưa kiểm điều hướng hoặc trình duyệt/điện thoại thật. Xem xét độ rõ tại cửa trong bản local; không nối campaign hoặc triển khai.
+
+## 2026-11-29 13:54 ICT: Dấu hình trang xác nhận lấy nhật ký V-B
+
+- **Nhánh:** Bản thử 13:54 trên runtime 13:37, tài liệu exact main `99c196d0`.
+- **Mục tiêu:** Xác nhận nhặt nhật ký tùy chọn trên nhánh cao bằng hình dạng mới, không đổi tiến độ hoặc làm mất dấu gốc.
+- **Đã làm:** `vblogread=1` thêm đế thấp bên dưới nhật ký; một trang 3D nâng/xoay nhẹ đúng 24 tick sau lần nhặt thực. Giảm chuyển động hiện hình tĩnh; lần đi qua sau không lặp.
+- **Kiểm:** 191/191 Vitest, TS strict, 23 tệp dựng lại khớp, ba đối chứng đỏ. Đầu vào cầu cao, nhảy xuống sàn lấy nhật ký, CP2→V-C còn giữ Nhật ký 1/1 đúng một lần. Hình chiếu minh họa, DOM/GPU giả lập.
+- **File chính:** `vb-journal-read.ts`, `preview.ts`, `preview.test.ts`. Cơ chế nhặt, dữ liệu, Kai, vật lý, cổng và bản thường không đổi.
+- **Còn dở:** Chưa kiểm độ rõ, ánh sáng hoặc camera trên trình duyệt/điện thoại; không đổi cổng, chưa hợp nhất hay deploy.
+
+## 2026-11-25: QB-100 bảo vệ bản lưu khi chưa đọc được kho
+
+- **Nhánh:** bản vá cục bộ sau gói kiểm ST-22/QB-72/biên nhận lưu trên `85f7e53`; không đổi G1, Lumen hay Pages.
+- **Lỗi:** đọc kho lỗi có thể mở phiên mới cho phép ghi đè bản còn tồn tại; mở IndexedDB lỗi cũng có thể chuyển sang và sửa bản khác trong localStorage.
+- **Sửa:** phiên tạm chỉ đổi trong RAM, thấy cảnh báo và có thể xuất mã trước khi tải lại; không tự ghi/nhập/xóa khi chưa đọc được. Ô trống thật vẫn lưu.
+- **Kiểm tra:** 830 test; luồng mở game, Menu > Dữ liệu lưu thật với kho/lớp vẽ/DOM giả lập kiểm bản cũ còn nguyên, cấm ghi, mở lại, mã phiên tạm và ô trống.
+- **Còn lại:** chưa thử trên trình duyệt/Safari/điện thoại thật, chưa hợp nhất. [Quyết định lưu](../game/docs/quyet-dinh/luu.md).
+
+## 2026-11-25: QB-100 biên nhận lưu checkpoint trong HUD
+
+- **Nhánh:** bản vá cục bộ sau lớp kiểm ST-22, QB-72 và biên nhận Dữ liệu lưu; không đổi Pages, G1 hay Lumen.
+- **Sửa:** Hiện mốc ngay, «đã lưu» chỉ khi kho xác nhận đúng lần ghi và lượt/mốc còn hiện hành. Ghi lỗi giữ tiến trình và nhắc sao lưu tới khi kho bắt kịp.
+- **Kiểm tra:** 824 test tích hợp, lint, format, build và docs-check; StageScene thật với lớp vẽ/kho giả lập kiểm chờ, lỗi, phục hồi, biên nhận cũ và chế độ chỉ đọc/không lưu.
+- **Còn lại:** Không thử IndexedDB/Safari/điện thoại thật; chưa có dải báo khi mở game hoặc đổi chế độ đọc kho. Chưa hợp nhất. [Quyết định lưu](../game/docs/quyet-dinh/luu.md).
+
+## 2026-11-25: QB-100/101 chờ biên nhận khi nhập hoặc xóa dữ liệu lưu
+
+- **Nhánh:** bản vá cục bộ từ `85f7e53`; không đổi G1, Lumen, ST-22 hay Pages.
+- **Lỗi:** Dữ liệu lưu báo thành công và xóa mã đã dán trước khi trình duyệt ghi. Kho từ chối có thể làm người chơi tưởng tiến trình đã được lưu.
+- **Sửa:** Chờ lần ghi, báo lỗi hữu ích, giữ mã và bản cũ khi ghi thất bại; khóa hai thao tác khi đang ghi hoặc bản lưu chỉ đọc.
+- **Kiểm tra:** 807 test, lint, format, build và docs-check trên bản riêng; bản xếp chồng kiểm áp dụng và tài liệu; click bảng thật với DOM/kho giả lập, kiểm chậm, lỗi, thử lại và bản chỉ đọc. [Lưu cục bộ](../game/docs/quyet-dinh/luu.md).
+- **Còn lại:** Không đổi auto-save hoặc dải cảnh báo toàn game theo QB-100; chưa kiểm trình duyệt thật hoặc hợp nhất.
+
 ## 2026-11-25: QB-70/72 giữ giờ đọc hướng dẫn khi bị che
 
 - **Nhánh:** bản vá cục bộ từ `85f7e53`; không đổi bản thử G1 hay triển khai Pages.

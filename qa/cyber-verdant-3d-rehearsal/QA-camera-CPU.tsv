@@ -1,0 +1,9 @@
+# CPU projection of the actual Three camera, not browser/webgl or real device.
+# Layout uses 10px left edge plus CSS max-width; HUD centroid comparisons retain original estimated vertical limit 233. Horiz gap is a conservative guarantee only under modeled geometry/CSS.
+viewport	compact-rule-active	panel-right	warning-ticks-checked	min-horiz-gap	old-hud-covered-mid/8	new-hud-covered-mid/8	old-clear-mid/8	new-clear-mid/8
+599x360	False	350	1	-37.1	8	8	0	0
+600x360	True	290	30	22.52	8	0	0	5
+600x844	False	350	1	-18.59	0	0	5	5
+640x360	True	290	30	42.52	4	0	3	5
+700x360	True	290	30	72.52	0	0	5	5
+701x360	False	350	1	13.9	0	0	5	5
