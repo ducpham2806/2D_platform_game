@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Verdant V-B | Cyber Vanguard 3D</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #122430;
+        color: #f4f5e7;
+        font: 16px system-ui;
+      }
+      canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      main {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        right: 12px;
+        max-width: 410px;
+        background: #102331ee;
+        padding: 12px;
+        border: 1px solid #75a69c;
+        border-radius: 10px;
+      }
+      strong {
+        display: block;
+      }
+      p {
+        margin: 5px 0;
+      }
+      small {
+        color: #a8d5cc;
+      }
+      button {
+        background: #234655;
+        color: #fff;
+        border: 1px solid #78a89e;
+        padding: 8px;
+        margin: 3px;
+        border-radius: 5px;
+      }
+      button[aria-pressed="true"] {
+        background: #2e6950;
+      }
+      button:disabled {
+        opacity: 0.45;
+      }
+      .touch {
+        display: none;
+        position: absolute;
+        left: 14px;
+        right: 14px;
+        bottom: 10px;
+        justify-content: space-between;
+        align-items: end;
+        pointer-events: none;
+      }
+      #steer,
+      #jump,
+      #dash,
+      #shoot {
+        pointer-events: auto;
+        touch-action: none;
+      }
+      #steer {
+        border-radius: 50%;
+        width: 86px;
+        height: 86px;
+        background: #193f4e99;
+        display: grid;
+        place-items: center;
+      }
+      .puck {
+        width: 22px;
+        height: 22px;
+        border: 2px solid #fff;
+        border-radius: 50%;
+      }
+      @media (pointer: coarse) {
+        .touch {
+          display: flex;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <main>
+      <strong>Verdant V-B · bản thử 3D</strong
+      ><small>WASD / cần ảo + nhảy. Không cần lướt.</small>
+      <small><a href="?cp2art=1" style="color:inherit">Xem mẫu đèn CP2</a> · <a href="?" style="color:inherit">Vòng thử gốc</a><br>Đổi chế độ sẽ bắt đầu lại V-B.</small>
+      <p id="status" role="status">Đang tải…</p>
+      <button id="low" disabled>Đường thấp</button
+      ><button id="high" disabled>Đường cao</button
+      ><button id="reset" disabled>Chơi lại</button>
+      <button id="continue" hidden>Vào nhà kính</button><p id="transfer-error" role="alert"></p>
+    </main>
+    <div class="touch">
+      <div id="steer" aria-label="Di chuyển"><i class="puck"></i></div>
+      <div>
+        <button id="jump">Nhảy</button><button id="dash" hidden>Lướt</button
+        ><button id="shoot" hidden>Bắn</button>
+      </div>
+    </div>
+    <script type="module" src="./preview.ts"></script>
+  </body>
+</html>

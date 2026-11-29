@@ -1,0 +1,3 @@
+# Bramble · mặt bằng thử 3D sau CP3
+GDD Stage 1: sau nhà kính có CP3, Bramble dùng đập đất tạo sóng hai bên (báo 0,7 giây). Lượt này chỉ kiểm hình học, không dựng sát thương, HP, boss AI, chuyển pha hay phần thưởng.
+Sân phẳng 12×11; vào (0,2), điểm thử (0,0), hình đại diện Bramble (0,−4), camera 3D hiện có. Dải giả lập X −1,15..+1,15, Z −4..+1, khoảng né kỹ thuật ở hai bên x≈±2. Không cột che; ≥0,55 từ mép chạm tính cả bán kính. Bắt đầu tại (0,0) ở trạng thái đứng yên, chạy ngang, không Lướt/Nhảy; kiểm thoát dải trong 42 bước, cả trường hợp chờ 12 bước. Đây là thử nghiệm làn cảnh báo cố định, chưa phải hai sóng truyền hoặc cam kết độ khó. Vòng khóa và cửa sang V-D chưa dựng.

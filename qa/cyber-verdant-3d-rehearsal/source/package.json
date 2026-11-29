@@ -1,0 +1,15 @@
+{
+  "name": "cyber-verdant-3d-rehearsal",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "@types/three": "0.170.0",
+    "three": "0.170.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.5",
+    "vitest": "5.0.5"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
