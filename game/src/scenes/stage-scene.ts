@@ -17,6 +17,7 @@ import { FixedStep } from '../logic/fixed-step';
 import type { InputSnapshot } from '../logic/input/actions';
 import { formatGlyphs } from '../logic/input/glyphs';
 import type { TuningData } from '../logic/playtest/tuning';
+import type { Box } from '../logic/player/collision';
 import type { PlayerStateName } from '../logic/player/player-physics';
 import {
   bossDialogue,
@@ -409,59 +410,60 @@ export class StageScene extends Phaser.Scene {
     const cameraView = { x, y, w: width, h: height };
     for (let i = 0; i < steps; i += 1) {
       const snap = input.step();
-      // Một điểm chạm bị hệ thống hủy không được phát đạn nạp.
-      if (snap.canceled?.shoot) this.cancelInterruptedShot(world);
-      // Hộp nổi đọc đầu vào nhưng không bước trận. Bỏ nạp khi cạnh nhả bị giữ lại,
-      // giữ nạp nếu nút Bắn thực sự vẫn còn được giữ.
-      if (
-        snap.released.shoot &&
-        (this.result?.isOpen ||
-          this.workshop ||
-          this.pause?.isOpen ||
-          snap.pressed.pause ||
-          this.dialogue)
-      )
-        this.cancelInterruptedShot(world);
-      if (this.result?.isOpen) {
-        this.result.handle(snap);
-        continue;
-      }
-      if (this.workshop) {
-        this.workshop.handle(snap);
-        continue;
-      }
-      if (this.pause?.isOpen) {
-        // Menu tạm dừng: trận đứng yên, đầu vào chỉ dùng để chọn mục.
-        this.pause.handle(snap);
-        continue;
-      }
-      if (snap.pressed.pause) {
-        this.hideGameplayControls(input, world);
-        this.pause?.show();
-        continue;
-      }
-      if (this.dialogue) {
-        this.stepDialogue(snap);
-        continue;
-      }
-      this.prev = { x: world.player.box.x, y: world.player.box.y };
-      const ev = world.step(this.toWorldInput(snap, input), cameraView);
-      this.qaClock?.step(ev, world.phase === 'boss');
-      this.telemetry?.step(ev, input.device);
-      if (ev.respawned && this.pendingBuild) {
-        world.setBuild(this.pendingBuild);
-        this.pendingBuild = undefined;
-      }
-      this.startDialogue(ev, world);
-      this.react(ev, world);
-      this.checkLevelUp(ev, world);
-      this.stepSave(ev, world);
-      this.checkDeathHint(ev, world);
-      this.stepTutorial(ev, world);
-      this.stepDeathHint();
-      this.playtest?.record(ev, FIXED_STEP_MS / 1000);
-      this.tickResult(ev, world);
+      if (!this.handleOverlayInput(snap, input, world))
+        this.stepWorld(snap, input, world, cameraView);
     }
+    this.renderFrame(world, input, time);
+  }
+
+  private handleOverlayInput(snap: InputSnapshot, input: InputService, world: StageWorld): boolean {
+    // Ô đang mở giữ đầu vào: Kết quả, Xưởng, menu tạm dừng, rồi hội thoại.
+    const panel =
+      (this.result?.isOpen ? this.result : undefined) ??
+      this.workshop ??
+      (this.pause?.isOpen ? this.pause : undefined);
+    // Một điểm chạm bị hệ thống hủy hoặc cạnh nhả bị hộp giữ lại không phát đạn nạp.
+    if (
+      snap.canceled?.shoot ||
+      (snap.released.shoot && (panel || snap.pressed.pause || this.dialogue))
+    )
+      this.cancelInterruptedShot(world);
+
+    if (panel) {
+      panel.handle(snap);
+      return true;
+    }
+    if (snap.pressed.pause) {
+      this.hideGameplayControls(input, world);
+      this.pause?.show();
+      return true;
+    }
+    if (!this.dialogue) return false;
+    this.stepDialogue(snap);
+    return true;
+  }
+
+  private stepWorld(snap: InputSnapshot, input: InputService, world: StageWorld, view: Box): void {
+    this.prev = { x: world.player.box.x, y: world.player.box.y };
+    const ev = world.step(this.toWorldInput(snap, input), view);
+    this.qaClock?.step(ev, world.phase === 'boss');
+    this.telemetry?.step(ev, input.device);
+    if (ev.respawned && this.pendingBuild) {
+      world.setBuild(this.pendingBuild);
+      this.pendingBuild = undefined;
+    }
+    this.startDialogue(ev, world);
+    this.react(ev, world);
+    this.checkLevelUp(ev, world);
+    this.stepSave(ev, world);
+    this.checkDeathHint(ev, world);
+    this.stepTutorial(ev, world);
+    this.stepDeathHint();
+    this.playtest?.record(ev, FIXED_STEP_MS / 1000);
+    this.tickResult(ev, world);
+  }
+
+  private renderFrame(world: StageWorld, input: InputService, time: number): void {
     this.updateCamera(world);
     if (this.dynamic) {
       drawDynamic(this.dynamic, world, time);

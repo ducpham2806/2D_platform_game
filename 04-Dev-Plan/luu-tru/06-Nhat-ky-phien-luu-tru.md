@@ -4,6 +4,15 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-29 16:56 ICT: VFX gân ghìm trước đòn lao Bramble
+
+- **Nhánh:** bản tập Bramble 3D cục bộ nối gói 16:23; tài liệu exact main `99c196d0`.
+- **Mục tiêu:** cho thấy điểm xuất phát của đòn lao trước khi khối sẵn có rời chỗ, không thêm vùng nguy hiểm.
+- **Đã làm:** opt-in `chargebrace=1`. Bốn phiến thấp màu sáng ở trong dấu chân xuất phát; cùng một mesh. Phiến nhô lên đúng 30 bước cảnh báo đang có, tắt khi khối lao. Giảm chuyển động giữ một dáng tĩnh.
+- **File:** `bramble-charge-brace.ts`, điểm vào Bramble, getter chỉ đọc, tuyến tuỳ chọn và test. Không đổi Kai, campaign, mặc định, va chạm hay nhịp tập.
+- **Kiểm:** 206/206 tổng, TypeScript strict, rebuild khớp; 61/61 mục tiêu so với 58/61 bản trước, cộng 15 đối chiếu camera CPU. Pause, reset, toggle giảm chuyển động và vé CP3 vẫn đúng. Studio Master Router → Asset/Design/Dev → QA.
+- **Còn dở/Tiếp theo:** mẫu CPU cho thấy HUD ước lượng che cả 8 tâm tam giác ở 600×360, hở 3/8 ở 640×360; giữ tuỳ chọn thử, cần kiểm WebGL/HUD thật trước khi chọn mặc định. Không đổi bố cục trong lượt này.
+
 ## 2026-11-29 16:23 ICT: VFX 3D vỏ hạt Bramble
 
 - **Nhánh:** bản tập Bramble 3D cục bộ trên gói 16:00; nền tài liệu exact main `99c196d0`.

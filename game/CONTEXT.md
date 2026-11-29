@@ -11,7 +11,7 @@ Kiến trúc, cấu trúc, lệnh và trạng thái module của mã nguồn. Đ
 - **Kiểm tra dữ liệu:** `src/core/game-config.ts` kiểm tra kiểu từng file bắt buộc và các bất biến thiết kế giữa nhiều file (vòng khắc chế, Két giáp, cấp khuyến nghị, weapons khớp stages, hệ số thưởng khớp độ khó). Dữ liệu sai thì game dừng ở màn tải với thông báo lỗi, và test/CI báo đỏ.
 - **Giao tiếp giữa module:** event bus có kiểu (`src/core/event-bus.ts`, danh sách sự kiện ở `src/core/game-events.ts`), không gọi chéo trực tiếp.
 - **Logic thuần:** `src/logic/` và `src/core/` không import Phaser (ESLint chặn), trừ các file `src/core/phaser-*.ts`. Test chạy trên Node, không cần trình duyệt.
-- **Thế giới màn chơi (M4):** `src/logic/world/stage-world.ts` gom Kai, vũ khí, đạn, bia, boss, cửa phòng boss, hồi sinh và hit-stop thành một bước logic thuần `world.step(WorldInput)` trả về `WorldEvents`. Scene chỉ đổi `InputSnapshot` → `WorldInput`, vẽ trạng thái và tạo hiệu ứng theo sự kiện. Nhờ vậy test mô phỏng được cả trận đánh boss.
+- **Thế giới màn chơi (M4):** `world.step(WorldInput)` trả `WorldEvents` theo thứ tự di chuyển, chiến đấu, nguy hiểm và hồi sinh. `StageScene` đọc đầu vào mỗi bước, chuyển cho hộp đang mở hoặc mô phỏng, rồi vẽ một lần mỗi khung. Test mô phỏng được cả trận boss.
 - **Màn chơi (M7):** mọi màn đi qua `StageLayout` (`src/logic/stage/layout.ts`): lưới ô + danh sách đối tượng theo ô (xuất phát, kẻ địch, bia, boss, cửa, checkpoint, dây leo, phòng khóa, vật chắn, bí mật, các đoạn). Hai nguồn: bản đồ ASCII (`layoutFromRows`) và bản đồ Tiled JSON (`layoutFromTiled`, `src/logic/stage/tiled.ts`, quy ước ở `maps/README.md`). `StageWorld` nhận `layout` (hoặc `rows` cho test) và không biết màn đến từ đâu. Mỗi lần vào màn dựng bố cục mới vì lưới ô bị đổi khi chơi.
 - **Đầu vào (M2):** gameplay chỉ đọc `InputSnapshot` (hành động trừu tượng: `held`/`pressed`/`released`, `moveX`/`moveY`, thiết bị gần nhất) bằng `getInput(scene).step()`, gọi **đúng một lần mỗi bước logic**. Không module nào đọc phím, nút hay chạm trực tiếp. Bấm rồi nhả trong cùng một bước vẫn có `pressed = true` (cần cho jump buffer ở M3). Bàn phím đọc theo `KeyboardEvent.code` nên không phụ thuộc bộ gõ tiếng Việt.
 
@@ -53,7 +53,7 @@ src/
                           danh sách thông số của bảng chỉnh cảm giác (thuần)
   logic/telemetry/        M16 đo lường MVP (EP-13): lược đồ sự kiện, kiểm lược đồ (id theo danh mục), bộ đệm theo
                           ưu tiên (lô bất biến, cutBatch/ack), lô và gói xuất JSON, bộ ghi Telemetry; báo cáo
-                          cổng MVP (report-data: đọc, dựng lượt; report: MV, H, Markdown; report-extra: K, DK, T, X, F, S)
+                          cổng MVP (report-data: dựng lượt; report: MV, H; report-markdown: xuất; report-extra: chỉ số phụ)
   logic/hash.ts           FNV-1a dùng chung (mã sao lưu, dấu vân tay 03-Data cho đo lường)
   core/telemetry-*.ts     kiểm tra 03-Data/telemetry.json (không bắt buộc: lỗi thì tắt đo lường); danh mục id
   core/mvp-report.ts      tham số báo cáo MVP (telemetry.json → report + stages.json), runMvpReport (thuần)

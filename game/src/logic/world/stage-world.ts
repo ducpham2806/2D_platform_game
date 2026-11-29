@@ -21,7 +21,7 @@ import {
 import { BuildRuntime } from '../rpg/build-runtime';
 import { checkpointActive, scaleReward, startCheckpointFor } from '../difficulty/difficulty';
 import { playerParams } from '../player/player-params';
-import { type Platform, PlayerPhysics } from '../player/player-physics';
+import { type Platform, type PlayerEvents, PlayerPhysics } from '../player/player-physics';
 import { createRng, type Rng } from '../rng';
 import { type EnemyMarkers, layoutFromRows, type StageLayout } from '../stage/layout';
 import { laserBox, type LaserPath, traceLaser } from '../stage/laser-path';
@@ -413,6 +413,35 @@ export class StageWorld {
     }
     // Khiên hồi trước khi xử lý trúng đòn; đồng hồ dừng trong hit-stop và lúc chờ hồi sinh.
     if (this.runtime.step(dt)) ev.kaiShieldReady = true;
+    const controls = this.stepNanoCells(input, dt, ev);
+
+    for (let i = this.playerBeams.length - 1; i >= 0; i -= 1) {
+      const beam = this.playerBeams[i]!;
+      beam.remainingSec -= dt;
+      if (beam.remainingSec <= 1e-9) this.playerBeams.splice(i, 1);
+    }
+
+    for (const v of this.vines) v.step(dt);
+    for (const c of this.cloudDrifts) c.step(dt);
+    this.stepCrumbles(dt, ev);
+    this.optics?.step(dt, ev);
+
+    if (controls.swapPrev || controls.swapNext) {
+      const before = this.loadout.index;
+      this.loadout.swap(controls.swapNext ? 1 : -1);
+      ev.swapped = this.loadout.index !== before;
+    }
+
+    const pl = this.player;
+    const previousX = pl.centerX;
+    const previousY = pl.box.y + pl.box.h / 2;
+    const movement = this.movePlayer(controls, dt, ev);
+    this.stepCombat(controls, movement.hurt, dt, ev, view);
+    this.finishStep(movement, ev, previousX, previousY);
+    return ev;
+  }
+
+  private stepNanoCells(input: WorldInput, dt: number, ev: WorldEvents): WorldInput {
     const pl = this.player;
     this.nanoCells.step(dt);
     if (input.healPressed && pl.state !== 'dead') {
@@ -430,27 +459,11 @@ export class StageWorld {
         this.loadout.cancelCharge();
       }
     }
-    if (this.nanoCells.locked) input = IDLE_INPUT;
+    return this.nanoCells.locked ? IDLE_INPUT : input;
+  }
 
-    for (let i = this.playerBeams.length - 1; i >= 0; i -= 1) {
-      const beam = this.playerBeams[i]!;
-      beam.remainingSec -= dt;
-      if (beam.remainingSec <= 1e-9) this.playerBeams.splice(i, 1);
-    }
-
-    for (const v of this.vines) v.step(dt);
-    for (const c of this.cloudDrifts) c.step(dt);
-    this.stepCrumbles(dt, ev);
-    this.optics?.step(dt, ev);
-
-    if (input.swapPrev || input.swapNext) {
-      const before = this.loadout.index;
-      this.loadout.swap(input.swapNext ? 1 : -1);
-      ev.swapped = this.loadout.index !== before;
-    }
-
-    const previousX = pl.centerX;
-    const previousY = pl.box.y + pl.box.h / 2;
+  private movePlayer(input: WorldInput, dt: number, ev: WorldEvents): PlayerEvents {
+    const pl = this.player;
     const pe = pl.step(
       {
         moveX: input.moveX,
@@ -465,7 +478,17 @@ export class StageWorld {
     this.attachSweeps();
     ev.airDash = pe.airDashed;
     ev.airDashRestored = pe.airDashRestored;
+    return pe;
+  }
 
+  private stepCombat(
+    input: WorldInput,
+    hurt: boolean,
+    dt: number,
+    ev: WorldEvents,
+    view?: Box,
+  ): void {
+    const pl = this.player;
     const canShoot = pl.state !== 'dead' && pl.state !== 'hurt';
     const fire = this.loadout.step(
       {
@@ -479,7 +502,7 @@ export class StageWorld {
         centerY: pl.box.y + pl.box.h / 2,
         top: pl.box.y,
         facing: pl.facing,
-        hurt: pe.hurt,
+        hurt,
         aimTargets: input.aimAssist ? this.aimTargets() : undefined,
       },
       this.pool,
@@ -489,6 +512,58 @@ export class StageWorld {
     ev.emptyWeapon = fire.empty;
     const path = fire.beam && this.tracePlayerBeam(fire.beam);
 
+    this.stepActorsAndProjectiles(dt, ev, view);
+    const mini = this.lockedRoom?.miniBoss;
+    const roomAttack = mini?.step(pl, this.pool, dt, view);
+    if (roomAttack) {
+      ev.bossLanded ||= roomAttack.landed;
+      ev.bossPhaseChanged ||= roomAttack.phaseChanged;
+      ev.bossReflected = roomAttack.reflected;
+    }
+    const hitBoss = this.combatBoss;
+    const killed: Enemy[] = [];
+    const observeBossDamage: BossDamageObserver | undefined = mini
+      ? undefined
+      : (weapon, amount, weak) => {
+          this.bossDamage.set(weapon, (this.bossDamage.get(weapon) ?? 0) + amount);
+          if (weak) this.bossWeakHits += 1;
+        };
+    this.hitStop = resolvePlayerHits(
+      this.pool,
+      { targets: this.targets, enemies: this.enemies, boss: hitBoss },
+      this.built.weapons,
+      this.attackMul,
+      ev,
+      killed,
+      this.vanguard,
+      observeBossDamage,
+    );
+    if (fire.beam && path) this.fireBeam(fire.beam, path, ev, killed, hitBoss, observeBossDamage);
+    this.field?.onKilled(killed, pl, this.loadout);
+    this.settleBosses(ev, mini, roomAttack?.defeated);
+    resolveEnemyHits(
+      this.pool,
+      this.field?.active(pl) ?? [],
+      hitBoss,
+      pl,
+      // Đòn kẻ địch và boss: độ khó × build (Armor Plating, đã kẹp sàn). Gai, hố chỉ theo độ khó.
+      this.setup.difficulty.damageTaken * this.build.damageTakenMul,
+      ev,
+      this.defense,
+    );
+    if (ev.kaiShieldAbsorbed)
+      this.hitStop = Math.max(this.hitStop, this.build.shield?.hitStopSteps ?? 0);
+    this.field?.updatePickups(
+      pl,
+      dt,
+      ev,
+      this.build.magnetTiles * this.setup.tileSize,
+      this.loadout,
+    );
+  }
+
+  private stepActorsAndProjectiles(dt: number, ev: WorldEvents, view?: Box): void {
+    const pl = this.player;
     for (const target of this.targets) target.step(dt);
     if (this.boss) {
       const be = this.boss.step(
@@ -523,34 +598,10 @@ export class StageWorld {
       pl.state !== 'dead' ? pl.box : undefined,
       mirror,
     );
+  }
 
-    const mini = this.lockedRoom?.miniBoss;
-    const roomAttack = mini?.step(pl, this.pool, dt, view);
-    if (roomAttack) {
-      ev.bossLanded ||= roomAttack.landed;
-      ev.bossPhaseChanged ||= roomAttack.phaseChanged;
-      ev.bossReflected = roomAttack.reflected;
-    }
-    const hitBoss = this.combatBoss;
-    const killed: Enemy[] = [];
-    const observeBossDamage: BossDamageObserver | undefined = mini
-      ? undefined
-      : (weapon, amount, weak) => {
-          this.bossDamage.set(weapon, (this.bossDamage.get(weapon) ?? 0) + amount);
-          if (weak) this.bossWeakHits += 1;
-        };
-    this.hitStop = resolvePlayerHits(
-      this.pool,
-      { targets: this.targets, enemies: this.enemies, boss: hitBoss },
-      this.built.weapons,
-      this.attackMul,
-      ev,
-      killed,
-      this.vanguard,
-      observeBossDamage,
-    );
-    if (fire.beam && path) this.fireBeam(fire.beam, path, ev, killed, hitBoss, observeBossDamage);
-    this.field?.onKilled(killed, pl, this.loadout);
+  private settleBosses(ev: WorldEvents, mini?: RoomBoss, defeatedDuringStep?: boolean): void {
+    const pl = this.player;
     // Boss hết máu vì đạn của Kai trong bước này thì thắng ngay, trước khi xét đòn lên Kai
     // (trước đây cùng bước Kai chết thì boss được dựng lại đầy máu).
     if (this.phase === 'boss' && this.boss?.settleDefeat()) this.onBossDefeated(ev);
@@ -560,7 +611,7 @@ export class StageWorld {
       this.pool.removeWhere((p) => p.owner === 'enemy' && p.source === undefined);
     if (mini) {
       const boss = mini.boss;
-      const defeated = roomAttack?.defeated || boss.settleDefeat();
+      const defeated = defeatedDuringStep || boss.settleDefeat();
       if (defeated || boss.takeShotClear())
         this.pool.removeWhere((p) => p.owner === 'enemy' && p.source === boss.source);
       if (defeated) {
@@ -575,26 +626,15 @@ export class StageWorld {
         );
       }
     }
-    resolveEnemyHits(
-      this.pool,
-      this.field?.active(pl) ?? [],
-      hitBoss,
-      pl,
-      // Đòn kẻ địch và boss: độ khó × build (Armor Plating, đã kẹp sàn). Gai, hố chỉ theo độ khó.
-      this.setup.difficulty.damageTaken * this.build.damageTakenMul,
-      ev,
-      this.defense,
-    );
-    if (ev.kaiShieldAbsorbed)
-      this.hitStop = Math.max(this.hitStop, this.build.shield?.hitStopSteps ?? 0);
-    this.field?.updatePickups(
-      pl,
-      dt,
-      ev,
-      this.build.magnetTiles * this.setup.tileSize,
-      this.loadout,
-    );
+  }
 
+  private finishStep(
+    pe: PlayerEvents,
+    ev: WorldEvents,
+    previousX: number,
+    previousY: number,
+  ): void {
+    const pl = this.player;
     if (!this.updateLasers(ev, previousX, previousY)) this.updateHazards(ev);
     if (ev.hurtBy) this.lastHitCause = ev.hurtBy;
     this.updateSecrets(ev);
@@ -608,11 +648,8 @@ export class StageWorld {
       if (pl.hp > 0) {
         ev.fellInPit = true;
         this.falls += 1;
-        this.pitReturn = true;
-        this.playerBeams.length = 0;
-        this.pool.removeWhere((p) => p.boomerang !== undefined);
-        this.respawnTimer = mech.pit.returnSec;
-        return ev;
+        this.scheduleRespawn('pit', mech.pit.returnSec);
+        return;
       }
       pl.state = 'dead';
       ev.deathCause = 'pit';
@@ -622,12 +659,15 @@ export class StageWorld {
       ev.deathCause ??= ev.hurtBy ?? this.lastHitCause;
       this.deaths += 1;
       this.deathStreak += 1;
-      this.pitReturn = false;
-      this.playerBeams.length = 0;
-      this.pool.removeWhere((p) => p.boomerang !== undefined);
-      this.respawnTimer = mech.respawnSec;
+      this.scheduleRespawn('death', mech.respawnSec);
     }
-    return ev;
+  }
+
+  private scheduleRespawn(reason: 'pit' | 'death', delay: number): void {
+    this.pitReturn = reason === 'pit';
+    this.playerBeams.length = 0;
+    this.pool.removeWhere((p) => p.boomerang !== undefined);
+    this.respawnTimer = delay;
   }
 
   private syncPlatforms(): void {

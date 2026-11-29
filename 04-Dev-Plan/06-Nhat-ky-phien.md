@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-11-30: Rà soát và refactor vòng lặp game, báo cáo MVP
+
+- **Nhánh:** `codex/refactor-cyber-vanguard`, từ mốc `origin/main` đã có trong repo ở `4270696`. Mốc này có phòng Lumen, bản sửa lưu và gói QA Verdant 3D.
+- **Rà soát:** đối chiếu GDD, roadmap và bản đồ hệ thống với luồng nạp dữ liệu, game Phaser, demo 2.5D, phòng 3D, bản lưu, đo lường và gói QA độc lập.
+- **StageWorld:** tách dùng Nano Cell, chuyển động, chiến đấu, nguy hiểm và hồi sinh. Giữ thứ tự xử lý đạn với boss theo QB-30/31 và dùng chung bước dọn đạn khi chờ hồi sinh theo QB-43.
+- **StageScene:** mỗi bước đọc đầu vào một lần. Tách chuyển đầu vào cho giao diện đang mở, chạy bước game và vẽ. Cạnh nhả bị giao diện giữ lại vẫn hủy nạp.
+- **Báo cáo:** chuyển xuất Markdown sang `report-markdown.ts`. CLI, dữ liệu và công thức giữ như mốc nền.
+- **Đối chiếu trước/sau:** trạng thái và sự kiện trùng trên 12 phòng × 2.100 bước mô phỏng. Markdown mẫu 20 người trùng từng byte.
+- **Kiểm tra:** 830 test, lint, format, build, docs-check và gate-flow đạt. Chromium vào đấu trường Thorna 2.5D và chạy Kai trong phòng 3D. Verdant QA đạt 219 test, kiểm kiểu và khớp checksum 23 tệp dựng lại.
+- **Còn lại:** thiết bị thật và nghiệm thu G1/ST-22-07 vẫn chờ lượt chơi thật.
+
 ## 2026-11-29 17:30 ICT: Gom bản tập Verdant 3D vào vùng QA
 
 - **Nhánh / nền:** exact main `99c196d0`; ứng viên tích lũy 3D, không thay runtime `game/`.
@@ -41,12 +52,3 @@ Mẫu:
 - **Kiểm:** 219/219 tổng, TypeScript strict, 23 tệp dựng lại khớp. Nhánh kiểm tập trung 89/89, bản trước 81/89; đối chứng để bảng vẫn rộng chỉ đạt 19/21 kiểm camera. BBOX VFX hở ≥22,52 CSS px khỏi mép bảng ước lượng ở 600×360 trong đủ 30 tick, 0/8 tâm tam giác nằm sau bảng thay vì 8/8 ở mẫu giữa. 5/8 tâm còn thấy sau đối chiếu che khuất của hình 3D.
 - **File:** `bramble.html`, `bramble-page.ts`, `rehearsal-route.ts` và test. Studio Master Router → UI/Design/Dev → QA. Chưa sửa log chiến dịch.
 - **Còn dở/Tiếp theo:** chưa thử WebGL/CSS/render thật hoặc đọc được nút khi đổi dòng; kiểm ở thiết bị kích thước tương ứng trước khi cân nhắc bật mặc định. Không thay cổng/nghiệm thu.
-
-## 2026-11-29 16:56 ICT: VFX gân ghìm trước đòn lao Bramble
-
-- **Nhánh:** bản tập Bramble 3D cục bộ nối gói 16:23; tài liệu exact main `99c196d0`.
-- **Mục tiêu:** cho thấy điểm xuất phát của đòn lao trước khi khối sẵn có rời chỗ, không thêm vùng nguy hiểm.
-- **Đã làm:** opt-in `chargebrace=1`. Bốn phiến thấp màu sáng ở trong dấu chân xuất phát; cùng một mesh. Phiến nhô lên đúng 30 bước cảnh báo đang có, tắt khi khối lao. Giảm chuyển động giữ một dáng tĩnh.
-- **File:** `bramble-charge-brace.ts`, điểm vào Bramble, getter chỉ đọc, tuyến tuỳ chọn và test. Không đổi Kai, campaign, mặc định, va chạm hay nhịp tập.
-- **Kiểm:** 206/206 tổng, TypeScript strict, rebuild khớp; 61/61 mục tiêu so với 58/61 bản trước, cộng 15 đối chiếu camera CPU. Pause, reset, toggle giảm chuyển động và vé CP3 vẫn đúng. Studio Master Router → Asset/Design/Dev → QA.
-- **Còn dở/Tiếp theo:** mẫu CPU cho thấy HUD ước lượng che cả 8 tâm tam giác ở 600×360, hở 3/8 ở 640×360; giữ tuỳ chọn thử, cần kiểm WebGL/HUD thật trước khi chọn mặc định. Không đổi bố cục trong lượt này.
