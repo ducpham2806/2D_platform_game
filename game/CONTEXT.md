@@ -29,6 +29,8 @@ Verdant nạp `verdant-kit.glb` với bốn mô-đun dùng chung quy ước củ
 
 `verdant-scenery.glb` chứa cây, dây leo, khung nhà kính và các mô-đun nước gồm bồn ươm, ống tưới, van, máy bơm, bể và máng thoát. Trường `scenery` của cấu hình đặt mô-đun theo X/Y/Z, góc quay và tỉ lệ. `terrain.ts` hiển thị các bản lặp bằng `InstancedMesh`. Đồ trang trí nằm ngoài mô phỏng. Khi GLB lỗi hoặc ở chế độ khối xám, đấu trường dùng phông nền cây đơn giản. [Ảnh cảnh quan và cụm bơm](../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).
 
+`verdant-water.ts` cập nhật shader mặt nước, rô-to máy bơm và tay van theo thời gian trong trận. Shader dùng tọa độ thế giới dọc máng để các đoạn thẳng nối tiếp có cùng pha. Các đạo cụ động giữ điểm xoay từ GLB, dừng cùng trận và về pha ban đầu khi chơi lại. [Video hiệu ứng](../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

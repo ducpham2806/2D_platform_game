@@ -22,6 +22,13 @@ export interface VerdantPlacement extends Position3 {
   scale: number;
 }
 
+export interface VerdantWaterAnimation {
+  flowMetersPerSec: number;
+  pumpRevolutionsPerSec: number;
+  valveCycleSec: number;
+  valveTravelDeg: number;
+}
+
 interface AttackTiming {
   warningSec: number;
   activeSec: number;
@@ -31,6 +38,7 @@ interface AttackTiming {
 export interface ThornaArenaConfig {
   room: Prototype3dConfig;
   scenery: readonly VerdantPlacement[];
+  waterAnimation: VerdantWaterAnimation | undefined;
   boss: {
     position: Position3;
     radius: number;
@@ -91,6 +99,17 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
       };
     },
   );
+  const waterPath = `${path}.waterAnimation`;
+  const water = o.waterAnimation === undefined ? undefined : obj(o.waterAnimation, waterPath);
+  const waterAnimation = water && {
+    flowMetersPerSec: positiveNum(water.flowMetersPerSec, `${waterPath}.flowMetersPerSec`),
+    pumpRevolutionsPerSec: positiveNum(
+      water.pumpRevolutionsPerSec,
+      `${waterPath}.pumpRevolutionsPerSec`,
+    ),
+    valveCycleSec: positiveNum(water.valveCycleSec, `${waterPath}.valveCycleSec`),
+    valveTravelDeg: positiveNum(water.valveTravelDeg, `${waterPath}.valveTravelDeg`),
+  };
   const radius = bossNumber('radius');
   const playerMaxHp = bossNumber('playerMaxHp');
   const spawn = pointOf(o.spawn, `${path}.spawn`);
@@ -146,6 +165,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   return {
     room: { ...room, checkpoints: [] },
     scenery,
+    waterAnimation,
     boss: {
       position,
       radius,

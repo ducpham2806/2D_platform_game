@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-11, cảnh quan nhà kính Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `6c9dcee`.
+- **Đã làm:** dựng cây tán lệch, dây leo rủ và khung nhà kính hở. Nguồn Blender, mã dựng và GLB 960 tam giác, 62.256 byte.
+- **Bố trí:** đặt 9 cây, 8 dây và 5 khung ở phía sau và bên trái sàn đấu theo `03-Data/thorna-arena.json`. Dùng `InstancedMesh` cho các bản lặp.
+- **Quyết định:** cảnh quan là lớp vẽ. Giữ phông cây đơn giản cho chế độ khối xám hoặc khi bộ GLB lỗi.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Ảnh khi Thorna báo Gai Quạt](../../05-Assets/prototype-3d/verdant-canh-quan-thorna.png).
+
 ## 2026-11-30: ST-22-10, bộ địa hình Verdant 3D
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `450e3d6`.

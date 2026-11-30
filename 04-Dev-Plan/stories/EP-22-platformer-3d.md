@@ -12,6 +12,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-11 | Cây, dây leo và khung nhà kính của Verdant | Có bản thử trong game |
 | ST-22-12 | Bồn ươm, ống tưới và van nước của nhà kính Verdant | Có bản thử trong game |
 | ST-22-13 | Máy bơm, bể chứa và máng thoát nước của Verdant | Có bản thử trong game |
+| ST-22-14 | Hiệu ứng nước chảy, máy bơm và van nước Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -73,3 +74,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Ghép bể với máy bơm rồi nối vào tuyến tưới phía tây. Xếp ba đoạn máng liền nhau ngoài vách sàn đấu.
 
 [Ảnh cụm bơm và máng trong trận Thorna](../../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).
+
+## ST-22-14 · Hoạt ảnh hệ nước Verdant
+
+- [x] Dòng nước có gợn chảy qua ba đoạn máng. Tốc độ lấy từ cấu hình trận.
+- [x] Rô-to bơm quay và hai tay van xoay theo chu kỳ lệch nhau. Hiệu ứng dùng thời gian trận, giữ pha khi tạm dừng và về pha đầu khi chơi lại.
+
+[Video hiệu ứng trong trận Thorna](../../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).

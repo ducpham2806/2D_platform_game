@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-14, nước chảy và hoạt ảnh hệ tưới Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `e5ef51e`.
+- **Đã làm:** tách rô-to và tay van thành hai điểm xoay trong Blender/GLB. Thêm shader gợn nước liền pha trên ba đoạn máng.
+- **Thông số:** nước chạy 0,84 m/s, bơm quay 1,65 vòng/s, mỗi tay van xoay 105° theo chu kỳ 5 giây và hai van lệch pha. Chỉnh trong `waterAnimation`.
+- **Quyết định:** hiệu ứng cảnh quan dùng đồng hồ trận, giữ pha khi tạm dừng và trở về pha đầu khi chơi lại.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video trong trận](../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).
+
 ## 2026-11-30: ST-22-13, cụm bơm và máng thoát Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `f483e0e`.
@@ -40,11 +48,3 @@ Mẫu:
 - **Bố trí:** đặt 5 bồn, 7 đoạn ống và 2 van theo hai cạnh nhà kính trong `03-Data/thorna-arena.json`. Ghép đầu ống và van theo cùng tâm nối. Dùng lớp vẽ lặp hiện có.
 - **Quyết định:** hệ tưới là đạo cụ cảnh quan ngoài sàn đấu.
 - **Bản chạy:** `npm run build` đạt và lưu ảnh trong trận. Bỏ lượt QA theo yêu cầu. [Ảnh hệ tưới](../05-Assets/prototype-3d/verdant-tuoi-trong-tran.png).
-
-## 2026-11-30: ST-22-11, cảnh quan nhà kính Verdant
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `6c9dcee`.
-- **Đã làm:** dựng cây tán lệch, dây leo rủ và khung nhà kính hở. Nguồn Blender, mã dựng và GLB 960 tam giác, 62.256 byte.
-- **Bố trí:** đặt 9 cây, 8 dây và 5 khung ở phía sau và bên trái sàn đấu theo `03-Data/thorna-arena.json`. Dùng `InstancedMesh` cho các bản lặp.
-- **Quyết định:** cảnh quan là lớp vẽ. Giữ phông cây đơn giản cho chế độ khối xám hoặc khi bộ GLB lỗi.
-- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Ảnh khi Thorna báo Gai Quạt](../05-Assets/prototype-3d/verdant-canh-quan-thorna.png).

@@ -1,8 +1,13 @@
 import * as THREE from 'three';
 import type { Position3, Prototype3dConfig } from '../core/prototype3d-config';
-import type { VerdantModule, VerdantPlacement } from '../core/thorna-arena-config';
+import type {
+  VerdantModule,
+  VerdantPlacement,
+  VerdantWaterAnimation,
+} from '../core/thorna-arena-config';
 import { platformUnder } from '../logic/prototype3d/geometry';
 import type { KitPart, Models3d } from './models';
+import { VerdantWaterEffects } from './verdant-water';
 
 type Placement = Position3 & {
   width: number;
@@ -14,6 +19,7 @@ type Placement = Position3 & {
 export interface ArenaBackdrop {
   modules: ReadonlyMap<VerdantModule, THREE.Object3D> | undefined;
   placements: readonly VerdantPlacement[];
+  waterAnimation: VerdantWaterAnimation | undefined;
 }
 
 const COLORS: Record<KitPart, number> = {
@@ -29,7 +35,12 @@ function fallbackDeckPart(id: KitPart) {
   return new THREE.Mesh(geometry, new THREE.MeshStandardMaterial({ color: COLORS[id] }));
 }
 
-function placePart(group: THREE.Group, template: THREE.Object3D, placements: Placement[]) {
+function placePart(
+  group: THREE.Group,
+  template: THREE.Object3D,
+  placements: Placement[],
+  waterSurface?: THREE.ShaderMaterial,
+) {
   if (placements.length === 0) return;
   template.updateWorldMatrix(true, true);
   const inverse = template.matrixWorld.clone().invert();
@@ -38,7 +49,11 @@ function placePart(group: THREE.Group, template: THREE.Object3D, placements: Pla
   template.traverse((part) => {
     if (!(part instanceof THREE.Mesh)) return;
     const local = new THREE.Matrix4().multiplyMatrices(inverse, part.matrixWorld);
-    const batch = new THREE.InstancedMesh(part.geometry, part.material, placements.length);
+    const material =
+      waterSurface && !Array.isArray(part.material) && part.material.name === 'Drain water'
+        ? waterSurface
+        : part.material;
+    const batch = new THREE.InstancedMesh(part.geometry, material, placements.length);
     for (const [i, p] of placements.entries()) {
       dummy.position.set(p.x, p.y, p.z);
       dummy.rotation.y = p.yaw ?? 0;
@@ -112,10 +127,7 @@ export function makeTerrain(
     }
   }
   scene.add(layout);
-  if (arena) {
-    makeArenaBackdrop(scene, config, arena);
-    return;
-  }
+  if (arena) return makeArenaBackdrop(scene, config, arena);
   makeUndercroft(scene, config);
   makeRoute(scene, config);
 }
@@ -136,6 +148,7 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
 
   if (arena.modules && arena.placements.length) {
     const backdrop = new THREE.Group();
+    const water = arena.waterAnimation && new VerdantWaterEffects(arena.waterAnimation);
     for (const [name, template] of arena.modules) {
       const placements = arena.placements
         .filter((prop) => prop.module === name)
@@ -148,10 +161,29 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
           height: scale,
           depth: scale,
         }));
-      placePart(backdrop, template, placements);
+      if (water && (name === 'WaterPump' || name === 'WaterValve')) {
+        const pivot = name === 'WaterPump' ? 'PumpRotor' : 'ValveHandwheel';
+        if (template.getObjectByName(pivot)) {
+          for (const p of placements) {
+            const model = template.clone();
+            model.position.set(p.x, p.y, p.z);
+            model.rotation.y = p.yaw ?? 0;
+            model.scale.set(p.width, p.height, p.depth);
+            water.bind(name, model.getObjectByName(pivot)!);
+            backdrop.add(model);
+          }
+          continue;
+        }
+      }
+      placePart(
+        backdrop,
+        template,
+        placements,
+        name === 'DrainChannel' ? water?.surface : undefined,
+      );
     }
     scene.add(backdrop);
-    return;
+    return water;
   }
 
   // Hàng cây ở phía xa và bên trái sân, tránh cắt qua góc máy bám bên phải.

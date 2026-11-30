@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính và cụm tưới, bơm, chứa và thoát nước. 2.904 tam giác, khoảng 179 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, hệ tưới, bơm, bể và máng thoát. 3.010 tam giác, khoảng 187 KiB. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -40,7 +40,9 @@ blender --background --python 05-Assets/prototype-3d/build_verdant_kit.py
 
 `SeedlingBed`, `IrrigationPipe` và `WaterValve` lấy gốc giữa dấu chân ở Y=0. Tâm ống ở Y=0,91 và chạy dọc X. Ống dài 3,2 m, van rộng 1,04 m tính từ đầu nối này sang đầu nối kia. Vòi tưới và tay quay hướng +Z. [Ảnh hệ tưới quanh sàn đấu](verdant-tuoi-trong-tran.png).
 
-`WaterPump`, `WaterTank` và `DrainChannel` dùng gốc đặt trên nền tại Y=0. Máy bơm có hai đầu nối X=±0,80 m, bể có một đầu nối X=+1,55 m. Cả hai dùng tâm ống Y=0,91 để ghép với tuyến tưới. Mỗi đoạn máng dài 2,8 m dọc X, có song chắn và mặt nước tĩnh. [Ảnh cụm bơm, bể và máng trong trận](verdant-bom-va-mang-trong-tran.png).
+`WaterPump`, `WaterTank` và `DrainChannel` dùng gốc đặt trên nền tại Y=0. Máy bơm có hai đầu nối X=±0,80 m, bể có một đầu nối X=+1,55 m. Cả hai dùng tâm ống Y=0,91 để ghép với tuyến tưới. Mỗi đoạn máng dài 2,8 m dọc X và có song chắn. [Ảnh cụm bơm, bể và máng trong trận](verdant-bom-va-mang-trong-tran.png).
+
+Giữ tên `PumpRotor` và `ValveHandwheel` cùng trục quay +Z khi chỉnh nguồn. Three.js quay hai bộ phận từ đồng hồ trận. Vật liệu `Drain water` nhận shader với gợn chảy theo −X cục bộ và nối pha giữa các đoạn máng. Sửa tốc độ và chu kỳ trong trường `waterAnimation` của [thorna-arena.json](../../03-Data/thorna-arena.json). [Video hiệu ứng trong trận](verdant-nuoc-chay-trong-tran.webm).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py

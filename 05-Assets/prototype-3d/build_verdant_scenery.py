@@ -28,6 +28,7 @@ PALETTE = {
     "Irrigation steel": ("547775", 0.63, 0.37, 0.0),
     "Irrigation fittings": ("82918D", 0.68, 0.42, 0.0),
     "Valve handwheel": ("77AFA5", 0.68, 0.21, 0.0),
+    "Rotor blade": ("87AAA2", 0.56, 0.28, 0.0),
     "Pump enamel": ("52776E", 0.68, 0.37, 0.0),
     "Reservoir steel": ("455F58", 0.76, 0.31, 0.0),
     "Sight glass": ("77AE9C", 0.40, 0.10, 0.0),
@@ -176,6 +177,7 @@ def make_water_valve():
 
     # Face the open handwheel toward the player-facing side of the module.
     center = Vector((0, -0.29, 1.52))
+    wheel = ModelPart("ValveHandwheel", None, center)
     rim = []
     for step in range(12):
         angle = step * 2 * pi / 12
@@ -188,10 +190,12 @@ def make_water_valve():
         j = (i + 1) % 12
         faces.extend(((i, j, j + 12, i + 12), (i + 24, i + 36, j + 36, j + 24),
                       (i, i + 24, j + 24, j), (i + 12, j + 12, j + 36, i + 36)))
-    valve.add(vertices, faces, "Valve handwheel")
+    wheel.add(vertices, faces, "Valve handwheel")
     for i in (0, 4, 8):
-        valve.stem([center, rim[i]], (0.049, 0.036), "Valve handwheel", sides=4, roll=pi / 4)
-    return valve
+        wheel.stem([center, rim[i]], (0.049, 0.036), "Valve handwheel", sides=4, roll=pi / 4)
+    wheel.stem([rim[4] + Vector((0, -0.048, 0)), rim[4]], (0.042, 0.042),
+               "Irrigation fittings", sides=6)
+    return valve, wheel
 
 
 def make_water_pump():
@@ -215,12 +219,21 @@ def make_water_pump():
               (0.30, 0.27, 0.21), "Irrigation fittings", sides=10)
     pump.stem([(0, -0.415, 0.91), (0, -0.40, 0.91)], (0.16, 0.16),
               "Frame mount", sides=10)
-    for z in (0.85, 0.91, 0.97):
-        pump.stem([(-0.11, -0.43, z), (0.11, -0.43, z)], (0.014, 0.014),
-                  "Irrigation fittings", sides=4, roll=pi / 4)
+    for z in (0.86, 0.96):
+        pump.stem([(-0.15, -0.49, z), (0.15, -0.49, z)], (0.011, 0.011),
+                  "Frame mount", sides=4, roll=pi / 4)
     pump.stem([(0, 0.18, 1.14), (0, 0.18, 1.40)], (0.21, 0.20),
               "Frame mount", sides=4, roll=pi / 4)
-    return pump
+    rotor_center = (0, -0.445, 0.91)
+    rotor = ModelPart("PumpRotor", None, rotor_center)
+    for i in range(4):
+        angle = i * pi / 2
+        blade = [(r * cos(angle + offset), 0.91 + r * sin(angle + offset))
+                 for r, offset in ((0.042, 0), (0.145, -0.21), (0.166, 0.16), (0.065, 0.59))]
+        rotor.plate_front(blade, -0.462, 0.03, "Sight glass" if i == 0 else "Rotor blade")
+    rotor.stem([(0, -0.468, 0.91), (0, -0.433, 0.91)], (0.048, 0.055),
+               "Irrigation fittings", sides=8)
+    return pump, rotor
 
 
 def make_water_tank():
@@ -262,8 +275,8 @@ def make_drain_channel():
     faces = [tuple(reversed(range(8))), tuple(range(8, 16))]
     faces.extend((i, (i + 1) % 8, (i + 1) % 8 + 8, i + 8) for i in range(8))
     drain.add(vertices, faces, "Drain concrete")
-    drain.stem([(-1.40, 0, 0.14), (1.40, 0, 0.14)], (0.424, 0.424),
-               "Drain water", sides=4, section=(1, 0.12), roll=pi / 4)
+    drain.add([(-1.40, -0.30, 0.176), (1.40, -0.30, 0.176),
+               (1.40, 0.30, 0.176), (-1.40, 0.30, 0.176)], [(0, 1, 2, 3)], "Drain water")
     for x in (-1.23, -1.09, -0.95, 1.09, 1.23):
         drain.stem([(x, -0.37, 0.29), (x, 0.37, 0.29)], (0.044, 0.044),
                    "Frame mount", sides=4, roll=pi / 4)
@@ -273,18 +286,26 @@ def make_drain_channel():
 def build():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     materials = {name: material(name, *params) for name, params in PALETTE.items()}
+    valve, wheel = make_water_valve()
+    pump, rotor = make_water_pump()
+    animated_parts = {valve.name: wheel, pump.name: rotor}
     for part, location in (
         (make_tree(), (-6.8, 0, 0)),
         (make_vine(), (-3.6, -0.45, 3.75)),
         (make_greenhouse_bay(), (1.0, 0, 0)),
         (make_seedling_bed(), (-5.7, -3.4, 0)),
         (make_irrigation_pipe(), (-2.05, -3.4, 0)),
-        (make_water_valve(), (0.15, -3.4, 0)),
-        (make_water_pump(), (2.05, -3.4, 0)),
+        (valve, (0.15, -3.4, 0)),
+        (pump, (2.05, -3.4, 0)),
         (make_water_tank(), (4.35, -3.4, 0)),
         (make_drain_channel(), (0.0, -5.65, 0)),
     ):
-        part.create(materials).location = location
+        root = part.create(materials)
+        root.location = location
+        moving = animated_parts.get(part.name)
+        if moving:
+            moving.parent = root
+            moving.create(materials).location = moving.origin
 
     for screen in bpy.data.screens:
         for area in screen.areas:

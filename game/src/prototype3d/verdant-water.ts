@@ -1,0 +1,90 @@
+import * as THREE from 'three';
+import type { VerdantWaterAnimation } from '../core/thorna-arena-config';
+
+const FORWARD = new THREE.Vector3(0, 0, 1);
+const FULL_TURN = Math.PI * 2;
+
+type Pivot = { node: THREE.Object3D; rest: THREE.Quaternion };
+
+export class VerdantWaterEffects {
+  readonly surface: THREE.ShaderMaterial;
+  private readonly elapsed = { value: 0 };
+  private readonly pumps: Pivot[] = [];
+  private readonly valves: Pivot[] = [];
+  private readonly turn = new THREE.Quaternion();
+  private readonly valveTravel: number;
+
+  constructor(private readonly settings: VerdantWaterAnimation) {
+    this.valveTravel = THREE.MathUtils.degToRad(settings.valveTravelDeg);
+    this.surface = new THREE.ShaderMaterial({
+      fog: true,
+      uniforms: {
+        ...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),
+        uElapsed: this.elapsed,
+        uFlowSpeed: { value: settings.flowMetersPerSec },
+        uDeep: { value: new THREE.Color(0x305c55) },
+        uRipple: { value: new THREE.Color(0x6eaea2) },
+      },
+      vertexShader: /* glsl */ `
+        varying vec2 vDrain;
+        #include <fog_pars_vertex>
+        void main() {
+          vec4 local = vec4(position, 1.0);
+          vec3 axis = vec3(1.0, 0.0, 0.0);
+          #ifdef USE_INSTANCING
+            local = instanceMatrix * local;
+            axis = instanceMatrix[0].xyz;
+          #endif
+          vec4 world = modelMatrix * local;
+          vec3 direction = normalize(mat3(modelMatrix) * axis);
+          // Measure along the channel in world units so adjacent sections share phase.
+          vDrain = vec2(dot(world.xz, direction.xz), position.z);
+          vec4 mvPosition = viewMatrix * world;
+          gl_Position = projectionMatrix * mvPosition;
+          #include <fog_vertex>
+        }
+      `,
+      fragmentShader: /* glsl */ `
+        uniform float uElapsed;
+        uniform float uFlowSpeed;
+        uniform vec3 uDeep;
+        uniform vec3 uRipple;
+        varying vec2 vDrain;
+        #include <fog_pars_fragment>
+        void main() {
+          float along = vDrain.x + uElapsed * uFlowSpeed;
+          float across = vDrain.y;
+          float wave = sin(13.0 * along + 0.55 * sin(19.0 * across + 3.7 * along));
+          float broken = 0.36 + 0.64 * smoothstep(-0.30, 0.5, sin(30.0 * across - 2.0 * along));
+          float glint = smoothstep(0.71, 0.98, wave) * broken;
+          float colorMix = 0.14 + 0.10 * sin(6.0 * along + 25.0 * across) + 0.53 * glint;
+          gl_FragColor = vec4(mix(uDeep, uRipple, colorMix), 1.0);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
+          #include <fog_fragment>
+        }
+      `,
+    });
+  }
+
+  bind(kind: 'WaterPump' | 'WaterValve', node: THREE.Object3D) {
+    const pivots = kind === 'WaterPump' ? this.pumps : this.valves;
+    pivots.push({ node, rest: node.quaternion.clone() });
+  }
+
+  update(elapsed: number) {
+    this.elapsed.value = elapsed;
+    const pumpAngle = ((elapsed * this.settings.pumpRevolutionsPerSec) % 1) * FULL_TURN;
+    this.turn.setFromAxisAngle(FORWARD, pumpAngle);
+    for (const { node, rest } of this.pumps) node.quaternion.copy(rest).multiply(this.turn);
+
+    for (const [i, { node, rest }] of this.valves.entries()) {
+      const phase = (elapsed / this.settings.valveCycleSec + i / this.valves.length) % 1;
+      const open =
+        THREE.MathUtils.smoothstep(phase, 0.08, 0.32) -
+        THREE.MathUtils.smoothstep(phase, 0.58, 0.84);
+      this.turn.setFromAxisAngle(FORWARD, this.valveTravel * open);
+      node.quaternion.copy(rest).multiply(this.turn);
+    }
+  }
+}

@@ -308,7 +308,14 @@ async function boot() {
     world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(config);
     clock = new FixedStep(world.config.stepSec * 1000, 5);
     const arenaView = arenaConfig
-      ? { thorna, backdrop: { modules: scenery, placements: arenaConfig.scenery } }
+      ? {
+          thorna,
+          backdrop: {
+            modules: scenery,
+            placements: arenaConfig.scenery,
+            waterAnimation: arenaConfig.waterAnimation,
+          },
+        }
       : undefined;
     view = new PrototypeView(canvas, world.config, models, low, arenaView);
     measurement?.setFallback(

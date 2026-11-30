@@ -92,6 +92,12 @@
     { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": 4.55, "yawDeg": 90, "scale": 1 },
     { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": 7.35, "yawDeg": 90, "scale": 1 }
   ],
+  "waterAnimation": {
+    "flowMetersPerSec": 0.84,
+    "pumpRevolutionsPerSec": 1.65,
+    "valveCycleSec": 5,
+    "valveTravelDeg": 105
+  },
   "camera": {
     "yawDeg": 30,
     "height": 9.2,
