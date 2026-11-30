@@ -167,10 +167,10 @@
         "anchor": "gốc chân cây và khung, điểm treo dây leo",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 3010,
-        "bytes": 191364,
+        "triangles": 3008,
+        "bytes": 191156,
         "textures": 0,
-        "mesh_primitives": 40,
+        "mesh_primitives": 41,
         "clips": [],
         "runtime_pivots": ["PumpRotor", "ValveHandwheel"]
       },
@@ -188,7 +188,7 @@
         "technical_checks_passed": false,
         "native_scale_reviewed": false,
         "in_engine_reviewed": false,
-        "preview": "05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm"
+        "preview": "05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm"
       }
     }
   ]

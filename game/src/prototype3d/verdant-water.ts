@@ -10,8 +10,10 @@ type Pivot = { node: THREE.Object3D; rest: THREE.Quaternion };
 
 export class VerdantWaterEffects {
   readonly surface: THREE.ShaderMaterial;
+  readonly tankSurface: THREE.ShaderMaterial | undefined;
   readonly spray: VerdantSpray | undefined;
   readonly drainage: VerdantDrainage | undefined;
+  readonly returnFlow: VerdantDrainage | undefined;
   private readonly elapsed = { value: 0 };
   private readonly pumps: Pivot[] = [];
   private readonly valves: Pivot[] = [];
@@ -22,6 +24,9 @@ export class VerdantWaterEffects {
     this.spray = settings.spray?.jets.length ? new VerdantSpray(settings.spray) : undefined;
     this.drainage = settings.drainage?.outlets.length
       ? new VerdantDrainage(settings.drainage)
+      : undefined;
+    this.returnFlow = settings.returnFlow?.outlets.length
+      ? new VerdantDrainage(settings.returnFlow, settings.returnFlow.routes)
       : undefined;
     this.valveTravel = THREE.MathUtils.degToRad(settings.valveTravelDeg);
     this.surface = new THREE.ShaderMaterial({
@@ -102,6 +107,20 @@ export class VerdantWaterEffects {
         }
       `,
     });
+    const returnSettings = settings.returnFlow;
+    if (returnSettings && this.returnFlow) {
+      const tank = this.surface.clone();
+      tank.defines.DRAIN_OUTLETS = this.returnFlow.impacts.length;
+      Object.assign(tank.uniforms, {
+        uElapsed: this.elapsed,
+        uFlowSpeed: { value: 0 },
+        uRipple: { value: new THREE.Color(0x81bdb1) },
+        uImpactPoints: { value: this.returnFlow.impacts },
+        uPulseInterval: { value: returnSettings.pulseIntervalSec },
+        uRippleRadius: { value: returnSettings.rippleRadius },
+      });
+      this.tankSurface = tank;
+    }
   }
 
   bind(kind: 'WaterPump' | 'WaterValve', node: THREE.Object3D) {
@@ -113,6 +132,7 @@ export class VerdantWaterEffects {
     this.elapsed.value = elapsed;
     this.spray?.update(elapsed);
     this.drainage?.update(elapsed);
+    this.returnFlow?.update(elapsed);
     const pumpAngle = ((elapsed * this.settings.pumpRevolutionsPerSec) % 1) * FULL_TURN;
     this.turn.setFromAxisAngle(FORWARD, pumpAngle);
     for (const { node, rest } of this.pumps) node.quaternion.copy(rest).multiply(this.turn);

@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-17, hồi nước từ máng về bể Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `6542dd8`.
+- **Đã làm:** nối cuối hai máng về bơm hồi, thêm ống đứng và miệng xả trên bể. Mở lòng bể trong Blender/GLB và đặt mặt nước bên trong.
+- **Hiệu ứng:** nước rơi và tạo gợn bên trong bể. Đường ống và điểm rơi chỉnh được trong `waterAnimation.returnFlow`.
+- **Quyết định:** thêm một bơm hồi dùng lại mô-đun bơm của Verdant để thể hiện bước đưa nước lên cao. Bể cấp lại tuyến tưới qua bơm cũ.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video cận cảnh](../05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm).
+
 ## 2026-11-30: ST-22-16, nước xả từ bồn ươm xuống máng
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `bc381dd`.
@@ -40,11 +48,3 @@ Mẫu:
 - **Âm thanh:** tạo vòng tiếng nước và mô-tơ bằng Web Audio. Nguồn đặt tại máng và bơm, suy giảm theo khoảng cách từ Kai. Khởi động bằng thao tác vào trận và dừng theo trạng thái chơi.
 - **Quyết định:** các tia là hiệu ứng cảnh quan và dùng cùng đồng hồ trận với mặt nước.
 - **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video có tiếng](../05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm).
-
-## 2026-11-30: ST-22-14, nước chảy và hoạt ảnh hệ tưới Verdant
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `e5ef51e`.
-- **Đã làm:** tách rô-to và tay van thành hai điểm xoay trong Blender/GLB. Thêm shader gợn nước liền pha trên ba đoạn máng.
-- **Thông số:** nước chạy 0,84 m/s, bơm quay 1,65 vòng/s, mỗi tay van xoay 105° theo chu kỳ 5 giây và hai van lệch pha. Chỉnh trong `waterAnimation`.
-- **Quyết định:** hiệu ứng cảnh quan dùng đồng hồ trận, giữ pha khi tạm dừng và trở về pha đầu khi chơi lại.
-- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video trong trận](../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).

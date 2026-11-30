@@ -34,6 +34,7 @@ PALETTE = {
     "Sight glass": ("77AE9C", 0.40, 0.10, 0.0),
     "Drain concrete": ("5C685A", 0.90, 0.04, 0.0),
     "Drain water": ("365A53", 0.33, 0.10, 0.0),
+    "Tank water": ("37685B", 0.3, 0.12, 0.0),
 }
 
 
@@ -238,9 +239,27 @@ def make_water_pump():
 
 def make_water_tank():
     tank = ModelPart("WaterTank", None)
-    tank.stem([(0, 0, 0.36), (0, 0, 0.53), (0, 0, 0.77), (0, 0, 2.18),
-               (0, 0, 2.41), (0, 0, 2.51)], (0.59, 0.83, 0.91, 0.91, 0.77, 0.51),
+    tank.stem([(0, 0, 0.36), (0, 0, 0.53), (0, 0, 0.77)], (0.59, 0.83, 0.91),
               "Reservoir steel", sides=12)
+    sides = 12
+
+    def ring(radius, height):
+        return [(radius * cos(i * 2 * pi / sides), radius * sin(i * 2 * pi / sides), height)
+                for i in range(sides)]
+
+    # Roll the upper rim inward into the basin so the returning water is visible from above.
+    sections = ((0.91, 0.77), (0.91, 2.25), (0.84, 2.49), (0.75, 2.49), (0.75, 2.05))
+    vertices = [vertex for radius, height in sections for vertex in ring(radius, height)]
+    faces = [tuple(reversed(range(sides)))]
+    for band in range(len(sections) - 1):
+        start = band * sides
+        for i in range(sides):
+            j = (i + 1) % sides
+            faces.append((start + i, start + j, start + sides + j, start + sides + i))
+    inner = (len(sections) - 1) * sides
+    faces.append(tuple(range(inner, inner + sides)))
+    tank.add(vertices, faces, "Reservoir steel")
+    tank.add(ring(0.75, 2.32), [tuple(range(sides))], "Tank water")
     for z in (0.76, 2.15):
         tank.stem([(0, 0, z - 0.055), (0, 0, z + 0.055)], (0.938, 0.938),
                   "Irrigation steel", sides=12)
@@ -248,8 +267,6 @@ def make_water_tank():
         for y in (-0.42, 0.42):
             tank.stem([(x, y, 0), (x, y, 0.59)], (0.16, 0.13),
                       "Frame mount", sides=4, roll=pi / 4)
-    tank.stem([(0, 0, 2.42), (0, 0, 2.63), (0, 0, 2.69)], (0.34, 0.34, 0.29),
-              "Irrigation fittings", sides=10)
     tank.stem([(0.65, 0, 0.91), (1.55, 0, 0.91)], (0.12, 0.12),
               "Irrigation steel", sides=8)
     tank.stem([(1.39, 0, 0.91), (1.54, 0, 0.91)], (0.17, 0.17),

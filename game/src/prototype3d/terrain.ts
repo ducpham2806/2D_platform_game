@@ -39,7 +39,7 @@ function placePart(
   group: THREE.Group,
   template: THREE.Object3D,
   placements: Placement[],
-  waterSurface?: THREE.ShaderMaterial,
+  waterSurface?: { name: string; shader: THREE.ShaderMaterial },
 ) {
   if (placements.length === 0) return;
   template.updateWorldMatrix(true, true);
@@ -50,8 +50,8 @@ function placePart(
     if (!(part instanceof THREE.Mesh)) return;
     const local = new THREE.Matrix4().multiplyMatrices(inverse, part.matrixWorld);
     const material =
-      waterSurface && !Array.isArray(part.material) && part.material.name === 'Drain water'
-        ? waterSurface
+      waterSurface && !Array.isArray(part.material) && part.material.name === waterSurface.name
+        ? waterSurface.shader
         : part.material;
     const batch = new THREE.InstancedMesh(part.geometry, material, placements.length);
     for (const [i, p] of placements.entries()) {
@@ -151,6 +151,7 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
     const water = arena.waterAnimation && new VerdantWaterEffects(arena.waterAnimation);
     if (water?.spray) backdrop.add(water.spray.root);
     if (water?.drainage) backdrop.add(water.drainage.root);
+    if (water?.returnFlow) backdrop.add(water.returnFlow.root);
     for (const [name, template] of arena.modules) {
       const placements = arena.placements
         .filter((prop) => prop.module === name)
@@ -177,12 +178,13 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
           continue;
         }
       }
-      placePart(
-        backdrop,
-        template,
-        placements,
-        name === 'DrainChannel' ? water?.surface : undefined,
-      );
+      const waterSurface =
+        name === 'DrainChannel' && water
+          ? { name: 'Drain water', shader: water.surface }
+          : name === 'WaterTank' && water?.tankSurface
+            ? { name: 'Tank water', shader: water.tankSurface }
+            : undefined;
+      placePart(backdrop, template, placements, waterSurface);
     }
     scene.add(backdrop);
     return water;

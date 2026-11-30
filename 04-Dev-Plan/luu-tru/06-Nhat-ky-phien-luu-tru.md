@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-14, nước chảy và hoạt ảnh hệ tưới Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `e5ef51e`.
+- **Đã làm:** tách rô-to và tay van thành hai điểm xoay trong Blender/GLB. Thêm shader gợn nước liền pha trên ba đoạn máng.
+- **Thông số:** nước chạy 0,84 m/s, bơm quay 1,65 vòng/s, mỗi tay van xoay 105° theo chu kỳ 5 giây và hai van lệch pha. Chỉnh trong `waterAnimation`.
+- **Quyết định:** hiệu ứng cảnh quan dùng đồng hồ trận, giữ pha khi tạm dừng và trở về pha đầu khi chơi lại.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video trong trận](../../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).
+
 ## 2026-11-30: ST-22-13, cụm bơm và máng thoát Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `f483e0e`.

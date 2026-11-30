@@ -28,6 +28,7 @@ export interface VerdantWaterAnimation {
   valveCycleSec: number;
   valveTravelDeg: number;
   drainage: VerdantDrainageConfig | undefined;
+  returnFlow: VerdantReturnConfig | undefined;
   spray: VerdantSprayConfig | undefined;
   audio: VerdantAudioConfig | undefined;
 }
@@ -37,6 +38,10 @@ export interface VerdantDrainageConfig {
   pulseIntervalSec: number;
   rippleRadius: number;
   outlets: readonly { from: Position3; to: Position3 }[];
+}
+
+export interface VerdantReturnConfig extends VerdantDrainageConfig {
+  routes: readonly (readonly Position3[])[];
 }
 
 export interface VerdantSprayConfig {
@@ -123,28 +128,48 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   );
   const waterPath = `${path}.waterAnimation`;
   const water = o.waterAnimation === undefined ? undefined : obj(o.waterAnimation, waterPath);
-  let drainage: VerdantDrainageConfig | undefined;
-  if (water?.drainage !== undefined) {
-    const drainagePath = `${waterPath}.drainage`;
-    const spec = obj(water.drainage, drainagePath);
-    const dropHeight = positiveNum(spec.dropHeight, `${drainagePath}.dropHeight`);
-    drainage = {
+  const drainageOf = (spec: Record<string, unknown>, label: string): VerdantDrainageConfig => {
+    const dropHeight = positiveNum(spec.dropHeight, `${label}.dropHeight`);
+    return {
       dropHeight,
-      pulseIntervalSec: positiveNum(spec.pulseIntervalSec, `${drainagePath}.pulseIntervalSec`),
-      rippleRadius: positiveNum(spec.rippleRadius, `${drainagePath}.rippleRadius`),
-      outlets: arr(spec.outlets, `${drainagePath}.outlets`).map((value, i) => {
-        const label = `${drainagePath}.outlets[${i}]`;
-        const outlet = obj(value, label);
-        const from = pointOf(outlet.from, `${label}.from`);
-        const to = pointOf(outlet.to, `${label}.to`);
+      pulseIntervalSec: positiveNum(spec.pulseIntervalSec, `${label}.pulseIntervalSec`),
+      rippleRadius: positiveNum(spec.rippleRadius, `${label}.rippleRadius`),
+      outlets: arr(spec.outlets, `${label}.outlets`).map((value, i) => {
+        const path = `${label}.outlets[${i}]`;
+        const outlet = obj(value, path);
+        const from = pointOf(outlet.from, `${path}.from`);
+        const to = pointOf(outlet.to, `${path}.to`);
         const tipY = to.y + dropHeight;
         if (from.y < tipY || (from.y === tipY && from.x === to.x && from.z === to.z)) {
-          throw new ConfigError(`${label}: ống cần kéo từ bồn đến phía trên máng`);
+          throw new ConfigError(`${path}: đầu xả phải nối đến phía trên mặt nước`);
         }
         return { from, to };
       }),
     };
-  }
+  };
+  const drainagePath = `${waterPath}.drainage`;
+  const drainage =
+    water?.drainage === undefined
+      ? undefined
+      : drainageOf(obj(water.drainage, drainagePath), drainagePath);
+  const returnPath = `${waterPath}.returnFlow`;
+  const returnSpec =
+    water?.returnFlow === undefined ? undefined : obj(water.returnFlow, returnPath);
+  const returnFlow = returnSpec && {
+    ...drainageOf(returnSpec, returnPath),
+    routes: arr(returnSpec.routes, `${returnPath}.routes`).map((value, i) => {
+      const label = `${returnPath}.routes[${i}]`;
+      const route = arr(value, label).map((point, j) => pointOf(point, `${label}[${j}]`));
+      if (route.length < 2) throw new ConfigError(`${label}: cần ít nhất hai điểm`);
+      for (let j = 1; j < route.length; j++) {
+        const a = route[j - 1]!;
+        const b = route[j]!;
+        if (a.x === b.x && a.y === b.y && a.z === b.z)
+          throw new ConfigError(`${label}[${j}]: hai đầu đoạn ống trùng nhau`);
+      }
+      return route;
+    }),
+  };
   const sprayPath = `${waterPath}.spray`;
   const spray = water?.spray === undefined ? undefined : obj(water.spray, sprayPath);
   const audioPath = `${waterPath}.audio`;
@@ -163,6 +188,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     valveCycleSec: positiveNum(water.valveCycleSec, `${waterPath}.valveCycleSec`),
     valveTravelDeg: positiveNum(water.valveTravelDeg, `${waterPath}.valveTravelDeg`),
     drainage,
+    returnFlow,
     spray: spray && {
       flightSec: positiveNum(spray.flightSec, `${sprayPath}.flightSec`),
       arcHeight: num(spray.arcHeight, `${sprayPath}.arcHeight`, { min: 0 }),

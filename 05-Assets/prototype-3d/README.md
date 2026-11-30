@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, hệ tưới, bơm, bể và máng thoát. 3.010 tam giác, khoảng 187 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, hệ tưới, bơm, bể hở và máng thoát. 3.008 tam giác, khoảng 187 KiB. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -47,6 +47,8 @@ Giữ tên `PumpRotor` và `ValveHandwheel` cùng trục quay +Z khi chỉnh ngu
 Mép vòi tưới tại X=±0,94, Y=1,065 và Z=+0,43 trong mô-đun ống. Khi dời vòi hoặc bồn trong đấu trường, chỉnh cặp điểm thế giới `from` và `to` trong `waterAnimation.spray.jets`. Điểm `to` nằm vừa trên lớp đất của bồn. Tiếng nước và tiếng bơm được tạo bằng Web Audio khi bắt đầu trận. [Video có tiếng trong đấu trường](verdant-voi-tuoi-va-am-thanh.webm).
 
 `waterAnimation.drainage.outlets` đặt điểm bắt ống vào bồn (`from`) và điểm rơi trên mặt máng (`to`) theo tọa độ thế giới. Đầu xả nằm phía trên `to` một khoảng `dropHeight`. Các đoạn máng dùng lại mô-đun `DrainChannel`. Gợn được vẽ trong vật liệu mặt nước ngay tại điểm rơi. [Video nước xả và gợn trong máng](verdant-xa-nuoc-trong-tran.webm).
+
+`waterAnimation.returnFlow.routes` đặt ba nhánh ống gồm hai đường thu về bơm hồi và một đường đẩy lên bể. Miệng bể hở để thấy mặt nước `Tank water` ở Y=2,32 tính từ gốc bể. Chỉnh điểm rơi trong `returnFlow.outlets` khi đổi miệng xả hoặc vị trí bể. [Video nước đổ lại vào bể](verdant-hoi-nuoc-ve-be.webm).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py
