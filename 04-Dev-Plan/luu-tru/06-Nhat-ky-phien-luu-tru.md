@@ -4,6 +4,17 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-21, âm báo đòn Thorna
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `555af73`.
+- **Mục tiêu:** đưa phần âm tạm của EP-12 vào đấu trường Verdant trong lúc chờ G1.
+- **Đã làm:** bốn âm báo phát cùng bước với tín hiệu của Gai Quạt, Dây Quất, Rễ Trồi và Hoa Nở. Âm dừng khi tạm dừng hoặc báo đòn bị hủy.
+- **File chính:** `03-Data/thorna-arena.json`, `game/src/core/thorna-arena-config.ts`, `game/src/prototype3d/verdant-audio.ts`, `game/src/prototype3d/main.ts`.
+- **Quyết định:** tạo âm bằng Web Audio. Giữ âm báo khi dùng cảnh quan dự phòng.
+- **Kiểm:** 849 test, lint, format, build và docs-check đạt. Chromium kiểm đủ bốn đòn, tạm dừng, tiếp tục, chơi lại và lỗi tải cảnh quan. [Ảnh và video](../qa/ST-22-21/README.md).
+- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt, bắn nạp vẫn ở EP-16.
+- **Tiếp theo:** tiếp tục asset Verdant và âm tạm cho phản hồi bắn, trúng đích theo EP-12.
+
 ## 2026-11-30: Mốc bắn nạp 3D trong kế hoạch
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `2ab44d2`.

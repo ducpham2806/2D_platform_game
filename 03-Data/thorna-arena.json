@@ -222,6 +222,46 @@
       "pitchCents": [0, 46, -35]
     }
   },
+  "statusAudio": {
+    "phase": {
+      "durationSec": 0.48,
+      "startHz": 165,
+      "endHz": 475,
+      "gain": 0.32,
+      "overtone": 0.35,
+      "peakAt": 0.41,
+      "tremoloHz": 7,
+      "noiseMix": 0.14
+    },
+    "stunned": {
+      "durationSec": 0.56,
+      "startHz": 935,
+      "endHz": 680,
+      "gain": 0.28,
+      "overtone": 0.07,
+      "peakAt": 0.17,
+      "tremoloHz": 11
+    },
+    "victory": {
+      "durationSec": 0.82,
+      "startHz": 392,
+      "endHz": 784,
+      "gain": 0.34,
+      "overtone": 0.2,
+      "peakAt": 0.34,
+      "noiseMix": 0.07
+    },
+    "defeat": {
+      "durationSec": 0.74,
+      "startHz": 415,
+      "endHz": 124,
+      "gain": 0.3,
+      "overtone": 0.28,
+      "peakAt": 0.23,
+      "tremoloHz": 4,
+      "noiseMix": 0.12
+    }
+  },
   "attacks": {
     "thorns": {
       "warningSec": 0.65,

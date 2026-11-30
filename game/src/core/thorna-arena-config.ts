@@ -93,6 +93,8 @@ export interface ThornaCombatAudio {
   gainDuringWarning: number;
 }
 
+export type ThornaStatus = 'phase' | 'stunned' | 'victory' | 'defeat';
+
 interface AttackTiming {
   warningSec: number;
   activeSec: number;
@@ -107,6 +109,7 @@ export interface ThornaArenaConfig {
   serviceAnimation: VerdantServiceAnimation | undefined;
   waterAnimation: VerdantWaterAnimation | undefined;
   combatAudio: ThornaCombatAudio | undefined;
+  statusAudio: Record<ThornaStatus, VerdantTone> | undefined;
   boss: {
     position: Position3;
     radius: number;
@@ -372,12 +375,25 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   if (bloom.field('spacing') <= 2 * (bloom.field('radius') + room.radius))
     throw new ConfigError(`${path}.attacks.bloom.spacing: phải để khe né giữa các vùng nguy hiểm`);
 
+  const phaseShiftSec = timing('phaseShiftSec');
+  const resultSec = timing('resultSec');
+  const stunSec = bloom.field('stunSec');
+  const statusPath = `${path}.statusAudio`;
+  const status = o.statusAudio === undefined ? undefined : obj(o.statusAudio, statusPath);
+  const statusAudio = status && {
+    phase: parseTone(status.phase, `${statusPath}.phase`, phaseShiftSec),
+    stunned: parseTone(status.stunned, `${statusPath}.stunned`, stunSec),
+    victory: parseTone(status.victory, `${statusPath}.victory`, resultSec),
+    defeat: parseTone(status.defeat, `${statusPath}.defeat`, resultSec),
+  };
+
   return {
     room: { ...room, checkpoints: [] },
     scenery,
     serviceAnimation,
     waterAnimation,
     combatAudio,
+    statusAudio,
     boss: {
       position,
       radius,
@@ -390,8 +406,8 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
       openingSec: timing('openingSec'),
       recoverySec: timing('recoverySec'),
       invulnerabilitySec: timing('invulnerabilitySec'),
-      phaseShiftSec: timing('phaseShiftSec'),
-      resultSec: timing('resultSec'),
+      phaseShiftSec,
+      resultSec,
     },
     attacks: {
       thorns: {
@@ -419,7 +435,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
         radius: bloom.field('radius'),
         spacing: bloom.field('spacing'),
         height: bloom.field('height'),
-        stunSec: bloom.field('stunSec'),
+        stunSec,
       },
     },
   };

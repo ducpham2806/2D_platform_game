@@ -144,6 +144,35 @@ describe('Đấu trường Thorna 3D', () => {
     ).toThrow(/releaseAudio.durationSec/);
   });
 
+  it('âm đổi pha, choáng và kết quả kết thúc trong cửa sổ tương ứng', () => {
+    const durations = {
+      phase: arena.timing.phaseShiftSec,
+      stunned: arena.attacks.bloom.stunSec,
+      victory: arena.timing.resultSec,
+      defeat: arena.timing.resultSec,
+    };
+    const { statusAudio } = arenaData;
+    for (const kind of ['phase', 'stunned', 'victory', 'defeat'] as const) {
+      expect(arena.statusAudio?.[kind].gain).toBeGreaterThan(0);
+      expect(arena.statusAudio?.[kind].durationSec).toBeLessThanOrEqual(durations[kind]);
+      expect(() =>
+        parseThornaArena(
+          {
+            ...arenaData,
+            statusAudio: {
+              ...statusAudio,
+              [kind]: { ...statusAudio[kind], durationSec: durations[kind] + 0.1 },
+            },
+          },
+          base,
+        ),
+      ).toThrow(new RegExp(`statusAudio\\.${kind}\\.durationSec`));
+    }
+    expect(
+      parseThornaArena({ ...arenaData, statusAudio: undefined }, base).statusAudio,
+    ).toBeUndefined();
+  });
+
   it('báo Gai Quạt ≥ 0,5 giây, khóa đường tia theo hai chiều và tạo đạn 3D', () => {
     const room = new ThornaRoom(arena);
     warn(room, 'thorns');

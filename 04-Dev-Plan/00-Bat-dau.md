@@ -19,6 +19,7 @@
 - Bốn đòn Thorna có âm báo riêng phát cùng tín hiệu trên sàn. [ST-22-21](stories/EP-22-platformer-3d.md), [video có tiếng](qa/ST-22-21/README.md).
 - Arc Cannon có tiếng bắn và tiếng trúng Thorna. Khi có âm báo đòn, nhóm âm chiến đấu giảm âm lượng. [ST-22-22](stories/EP-22-platformer-3d.md), [video có tiếng](qa/ST-22-22/README.md).
 - Bốn đòn Thorna có tiếng riêng lúc kích hoạt, sau khoảng lặng cuối thời gian báo trước. [ST-22-23](stories/EP-22-platformer-3d.md), [video có tiếng](qa/ST-22-23/README.md).
+- Thorna có âm đổi pha và âm choáng sau Hoa Nở. Hai kết quả thắng và thua có âm riêng. [ST-22-24](stories/EP-22-platformer-3d.md), [kết quả kiểm](qa/ST-22-24/README.md).
 
 ## Việc đang chờ
 

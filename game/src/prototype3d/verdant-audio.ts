@@ -10,7 +10,7 @@ import type {
 const TAU = 2 * Math.PI;
 const LOOP_SECONDS = 5;
 type Sound = 'water' | 'pump' | 'pour';
-type CombatSound = 'shot' | 'hit' | 'attack';
+type CombatSound = 'shot' | 'hit' | 'attack' | 'status';
 
 interface Ambience {
   config: VerdantAudioConfig;
@@ -257,6 +257,10 @@ export class VerdantAudio {
 
   playAttack(cue: VerdantTone) {
     this.playCombatTone('attack', cue, 0);
+  }
+
+  playStatus(cue: VerdantTone) {
+    this.playCombatTone('status', cue, 0);
   }
 
   private playCombatTone(kind: CombatSound, cue: VerdantTone, detune: number) {

@@ -47,6 +47,8 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `attacks.*.releaseAudio` dùng cùng nhóm âm chiến đấu. `ThornaRoom.attackReleased` chỉ tồn tại trong bước kích hoạt, kể cả khi đòn làm trận chuyển sang kết quả thua ngay trong bước đó. Vòng lặp đọc tín hiệu sau mỗi bước cố định để phát đúng một lần. [Kiểm âm ra đòn ST-22-23](../04-Dev-Plan/qa/ST-22-23/README.md).
 
+`statusAudio` định nghĩa âm đổi pha, choáng, thắng và thua. Hàm `stepArena` đọc đúng thay đổi trạng thái sau bước mô phỏng và ưu tiên kết quả ở bước cuối trận. Âm kết quả dùng nhóm âm chiến đấu và kết thúc trước màn kết quả. [Kiểm âm trạng thái ST-22-24](../04-Dev-Plan/qa/ST-22-24/README.md).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

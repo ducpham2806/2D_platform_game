@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-24, âm đổi pha, choáng và kết quả Thorna
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `c69ebe6`.
+- **Mục tiêu:** bổ sung phản hồi âm khi trạng thái trận thay đổi.
+- **Đã làm:** bốn âm tạm cho đổi pha, choáng, thắng và thua. Nối thời điểm phát với bước mô phỏng rồi dùng nhóm âm chiến đấu hiện có.
+- **File chính:** `03-Data/thorna-arena.json`, `game/src/core/thorna-arena-config.ts`, `game/src/prototype3d/main.ts`, `game/src/prototype3d/verdant-audio.ts`.
+- **Quyết định:** âm kết quả nằm trong hoạt ảnh kết trận hiện có. Giữ âm trúng và âm ra đòn ở bước kết thúc hợp lệ (QB-30).
+- **Kiểm:** 854 test, lint, format, build và docs-check đạt. Chromium kiểm đổi pha, choáng, thắng, thua, tạm dừng, chơi lại và cảnh quan dự phòng. [Ảnh và video](qa/ST-22-24/README.md).
+- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
+- **Tiếp theo:** tiếp tục các mục âm lượng và tắt tiếng của bản 3D theo EP-12, cùng asset Verdant theo EP-22.
+
 ## 2026-11-30: ST-22-23, âm ra đòn Thorna
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `59f4ff8`.
@@ -45,14 +56,3 @@ Mẫu:
 - **Kiểm:** 850 test, lint, format, build và docs-check đạt. Chromium kiểm bắn trúng, bắn hụt, giữ bắn, tạm dừng và QB-30, QB-31. [Ảnh và video](qa/ST-22-22/README.md).
 - **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
 - **Tiếp theo:** tiếp tục asset Verdant và âm tạm cho thời điểm Thorna ra đòn.
-
-## 2026-11-30: ST-22-21, âm báo đòn Thorna
-
-- **Nhánh:** `codex/verdant-service-assets`, nền `555af73`.
-- **Mục tiêu:** đưa phần âm tạm của EP-12 vào đấu trường Verdant trong lúc chờ G1.
-- **Đã làm:** bốn âm báo phát cùng bước với tín hiệu của Gai Quạt, Dây Quất, Rễ Trồi và Hoa Nở. Âm dừng khi tạm dừng hoặc báo đòn bị hủy.
-- **File chính:** `03-Data/thorna-arena.json`, `game/src/core/thorna-arena-config.ts`, `game/src/prototype3d/verdant-audio.ts`, `game/src/prototype3d/main.ts`.
-- **Quyết định:** tạo âm bằng Web Audio. Giữ âm báo khi dùng cảnh quan dự phòng.
-- **Kiểm:** 849 test, lint, format, build và docs-check đạt. Chromium kiểm đủ bốn đòn, tạm dừng, tiếp tục, chơi lại và lỗi tải cảnh quan. [Ảnh và video](qa/ST-22-21/README.md).
-- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt, bắn nạp vẫn ở EP-16.
-- **Tiếp theo:** tiếp tục asset Verdant và âm tạm cho phản hồi bắn, trúng đích theo EP-12.

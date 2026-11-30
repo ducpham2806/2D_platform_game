@@ -1,7 +1,11 @@
 import { parsePrototype3d } from '../core/prototype3d-config';
-import { parseThornaArena, type ThornaArenaConfig } from '../core/thorna-arena-config';
+import {
+  parseThornaArena,
+  type ThornaArenaConfig,
+  type ThornaStatus,
+} from '../core/thorna-arena-config';
 import { FixedStep } from '../logic/fixed-step';
-import { PrototypeRoom, type Objective3 } from '../logic/prototype3d/room';
+import { PrototypeRoom, type Objective3, type RoomInput } from '../logic/prototype3d/room';
 import { ThornaRoom } from '../logic/prototype3d/thorna-room';
 import { PrototypeInput } from './input';
 import { RoomMeasurement } from './measurement';
@@ -205,6 +209,33 @@ function updateArenaHud(arena: ThornaRoom) {
   setText(detail, description);
 }
 
+function stepArena(arena: ThornaRoom, controls: RoomInput) {
+  const { hp, phase: bossPhase, state } = arena.boss;
+  const { outcome, shots } = arena;
+  arena.step(controls);
+  if (arena.boss.state === 'telegraph' && arena.boss.attack) {
+    const { attack } = arena.boss;
+    measurement?.warn(attack);
+    const cue = arena.arena.attacks[attack].warningAudio;
+    if (state !== 'telegraph' && cue) verdantAudio?.playWarning(cue);
+  } else if (state === 'telegraph') {
+    verdantAudio?.stopWarning();
+  }
+  if (arena.shots > shots) verdantAudio?.playEffect('shot');
+  if (arena.boss.hp < hp) verdantAudio?.playEffect('hit');
+  if (arena.attackReleased) {
+    const cue = arena.arena.attacks[arena.attackReleased].releaseAudio;
+    if (cue) verdantAudio?.playAttack(cue);
+  }
+
+  let status: ThornaStatus | undefined;
+  if (arena.outcome !== outcome) status = arena.outcome;
+  else if (arena.boss.phase !== bossPhase) status = 'phase';
+  else if (arena.boss.state === 'stunned' && state !== 'stunned') status = 'stunned';
+  const cue = status && arena.arena.statusAudio?.[status];
+  if (cue) verdantAudio?.playStatus(cue);
+}
+
 function frame(now: number) {
   const dt = Math.min(0.08, (now - (lastFrame || now)) / 1000);
   lastFrame = now;
@@ -217,25 +248,9 @@ function frame(now: number) {
     const steps = clock.advance(dt * 1000);
     const arena = world instanceof ThornaRoom ? world : undefined;
     for (let i = 0; i < steps; i++) {
-      const wasWarning = arena?.boss.state === 'telegraph';
-      const shotsBefore = world.shots;
-      const hpBefore = arena?.boss.hp;
-      world.step(input.read((world.config.camera.yawDeg * Math.PI) / 180));
-      if (!arena) continue;
-      if (arena.boss.state === 'telegraph' && arena.boss.attack) {
-        const { attack } = arena.boss;
-        measurement?.warn(attack);
-        const cue = arena.arena.attacks[attack].warningAudio;
-        if (!wasWarning && cue) verdantAudio?.playWarning(cue);
-      } else if (wasWarning) {
-        verdantAudio?.stopWarning();
-      }
-      if (world.shots > shotsBefore) verdantAudio?.playEffect('shot');
-      if (hpBefore !== undefined && arena.boss.hp < hpBefore) verdantAudio?.playEffect('hit');
-      if (arena.attackReleased) {
-        const cue = arena.arena.attacks[arena.attackReleased].releaseAudio;
-        if (cue) verdantAudio?.playAttack(cue);
-      }
+      const controls = input.read((world.config.camera.yawDeg * Math.PI) / 180);
+      if (arena) stepArena(arena, controls);
+      else world.step(controls);
     }
 
     verdantAudio?.listenAt(world.position);
