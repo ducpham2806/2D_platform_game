@@ -25,6 +25,15 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-19, cụm cửa kỹ thuật Verdant
+
+- **Nhánh:** `codex/verdant-service-assets`, từ `main` cục bộ `bd8f185`.
+- **Đã làm:** dựng cửa hai cánh, tủ điều khiển và đèn bảo trì trong Blender. Ba mô-đun thêm 484 tam giác vào GLB cảnh quan.
+- **Bố trí:** một cửa, một tủ và bốn đèn ở phía sau và cạnh phải sàn. Dời một dây leo để lộ mặt cửa. Dùng ánh xanh dịu cho đạo cụ.
+- **Quyết định:** các mô-đun dùng lại điểm đặt cảnh quan và để cửa ở dạng đạo cụ ngoài vách sàn.
+- **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback đạt. Chromium hiển thị cửa cùng vùng báo trên PC và màn ngang giả lập. Trận vẫn vào được khi GLB cảnh quan trả 404. [Ảnh và kết quả](qa/ST-22-19/README.md).
+- **Còn lại:** duyệt tạo hình tại góc chơi trên thiết bị thật.
+
 ## 2026-11-30: ST-22-18, kiểm repo và tích hợp Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `b9a318e`. Đích là `main` cục bộ theo yêu cầu.
@@ -41,11 +50,3 @@ Mẫu:
 - **Hiệu ứng:** nước rơi và tạo gợn bên trong bể. Đường ống và điểm rơi chỉnh được trong `waterAnimation.returnFlow`.
 - **Quyết định:** thêm một bơm hồi dùng lại mô-đun bơm của Verdant để thể hiện bước đưa nước lên cao. Bể cấp lại tuyến tưới qua bơm cũ.
 - **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video cận cảnh](../05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm).
-
-## 2026-11-30: ST-22-16, nước xả từ bồn ươm xuống máng
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `bc381dd`.
-- **Đã làm:** nối năm bồn vào hai tuyến máng phía tây và phía sau. Dùng lại mô-đun máng và sinh ống từ tọa độ bồn–máng.
-- **Hiệu ứng:** giọt rơi từ đầu xả, mở gợn tại điểm chạm. Gợn lan và mờ trong phạm vi mặt nước, đồng bộ theo đồng hồ trận.
-- **File chính:** `03-Data/thorna-arena.json`, `verdant-drainage.ts`, `verdant-water.ts`.
-- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video cận cảnh trong trận](../05-Assets/prototype-3d/verdant-xa-nuoc-trong-tran.webm).

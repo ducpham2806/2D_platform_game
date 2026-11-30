@@ -58,7 +58,7 @@
     { "module": "ClimbingVine", "x": -8.4, "y": 2.64, "z": -12.09, "yawDeg": 8, "scale": 0.96 },
     { "module": "ClimbingVine", "x": -4.9, "y": 2.67, "z": -12.07, "yawDeg": 20, "scale": 0.74 },
     { "module": "ClimbingVine", "x": -1.4, "y": 2.65, "z": -12.05, "yawDeg": -16, "scale": 0.95 },
-    { "module": "ClimbingVine", "x": 5.0, "y": 2.62, "z": -12.03, "yawDeg": 8, "scale": 1.04 },
+    { "module": "ClimbingVine", "x": 1.95, "y": 2.62, "z": -12.03, "yawDeg": 8, "scale": 1.04 },
     { "module": "ClimbingVine", "x": 8.6, "y": 2.64, "z": -12.1, "yawDeg": -15, "scale": 0.68 },
     { "module": "ClimbingVine", "x": -11.31, "y": 2.63, "z": -9.8, "yawDeg": 83, "scale": 0.89 },
     { "module": "ClimbingVine", "x": -11.34, "y": 2.66, "z": -3.15, "yawDeg": 105, "scale": 0.96 },
@@ -99,7 +99,13 @@
     { "module": "DrainChannel", "x": -3.6, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
     { "module": "DrainChannel", "x": -0.8, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
     { "module": "DrainChannel", "x": 2.0, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
-    { "module": "DrainChannel", "x": 4.8, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 }
+    { "module": "DrainChannel", "x": 4.8, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
+    { "module": "ServiceGate", "x": 4.45, "y": -1.15, "z": -14.65, "yawDeg": 0, "scale": 1 },
+    { "module": "ServiceCabinet", "x": 6.85, "y": -1.15, "z": -14.2, "yawDeg": -12, "scale": 1 },
+    { "module": "ServiceLamp", "x": 2.3, "y": -1.15, "z": -14.3, "yawDeg": 0, "scale": 1 },
+    { "module": "ServiceLamp", "x": 7.65, "y": -1.15, "z": -13.65, "yawDeg": -12, "scale": 1 },
+    { "module": "ServiceLamp", "x": 9.18, "y": -1.15, "z": -3.85, "yawDeg": -70, "scale": 0.9 },
+    { "module": "ServiceLamp", "x": 9.18, "y": -1.15, "z": 3.55, "yawDeg": -70, "scale": 0.9 }
   ],
   "waterAnimation": {
     "flowMetersPerSec": 0.84,

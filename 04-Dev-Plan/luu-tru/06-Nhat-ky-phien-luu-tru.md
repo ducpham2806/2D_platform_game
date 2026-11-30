@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-16, nước xả từ bồn ươm xuống máng
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `bc381dd`.
+- **Đã làm:** nối năm bồn vào hai tuyến máng phía tây và phía sau. Dùng lại mô-đun máng và sinh ống từ tọa độ bồn–máng.
+- **Hiệu ứng:** giọt rơi từ đầu xả, mở gợn tại điểm chạm. Gợn lan và mờ trong phạm vi mặt nước, đồng bộ theo đồng hồ trận.
+- **File chính:** `03-Data/thorna-arena.json`, `verdant-drainage.ts`, `verdant-water.ts`.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video cận cảnh trong trận](../../05-Assets/prototype-3d/verdant-xa-nuoc-trong-tran.webm).
+
 ## 2026-11-30: ST-22-15, vòi tưới và âm thanh Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `376a975`.

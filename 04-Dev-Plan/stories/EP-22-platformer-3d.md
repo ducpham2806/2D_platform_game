@@ -17,6 +17,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-16 | Nước thoát từ bồn và gợn tại điểm rơi | Có bản thử trong game |
 | ST-22-17 | Đường hồi nước từ máng về bể Verdant | Có bản thử trong game |
 | ST-22-18 | Bọt, mực nước dao động và tiếng nước đổ vào bể | Có bản thử trong game |
+| ST-22-19 | Cửa kỹ thuật, tủ điều khiển và đèn bảo trì Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -113,3 +114,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Độ dài dòng đổ theo mực nước. Tiếng nước đổ phát tại điểm chạm và giảm khi Kai đi xa.
 
 [Kết quả kiểm trình duyệt và video có tiếng](../qa/ST-22-18/README.md).
+
+## ST-22-19 · Cụm cửa kỹ thuật Verdant
+
+- [x] Ba mô-đun low-poly dùng lại được trong nguồn Blender và GLB cảnh quan.
+- [x] Đặt một cửa, một tủ và bốn đèn ngoài sàn đấu Thorna. Dùng ánh xanh dịu cho cảnh quan.
+
+[Ảnh tại góc chơi và kết quả trình duyệt](../qa/ST-22-19/README.md).

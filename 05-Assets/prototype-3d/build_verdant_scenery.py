@@ -11,9 +11,11 @@ SOURCE = Path(__file__).resolve().parent
 OUTPUT = SOURCE.parents[1] / "game/public/assets/prototype3d"
 sys.path.insert(0, str(SOURCE))
 from build_thorna import ModelPart, material
+from build_verdant_service import SERVICE_PALETTE, make_service_cabinet, make_service_gate, make_service_lamp
 
 
 PALETTE = {
+    **SERVICE_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -316,6 +318,9 @@ def build():
         (pump, (2.05, -3.4, 0)),
         (make_water_tank(), (4.35, -3.4, 0)),
         (make_drain_channel(), (0.0, -5.65, 0)),
+        (make_service_gate(), (4.95, -6.55, 0)),
+        (make_service_cabinet(), (2.28, -6.55, 0)),
+        (make_service_lamp(), (1.38, -6.55, 0)),
     ):
         root = part.create(materials)
         root.location = location

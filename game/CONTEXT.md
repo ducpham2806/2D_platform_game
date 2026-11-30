@@ -39,6 +39,8 @@ Verdant nạp `verdant-kit.glb` với bốn mô-đun dùng chung quy ước củ
 
 `returnFlow.tank` bổ sung bọt, dao động mặt nước và tiếng nước đổ theo vị trí. Shader bể và độ dài dòng hồi đọc cùng độ lệch mực nước. Bọt hiện quanh điểm rơi và tan trên mặt nước. Tiếng nước đổ dùng chung vòng đời Web Audio của các nguồn Verdant. [Kết quả kiểm ST-22-18](../04-Dev-Plan/qa/ST-22-18/README.md).
 
+Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp từ cùng GLB cảnh quan. Bố trí nằm ngoài sàn và dùng lại đường vẽ `InstancedMesh`. Cửa đang ở dạng đạo cụ. [Ảnh và kết quả ST-22-19](../04-Dev-Plan/qa/ST-22-19/README.md).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

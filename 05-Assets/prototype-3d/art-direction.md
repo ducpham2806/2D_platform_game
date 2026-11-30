@@ -18,6 +18,7 @@
 - **Cảnh quan Verdant:** tán cây lệch trên nhánh chẻ, dây leo rủ và các ô khung thép xanh xám `#51655F`. Khung còn một mảnh kính mờ ở mái, để hở phần thân. Xếp mô-đun bên ngoài sàn đấu, về phía xa và bên trái camera. Dùng vật liệu mờ và xanh trầm cho hậu cảnh.
 - **Hệ tưới Verdant:** bồn thép thấp, viền xanh xám và mầm non trên nền đất sẫm. Ống xanh bạc có mặt bích và vòi ngắn. Tay quay xanh ngọc xỉn để nhận ra van từ góc 3/4. Xếp bồn phía trước ống, ngoài vách sàn đấu.
 - **Cụm bơm Verdant:** mô-tơ có gân, bể trụ có đai và thước nước xanh mờ `#77AE9C`. Máng đúc có lớp nước xanh tối và song chắn ở các mối nối. Dùng cụm này ở lối kỹ thuật bên ngoài sàn đấu.
+- **Cụm cửa Verdant:** cánh đôi có nẹp chéo, tủ điều khiển với ô hiển thị nhỏ và đèn cột thấp. Thân dùng thép xanh xám. Mặt đèn xanh dịu `#93C7BE` đặt ngoài sàn đấu để dành màu cam và tím cho vùng báo đòn.
 
 ## Quy cách bàn giao
 
