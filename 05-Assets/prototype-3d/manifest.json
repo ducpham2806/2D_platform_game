@@ -159,18 +159,18 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cảnh quan, hệ tưới và bộ cửa kỹ thuật quanh đấu trường Verdant",
+      "role": "Cảnh quan, hệ tưới, bộ cửa kỹ thuật và cụm sang chậu quanh đấu trường Verdant",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
         "format": "GLB 2.0",
-        "anchor": "gốc chân cây và khung, điểm treo dây leo",
+        "anchor": "gốc chân mô-đun hoặc điểm treo dây leo",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 3572,
-        "bytes": 232876,
+        "triangles": 5004,
+        "bytes": 329600,
         "textures": 0,
-        "mesh_primitives": 61,
+        "mesh_primitives": 92,
         "clips": [],
         "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight"]
       },
@@ -185,10 +185,11 @@
         "license": "Tài nguyên nội bộ. Chưa ghi nhận giấy phép phân phối riêng."
       },
       "verification": {
-        "technical_checks_passed": false,
-        "native_scale_reviewed": false,
-        "in_engine_reviewed": false,
-        "preview": "04-Dev-Plan/qa/ST-22-20/cua-mo-truoc-tran.png"
+        "technical_checks_passed": true,
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "evidence": "04-Dev-Plan/qa/ST-22-27/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-27/cum-sang-chau-trong-tran.png"
       }
     }
   ]

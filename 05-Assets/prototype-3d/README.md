@@ -56,6 +56,8 @@ Mép vòi tưới tại X=±0,94, Y=1,065 và Z=+0,43 trong mô-đun ống. Khi 
 
 Hai cánh `ServiceLeafLeft` và `ServiceLeafRight` lấy tư thế đóng trong GLB. Runtime trượt mỗi cánh theo X cục bộ vào hốc hai bên. `serviceAnimation` đặt quãng trượt và thời gian đóng. Vật liệu `Service lens` trên cửa và tủ đổi độ sáng cùng chuyển động. [Ảnh và video cửa chạy trong trận](../../04-Dev-Plan/qa/ST-22-20/README.md).
 
+`PottingBench`, `NurseryRack` và `NurseryCart` lấy gốc giữa chân hoặc bánh tại Y=0, hướng mặt về +Z. Ba mô-đun cao lần lượt 1,40 m, 2,11 m và 1,08 m ở tỉ lệ 1. Bàn và kệ dùng chung hình khay, xe đẩy có khay cây non và tay nắm. Dựng lại bằng script cảnh quan với hình học trong [build_verdant_nursery.py](build_verdant_nursery.py). [Ảnh cụm sang chậu trong trận](../../04-Dev-Plan/qa/ST-22-27/README.md).
+
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py
 ```

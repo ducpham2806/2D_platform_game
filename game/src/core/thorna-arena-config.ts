@@ -17,6 +17,9 @@ export const VERDANT_MODULES = [
   'ServiceGate',
   'ServiceCabinet',
   'ServiceLamp',
+  'PottingBench',
+  'NurseryRack',
+  'NurseryCart',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 

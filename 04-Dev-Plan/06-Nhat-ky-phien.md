@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-27, cụm sang chậu Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, từ `main` và `origin/main` tại `09a3b02`.
+- **Mục tiêu:** bổ sung bộ đạo cụ tái sử dụng cho lối kỹ thuật nhà kính.
+- **Đã làm:** dựng bàn sang chậu, kệ ba tầng và xe đẩy cây non. Ghép vào nguồn Blender, GLB và dữ liệu cảnh quan của trận Verdant.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_nursery.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** đặt cả cụm ngoài vách đông, dùng chiều cao thấp hơn cửa kỹ thuật và để trống sàn đấu.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm GLB, góc chơi Chromium, Pixel 7 ngang giả lập và cảnh quan dự phòng. [Ảnh và kết quả](qa/ST-22-27/README.md).
+- **Còn lại:** bỏ lượt đo tải, FPS theo yêu cầu. G1 vẫn theo cổng Prototype.
+- **Tiếp theo:** tiếp tục asset có thể dùng lại ở các khu vực nhà kính Verdant.
+
 ## 2026-11-30: Tích hợp đợt Verdant và âm thanh 3D vào main
 
 - **Nhánh:** `main`, fast-forward từ `bd8f185` đến `4b7dc25`. Mốc `origin/main` trước khi đẩy là `4270696`.
@@ -43,13 +54,3 @@ Mẫu:
 - **Kiểm:** 858 test, lint, format, build và docs-check đạt. Chromium kiểm ba pha, choáng, báo đòn, tạm dừng, kết trận, chơi lại, chạm chỉnh và lỗi nạp. [Ảnh và video](qa/ST-22-26/README.md).
 - **Còn lại:** bỏ lượt đo theo yêu cầu. Các bản nhạc menu và kết quả theo EP-12.
 - **Tiếp theo:** tiếp tục asset tái sử dụng cho nhà kính Verdant theo EP-22.
-
-## 2026-11-30: ST-22-25, cài đặt âm thanh 3D
-
-- **Nhánh:** `codex/verdant-service-assets`, nền `93eb285`.
-- **Đã làm:** bảng Âm thanh có bốn thanh theo nấc 0–10, âm mẫu, tắt tiếng và nút tắt nhanh khi tạm dừng. Lưu thiết lập chung của hai phòng ở `cv.audio`.
-- **File chính:** `03-Data/audio.json`, `game/src/core/audio-config.ts`, `game/src/prototype3d/audio-panel.ts`, `game/src/prototype3d/verdant-audio.ts` và `game/index.html`.
-- **Quyết định:** tách đường âm mẫu khỏi âm trận. Âm đổi pha đi cùng nhóm Cảnh báo. Giữ định dạng lưu EP-12 và đưa thanh Nhạc vào khi có nhạc nền.
-- **Kiểm:** 857 test, lint, format, build và docs-check đạt. Chromium kiểm bàn phím, lưu và tải lại, tắt tiếng, âm mẫu và chạm trên Pixel 7 ngang giả lập. [Ảnh và kết quả](qa/ST-22-25/README.md).
-- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
-- **Tiếp theo:** nhạc nền và thanh Nhạc theo EP-12, song song asset Verdant theo EP-22.

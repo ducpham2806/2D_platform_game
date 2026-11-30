@@ -22,6 +22,7 @@
 - Thorna có âm đổi pha và âm choáng sau Hoa Nở. Hai kết quả thắng và thua có âm riêng. [ST-22-24](stories/EP-22-platformer-3d.md), [kết quả kiểm](qa/ST-22-24/README.md).
 - Bản 3D có bảng Âm thanh với Tổng, Hiệu ứng, Cảnh báo đòn boss, Giao diện và nút tắt tiếng nhanh. [ST-22-25](stories/EP-22-platformer-3d.md), [ảnh PC và màn ngang](qa/ST-22-25/README.md).
 - Trạm phản lực có nhạc riêng. Trận Thorna dùng ba lớp vào theo pha, với thanh Nhạc trong bảng Âm thanh. [ST-22-26](stories/EP-22-platformer-3d.md), [video và kết quả kiểm](qa/ST-22-26/README.md).
+- Lối kỹ thuật Verdant có bàn sang chậu, kệ khay ươm và xe đẩy cây non. [ST-22-27](stories/EP-22-platformer-3d.md), [ảnh PC và màn ngang](qa/ST-22-27/README.md).
 
 ## Việc đang chờ
 

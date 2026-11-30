@@ -105,7 +105,10 @@
     { "module": "ServiceLamp", "x": 1.45, "y": -1.15, "z": -14.3, "yawDeg": 0, "scale": 1 },
     { "module": "ServiceLamp", "x": 8.5, "y": -1.15, "z": -13.83, "yawDeg": -12, "scale": 1 },
     { "module": "ServiceLamp", "x": 9.18, "y": -1.15, "z": -3.85, "yawDeg": -70, "scale": 0.9 },
-    { "module": "ServiceLamp", "x": 9.18, "y": -1.15, "z": 3.55, "yawDeg": -70, "scale": 0.9 }
+    { "module": "ServiceLamp", "x": 9.18, "y": -1.15, "z": 3.55, "yawDeg": -70, "scale": 0.9 },
+    { "module": "PottingBench", "x": 9.70, "y": -1.15, "z": -5.8, "yawDeg": 74, "scale": 1 },
+    { "module": "NurseryRack", "x": 9.67, "y": -1.15, "z": -8.38, "yawDeg": 67, "scale": 1 },
+    { "module": "NurseryCart", "x": 9.69, "y": -1.15, "z": -1.40, "yawDeg": 62, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "waterAnimation": {

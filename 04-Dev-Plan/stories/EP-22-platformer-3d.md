@@ -25,6 +25,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-24 | Âm đổi pha, choáng và kết quả trận Thorna | Có bản thử trong game |
 | ST-22-25 | Cài đặt âm thanh, âm mẫu và tắt tiếng nhanh trong bản 3D | Có bản thử cho bốn nhóm âm đang dùng |
 | ST-22-26 | Nhạc Trạm phản lực, nhạc boss ba lớp và thanh Nhạc | Có bản thử trong game |
+| ST-22-27 | Bàn sang chậu, kệ khay ươm và xe đẩy cây non Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -182,3 +183,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Thanh Nhạc thay đổi và lưu mức riêng qua `cv.audio`. Thiếu tệp nhạc vẫn vào được trận với âm hiệu ứng.
 
 [Video ba pha, ảnh và kết quả kiểm](../qa/ST-22-26/README.md).
+
+## ST-22-27 · Cụm sang chậu Verdant
+
+- [x] Có nguồn Blender và GLB cho bàn sang chậu, kệ ba tầng và xe đẩy bốn bánh. Dùng chung hình khay và vật liệu nhà kính.
+- [x] Đặt ba mô-đun dọc lối kỹ thuật phía đông, bên ngoài vách sàn đấu. Kiểm cả góc máy tính và màn ngang khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-27/README.md).
