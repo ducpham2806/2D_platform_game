@@ -14,6 +14,10 @@ from build_thorna import ModelPart, material
 from build_verdant_nursery import (
     NURSERY_PALETTE, make_nursery_cart, make_nursery_rack, make_potting_bench,
 )
+from build_verdant_roof import (
+    ROOF_PALETTE, ROOF_PROFILE, finish_roof_materials,
+    make_roof_glazing, make_roof_span, make_roof_vent,
+)
 from build_verdant_service import SERVICE_PALETTE, make_service_cabinet, make_service_gate, make_service_lamp
 from build_verdant_understory import (
     UNDERSTORY_PALETTE, make_broadleaf_cluster, make_fern_cluster, make_groundcover_patch,
@@ -28,6 +32,7 @@ PALETTE = {
     **NURSERY_PALETTE,
     **WALKWAY_PALETTE,
     **UNDERSTORY_PALETTE,
+    **ROOF_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -106,8 +111,11 @@ def make_greenhouse_bay():
 
     # The frame faces -Y in Blender. Its posts meet the ground, and each shoulder
     # is at Z=3.75, the anchor height used by the hanging vines.
-    structure = [(-3.1, 0, 0), (-3.1, 0, 3.75), (-2.43, 0, 4.69),
-                 (0, 0, 5.8), (2.43, 0, 4.69), (3.1, 0, 3.75), (3.1, 0, 0)]
+    structure = [
+        (ROOF_PROFILE[0][0], 0, 0),
+        *((x, 0, height) for x, height in ROOF_PROFILE),
+        (ROOF_PROFILE[-1][0], 0, 0),
+    ]
     for a, b in zip(structure, structure[1:]):
         beam(a, b, 0.17, "Frame enamel")
     beam((-3.05, 0.03, 3.75), (3.05, 0.03, 3.75), 0.105, "Frame enamel")
@@ -317,6 +325,7 @@ def make_drain_channel():
 def build():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     materials = {name: material(name, *params) for name, params in PALETTE.items()}
+    finish_roof_materials(materials)
     valve, wheel = make_water_valve()
     pump, rotor = make_water_pump()
     gate, leaves = make_service_gate()
@@ -343,6 +352,9 @@ def build():
         (make_fern_cluster(), (-6.8, -13.0, 0)),
         (make_broadleaf_cluster(), (-4.0, -13.0, 0)),
         (make_groundcover_patch(), (-1.0, -13.0, 0)),
+        (make_roof_span(), (6.2, 2.2, 0)),
+        (make_roof_glazing(), (6.2, 5.4, 0)),
+        (make_roof_vent(), (7.9, -10.3, 0.4)),
     ):
         root = part.create(materials)
         root.location = location

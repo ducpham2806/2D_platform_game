@@ -4,6 +4,17 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-27, cụm sang chậu Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, từ `main` và `origin/main` tại `09a3b02`.
+- **Mục tiêu:** bổ sung bộ đạo cụ tái sử dụng cho lối kỹ thuật nhà kính.
+- **Đã làm:** dựng bàn sang chậu, kệ ba tầng và xe đẩy cây non. Ghép vào nguồn Blender, GLB và dữ liệu cảnh quan của trận Verdant.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_nursery.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** đặt cả cụm ngoài vách đông, dùng chiều cao thấp hơn cửa kỹ thuật và để trống sàn đấu.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm GLB, góc chơi Chromium, Pixel 7 ngang giả lập và cảnh quan dự phòng. [Ảnh và kết quả](../qa/ST-22-27/README.md).
+- **Còn lại:** bỏ lượt đo tải, FPS theo yêu cầu. G1 vẫn theo cổng Prototype.
+- **Tiếp theo:** tiếp tục asset có thể dùng lại ở các khu vực nhà kính Verdant.
+
 ## 2026-11-30: Tích hợp đợt Verdant và âm thanh 3D vào main
 
 - **Nhánh:** `main`, fast-forward từ `bd8f185` đến `4b7dc25`. Mốc `origin/main` trước khi đẩy là `4270696`.

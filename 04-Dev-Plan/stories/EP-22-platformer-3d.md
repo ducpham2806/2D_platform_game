@@ -28,6 +28,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-27 | Bàn sang chậu, kệ khay ươm và xe đẩy cây non Verdant | Có bản thử trong game |
 | ST-22-28 | Nền ghép, lan can và thùng vật tư cho lối kỹ thuật Verdant | Có bản thử trong game |
 | ST-22-29 | Bộ cây tầng thấp của nhà kính Verdant | Có bản thử trong game |
+| ST-22-30 | Xà nối mái, kính mờ và ô thông gió Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -208,3 +209,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm từng mẫu ở cùng tỉ lệ và xem bố cục trong trận trên máy tính và màn ngang giả lập.
 
 [Ảnh ba mẫu và kết quả kiểm](../qa/ST-22-29/README.md).
+
+## ST-22-30 · Bộ mái sau Verdant
+
+- [x] Có nguồn Blender và GLB cho xà nối, kính mờ và ô thông gió lá sách. Xà dùng cùng đường dốc với khung sau.
+- [x] Lắp xà ở ba khung, kính trên hai khung ngoài và ô lá sách trên dốc phải của khung giữa. Chừa khoảng hở để thấy tán cây.
+- [x] Kiểm bộ mái trên ảnh Blender và góc chơi của đấu trường.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-30/README.md).

@@ -25,6 +25,7 @@
 - Lối kỹ thuật Verdant có bàn sang chậu, kệ khay ươm và xe đẩy cây non. [ST-22-27](stories/EP-22-platformer-3d.md), [ảnh PC và màn ngang](qa/ST-22-27/README.md).
 - Nền ghép, lan can thấp và thùng vật tư tạo thành lối kỹ thuật phía đông quanh cụm sang chậu. [ST-22-28](stories/EP-22-platformer-3d.md), [ảnh trong trận](qa/ST-22-28/README.md).
 - Dương xỉ, bụi lá bản rộng và thảm lá phủ các dải đất cạnh lối kỹ thuật và chân cây. [ST-22-29](stories/EP-22-platformer-3d.md), [ảnh mẫu và trong trận](qa/ST-22-29/README.md).
+- Ba khung sau nhà kính có xà nối mái, hai bộ kính mờ và một ô thông gió lá sách. [ST-22-30](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-30/README.md).
 
 ## Việc đang chờ
 

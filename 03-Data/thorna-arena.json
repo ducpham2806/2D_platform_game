@@ -126,7 +126,13 @@
     { "module": "GroundcoverPatch", "x": 12.53, "y": -1.15, "z": -3.01, "yawDeg": -18, "scale": 0.91 },
     { "module": "GroundcoverPatch", "x": 12.21, "y": -1.15, "z": -10.68, "yawDeg": 81, "scale": 0.90 },
     { "module": "GroundcoverPatch", "x": -13.79, "y": -1.15, "z": 2.75, "yawDeg": 90, "scale": 1.10 },
-    { "module": "GroundcoverPatch", "x": -8.72, "y": -1.15, "z": -15.09, "yawDeg": 12, "scale": 0.94 }
+    { "module": "GroundcoverPatch", "x": -8.72, "y": -1.15, "z": -15.09, "yawDeg": 12, "scale": 0.94 },
+    { "module": "RoofSpan", "x": -6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
+    { "module": "RoofSpan", "x": 0, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
+    { "module": "RoofSpan", "x": 6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
+    { "module": "RoofGlazing", "x": -6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
+    { "module": "RoofGlazing", "x": 6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
+    { "module": "RoofVent", "x": 1.55, "y": 3.942, "z": -13.49, "yawDeg": 0, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "waterAnimation": {
