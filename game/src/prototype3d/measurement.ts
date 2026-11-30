@@ -1,8 +1,15 @@
+import type { ThornaAttack } from '../core/thorna-arena-config';
 import type { Objective3, PrototypeRoom } from '../logic/prototype3d/room';
+import { ThornaRoom, type ThornaOutcome, type ThornaPhase } from '../logic/prototype3d/thorna-room';
 import { FrameStats } from '../logic/telemetry/frame-stats';
 
 const rounded = (value: number) => Math.round(value * 10) / 10;
-const feedbackFields = ['device', 'landing', 'section', 'animation', 'notes'] as const;
+const feedbackByPage = {
+  'prototype-3d': ['device', 'landing', 'section', 'animation', 'notes'],
+  'thorna-arena': ['device', 'telegraph', 'attack', 'notes'],
+} as const;
+type MeasuredPage = keyof typeof feedbackByPage;
+type FeedbackField = (typeof feedbackByPage)[MeasuredPage][number];
 
 interface RoomFrameMetrics {
   fpsAverage: number | null;
@@ -28,11 +35,11 @@ export function roomFrameMetrics(stats: FrameStats): RoomFrameMetrics {
 
 interface RoomReport {
   version: 1;
-  page: 'prototype-3d';
+  page: MeasuredPage;
   submissionId?: string;
   readonly capture?: Readonly<RoomCapture>;
   quality: 'low' | 'default';
-  art: 'gray' | 'glb';
+  art: 'gray' | 'glb' | 'fallback';
   navigation: string | undefined;
   viewport: { width: number; height: number; dpr: number };
   browser: string;
@@ -42,9 +49,16 @@ interface RoomReport {
     elapsedSec: number;
     checkpoint: number;
     falls: number;
-    fallsBySection: Record<Objective3, number>;
+    fallsBySection?: Record<Objective3, number>;
+    arena?: {
+      outcome: ThornaOutcome | null;
+      phase: ThornaPhase;
+      bossHp: number;
+      playerHp: number;
+      warningCues: ThornaAttack[];
+    };
   };
-  feedback?: Partial<Record<(typeof feedbackFields)[number], string>>;
+  feedback?: Partial<Record<FeedbackField, string>>;
 }
 
 interface RoomCapture {
@@ -66,16 +80,31 @@ export class RoomMeasurement {
   private stats = new FrameStats(1000 / 30, Infinity);
   private prevFrame: number | undefined;
   private loadMs: number | undefined;
+  private fallback = false;
+  private readonly warningCues = new Set<ThornaAttack>();
   private fallsBySection: Record<Objective3, number> = { cross: 0, relay: 0, ridge: 0, exit: 0 };
-  private readonly artifactSha256 = document.querySelector<HTMLMetaElement>(
-    'meta[name="cv-prototype3d-artifact-sha256"]',
-  )?.content;
+  private readonly artifactSha256: string | undefined;
 
   constructor(
     private readonly low: boolean,
     private readonly gray: boolean,
     private readonly session: string | null,
-  ) {}
+    private readonly page: MeasuredPage,
+  ) {
+    const artifact = page === 'thorna-arena' ? 'cv-thorna-arena' : 'cv-prototype3d';
+    this.artifactSha256 = document.querySelector<HTMLMetaElement>(
+      `meta[name="${artifact}-artifact-sha256"]`,
+    )?.content;
+    for (const group of document.querySelectorAll<HTMLElement>('[data-measure-page]')) {
+      group.hidden = group.dataset.measurePage !== page;
+      const select = group.querySelector('select');
+      if (select) select.disabled = group.hidden;
+    }
+  }
+
+  setFallback(enabled: boolean) {
+    this.fallback = enabled;
+  }
 
   ready() {
     this.loadMs ??= performance.now();
@@ -88,6 +117,7 @@ export class RoomMeasurement {
   restart() {
     this.breakFrames();
     this.stats = new FrameStats(1000 / 30, Infinity);
+    this.warningCues.clear();
     for (const section of ['cross', 'relay', 'ridge', 'exit'] as const)
       this.fallsBySection[section] = 0;
   }
@@ -105,8 +135,13 @@ export class RoomMeasurement {
     this.fallsBySection[section] += count;
   }
 
+  warn(attack: ThornaAttack) {
+    this.warningCues.add(attack);
+  }
+
   private get storageKey() {
-    return `prototype3d:measurement:${this.session ?? 'standalone'}`;
+    const prefix = this.page === 'thorna-arena' ? 'thorna-arena' : 'prototype3d';
+    return `${prefix}:measurement:${this.session ?? 'standalone'}`;
   }
 
   get savedReport(): RoomReport | undefined {
@@ -114,7 +149,7 @@ export class RoomMeasurement {
       const copy = localStorage.getItem(this.storageKey);
       if (!copy) return undefined;
       const report = JSON.parse(copy) as RoomReport;
-      if (report.version === 1 && report.page === 'prototype-3d' && report.metrics && report.run)
+      if (report.version === 1 && report.page === this.page && report.metrics && report.run)
         return report;
     } catch {
       // The textarea remains available when storage is blocked or the copy cannot be read.
@@ -146,10 +181,10 @@ export class RoomMeasurement {
     const capture = roomCapture(new Date(), this.artifactSha256);
     this.showReport({
       version: 1,
-      page: 'prototype-3d',
+      page: this.page,
       ...(capture === undefined ? {} : { capture }),
       quality: this.low ? 'low' : 'default',
-      art: this.gray ? 'gray' : 'glb',
+      art: this.gray ? 'gray' : this.fallback ? 'fallback' : 'glb',
       navigation: navigation?.type,
       viewport: { width: innerWidth, height: innerHeight, dpr: devicePixelRatio },
       browser: navigator.userAgent,
@@ -159,12 +194,23 @@ export class RoomMeasurement {
         elapsedSec: rounded(world.elapsed),
         checkpoint: world.checkpoint + 1,
         falls: world.falls,
-        fallsBySection: { ...this.fallsBySection },
+        ...(world instanceof ThornaRoom
+          ? {
+              arena: {
+                outcome: world.outcome ?? null,
+                phase: world.boss.phase,
+                bossHp: world.boss.hp,
+                playerHp: world.playerHp,
+                warningCues: [...this.warningCues],
+              },
+            }
+          : { fallsBySection: { ...this.fallsBySection } }),
       },
     });
   }
 
   private showReport(report: RoomReport) {
+    const feedbackFields = feedbackByPage[report.page];
     const dialog = document.querySelector<HTMLDialogElement>('#measure-dialog')!;
     const form = document.querySelector<HTMLFormElement>('#measure-form')!;
     const button = document.querySelector<HTMLButtonElement>('#measure-save')!;
@@ -178,7 +224,10 @@ export class RoomMeasurement {
       metrics.fpsMedianUpperBound === undefined
         ? ''
         : ` · ${metrics.fpsMedianUpperBound === null ? (metrics.fpsMedian ?? '—') : `≤${metrics.fpsMedianUpperBound}`} FPS trung vị`;
-    stats.textContent = `${load} · ${metrics.fpsAverage ?? '—'} FPS trung bình${median} · ${report.run.falls} lần rơi`;
+    const progress = report.run.arena
+      ? `pha ${report.run.arena.phase} · ${report.run.arena.warningCues.length}/4 đòn đã báo`
+      : `${report.run.falls} lần rơi`;
+    stats.textContent = `${load} · ${metrics.fpsAverage ?? '—'} FPS trung bình${median} · ${progress}`;
     form.reset();
     const saved = report.feedback;
     let latestFeedback = saved;

@@ -11,6 +11,7 @@ const roomFiles = [
   'assets/prototype3d/kai.glb',
   'assets/prototype3d/terrain-kit.glb',
 ];
+const arenaFiles = ['data/thorna-arena.json', 'assets/prototype3d/thorna.glb'];
 
 /** Dấu vân tay của bản build phòng 3D. */
 function prototypeRoomArtifact(): Plugin {
@@ -23,7 +24,7 @@ function prototypeRoomArtifact(): Plugin {
     },
     transformIndexHtml: {
       order: 'post',
-      async handler(_html, { path, chunk, bundle }) {
+      async handler(html, { path, chunk, bundle }) {
         if (path !== '/index.html' || !chunk || !bundle || !publicDir) return;
         const files = new Map<string, string>();
         const visit = (name: string): boolean => {
@@ -50,16 +51,28 @@ function prototypeRoomArtifact(): Plugin {
         } catch {
           return; // Bản thiếu dữ liệu không được gán nhãn như một gói đã hoàn chỉnh.
         }
-        const digest = sha256(
-          JSON.stringify([...files].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))),
-        );
-        return [
+        const fingerprint = () =>
+          sha256(JSON.stringify([...files].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))));
+        const tags = [
           {
             tag: 'meta',
-            attrs: { name: 'cv-prototype3d-artifact-sha256', content: digest },
-            injectTo: 'head',
+            attrs: { name: 'cv-prototype3d-artifact-sha256', content: fingerprint() },
+            injectTo: 'head' as const,
           },
         ];
+        try {
+          for (const name of arenaFiles)
+            files.set(name, sha256(await readFile(join(publicDir, name))));
+        } catch {
+          return tags;
+        }
+        files.set('index.html', sha256(html));
+        tags.push({
+          tag: 'meta',
+          attrs: { name: 'cv-thorna-arena-artifact-sha256', content: fingerprint() },
+          injectTo: 'head',
+        });
+        return tags;
       },
     },
   };

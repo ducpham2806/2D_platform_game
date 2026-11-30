@@ -9,8 +9,9 @@
 ## Việc đang chờ
 
 1. Có lượt Android hoặc iPhone thật để ghi tải, FPS và phản hồi điểm đáp theo [ST-22-07](qa/ST-22-07/README.md).
-2. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
-3. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).
+2. Đọc lượt điện thoại thật của Thorna để đối chiếu tải, FPS và độ rõ vùng báo đòn. [ST-22-08 qua LAN](qa/ST-22-08/do-lan.md).
+3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
+4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).
 
 ## Đọc theo việc
 

@@ -25,6 +25,15 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-08, đo trận Thorna qua Wi-Fi
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `be108ec`.
+- **Đã làm:** mở bản build đấu trường trên Wi-Fi. Biểu mẫu ghi thời gian tải, FPS trong trận, các đòn đã báo và mức dễ đọc do người chơi chọn.
+- **File chính:** `game/src/prototype3d/measurement.ts`, `game/scripts/prototype3d-lan.mjs`, `game/vite.config.ts`.
+- **Quyết định:** phiên Thorna có loại báo cáo, dấu vân tay bản build và bản lưu trình duyệt riêng. Dữ liệu phiên nằm cục bộ.
+- **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback cho hai phòng đều đạt. Chromium cảm ứng giả lập đã thấy Gai Quạt, gửi HTTP 201, khôi phục sau tải lại và tách bản lưu giữa hai phòng. [Cách đọc kết quả và ảnh](qa/ST-22-08/do-lan.md).
+- **Còn lại:** chờ báo cáo từ lượt điện thoại thật của trận Thorna. Lượt kiểm điểm đáp của ST-22-07 vẫn chờ riêng.
+
 ## 2026-11-30: ST-22-08, Thorna vào đấu trường Verdant 3D
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `27516fb`.
@@ -40,12 +49,3 @@ Mẫu:
 - **Quyết định:** trang gốc là điểm vào duy nhất trong build. Link LAN đã gửi được chuyển tiếp cùng query. Dấu vân tay build và lưu theo phiên hoạt động ở trang gốc.
 - **Kiểm:** 831 test, lint, format, build, docs-check và LAN loopback đạt. Chromium đã mở và chơi từ gốc bản dev, bản build và thư mục con trên PC hoặc Pixel 7 giả lập. [Ảnh và kết quả](qa/ST-22-09/README.md).
 - **Tiếp theo:** ST-22-07 vẫn chờ lượt điện thoại thật.
-
-## 2026-11-30: Chuẩn hóa tài liệu theo game 3D
-
-- **Nhánh:** `codex/asset-thorna-3d`.
-- **Yêu cầu:** dùng riêng hướng action-platformer 3D trong tài liệu.
-- **Đã làm:** gỡ các đặc tả đồ họa và bố trí cũ, bảng wireframe mô tả màn cũ, hướng dẫn bản đồ lưới và ảnh QA của các phòng đã ngừng dùng. Cập nhật GDD, ADR-003, EP-22, cách mở Trạm phản lực, cổng Prototype và pipeline Blender/GLB.
-- **Quyết định:** quy tắc gameplay và các hệ thống chung tiếp tục làm nguồn. Tạo hình Thorna được giữ cùng ảnh xem độc lập. Tích hợp và nghiệm thu đấu trường 3D đang mở.
-- **Kiểm tra:** 831 test, lint, format, build và docs-check đạt. Kiểm đường dẫn, 90 wireframe và manifest GLB. Trạm phản lực mở và nhận đầu vào trên Chromium PC và Pixel 7 ngang giả lập.
-- **Tiếp theo:** ST-22-07 chờ số đo trên điện thoại thật.

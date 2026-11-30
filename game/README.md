@@ -25,6 +25,8 @@ Chọn **Đấu với Thorna** ở màn đầu hoặc mở [Đấu trường Ver
 
 Thông số của trận tập nằm trong [thorna-arena.json](../03-Data/thorna-arena.json).
 
+Để đo trận trên điện thoại cùng Wi-Fi, chạy `npm run build` rồi `node scripts/prototype3d-lan.mjs <IPv4-cua-may> 4190 --arena`. Mở link in ra, chơi qua vài đòn và chọn **Tạm dừng → Kết quả đo → Lưu kết quả**. [Cách đọc báo cáo Thorna](../04-Dev-Plan/qa/ST-22-08/do-lan.md).
+
 ## Kiểm tra
 
 ```sh

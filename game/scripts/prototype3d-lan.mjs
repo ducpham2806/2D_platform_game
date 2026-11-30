@@ -6,6 +6,9 @@ import { join } from 'node:path';
 import { preview } from 'vite';
 
 const check = process.argv[2] === '--check';
+const arena = process.argv.includes('--arena');
+const measuredPage = arena ? 'thorna-arena' : 'prototype-3d';
+const playPath = arena ? '/?arena=thorna&measure=1' : '/?measure=1';
 const host = check ? '127.0.0.1' : process.argv[2];
 const port = check ? 0 : Number(process.argv[3] ?? 4187);
 if (
@@ -124,8 +127,17 @@ const serve = () =>
               let report;
               try {
                 report = JSON.parse(body);
-                if (report?.version !== 1 || report.page !== 'prototype-3d' || !report.metrics)
+                if (report?.version !== 1 || report.page !== measuredPage || !report.metrics)
                   throw new Error('Báo cáo sai định dạng');
+                if (
+                  arena &&
+                  (!Array.isArray(report.run?.arena?.warningCues) ||
+                    !['clear', 'sometimes-unclear', 'unclear', 'not-tested'].includes(
+                      report.feedback?.telegraph,
+                    ))
+                ) {
+                  throw new Error('Báo cáo đấu trường thiếu phản hồi báo đòn');
+                }
                 if (report.submissionId !== undefined && !validId(report.submissionId))
                   throw new Error('Mã lần gửi sai định dạng');
               } catch {
@@ -146,12 +158,16 @@ const serve = () =>
 
 async function verify(origin) {
   const get = (path) => fetch(new URL(path, origin), { signal: AbortSignal.timeout(5000) });
-  const page = await get('/?measure=1');
+  const page = await get(playPath);
+  const html = await page.text();
   if (
     page.status !== 200 ||
     !page.headers.get('content-type')?.includes('text/html') ||
     page.headers.get('cache-control') !== 'no-store' ||
-    !(await page.text()).includes('id="measure-save"')
+    !html.includes('id="measure-save"') ||
+    (arena &&
+      (!html.includes('name="telegraph"') ||
+        !html.includes('name="cv-thorna-arena-artifact-sha256"')))
   ) {
     throw new Error('Bản build thiếu trang hoặc biểu mẫu Trạm phản lực; chạy lại npm run build.');
   }
@@ -168,7 +184,20 @@ async function verify(origin) {
   if (!Number.isFinite(data?.stepSec) || !Array.isArray(data?.platforms)) {
     throw new Error('Dữ liệu phòng thử 3D không đúng cấu trúc.');
   }
-  for (const name of ['kai', 'terrain-kit']) {
+  if (arena) {
+    const layout = await get('/data/thorna-arena.json');
+    if (
+      layout.status !== 200 ||
+      !layout.headers.get('content-type')?.includes('application/json')
+    ) {
+      throw new Error('Bản build thiếu cấu hình đấu trường Thorna.');
+    }
+    const arenaData = await layout.json();
+    if (!Array.isArray(arenaData?.platforms) || !Number.isFinite(arenaData?.boss?.maxHp)) {
+      throw new Error('Cấu hình đấu trường Thorna không đúng cấu trúc.');
+    }
+  }
+  for (const name of arena ? ['kai', 'terrain-kit', 'thorna'] : ['kai', 'terrain-kit']) {
     const model = await get(`/assets/prototype3d/${name}.glb`);
     const bytes = Buffer.from(await model.arrayBuffer());
     if (
@@ -184,7 +213,7 @@ async function verify(origin) {
 
   const report = JSON.stringify({
     version: 1,
-    page: 'prototype-3d',
+    page: measuredPage,
     submissionId: randomBytes(16).toString('hex'),
     quality: 'default',
     art: 'glb',
@@ -201,9 +230,13 @@ async function verify(origin) {
       elapsedSec: 0.06,
       checkpoint: 0,
       falls: 0,
-      fallsBySection: { cross: 0, relay: 0, ridge: 0, exit: 0 },
+      ...(arena
+        ? {
+            arena: { outcome: null, phase: 1, bossHp: 250, playerHp: 100, warningCues: ['thorns'] },
+          }
+        : { fallsBySection: { cross: 0, relay: 0, ridge: 0, exit: 0 } }),
     },
-    feedback: { device: 'Synthetic loopback preflight' },
+    feedback: { device: 'Synthetic loopback preflight', ...(arena ? { telegraph: 'clear' } : {}) },
   });
   const post = (body, key = session, source = origin) =>
     fetch(new URL('/__prototype3d-report', origin), {
@@ -219,13 +252,22 @@ async function verify(origin) {
     throw new Error('Đường nhận không loại mã phiên hoặc origin sai.');
   }
   if ((await post('{')).status !== 400) throw new Error('Đường nhận không loại JSON hỏng.');
+  if (
+    arena &&
+    (await post(JSON.stringify({ ...JSON.parse(report), page: 'prototype-3d' }))).status !== 400
+  ) {
+    throw new Error('Đường nhận đấu trường chưa loại báo cáo phòng khác.');
+  }
   if ((await post(report)).status !== 201)
     throw new Error('Đường nhận chưa trả biên nhận HTTP 201.');
   const retries = await Promise.all([post(report), post(report)]);
   if (retries.some((response) => response.status !== 201)) {
     throw new Error('Gửi lại cùng báo cáo phải nhận HTTP 201 mà không tạo thêm dòng.');
   }
-  const changed = JSON.stringify({ ...JSON.parse(report), feedback: { device: 'Changed' } });
+  const changed = JSON.stringify({
+    ...JSON.parse(report),
+    feedback: { ...JSON.parse(report).feedback, device: 'Changed' },
+  });
   if ((await post(changed)).status !== 409)
     throw new Error('Đường nhận không loại mã bị dùng lại.');
   if ((await readFile(output, 'utf8')) !== `${report}\n`) {
@@ -236,7 +278,7 @@ async function verify(origin) {
 if (!check) {
   await serve();
   const origin = `http://${host}:${port}`;
-  console.log(`Điện thoại: ${origin}/?measure=1&session=${session}`);
+  console.log(`Điện thoại: ${origin}${playPath}&session=${session}`);
   console.log(`Kết quả: ${output}`);
 } else {
   let server;
@@ -247,7 +289,7 @@ if (!check) {
       throw new Error('Không mở được cổng kiểm tra.');
     await verify(`http://${host}:${address.port}`);
     console.log(
-      'Kiểm cục bộ đạt: trang, dữ liệu, hai model GLB, quyền gửi, HTTP 201 và đúng một dòng JSONL. Chưa thử Wi-Fi hay điện thoại.',
+      `Kiểm cục bộ đạt: trang, dữ liệu, ${arena ? 'ba' : 'hai'} model GLB, quyền gửi, HTTP 201 và đúng một dòng JSONL. Chưa thử Wi-Fi hay điện thoại.`,
     );
   } finally {
     try {

@@ -63,8 +63,13 @@ const gray = params.get('gray') === '1';
 const low = params.get('q') === 'low';
 const arenaMode = params.get('arena') === 'thorna';
 const measurement =
-  !arenaMode && params.get('measure') === '1'
-    ? new RoomMeasurement(low, gray, params.get('session'))
+  params.get('measure') === '1'
+    ? new RoomMeasurement(
+        low,
+        gray,
+        params.get('session'),
+        arenaMode ? 'thorna-arena' : 'prototype-3d',
+      )
     : undefined;
 const openMeasurement = element<HTMLButtonElement>('measure-open');
 const savedMeasurement = element<HTMLButtonElement>('measure-saved');
@@ -206,8 +211,12 @@ function frame(now: number) {
       oldFalls = world.falls,
       oldRelay = world.relayPowered;
     const steps = clock.advance(dt * 1000);
-    for (let i = 0; i < steps; i++)
+    for (let i = 0; i < steps; i++) {
       world.step(input.read((world.config.camera.yawDeg * Math.PI) / 180));
+      if (measurement && world instanceof ThornaRoom && world.boss.state === 'telegraph') {
+        if (world.boss.attack) measurement.warn(world.boss.attack);
+      }
+    }
 
     setText(time, labelTime(world.elapsed));
     setText(checkpoints, `${world.checkpoint + 1}/${world.config.checkpoints.length}`);
@@ -219,7 +228,8 @@ function frame(now: number) {
       lastObjective = world.objective;
     }
     if (world.falls > oldFalls) {
-      measurement?.fall(world.objective, world.falls - oldFalls);
+      if (!(world instanceof ThornaRoom))
+        measurement?.fall(world.objective, world.falls - oldFalls);
       announce(world.checkpoint < 0 ? 'Quay lại điểm xuất phát' : 'Quay lại checkpoint', now);
     } else if (world.relayPowered !== oldRelay) announce('Cổng đã mở', now);
     else if (world.checkpoint > oldCheckpoint) announce('Đã lưu checkpoint', now);
@@ -296,6 +306,7 @@ async function boot() {
     world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(config);
     clock = new FixedStep(world.config.stepSec * 1000, 5);
     view = new PrototypeView(canvas, world.config, models, low, arenaMode ? { thorna } : undefined);
+    measurement?.setFallback(arenaMode && !gray && !thorna);
     resize();
     element('view-mode').hidden = !gray;
     phaseTo('ready');

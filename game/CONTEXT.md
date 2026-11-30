@@ -13,7 +13,7 @@
 | `src/prototype3d/models.ts`                     | Nạp Kai và kit địa hình, điều khiển hoạt ảnh từ trạng thái logic                                 |
 | `src/logic/prototype3d/`                        | Mô phỏng thuần theo bước cố định, va chạm, bắn, relay, checkpoint và vòng thoát                  |
 | `src/core/prototype3d-config.ts`                | Kiểm cấu hình phòng từ [prototype3d.json](../03-Data/prototype3d.json)                           |
-| `src/prototype3d/measurement.ts`                | Đo thời gian tải, FPS trong lượt, số lần rơi và lưu nhận xét                                     |
+| `src/prototype3d/measurement.ts`                | Đo thời gian tải, FPS trong lượt và lưu nhận xét theo phòng                                      |
 | `scripts/prototype3d-lan.mjs`                   | Phục vụ bản build trên Wi-Fi cục bộ, kiểm đường nhận báo cáo                                     |
 | [Asset 3D](../05-Assets/prototype-3d/README.md) | Nguồn Blender, GLB và manifest                                                                   |
 
@@ -22,6 +22,8 @@ Kai đứng và di chuyển trên mặt phẳng X/Z, nhảy theo Y. Hướng cam
 ## Đấu trường Verdant
 
 `?arena=thorna` mở trận tập trong cùng điểm vào. [thorna-arena.json](../03-Data/thorna-arena.json) định nghĩa bố trí, thời gian báo đòn và thông số. `ThornaRoom` dùng bước cố định và đầu vào của `PrototypeRoom`. Các vùng báo trên sàn và gai bay lấy tọa độ thế giới từ mô phỏng. Lớp vẽ điều khiển tán, dây leo và lõi của GLB từ trạng thái trận. Giao diện có máu Kai, máu Thorna, tên đòn và nút chơi lại.
+
+Thêm `&measure=1` để đo tải, FPS, các đòn đã vào pha báo và phản hồi về vùng nguy hiểm. Công cụ LAN dùng `--arena` và chỉ nhận báo cáo `thorna-arena` cho phiên đó. Bản lưu trình duyệt và dấu vân tay bản build của trận Verdant có định danh riêng. [Cách kiểm qua LAN](../04-Dev-Plan/qa/ST-22-08/do-lan.md).
 
 ## Phạm vi đã kiểm
 

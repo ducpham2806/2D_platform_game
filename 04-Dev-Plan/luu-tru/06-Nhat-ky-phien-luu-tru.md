@@ -4,6 +4,15 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: Chuẩn hóa tài liệu theo game 3D
+
+- **Nhánh:** `codex/asset-thorna-3d`.
+- **Yêu cầu:** dùng riêng hướng action-platformer 3D trong tài liệu.
+- **Đã làm:** gỡ các đặc tả đồ họa và bố trí cũ, bảng wireframe mô tả màn cũ, hướng dẫn bản đồ lưới và ảnh QA của các phòng đã ngừng dùng. Cập nhật GDD, ADR-003, EP-22, cách mở Trạm phản lực, cổng Prototype và pipeline Blender/GLB.
+- **Quyết định:** quy tắc gameplay và các hệ thống chung tiếp tục làm nguồn. Tạo hình Thorna được giữ cùng ảnh xem độc lập. Tích hợp và nghiệm thu đấu trường 3D đang mở.
+- **Kiểm tra:** 831 test, lint, format, build và docs-check đạt. Kiểm đường dẫn, 90 wireframe và manifest GLB. Trạm phản lực mở và nhận đầu vào trên Chromium PC và Pixel 7 ngang giả lập.
+- **Tiếp theo:** ST-22-07 chờ số đo trên điện thoại thật.
+
 ## 2026-11-30: ST-22-08, model Thorna low-poly
 
 - **Nhánh:** `codex/asset-thorna-3d`, commit `5010d14`.

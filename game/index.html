@@ -110,7 +110,7 @@
           Điện thoại
           <input name="device" type="text" maxlength="80" placeholder="VD: iPhone 14" />
         </label>
-        <label>
+        <label data-measure-page="prototype-3d">
           Anh có dễ nhìn ra điểm đáp không?
           <select name="landing" required>
             <option value="">Chọn một mức</option>
@@ -120,7 +120,7 @@
             <option value="not-tested">Chưa qua đoạn nhảy</option>
           </select>
         </label>
-        <label>
+        <label data-measure-page="prototype-3d">
           Đoạn khó nhìn nhất
           <select name="section">
             <option value="">Chọn nếu có</option>
@@ -129,12 +129,32 @@
             <option value="exit">Vòng cầu cuối</option>
           </select>
         </label>
-        <label>
+        <label data-measure-page="prototype-3d">
           Hoạt ảnh chạy của Kai
           <select name="animation">
             <option value="">Chọn nếu đã để ý</option>
             <option value="smooth">Kai bước đều khi giữ cần</option>
             <option value="freezes">Kai giữ nguyên một tư thế</option>
+          </select>
+        </label>
+        <label data-measure-page="thorna-arena" hidden>
+          Anh có dễ nhận ra vùng nguy hiểm trước khi Thorna ra đòn không?
+          <select name="telegraph" required disabled>
+            <option value="">Chọn một mức</option>
+            <option value="clear">Dễ nhìn, kịp né</option>
+            <option value="sometimes-unclear">Có lúc khó nhìn hoặc khó né kịp</option>
+            <option value="unclear">Khó nhận ra vùng nguy hiểm</option>
+            <option value="not-tested">Chưa thấy báo đòn</option>
+          </select>
+        </label>
+        <label data-measure-page="thorna-arena" hidden>
+          Đòn khó đọc nhất (nếu có)
+          <select name="attack" disabled>
+            <option value="">Chọn nếu có</option>
+            <option value="thorns">Gai Quạt</option>
+            <option value="lash">Dây Quất</option>
+            <option value="roots">Rễ Trồi</option>
+            <option value="bloom">Hoa Nở</option>
           </select>
         </label>
         <label>

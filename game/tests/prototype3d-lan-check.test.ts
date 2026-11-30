@@ -9,7 +9,7 @@ import { describe, expect, it } from 'vitest';
 
 const command = fileURLToPath(new URL('../scripts/prototype3d-lan.mjs', import.meta.url));
 
-function runCheck(corrupt?: 'page' | 'data' | 'model') {
+function runCheck(corrupt?: 'page' | 'data' | 'model' | 'arena-model', arena = false) {
   const root = mkdtempSync(join(tmpdir(), 'cv3d-check-fixture-'));
   try {
     const assets = join(root, 'dist', 'assets', 'prototype3d');
@@ -19,9 +19,12 @@ function runCheck(corrupt?: 'page' | 'data' | 'model') {
     for (const dir of [assets, data, scratch, existing]) mkdirSync(dir, { recursive: true });
     const old = join(existing, 'previous-report.jsonl');
     writeFileSync(old, '{"synthetic":"previous"}\n');
+    const arenaForm = arena
+      ? '<meta name="cv-thorna-arena-artifact-sha256"><select name="telegraph"></select>'
+      : '';
     writeFileSync(
       join(root, 'dist', 'index.html'),
-      corrupt === 'page' ? '<html></html>' : '<button id="measure-save"></button>',
+      corrupt === 'page' ? '<html></html>' : `<button id="measure-save"></button>${arenaForm}`,
     );
     writeFileSync(
       join(data, 'prototype3d.json'),
@@ -34,18 +37,29 @@ function runCheck(corrupt?: 'page' | 'data' | 'model') {
     model.writeUInt32LE(model.length, 8);
     writeFileSync(join(assets, 'terrain-kit.glb'), model);
     writeFileSync(join(assets, 'kai.glb'), corrupt === 'model' ? '<html></html>' : model);
-    const result = spawnSync(process.execPath, [command, '--check'], {
-      cwd: root,
-      env: {
-        ...process.env,
-        CV_PROTOTYPE3D_SESSION: 'not-a-real-session',
-        TMPDIR: scratch,
-        TEMP: scratch,
-        TMP: scratch,
+    if (arena) {
+      writeFileSync(join(data, 'thorna-arena.json'), '{"platforms":[],"boss":{"maxHp":250}}');
+      writeFileSync(
+        join(assets, 'thorna.glb'),
+        corrupt === 'arena-model' ? '<html></html>' : model,
+      );
+    }
+    const result = spawnSync(
+      process.execPath,
+      [command, '--check', ...(arena ? ['--arena'] : [])],
+      {
+        cwd: root,
+        env: {
+          ...process.env,
+          CV_PROTOTYPE3D_SESSION: 'not-a-real-session',
+          TMPDIR: scratch,
+          TEMP: scratch,
+          TMP: scratch,
+        },
+        encoding: 'utf8',
+        timeout: 15_000,
       },
-      encoding: 'utf8',
-      timeout: 15_000,
-    });
+    );
     if (result.error) throw result.error;
     expect(readdirSync(scratch)).toEqual([]);
     expect(readdirSync(existing)).toEqual(['previous-report.jsonl']);
@@ -74,6 +88,19 @@ describe('ST-22-07 LAN preflight CLI', () => {
     expect(result.status).not.toBe(0);
     expect(result.stderr).toContain(message);
     expect(result.stdout).not.toContain('Kiểm cục bộ đạt');
+  });
+
+  it('verifies the arena route and receiver with its own report type', () => {
+    const result = runCheck(undefined, true);
+    expect(result.status).toBe(0);
+    expect(result.stdout).toContain('ba model GLB');
+    expect(result.stdout).toContain('HTTP 201 và đúng một dòng JSONL.');
+  });
+
+  it('requires a valid Thorna GLB in arena mode', () => {
+    const result = runCheck('arena-model', true);
+    expect(result.status).not.toBe(0);
+    expect(result.stderr).toContain('thiếu model thorna.glb');
   });
 
   it('acknowledges a retry once across concurrent requests and a receiver restart', async () => {

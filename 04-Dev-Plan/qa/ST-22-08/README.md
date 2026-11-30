@@ -2,6 +2,8 @@
 
 Kiểm ngày 30/11/2026 trên nhánh `codex/asset-thorna-3d`, nền `27516fb`. Orchestrator chọn đấu trường và nối điểm vào. Hai Worker đảm nhiệm mô phỏng và lớp vẽ. Reviewer theo vai `studio_qa` kiểm độc lập trong Chromium trên bản build đặt dưới thư mục con.
 
+[Bộ đo trận trên điện thoại qua LAN](do-lan.md).
+
 ## Kết quả
 
 | Ca | Bằng chứng và kết quả |
