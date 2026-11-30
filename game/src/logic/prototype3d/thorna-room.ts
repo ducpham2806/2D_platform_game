@@ -69,6 +69,8 @@ export class ThornaRoom extends PrototypeRoom {
   readonly playerMaxHp: number;
   playerHp: number;
   outcome: ThornaOutcome | undefined;
+  // Tín hiệu của đúng bước vừa chạy, kể cả khi đòn hạ Kai ngay lúc kích hoạt.
+  attackReleased: ThornaAttack | undefined;
   zones: readonly ThornaZone[] = [];
   private readonly projectiles: Bolt3[] = [];
   private readonly bossTarget: { point: Position3; bounds: Bounds3 };
@@ -148,6 +150,7 @@ export class ThornaRoom extends PrototypeRoom {
   }
 
   override step(input: RoomInput) {
+    this.attackReleased = undefined;
     if (this.finished) return;
     const dt = this.config.stepSec;
     if (this.outcome) {
@@ -201,6 +204,7 @@ export class ThornaRoom extends PrototypeRoom {
 
     if (boss.state === 'telegraph' && attack) {
       this.enterState('active', this.arena.attacks[attack].activeSec);
+      this.attackReleased = attack;
       if (attack === 'thorns') this.fireThorns();
     } else if (boss.state === 'active') {
       this.clearHazards();

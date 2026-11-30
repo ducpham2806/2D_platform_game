@@ -98,6 +98,7 @@ interface AttackTiming {
   activeSec: number;
   damage: number;
   warningAudio: VerdantTone | undefined;
+  releaseAudio: VerdantTone | undefined;
 }
 
 export interface ThornaArenaConfig {
@@ -344,6 +345,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     const spec = obj(attacks[name], label);
     const field = (key: string) => positiveNum(spec[key], `${label}.${key}`);
     const warningSec = num(spec.warningSec, `${label}.warningSec`, { min: 0.5 });
+    const activeSec = field('activeSec');
     const damage = field('damage');
     if (damage >= playerMaxHp || damage > 18) {
       throw new ConfigError(`${label}.damage: phải ≤ 18 và thấp hơn máu tối đa của Kai`);
@@ -352,7 +354,11 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
       spec.warningAudio === undefined
         ? undefined
         : parseTone(spec.warningAudio, `${label}.warningAudio`, 0.75 * warningSec);
-    return { timing: { warningSec, activeSec: field('activeSec'), damage, warningAudio }, field };
+    const releaseAudio =
+      spec.releaseAudio === undefined
+        ? undefined
+        : parseTone(spec.releaseAudio, `${label}.releaseAudio`, activeSec);
+    return { timing: { warningSec, activeSec, damage, warningAudio, releaseAudio }, field };
   }
 
   const thorns = attack('thorns');

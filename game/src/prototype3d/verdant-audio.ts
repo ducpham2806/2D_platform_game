@@ -10,7 +10,7 @@ import type {
 const TAU = 2 * Math.PI;
 const LOOP_SECONDS = 5;
 type Sound = 'water' | 'pump' | 'pour';
-type CombatSound = 'shot' | 'hit';
+type CombatSound = 'shot' | 'hit' | 'attack';
 
 interface Ambience {
   config: VerdantAudioConfig;
@@ -246,14 +246,24 @@ export class VerdantAudio {
     this.duckEffects(false);
   }
 
-  playEffect(kind: CombatSound) {
-    if (this.mix?.context.state !== 'running' || !this.combat) return;
-    const { context, effects } = this.mix;
+  playEffect(kind: 'shot' | 'hit') {
+    if (!this.combat) return;
     const cue = this.combat[kind];
-    const source = this.createToneSource(context, cue);
     const variant = this.effectVariant[kind];
-    source.detune.value = cue.pitchCents[variant]!;
-    this.effectVariant[kind] = (variant + 1) % cue.pitchCents.length;
+    if (this.playCombatTone(kind, cue, cue.pitchCents[variant]!)) {
+      this.effectVariant[kind] = (variant + 1) % cue.pitchCents.length;
+    }
+  }
+
+  playAttack(cue: VerdantTone) {
+    this.playCombatTone('attack', cue, 0);
+  }
+
+  private playCombatTone(kind: CombatSound, cue: VerdantTone, detune: number) {
+    if (this.mix?.context.state !== 'running') return false;
+    const { context, effects } = this.mix;
+    const source = this.createToneSource(context, cue);
+    source.detune.value = detune;
     source.connect(effects);
     source.onended = () => {
       if (this.effectSources.get(kind) === source) this.effectSources.delete(kind);
@@ -262,6 +272,7 @@ export class VerdantAudio {
     this.effectSources.get(kind)?.stop();
     source.start();
     this.effectSources.set(kind, source);
+    return true;
   }
 
   listenAt(player: Position3) {

@@ -45,6 +45,8 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `combatAudio` định nghĩa âm bắn và âm trúng Thorna. Vòng lặp so số viên đã bắn và máu boss trước với sau mỗi bước cố định. `verdant-audio.ts` dùng lại bộ tạo âm, luân phiên cao độ khi bắn và giảm nhóm âm chiến đấu trong lúc phát âm báo đòn. [Kiểm âm bắn ST-22-22](../04-Dev-Plan/qa/ST-22-22/README.md).
 
+`attacks.*.releaseAudio` dùng cùng nhóm âm chiến đấu. `ThornaRoom.attackReleased` chỉ tồn tại trong bước kích hoạt, kể cả khi đòn làm trận chuyển sang kết quả thua ngay trong bước đó. Vòng lặp đọc tín hiệu sau mỗi bước cố định để phát đúng một lần. [Kiểm âm ra đòn ST-22-23](../04-Dev-Plan/qa/ST-22-23/README.md).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

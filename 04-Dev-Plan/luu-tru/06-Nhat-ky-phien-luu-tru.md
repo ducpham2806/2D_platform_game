@@ -4,6 +4,12 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: Mốc bắn nạp 3D trong kế hoạch
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `2ab44d2`.
+- **Đối chiếu:** EP-16 ở S12–S13, sau khi qua G1 và có lõi EP-13, triển khai Prologue 3D. P08 dạy giữ rồi thả nút Bắn để phá khối chắn cam. [Lộ trình](../01-Ke-hoach-lam-viec.md) · [Đặc tả Prologue](../../01-GDD/02-Dac-ta-Prologue-Stage1.md).
+- **Trạng thái:** G1 chưa chốt. EP-22 chưa có Story hoặc ngày riêng để đưa nạp vào phòng thử Thorna.
+
 ## 2026-11-30: Đối chiếu bắn nạp trong bản 3D
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `6e8b375`.

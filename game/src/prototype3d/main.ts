@@ -232,6 +232,10 @@ function frame(now: number) {
       }
       if (world.shots > shotsBefore) verdantAudio?.playEffect('shot');
       if (hpBefore !== undefined && arena.boss.hp < hpBefore) verdantAudio?.playEffect('hit');
+      if (arena.attackReleased) {
+        const cue = arena.arena.attacks[arena.attackReleased].releaseAudio;
+        if (cue) verdantAudio?.playAttack(cue);
+      }
     }
 
     verdantAudio?.listenAt(world.position);

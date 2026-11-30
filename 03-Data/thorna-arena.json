@@ -233,6 +233,15 @@
         "overtone": 0.36,
         "peakAt": 0.22
       },
+      "releaseAudio": {
+        "durationSec": 0.24,
+        "startHz": 1650,
+        "endHz": 490,
+        "gain": 0.34,
+        "overtone": 0.35,
+        "peakAt": 0.13,
+        "noiseMix": 0.51
+      },
       "activeSec": 1.25,
       "damage": 12,
       "speed": 9,
@@ -252,6 +261,15 @@
         "peakAt": 0.37,
         "tremoloHz": 8
       },
+      "releaseAudio": {
+        "durationSec": 0.17,
+        "startHz": 660,
+        "endHz": 160,
+        "gain": 0.41,
+        "overtone": 0.46,
+        "peakAt": 0.22,
+        "noiseMix": 0.72
+      },
       "activeSec": 0.32,
       "damage": 15,
       "range": 6,
@@ -268,6 +286,15 @@
         "overtone": 0.42,
         "peakAt": 0.17
       },
+      "releaseAudio": {
+        "durationSec": 0.36,
+        "startHz": 195,
+        "endHz": 65,
+        "gain": 0.38,
+        "overtone": 0.5,
+        "peakAt": 0.085,
+        "noiseMix": 0.42
+      },
       "activeSec": 0.72,
       "damage": 15,
       "radius": 0.84,
@@ -283,6 +310,16 @@
         "gain": 0.22,
         "overtone": 0.08,
         "peakAt": 0.79
+      },
+      "releaseAudio": {
+        "durationSec": 0.46,
+        "startHz": 460,
+        "endHz": 830,
+        "gain": 0.44,
+        "overtone": 0.19,
+        "peakAt": 0.12,
+        "tremoloHz": 13,
+        "noiseMix": 0.33
       },
       "activeSec": 0.85,
       "damage": 18,

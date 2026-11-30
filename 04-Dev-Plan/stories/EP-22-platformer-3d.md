@@ -21,6 +21,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-20 | Hoạt ảnh cửa và đèn tủ kỹ thuật Verdant | Có bản thử trong game |
 | ST-22-21 | Âm báo cho bốn đòn Thorna trong đấu trường Verdant | Có bản thử trong game |
 | ST-22-22 | Âm bắn Arc Cannon và phản hồi khi trúng Thorna | Có bản thử trong game |
+| ST-22-23 | Âm ra đòn cho bốn đòn Thorna | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -145,3 +146,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Hai âm ngắn có biến thể cao độ. Nhóm âm bắn và trúng giảm khi âm báo đòn phát và trở lại mức thường sau tín hiệu.
 
 [Kết quả kiểm và video có tiếng](../qa/ST-22-22/README.md).
+
+## ST-22-23 · Âm ra đòn Thorna
+
+- [x] Gai Quạt có tiếng gai xòe, Dây Quất có tiếng quất ngắn, Rễ Trồi có tiếng đất bật cho cả cụm và Hoa Nở có tiếng bung rồi ngân.
+- [x] Mỗi âm phát một lần ở bước đòn kích hoạt, kể cả khi đòn hạ Kai ngay trong bước đó. Nếu đạn Kai đổi pha hoặc hạ Thorna trước lúc kích hoạt, âm ra đòn cũng bị hủy (QB-30, QB-31).
+- [x] Tạm dừng ngắt âm đang phát. Tiếp tục trận giữ nhịp mô phỏng và cảnh quan dự phòng vẫn có âm ra đòn.
+
+[Kết quả kiểm và video có tiếng](../qa/ST-22-23/README.md).

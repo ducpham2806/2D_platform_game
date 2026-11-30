@@ -121,12 +121,36 @@ describe('Đấu trường Thorna 3D', () => {
     ).toBeUndefined();
   });
 
+  it('cấu hình âm ra đòn cho cả bốn đòn với thời lượng trong pha hoạt động', () => {
+    for (const { releaseAudio, activeSec } of Object.values(arena.attacks)) {
+      expect(releaseAudio?.gain).toBeGreaterThan(0);
+      expect(releaseAudio?.durationSec).toBeLessThanOrEqual(activeSec);
+    }
+    const { lash } = arenaData.attacks;
+    expect(() =>
+      parseThornaArena(
+        {
+          ...arenaData,
+          attacks: {
+            ...arenaData.attacks,
+            lash: {
+              ...lash,
+              releaseAudio: { ...lash.releaseAudio, durationSec: lash.activeSec + 1 },
+            },
+          },
+        },
+        base,
+      ),
+    ).toThrow(/releaseAudio.durationSec/);
+  });
+
   it('báo Gai Quạt ≥ 0,5 giây, khóa đường tia theo hai chiều và tạo đạn 3D', () => {
     const room = new ThornaRoom(arena);
     warn(room, 'thorns');
     const start = room.elapsed;
     const facing = { ...room.boss.facing };
     const zones = room.zones;
+    expect(room.attackReleased).toBeUndefined();
     expect(zones).toHaveLength(arena.attacks.thorns.count);
     expect(zones.every((zone) => zone.kind === 'lane')).toBe(true);
     stepFor(room, 0.3, { ...STILL_3D, x: 1 });
@@ -135,6 +159,7 @@ describe('Đấu trường Thorna 3D', () => {
     expect(room.playerHp).toBe(room.playerMaxHp);
     expect(room.thorns).toHaveLength(0);
     waitFor(room, () => room.boss.state === 'active');
+    expect(room.attackReleased).toBe('thorns');
     expect(room.elapsed - start).toBeGreaterThanOrEqual(0.5);
     expect(room.thorns).toHaveLength(arena.attacks.thorns.count);
     const initial = { ...room.thorns[0]!.position };
@@ -146,6 +171,7 @@ describe('Đấu trường Thorna 3D', () => {
       4,
     );
     room.step(STILL_3D);
+    expect(room.attackReleased).toBeUndefined();
     expect(room.thorns[0]!.position.z).not.toBe(initial.z);
   });
 
@@ -267,6 +293,21 @@ describe('Đấu trường Thorna 3D', () => {
     expect(room.zones).toHaveLength(12);
   });
 
+  it('QB-31 hủy tín hiệu ra đòn nếu đạn Kai đổi pha đúng bước hết báo', () => {
+    const room = new ThornaRoom({
+      ...arena,
+      boss: { ...arena.boss, boltDamage: arena.boss.maxHp },
+    });
+    warn(room, 'thorns');
+    const steps = Math.ceil(arena.attacks.thorns.warningSec / room.config.stepSec) - 1;
+    for (let i = 0; i < steps; i += 1) room.step(STILL_3D);
+    expect(room.boss.state).toBe('telegraph');
+    stageHit(room);
+    room.step(STILL_3D);
+    expect(room.boss.phase).toBe(2);
+    expect(room.attackReleased).toBeUndefined();
+  });
+
   it('QB-14 Hoa Nở choáng theo thời lượng cấu hình dù Kai tiếp tục bắn', () => {
     const forcedPhase = { ...arena, boss: { ...arena.boss, boltDamage: arena.boss.maxHp } };
     const room = new ThornaRoom(forcedPhase);
@@ -299,7 +340,20 @@ describe('Đấu trường Thorna 3D', () => {
     expect(room.outcome).toBe('victory');
     expect(room.playerHp).toBe(1);
     expect(room.boss.state).toBe('dead');
+    expect(room.attackReleased).toBeUndefined();
     expect(room.zones).toHaveLength(0);
+  });
+
+  it('giữ tín hiệu ra đòn đúng một bước khi Dây Quất hạ Kai ngay lúc kích hoạt', () => {
+    const room = new ThornaRoom(arena);
+    room.position.z -= 2;
+    warn(room, 'lash');
+    room.playerHp = 1;
+    waitFor(room, () => room.outcome === 'defeat');
+    expect(room.boss.attack).toBeUndefined();
+    expect(room.attackReleased).toBe('lash');
+    room.step(STILL_3D);
+    expect(room.attackReleased).toBeUndefined();
   });
 
   it('chốt thua và dọn nguy hiểm khi Kai hết máu', () => {
