@@ -25,6 +25,12 @@ Mẫu:
 
 ---
 
+## 2026-11-30: Mốc bắn nạp 3D trong kế hoạch
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `2ab44d2`.
+- **Đối chiếu:** EP-16 ở S12–S13, sau khi qua G1 và có lõi EP-13, triển khai Prologue 3D. P08 dạy giữ rồi thả nút Bắn để phá khối chắn cam. [Lộ trình](01-Ke-hoach-lam-viec.md) · [Đặc tả Prologue](../01-GDD/02-Dac-ta-Prologue-Stage1.md).
+- **Trạng thái:** G1 chưa chốt. EP-22 chưa có Story hoặc ngày riêng để đưa nạp vào phòng thử Thorna.
+
 ## 2026-11-30: Đối chiếu bắn nạp trong bản 3D
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `6e8b375`.
@@ -38,12 +44,3 @@ Mẫu:
 - **Quyết định:** cửa là đạo cụ, đứng ngoài sàn. Dùng đồng hồ trận để đóng và tiến trình kết trận để mở khi thắng. Giữ tư thế khi tạm dừng.
 - **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback. Chromium kiểm mở, đóng, tạm dừng, thắng, chơi lại và màn ngang giả lập. [Ảnh và video](qa/ST-22-20/README.md).
 - **Còn lại:** duyệt asset trên điện thoại thật.
-
-## 2026-11-30: ST-22-19, cụm cửa kỹ thuật Verdant
-
-- **Nhánh:** `codex/verdant-service-assets`, từ `main` cục bộ `bd8f185`.
-- **Đã làm:** dựng cửa hai cánh, tủ điều khiển và đèn bảo trì trong Blender. Ba mô-đun thêm 484 tam giác vào GLB cảnh quan.
-- **Bố trí:** một cửa, một tủ và bốn đèn ở phía sau và cạnh phải sàn. Dời một dây leo để lộ mặt cửa. Dùng ánh xanh dịu cho đạo cụ.
-- **Quyết định:** các mô-đun dùng lại điểm đặt cảnh quan và để cửa ở dạng đạo cụ ngoài vách sàn.
-- **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback đạt. Chromium hiển thị cửa cùng vùng báo trên PC và màn ngang giả lập. Trận vẫn vào được khi GLB cảnh quan trả 404. [Ảnh và kết quả](qa/ST-22-19/README.md).
-- **Còn lại:** duyệt tạo hình tại góc chơi trên thiết bị thật.
