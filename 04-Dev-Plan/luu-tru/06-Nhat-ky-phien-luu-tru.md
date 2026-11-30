@@ -4,6 +4,15 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-08, đo trận Thorna qua Wi-Fi
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `be108ec`.
+- **Đã làm:** mở bản build đấu trường trên Wi-Fi. Biểu mẫu ghi thời gian tải, FPS trong trận, các đòn đã báo và mức dễ đọc do người chơi chọn.
+- **File chính:** `game/src/prototype3d/measurement.ts`, `game/scripts/prototype3d-lan.mjs`, `game/vite.config.ts`.
+- **Quyết định:** phiên Thorna có loại báo cáo, dấu vân tay bản build và bản lưu trình duyệt riêng. Dữ liệu phiên nằm cục bộ.
+- **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback cho hai phòng đều đạt. Chromium cảm ứng giả lập đã thấy Gai Quạt, gửi HTTP 201, khôi phục sau tải lại và tách bản lưu giữa hai phòng. [Cách đọc kết quả và ảnh](../qa/ST-22-08/do-lan.md).
+- **Còn lại:** chờ báo cáo từ lượt điện thoại thật của trận Thorna. Lượt kiểm điểm đáp của ST-22-07 vẫn chờ riêng.
+
 ## 2026-11-30: ST-22-08, Thorna vào đấu trường Verdant 3D
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `27516fb`.

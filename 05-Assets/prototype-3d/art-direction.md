@@ -16,6 +16,7 @@
 - **Thorna:** khối thân tỏa từ cụm rễ nặng ở chân. Tán lá mở thành quạt, hai dây leo có khoảng hở với thân. Vỏ cây `#414936` và lá `#4D9068` làm nền cho lõi máy `#E8FB8B`. Khi báo đòn, dành cam `#FFA94D` hoặc tím `#C084FC` cho phản hồi của game. Lớp vùng nguy hiểm giữ độ tương phản trên sàn.
 - **Verdant:** sàn men xám lục mờ `#344944`, vân ôxy hóa `#405649`, gờ thấp và khung tối `#23352F`. Bục đáp có đai sứ xanh nhạt `#8CC4AA` gắn vào mặt trên. Giữ dải cam và tím trên nền cho đòn của Thorna.
 - **Cảnh quan Verdant:** tán cây lệch trên nhánh chẻ, dây leo rủ và các ô khung thép xanh xám `#51655F`. Khung còn một mảnh kính mờ ở mái, để hở phần thân. Xếp mô-đun bên ngoài sàn đấu, về phía xa và bên trái camera. Dùng vật liệu mờ và xanh trầm cho hậu cảnh.
+- **Hệ tưới Verdant:** bồn thép thấp, viền xanh xám và mầm non trên nền đất sẫm. Ống xanh bạc có mặt bích và vòi ngắn. Tay quay xanh ngọc xỉn để nhận ra van từ góc 3/4. Xếp bồn phía trước ống, ngoài vách sàn đấu.
 
 ## Quy cách bàn giao
 

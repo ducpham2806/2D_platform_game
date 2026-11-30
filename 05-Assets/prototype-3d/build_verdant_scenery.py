@@ -1,6 +1,6 @@
-"""Build Verdant's tree, hanging vine and greenhouse bay with Blender 4.5 LTS."""
+"""Build Verdant's greenhouse scenery modules with Blender 4.5 LTS."""
 
-from math import pi
+from math import cos, pi, sin
 from pathlib import Path
 import sys
 
@@ -22,6 +22,12 @@ PALETTE = {
     "Frame enamel": ("51655F", 0.77, 0.36, 0.0),
     "Frame mount": ("364842", 0.86, 0.28, 0.0),
     "Weathered glazing": ("4D7269", 0.53, 0.16, 0.0),
+    "Nursery enamel": ("557B6D", 0.76, 0.25, 0.0),
+    "Nursery rim": ("839985", 0.71, 0.22, 0.0),
+    "Potting soil": ("423A2C", 0.99, 0.0, 0.0),
+    "Irrigation steel": ("547775", 0.63, 0.37, 0.0),
+    "Irrigation fittings": ("82918D", 0.68, 0.42, 0.0),
+    "Valve handwheel": ("77AFA5", 0.68, 0.21, 0.0),
 }
 
 
@@ -99,6 +105,90 @@ def make_greenhouse_bay():
     return bay
 
 
+def make_seedling_bed():
+    bed = ModelPart("SeedlingBed", None)
+
+    def rim(x, y, z):
+        cut = 0.11
+        return [(-x + cut, -y, z), (x - cut, -y, z), (x, -y + cut, z), (x, y - cut, z),
+                (x - cut, y, z), (-x + cut, y, z), (-x, y - cut, z), (-x, -y + cut, z)]
+
+    # The top ring folds inward into the soil instead of covering the planter with a lid.
+    vertices = (rim(1.12, 0.38, 0.52) + rim(1.26, 0.52, 0.97)
+                + rim(1.14, 0.41, 0.97) + rim(1.07, 0.35, 0.81))
+    faces = [tuple(reversed(range(8)))]
+    surfaces = ["Frame mount"]
+    for band, surface in enumerate(("Nursery enamel", "Nursery rim", "Nursery enamel")):
+        low = band * 8
+        faces.extend((low + i, low + (i + 1) % 8, low + (i + 1) % 8 + 8, low + i + 8)
+                     for i in range(8))
+        surfaces.extend([surface] * 8)
+    faces.append(tuple(range(24, 32)))
+    surfaces.append("Potting soil")
+    bed.add(vertices, faces, "Nursery enamel")
+    bed.face_materials[:] = surfaces
+
+    for x in (-0.85, 0.85):
+        for y in (-0.30, 0.30):
+            bed.stem([(x, y, 0), (x, y, 0.57)], (0.15, 0.11),
+                     "Frame mount", sides=4, roll=pi / 4)
+        bed.stem([(x, -0.39, 0.68), (x, -0.46, 0.87)], (0.10, 0.08),
+                 "Nursery rim", sides=4, section=(0.8, 1.8), roll=pi / 4)
+
+    for i, (x, y) in enumerate(((-0.79, -0.15), (-0.52, 0.20), (-0.12, -0.11),
+                                (0.24, 0.18), (0.57, -0.15), (0.79, 0.14))):
+        tip = (x + 0.035, y, 1.16 + 0.067 * (i % 3))
+        bed.stem([(x, y, 0.80), tip], (0.035, 0.018), "Vine stem", sides=4)
+        for j in range(3):
+            angle = i * 1.7 + j * 2 * pi / 3
+            dx, dy = cos(angle), sin(angle)
+            bed.blade(tip, (tip[0] + dx * 0.23, tip[1] + dy * 0.23, tip[2] + 0.13),
+                      0.113, 0.055, "Young leaves" if j == 0 else "Canopy leaf", side=(-dy, dx, 0))
+    return bed
+
+
+def make_irrigation_pipe():
+    pipe = ModelPart("IrrigationPipe", None)
+    pipe.stem([(-1.6, 0, 0.91), (1.6, 0, 0.91)], (0.12, 0.12), "Irrigation steel", sides=8)
+    for side in (-1, 1):
+        pipe.stem([(side * 1.46, 0, 0.91), (side * 1.59, 0, 0.91)],
+                  (0.166, 0.166), "Irrigation fittings", sides=8)
+        x = side * 0.94
+        pipe.stem([(x, 0, 0), (x, 0, 0.16), (x, 0, 0.82)],
+                  (0.18, 0.10, 0.082), "Frame mount", sides=6)
+        pipe.stem([(x, 0, 0.91), (x, -0.26, 0.90), (x, -0.37, 0.78)],
+                  (0.075, 0.057, 0.050), "Irrigation fittings", sides=6)
+    return pipe
+
+
+def make_water_valve():
+    valve = ModelPart("WaterValve", None)
+    valve.stem([(-0.52, 0, 0.91), (-0.28, 0, 0.91), (0.28, 0, 0.91), (0.52, 0, 0.91)],
+               (0.12, 0.245, 0.245, 0.12), "Irrigation steel", sides=8)
+    valve.stem([(0, 0, 0), (0, 0, 0.22), (0, 0, 0.85), (0, 0, 1.33)],
+               (0.27, 0.16, 0.12, 0.13), "Frame mount", sides=8)
+    valve.stem([(0, 0, 1.31), (0, -0.26, 1.52)], (0.11, 0.098), "Irrigation fittings", sides=8)
+
+    # Face the open handwheel toward the player-facing side of the module.
+    center = Vector((0, -0.29, 1.52))
+    rim = []
+    for step in range(12):
+        angle = step * 2 * pi / 12
+        rim.append(center + Vector((cos(angle) * 0.34, 0, sin(angle) * 0.34)))
+    vertices = []
+    for radius, depth in ((1, -0.039), (0.76, -0.039), (1, 0.039), (0.76, 0.039)):
+        vertices.extend(center + (p - center) * radius + Vector((0, depth, 0)) for p in rim)
+    faces = []
+    for i in range(12):
+        j = (i + 1) % 12
+        faces.extend(((i, j, j + 12, i + 12), (i + 24, i + 36, j + 36, j + 24),
+                      (i, i + 24, j + 24, j), (i + 12, j + 12, j + 36, i + 36)))
+    valve.add(vertices, faces, "Valve handwheel")
+    for i in (0, 4, 8):
+        valve.stem([center, rim[i]], (0.049, 0.036), "Valve handwheel", sides=4, roll=pi / 4)
+    return valve
+
+
 def build():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     materials = {name: material(name, *params) for name, params in PALETTE.items()}
@@ -106,6 +196,9 @@ def build():
         (make_tree(), (-6.8, 0, 0)),
         (make_vine(), (-3.6, -0.45, 3.75)),
         (make_greenhouse_bay(), (1.0, 0, 0)),
+        (make_seedling_bed(), (-5.7, -3.4, 0)),
+        (make_irrigation_pipe(), (-2.05, -3.4, 0)),
+        (make_water_valve(), (0.15, -3.4, 0)),
     ):
         part.create(materials).location = location
 
@@ -113,7 +206,7 @@ def build():
         for area in screen.areas:
             if area.type == "VIEW_3D":
                 view = area.spaces.active
-                view.region_3d.view_location = (-2.35, 0, 2.65)
+                view.region_3d.view_location = (-2.35, -1.5, 2.65)
                 view.region_3d.view_rotation = Vector((-3, 8, -3)).to_track_quat("-Z", "Y")
                 view.region_3d.view_distance = 17
                 view.shading.color_type = "MATERIAL"

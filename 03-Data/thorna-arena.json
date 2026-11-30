@@ -71,7 +71,21 @@
     { "module": "CanopyTree", "x": -3.3, "y": -1.15, "z": -17.2, "yawDeg": 136, "scale": 1.16 },
     { "module": "CanopyTree", "x": 2.5, "y": -1.15, "z": -16.5, "yawDeg": 208, "scale": 1.28 },
     { "module": "CanopyTree", "x": 8.5, "y": -1.15, "z": -15.6, "yawDeg": 41, "scale": 1.14 },
-    { "module": "CanopyTree", "x": 13.8, "y": -1.15, "z": -15.1, "yawDeg": 135, "scale": 1.18 }
+    { "module": "CanopyTree", "x": 13.8, "y": -1.15, "z": -15.1, "yawDeg": 135, "scale": 1.18 },
+    { "module": "SeedlingBed", "x": -6.4, "y": -1.15, "z": -11.0, "yawDeg": 0, "scale": 1 },
+    { "module": "SeedlingBed", "x": 2.2, "y": -1.15, "z": -11.0, "yawDeg": 0, "scale": 1 },
+    { "module": "SeedlingBed", "x": 6.0, "y": -1.15, "z": -11.0, "yawDeg": 0, "scale": 1 },
+    { "module": "SeedlingBed", "x": -10.2, "y": -1.15, "z": -5.7, "yawDeg": 90, "scale": 1 },
+    { "module": "SeedlingBed", "x": -10.2, "y": -1.15, "z": 1.55, "yawDeg": 90, "scale": 1 },
+    { "module": "IrrigationPipe", "x": -6.52, "y": -1.15, "z": -11.84, "yawDeg": 0, "scale": 1 },
+    { "module": "IrrigationPipe", "x": -3.32, "y": -1.15, "z": -11.84, "yawDeg": 0, "scale": 1 },
+    { "module": "IrrigationPipe", "x": 0.92, "y": -1.15, "z": -11.84, "yawDeg": 0, "scale": 1 },
+    { "module": "IrrigationPipe", "x": 4.12, "y": -1.15, "z": -11.84, "yawDeg": 0, "scale": 1 },
+    { "module": "IrrigationPipe", "x": 7.32, "y": -1.15, "z": -11.84, "yawDeg": 0, "scale": 1 },
+    { "module": "IrrigationPipe", "x": -11.04, "y": -1.15, "z": -5.17, "yawDeg": 90, "scale": 1 },
+    { "module": "IrrigationPipe", "x": -11.04, "y": -1.15, "z": -0.93, "yawDeg": 90, "scale": 1 },
+    { "module": "WaterValve", "x": -1.2, "y": -1.15, "z": -11.84, "yawDeg": 0, "scale": 1 },
+    { "module": "WaterValve", "x": -11.04, "y": -1.15, "z": -3.05, "yawDeg": 90, "scale": 1 }
   ],
   "camera": {
     "yawDeg": 30,

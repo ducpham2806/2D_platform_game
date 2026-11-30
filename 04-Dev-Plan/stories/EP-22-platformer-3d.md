@@ -10,6 +10,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-09 | Trạm phản lực là trang chơi mặc định và duy nhất trong build | Hoàn tất 30/11/2026 |
 | ST-22-10 | Kit địa hình low-poly riêng cho đấu trường Verdant | Có bản thử trong game |
 | ST-22-11 | Cây, dây leo và khung nhà kính của Verdant | Có bản thử trong game |
+| ST-22-12 | Bồn ươm, ống tưới và van nước của nhà kính Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -57,3 +58,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Đặt cảnh quan phía sau và bên trái sàn đấu từ cấu hình. Lặp mô-đun bằng `InstancedMesh` và dùng phông nền dự phòng khi GLB lỗi.
 
 [Ảnh cảnh quan khi Thorna báo Gai Quạt](../../05-Assets/prototype-3d/verdant-canh-quan-thorna.png).
+
+## ST-22-12 · Hệ tưới nhà kính Verdant
+
+- [x] Có bồn ươm cây non, đoạn ống có mặt bích và van tay quay trong nguồn Blender và GLB.
+- [x] Đặt hai tuyến ống nối van dọc cạnh xa và cạnh trái, cùng năm bồn ươm. Cảnh quan nằm ngoài mô phỏng trận.
+
+[Ảnh hệ tưới trong trận Thorna](../../05-Assets/prototype-3d/verdant-tuoi-trong-tran.png).

@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-12, bồn ươm và hệ tưới Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `3463b30`.
+- **Đã làm:** thêm bồn ươm cây non, ống có mặt bích và van tay quay vào nguồn Blender và GLB cảnh quan. Toàn bộ GLB có 1.872 tam giác, 123.360 byte.
+- **Bố trí:** đặt 5 bồn, 7 đoạn ống và 2 van theo hai cạnh nhà kính trong `03-Data/thorna-arena.json`. Ghép đầu ống và van theo cùng tâm nối. Dùng lớp vẽ lặp hiện có.
+- **Quyết định:** hệ tưới là đạo cụ cảnh quan ngoài sàn đấu.
+- **Bản chạy:** `npm run build` đạt và lưu ảnh trong trận. Bỏ lượt QA theo yêu cầu. [Ảnh hệ tưới](../05-Assets/prototype-3d/verdant-tuoi-trong-tran.png).
+
 ## 2026-11-30: ST-22-11, cảnh quan nhà kính Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `6c9dcee`.
@@ -41,12 +49,3 @@ Mẫu:
 - **Quyết định:** giữ mặt đáp tại Y=0 và để dữ liệu đang có quyết định bố trí, va chạm và vùng báo. Dùng sàn xanh trầm và đai sứ xanh nhạt trên bục.
 - **Bản chạy:** xuất được Blender và GLB, `npm run build` đạt, lưu ảnh để xem trong trận. Tạm hoãn QA theo yêu cầu và dừng máy chủ LAN của lượt Thorna. [Ảnh khi Gai Quạt báo đòn](../05-Assets/prototype-3d/verdant-trong-tran.png).
 - **Tiếp theo:** dùng lại quy ước kit khi làm thêm asset cho Verdant. [EP-22](stories/EP-22-platformer-3d.md).
-
-## 2026-11-30: ST-22-08, đo trận Thorna qua Wi-Fi
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `be108ec`.
-- **Đã làm:** mở bản build đấu trường trên Wi-Fi. Biểu mẫu ghi thời gian tải, FPS trong trận, các đòn đã báo và mức dễ đọc do người chơi chọn.
-- **File chính:** `game/src/prototype3d/measurement.ts`, `game/scripts/prototype3d-lan.mjs`, `game/vite.config.ts`.
-- **Quyết định:** phiên Thorna có loại báo cáo, dấu vân tay bản build và bản lưu trình duyệt riêng. Dữ liệu phiên nằm cục bộ.
-- **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback cho hai phòng đều đạt. Chromium cảm ứng giả lập đã thấy Gai Quạt, gửi HTTP 201, khôi phục sau tải lại và tách bản lưu giữa hai phòng. [Cách đọc kết quả và ảnh](qa/ST-22-08/do-lan.md).
-- **Còn lại:** chờ báo cáo từ lượt điện thoại thật của trận Thorna. Lượt kiểm điểm đáp của ST-22-07 vẫn chờ riêng.

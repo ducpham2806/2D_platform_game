@@ -3,7 +3,14 @@ import { parsePrototype3d, type Position3, type Prototype3dConfig } from './prot
 
 export type ThornaAttack = 'thorns' | 'lash' | 'roots' | 'bloom';
 
-export const VERDANT_MODULES = ['CanopyTree', 'ClimbingVine', 'GreenhouseBay'] as const;
+export const VERDANT_MODULES = [
+  'CanopyTree',
+  'ClimbingVine',
+  'GreenhouseBay',
+  'SeedlingBed',
+  'IrrigationPipe',
+  'WaterValve',
+] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 
 export interface VerdantPlacement extends Position3 {

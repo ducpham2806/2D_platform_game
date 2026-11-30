@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cây tán lệch, dây leo rủ và khoang khung nhà kính hở. 960 tam giác, khoảng 61 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cây, dây leo, khung nhà kính, bồn ươm, ống tưới và van nước. 1.872 tam giác, khoảng 120 KiB. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -37,6 +37,8 @@ blender --background --python 05-Assets/prototype-3d/build_verdant_kit.py
 ```
 
 `CanopyTree` và `GreenhouseBay` lấy gốc ở chân. `ClimbingVine` lấy gốc tại điểm treo và rủ xuống khoảng 3,2 m ở tỉ lệ 1. Mặt khung và dây nhìn về +Z trong GLB. Chỉnh tọa độ, hướng quay và tỉ lệ ở trường `scenery` của [thorna-arena.json](../../03-Data/thorna-arena.json). [Ảnh cảnh quan trong trận Thorna](verdant-canh-quan-thorna.png).
+
+`SeedlingBed`, `IrrigationPipe` và `WaterValve` lấy gốc giữa dấu chân ở Y=0. Tâm ống ở Y=0,91 và chạy dọc X. Ống dài 3,2 m, van rộng 1,04 m tính từ đầu nối này sang đầu nối kia. Vòi tưới và tay quay hướng +Z. [Ảnh hệ tưới quanh sàn đấu](verdant-tuoi-trong-tran.png).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py
