@@ -25,6 +25,15 @@ Mẫu:
 
 ---
 
+## 2026-11-30: Tích hợp bốn bộ asset Verdant vào main
+
+- **Nhánh:** `main`, fast-forward từ `09a3b02` qua `a7e720f` của `codex/verdant-nursery-assets`.
+- **Đã làm:** tích hợp ST-22-27 đến ST-22-30, gồm cụm sang chậu, lối kỹ thuật, cây tầng thấp và mái sau. Hai worktree phát triển đều sạch trước khi tích hợp.
+- **Quyết định:** giữ hai nhánh GitHub của bản 2D làm nguồn tham chiếu. Phần còn dùng được của PR #9 đi theo [EP-21](stories/EP-21-chuyen-PR9.md).
+- **Kiểm:** 858 test, lint, format, build gồm kiểm kiểu và docs-check đạt. Chromium mở Trạm phản lực, vào trận Thorna và kiểm cảnh quan dự phòng. Pixel 7 ngang giả lập vào trận và thấy tín hiệu báo đòn.
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu. Quyết định G1 vẫn theo [cổng Prototype](05-Cong-Prototype.md).
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant 3D.
+
 ## 2026-11-30: ST-22-30, bộ mái sau Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `c935bdb`.
@@ -43,16 +52,5 @@ Mẫu:
 - **Đã làm:** dựng dương xỉ lá kép, bụi lá bản rộng và thảm lá. Xuất cùng nguồn Blender và GLB cảnh quan. Đặt mười cụm ngoài sàn đấu và lối kỹ thuật.
 - **File chính:** `05-Assets/prototype-3d/build_verdant_understory.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
 - **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm đỉnh GLB, ảnh Blender, Chromium, Pixel 7 ngang giả lập và phông dự phòng. [Ảnh và kết quả](qa/ST-22-29/README.md).
-- **Còn lại:** bỏ lượt đo tải và FPS theo yêu cầu.
-- **Tiếp theo:** tiếp tục asset dùng lại được cho nhà kính Verdant.
-
-## 2026-11-30: ST-22-28, lối kỹ thuật phía đông Verdant
-
-- **Nhánh:** `codex/verdant-nursery-assets`, nền `b508c08`.
-- **Mục tiêu:** nối cụm sang chậu thành một lối kỹ thuật với các mô-đun dùng lại được.
-- **Đã làm:** dựng tấm nền, lan can thấp và thùng vật tư rồi xuất cùng GLB cảnh quan. Ghép bốn tấm dọc vách đông và kê các đạo cụ lên mặt nền.
-- **File chính:** `05-Assets/prototype-3d/build_verdant_walkway.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
-- **Quyết định:** đặt lan can ngoài mép nền và chừa khoảng mở cạnh xe đẩy. Giữ lối kỹ thuật trong lớp cảnh quan.
-- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm GLB, góc chơi máy tính, Pixel 7 ngang giả lập, phông dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-28/README.md).
 - **Còn lại:** bỏ lượt đo tải và FPS theo yêu cầu.
 - **Tiếp theo:** tiếp tục asset dùng lại được cho nhà kính Verdant.
