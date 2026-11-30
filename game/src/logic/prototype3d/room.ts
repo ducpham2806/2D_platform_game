@@ -21,6 +21,11 @@ export interface Bolt3 {
 export type KaiClip = 'Idle' | 'Run' | 'Jump' | 'Fall' | 'Land' | 'Dash' | 'Shoot';
 export type Objective3 = 'cross' | 'relay' | 'ridge' | 'exit';
 
+interface ShotTarget3 {
+  point: Position3;
+  bounds: Bounds3;
+}
+
 const EPS = 1e-6;
 const ZERO = { x: 0, y: 0, z: 0 } as const;
 
@@ -76,6 +81,18 @@ export class PrototypeRoom {
 
   get obstacles() {
     return this.relayPowered ? this.walls : this.closedWalls;
+  }
+
+  protected get movementObstacles(): readonly Bounds3[] {
+    return this.obstacles;
+  }
+
+  protected get shotTarget(): ShotTarget3 | undefined {
+    if (!this.relayPowered) return { point: this.config.relay, bounds: this.relayBounds };
+  }
+
+  protected onShotTargetHit() {
+    this.relayPowered = true;
   }
 
   get objective(): Objective3 {
@@ -153,11 +170,15 @@ export class PrototypeRoom {
     }
     for (const axis of ['x', 'z'] as const) {
       const delta = this.velocity[axis] * dt;
-      if (
-        Math.abs(moveAxis(this.position, axis, delta, c.radius, c.height, this.obstacles) - delta) >
-        EPS
-      )
-        this.velocity[axis] = 0;
+      const moved = moveAxis(
+        this.position,
+        axis,
+        delta,
+        c.radius,
+        c.height,
+        this.movementObstacles,
+      );
+      if (Math.abs(moved - delta) > EPS) this.velocity[axis] = 0;
     }
     this.moveVertical(dt);
 
@@ -193,8 +214,8 @@ export class PrototypeRoom {
   }
 
   private aimTarget(from: Position3): Position3 | undefined {
-    if (this.relayPowered) return undefined;
-    const point = this.config.relay;
+    const point = this.shotTarget?.point;
+    if (!point) return undefined;
     const dx = point.x - from.x,
       dz = point.z - from.z;
     const d = Math.hypot(dx, dz);
@@ -237,19 +258,18 @@ export class PrototypeRoom {
       };
       let wall = Infinity;
       for (const b of this.obstacles) wall = Math.min(wall, segmentHit(from, to, b) ?? Infinity);
-      const target = this.relayPowered
-        ? Infinity
-        : (segmentHit(from, to, this.relayBounds) ?? Infinity);
+      const bounds = this.shotTarget?.bounds;
+      const target = bounds ? (segmentHit(from, to, bounds) ?? Infinity) : Infinity;
       bolt.remaining -= dt;
       if (target < wall) {
-        this.relayPowered = true;
         this.bolts.splice(i, 1);
+        this.onShotTargetHit();
       } else if (wall !== Infinity || bolt.remaining <= 0) this.bolts.splice(i, 1);
       else bolt.position = to;
     }
   }
 
-  private checkRoute() {
+  protected checkRoute() {
     for (let i = this.checkpoint + 1; i < this.config.checkpoints.length; i++) {
       if (near(this.position, this.config.checkpoints[i]!)) this.checkpoint = i;
     }

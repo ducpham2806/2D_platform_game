@@ -118,9 +118,11 @@
       },
       "verification": {
         "technical_checks_passed": true,
-        "native_scale_reviewed": false,
-        "in_engine_reviewed": false,
-        "preview": "05-Assets/prototype-3d/thorna-goc-3-4.png"
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "preview": "05-Assets/prototype-3d/thorna-goc-3-4.png",
+        "reviewed_by": "studio_qa",
+        "evidence": "04-Dev-Plan/qa/ST-22-08/README.md"
       }
     }
   ]

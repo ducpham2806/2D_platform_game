@@ -118,13 +118,62 @@ export function makeTerrain(
   scene: THREE.Scene,
   config: Prototype3dConfig,
   kit: Models3d['kit'] | undefined,
+  arena = false,
 ) {
   const layout = new THREE.Group();
   for (const [id, placements] of Object.entries(deckPieces(config)))
     placePart(layout, id as KitPart, placements, kit);
   scene.add(layout);
+  if (arena) {
+    makeArenaBackdrop(scene, config);
+    return;
+  }
   makeUndercroft(scene, config);
   makeRoute(scene, config);
+}
+
+function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig) {
+  const left = Math.min(...config.platforms.map((p) => p.x - p.width / 2));
+  const right = Math.max(...config.platforms.map((p) => p.x + p.width / 2));
+  const far = Math.min(...config.platforms.map((p) => p.z - p.depth / 2));
+  const near = Math.max(...config.platforms.map((p) => p.z + p.depth / 2));
+  const floorY = Math.min(...config.platforms.map((p) => p.y)) - 1.15;
+  const earth = new THREE.Mesh(
+    new THREE.PlaneGeometry(120, 120),
+    new THREE.MeshStandardMaterial({ color: 0x152c25, roughness: 0.92 }),
+  );
+  earth.rotation.x = -Math.PI / 2;
+  earth.position.set((left + right) / 2, floorY, (far + near) / 2);
+
+  // Hàng cây ở phía xa và bên trái sân, tránh cắt qua góc máy bám bên phải.
+  const count = 22;
+  const pillars = new THREE.InstancedMesh(
+    new THREE.CylinderGeometry(0.54, 0.98, 1, 5),
+    new THREE.MeshStandardMaterial({ color: 0x203a31, roughness: 0.95 }),
+    count,
+  );
+  const moss = new THREE.InstancedMesh(
+    new THREE.IcosahedronGeometry(0.9, 0),
+    new THREE.MeshStandardMaterial({ color: 0x355748, roughness: 0.93 }),
+    count,
+  );
+  const prop = new THREE.Object3D();
+  for (let i = 0; i < count; i += 1) {
+    const offset = ((i * 7) % 5) * 0.46;
+    const x = i < 14 ? left - 3 + (i * (right - left + 9)) / 13 : left - 2.8 - offset;
+    const z = i < 14 ? far - 3.3 - offset : far + ((i - 13) * (near - far + 3)) / 8;
+    const height = 4.8 + ((i * 13) % 9) * 0.47;
+    prop.position.set(x, floorY + height / 2, z);
+    prop.rotation.set(0.06 * (i % 3), i * 1.3, (i % 2 ? -1 : 1) * 0.13);
+    prop.scale.set(0.67 + offset * 0.15, height, 0.7 + offset * 0.15);
+    prop.updateMatrix();
+    pillars.setMatrixAt(i, prop.matrix);
+    prop.position.set(x - 0.4, floorY + height * 0.8, z);
+    prop.scale.set(1.5 + offset / 2, 1.1 + offset * 0.3, 1.3);
+    prop.updateMatrix();
+    moss.setMatrixAt(i, prop.matrix);
+  }
+  scene.add(earth, pillars, moss);
 }
 
 function makeUndercroft(scene: THREE.Scene, config: Prototype3dConfig) {

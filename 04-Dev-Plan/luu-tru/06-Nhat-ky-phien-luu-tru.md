@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-08, model Thorna low-poly
+
+- **Nhánh:** `codex/asset-thorna-3d`, commit `5010d14`.
+- **Đã làm:** hai Worker dựng nguồn Blender và GLB của Thorna. Asset có 1.668 tam giác, khoảng 107 KiB, điểm xoay tán và dây leo, cùng điểm sáng ở lõi.
+- **Tài liệu:** [gói asset và ảnh xem riêng](../../05-Assets/prototype-3d/README.md).
+- **Tiếp theo:** tích hợp model và kiểm tín hiệu lúc đánh trong đấu trường 3D. ST-22-07 chờ điện thoại thật.
+
 ## 2026-11-30: Rà soát và refactor vòng lặp game, báo cáo MVP
 
 - **Nhánh:** `codex/refactor-cyber-vanguard`, từ mốc `origin/main` đã có trong repo ở `4270696`. Mốc này có phòng Lumen, bản sửa lưu và gói QA Verdant 3D.

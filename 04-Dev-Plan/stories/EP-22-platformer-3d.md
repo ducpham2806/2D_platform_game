@@ -6,7 +6,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | --- | --- | --- |
 | ST-22-06 | Trạm phản lực, camera 3/4, Kai low-poly và kit địa hình | Hoàn tất bản thử ngày 23/11/2026 |
 | ST-22-07 | Đo tải, FPS và độ rõ điểm đáp của Trạm phản lực trên điện thoại thật | Đang chờ kết quả máy thật |
-| ST-22-08 | Nguồn Blender và GLB của Thorna | Có model và ảnh xem riêng. Còn tích hợp và kiểm trong phòng đấu 3D |
+| ST-22-08 | Model Thorna và trận tập trong đấu trường Verdant 3D | Hoàn tất bản tập 30/11/2026 |
 | ST-22-09 | Trạm phản lực là trang chơi mặc định và duy nhất trong build | Hoàn tất 30/11/2026 |
 
 ## ST-22-06 · Trạm phản lực
@@ -23,10 +23,14 @@ Mở `/` khi Vite đang chạy. Tham số `?gray=1` dùng hình khối, `?q=low`
 - [x] Biểu mẫu ghi mẫu máy, trình duyệt, chất lượng, nhận xét điểm đáp và số lần rơi theo đoạn.
 - [ ] Có báo cáo từ điện thoại thật. [Quy trình đo](../qa/ST-22-07/README.md).
 
-## ST-22-08 · Model Thorna
+## ST-22-08 · Thorna trong đấu trường Verdant
 
 - [x] Nguồn Blender, GLB, điểm xoay tán và dây leo, điểm sáng ở lõi. Model 1.668 tam giác, khoảng 107 KiB. [Tệp nguồn và ảnh model](../../05-Assets/prototype-3d/README.md).
-- [ ] Gắn model vào đấu trường 3D và kiểm gốc chân, tư thế, báo đòn nhìn từ nhiều hướng và lượt chơi lại.
+- [x] Mở `/?arena=thorna` từ bản build. Gắn model theo gốc chân và hướng quay X/Z. Tán, dây và lõi phản ứng theo tư thế chờ, báo đòn, ra đòn, choáng và hạ gục.
+- [x] Kiểm bốn đòn Gai Quạt, Dây Quất, Rễ Trồi và Hoa Nở, vùng báo trên sàn và hướng né từ nhiều góc. Mỗi đòn báo trước ít nhất 0,5 giây.
+- [x] Kiểm tạm dừng, chơi lại, điều khiển bàn phím và Pixel 7 ngang giả lập. Kiểm đường dự phòng khi GLB lỗi.
+
+[QA độc lập và ảnh trong trận](../qa/ST-22-08/README.md).
 
 ## ST-22-09 · Trang chơi mặc định 3D
 

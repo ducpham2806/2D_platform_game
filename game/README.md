@@ -19,6 +19,12 @@ Mở [Trạm phản lực](http://localhost:5173/) qua HTTP. Dùng WASD hoặc p
 - Để đo tải, FPS và khả năng đọc điểm đáp trên điện thoại cùng Wi-Fi, chạy `npm run build` rồi `node scripts/prototype3d-lan.mjs <IPv4-cua-may> 4187`. Mở link in ra và bấm **Kết quả đo** cuối lượt. [Quy trình ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
 - [Bản tập Verdant 3D](../qa/cyber-verdant-3d-rehearsal/README.md) có cách build và chạy riêng.
 
+## Đấu trường Verdant
+
+Chọn **Đấu với Thorna** ở màn đầu hoặc mở [Đấu trường Verdant](http://localhost:5173/?arena=thorna). Dùng cùng phím và nút chạm của Trạm phản lực. Hướng Kai về boss rồi giữ nút bắn. Nhìn vạch và vòng trên sàn để né Gai Quạt, Dây Quất, Rễ Trồi và Hoa Nở. Nhấn P hoặc Esc để tạm dừng và chọn **Chơi lại** để đặt lại trận.
+
+Thông số của trận tập nằm trong [thorna-arena.json](../03-Data/thorna-arena.json).
+
 ## Kiểm tra
 
 ```sh

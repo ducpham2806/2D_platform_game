@@ -5,12 +5,12 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const name = 'prototype3d.json';
-const source = resolve(here, '../../03-Data', name);
+const rooms = ['prototype3d.json', 'thorna-arena.json'];
+const source = resolve(here, '../../03-Data');
 const target = resolve(here, '../public/data');
 
 rmSync(target, { recursive: true, force: true });
 mkdirSync(target, { recursive: true });
 
-copyFileSync(source, join(target, name));
-console.log(`sync-data: ${name} -> public/data`);
+for (const name of rooms) copyFileSync(join(source, name), join(target, name));
+console.log(`sync-data: ${rooms.join(', ')} -> public/data`);

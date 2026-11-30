@@ -31,12 +31,20 @@
           <div class="emblem" aria-hidden="true"><i></i><i></i></div>
           <div>
             <div class="studio">CYBER VANGUARD</div>
-            <div class="room">PHÒNG THỬ 3D</div>
+            <div class="room" id="room-label">PHÒNG THỬ 3D</div>
           </div>
         </div>
         <div class="stats" id="live-stats" hidden>
           <div class="stat"><span>ĐỒNG HỒ</span><output id="time">00:00</output></div>
-          <div class="stat"><span>CHECKPOINT</span><output id="checkpoints">0/2</output></div>
+          <div class="stat" id="checkpoint-stat">
+            <span>CHECKPOINT</span><output id="checkpoints">0/2</output>
+          </div>
+          <div class="stat" id="kai-health" hidden>
+            <span>MÁU KAI</span><output id="kai-hp"></output>
+          </div>
+          <div class="stat" id="thorna-health" hidden>
+            <span>THORNA</span><output id="thorna-hp"></output>
+          </div>
         </div>
         <nav class="menu" aria-label="Điều khiển phiên chơi">
           <button id="pause" type="button" aria-label="Tạm dừng" title="Tạm dừng (P)" hidden>
@@ -48,7 +56,7 @@
       <section class="objective" id="mission" hidden>
         <span class="objective-indicator" aria-hidden="true"></span>
         <div>
-          <div class="objective-label">MỤC TIÊU</div>
+          <div class="objective-label" id="objective-label">MỤC TIÊU</div>
           <strong id="objective-text"></strong>
           <p id="objective-detail"></p>
         </div>
@@ -68,6 +76,7 @@
             Bắt đầu <span aria-hidden="true">↗</span>
           </button>
           <button class="secondary" type="button" id="restart" hidden>Chơi lại</button>
+          <a class="secondary" id="room-switch" href="?arena=thorna" hidden>Đấu với Thorna</a>
           <button class="secondary" type="button" id="measure-open" hidden>Kết quả đo</button>
           <button class="secondary" type="button" id="measure-saved" hidden>Kết quả đã lưu</button>
         </div>

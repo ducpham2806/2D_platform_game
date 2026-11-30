@@ -314,6 +314,12 @@ h1 {
   background: var(--surface);
 }
 
+#room-switch {
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+}
+
 .objective {
   position: absolute;
   bottom: 76px;
@@ -325,6 +331,21 @@ h1 {
   border: 1px solid var(--border);
   border-radius: 9px;
   background: var(--surface);
+}
+
+.objective.warning {
+  border-color: rgb(255 189 110 / 70%);
+}
+
+.objective.warning .objective-label {
+  color: var(--amber);
+}
+
+@media (pointer: fine) {
+  .arena .objective {
+    top: calc(max(var(--top), env(safe-area-inset-top)) + 54px);
+    bottom: auto;
+  }
 }
 
 .objective-indicator {
@@ -512,6 +533,12 @@ kbd {
 
   .objective p {
     display: none;
+  }
+
+  .objective.warning p {
+    display: block;
+    max-width: 26ch;
+    font-size: 11px;
   }
 
   .touch {

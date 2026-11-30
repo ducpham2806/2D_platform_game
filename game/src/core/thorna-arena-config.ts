@@ -1,0 +1,159 @@
+import { ConfigError, num, obj, positiveNum } from './json-check';
+import { parsePrototype3d, type Position3, type Prototype3dConfig } from './prototype3d-config';
+
+export type ThornaAttack = 'thorns' | 'lash' | 'roots' | 'bloom';
+
+interface AttackTiming {
+  warningSec: number;
+  activeSec: number;
+  damage: number;
+}
+
+export interface ThornaArenaConfig {
+  room: Prototype3dConfig;
+  boss: {
+    position: Position3;
+    radius: number;
+    height: number;
+    maxHp: number;
+    playerMaxHp: number;
+    boltDamage: number;
+  };
+  timing: {
+    openingSec: number;
+    recoverySec: number;
+    invulnerabilitySec: number;
+    phaseShiftSec: number;
+    resultSec: number;
+  };
+  attacks: {
+    thorns: AttackTiming & {
+      speed: number;
+      range: number;
+      halfWidth: number;
+      spreadDeg: number;
+      count: number;
+    };
+    lash: AttackTiming & { range: number; halfWidth: number; height: number };
+    roots: AttackTiming & { radius: number; spacing: number; height: number };
+    bloom: AttackTiming & { radius: number; spacing: number; height: number; stunSec: number };
+  };
+}
+
+export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaArenaConfig {
+  const path = 'thornaArena';
+  const o = obj(raw, path);
+  const author = obj(o.boss, `${path}.boss`);
+  const timings = obj(o.timing, `${path}.timing`);
+  const attacks = obj(o.attacks, `${path}.attacks`);
+  const bossNumber = (key: string) => positiveNum(author[key], `${path}.boss.${key}`);
+  const timing = (key: string) => positiveNum(timings[key], `${path}.timing.${key}`);
+  const pointOf = (value: unknown, label: string) => {
+    const at = obj(value, label);
+    return {
+      x: num(at.x, `${label}.x`),
+      y: num(at.y, `${label}.y`),
+      z: num(at.z, `${label}.z`),
+    };
+  };
+  const position = pointOf(author.position, `${path}.boss.position`);
+  const radius = bossNumber('radius');
+  const playerMaxHp = bossNumber('playerMaxHp');
+  const spawn = pointOf(o.spawn, `${path}.spawn`);
+  // Dùng cùng kiểm tra hình học của Trạm phản lực. Điểm hồi sinh nằm tại vị trí xuất phát.
+  const start = { ...spawn, radius: base.radius };
+  const room = parsePrototype3d({
+    ...base,
+    spawn,
+    checkpoints: [{ ...start, id: 'arena-start' }],
+    finish: start,
+    platforms: o.platforms,
+    walls: o.walls,
+    camera: o.camera,
+  });
+
+  if (
+    !room.platforms.some(
+      (p) =>
+        p.y === position.y &&
+        Math.abs(p.x - position.x) + radius <= p.width / 2 &&
+        Math.abs(p.z - position.z) + radius <= p.depth / 2,
+    )
+  ) {
+    throw new ConfigError(`${path}.boss.position: chân boss phải nằm trọn trên sàn`);
+  }
+  if (Math.hypot(spawn.x - position.x, spawn.z - position.z) <= radius + room.radius) {
+    throw new ConfigError(`${path}.spawn: điểm xuất phát chồng lên boss`);
+  }
+
+  function attack(name: ThornaAttack) {
+    const label = `${path}.attacks.${name}`;
+    const spec = obj(attacks[name], label);
+    const field = (key: string) => positiveNum(spec[key], `${label}.${key}`);
+    const warningSec = num(spec.warningSec, `${label}.warningSec`, { min: 0.5 });
+    const damage = field('damage');
+    if (damage >= playerMaxHp || damage > 18) {
+      throw new ConfigError(`${label}.damage: phải ≤ 18 và thấp hơn máu tối đa của Kai`);
+    }
+    return { timing: { warningSec, activeSec: field('activeSec'), damage }, field };
+  }
+
+  const thorns = attack('thorns');
+  const lash = attack('lash');
+  const roots = attack('roots');
+  const bloom = attack('bloom');
+  const count = thorns.field('count');
+  const spreadDeg = thorns.field('spreadDeg');
+  if (!Number.isInteger(count) || count < 3 || count > 9 || spreadDeg >= 180)
+    throw new ConfigError(`${path}.attacks.thorns: cần 3–9 gai và góc quạt dưới 180 độ`);
+  if (bloom.field('spacing') <= 2 * (bloom.field('radius') + room.radius))
+    throw new ConfigError(`${path}.attacks.bloom.spacing: phải để khe né giữa các vùng nguy hiểm`);
+
+  return {
+    room: { ...room, checkpoints: [] },
+    boss: {
+      position,
+      radius,
+      height: bossNumber('height'),
+      maxHp: bossNumber('maxHp'),
+      playerMaxHp,
+      boltDamage: bossNumber('boltDamage'),
+    },
+    timing: {
+      openingSec: timing('openingSec'),
+      recoverySec: timing('recoverySec'),
+      invulnerabilitySec: timing('invulnerabilitySec'),
+      phaseShiftSec: timing('phaseShiftSec'),
+      resultSec: timing('resultSec'),
+    },
+    attacks: {
+      thorns: {
+        ...thorns.timing,
+        count,
+        spreadDeg,
+        speed: thorns.field('speed'),
+        range: thorns.field('range'),
+        halfWidth: thorns.field('halfWidth'),
+      },
+      lash: {
+        ...lash.timing,
+        range: lash.field('range'),
+        halfWidth: lash.field('halfWidth'),
+        height: lash.field('height'),
+      },
+      roots: {
+        ...roots.timing,
+        radius: roots.field('radius'),
+        spacing: roots.field('spacing'),
+        height: roots.field('height'),
+      },
+      bloom: {
+        ...bloom.timing,
+        radius: bloom.field('radius'),
+        spacing: bloom.field('spacing'),
+        height: bloom.field('height'),
+        stunSec: bloom.field('stunSec'),
+      },
+    },
+  };
+}

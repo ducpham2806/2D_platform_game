@@ -1,9 +1,12 @@
 import { parsePrototype3d } from '../core/prototype3d-config';
+import { parseThornaArena, type ThornaArenaConfig } from '../core/thorna-arena-config';
 import { FixedStep } from '../logic/fixed-step';
 import { PrototypeRoom, type Objective3 } from '../logic/prototype3d/room';
+import { ThornaRoom } from '../logic/prototype3d/thorna-room';
 import { PrototypeInput } from './input';
 import { RoomMeasurement } from './measurement';
 import { loadModels } from './models';
+import { loadThornaAsset } from './thorna-asset';
 import { PrototypeView } from './view';
 import './style.css';
 
@@ -15,6 +18,13 @@ const OBJECTIVES: Record<Objective3, readonly [string, string]> = {
   ridge: ['Lên sàn trên', 'Qua khúc cua bên phải rồi nhảy qua hai bục.'],
   exit: ['Tới vòng thoát', 'Theo mũi tên qua vòng cầu đến sàn cuối.'],
 };
+
+const THORNA_CUES = {
+  thorns: ['Gai Quạt', 'Ra khỏi các đường báo hoặc nhảy qua gai.'],
+  lash: ['Dây Quất', 'Nhảy hoặc thoát khỏi dải quét sát sàn.'],
+  roots: ['Rễ Trồi', 'Rời vòng báo hoặc lên bục.'],
+  bloom: ['Hoa Nở', 'Đứng ở khe giữa các vòng hoặc lên bục.'],
+} as const;
 
 function element<T extends HTMLElement>(id: string): T {
   const found = document.getElementById(id);
@@ -32,12 +42,16 @@ const toast = element('toast');
 const time = element('time');
 const liveStats = element('live-stats');
 const checkpoints = element('checkpoints');
+const objectiveLabel = element('objective-label');
 const objective = element('objective-text');
 const detail = element('objective-detail');
 const title = element('brief-title');
 const description = element('brief-description');
 const results = element('results');
 const touch = element('touch');
+const roomSwitch = element<HTMLAnchorElement>('room-switch');
+const kaiHp = element('kai-hp');
+const thornaHp = element('thorna-hp');
 const input = new PrototypeInput(
   element('steer'),
   element('jump'),
@@ -47,13 +61,17 @@ const input = new PrototypeInput(
 const params = new URLSearchParams(location.search);
 const gray = params.get('gray') === '1';
 const low = params.get('q') === 'low';
+const arenaMode = params.get('arena') === 'thorna';
 const measurement =
-  params.get('measure') === '1' ? new RoomMeasurement(low, gray, params.get('session')) : undefined;
+  !arenaMode && params.get('measure') === '1'
+    ? new RoomMeasurement(low, gray, params.get('session'))
+    : undefined;
 const openMeasurement = element<HTMLButtonElement>('measure-open');
 const savedMeasurement = element<HTMLButtonElement>('measure-saved');
 
 let phase: Phase = 'loading';
 let world: PrototypeRoom | undefined;
+let arenaConfig: ThornaArenaConfig | undefined;
 let clock: FixedStep | undefined;
 let view: PrototypeView | undefined;
 let toastUntil = 0;
@@ -67,6 +85,22 @@ function labelTime(seconds: number) {
 
 function setText(node: HTMLElement, value: string) {
   if (node.textContent !== value) node.textContent = value;
+}
+
+function configureRoomLink() {
+  const query = new URLSearchParams();
+  if (!arenaMode) query.set('arena', 'thorna');
+  if (gray) query.set('gray', '1');
+  if (low) query.set('q', 'low');
+  roomSwitch.href = query.size ? `?${query}` : './';
+  if (!arenaMode) return;
+  document.body.classList.add('arena');
+  document.title = 'Cyber Vanguard · Đấu trường Verdant';
+  element('room-label').textContent = 'VERDANT';
+  element('checkpoint-stat').hidden = true;
+  element('kai-health').hidden = false;
+  element('thorna-health').hidden = false;
+  roomSwitch.textContent = 'Về Trạm phản lực';
 }
 
 function phaseTo(value: Phase, error?: string) {
@@ -87,13 +121,28 @@ function phaseTo(value: Phase, error?: string) {
   restart.hidden = value !== 'paused';
   openMeasurement.hidden = !measurement || (value !== 'paused' && value !== 'finished');
   savedMeasurement.hidden = (value !== 'ready' && value !== 'error') || !measurement?.savedReport;
+  roomSwitch.hidden =
+    !!measurement ||
+    !(value === 'ready' || value === 'finished' || (arenaMode && value === 'error'));
   toast.hidden = true;
   if (live) return;
+  const finished: readonly [string, string, string] =
+    world instanceof ThornaRoom
+      ? world.outcome === 'victory'
+        ? ['Đã hạ Thorna', 'Kai đã vượt qua trận đấu ở Verdant.', 'Chơi lại']
+        : ['Kai gục ngã', 'Thử lại và né ra ngoài vùng báo đòn.', 'Chơi lại']
+      : ['Đã tới đích', 'Hoàn thành tuyến vượt chướng ngại của Kai.', 'Chơi lại'];
   const headings = {
     loading: ['Trạm phản lực', 'Đang nạp phòng thử…', ''],
-    ready: ['Trạm phản lực', 'Nhảy qua các bục, bắn mở cổng và tới vòng thoát.', 'Bắt đầu'],
+    ready: arenaMode
+      ? [
+          'Đấu trường Verdant',
+          'Bắn hạ Thorna bằng Arc Cannon. Quan sát tín hiệu trên sàn rồi né theo chiều sâu.',
+          'Bắt đầu',
+        ]
+      : ['Trạm phản lực', 'Nhảy qua các bục, bắn mở cổng và tới vòng thoát.', 'Bắt đầu'],
     paused: ['Tạm dừng', 'Kai đang đợi tại vị trí hiện tại.', 'Tiếp tục'],
-    finished: ['Đã tới đích', 'Hoàn thành tuyến vượt chướng ngại của Kai.', 'Chơi lại'],
+    finished,
     error: ['Không mở được phòng', error ?? 'Có lỗi khi nạp phòng thử.', 'Thử lại'],
   } as const;
   const [header, copy, button] = headings[value];
@@ -109,7 +158,7 @@ function phaseTo(value: Phase, error?: string) {
 
 function start() {
   if (!world) return;
-  world = new PrototypeRoom(world.config);
+  world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(world.config);
   view?.reset();
   measurement?.restart();
   lastObjective = undefined;
@@ -128,6 +177,25 @@ function announce(text: string, now: number) {
   toastUntil = now + 1350;
 }
 
+function updateArenaHud(arena: ThornaRoom) {
+  const { boss } = arena;
+  setText(kaiHp, `${arena.playerHp}/${arena.playerMaxHp}`);
+  setText(thornaHp, `${boss.hp}/${boss.maxHp}`);
+  const cue =
+    boss.attack && (boss.state === 'telegraph' || boss.state === 'active')
+      ? THORNA_CUES[boss.attack]
+      : undefined;
+  mission.classList.toggle('warning', cue !== undefined);
+  setText(objectiveLabel, cue ? (boss.state === 'active' ? 'ĐANG RA ĐÒN' : 'BÁO ĐÒN') : 'MỤC TIÊU');
+  const [goal, description] =
+    cue ??
+    (boss.state === 'stunned'
+      ? ['Thorna choáng', 'Bắn vào lõi khi Thorna đứng yên.']
+      : ['Đấu với Thorna', 'Hướng Kai về Thorna rồi bắn bằng Arc Cannon.']);
+  setText(objective, goal);
+  setText(detail, description);
+}
+
 function frame(now: number) {
   const dt = Math.min(0.08, (now - (lastFrame || now)) / 1000);
   lastFrame = now;
@@ -143,7 +211,8 @@ function frame(now: number) {
 
     setText(time, labelTime(world.elapsed));
     setText(checkpoints, `${world.checkpoint + 1}/${world.config.checkpoints.length}`);
-    if (lastObjective !== world.objective) {
+    if (world instanceof ThornaRoom) updateArenaHud(world);
+    else if (lastObjective !== world.objective) {
       const [goal, description] = OBJECTIVES[world.objective];
       objective.textContent = goal;
       detail.textContent = description;
@@ -209,18 +278,24 @@ function resize() {
 
 async function boot() {
   const base = new URL('./', location.href);
+  configureRoomLink();
   try {
-    const [raw, models] = await Promise.all([
-      fetch(new URL('data/prototype3d.json', base)).then(async (response) => {
-        if (!response.ok) throw new Error('Không đọc được dữ liệu phòng thử.');
-        return response.json() as Promise<unknown>;
-      }),
+    const loadConfig = async (name: string): Promise<unknown> => {
+      const response = await fetch(new URL(`data/${name}.json`, base));
+      if (!response.ok) throw new Error('Không đọc được dữ liệu phòng thử.');
+      return response.json() as Promise<unknown>;
+    };
+    const [raw, models, rawArena, thorna] = await Promise.all([
+      loadConfig('prototype3d'),
       gray ? undefined : loadModels(new URL('assets/prototype3d/', base)),
+      arenaMode ? loadConfig('thorna-arena') : undefined,
+      arenaMode && !gray ? loadThornaAsset(base.href) : undefined,
     ]);
     const config = parsePrototype3d(raw);
-    world = new PrototypeRoom(config);
-    clock = new FixedStep(config.stepSec * 1000, 5);
-    view = new PrototypeView(canvas, config, models, low);
+    arenaConfig = arenaMode ? parseThornaArena(rawArena, config) : undefined;
+    world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(config);
+    clock = new FixedStep(world.config.stepSec * 1000, 5);
+    view = new PrototypeView(canvas, world.config, models, low, arenaMode ? { thorna } : undefined);
     resize();
     element('view-mode').hidden = !gray;
     phaseTo('ready');
@@ -228,6 +303,7 @@ async function boot() {
       Object.assign(window, {
         cv3d: () => {
           const w = world!;
+          const arena = w instanceof ThornaRoom ? w : undefined;
           return {
             phase,
             gray,
@@ -245,6 +321,21 @@ async function boot() {
             relayPowered: w.relayPowered,
             aimingAtRelay: w.aimingAtRelay,
             finished: w.finished,
+            ...(arena && {
+              boss: {
+                ...arena.boss,
+                position: { ...arena.boss.position },
+                facing: { ...arena.boss.facing },
+              },
+              zones: arena.zones.map((zone) => ({ ...zone })),
+              thorns: arena.thorns.map((thorn) => ({
+                id: thorn.id,
+                position: { ...thorn.position },
+              })),
+              playerHp: arena.playerHp,
+              outcome: arena.outcome,
+              arenaPose: view?.thornaSnapshot,
+            }),
           };
         },
       });

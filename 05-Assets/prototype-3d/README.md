@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [kai.blend](kai.blend) | [kai.glb](../../game/public/assets/prototype3d/kai.glb) | Kai low-poly, 2.020 tam giác, 11 xương, điểm `Muzzle` và bảy clip `Idle`, `Run`, `Jump`, `Fall`, `Land`, `Dash`, `Shoot` |
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
-| [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Mẫu chờ tích hợp vào đấu trường 3D. |
+| [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -26,4 +26,4 @@ Thorna dùng gốc chân, GLB hướng +Z và cao 3,15 đơn vị. `ThornaCrown`
 blender --background --python 05-Assets/prototype-3d/build_thorna.py
 ```
 
-[Ảnh xem riêng model Thorna](thorna-goc-3-4.png) dùng cùng GLB, render ở góc trực giao 3/4. [Trạm phản lực](../../game/README.md) dùng Kai và kit địa hình.
+[Ảnh xem riêng model Thorna](thorna-goc-3-4.png) dùng cùng GLB, render ở góc trực giao 3/4. [Ảnh trong trận Verdant](../../04-Dev-Plan/qa/ST-22-08/README.md) cho thấy hoạt ảnh và vùng báo trên sàn. [Trạm phản lực](../../game/README.md) dùng Kai và kit địa hình.

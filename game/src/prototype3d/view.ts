@@ -2,8 +2,12 @@ import * as THREE from 'three';
 import type { Marker3, Prototype3dConfig } from '../core/prototype3d-config';
 import { segmentHit } from '../logic/prototype3d/geometry';
 import type { PrototypeRoom } from '../logic/prototype3d/room';
+import { ThornaRoom } from '../logic/prototype3d/thorna-room';
 import { KaiActor, type Models3d } from './models';
 import { makeTerrain } from './terrain';
+import { ThornaActor } from './thorna-actor';
+import type { ThornaAsset } from './thorna-asset';
+import { ThornaSignals } from './thorna-signals';
 
 const MINT = 0x72f0db;
 const AMBER = 0xffbd6e;
@@ -118,6 +122,30 @@ function playerShadow() {
   return shadow;
 }
 
+function makeCourse(scene: THREE.Scene, config: Prototype3dConfig) {
+  const gate = makeGate(config.gate);
+  const relay = makeRelay(config.relay);
+  const checkpoints = config.checkpoints.map((p) => pad(p, MINT));
+  const exit = pad(config.finish, AMBER);
+  exit.fixture.scale.setScalar(1.66);
+  const finishArch = gate.gate.clone();
+  const panel = finishArch.children.at(-1);
+  if (panel) finishArch.remove(panel);
+  finishArch.position.set(config.finish.x, config.finish.y, config.finish.z - 0.7);
+  finishArch.scale.set(0.6, 0.88, 0.8);
+  scene.add(gate.gate, relay.root, ...checkpoints.map((p) => p.fixture), exit.fixture, finishArch);
+  return { gate, relay, checkpoints, exit };
+}
+
+function makeThorna(scene: THREE.Scene, model: ThornaAsset | undefined) {
+  const actor = new ThornaActor(model);
+  const signals = new ThornaSignals();
+  const shadow = playerShadow();
+  shadow.scale.set(1.8, 1.72, 1);
+  scene.add(actor.root, signals.root, shadow);
+  return { actor, signals, shadow };
+}
+
 export class PrototypeView {
   readonly renderer: THREE.WebGLRenderer;
   readonly scene = new THREE.Scene();
@@ -126,10 +154,8 @@ export class PrototypeView {
   private readonly candidate = new THREE.Vector3();
   private readonly followOffset: THREE.Vector3;
   private readonly actor: KaiActor;
-  private readonly gate: ReturnType<typeof makeGate>;
-  private readonly relay: ReturnType<typeof makeRelay>;
-  private readonly checkpoints: ReturnType<typeof pad>[];
-  private readonly exit: ReturnType<typeof pad>;
+  private readonly course?: ReturnType<typeof makeCourse>;
+  private readonly thorna?: ReturnType<typeof makeThorna>;
   private readonly shadow = playerShadow();
   private readonly landing = ring(0.53, 0.035, MINT);
   private readonly boltMeshes = new Map<number, THREE.Mesh>();
@@ -145,6 +171,7 @@ export class PrototypeView {
     private readonly config: Prototype3dConfig,
     model: Models3d | undefined,
     private readonly low: boolean,
+    arena?: { thorna: ThornaAsset | undefined },
   ) {
     this.renderer = new THREE.WebGLRenderer({
       canvas,
@@ -153,9 +180,9 @@ export class PrototypeView {
     });
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.23;
-    this.scene.background = new THREE.Color(model ? 0x152d3d : 0x1d2d3a);
-    this.scene.fog = new THREE.FogExp2(this.scene.background, 0.035);
-    this.scene.add(new THREE.HemisphereLight(0xc2f9ff, 0x447176, 2.15));
+    this.scene.background = new THREE.Color(arena ? 0x112722 : model ? 0x152d3d : 0x1d2d3a);
+    this.scene.fog = new THREE.FogExp2(this.scene.background, arena ? 0.027 : 0.035);
+    this.scene.add(new THREE.HemisphereLight(0xc2f9ff, 0x447176, arena ? 1.64 : 2.15));
     const key = new THREE.DirectionalLight(0xffe5ce, 2.25);
     key.position.set(-12, 18, 5);
     const fill = new THREE.DirectionalLight(0x58e8d5, 1.1);
@@ -169,28 +196,11 @@ export class PrototypeView {
       Math.cos(yaw) * config.camera.distance,
     );
 
-    makeTerrain(this.scene, config, model?.kit);
+    makeTerrain(this.scene, config, model?.kit, arena !== undefined);
     this.actor = new KaiActor(model?.kai);
-    this.gate = makeGate(config.gate);
-    this.relay = makeRelay(config.relay);
-    this.checkpoints = config.checkpoints.map((p) => pad(p, MINT));
-    this.exit = pad(config.finish, AMBER);
-    this.exit.fixture.scale.setScalar(1.66);
-    const finishArch = this.gate.gate.clone();
-    const panel = finishArch.children.at(-1);
-    if (panel) finishArch.remove(panel);
-    finishArch.position.set(config.finish.x, config.finish.y, config.finish.z - 0.7);
-    finishArch.scale.set(0.6, 0.88, 0.8);
-    this.scene.add(
-      this.actor.root,
-      this.gate.gate,
-      this.relay.root,
-      ...this.checkpoints.map((p) => p.fixture),
-      this.exit.fixture,
-      finishArch,
-      this.shadow,
-      this.landing,
-    );
+    if (arena) this.thorna = makeThorna(this.scene, arena.thorna);
+    else this.course = makeCourse(this.scene, config);
+    this.scene.add(this.actor.root, this.shadow, this.landing);
     this.landing.material.depthWrite = false;
   }
 
@@ -205,7 +215,18 @@ export class PrototypeView {
     this.lastReset = true;
   }
 
+  get thornaSnapshot() {
+    const encounter = this.thorna;
+    if (!encounter) return undefined;
+    return {
+      ...encounter.actor.snapshot,
+      visibleZones: encounter.signals.visibleZones,
+      visibleThorns: encounter.signals.visibleThorns,
+    };
+  }
+
   render(world: PrototypeRoom, dt: number, time: number, preview: boolean) {
+    const arena = world instanceof ThornaRoom ? world : undefined;
     const snap = this.lastReset || (this.lastFalls !== world.falls && world.respawnLeft <= 0);
     if (world.respawnLeft <= 0) this.lastFalls = world.falls;
     this.lastReset = false;
@@ -213,28 +234,51 @@ export class PrototypeView {
       world,
       dt,
       snap,
-      preview ? this.config.camera.yawDeg * RADIANS + 0.22 : undefined,
+      preview && !arena ? this.config.camera.yawDeg * RADIANS + 0.22 : undefined,
     );
-    this.follow(world, dt, snap, preview);
+    this.follow(world, dt, snap, preview, arena?.boss.position);
     this.updateFixtures(world, dt, time);
     this.updateBolts(world);
+    if (arena && this.thorna) {
+      const { actor, signals, shadow } = this.thorna;
+      const { x, y, z } = arena.boss.position;
+      actor.update(arena.boss, arena.elapsed, dt, snap, preview);
+      signals.update(arena);
+      shadow.position.set(x, y + 0.019, z);
+      shadow.material.opacity = arena.boss.state === 'dead' ? 0.55 : 1;
+    }
     this.renderer.render(this.scene, this.camera);
   }
 
-  private follow(world: PrototypeRoom, dt: number, snap: boolean, preview: boolean) {
+  private follow(
+    world: PrototypeRoom,
+    dt: number,
+    snap: boolean,
+    preview: boolean,
+    opponent?: ThornaRoom['boss']['position'],
+  ) {
     const { x, y, z } = world.position;
     const settings = this.config.camera;
     const depth = settings.lookAhead;
     const lookY = world.respawnLeft > 0 ? this.focus.y : y + settings.lookHeight;
     this.candidate.set(x + world.facing.x * depth, lookY, z + world.facing.z * depth);
-    if (preview) {
+    let zoom = 1;
+    if (opponent) {
+      this.candidate.set(
+        (x + opponent.x) / 2,
+        opponent.y + settings.lookHeight,
+        (z + opponent.z) / 2,
+      );
+      zoom +=
+        (Math.max(0, Math.hypot(x - opponent.x, z - opponent.z) - 5) * 0.56) / settings.distance;
+    } else if (preview) {
       const yaw = settings.yawDeg * RADIANS;
       this.candidate.x -= 2.85 * Math.cos(yaw);
       this.candidate.z += 2.85 * Math.sin(yaw);
     }
-    if (snap) this.candidate.y = y + settings.lookHeight;
+    if (snap && !opponent) this.candidate.y = y + settings.lookHeight;
     this.focus.lerp(this.candidate, snap ? 1 : 1 - Math.exp(-settings.follow * dt));
-    this.candidate.copy(this.focus).add(this.followOffset);
+    this.candidate.copy(this.focus).addScaledVector(this.followOffset, zoom);
     let nearest = 1;
     for (const box of world.obstacles) {
       const hit = segmentHit(this.focus, this.candidate, box);
@@ -245,21 +289,24 @@ export class PrototypeView {
   }
 
   private updateFixtures(world: PrototypeRoom, dt: number, time: number) {
-    const active = world.relayPowered;
-    const open = active ? this.config.gate.height + 0.15 : 0;
-    this.gate.block.position.y += (open - this.gate.block.position.y) * (1 - Math.exp(-12 * dt));
-    this.relay.decoration.rotation.y = time * 1.6;
-    this.relay.decoration.rotation.x = 0.16 * Math.sin(time * 2.2);
-    this.relay.body.material.color.setHex(active ? MINT : AMBER);
-    this.relay.body.material.emissive.setHex(active ? 0x239a87 : 0x9b441a);
-    this.relay.brace.material.color.setHex(active ? MINT : world.aimingAtRelay ? 0xfff5d6 : AMBER);
     const pulse = 0.78 + Math.sin(time * 3.4) * 0.19;
-    this.relay.brace.scale.setScalar(world.aimingAtRelay ? 1.12 : 1);
-    for (const [i, p] of this.checkpoints.entries()) {
-      p.outline.material.opacity = i <= world.checkpoint ? 0.96 : pulse * 0.64;
-      p.inner.material.opacity = i <= world.checkpoint ? 0.85 : 0.35;
+    if (this.course) {
+      const { gate, relay, checkpoints, exit } = this.course;
+      const active = world.relayPowered;
+      const open = active ? this.config.gate.height + 0.15 : 0;
+      gate.block.position.y += (open - gate.block.position.y) * (1 - Math.exp(-12 * dt));
+      relay.decoration.rotation.y = time * 1.6;
+      relay.decoration.rotation.x = 0.16 * Math.sin(time * 2.2);
+      relay.body.material.color.setHex(active ? MINT : AMBER);
+      relay.body.material.emissive.setHex(active ? 0x239a87 : 0x9b441a);
+      relay.brace.material.color.setHex(active ? MINT : world.aimingAtRelay ? 0xfff5d6 : AMBER);
+      relay.brace.scale.setScalar(world.aimingAtRelay ? 1.12 : 1);
+      for (const [i, p] of checkpoints.entries()) {
+        p.outline.material.opacity = i <= world.checkpoint ? 0.96 : pulse * 0.64;
+        p.inner.material.opacity = i <= world.checkpoint ? 0.85 : 0.35;
+      }
+      exit.outline.material.opacity = pulse;
     }
-    this.exit.outline.material.opacity = pulse;
 
     const landing = world.landingY;
     const p = world.position;

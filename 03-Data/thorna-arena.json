@@ -1,0 +1,113 @@
+{
+  "spawn": { "x": 0, "y": 0, "z": 3.7 },
+  "platforms": [
+    {
+      "id": "verdant-floor",
+      "kind": "floor",
+      "x": 0,
+      "y": 0,
+      "z": -0.7,
+      "width": 17,
+      "depth": 18
+    },
+    {
+      "id": "west-ledge",
+      "kind": "platform",
+      "x": -5.5,
+      "y": 0.8,
+      "z": 0.8,
+      "width": 2.65,
+      "depth": 2.9
+    },
+    {
+      "id": "east-ledge",
+      "kind": "platform",
+      "x": 5.4,
+      "y": 0.85,
+      "z": -1.9,
+      "width": 2.65,
+      "depth": 3.1
+    }
+  ],
+  "walls": [
+    {
+      "x": -8.48,
+      "y": 0,
+      "z": -0.7,
+      "width": 0.36,
+      "depth": 18,
+      "height": 0.52
+    },
+    {
+      "x": 8.48,
+      "y": 0,
+      "z": -0.7,
+      "width": 0.36,
+      "depth": 18,
+      "height": 0.52
+    },
+    { "x": 0, "y": 0, "z": -9.68, "width": 17, "depth": 0.36, "height": 0.52 },
+    { "x": 0, "y": 0, "z": 8.28, "width": 17, "depth": 0.36, "height": 0.52 }
+  ],
+  "camera": {
+    "yawDeg": 30,
+    "height": 9.2,
+    "distance": 12.4,
+    "fovDeg": 49,
+    "lookHeight": 0.72,
+    "lookAhead": 0.9,
+    "follow": 7
+  },
+  "boss": {
+    "position": { "x": 0, "y": 0, "z": -3.9 },
+    "radius": 1.02,
+    "height": 2.65,
+    "maxHp": 250,
+    "playerMaxHp": 100,
+    "boltDamage": 4
+  },
+  "timing": {
+    "openingSec": 0.8,
+    "recoverySec": 0.75,
+    "phaseShiftSec": 0.6,
+    "invulnerabilitySec": 0.7,
+    "resultSec": 1.05
+  },
+  "attacks": {
+    "thorns": {
+      "warningSec": 0.65,
+      "activeSec": 1.25,
+      "damage": 12,
+      "speed": 9,
+      "range": 11.25,
+      "halfWidth": 0.19,
+      "spreadDeg": 60,
+      "count": 5
+    },
+    "lash": {
+      "warningSec": 0.72,
+      "activeSec": 0.32,
+      "damage": 15,
+      "range": 6,
+      "halfWidth": 1.15,
+      "height": 0.72
+    },
+    "roots": {
+      "warningSec": 0.8,
+      "activeSec": 0.72,
+      "damage": 15,
+      "radius": 0.84,
+      "spacing": 1.7,
+      "height": 1.65
+    },
+    "bloom": {
+      "warningSec": 1.25,
+      "activeSec": 0.85,
+      "damage": 18,
+      "radius": 0.88,
+      "spacing": 2.55,
+      "height": 1.7,
+      "stunSec": 2
+    }
+  }
+}
