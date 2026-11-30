@@ -6,7 +6,7 @@
 
 | Thành phần                                      | Trách nhiệm                                                                                      |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `prototype-3d.html`                             | Trang vào Trạm phản lực, HUD, hướng dẫn và nút cảm ứng                                           |
+| `index.html`                                    | Điểm vào duy nhất của bản build, gồm Trạm phản lực, HUD, hướng dẫn và nút cảm ứng                |
 | `src/prototype3d/main.ts`                       | Khởi tạo phòng, vòng lặp, trạng thái bắt đầu, tạm dừng, kết thúc và thử lại                      |
 | `src/prototype3d/input.ts`                      | Bàn phím và Pointer Events. Chuyển điều hướng màn hình thành hướng di chuyển X/Z theo góc camera |
 | `src/prototype3d/view.ts`                       | Cảnh Three.js, camera bám góc 3/4, mesh môi trường, hiệu ứng và mặt đáp                          |

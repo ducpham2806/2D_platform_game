@@ -28,8 +28,8 @@ export default tseslint.config(
     },
   },
   {
-    // Chỉ src/logic và src/core bị cấm import Phaser; scene và lớp hiển thị thì được.
-    files: ['src/scenes/**/*.ts', 'src/main.ts', 'src/core/phaser-*.ts'],
+    // Các scene giữ adapter Phaser để chạy kiểm thử hồi quy.
+    files: ['src/scenes/**/*.ts', 'src/core/phaser-*.ts'],
     rules: { 'no-restricted-imports': 'off' },
   },
 );

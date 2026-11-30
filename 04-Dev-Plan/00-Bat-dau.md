@@ -3,7 +3,7 @@
 ## Mốc hiện tại
 
 - Cyber Vanguard là action-platformer 3D. Kai đi theo chiều sâu, camera phối cảnh bám góc 3/4. [Quyết định kỹ thuật](adr/ADR-003-platformer-3d-threejs.md).
-- [Trạm phản lực](../game/README.md) đã chạy trọn tuyến với bàn phím và cảm ứng giả lập. [Bản tập Verdant](../qa/cyber-verdant-3d-rehearsal/README.md) có tuyến riêng cho V-B, V-C, Bramble và V-D.
+- Trang gốc mở thẳng [Trạm phản lực](../game/README.md). Đã chạy trọn tuyến với bàn phím và cảm ứng giả lập. [Bản tập Verdant](../qa/cyber-verdant-3d-rehearsal/README.md) có tuyến riêng cho V-B, V-C, Bramble và V-D.
 - Kai, kit địa hình và model Thorna có nguồn Blender và GLB. [Gói asset và manifest](../05-Assets/prototype-3d/README.md). Thorna còn chờ tích hợp vào đấu trường 3D.
 
 ## Việc đang chờ

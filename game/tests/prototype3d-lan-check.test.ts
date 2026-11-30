@@ -20,7 +20,7 @@ function runCheck(corrupt?: 'page' | 'data' | 'model') {
     const old = join(existing, 'previous-report.jsonl');
     writeFileSync(old, '{"synthetic":"previous"}\n');
     writeFileSync(
-      join(root, 'dist', 'prototype-3d.html'),
+      join(root, 'dist', 'index.html'),
       corrupt === 'page' ? '<html></html>' : '<button id="measure-save"></button>',
     );
     writeFileSync(
@@ -57,7 +57,7 @@ function runCheck(corrupt?: 'page' | 'data' | 'model') {
 }
 
 describe('ST-22-07 LAN preflight CLI', () => {
-  it('uses the real HTTP receiver and leaves existing reports alone', () => {
+  it('verifies the 3D root, the previous LAN URL and the HTTP receiver without touching reports', () => {
     const result = runCheck();
     expect(result.stderr).toBe('');
     expect(result.status).toBe(0);

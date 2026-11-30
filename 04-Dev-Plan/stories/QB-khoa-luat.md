@@ -2,7 +2,7 @@
 
 - **Nguồn:** `01-GDD/17-Quy-tac-bien.md` mục 17 (mỗi luật nhãn Code phải có test mang mã luật) và mục 18 (việc nhỏ ưu tiên, trước EP mới); `04-Dev-Plan/00-Bat-dau.md` việc code 3.
 - **Ưu tiên:** P1 · **Trạng thái:** DONE (15/11/2026) · **Phụ thuộc:** không
-- **Bằng chứng:** [x] Logic (Vitest `tests/qb-rules.test.ts`, 18 test) [x] Visual (chữ tab Module, `04-Dev-Plan/qa/QB-khoa-luat/`) [x] `npm run gate-flow` đạt (camera dùng chung với bản thử G1)
+- **Bằng chứng:** [x] Logic (Vitest `tests/qb-rules.test.ts`, 18 test) [x] Visual (chữ tab Module, `04-Dev-Plan/qa/QB-khoa-luat/`) [x] Kiểm luồng lúc bàn giao
 
 ## 1. User Story
 

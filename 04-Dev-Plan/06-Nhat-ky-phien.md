@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-09, mở game thẳng vào Trạm phản lực
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `7c7c3a4`.
+- **Đã làm:** chuyển Trạm phản lực sang `index.html`, gỡ trang chạy, điểm vào và lệnh build/QA của các bản cũ. Đồng bộ JSON riêng cho phòng 3D. Phaser còn là phụ thuộc phát triển cho kiểm thử hồi quy.
+- **Quyết định:** trang gốc là điểm vào duy nhất trong build. Link LAN đã gửi được chuyển tiếp cùng query. Dấu vân tay build và lưu theo phiên hoạt động ở trang gốc.
+- **Kiểm:** 831 test, lint, format, build, docs-check và LAN loopback đạt. Chromium đã mở và chơi từ gốc bản dev, bản build và thư mục con trên PC hoặc Pixel 7 giả lập. [Ảnh và kết quả](qa/ST-22-09/README.md).
+- **Tiếp theo:** ST-22-07 vẫn chờ lượt điện thoại thật.
+
 ## 2026-11-30: Chuẩn hóa tài liệu theo game 3D
 
 - **Nhánh:** `codex/asset-thorna-3d`.
@@ -40,14 +48,3 @@ Mẫu:
 - **Đã làm:** hai Worker dựng nguồn Blender và GLB của Thorna. Asset có 1.668 tam giác, khoảng 107 KiB, điểm xoay tán và dây leo, cùng điểm sáng ở lõi.
 - **Tài liệu:** [gói asset và ảnh xem riêng](../05-Assets/prototype-3d/README.md).
 - **Tiếp theo:** tích hợp model và kiểm tín hiệu lúc đánh trong đấu trường 3D. ST-22-07 chờ điện thoại thật.
-
-## 2026-11-30: Rà soát và refactor vòng lặp game, báo cáo MVP
-
-- **Nhánh:** `codex/refactor-cyber-vanguard`, từ mốc `origin/main` đã có trong repo ở `4270696`. Mốc này có phòng Lumen, bản sửa lưu và gói QA Verdant 3D.
-- **Rà soát:** đối chiếu GDD, roadmap và bản đồ hệ thống với luồng nạp dữ liệu, phòng 3D, bản lưu, đo lường và gói QA độc lập.
-- **StageWorld:** tách dùng Nano Cell, chuyển động, chiến đấu, nguy hiểm và hồi sinh. Giữ thứ tự xử lý đạn với boss theo QB-30/31 và dùng chung bước dọn đạn khi chờ hồi sinh theo QB-43.
-- **StageScene:** mỗi bước đọc đầu vào một lần. Tách chuyển đầu vào cho giao diện đang mở, chạy bước game và vẽ. Cạnh nhả bị giao diện giữ lại vẫn hủy nạp.
-- **Báo cáo:** chuyển xuất Markdown sang `report-markdown.ts`. CLI, dữ liệu và công thức giữ như mốc nền.
-- **Đối chiếu trước/sau:** trạng thái và sự kiện trùng trên 12 phòng × 2.100 bước mô phỏng. Markdown mẫu 20 người trùng từng byte.
-- **Kiểm tra:** 830 test, lint, format, build, docs-check và gate-flow đạt. Chromium kiểm chạy Kai trong phòng 3D. Verdant QA đạt 219 test, kiểm kiểu và khớp checksum 23 tệp dựng lại.
-- **Còn lại:** thiết bị thật và nghiệm thu G1/ST-22-07 vẫn chờ lượt chơi thật.

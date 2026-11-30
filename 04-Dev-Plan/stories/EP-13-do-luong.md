@@ -47,7 +47,7 @@
 - [x] **AC-4 (lô, QB-151):** lô ≤ 100 sự kiện, ≤ 24 KB; chưa `ack` thì cắt lại trả đúng lô cũ dù có sự kiện mới; lưu rồi nạp lại giữ trạng thái; gộp hàng đợi trùng không nhân đôi.
 - [x] **AC-5 (bộ ghi):** `n` tăng dần, sự kiện bị bỏ không tốn `n`; `strict` ném lỗi; làm tròn giây 0,1, tỉ lệ 0,001; sự kiện > 2 KB bị bỏ; tắt gửi xóa sạch và ngừng; lỗi lặp ghi bù và giới hạn 20 bản ghi; gói xuất hợp lệ, chỉ ASCII.
 - [x] **AC-6 (dữ liệu):** `telemetry.json` hợp lệ, ưu tiên đủ mọi sự kiện; bộ kiểm báo lỗi cho phân số ngoài (0; 1], lô quá lớn, ưu tiên thiếu/lạ/sai, schema, `buildTimeRatio`, sự kiện lớn nhất không vừa lô; file lỗi hoặc thiếu thì game vẫn nạp được.
-- [x] **AC-7 (hiệu năng):** `log()` stringify một lần, cộng dồn byte, không đụng kho; bản thường chưa gọi lõi nên không đổi gì lúc chạy (`npm run gate-flow` đạt).
+- [x] **AC-7 (hiệu năng):** `log()` stringify một lần, cộng dồn byte, không đụng kho; bản thường chưa gọi lõi nên không đổi gì lúc chạy ở đợt kiểm khi bàn giao.
 
 ### 5. Ghi chú cho Story sau
 

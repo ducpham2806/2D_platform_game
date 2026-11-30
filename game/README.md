@@ -12,10 +12,10 @@ npm ci
 npm run dev
 ```
 
-Mở [Trạm phản lực](http://localhost:5173/prototype-3d.html) qua HTTP. Dùng WASD hoặc phím mũi tên để chạy theo góc camera, Space để nhảy, Shift để lướt, J để bắn và P hoặc Esc để tạm dừng. Trên điện thoại xoay ngang và dùng cần ảo cùng các nút trên màn hình.
+Mở [Trạm phản lực](http://localhost:5173/) qua HTTP. Dùng WASD hoặc phím mũi tên để chạy theo góc camera, Space để nhảy, Shift để lướt, J để bắn và P hoặc Esc để tạm dừng. Trên điện thoại xoay ngang và dùng cần ảo cùng các nút trên màn hình.
 
 - Thêm `?gray=1` để xem mặt đáp và thể tích va chạm bằng hình khối, hoặc `?q=low` để giảm chất lượng vẽ.
-- Để thử bản build trên Mac, chạy `npm run build` rồi `npm run preview -- --host 127.0.0.1 --port 4186`. Mở [Trạm phản lực trên bản build](http://127.0.0.1:4186/prototype-3d.html).
+- Để thử bản build trên Mac, chạy `npm run build` rồi `npm run preview -- --host 127.0.0.1 --port 4188 --strictPort`. Mở [Trạm phản lực trên bản build](http://127.0.0.1:4188/).
 - Để đo tải, FPS và khả năng đọc điểm đáp trên điện thoại cùng Wi-Fi, chạy `npm run build` rồi `node scripts/prototype3d-lan.mjs <IPv4-cua-may> 4187`. Mở link in ra và bấm **Kết quả đo** cuối lượt. [Quy trình ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
 - [Bản tập Verdant 3D](../qa/cyber-verdant-3d-rehearsal/README.md) có cách build và chạy riêng.
 
@@ -30,6 +30,8 @@ npm run docs-check
 ```
 
 Sau khi build, dùng [kịch bản Trạm phản lực](../04-Dev-Plan/qa/ST-22-06/README.md) để kiểm bàn phím và cảm ứng giả lập.
+
+`dist/index.html` là trang chơi duy nhất. GitHub Pages và các site đặt dưới thư mục con mở trực tiếp từ gốc site.
 
 ## Dữ liệu và asset
 

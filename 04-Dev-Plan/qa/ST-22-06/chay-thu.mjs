@@ -36,7 +36,7 @@ try {
   const photo = (name) =>
     page.screenshot({ path: join(shotDir, `${mode}-${name}.png`) });
   const query = touch ? "?q=low&debug=1" : "?debug=1";
-  await page.goto(`http://127.0.0.1:${port}/prototype-3d.html${query}`);
+  await page.goto(`http://127.0.0.1:${port}/${query}`);
   await page.waitForFunction(
     () => window.cv3d?.().phase === "ready" && window.cv3d().camera[1] > 0,
   );
@@ -231,7 +231,7 @@ try {
 
   if (!touch) {
     await page.goto(
-      `http://127.0.0.1:${port}/prototype-3d.html?gray=1&debug=1`,
+      `http://127.0.0.1:${port}/?gray=1&debug=1`,
     );
     await page.waitForFunction(
       () => window.cv3d?.().phase === "ready" && window.cv3d().camera[1] > 0,

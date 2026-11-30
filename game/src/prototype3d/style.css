@@ -181,28 +181,16 @@ a:focus-visible {
   margin-left: auto;
 }
 
-.menu button,
-.back {
+.menu button {
   display: grid;
+  width: 42px;
   min-height: 42px;
   place-items: center;
   border: 1px solid var(--border);
   border-radius: 8px;
   color: #eff7f6;
   background: var(--surface);
-  text-decoration: none;
   cursor: pointer;
-}
-
-.menu button {
-  width: 42px;
-}
-
-.back {
-  padding-inline: 12px;
-  font-size: 12px;
-  font-weight: 650;
-  white-space: nowrap;
 }
 
 .pause-icon {
@@ -491,13 +479,9 @@ kbd {
     font-size: 14px;
   }
 
-  .menu button,
-  .back {
+  .menu button {
+    width: 44px;
     min-height: 44px;
-  }
-
-  .back {
-    padding-inline: 8px;
   }
 
   .briefing {

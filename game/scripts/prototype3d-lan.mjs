@@ -80,13 +80,27 @@ function saveReport(report) {
 
 const serve = () =>
   preview({
-    preview: { host, port, strictPort: true },
+    preview: {
+      host,
+      port,
+      strictPort: true,
+      headers: { 'Cache-Control': 'no-store' },
+    },
     plugins: [
       {
         name: 'prototype3d-lan-report',
         configurePreviewServer(server) {
           server.middlewares.use((req, res, next) => {
             res.setHeader('Cache-Control', 'no-store');
+            if (req.method === 'GET' || req.method === 'HEAD') {
+              const url = req.url ?? '';
+              const oldPath = '/prototype-3d.html';
+              if (url === oldPath || url.startsWith(`${oldPath}?`)) {
+                // Giữ query và origin để khôi phục kết quả từ link LAN cũ.
+                res.writeHead(302, { Location: `/${url.slice(oldPath.length)}` }).end();
+                return;
+              }
+            }
             if (req.url !== '/__prototype3d-report') return next();
             if (
               req.method !== 'POST' ||
@@ -132,7 +146,7 @@ const serve = () =>
 
 async function verify(origin) {
   const get = (path) => fetch(new URL(path, origin), { signal: AbortSignal.timeout(5000) });
-  const page = await get('/prototype-3d.html?measure=1');
+  const page = await get('/?measure=1');
   if (
     page.status !== 200 ||
     !page.headers.get('content-type')?.includes('text/html') ||
@@ -141,6 +155,11 @@ async function verify(origin) {
   ) {
     throw new Error('Bản build thiếu trang hoặc biểu mẫu Trạm phản lực; chạy lại npm run build.');
   }
+  const oldLink = await get(`/prototype-3d.html?measure=1&session=${session}`);
+  if (oldLink.status !== 200 || oldLink.url !== `${origin}/?measure=1&session=${session}`) {
+    throw new Error('Đường dẫn đo cũ không giữ được mã phiên khi chuyển sang trang gốc.');
+  }
+  await oldLink.body?.cancel();
   const config = await get('/data/prototype3d.json');
   if (config.status !== 200 || !config.headers.get('content-type')?.includes('application/json')) {
     throw new Error('Bản build thiếu dữ liệu phòng thử 3D; chạy lại npm run build.');
@@ -217,7 +236,7 @@ async function verify(origin) {
 if (!check) {
   await serve();
   const origin = `http://${host}:${port}`;
-  console.log(`Điện thoại: ${origin}/prototype-3d.html?measure=1&session=${session}`);
+  console.log(`Điện thoại: ${origin}/?measure=1&session=${session}`);
   console.log(`Kết quả: ${output}`);
 } else {
   let server;

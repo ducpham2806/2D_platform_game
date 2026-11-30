@@ -1,6 +1,6 @@
 # Đăng bản web của game lên GitHub Pages để chơi thử trên máy tính và điện thoại (cổng Prototype).
 # Cần bật một lần: Settings → Pages → Build and deployment → Source: "GitHub Actions".
-# Link sau khi đăng: https://<chủ repo>.github.io/<tên repo>/  (thêm ?tune=1 để hiện bảng chỉnh cảm giác).
+# Trạm phản lực mở ở gốc site: https://<chủ repo>.github.io/<tên repo>/.
 name: Pages
 
 on:

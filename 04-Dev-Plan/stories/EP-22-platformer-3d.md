@@ -7,6 +7,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-06 | Trạm phản lực, camera 3/4, Kai low-poly và kit địa hình | Hoàn tất bản thử ngày 23/11/2026 |
 | ST-22-07 | Đo tải, FPS và độ rõ điểm đáp của Trạm phản lực trên điện thoại thật | Đang chờ kết quả máy thật |
 | ST-22-08 | Nguồn Blender và GLB của Thorna | Có model và ảnh xem riêng. Còn tích hợp và kiểm trong phòng đấu 3D |
+| ST-22-09 | Trạm phản lực là trang chơi mặc định và duy nhất trong build | Hoàn tất 30/11/2026 |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -14,7 +15,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 - [x] Kai có rig, clip chuyển động và điểm gắn nòng. Bộ địa hình có sàn, bục, mép và vách. So vị trí các mặt đứng được bằng chế độ khối xám.
 - [x] Hoàn thành tuyến trong Chromium bằng bàn phím và Pixel 7 ngang giả lập. [Kết quả và ảnh](../qa/ST-22-06/README.md).
 
-Mở `/prototype-3d.html` khi Vite đang chạy. Tham số `?gray=1` dùng hình khối, `?q=low` dùng chất lượng thấp.
+Mở `/` khi Vite đang chạy. Tham số `?gray=1` dùng hình khối, `?q=low` dùng chất lượng thấp.
 
 ## ST-22-07 · Điện thoại thật
 
@@ -26,3 +27,11 @@ Mở `/prototype-3d.html` khi Vite đang chạy. Tham số `?gray=1` dùng hình
 
 - [x] Nguồn Blender, GLB, điểm xoay tán và dây leo, điểm sáng ở lõi. Model 1.668 tam giác, khoảng 107 KiB. [Tệp nguồn và ảnh model](../../05-Assets/prototype-3d/README.md).
 - [ ] Gắn model vào đấu trường 3D và kiểm gốc chân, tư thế, báo đòn nhìn từ nhiều hướng và lượt chơi lại.
+
+## ST-22-09 · Trang chơi mặc định 3D
+
+- [x] Vào game trực tiếp từ trang gốc trên bản dev và bản build, kể cả khi đặt build trong thư mục con.
+- [x] Gói phát hành chỉ có trang chơi Three.js. Lệnh build và đồng bộ dữ liệu phục vụ Trạm phản lực.
+- [x] Link đo LAN mở trang gốc. Link đo đã gửi trước đó giữ được tham số và báo cáo còn mở lại được.
+
+[Ảnh và kết quả QA](../qa/ST-22-09/README.md).

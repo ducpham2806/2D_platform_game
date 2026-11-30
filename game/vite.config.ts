@@ -12,7 +12,7 @@ const roomFiles = [
   'assets/prototype3d/terrain-kit.glb',
 ];
 
-/** Dấu vân tay của đầu ra phòng 3D; không thêm tệp, URL hoặc nhãn cho trang khác. */
+/** Dấu vân tay của bản build phòng 3D. */
 function prototypeRoomArtifact(): Plugin {
   let publicDir: string;
   return {
@@ -24,7 +24,7 @@ function prototypeRoomArtifact(): Plugin {
     transformIndexHtml: {
       order: 'post',
       async handler(_html, { path, chunk, bundle }) {
-        if (path !== '/prototype-3d.html' || !chunk || !bundle || !publicDir) return;
+        if (path !== '/index.html' || !chunk || !bundle || !publicDir) return;
         const files = new Map<string, string>();
         const visit = (name: string): boolean => {
           if (files.has(name)) return true;
@@ -65,9 +65,10 @@ function prototypeRoomArtifact(): Plugin {
   };
 }
 
-export default defineConfig(({ mode }) => ({
+export default defineConfig({
   // Đường dẫn tương đối để bản build chạy được trong Capacitor và khi mở từ thư mục con.
   base: './',
+  appType: 'mpa',
   plugins: [prototypeRoomArtifact()],
   resolve: {
     alias: {
@@ -76,23 +77,11 @@ export default defineConfig(({ mode }) => ({
   },
   build: {
     target: 'es2022',
-    rollupOptions: {
-      // Trang demo 2.5D (three.js) tách riêng: game Phaser không nạp three.js.
-      input: {
-        main: fileURLToPath(new URL('./index.html', import.meta.url)),
-        ...(mode === 'lumen-qa'
-          ? {}
-          : {
-              demo25d: fileURLToPath(new URL('./demo-25d.html', import.meta.url)),
-              prototype3d: fileURLToPath(new URL('./prototype-3d.html', import.meta.url)),
-            }),
-      },
-    },
-    // Phaser nặng khoảng 1,2 MB đã nén nhỏ; cảnh báo kích thước chunk ở mức đó là bình thường.
-    chunkSizeWarningLimit: 1600,
+    // Three.js và GLTFLoader dùng chung một chunk nén khoảng 155 KiB.
+    chunkSizeWarningLimit: 700,
   },
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],
   },
-}));
+});

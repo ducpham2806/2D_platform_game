@@ -2,6 +2,8 @@
 
 ## Cách đo
 
+Máy chủ LAN in link đo ở trang gốc. Link LAN cũ có `/prototype-3d.html` tự chuyển đến trang gốc và giữ tham số đo. Dùng cùng địa chỉ, cổng và mã phiên để mở lại kết quả đã lưu trong trình duyệt.
+
 Trong `game/`, build và kiểm đường nhận cục bộ trước khi mở bản thử trên địa chỉ Wi-Fi của máy chạy.
 
 ```sh
