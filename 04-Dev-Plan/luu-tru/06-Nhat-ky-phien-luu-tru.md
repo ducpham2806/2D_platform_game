@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-17, hồi nước từ máng về bể Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `6542dd8`.
+- **Đã làm:** nối cuối hai máng về bơm hồi, thêm ống đứng và miệng xả trên bể. Mở lòng bể trong Blender/GLB và đặt mặt nước bên trong.
+- **Hiệu ứng:** nước rơi và tạo gợn bên trong bể. Đường ống và điểm rơi chỉnh được trong `waterAnimation.returnFlow`.
+- **Quyết định:** thêm một bơm hồi dùng lại mô-đun bơm của Verdant để thể hiện bước đưa nước lên cao. Bể cấp lại tuyến tưới qua bơm cũ.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video cận cảnh](../../05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm).
+
 ## 2026-11-30: ST-22-16, nước xả từ bồn ươm xuống máng
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `bc381dd`.

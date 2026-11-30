@@ -15,6 +15,7 @@
 - Hai máng nối qua bơm hồi về bể hở. Nước đổ vào bể và tạo gợn tại điểm chạm. [ST-22-17](stories/EP-22-platformer-3d.md), [video hồi nước](../05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm).
 - Bể có bọt, mực nước dao động và nguồn tiếng nước đổ riêng. [ST-22-18](stories/EP-22-platformer-3d.md), [ảnh và video có tiếng](qa/ST-22-18/README.md).
 - Cửa kỹ thuật, tủ điều khiển và bốn đèn bảo trì có bản thử trong đấu trường. [ST-22-19](stories/EP-22-platformer-3d.md), [ảnh PC và màn ngang](qa/ST-22-19/README.md).
+- Cửa kỹ thuật khép khi vào trận, mở lại khi hạ Thorna. Tủ điều khiển đổi độ sáng cùng cửa. [ST-22-20](stories/EP-22-platformer-3d.md), [ảnh và video](qa/ST-22-20/README.md).
 
 ## Việc đang chờ
 

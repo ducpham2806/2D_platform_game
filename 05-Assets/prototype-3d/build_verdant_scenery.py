@@ -307,7 +307,8 @@ def build():
     materials = {name: material(name, *params) for name, params in PALETTE.items()}
     valve, wheel = make_water_valve()
     pump, rotor = make_water_pump()
-    animated_parts = {valve.name: wheel, pump.name: rotor}
+    gate, leaves = make_service_gate()
+    animated_parts = {valve.name: (wheel,), pump.name: (rotor,), gate.name: leaves}
     for part, location in (
         (make_tree(), (-6.8, 0, 0)),
         (make_vine(), (-3.6, -0.45, 3.75)),
@@ -318,14 +319,13 @@ def build():
         (pump, (2.05, -3.4, 0)),
         (make_water_tank(), (4.35, -3.4, 0)),
         (make_drain_channel(), (0.0, -5.65, 0)),
-        (make_service_gate(), (4.95, -6.55, 0)),
-        (make_service_cabinet(), (2.28, -6.55, 0)),
-        (make_service_lamp(), (1.38, -6.55, 0)),
+        (gate, (5.30, -6.55, 0)),
+        (make_service_cabinet(), (1.95, -6.55, 0)),
+        (make_service_lamp(), (0.9, -6.55, 0)),
     ):
         root = part.create(materials)
         root.location = location
-        moving = animated_parts.get(part.name)
-        if moving:
+        for moving in animated_parts.get(part.name, ()):
             moving.parent = root
             moving.create(materials).location = moving.origin
 

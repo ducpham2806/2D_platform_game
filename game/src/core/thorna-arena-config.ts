@@ -25,6 +25,11 @@ export interface VerdantPlacement extends Position3 {
   scale: number;
 }
 
+export interface VerdantServiceAnimation {
+  travelMeters: number;
+  closeSec: number;
+}
+
 export interface VerdantWaterAnimation {
   flowMetersPerSec: number;
   pumpRevolutionsPerSec: number;
@@ -76,6 +81,7 @@ interface AttackTiming {
 export interface ThornaArenaConfig {
   room: Prototype3dConfig;
   scenery: readonly VerdantPlacement[];
+  serviceAnimation: VerdantServiceAnimation | undefined;
   waterAnimation: VerdantWaterAnimation | undefined;
   boss: {
     position: Position3;
@@ -137,6 +143,13 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
       };
     },
   );
+  const servicePath = `${path}.serviceAnimation`;
+  const service =
+    o.serviceAnimation === undefined ? undefined : obj(o.serviceAnimation, servicePath);
+  const serviceAnimation = service && {
+    travelMeters: positiveNum(service.travelMeters, `${servicePath}.travelMeters`),
+    closeSec: positiveNum(service.closeSec, `${servicePath}.closeSec`),
+  };
   const waterPath = `${path}.waterAnimation`;
   const water = o.waterAnimation === undefined ? undefined : obj(o.waterAnimation, waterPath);
   const drainageOf = (spec: Record<string, unknown>, label: string): VerdantDrainageConfig => {
@@ -282,6 +295,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   return {
     room: { ...room, checkpoints: [] },
     scenery,
+    serviceAnimation,
     waterAnimation,
     boss: {
       position,

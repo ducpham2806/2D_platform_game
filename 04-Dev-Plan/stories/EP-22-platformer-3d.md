@@ -18,6 +18,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-17 | Đường hồi nước từ máng về bể Verdant | Có bản thử trong game |
 | ST-22-18 | Bọt, mực nước dao động và tiếng nước đổ vào bể | Có bản thử trong game |
 | ST-22-19 | Cửa kỹ thuật, tủ điều khiển và đèn bảo trì Verdant | Có bản thử trong game |
+| ST-22-20 | Hoạt ảnh cửa và đèn tủ kỹ thuật Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -121,3 +122,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Đặt một cửa, một tủ và bốn đèn ngoài sàn đấu Thorna. Dùng ánh xanh dịu cho cảnh quan.
 
 [Ảnh tại góc chơi và kết quả trình duyệt](../qa/ST-22-19/README.md).
+
+## ST-22-20 · Hoạt ảnh cửa kỹ thuật Verdant
+
+- [x] Hai cánh có điểm trượt riêng trong Blender và GLB. Cửa mở ở màn chờ, khép khi vào trận và mở lại khi thắng.
+- [x] Đèn cửa và tủ đổi sáng theo hành trình. Tạm dừng giữ tư thế giữa hành trình, chơi lại bắt đầu chu kỳ đóng mới.
+
+[Kết quả kiểm và video cửa mở](../qa/ST-22-20/README.md).

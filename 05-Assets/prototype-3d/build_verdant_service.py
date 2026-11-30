@@ -23,30 +23,37 @@ def box(part, center, size, surface):
 
 def make_service_gate():
     gate = ModelPart("ServiceGate", None)
-    gate.plate_front([(-1.73, 0.14), (1.73, 0.14), (1.73, 2.81),
-                      (1.33, 3.24), (-1.33, 3.24), (-1.73, 2.81)],
-                     0.02, 0.40, "Service chassis", bevel=0.96)
-    gate.plate_front([(-1.38, 0.21), (1.38, 0.21), (1.38, 2.65),
-                      (1.09, 2.94), (-1.09, 2.94), (-1.38, 2.65)],
-                     -0.05, 0.13, "Service recess", bevel=0.98)
-    box(gate, (0, -0.08, 0.08), (3.65, 0.77, 0.16), "Service chassis")
-    for side in (-1, 1):
-        # Two nested shutter leaves show the split down the middle and the guide tracks.
+    gate.plate_front([(-2.58, 2.65), (2.58, 2.65), (2.58, 2.86),
+                      (2.25, 3.24), (-2.25, 3.24), (-2.58, 2.86)],
+                     -0.31, 0.76, "Service chassis", bevel=0.96)
+    box(gate, (0, -0.08, 0.08), (5.24, 0.85, 0.16), "Service chassis")
+    box(gate, (0, -0.09, 0.174), (2.30, 0.08, 0.032), "Service trim")
+    leaves = []
+    for side, name in ((-1, "ServiceLeafLeft"), (1, "ServiceLeafRight")):
+        # The front and back walls leave a pocket for the moving shutter.
+        side_outline = [(side * x, z) for x, z in ((1.15, 0.15), (2.59, 0.15),
+                        (2.59, 2.77), (2.32, 3.02), (1.15, 2.88))]
+        gate.plate_front(side_outline, -0.36, 0.19, "Service chassis", bevel=0.97)
+        box(gate, (side * 1.88, 0.29, 1.54), (1.42, 0.22, 2.72), "Service recess")
+        box(gate, (side * 1.26, -0.26, 1.47), (0.17, 0.24, 2.56), "Service trim")
+        box(gate, (side * 1.93, -0.366, 1.62), (0.61, 0.055, 1.12), "Service enamel")
+
+        leaf = ModelPart(name, None, (side * 0.64, 0, 0))
         panel = [(side * x, z) for x, z in ((0.055, 0.23), (1.30, 0.23),
-                 (1.30, 2.61), (1.04, 2.85), (0.055, 2.85))]
-        gate.plate_front(panel, -0.16, 0.17, "Service enamel", bevel=0.97)
-        box(gate, (side * 1.52, -0.22, 1.48), (0.19, 0.28, 2.61), "Service trim")
-        gate.plate_front([(side * x, z) for x, z in ((0.19, 0.81), (1.14, 1.19),
-                         (1.14, 1.42), (0.19, 1.06))], -0.21, 0.095, "Service chassis", bevel=0.96)
-        box(gate, (side * 0.16, -0.26, 1.44), (0.09, 0.12, 0.36), "Service trim")
+                 (1.30, 2.42), (1.04, 2.70), (0.055, 2.70))]
+        leaf.plate_front(panel, -0.15, 0.17, "Service enamel", bevel=0.97)
+        leaf.plate_front([(side * x, z) for x, z in ((0.19, 0.81), (1.14, 1.19),
+                          (1.14, 1.42), (0.19, 1.06))], -0.20, 0.095, "Service chassis", bevel=0.96)
+        box(leaf, (side * 0.16, -0.20, 1.44), (0.09, 0.08, 0.36), "Service trim")
+        leaves.append(leaf)
     box(gate, (0, -0.18, 2.98), (1.43, 0.33, 0.29), "Service chassis")
-    box(gate, (0, -0.36, 2.98), (0.86, 0.04, 0.057), "Service lens")
-    return gate
+    box(gate, (0, -0.365, 2.98), (0.86, 0.04, 0.075), "Service lens")
+    return gate, leaves
 
 
 def make_service_cabinet():
     cabinet = ModelPart("ServiceCabinet", None)
-    box(cabinet, (0, 0, .11), (1.03, 0.77, 0.22), "Service chassis")
+    box(cabinet, (0, 0, 0.11), (1.03, 0.77, 0.22), "Service chassis")
     cabinet.plate_front([(-0.47, 0.19), (0.47, 0.19), (0.47, 1.47),
                          (0.33, 1.68), (-0.47, 1.68)], -0.35, 0.72,
                         "Service enamel", bevel=0.89)

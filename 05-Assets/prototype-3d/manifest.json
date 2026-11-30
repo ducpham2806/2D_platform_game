@@ -167,12 +167,12 @@
         "anchor": "gốc chân cây và khung, điểm treo dây leo",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 3492,
-        "bytes": 225592,
+        "triangles": 3572,
+        "bytes": 232876,
         "textures": 0,
-        "mesh_primitives": 55,
+        "mesh_primitives": 61,
         "clips": [],
-        "runtime_pivots": ["PumpRotor", "ValveHandwheel"]
+        "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight"]
       },
       "source": {
         "kind": "authored",
@@ -188,7 +188,7 @@
         "technical_checks_passed": false,
         "native_scale_reviewed": false,
         "in_engine_reviewed": false,
-        "preview": "04-Dev-Plan/qa/ST-22-19/pc-cua-ky-thuat-verdant.png"
+        "preview": "04-Dev-Plan/qa/ST-22-20/cua-mo-truoc-tran.png"
       }
     }
   ]

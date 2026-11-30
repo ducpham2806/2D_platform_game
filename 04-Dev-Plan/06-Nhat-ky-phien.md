@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-20, hoạt ảnh cửa kỹ thuật Verdant
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `dc9f69e`.
+- **Đã làm:** dựng hốc hai bên, tách hai cánh cửa trong Blender/GLB và cho chúng trượt khi vào hoặc thắng trận. Đèn trên cửa và tủ đổi sáng theo độ mở.
+- **Quyết định:** cửa là đạo cụ, đứng ngoài sàn. Dùng đồng hồ trận để đóng và tiến trình kết trận để mở khi thắng. Giữ tư thế khi tạm dừng.
+- **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback. Chromium kiểm mở, đóng, tạm dừng, thắng, chơi lại và màn ngang giả lập. [Ảnh và video](qa/ST-22-20/README.md).
+- **Còn lại:** duyệt asset trên điện thoại thật.
+
 ## 2026-11-30: ST-22-19, cụm cửa kỹ thuật Verdant
 
 - **Nhánh:** `codex/verdant-service-assets`, từ `main` cục bộ `bd8f185`.
@@ -42,11 +50,3 @@ Mẫu:
 - **Kiểm trình duyệt:** nguồn tiếng bể, tạm dừng, chơi lại và hai phòng ở màn ngang giả lập đạt. [Ảnh và video có tiếng](qa/ST-22-18/README.md).
 - **Quyết định:** nhánh Verdant đã chứa `main` cục bộ và `origin/main`, phù hợp tích hợp fast-forward.
 - **Còn lại:** lượt điện thoại thật và nghiệm thu G1 vẫn chờ.
-
-## 2026-11-30: ST-22-17, hồi nước từ máng về bể Verdant
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `6542dd8`.
-- **Đã làm:** nối cuối hai máng về bơm hồi, thêm ống đứng và miệng xả trên bể. Mở lòng bể trong Blender/GLB và đặt mặt nước bên trong.
-- **Hiệu ứng:** nước rơi và tạo gợn bên trong bể. Đường ống và điểm rơi chỉnh được trong `waterAnimation.returnFlow`.
-- **Quyết định:** thêm một bơm hồi dùng lại mô-đun bơm của Verdant để thể hiện bước đưa nước lên cao. Bể cấp lại tuyến tưới qua bơm cũ.
-- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video cận cảnh](../05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm).

@@ -319,6 +319,7 @@ async function boot() {
           backdrop: {
             modules: scenery,
             placements: arenaConfig.scenery,
+            serviceAnimation: arenaConfig.serviceAnimation,
             waterAnimation: arenaConfig.waterAnimation,
           },
         }
@@ -376,6 +377,7 @@ async function boot() {
               playerHp: arena.playerHp,
               outcome: arena.outcome,
               arenaPose: view?.thornaSnapshot,
+              service: view?.serviceSnapshot,
             }),
           };
         },

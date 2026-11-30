@@ -156,7 +156,7 @@ export class PrototypeView {
   private readonly actor: KaiActor;
   private readonly course?: ReturnType<typeof makeCourse>;
   private readonly thorna?: ReturnType<typeof makeThorna>;
-  private readonly verdantWater: ReturnType<typeof makeTerrain>;
+  private readonly verdantEffects: ReturnType<typeof makeTerrain>;
   private readonly shadow = playerShadow();
   private readonly landing = ring(0.53, 0.035, MINT);
   private readonly boltMeshes = new Map<number, THREE.Mesh>();
@@ -197,7 +197,7 @@ export class PrototypeView {
       Math.cos(yaw) * config.camera.distance,
     );
 
-    this.verdantWater = makeTerrain(this.scene, config, model?.kit, arena?.backdrop);
+    this.verdantEffects = makeTerrain(this.scene, config, model?.kit, arena?.backdrop);
     this.actor = new KaiActor(model?.kai);
     if (arena) this.thorna = makeThorna(this.scene, arena.thorna);
     else this.course = makeCourse(this.scene, config);
@@ -226,6 +226,10 @@ export class PrototypeView {
     };
   }
 
+  get serviceSnapshot() {
+    return this.verdantEffects?.service?.snapshot;
+  }
+
   render(world: PrototypeRoom, dt: number, time: number, preview: boolean) {
     const arena = world instanceof ThornaRoom ? world : undefined;
     const snap = this.lastReset || (this.lastFalls !== world.falls && world.respawnLeft <= 0);
@@ -241,7 +245,8 @@ export class PrototypeView {
     this.updateFixtures(world, dt, time);
     this.updateBolts(world);
     if (arena && this.thorna) {
-      this.verdantWater?.update(arena.elapsed);
+      this.verdantEffects?.water?.update(arena.elapsed);
+      this.verdantEffects?.service?.update(arena, preview);
       const { actor, signals, shadow } = this.thorna;
       const { x, y, z } = arena.boss.position;
       actor.update(arena.boss, arena.elapsed, dt, snap, preview);

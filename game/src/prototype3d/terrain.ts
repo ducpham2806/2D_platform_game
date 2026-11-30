@@ -3,10 +3,12 @@ import type { Position3, Prototype3dConfig } from '../core/prototype3d-config';
 import type {
   VerdantModule,
   VerdantPlacement,
+  VerdantServiceAnimation,
   VerdantWaterAnimation,
 } from '../core/thorna-arena-config';
 import { platformUnder } from '../logic/prototype3d/geometry';
 import type { KitPart, Models3d } from './models';
+import { VerdantService } from './verdant-service';
 import { VerdantWaterEffects } from './verdant-water';
 
 type Placement = Position3 & {
@@ -19,6 +21,7 @@ type Placement = Position3 & {
 export interface ArenaBackdrop {
   modules: ReadonlyMap<VerdantModule, THREE.Object3D> | undefined;
   placements: readonly VerdantPlacement[];
+  serviceAnimation: VerdantServiceAnimation | undefined;
   waterAnimation: VerdantWaterAnimation | undefined;
 }
 
@@ -33,6 +36,15 @@ function fallbackDeckPart(id: KitPart) {
   const geometry = new THREE.BoxGeometry(1, id === 'Wall' ? 1 : 0.18, 1);
   geometry.translate(0, id === 'Wall' ? 0.5 : -0.09, 0);
   return new THREE.Mesh(geometry, new THREE.MeshStandardMaterial({ color: COLORS[id] }));
+}
+
+function placeModel(group: THREE.Group, template: THREE.Object3D, p: Placement) {
+  const model = template.clone();
+  model.position.set(p.x, p.y, p.z);
+  model.rotation.y = p.yaw ?? 0;
+  model.scale.set(p.width, p.height, p.depth);
+  group.add(model);
+  return model;
 }
 
 function placePart(
@@ -149,6 +161,7 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
   if (arena.modules && arena.placements.length) {
     const backdrop = new THREE.Group();
     const water = arena.waterAnimation && new VerdantWaterEffects(arena.waterAnimation);
+    const service = arena.serviceAnimation && new VerdantService(arena.serviceAnimation);
     if (water?.spray) backdrop.add(water.spray.root);
     if (water?.drainage) backdrop.add(water.drainage.root);
     if (water?.returnFlow) backdrop.add(water.returnFlow.root);
@@ -168,15 +181,15 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
         const pivot = name === 'WaterPump' ? 'PumpRotor' : 'ValveHandwheel';
         if (template.getObjectByName(pivot)) {
           for (const p of placements) {
-            const model = template.clone();
-            model.position.set(p.x, p.y, p.z);
-            model.rotation.y = p.yaw ?? 0;
-            model.scale.set(p.width, p.height, p.depth);
+            const model = placeModel(backdrop, template, p);
             water.bind(name, model.getObjectByName(pivot)!);
-            backdrop.add(model);
           }
           continue;
         }
+      }
+      if (service && (name === 'ServiceGate' || name === 'ServiceCabinet')) {
+        for (const p of placements) service.bind(placeModel(backdrop, template, p));
+        continue;
       }
       const waterSurface =
         name === 'DrainChannel' && water
@@ -187,7 +200,7 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
       placePart(backdrop, template, placements, waterSurface);
     }
     scene.add(backdrop);
-    return water;
+    return { water, service };
   }
 
   // Hàng cây ở phía xa và bên trái sân, tránh cắt qua góc máy bám bên phải.
