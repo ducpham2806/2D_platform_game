@@ -83,6 +83,26 @@ describe('Đấu trường Thorna 3D', () => {
     ).toThrow(/khe né/);
   });
 
+  it('cấu hình cả bốn âm báo và chừa khoảng lặng trước khi ra đòn', () => {
+    for (const { warningAudio, warningSec } of Object.values(arena.attacks)) {
+      expect(warningAudio?.gain).toBeGreaterThan(0);
+      expect(warningAudio?.durationSec).toBeLessThanOrEqual(warningSec * 0.75);
+    }
+    const thorns = arenaData.attacks.thorns;
+    expect(() =>
+      parseThornaArena(
+        {
+          ...arenaData,
+          attacks: {
+            ...arenaData.attacks,
+            thorns: { ...thorns, warningAudio: { ...thorns.warningAudio, durationSec: 0.65 } },
+          },
+        },
+        base,
+      ),
+    ).toThrow(/warningAudio.durationSec/);
+  });
+
   it('báo Gai Quạt ≥ 0,5 giây, khóa đường tia theo hai chiều và tạo đạn 3D', () => {
     const room = new ThornaRoom(arena);
     warn(room, 'thorns');

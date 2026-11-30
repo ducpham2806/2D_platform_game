@@ -72,10 +72,21 @@ export interface VerdantAudioConfig {
   referenceDistance: number;
 }
 
+export interface ThornaWarningAudio {
+  durationSec: number;
+  startHz: number;
+  endHz: number;
+  gain: number;
+  overtone: number;
+  peakAt: number;
+  tremoloHz: number;
+}
+
 interface AttackTiming {
   warningSec: number;
   activeSec: number;
   damage: number;
+  warningAudio: ThornaWarningAudio | undefined;
 }
 
 export interface ThornaArenaConfig {
@@ -109,6 +120,31 @@ export interface ThornaArenaConfig {
     lash: AttackTiming & { range: number; halfWidth: number; height: number };
     roots: AttackTiming & { radius: number; spacing: number; height: number };
     bloom: AttackTiming & { radius: number; spacing: number; height: number; stunSec: number };
+  };
+}
+
+function gain(value: unknown, path: string) {
+  const level = num(value, path, { min: 0 });
+  if (level > 1) throw new ConfigError(`${path}: âm lượng phải ≤ 1`);
+  return level;
+}
+
+function parseWarningAudio(raw: unknown, path: string, warningSec: number): ThornaWarningAudio {
+  const cue = obj(raw, path);
+  const durationSec = positiveNum(cue.durationSec, `${path}.durationSec`);
+  if (durationSec > warningSec * 0.75) {
+    throw new ConfigError(`${path}.durationSec: phải ≤ 75% thời gian báo đòn`);
+  }
+  const peakAt = positiveNum(cue.peakAt, `${path}.peakAt`);
+  if (peakAt >= 1) throw new ConfigError(`${path}.peakAt: phải nằm giữa 0 và 1`);
+  return {
+    durationSec,
+    peakAt,
+    startHz: positiveNum(cue.startHz, `${path}.startHz`),
+    endHz: positiveNum(cue.endHz, `${path}.endHz`),
+    gain: gain(cue.gain, `${path}.gain`),
+    overtone: gain(cue.overtone, `${path}.overtone`),
+    tremoloHz: num(cue.tremoloHz ?? 0, `${path}.tremoloHz`, { min: 0 }),
   };
 }
 
@@ -179,11 +215,6 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   const returnPath = `${waterPath}.returnFlow`;
   const returnSpec =
     water?.returnFlow === undefined ? undefined : obj(water.returnFlow, returnPath);
-  const gain = (value: unknown, label: string) => {
-    const level = num(value, label, { min: 0 });
-    if (level > 1) throw new ConfigError(`${label}: âm lượng phải ≤ 1`);
-    return level;
-  };
   const tankPath = `${returnPath}.tank`;
   const tankSpec = returnSpec?.tank === undefined ? undefined : obj(returnSpec.tank, tankPath);
   const tank = tankSpec && {
@@ -278,7 +309,11 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     if (damage >= playerMaxHp || damage > 18) {
       throw new ConfigError(`${label}.damage: phải ≤ 18 và thấp hơn máu tối đa của Kai`);
     }
-    return { timing: { warningSec, activeSec: field('activeSec'), damage }, field };
+    const warningAudio =
+      spec.warningAudio === undefined
+        ? undefined
+        : parseWarningAudio(spec.warningAudio, `${label}.warningAudio`, warningSec);
+    return { timing: { warningSec, activeSec: field('activeSec'), damage, warningAudio }, field };
   }
 
   const thorns = attack('thorns');

@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-20, hoạt ảnh cửa kỹ thuật Verdant
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `dc9f69e`.
+- **Đã làm:** dựng hốc hai bên, tách hai cánh cửa trong Blender/GLB và cho chúng trượt khi vào hoặc thắng trận. Đèn trên cửa và tủ đổi sáng theo độ mở.
+- **Quyết định:** cửa là đạo cụ, đứng ngoài sàn. Dùng đồng hồ trận để đóng và tiến trình kết trận để mở khi thắng. Giữ tư thế khi tạm dừng.
+- **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback. Chromium kiểm mở, đóng, tạm dừng, thắng, chơi lại và màn ngang giả lập. [Ảnh và video](../qa/ST-22-20/README.md).
+- **Còn lại:** duyệt asset trên điện thoại thật.
+
 ## 2026-11-30: ST-22-19, cụm cửa kỹ thuật Verdant
 
 - **Nhánh:** `codex/verdant-service-assets`, từ `main` cục bộ `bd8f185`.

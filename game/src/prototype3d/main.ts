@@ -215,10 +215,17 @@ function frame(now: number) {
       oldFalls = world.falls,
       oldRelay = world.relayPowered;
     const steps = clock.advance(dt * 1000);
+    const arena = world instanceof ThornaRoom ? world : undefined;
     for (let i = 0; i < steps; i++) {
+      const wasWarning = arena?.boss.state === 'telegraph';
       world.step(input.read((world.config.camera.yawDeg * Math.PI) / 180));
-      if (measurement && world instanceof ThornaRoom && world.boss.state === 'telegraph') {
-        if (world.boss.attack) measurement.warn(world.boss.attack);
+      if (arena?.boss.state === 'telegraph' && arena.boss.attack) {
+        const { attack } = arena.boss;
+        measurement?.warn(attack);
+        const cue = arena.arena.attacks[attack].warningAudio;
+        if (!wasWarning && cue) verdantAudio?.playWarning(cue);
+      } else if (wasWarning) {
+        verdantAudio?.stopWarning();
       }
     }
 
@@ -226,7 +233,7 @@ function frame(now: number) {
 
     setText(time, labelTime(world.elapsed));
     setText(checkpoints, `${world.checkpoint + 1}/${world.config.checkpoints.length}`);
-    if (world instanceof ThornaRoom) updateArenaHud(world);
+    if (arena) updateArenaHud(arena);
     else if (lastObjective !== world.objective) {
       const [goal, description] = OBJECTIVES[world.objective];
       objective.textContent = goal;
@@ -326,14 +333,17 @@ async function boot() {
       : undefined;
     view = new PrototypeView(canvas, world.config, models, low, arenaView);
     const water = arenaConfig?.waterAnimation;
-    if (arenaConfig && scenery && water?.audio) {
-      verdantAudio = new VerdantAudio(
-        water.audio,
-        arenaConfig.scenery,
-        arenaConfig.room.camera.yawDeg,
-        water.pumpRevolutionsPerSec,
-        water.returnFlow,
-      );
+    if (arenaConfig) {
+      const ambience =
+        scenery && water?.audio
+          ? {
+              config: water.audio,
+              placements: arenaConfig.scenery,
+              rotorHz: water.pumpRevolutionsPerSec,
+              returnFlow: water.returnFlow,
+            }
+          : undefined;
+      verdantAudio = new VerdantAudio(arenaConfig.room.camera.yawDeg, ambience);
     }
     measurement?.setFallback(
       arenaMode && !gray && (!thorna || models?.terrain !== 'verdant' || !scenery),

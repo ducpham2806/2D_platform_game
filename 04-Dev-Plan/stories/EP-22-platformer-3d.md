@@ -19,6 +19,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-18 | Bọt, mực nước dao động và tiếng nước đổ vào bể | Có bản thử trong game |
 | ST-22-19 | Cửa kỹ thuật, tủ điều khiển và đèn bảo trì Verdant | Có bản thử trong game |
 | ST-22-20 | Hoạt ảnh cửa và đèn tủ kỹ thuật Verdant | Có bản thử trong game |
+| ST-22-21 | Âm báo cho bốn đòn Thorna trong đấu trường Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -129,3 +130,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Đèn cửa và tủ đổi sáng theo hành trình. Tạm dừng giữ tư thế giữa hành trình, chơi lại bắt đầu chu kỳ đóng mới.
 
 [Kết quả kiểm và video cửa mở](../qa/ST-22-20/README.md).
+
+## ST-22-21 · Âm báo đòn Thorna 3D
+
+- [x] Gai Quạt, Dây Quất, Rễ Trồi và Hoa Nở có âm riêng theo định hướng EP-12. Âm kết thúc trước lúc đòn kích hoạt.
+- [x] Mỗi âm phát một lần cùng bước báo đòn, hoạt động cả khi dùng cảnh quan dự phòng. Tạm dừng ngắt âm đang phát và tiếp tục trận không phát lại tín hiệu cũ.
+
+[Kết quả kiểm và video có tiếng](../qa/ST-22-21/README.md).

@@ -16,11 +16,12 @@
 - Bể có bọt, mực nước dao động và nguồn tiếng nước đổ riêng. [ST-22-18](stories/EP-22-platformer-3d.md), [ảnh và video có tiếng](qa/ST-22-18/README.md).
 - Cửa kỹ thuật, tủ điều khiển và bốn đèn bảo trì có bản thử trong đấu trường. [ST-22-19](stories/EP-22-platformer-3d.md), [ảnh PC và màn ngang](qa/ST-22-19/README.md).
 - Cửa kỹ thuật khép khi vào trận, mở lại khi hạ Thorna. Tủ điều khiển đổi độ sáng cùng cửa. [ST-22-20](stories/EP-22-platformer-3d.md), [ảnh và video](qa/ST-22-20/README.md).
+- Bốn đòn Thorna có âm báo riêng phát cùng tín hiệu trên sàn. [ST-22-21](stories/EP-22-platformer-3d.md), [video có tiếng](qa/ST-22-21/README.md).
 
 ## Việc đang chờ
 
-1. Tiếp tục asset tái sử dụng cho Verdant 3D theo [EP-22](stories/EP-22-platformer-3d.md).
-2. Lượt đo trên điện thoại thật tạm hoãn. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
+1. Tiếp tục asset tái sử dụng cho Verdant 3D theo [EP-22](stories/EP-22-platformer-3d.md) và âm tạm theo [EP-12](../01-GDD/12-Am-thanh.md).
+2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).
 

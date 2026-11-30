@@ -202,6 +202,14 @@
   "attacks": {
     "thorns": {
       "warningSec": 0.65,
+      "warningAudio": {
+        "durationSec": 0.35,
+        "startHz": 720,
+        "endHz": 1560,
+        "gain": 0.22,
+        "overtone": 0.36,
+        "peakAt": 0.22
+      },
       "activeSec": 1.25,
       "damage": 12,
       "speed": 9,
@@ -212,6 +220,15 @@
     },
     "lash": {
       "warningSec": 0.72,
+      "warningAudio": {
+        "durationSec": 0.35,
+        "startHz": 405,
+        "endHz": 285,
+        "gain": 0.23,
+        "overtone": 0.3,
+        "peakAt": 0.37,
+        "tremoloHz": 8
+      },
       "activeSec": 0.32,
       "damage": 15,
       "range": 6,
@@ -220,6 +237,14 @@
     },
     "roots": {
       "warningSec": 0.8,
+      "warningAudio": {
+        "durationSec": 0.4,
+        "startHz": 258,
+        "endHz": 126,
+        "gain": 0.24,
+        "overtone": 0.42,
+        "peakAt": 0.17
+      },
       "activeSec": 0.72,
       "damage": 15,
       "radius": 0.84,
@@ -228,6 +253,14 @@
     },
     "bloom": {
       "warningSec": 1.25,
+      "warningAudio": {
+        "durationSec": 0.6,
+        "startHz": 360,
+        "endHz": 560,
+        "gain": 0.22,
+        "overtone": 0.08,
+        "peakAt": 0.79
+      },
       "activeSec": 0.85,
       "damage": 18,
       "radius": 0.88,

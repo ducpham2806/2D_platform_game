@@ -41,6 +41,8 @@ Verdant nạp `verdant-kit.glb` với bốn mô-đun dùng chung quy ước củ
 
 Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp từ cùng GLB cảnh quan. Cửa và tủ ở ngoài sàn đấu. `verdant-service.ts` trượt hai cánh theo đồng hồ trận, mở lại theo tiến trình kết trận khi hạ Thorna. Vật liệu đèn cửa và tủ có bản riêng để đổi sáng, đèn cột vẫn vẽ theo lô cảnh quan. [Kiểm hoạt ảnh ST-22-20](../04-Dev-Plan/qa/ST-22-20/README.md).
 
+`attacks.*.warningAudio` định nghĩa âm tạm cho bốn đòn. Vòng lặp gọi `verdant-audio.ts` đúng lúc mô phỏng vào pha báo. Âm báo phát đều hai bên qua cùng Web Audio với âm nền, kể cả khi cảnh quan GLB lỗi. Tạm dừng ngắt âm báo đang phát. [Kiểm âm báo ST-22-21](../04-Dev-Plan/qa/ST-22-21/README.md).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

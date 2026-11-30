@@ -1,5 +1,6 @@
 import type { Position3 } from '../core/prototype3d-config';
 import type {
+  ThornaWarningAudio,
   VerdantAudioConfig,
   VerdantPlacement,
   VerdantReturnConfig,
@@ -8,6 +9,13 @@ import type {
 const TAU = 2 * Math.PI;
 const LOOP_SECONDS = 5;
 type Sound = 'water' | 'pump' | 'pour';
+
+interface Ambience {
+  config: VerdantAudioConfig;
+  placements: readonly VerdantPlacement[];
+  rotorHz: number;
+  returnFlow: VerdantReturnConfig | undefined;
+}
 
 function makeLoop(context: AudioContext, kind: Sound, rateParameter: number) {
   const rate = context.sampleRate;
@@ -58,17 +66,34 @@ function makeLoop(context: AudioContext, kind: Sound, rateParameter: number) {
   return buffer;
 }
 
+function makeWarning(context: AudioContext, cue: ThornaWarningAudio) {
+  const length = Math.max(2, Math.round(context.sampleRate * cue.durationSec));
+  const buffer = context.createBuffer(1, length, context.sampleRate);
+  const samples = buffer.getChannelData(0);
+  for (let i = 0; i < length; i++) {
+    const progress = i / (length - 1);
+    const t = i / context.sampleRate;
+    // Integrate the linear frequency sweep so its waveform stays continuous.
+    const phase = TAU * t * (cue.startHz + ((cue.endHz - cue.startHz) * progress) / 2);
+    const level = progress < cue.peakAt ? progress / cue.peakAt : (1 - progress) / (1 - cue.peakAt);
+    const envelope = Math.sin((Math.PI / 2) * level) ** 2;
+    const tremolo = 0.625 + 0.375 * Math.cos(TAU * cue.tremoloHz * t);
+    const tone = (1 - cue.overtone) * Math.sin(phase) + cue.overtone * Math.sin(3 * phase);
+    samples[i] = cue.gain * envelope * tremolo * tone;
+  }
+  return buffer;
+}
+
 export class VerdantAudio {
   private mix: { context: AudioContext; master: GainNode } | undefined;
+  private readonly warningBuffers = new WeakMap<ThornaWarningAudio, AudioBuffer>();
+  private warningSource: AudioBufferSourceNode | undefined;
   private suspendTimer: number | undefined;
   private unavailable = false;
 
   constructor(
-    private readonly config: VerdantAudioConfig,
-    private readonly placements: readonly VerdantPlacement[],
     private readonly yawDeg: number,
-    private readonly rotorHz: number,
-    private readonly returnFlow: VerdantReturnConfig | undefined,
+    private readonly ambience?: Ambience,
   ) {}
 
   private createMix() {
@@ -77,32 +102,34 @@ export class VerdantAudio {
       const master = context.createGain();
       master.gain.value = 0;
       master.connect(context.destination);
+      if (!this.ambience) return { context, master };
+      const { config, placements, rotorHz, returnFlow } = this.ambience;
       const yaw = (this.yawDeg * Math.PI) / 180;
       context.listener.forwardX.value = -Math.sin(yaw);
       context.listener.forwardZ.value = -Math.cos(yaw);
 
       const sourcesAt = (module: 'DrainChannel' | 'WaterPump', height: number) =>
-        this.placements
+        placements
           .filter((p) => p.module === module)
           .map((p) => ({ ...p, y: p.y + height * p.scale }));
       const layers = [
         {
           kind: 'water',
           sources: sourcesAt('DrainChannel', 0.18),
-          volume: this.config.waterGain,
+          volume: config.waterGain,
           parameter: 1,
         },
         {
           kind: 'pump',
           sources: sourcesAt('WaterPump', 0.91),
-          volume: this.config.pumpGain,
-          parameter: this.rotorHz,
+          volume: config.pumpGain,
+          parameter: rotorHz,
         },
         {
           kind: 'pour',
-          sources: this.returnFlow?.outlets.map(({ to }) => to) ?? [],
-          volume: this.returnFlow?.tank?.pourGain ?? 0,
-          parameter: this.returnFlow?.pulseIntervalSec ?? 1,
+          sources: returnFlow?.outlets.map(({ to }) => to) ?? [],
+          volume: returnFlow?.tank?.pourGain ?? 0,
+          parameter: returnFlow?.pulseIntervalSec ?? 1,
         },
       ] as const;
       for (const { kind, sources, volume, parameter } of layers) {
@@ -112,7 +139,7 @@ export class VerdantAudio {
           const emitter = context.createPanner();
           emitter.panningModel = 'equalpower';
           emitter.distanceModel = 'inverse';
-          emitter.refDistance = this.config.referenceDistance;
+          emitter.refDistance = config.referenceDistance;
           emitter.positionX.value = prop.x;
           emitter.positionY.value = prop.y;
           emitter.positionZ.value = prop.z;
@@ -151,10 +178,36 @@ export class VerdantAudio {
     if (playing) {
       void context.resume().catch(() => {});
     } else {
+      this.stopWarning();
       this.suspendTimer = window.setTimeout(() => {
         void context.suspend().catch(() => {});
       }, 120);
     }
+  }
+
+  playWarning(cue: ThornaWarningAudio) {
+    if (this.mix?.context.state !== 'running') return;
+    this.stopWarning();
+    const { context, master } = this.mix;
+    let buffer = this.warningBuffers.get(cue);
+    if (!buffer) {
+      buffer = makeWarning(context, cue);
+      this.warningBuffers.set(cue, buffer);
+    }
+    const source = context.createBufferSource();
+    source.buffer = buffer;
+    source.connect(master);
+    source.onended = () => {
+      if (this.warningSource === source) this.warningSource = undefined;
+      source.disconnect();
+    };
+    source.start();
+    this.warningSource = source;
+  }
+
+  stopWarning() {
+    this.warningSource?.stop();
+    this.warningSource = undefined;
   }
 
   listenAt(player: Position3) {
