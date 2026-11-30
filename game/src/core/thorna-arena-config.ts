@@ -1,3 +1,4 @@
+import { parseGain, parseTone, type VerdantTone } from './audio-config';
 import { ConfigError, arr, num, obj, positiveNum } from './json-check';
 import { parsePrototype3d, type Position3, type Prototype3dConfig } from './prototype3d-config';
 
@@ -72,17 +73,6 @@ export interface VerdantAudioConfig {
   referenceDistance: number;
 }
 
-export interface VerdantTone {
-  durationSec: number;
-  startHz: number;
-  endHz: number;
-  gain: number;
-  overtone: number;
-  peakAt: number;
-  tremoloHz: number;
-  noiseMix: number;
-}
-
 interface ThornaCombatTone extends VerdantTone {
   pitchCents: readonly number[];
 }
@@ -139,32 +129,6 @@ export interface ThornaArenaConfig {
   };
 }
 
-function gain(value: unknown, path: string) {
-  const level = num(value, path, { min: 0 });
-  if (level > 1) throw new ConfigError(`${path}: âm lượng phải ≤ 1`);
-  return level;
-}
-
-function parseTone(raw: unknown, path: string, maxDurationSec: number): VerdantTone {
-  const cue = obj(raw, path);
-  const durationSec = positiveNum(cue.durationSec, `${path}.durationSec`);
-  if (durationSec > maxDurationSec) {
-    throw new ConfigError(`${path}.durationSec: phải ≤ ${maxDurationSec} giây`);
-  }
-  const peakAt = positiveNum(cue.peakAt, `${path}.peakAt`);
-  if (peakAt >= 1) throw new ConfigError(`${path}.peakAt: phải nằm giữa 0 và 1`);
-  return {
-    durationSec,
-    peakAt,
-    startHz: positiveNum(cue.startHz, `${path}.startHz`),
-    endHz: positiveNum(cue.endHz, `${path}.endHz`),
-    gain: gain(cue.gain, `${path}.gain`),
-    overtone: gain(cue.overtone, `${path}.overtone`),
-    tremoloHz: num(cue.tremoloHz ?? 0, `${path}.tremoloHz`, { min: 0 }),
-    noiseMix: gain(cue.noiseMix ?? 0, `${path}.noiseMix`),
-  };
-}
-
 function parseCombatAudio(raw: unknown, path: string): ThornaCombatAudio {
   const config = obj(raw, path);
   function effect(kind: 'shot' | 'hit'): ThornaCombatTone {
@@ -183,7 +147,7 @@ function parseCombatAudio(raw: unknown, path: string): ThornaCombatAudio {
   return {
     shot: effect('shot'),
     hit: effect('hit'),
-    gainDuringWarning: gain(config.gainDuringWarning, `${path}.gainDuringWarning`),
+    gainDuringWarning: parseGain(config.gainDuringWarning, `${path}.gainDuringWarning`),
   };
 }
 
@@ -264,7 +228,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     levelAmplitude: num(tankSpec.levelAmplitude, `${tankPath}.levelAmplitude`, { min: 0 }),
     levelCycleSec: positiveNum(tankSpec.levelCycleSec, `${tankPath}.levelCycleSec`),
     foamRadius: positiveNum(tankSpec.foamRadius, `${tankPath}.foamRadius`),
-    pourGain: gain(tankSpec.pourGain, `${tankPath}.pourGain`),
+    pourGain: parseGain(tankSpec.pourGain, `${tankPath}.pourGain`),
   };
   const returnFlow = returnSpec && {
     ...drainageOf(returnSpec, returnPath),
@@ -309,8 +273,8 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
       }),
     },
     audio: audio && {
-      waterGain: gain(audio.waterGain, `${audioPath}.waterGain`),
-      pumpGain: gain(audio.pumpGain, `${audioPath}.pumpGain`),
+      waterGain: parseGain(audio.waterGain, `${audioPath}.waterGain`),
+      pumpGain: parseGain(audio.pumpGain, `${audioPath}.pumpGain`),
       referenceDistance: positiveNum(audio.referenceDistance, `${audioPath}.referenceDistance`),
     },
   };

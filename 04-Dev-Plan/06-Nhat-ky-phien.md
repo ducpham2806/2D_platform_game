@@ -25,6 +25,16 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-25, cài đặt âm thanh 3D
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `93eb285`.
+- **Đã làm:** bảng Âm thanh có bốn thanh theo nấc 0–10, âm mẫu, tắt tiếng và nút tắt nhanh khi tạm dừng. Lưu thiết lập chung của hai phòng ở `cv.audio`.
+- **File chính:** `03-Data/audio.json`, `game/src/core/audio-config.ts`, `game/src/prototype3d/audio-panel.ts`, `game/src/prototype3d/verdant-audio.ts` và `game/index.html`.
+- **Quyết định:** tách đường âm mẫu khỏi âm trận. Âm đổi pha đi cùng nhóm Cảnh báo. Giữ định dạng lưu EP-12 và đưa thanh Nhạc vào khi có nhạc nền.
+- **Kiểm:** 857 test, lint, format, build và docs-check đạt. Chromium kiểm bàn phím, lưu và tải lại, tắt tiếng, âm mẫu và chạm trên Pixel 7 ngang giả lập. [Ảnh và kết quả](qa/ST-22-25/README.md).
+- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
+- **Tiếp theo:** nhạc nền và thanh Nhạc theo EP-12, song song asset Verdant theo EP-22.
+
 ## 2026-11-30: ST-22-24, âm đổi pha, choáng và kết quả Thorna
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `c69ebe6`.
@@ -46,13 +56,3 @@ Mẫu:
 - **Kiểm:** 853 test, lint, format, build và docs-check đạt. Chromium kiểm bốn cặp âm, hủy đòn, đòn kết liễu, tạm dừng và cảnh quan dự phòng. [Ảnh và video](qa/ST-22-23/README.md).
 - **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
 - **Tiếp theo:** tiếp tục asset Verdant và âm phản hồi khi Thorna đổi pha, choáng hoặc kết thúc trận.
-
-## 2026-11-30: ST-22-22, âm bắn và âm trúng Thorna
-
-- **Nhánh:** `codex/verdant-service-assets`, nền `3fdf778`.
-- **Mục tiêu:** bổ sung âm tạm của Arc Cannon và phản hồi sát thương trong trận Verdant.
-- **Đã làm:** tiếng bắn phát theo viên đạn rời nòng, tiếng trúng theo lần HP của Thorna giảm. Nhóm âm chiến đấu nhỏ đi trong lúc âm báo đòn phát.
-- **File chính:** `03-Data/thorna-arena.json`, `game/src/core/thorna-arena-config.ts`, `game/src/prototype3d/verdant-audio.ts`, `game/src/prototype3d/main.ts`.
-- **Kiểm:** 850 test, lint, format, build và docs-check đạt. Chromium kiểm bắn trúng, bắn hụt, giữ bắn, tạm dừng và QB-30, QB-31. [Ảnh và video](qa/ST-22-22/README.md).
-- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
-- **Tiếp theo:** tiếp tục asset Verdant và âm tạm cho thời điểm Thorna ra đòn.

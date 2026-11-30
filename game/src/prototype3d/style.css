@@ -238,6 +238,7 @@ h1 {
 
 .actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 9px;
 }
 
@@ -265,8 +266,8 @@ h1 {
   margin-left: 12px;
 }
 
-#measure-dialog {
-  width: min(440px, calc(100% - 24px));
+#measure-dialog,
+#audio-dialog {
   max-height: calc(100dvh - 24px);
   padding: 18px;
   border: 1px solid var(--border);
@@ -276,8 +277,138 @@ h1 {
   overflow-y: auto;
 }
 
-#measure-dialog::backdrop {
+#measure-dialog {
+  width: min(440px, calc(100% - 24px));
+}
+
+#measure-dialog::backdrop,
+#audio-dialog::backdrop {
   background: rgb(4 14 22 / 74%);
+}
+
+#audio-dialog {
+  width: min(
+    620px,
+    calc(100% - 2 * max(12px, env(safe-area-inset-left), env(safe-area-inset-right)))
+  );
+  max-height: calc(100dvh - 2 * max(12px, env(safe-area-inset-top), env(safe-area-inset-bottom)));
+  padding: clamp(16px, 4vw, 26px);
+  color-scheme: dark;
+}
+
+#audio-form {
+  display: grid;
+  gap: 14px;
+  font-size: 16px;
+}
+
+.audio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.audio-header h2 {
+  margin: 0;
+  font-size: clamp(22px, 5vw, 30px);
+  line-height: 1.15;
+}
+
+.audio-header button,
+#audio-open,
+#audio-quick {
+  font-size: 16px;
+}
+
+.audio-levels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.audio-level {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 10px;
+  padding: 9px 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--ink);
+}
+
+.audio-level label,
+.audio-mute {
+  font-weight: 700;
+}
+
+.audio-level output {
+  color: var(--mint);
+  font-variant-numeric: tabular-nums;
+}
+
+.audio-level input[type='range'] {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  accent-color: var(--mint);
+  touch-action: pan-y;
+}
+
+.audio-mute {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  width: fit-content;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--ink);
+}
+
+.audio-mute input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--mint);
+}
+
+#audio-dialog input:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+}
+
+.audio-level:has(input:focus-visible) {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+
+#audio-dialog .audio-level input:focus-visible {
+  outline: none;
+}
+
+#audio-storage-status {
+  margin: 0;
+  color: var(--amber);
+}
+
+@media (max-height: 400px) {
+  #audio-dialog {
+    padding: 16px;
+  }
+
+  #audio-form {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 440px) {
+  .audio-levels {
+    grid-template-columns: 1fr;
+  }
 }
 
 #measure-form {

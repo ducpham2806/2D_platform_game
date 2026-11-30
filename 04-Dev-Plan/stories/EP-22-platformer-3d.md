@@ -23,6 +23,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-22 | Âm bắn Arc Cannon và phản hồi khi trúng Thorna | Có bản thử trong game |
 | ST-22-23 | Âm ra đòn cho bốn đòn Thorna | Có bản thử trong game |
 | ST-22-24 | Âm đổi pha, choáng và kết quả trận Thorna | Có bản thử trong game |
+| ST-22-25 | Cài đặt âm thanh, âm mẫu và tắt tiếng nhanh trong bản 3D | Có bản thử cho bốn nhóm âm đang dùng |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -163,3 +164,12 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Tạm dừng ngắt âm đang phát. Tiếp tục và chơi lại giữ đúng lượt phát theo các bước mới.
 
 [Kết quả kiểm và video có tiếng](../qa/ST-22-24/README.md).
+
+## ST-22-25 · Cài đặt âm thanh 3D
+
+- [x] Mở bảng Âm thanh ở màn đầu, màn tạm dừng và màn kết quả. Điều chỉnh Tổng, Hiệu ứng, Cảnh báo đòn boss và Giao diện theo nấc 0–10. Có nút tắt tiếng nhanh khi tạm dừng.
+- [x] Lưu `cv.audio` dùng chung hai phòng. Tắt tiếng giữ các mức đã chọn. Khi đọc lại, trường lỗi về mặc định, khi ghi bị chặn vẫn áp dụng trong phiên.
+- [x] Âm mẫu nghe được trong bảng khi trò chơi đứng yên. Âm trận tạm dừng, mẫu dừng khi đóng bảng hoặc mất tiêu điểm (QB-140, QB-145).
+- [ ] Thanh Nhạc đi cùng phần nhạc nền của EP-12.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-25/README.md).

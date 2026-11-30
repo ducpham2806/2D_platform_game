@@ -25,6 +25,8 @@ Chọn **Đấu với Thorna** ở màn đầu hoặc mở [Đấu trường Ver
 
 Thông số của trận tập nằm trong [thorna-arena.json](../03-Data/thorna-arena.json).
 
+Chọn **Âm thanh** ở màn đầu hoặc khi tạm dừng để chỉnh âm lượng. Nút **Âm thanh: Bật/Tắt** trong màn tạm dừng đổi nhanh trạng thái tắt tiếng và giữ các mức đã đặt. Hai phòng dùng cùng cài đặt trên trình duyệt.
+
 Để đo trận trên điện thoại cùng Wi-Fi, chạy `npm run build` rồi `node scripts/prototype3d-lan.mjs <IPv4-cua-may> 4190 --arena`. Mở link in ra, chơi qua vài đòn và chọn **Tạm dừng → Kết quả đo → Lưu kết quả**. [Cách đọc báo cáo Thorna](../04-Dev-Plan/qa/ST-22-08/do-lan.md).
 
 ## Kiểm tra

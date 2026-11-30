@@ -1,10 +1,10 @@
+import type { AudioConfig, AudioSettings, SampleBus, VerdantTone } from '../core/audio-config';
 import type { Position3 } from '../core/prototype3d-config';
 import type {
   ThornaCombatAudio,
   VerdantAudioConfig,
   VerdantPlacement,
   VerdantReturnConfig,
-  VerdantTone,
 } from '../core/thorna-arena-config';
 
 const TAU = 2 * Math.PI;
@@ -93,29 +93,53 @@ function makeTone(context: AudioContext, cue: VerdantTone) {
 }
 
 export class VerdantAudio {
-  private mix: { context: AudioContext; master: GainNode; effects: GainNode } | undefined;
+  private mix: ReturnType<VerdantAudio['createMix']> | undefined;
   private readonly toneBuffers = new WeakMap<VerdantTone, AudioBuffer>();
   private readonly effectSources = new Map<CombatSound, AudioBufferSourceNode>();
   private readonly effectVariant = { shot: 0, hit: 0 };
   private warningSource: AudioBufferSourceNode | undefined;
+  private preview: { bus: SampleBus; source: AudioBufferSourceNode } | undefined;
+  private playing = false;
   private suspendTimer: number | undefined;
   private unavailable = false;
 
   constructor(
+    private readonly audioConfig: AudioConfig,
+    private settings: AudioSettings,
     private readonly yawDeg: number,
     private readonly ambience: Ambience | undefined,
     private readonly combat: ThornaCombatAudio | undefined,
   ) {}
 
+  private level(bus: keyof Pick<AudioSettings, 'master' | SampleBus>) {
+    return this.settings[bus] ** this.audioConfig.sliderCurve;
+  }
+
+  private get masterLevel() {
+    return this.settings.muted ? 0 : this.level('master');
+  }
+
   private createMix() {
     const context = new AudioContext();
     try {
       const master = context.createGain();
-      master.gain.value = 0;
+      master.gain.value = this.masterLevel;
       master.connect(context.destination);
+      const gameplay = context.createGain();
+      gameplay.gain.value = 0;
+      gameplay.connect(master);
+      const sfx = context.createGain();
+      sfx.gain.value = this.level('sfx');
+      sfx.connect(gameplay);
+      const alert = context.createGain();
+      alert.gain.value = this.level('alert');
+      alert.connect(gameplay);
       const effects = context.createGain();
-      effects.connect(master);
-      if (!this.ambience) return { context, master, effects };
+      effects.connect(sfx);
+      const preview = context.createGain();
+      preview.connect(master);
+      const mix = { context, master, gameplay, effects, sfx, alert, preview };
+      if (!this.ambience) return mix;
       const { config, placements, rotorHz, returnFlow } = this.ambience;
       const yaw = (this.yawDeg * Math.PI) / 180;
       context.listener.forwardX.value = -Math.sin(yaw);
@@ -161,43 +185,99 @@ export class VerdantAudio {
           const source = context.createBufferSource();
           source.buffer = buffer;
           source.loop = true;
-          source.connect(emitter).connect(gain).connect(master);
+          source.connect(emitter).connect(gain).connect(sfx);
           source.start(0, (i * 1.37) % buffer.duration);
         }
       }
-      return { context, master, effects };
+      return mix;
     } catch (error) {
       void context.close().catch(() => {});
       throw error;
     }
   }
 
-  setPlaying(playing: boolean) {
-    if (this.unavailable) return;
-    window.clearTimeout(this.suspendTimer);
-    if (playing && !this.mix) {
-      // Create and resume Web Audio directly from the action that starts the fight.
+  private openMix() {
+    if (!this.mix && !this.unavailable) {
       try {
         this.mix = this.createMix();
       } catch (error) {
         this.unavailable = true;
-        console.warn('Đấu trường Verdant: trình duyệt không mở được âm thanh.', error);
+        console.warn('Phòng thử 3D: trình duyệt không mở được âm thanh.', error);
       }
     }
-    if (!this.mix) return;
-    const { context, master } = this.mix;
-    master.gain.cancelScheduledValues(context.currentTime);
-    master.gain.setTargetAtTime(playing ? 1 : 0, context.currentTime, 0.025);
+    return this.mix;
+  }
+
+  private suspendIfIdle() {
+    window.clearTimeout(this.suspendTimer);
+    const context = this.mix?.context;
+    if (context && !this.playing && !this.preview) {
+      this.suspendTimer = window.setTimeout(() => {
+        void context.suspend().catch(() => {});
+      }, 120);
+    }
+  }
+
+  setPlaying(playing: boolean) {
+    this.playing = playing;
+    this.stopPreview();
+    // Open Web Audio directly from the action that starts a room or a sample.
+    const mix = playing ? this.openMix() : this.mix;
+    if (!mix) return;
+    const { context, gameplay } = mix;
+    gameplay.gain.cancelScheduledValues(context.currentTime);
+    gameplay.gain.setTargetAtTime(playing ? 1 : 0, context.currentTime, 0.025);
     if (playing) {
       void context.resume().catch(() => {});
     } else {
       this.stopWarning();
       for (const source of this.effectSources.values()) source.stop();
       this.effectSources.clear();
-      this.suspendTimer = window.setTimeout(() => {
-        void context.suspend().catch(() => {});
-      }, 120);
     }
+  }
+
+  setSettings(settings: AudioSettings) {
+    this.settings = settings;
+    if (!this.mix) return;
+    const { context, master, sfx, alert, preview } = this.mix;
+    master.gain.setTargetAtTime(this.masterLevel, context.currentTime, 0.025);
+    sfx.gain.setTargetAtTime(this.level('sfx'), context.currentTime, 0.025);
+    alert.gain.setTargetAtTime(this.level('alert'), context.currentTime, 0.025);
+    if (!this.preview) return;
+    if (this.masterLevel === 0 || this.level(this.preview.bus) === 0) this.stopPreview();
+    else preview.gain.setTargetAtTime(this.level(this.preview.bus), context.currentTime, 0.025);
+  }
+
+  playPreview(bus: SampleBus, cue = this.audioConfig.uiConfirm) {
+    this.stopPreview();
+    if (this.playing || this.masterLevel === 0 || this.level(bus) === 0) return;
+    const mix = this.openMix();
+    if (!mix) return;
+    window.clearTimeout(this.suspendTimer);
+    const { context, gameplay, preview } = mix;
+    gameplay.gain.cancelScheduledValues(context.currentTime);
+    gameplay.gain.setValueAtTime(0, context.currentTime);
+    preview.gain.cancelScheduledValues(context.currentTime);
+    preview.gain.setValueAtTime(this.level(bus), context.currentTime);
+    const source = this.createToneSource(context, cue);
+    source.connect(preview);
+    source.onended = () => {
+      source.disconnect();
+      if (this.preview?.source !== source) return;
+      this.preview = undefined;
+      this.suspendIfIdle();
+    };
+    source.start();
+    this.preview = { bus, source };
+    void context.resume().catch(() => {
+      if (this.preview?.source === source) this.stopPreview();
+    });
+  }
+
+  stopPreview() {
+    this.preview?.source.stop();
+    this.preview = undefined;
+    this.suspendIfIdle();
   }
 
   private createToneSource(context: AudioContext, cue: VerdantTone) {
@@ -222,11 +302,16 @@ export class VerdantAudio {
   }
 
   playWarning(cue: VerdantTone) {
-    if (this.mix?.context.state !== 'running') return;
     this.stopWarning();
-    const { context, master } = this.mix;
+    if (
+      this.mix?.context.state !== 'running' ||
+      this.masterLevel === 0 ||
+      this.level('alert') === 0
+    )
+      return;
+    const { context, alert } = this.mix;
     const source = this.createToneSource(context, cue);
-    source.connect(master);
+    source.connect(alert);
     source.onended = () => {
       if (this.warningSource === source) {
         this.warningSource = undefined;
@@ -259,16 +344,22 @@ export class VerdantAudio {
     this.playCombatTone('attack', cue, 0);
   }
 
-  playStatus(cue: VerdantTone) {
-    this.playCombatTone('status', cue, 0);
+  playStatus(cue: VerdantTone, bus: 'sfx' | 'alert') {
+    this.playCombatTone('status', cue, 0, bus);
   }
 
-  private playCombatTone(kind: CombatSound, cue: VerdantTone, detune: number) {
-    if (this.mix?.context.state !== 'running') return false;
-    const { context, effects } = this.mix;
+  private playCombatTone(
+    kind: CombatSound,
+    cue: VerdantTone,
+    detune: number,
+    bus: 'sfx' | 'alert' = 'sfx',
+  ) {
+    if (this.mix?.context.state !== 'running' || this.masterLevel === 0 || this.level(bus) === 0)
+      return false;
+    const { context, effects, alert } = this.mix;
     const source = this.createToneSource(context, cue);
     source.detune.value = detune;
-    source.connect(effects);
+    source.connect(bus === 'alert' ? alert : effects);
     source.onended = () => {
       if (this.effectSources.get(kind) === source) this.effectSources.delete(kind);
       source.disconnect();

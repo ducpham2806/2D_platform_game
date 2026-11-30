@@ -77,6 +77,12 @@
           </button>
           <button class="secondary" type="button" id="restart" hidden>Chơi lại</button>
           <a class="secondary" id="room-switch" href="?arena=thorna" hidden>Đấu với Thorna</a>
+          <button class="secondary" type="button" id="audio-open" aria-haspopup="dialog" hidden>
+            Âm thanh
+          </button>
+          <button class="secondary" type="button" id="audio-quick" aria-label="Tắt tiếng" hidden>
+            Âm thanh: Bật
+          </button>
           <button class="secondary" type="button" id="measure-open" hidden>Kết quả đo</button>
           <button class="secondary" type="button" id="measure-saved" hidden>Kết quả đã lưu</button>
         </div>
@@ -102,6 +108,41 @@
       </footer>
       <div class="toast" id="toast" role="status" hidden></div>
     </main>
+    <dialog id="audio-dialog" aria-labelledby="audio-title">
+      <form method="dialog" id="audio-form">
+        <div class="audio-header">
+          <h2 id="audio-title">Âm thanh</h2>
+          <button class="secondary" type="submit" autofocus>Đóng</button>
+        </div>
+        <div class="audio-levels">
+          <div class="audio-level">
+            <label for="volume-master">Tổng</label>
+            <output for="volume-master" aria-hidden="true"></output>
+            <input id="volume-master" data-audio-bus="master" type="range" min="0" step="1" />
+          </div>
+          <div class="audio-level">
+            <label for="volume-sfx">Hiệu ứng</label>
+            <output for="volume-sfx" aria-hidden="true"></output>
+            <input id="volume-sfx" data-audio-bus="sfx" type="range" min="0" step="1" />
+          </div>
+          <div class="audio-level">
+            <label for="volume-alert">Cảnh báo đòn boss</label>
+            <output for="volume-alert" aria-hidden="true"></output>
+            <input id="volume-alert" data-audio-bus="alert" type="range" min="0" step="1" />
+          </div>
+          <div class="audio-level">
+            <label for="volume-ui">Giao diện</label>
+            <output for="volume-ui" aria-hidden="true"></output>
+            <input id="volume-ui" data-audio-bus="ui" type="range" min="0" step="1" />
+          </div>
+        </div>
+        <label class="audio-mute">
+          <input id="audio-muted" type="checkbox" />
+          Tắt tiếng
+        </label>
+        <p id="audio-storage-status" role="status" hidden>Mức âm lượng chỉ lưu trong phiên này.</p>
+      </form>
+    </dialog>
     <dialog id="measure-dialog" aria-labelledby="measure-title">
       <form id="measure-form">
         <h2 id="measure-title">Kết quả chơi thử</h2>

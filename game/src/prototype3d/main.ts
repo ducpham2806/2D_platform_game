@@ -1,3 +1,4 @@
+import { parseAudioConfig } from '../core/audio-config';
 import { parsePrototype3d } from '../core/prototype3d-config';
 import {
   parseThornaArena,
@@ -7,6 +8,7 @@ import {
 import { FixedStep } from '../logic/fixed-step';
 import { PrototypeRoom, type Objective3, type RoomInput } from '../logic/prototype3d/room';
 import { ThornaRoom } from '../logic/prototype3d/thorna-room';
+import { bindAudioPanel, loadAudioSettings } from './audio-panel';
 import { PrototypeInput } from './input';
 import { RoomMeasurement } from './measurement';
 import { loadModels, loadVerdantScenery } from './models';
@@ -53,6 +55,9 @@ const detail = element('objective-detail');
 const title = element('brief-title');
 const description = element('brief-description');
 const results = element('results');
+const audioOpen = element<HTMLButtonElement>('audio-open');
+const audioQuick = element<HTMLButtonElement>('audio-quick');
+const audioDialog = element<HTMLDialogElement>('audio-dialog');
 const touch = element('touch');
 const roomSwitch = element<HTMLAnchorElement>('room-switch');
 const kaiHp = element('kai-hp');
@@ -122,7 +127,7 @@ function phaseTo(value: Phase, error?: string) {
   clock?.reset();
   measurement?.breakFrames();
   const live = value === 'playing';
-  verdantAudio?.setPlaying(live);
+  verdantAudio?.setPlaying(live && arenaMode);
   if (live && world) verdantAudio?.listenAt(world.position);
   liveStats.hidden = !(live || value === 'paused' || value === 'finished');
   mission.hidden = !live;
@@ -132,6 +137,8 @@ function phaseTo(value: Phase, error?: string) {
   results.hidden = value !== 'finished';
   proceed.hidden = value === 'loading';
   restart.hidden = value !== 'paused';
+  audioOpen.hidden = !(value === 'ready' || value === 'paused' || value === 'finished');
+  audioQuick.hidden = value !== 'paused';
   openMeasurement.hidden = !measurement || (value !== 'paused' && value !== 'finished');
   savedMeasurement.hidden = (value !== 'ready' && value !== 'error') || !measurement?.savedReport;
   roomSwitch.hidden =
@@ -233,7 +240,7 @@ function stepArena(arena: ThornaRoom, controls: RoomInput) {
   else if (arena.boss.phase !== bossPhase) status = 'phase';
   else if (arena.boss.state === 'stunned' && state !== 'stunned') status = 'stunned';
   const cue = status && arena.arena.statusAudio?.[status];
-  if (cue) verdantAudio?.playStatus(cue);
+  if (cue) verdantAudio?.playStatus(cue, status === 'phase' ? 'alert' : 'sfx');
 }
 
 function frame(now: number) {
@@ -290,7 +297,7 @@ restart.addEventListener('click', () => {
   if (phase === 'paused') start();
 });
 window.addEventListener('keydown', (event) => {
-  if (event.repeat || event.altKey || event.metaKey || event.ctrlKey) return;
+  if (audioDialog.open || event.repeat || event.altKey || event.metaKey || event.ctrlKey) return;
   if (
     event.code === 'Enter' &&
     phase !== 'playing' &&
@@ -305,11 +312,13 @@ window.addEventListener('keydown', (event) => {
     else if (phase === 'paused') phaseTo('playing');
   }
 });
-window.addEventListener('blur', () => {
+function pauseOnBlur() {
   if (phase === 'playing') phaseTo('paused');
-});
+  else verdantAudio?.stopPreview();
+}
+window.addEventListener('blur', pauseOnBlur);
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden && phase === 'playing') phaseTo('paused');
+  if (document.hidden) pauseOnBlur();
 });
 window.addEventListener('resize', resize);
 canvas.addEventListener('webglcontextlost', (event) => {
@@ -333,14 +342,17 @@ async function boot() {
       if (!response.ok) throw new Error('Không đọc được dữ liệu phòng thử.');
       return response.json() as Promise<unknown>;
     };
-    const [raw, models, rawArena, thorna, scenery] = await Promise.all([
+    const [raw, models, rawArena, thorna, scenery, rawAudio] = await Promise.all([
       loadConfig('prototype3d'),
       gray ? undefined : loadModels(assets, arenaMode),
       arenaMode ? loadConfig('thorna-arena') : undefined,
       arenaMode && !gray ? loadThornaAsset(base.href) : undefined,
       arenaMode && !gray ? loadVerdantScenery(assets) : undefined,
+      loadConfig('audio'),
     ]);
     const config = parsePrototype3d(raw);
+    const audioConfig = parseAudioConfig(rawAudio);
+    const audioSettings = loadAudioSettings(audioConfig);
     arenaConfig = arenaMode ? parseThornaArena(rawArena, config) : undefined;
     world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(config);
     clock = new FixedStep(world.config.stepSec * 1000, 5);
@@ -357,22 +369,26 @@ async function boot() {
       : undefined;
     view = new PrototypeView(canvas, world.config, models, low, arenaView);
     const water = arenaConfig?.waterAnimation;
-    if (arenaConfig) {
-      const ambience =
-        scenery && water?.audio
-          ? {
-              config: water.audio,
-              placements: arenaConfig.scenery,
-              rotorHz: water.pumpRevolutionsPerSec,
-              returnFlow: water.returnFlow,
-            }
-          : undefined;
-      verdantAudio = new VerdantAudio(
-        arenaConfig.room.camera.yawDeg,
-        ambience,
-        arenaConfig.combatAudio,
-      );
-    }
+    const ambience =
+      arenaConfig && scenery && water?.audio
+        ? {
+            config: water.audio,
+            placements: arenaConfig.scenery,
+            rotorHz: water.pumpRevolutionsPerSec,
+            returnFlow: water.returnFlow,
+          }
+        : undefined;
+    verdantAudio = new VerdantAudio(
+      audioConfig,
+      audioSettings,
+      world.config.camera.yawDeg,
+      ambience,
+      arenaConfig?.combatAudio,
+    );
+    bindAudioPanel(audioConfig, audioSettings, verdantAudio, {
+      sfx: arenaConfig?.combatAudio?.shot,
+      alert: arenaConfig?.attacks.thorns.warningAudio,
+    });
     measurement?.setFallback(
       arenaMode && !gray && (!thorna || models?.terrain !== 'verdant' || !scenery),
     );
