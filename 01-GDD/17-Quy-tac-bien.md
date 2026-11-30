@@ -73,7 +73,7 @@ Tình huống biên riêng của từng màn và nhiệm vụ phụ: `15-Nhiem-v
 
 | Mã | Tình huống | Luật | Tham số | Trạng thái |
 | --- | --- | --- | --- | --- |
-| QB-40 | Kích hoạt checkpoint | Chỉ khi Kai đứng trên mặt đứng được (ô đặc, bục một chiều, bệ mây đứng yên; không phải bục vỡ, bệ trôi) và đi qua; không đặt checkpoint trong vùng thử nhiệm vụ (`questZone`); chỉ tiến, không lùi. Màn dọc (Cirrus Tower): checkpoint là vùng chữ nhật trên Tiled, xét theo thứ tự | — | Code (màn ngang); vùng chữ nhật: Story Stage 4 |
+| QB-40 | Kích hoạt checkpoint | Chỉ khi Kai đứng trên mặt đứng được (ô đặc, bục một chiều, bệ mây đứng yên; không phải bục vỡ, bệ trôi) và đi qua; không đặt checkpoint trong vùng thử nhiệm vụ (`questZone`); chỉ tiến, không lùi. Vùng checkpoint có thể đặt theo chiều cao và chiều sâu, xét theo thứ tự | — | Kiểm lại trong bố trí 3D theo từng màn |
 | QB-41 | Qua checkpoint | Không hồi máu, không nạp năng lượng; đặt lại đếm chết cho gợi ý | — | Code (test `tests/qb-rules.test.ts`) |
 | QB-42 | Chết trước checkpoint đầu tiên | Về đầu màn | — | Code |
 | QB-43 | Rơi hố khi còn máu | Mất máu hố, về checkpoint gần nhất, giữ máu còn lại; hết máu thì tính là chết | `mechanics.pit` | Code |
@@ -184,7 +184,7 @@ Nguồn: duyệt Technical Director cho `13-Do-luong-MVP.md` ngày 14/11/2026. B
 
 | Mã | Tình huống | Luật | Trạng thái |
 | --- | --- | --- | --- |
-| QB-120 | Nhìn trước | Camera lệch 3 ô theo hướng Kai nhìn; vùng chết 2 × 3 ô; chỉ dịch dọc khi Kai đứng đất hoặc lệch quá 4 ô. Hiện code: vùng chết 48 px ngang, bám mượt 0,2 | Sau cổng |
+| QB-120 | Nhìn trước | Camera bám 3/4 theo tọa độ X/Z, nhìn trước theo hướng di chuyển. Khi nhảy, giữ được mặt đáp và Kai trong góc nhìn | Trạm phản lực có camera bám. Kiểm tiếp theo từng màn chiến dịch |
 | QB-121 | Phòng khóa, đấu trường | Camera khóa trong phòng khóa | Code (`logic/stage/camera-bounds.ts`, test `tests/qb-rules.test.ts`) |
 
 ### 13.1 Âm thanh

@@ -1,6 +1,6 @@
 # Bản đồ hệ thống và tài liệu
 
-Lập 14/11/2026 theo bước `/map-systems` của Game Studio Agent (`game-gdd-architect`); cập nhật cùng ngày sau rà soát toàn bộ tài liệu. Mục đích: biết mỗi hệ thống đã có tài liệu đủ để code chưa và nằm ở epic nào. **Trạng thái code** của từng module chỉ ghi ở bảng module trong `game/CONTEXT.md`; cột Code dưới đây chỉ tóm tắt.
+Lập 14/11/2026 theo bước `/map-systems` của Game Studio Agent (`game-gdd-architect`); cập nhật cùng ngày sau rà soát toàn bộ tài liệu. Mục đích: biết mỗi hệ thống đã có tài liệu đủ để code chưa và nằm ở epic nào. **Trạng thái triển khai 3D** theo dõi trong `game/CONTEXT.md` và [EP-22](stories/EP-22-platformer-3d.md). Cột Code bên dưới ghi tình trạng của các quy tắc và dữ liệu hệ thống.
 
 Quy ước "Tài liệu":
 
@@ -34,7 +34,7 @@ Quy ước "Tài liệu":
 | M11 | Lưu cục bộ, mã sao lưu | P0 | Đặc tả Hub mục 8, `17-…` mục 11 | Đủ | Xong (bản lưu 4) | EP-14 (báo lỗi lưu), EP-18 (bản lưu kế tiếp) |
 | M12 | Âm thanh MVP | P1 | `12-Am-thanh.md` | Draft | Chưa | EP-12 |
 | M16 | Đo lường MVP | P1 | `13-Do-luong-MVP.md`, `adr/ADR-002-do-luong-mvp.md` | Bản 1.1: phần lõi duyệt kèm sửa (Technical Director 14/11); phần còn lại Draft; kênh gửi chờ người dùng | Lõi `logic/telemetry/` (ST-13-01); nhật ký chơi thử cục bộ | EP-13 |
-| QA | Cổng Prototype, Vertical slice, MVP | P0 | `05-Cong-Prototype.md`, `08-Cong-MVP.md`, `04-Test-va-Launch.md` | Đủ | Đo tự động cổng Prototype xong | EP-11, EP-19, EP-20 |
+| QA | Cổng Prototype, Vertical slice, MVP | P0 | `05-Cong-Prototype.md`, `08-Cong-MVP.md`, `04-Test-va-Launch.md` | Đủ | Cổng Prototype 3D chờ người chơi thật | EP-11, EP-19, EP-20 |
 | M13–M17 | Live-ops, kiếm tiền, endgame, đóng gói | P3 (sau cổng MVP) | `05-`, `06-`, `04-…` | Đủ cho mức hiện tại (rà soát 14/11) | Chưa | Giai đoạn 2 |
 
 ## 2. Danh sách tài liệu thiết kế
@@ -78,7 +78,7 @@ Tên dùng chung giữa tài liệu, dữ liệu và mã. Thêm tên mới ở �
 | Upgrade | `arc_core`, `armor_plating`, `energy_cell`, `nano_cell_cap`, `dash_coil`, `magnet_range`, `booster_slot` | `shop.json` |
 | Booster | `shield_cell`, `repair_kit`, `overcharge`, `magnet_pulse`, `second_chance`, `boss_scanner` | `shop.json` |
 | Độ khó | `story`, `normal`, `challenge` (Cốt truyện, Thường, Thử thách) | `difficulties.json` |
-| Nhiệm vụ phụ | `sq_*` (một nhiệm vụ mỗi màn Stage 1–4); vật `seed_1…5`, `mirror_1…6`; class Tiled `questItem`, `questTarget`, `questZone`; bản lưu `sideQuests` | `15-…` mục 3; `quests.json` chưa có |
+| Nhiệm vụ phụ | `sq_*` (một nhiệm vụ mỗi màn Stage 1–4); vật `seed_1…5`, `mirror_1…6`; loại đối tượng trên màn 3D `questItem`, `questTarget`, `questZone`; bản lưu `sideQuests` | `15-…` mục 3; `quests.json` chưa có |
 | Quy tắc biên | `QB-01` … `QB-146` (101 luật, số có khoảng trống theo nhóm) | `17-Quy-tac-bien.md` |
 | Âm thanh (Draft) | 5 bus `master`, `music`, `sfx`, `alert`, `ui`; id âm dạng `nhóm.tên` (`kai.dash.air`, `thorna.stalk.tele`, `ui.confirm`); cài đặt ở `cv.audio` | `12-Am-thanh.md`; `audio.json` chưa có |
 | Cài đặt (Draft) | `cv.settings` (bản 1), `cv.controls` (bản 2), `cv.audio`; id tùy chọn theo `14-Cai-dat-Tiep-can.md` mục 3 | `ui.json → settings` chưa có |

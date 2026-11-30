@@ -13,7 +13,7 @@
 ## ST-14-08: Hộp chữ thuần (QB-70, QB-71, QB-72)
 
 - **Thuộc Epic:** EP-14 · **Ưu tiên:** P1 (sửa lỗi đã biết) · **Trạng thái:** DONE (14/11/2026) · **Phụ thuộc:** không
-- **Bằng chứng:** [x] Logic (Vitest `tests/text-boxes.test.ts`) [x] Config (`ui.json → reading`) [x] Visual (`04-Dev-Plan/qa/ST-14-08/`)
+- **Bằng chứng:** [x] Logic (Vitest `tests/text-boxes.test.ts`) [x] Config (`ui.json → reading`) [ ] Visual với HUD 3D
 
 ### 1. User Story
 
@@ -48,10 +48,10 @@
 1. [x] Test (tên mang mã luật, `tests/text-boxes.test.ts`, 11 test): QB-70 thứ tự; gợi ý hiện 2 s bị che rồi hiện lại với thời gian còn lại; QB-71 che liền quá 10 s thì hủy, che ngắn không cộng dồn, `frozen` không cộng chờ, `cancel()` hủy cả khi đang hiện, `deathHintExpired` (hạ boss, checkpoint, đấu trường); QB-72 thời gian đọc, NFC, `frozen`/`covered` không trừ thời gian đọc; bước đầu câu hiện.
 2. [x] `core/ui-config.ts` kiểm `reading` (`charsPerSec` ≥ 5, `minSec` ≥ 1, `maxWaitSec` ≥ `minSec`) và `difficultyHint.showSec` ≥ `reading.minSec`; test lỗi dữ liệu.
 3. [x] Scene dùng `TimedBox` và `topBox`; không còn dùng `time` của khung hình cho hộp chữ.
-4. [x] Chạy thử Chromium: chết 3 lần ở phòng Thorna, gợi ý hiện; mở menu tạm dừng 9 s (quá `showSec`): gợi ý ẩn, thời gian còn lại đứng yên; đóng menu thì gợi ý hiện lại với cùng thời gian còn lại rồi tự tắt đúng hạn. Ảnh ở `04-Dev-Plan/qa/ST-14-08/`; 0 lỗi console.
-5. Hồi quy cục bộ (chưa hợp nhất): trong `StageScene` phòng Thorna, gợi ý chết che S08 lâu hơn `showSec`; S08 chưa được đánh dấu xong, xuất hiện khi bỏ che và chỉ kết thúc khi đủ giờ đọc. Dùng thế giới thật với lớp vẽ giả lập; không thay kết quả Chromium hay cổng ở trên.
+4. [ ] Kiểm trong phòng 3D: mở menu tạm dừng khi đang đọc gợi ý, đóng lại và xác nhận gợi ý giữ đúng thời gian đọc.
+5. Hồi quy cục bộ (chưa hợp nhất): trong `StageScene` phòng Thorna, gợi ý chết che S08 lâu hơn `showSec`; S08 chưa được đánh dấu xong, xuất hiện khi bỏ che và chỉ kết thúc khi đủ giờ đọc. Dùng thế giới thật với lớp vẽ giả lập; Cần kiểm thêm với HUD của phòng 3D.
 
 ### 5. File
 
-- Tạo: `game/src/logic/hud/text-boxes.ts`, `game/tests/text-boxes.test.ts`, `04-Dev-Plan/qa/ST-14-08/`.
+- Tạo: `game/src/logic/hud/text-boxes.ts`, `game/tests/text-boxes.test.ts`.
 - Sửa: `03-Data/ui.json`, `game/src/core/ui-config.ts`, `game/src/logic/difficulty/difficulty.ts` (`deathHintExpired`), `game/src/scenes/stage-scene.ts`, `01-GDD/17-Quy-tac-bien.md` (QB-70…72), `01-GDD/07-Kich-ban-huong-dan.md`, `01-GDD/11-Do-kho.md` mục 2.5, `01-GDD/14-Cai-dat-Tiep-can.md` mục 4.5, 9, `game/docs/quyet-dinh/giao-dien-huong-dan-hoi-thoai.md`, `game/CONTEXT.md`, nhật ký phiên.

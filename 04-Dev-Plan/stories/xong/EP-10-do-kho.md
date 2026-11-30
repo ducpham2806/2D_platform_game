@@ -12,7 +12,7 @@ Producer đề xuất 11 Story nhỏ. Gộp còn 6, vì một số phần (dữ 
 | --- | --- | --- | --- | --- |
 | ST-10-01 | Lõi: dữ liệu độ khó, máu boss × enemyHp, thưởng × rewardMul, bản lưu 4 | | 1,5 ngày | DONE |
 | ST-10-02 | Màn Chuẩn bị (HTML), nối StageScene, Kết quả, menu tạm dừng; thưởng boss theo độ khó; nâng bản lưu 3 → 4; cờ `unlock` | 01 | 2 ngày | DONE |
-| ST-10-03 | Checkpoint theo độ khó (Tiled `difficulties`, tiến độ theo độ khó); gợi ý NOVA sau 3 lần chết | 02 | 1,5 ngày | DONE |
+| ST-10-03 | Checkpoint theo độ khó (`difficulties`, tiến độ theo độ khó); gợi ý NOVA sau 3 lần chết | 02 | 1,5 ngày | DONE |
 | ST-10-04 | Khung bản Thử thách (`challenge`, `dataFor`, kiểm tra); 4 kẻ địch Stage 1 và Golem; chấm báo nhịp; kiểm không chết một đòn | 01 | 2,5 ngày | DONE |
 | ST-10-05 | Thorna: đòn Rễ Đuổi (logic, kiểm tra telegraph, vẽ) | 04 | 1,5 ngày | DONE |
 | ST-10-06 | QA: bot không né ở 3 độ khó, `gate-flow`, chạy thử Chromium | tất cả | 0,5 ngày | DONE |
@@ -51,7 +51,7 @@ Thứ tự: 01 → 02 → 03 → 04 → 05 → 06. Tổng khoảng 9,5 ngày.
 ## ST-10-03: Checkpoint theo độ khó, gợi ý NOVA (DONE)
 
 - **Bối cảnh:** GDD 11 mục 2.4, 2.5.
-- **File:** `logic/stage/{layout,tiled}.ts` (thuộc tính `difficulties`), `logic/world/stage-world.ts` (lọc, bộ đếm chết liên tiếp), `logic/save/{save-data,stage-save}.ts` (`checkpointBy`), `03-Data/ui.json` (`difficultyHint`), `core/ui-config.ts`, `scenes/stage-scene.ts` (hộp gợi ý riêng).
+- **File:** `logic/world/stage-world.ts` (lọc, bộ đếm chết liên tiếp), `logic/save/{save-data,stage-save}.ts` (`checkpointBy`), `03-Data/ui.json` (`difficultyHint`), `core/ui-config.ts`, `scenes/stage-scene.ts` (hộp gợi ý riêng).
 - **Tiêu chí:**
   - [x] AC-1: Checkpoint `difficulties: "story,normal"` không có ở Thử thách: đi qua không ghi, không hồi sinh ở đó.
   - [x] AC-2: Đạt CP3 ở Thường rồi vào Cốt truyện: xuất phát CP3; vào Thử thách: từ đầu màn (chưa đạt gì ở Thử thách). Đạt CP2 ở Thử thách rồi vào Thường: xuất phát CP2.
@@ -59,7 +59,7 @@ Thứ tự: 01 → 02 → 03 → 04 → 05 → 06. Tổng khoảng 9,5 ngày.
   - [x] AC-4: Chết 3 lần liên tiếp: một câu NOVA đúng độ khó, tự tắt sau 6 s; rơi hố không tính; chạm checkpoint hoặc cửa đấu trường đóng thì đếm lại; tắt hướng dẫn thì không hiện.
 - **Kết quả:**
   - 6 test trong `tests/difficulty.test.ts`.
-  - Chạy thử Chromium phòng Thorna: chết 3 lần thì hiện đúng câu Thường hoặc Thử thách, tắt sau 6 s, không lỗi console. Ảnh ở `04-Dev-Plan/qa/ST-10-03/`.
+  - Chạy thử Chromium phòng Thorna: chết 3 lần thì hiện đúng câu Thường hoặc Thử thách, tắt sau 6 s, không lỗi console.
   - Chưa đặt checkpoint theo độ khó lên bản đồ thật (chờ cổng Prototype).
 
 ## ST-10-04: Bản Thử thách của kẻ địch Stage 1 và Golem (DONE)
@@ -74,7 +74,7 @@ Thứ tự: 01 → 02 → 03 → 04 → 05 → 06. Tổng khoảng 9,5 ngày.
 - **Kết quả:**
   - `enemiesFor(data, newAttackPatterns)` thay cho `dataFor` phần kẻ địch; boss làm ở ST-10-05.
   - 8 test trong `tests/challenge.test.ts`. Tháp Gai: ở 10 ô có đường né (nhảy thấp đúng lúc); ở 6 ô gần như không né được, đã ghi vào GDD 11.
-  - Chạy thử Chromium ở Thử thách (`?unlock=1`): Drone, Tháp Gai, Bướm hiện 2 chấm, Golem pha 2 hiện 3 chấm; không lỗi console. Ảnh ở `04-Dev-Plan/qa/ST-10-04/`.
+  - Chạy thử Chromium ở Thử thách (`?unlock=1`): Drone, Tháp Gai, Bướm hiện 2 chấm, Golem pha 2 hiện 3 chấm; không lỗi console.
 
 ## ST-10-05: Thorna, đòn Rễ Đuổi (DONE)
 
@@ -89,7 +89,7 @@ Thứ tự: 01 → 02 → 03 → 04 → 05 → 06. Tổng khoảng 9,5 ngày.
   - `bossFor(config, id, newAttackPatterns)`. Bản Thử thách của boss được kiểm tra như bản gốc; ngưỡng pha phải khớp bản gốc.
   - Không chết một đòn ở độ khó khó nhất (×1,5) áp cho mọi boss.
   - 5 test trong `tests/challenge.test.ts`.
-  - Chạy thử Chromium: tư thế giơ hai tay sáng tím, vệt tím kèm cột mờ đậm dần; không lỗi console. Ảnh ở `04-Dev-Plan/qa/ST-10-05/`.
+  - Chạy thử Chromium: tư thế giơ hai tay sáng tím, vệt tím kèm cột mờ đậm dần; không lỗi console.
 
 ## ST-10-06: QA độ khó (DONE)
 
@@ -98,6 +98,6 @@ Thứ tự: 01 → 02 → 03 → 04 → 05 → 06. Tổng khoảng 9,5 ngày.
 - **Kết quả:**
   - Bot không né ở cấp 4: Cốt truyện thắng (chủ đích); Thường và Thử thách thua, Thử thách thua nhanh hơn (`power-cap.test.ts`).
   - `gate-flow` đạt.
-  - `gate-check` đạt mọi ngưỡng: tải 1,54 MB; vào game 2,59 s ở CPU 4×; 60 FPS ở CPU 6×; trễ phím p95 14 ms, chạm p95 13,5 ms.
+  - Cần đo lại tải, FPS và độ trễ sau khi nối độ khó vào chiến dịch 3D.
 
 **EP-10 đã xong (14/11/2026).** Còn sau cổng Prototype: đặt checkpoint theo độ khó lên bản đồ thật; chốt số mẫu đòn Stage 1. Mẫu đòn Stage 2–4 theo đặc tả các màn đó.

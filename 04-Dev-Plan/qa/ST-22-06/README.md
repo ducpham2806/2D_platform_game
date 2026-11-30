@@ -10,7 +10,7 @@
 - Camera 3/4, Kai GLB và kit xuất hiện ở [điểm xuất phát](pc-01-tram-phan-luc.png). Cùng tuyến trong [chế độ khối xám](pc-05-khoi-xam.png).
 - Cả hai lượt nhảy hết hai dãy bục, bắn Arc Cannon mở cổng, lướt dọc cầu và qua hai checkpoint. [Nhảy trên PC](pc-02-nhay-lech-chieu-sau.png), [nhảy trên cảm ứng](touch-02-nhay-lech-chieu-sau.png), [cổng mở](touch-03-cong-da-mo.png).
 - Lượt PC tạm dừng, đồng hồ đứng yên. Lượt cảm ứng chủ động rơi sau khi mở cổng và trở lại checkpoint với cổng vẫn mở. [Kết quả bàn phím](pc-04-ket-qua.png), [kết quả cảm ứng](touch-04-ket-qua.png).
-- Còn đo tải, FPS và khả năng đọc điểm đáp với người chơi trên Android và iPhone thật theo [ADR-003](../../adr/ADR-003-do-hoa-25d-threejs.md#5-thử-3d-platformer-ngày-23112026).
+- Còn đo tải, FPS và khả năng đọc điểm đáp với người chơi trên Android và iPhone thật theo [ST-22-07](../ST-22-07/README.md).
 
 Từ `game/`, dùng Playwright và Chromium đã cài. `CHROMIUM_PATH` có thể trỏ tới Chromium cài riêng.
 

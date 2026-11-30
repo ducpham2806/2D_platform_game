@@ -6,7 +6,6 @@ import type { AsciiStageDef, StageSection } from './stage-def';
  * hành lang trần thấp (cao 2 ô) → hố 5 ô phải lướt + nhảy (dash-jump) → cửa 'D' → phòng boss
  * 18 ô với 2 bục một chiều cao 3 ô ('B' là chỗ boss đứng). 'T' bia tập bắn, 'S' bia có khiên.
  * Ký hiệu: xem logic/tilemap.ts.
- * Bản đồ thật của từng màn làm bằng Tiled (xem game/maps/README.md).
  */
 export const GRAY_BOX_ROWS: readonly string[] = [
   '#....................................................##########.............#..................#',

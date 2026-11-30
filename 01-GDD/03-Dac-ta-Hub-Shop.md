@@ -49,7 +49,7 @@ Hub rộng 3 màn hình (60 × 12 tile), đi bộ được bằng điều khiể
 
 - Mục chưa mở hiện mờ, ghi điều kiện theo lời người chơi, ví dụ "Xưởng (sau boss 1)" (`QB-132`). Chấm báo khi có việc mới.
 - Lần vào đầu tiên chạy H01–H04 (`07-Kich-ban-huong-dan.md` mục 4.1): Mira chào, làm nổi Cổng Chiến dịch, NOVA chỉ Stage 1, màn Chuẩn bị.
-- Hiện trạng code (cần Story): Hub thử nghiệm chỉ có Cổng Chiến dịch dẫn vào màn xám và chỉ thoát được bằng phím Esc; các nút khác nằm ở menu thử nghiệm.
+- Tích hợp Hub và danh sách màn vào bản chiến dịch 3D khi có điểm vào.
 
 ## 3. Màn hình chuẩn bị trước màn
 

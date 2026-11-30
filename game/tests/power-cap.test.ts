@@ -232,7 +232,7 @@ describe('phòng thủ không thay được né (GDD 10 mục 8)', () => {
   });
 
   it('máu Thorna 250: với 100 máu cũ, bot không né thắng sau khoảng 15 s (đặc tả 60–90 s)', () => {
-    // Lý do đổi máu (05-Cong-Prototype.md mục 5). Mức 250: bot không né sống 22–30 s rồi thua;
+    // Đối chiếu cân bằng của Thorna. Mức 250: bot không né sống 22–30 s rồi thua;
     // người chơi né được, bắn 50–75% thời gian, cần khoảng 45–65 s.
     const old = noDodgeFight(computeBuild(config.skills, {}), 3, 4, 100);
     expect(old.won).toBe(true);

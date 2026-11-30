@@ -25,7 +25,7 @@ Ba độ khó cho cốt truyện: **Cốt truyện** (xem truyện, ít áp lự
 
 ### 2.1 Chọn độ khó (màn Chuẩn bị, bản cắt MVP)
 
-- Vào một **màn chiến dịch** (StageDef có `campaign`) từ menu thì hiện bảng Chuẩn bị. Màn xám (cổng Prototype) không có bảng này và luôn chạy Thường, để số liệu chơi thử so sánh được.
+- Vào một **màn chiến dịch** (StageDef có `campaign`) từ menu thì hiện bảng Chuẩn bị. Trạm phản lực dùng cấu hình chung để so sánh giữa các lượt.
 - Ba thẻ độ khó. Mặc định là độ khó chọn lần trước **cho màn đó**. Chưa chọn bao giờ, hoặc lần trước nay bị khóa: Thường.
 - Thử thách khóa cho tới khi **hạ boss chiến dịch của màn đó** (`stages.json → boss`) ở Thường hoặc Thử thách. Thẻ khóa ghi "Mở khi xong màn này ở Thường hoặc Thử thách". Xong ở Cốt truyện không mở.
 - Nút **Bắt đầu** lớn, con trỏ đặt sẵn ở đó: giữ mặc định thì 1 chạm, đổi độ khó thì 2 chạm.
@@ -46,7 +46,7 @@ Ba độ khó cho cốt truyện: **Cốt truyện** (xem truyện, ít áp lự
 
 ### 2.4 Checkpoint theo độ khó
 
-- Checkpoint trên bản đồ **Tiled** có thuộc tính tùy chọn `difficulties` (chuỗi id cách nhau bằng dấu phẩy). Không ghi thì có ở cả ba độ khó. Ký hiệu `C` của bản đồ ASCII (phòng thử) luôn có ở mọi độ khó.
+- Vùng checkpoint có thể ghi danh sách `difficulties`. Bỏ trống thì áp dụng cả ba độ khó.
 - Quy tắc đặt khi chốt bản đồ Stage 1–4 (sau cổng Prototype):
   - **Khoảng cách tối đa** giữa hai điểm hồi sinh liền nhau (GDD chính 8.3): Cốt truyện ≤ 90 s, Thường ≤ 150 s, Thử thách ≤ 270 s chơi `[PLACEHOLDER]`.
   - **Thường:** 4 checkpoint sau mỗi đoạn A–D (đặc tả Stage 1); thêm CP3b ở cửa ra phòng mini-boss (`difficulties: "story,normal"`) khi CP3 → CP4 dài hơn 150 s (Stage 2–4, `16-Dac-ta-Stage2-4-nhap.md` mục 2.4).
@@ -173,7 +173,7 @@ Pha 2: `thorns, roots, stalk, lash`. Pha 3: `roots, thorns, stalk, bloom, lash`.
 | Đạt CP4 ở Cốt truyện rồi vào Thử thách | Xuất phát từ đầu màn (không mang tiến độ từ dễ sang khó) |
 | Rơi hố còn máu xen giữa các lần chết | Không tính, không đặt lại bộ đếm |
 | Hạ boss xám trong phòng Golem (phòng thử) | Không ghi `cleared` (không phải boss chiến dịch của màn) |
-| Màn xám | Không bảng Chuẩn bị, luôn Thường, không ghi gì về độ khó |
+| Trạm phản lực | Dùng cấu hình phòng thử cố định |
 | Bản Thử thách thiếu, hỏng, hoặc ghi đè `id`/`behavior` | Lỗi khi nạp dữ liệu |
 | Thưởng nhân 0,5 làm 1 thành 0,5 | Làm tròn, tối thiểu 1 |
 
@@ -204,7 +204,7 @@ Pha 2: `thorns, roots, stalk, lash`. Pha 3: `roots, thorns, stalk, bloom, lash`.
 - [ ] Chết 3 lần liên tiếp thì đúng một gợi ý, câu đúng độ khó; rơi hố không tính; chạm checkpoint hoặc vào đấu trường thì đếm lại.
 - [ ] Bản Thử thách của 4 kẻ địch Stage 1, Golem và Thorna chạy đúng; báo trước không dưới ngưỡng; Tháp Gai còn đường né bằng nhảy; không chết một đòn (kiểm tra lúc nạp).
 - [ ] Bot không né thua Thorna ở Thường và Thử thách (cấp 4).
-- [ ] Màn xám luôn Thường, không bảng Chuẩn bị (`gate-flow` đạt).
+- [ ] Tuyến thử điều khiển dùng cấu hình cố định để so sánh giữa các lượt.
 - **Giả thuyết đo ở đợt thử MVP** (mẫu số: người đã mở Thử thách ở ít nhất một màn; cách đo ở `13-Do-luong-MVP.md`): khoảng 10–20% người chơi chọn Thử thách ở ít nhất một màn; tỷ lệ bỏ cuộc ở Thử thách ≤ 2 lần Thường; người chọn Cốt truyện vẫn hoàn thành ≥ 90% màn.
 
 ## 9. Kết quả duyệt và quyết định (bản 1 → bản 2)

@@ -18,21 +18,9 @@ Cổng Prototype (`04-Dev-Plan/05-Cong-Prototype.md`) chưa có đợt người 
 
 **Phần chốt được ngay (không phụ thuộc cảm giác):** chủ đề, nhịp đoạn và mục tiêu dạy, quy tắc cơ chế môi trường, vai trò và hành vi kẻ địch, khái niệm đòn boss, thoại, phần thưởng, Két giáp, tham chiếu nhiệm vụ phụ.
 
-### 0.1 Đơn vị đo (metric) lấy từ `player.json`
+### 0.1 Đo bố trí trong không gian
 
-Theo `level-design`: kích thước hình học đặt theo metric của nhân vật. Bảng dưới là **cung nhảy lý tưởng** tính từ dữ liệu hiện tại, chỉ để ước lượng; số thật phải đo bằng thang khe trong phòng thử sau cổng (mục 10, ST-17-01).
-
-| Đại lượng | Công thức | Giá trị lý thuyết `[SAU CỔNG]` |
-| --- | --- | --- |
-| Trọng lực lên `g` | `2 × jump.maxTiles / apexSec²` | 56,25 ô/s² |
-| Trọng lực rơi | `g × fallGravityMul` (1,6), kẹp `maxFallTilesPerSec` 15 | 90 ô/s² |
-| Thời gian trên không (nhảy cao nhất, cùng độ cao) | lên 0,4 s + xuống 0,383 s | 0,783 s |
-| Nhảy xa khi chạy `maxJumpDist` | `speedTilesPerSec × thời gian trên không` | 4,31 ô |
-| Nhảy xa khi lướt-nhảy | `(dash.tiles / dash.durationSec) × thời gian trên không` | 9,4 ô |
-| Khe đường chính `safeGapTiles` | `0,7 × maxJumpDist` | 3,0 ô |
-| Khe chỉ cho phần thưởng tùy chọn `hardGapTiles` | `0,95 × maxJumpDist` | 4,1 ô |
-
-Quy ước đo như Stage 1: 1 ô = 16 px, 1 màn hình = 20 × 12 ô, đấu trường boss 24 × 12 ô (wireframe ghi "Phòng 24 × 12 tile").
+Dùng bước chạy và nhảy của Kai để đo khả năng đi tới mặt đáp lệch chiều sâu. Ghi độ lệch X/Z, cao độ Y, thời gian lấy đà và khoảng đứng an toàn trên bục. Số ở bảng cơ chế là dữ liệu cân bằng để đối chiếu. Kích thước phòng và tuyến bước phải dựng và kiểm trong 3D sau cổng (ST-17-01).
 
 ### 0.2 Luật chung kế thừa (không đổi)
 
@@ -194,7 +182,7 @@ Thử thách ≤ 4,5 : xuất phát→CP2 ; CP2→CP3 ; CP3→CP4
 
 ### 2.5 Dùng lại code có sẵn
 
-Hành vi kẻ địch có: `drone`, `turret`, `butterfly`, `shieldCharger`, `golem` (`game/src/logic/enemy/behaviors.ts`). Đòn boss có: `shot`, `charge`, `slam`, `rain`, `thorns`, `lash`, `roots`, `bloom`, `stalk` (`game/src/logic/boss/boss.ts`). Cơ chế màn có: dây leo đu (`Platform` có `dx`, `dy`), phòng khóa, vật chắn `requiresWeapon`, bí mật, gai, hố (`game/src/logic/world/stage-mechanics.ts`).
+Hành vi kẻ địch có: `drone`, `turret`, `butterfly`, `shieldCharger`, `golem` (`game/src/logic/enemy/behaviors.ts`). Đòn boss có: `shot`, `charge`, `slam`, `rain`, `thorns`, `lash`, `roots`, `bloom`, `stalk` (`game/src/logic/boss/boss.ts`). Cơ chế màn có: dây leo đu (`Platform`), phòng khóa, vật chắn `requiresWeapon`, bí mật, gai, hố (`game/src/logic/world/stage-mechanics.ts`).
 
 | Thứ mới | Dùng lại | Phần phải thêm | Cỡ |
 | --- | --- | --- | --- |
@@ -211,10 +199,10 @@ Hành vi kẻ địch có: `drone`, `turret`, `butterfly`, `shieldCharger`, `gol
 | Cryo | `shot`, `charge`, `slam`, `bloom` | `slam.slickFloorSec`, `shatter` | Vừa |
 | Aeris | `shot`, `charge`, `rain` | di chuyển bay, `shot.aim`, `gust`, `twister` (dựa trên sóng đất của `slam`), lực hút | Lớn |
 | Laser môi trường, cảm biến | mẫu đóng/mở cửa của `LockedRoom` | `LaserEmitter`, `LaserPath`, `Mirror`, `LightSensor` | Vừa |
-| Sàn trơn | — | vận tốc ngang hiện đổi tức thời (`vx = dir × speed`); thêm gia tốc/ma sát theo loại ô | Vừa |
+| Sàn trơn | — | gia tốc và ma sát trên mặt phẳng X/Z theo mặt đứng | Vừa |
 | Băng vỡ, bệ mây tan | — | `CrumblePlatform` chung hai màn | Vừa |
-| Bệ mây trôi | `Platform` có `dx`, `dy` (như dây leo) | đường đi hai điểm | Nhỏ |
-| Gió | — | `WindZone` (lực ngoài ngang) | Vừa |
+| Bệ mây trôi | `Platform` (như dây leo) | đường đi hai điểm | Nhỏ |
+| Gió | — | `WindZone` (lực ngoài trên mặt phẳng X/Z) | Vừa |
 | Két Stage 2 | — | `CoolantFlow` (Frost Shard → bậc đứng) | Nhỏ |
 | Két Stage 3, Stage 4 | `Barrier` (`requiresWeapon`) | Không | Dữ liệu |
 | Đóng băng kẻ địch (Frost Shard) | — | trạng thái vô hiệu `disabledSec` cho mọi hành vi; **dùng chung** với choáng của module Phase Step (`10-He-thong-RPG-Xuong.md` mục 2.2 ghi "cần thêm trạng thái choáng, hiện chưa có") | Vừa |
@@ -229,13 +217,13 @@ Viện quang học từng phát bản tin cho cả Nova Prime, nay chìm trong �
 
 ### 3.2 Nhịp đoạn
 
-| Đoạn | Thời lượng / độ dài | Dạy gì | Kẻ địch | Cơ chế mới | Cường độ (0–1) | Checkpoint |
+| Đoạn | Thời lượng dự kiến | Dạy gì | Kẻ địch | Cơ chế mới | Cường độ (0–1) | Checkpoint |
 | --- | --- | --- | --- | --- | --- | --- |
-| **A. Lối vào** | \~1,5 phút / 6 màn hình `[SAU CỔNG]` | Tia bị khối đặc chặn: nấp sau khối để qua tháp laser; laser luôn bật là "tường sáng" không đi xuyên. Sàn an toàn, không hố chết | Gương Quang ×2, Bướm Sắt ×2 | Laser luôn bật, khối chắn | 0,3 | CP1 cuối đoạn |
-| **B. Phòng gương** | \~2,5 phút / 10 màn hình | Đổi góc gương bằng đạn nạp vừa để đưa tia vào cảm biến mở cửa; mỗi câu đố ≤ 2 gương, cả đường tia nằm gọn 1 màn hình | Tháp Laser ×3, Gương Quang ×2, Bướm Sắt ×1 | Gương 2 góc, cảm biến quang | 0,5 | CP2 cuối đoạn |
-| **C. Phòng khóa** | \~3 phút (2 phút + mini-boss 1 phút) / 8 màn hình | Chiến đấu trong phòng có laser theo nhịp; mini-boss kiểm tra việc đọc tia phản xạ | Lính Kén ×2, Gương Quang ×2, Tháp Laser ×1, Prism Sentinel | Laser theo nhịp | 0,7 (mini-boss 0,8) | CP3 trước mini-boss; CP3b ở cửa ra phòng mini-boss |
-| **D. Hành lang tổng hợp** | \~2 phút / 7 màn hình | Gương xoay + laser theo nhịp + kẻ địch; câu đố ≤ 3 gương | Gương Quang ×2, Tháp Laser ×1, Bướm Sắt ×1, Lính Kén ×1 | Không có cơ chế mới | 0,6 | CP4 trước cửa boss |
-| **Phòng boss** | \~2 phút / 24 × 12 ô | Lumen | Lumen | Không | 1,0 | Hồi sinh trong phòng boss, kẻ địch phụ không hồi |
+| **A. Lối vào** | \~1,5 phút | Tia bị khối đặc chặn: nấp sau khối để qua tháp laser; laser luôn bật là "tường sáng" không đi xuyên. Sàn an toàn, không hố chết | Gương Quang ×2, Bướm Sắt ×2 | Laser luôn bật, khối chắn | 0,3 | CP1 cuối đoạn |
+| **B. Phòng gương** | \~2,5 phút | Đổi góc gương bằng đạn nạp vừa để đưa tia vào cảm biến mở cửa; mỗi câu đố ≤ 2 gương, người chơi thấy được các điểm phản xạ từ vị trí giải đố | Tháp Laser ×3, Gương Quang ×2, Bướm Sắt ×1 | Gương 2 góc, cảm biến quang | 0,5 | CP2 cuối đoạn |
+| **C. Phòng khóa** | \~3 phút (2 phút + mini-boss 1 phút) | Chiến đấu trong phòng có laser theo nhịp; mini-boss kiểm tra việc đọc tia phản xạ | Lính Kén ×2, Gương Quang ×2, Tháp Laser ×1, Prism Sentinel | Laser theo nhịp | 0,7 (mini-boss 0,8) | CP3 trước mini-boss; CP3b ở cửa ra phòng mini-boss |
+| **D. Hành lang tổng hợp** | \~2 phút | Gương xoay + laser theo nhịp + kẻ địch; câu đố ≤ 3 gương | Gương Quang ×2, Tháp Laser ×1, Bướm Sắt ×1, Lính Kén ×1 | Không có cơ chế mới | 0,6 | CP4 trước cửa boss |
+| **Phòng boss** | \~2 phút | Lumen | Lumen | Không | 1,0 | Hồi sinh trong phòng boss, kẻ địch phụ không hồi |
 
 Sau mỗi checkpoint có một khoảng nghỉ 10–15 s không kẻ địch (cường độ ≤ 0,2), như mẫu `level-design` (răng cưa, không phẳng).
 
@@ -271,7 +259,7 @@ Tổng: 20 kẻ địch thường (Gương Quang 8, Tháp Laser 5, Bướm Sắt
 
 ### 3.5 Mini-boss: Prism Sentinel (`prism_sentinel`)
 
-Lăng kính hộ vệ lơ lửng cao 3 ô `[SAU CỔNG]` trong phòng khóa 20 × 12 ô có 2 gương tường cố định. Đi ngang 0,8 ô/s, giữ cách 5 ô.
+Lăng kính hộ vệ lơ lửng cao 3 ô `[SAU CỔNG]` trong phòng khóa có hai gương cố định. Giữ khoảng cách và đổi hướng để người chơi thấy đường tia phản xạ.
 
 | Thông số | Giá trị |
 | --- | --- |
@@ -291,7 +279,7 @@ Lăng kính hộ vệ lơ lửng cao 3 ô `[SAU CỔNG]` trong phòng khóa 20 �
 
 ### 3.6 Boss: Lumen (`lumen`)
 
-**Chủ đề:** Warden của Ánh sáng và Tín hiệu, một khối lăng kính lơ lửng có lõi mắt. Đấu trường 24 × 12 ô, 2 bục cao 3 ô `[SAU CỔNG]`, 4 gương cố định ở tường và trần (2 góc). Lumen không đi bộ: sau mỗi đòn **dịch chuyển** giữa 3 điểm neo (trái cao, giữa thấp, phải cao), điểm đến lóe sáng 0,3 s trước (không gây sát thương). Trong pha hồi `recoverSec`, Lumen ở điểm neo có độ cao Vine Lash với tới được từ sàn hoặc bục `[SAU CỔNG]`.
+**Chủ đề:** Warden của Ánh sáng và Tín hiệu, một khối lăng kính lơ lửng có lõi mắt. Đấu trường có bục làm chỗ né và bốn gương cố định ở tường và trần. Vị trí chốt sau cổng. Lumen không đi bộ: sau mỗi đòn **dịch chuyển** giữa 3 điểm neo (trái cao, giữa thấp, phải cao), điểm đến lóe sáng 0,3 s trước (không gây sát thương). Trong pha hồi `recoverSec`, Lumen ở điểm neo có độ cao Vine Lash với tới được từ sàn hoặc bục `[SAU CỔNG]`.
 
 | Thông số | Giá trị |
 | --- | --- |
@@ -411,13 +399,13 @@ Trạm lạnh chứa hạt giống, thuốc và lương thực dự trữ của 
 
 ### 4.2 Nhịp đoạn
 
-| Đoạn | Thời lượng / độ dài | Dạy gì | Kẻ địch | Cơ chế mới | Cường độ | Checkpoint |
+| Đoạn | Thời lượng dự kiến | Dạy gì | Kẻ địch | Cơ chế mới | Cường độ | Checkpoint |
 | --- | --- | --- | --- | --- | --- | --- |
-| **A. Lối vào** | \~1,5 phút / 6 màn hình `[SAU CỔNG]` | Sàn trơn: tăng tốc và dừng chậm; nhảy từ băng giữ đà ngang. Hố chỉ sâu 1 tầng có sàn đỡ, không hố chết | Người Tuyết Máy ×2, Drone Lính ×2 | Sàn trơn | 0,3 | CP1 cuối đoạn |
-| **B. Kho đông** | \~2,5 phút / 9 màn hình | Băng vỡ sau 1 s đứng: chuỗi bục không được dừng; gai băng dưới chuỗi bục | Tháp Băng ×2, Drone Lính ×2, Người Tuyết Máy ×1 | Băng vỡ, gai băng | 0,5 | CP2 cuối đoạn |
-| **C. Phòng khóa** | \~3 phút (2 + mini-boss 1) / 8 màn hình | Mở đầu bằng đoạn trượt (đoạn thử nhiệm vụ "Băng vỡ", ngay sau CP2); rồi chiến đấu trên nền trơn một phần | Lính Kén ×2, Người Tuyết Máy ×1, Tháp Băng ×1, Frost Titan | Không | 0,7 (0,8) | CP3 trước mini-boss; CP3b ở cửa ra phòng mini-boss |
-| **D. Đường trượt** | \~2,5 phút / 9 màn hình | Trơn + băng vỡ + lướt | Người Tuyết Máy ×1, Tháp Băng ×1, Drone Lính ×1, Lính Kén ×2 | Không có cơ chế mới | 0,6 | CP4 trước cửa boss |
-| **Phòng boss** | \~2 phút / 24 × 12 ô | Cryo | Cryo | Không | 1,0 | Trong phòng boss |
+| **A. Lối vào** | \~1,5 phút | Sàn trơn: tăng tốc và dừng chậm; nhảy từ băng giữ đà ngang. Hố chỉ sâu 1 tầng có sàn đỡ, không hố chết | Người Tuyết Máy ×2, Drone Lính ×2 | Sàn trơn | 0,3 | CP1 cuối đoạn |
+| **B. Kho đông** | \~2,5 phút | Băng vỡ sau 1 s đứng: chuỗi bục không được dừng; gai băng dưới chuỗi bục | Tháp Băng ×2, Drone Lính ×2, Người Tuyết Máy ×1 | Băng vỡ, gai băng | 0,5 | CP2 cuối đoạn |
+| **C. Phòng khóa** | \~3 phút (2 + mini-boss 1) | Mở đầu bằng đoạn trượt (đoạn thử nhiệm vụ "Băng vỡ", ngay sau CP2); rồi chiến đấu trên nền trơn một phần | Lính Kén ×2, Người Tuyết Máy ×1, Tháp Băng ×1, Frost Titan | Không | 0,7 (0,8) | CP3 trước mini-boss; CP3b ở cửa ra phòng mini-boss |
+| **D. Đường trượt** | \~2,5 phút | Trơn + băng vỡ + lướt | Người Tuyết Máy ×1, Tháp Băng ×1, Drone Lính ×1, Lính Kén ×2 | Không có cơ chế mới | 0,6 | CP4 trước cửa boss |
+| **Phòng boss** | \~2 phút | Cryo | Cryo | Không | 1,0 | Trong phòng boss |
 
 ### 4.3 Cơ chế môi trường
 
@@ -447,7 +435,7 @@ Lưu ý thiết kế: Người Tuyết Máy và Lính Kén cùng nền `shieldCh
 
 ### 4.5 Mini-boss: Frost Titan (`frost_titan`)
 
-Người khổng lồ băng, hành vi `golem` (dùng lại toàn bộ: giậm đất → sóng, tảng ném, lao). Phòng khóa 20 × 12 ô, 10 ô giữa là sàn trơn `[SAU CỔNG]`.
+Người khổng lồ băng, hành vi `golem` (dùng lại toàn bộ: giậm đất → sóng, tảng ném, lao). Phòng khóa có vùng sàn trơn và lối đi vòng tránh.
 
 | Thông số | Giá trị |
 | --- | --- |
@@ -466,7 +454,7 @@ Người khổng lồ băng, hành vi `golem` (dùng lại toàn bộ: giậm đ
 
 ### 4.6 Boss: Cryo (`cryo`)
 
-**Chủ đề:** Warden của Kho Lạnh, một khối máy làm lạnh hình người, cử động có dấu lặng. Đấu trường 24 × 12 ô: 12 ô giữa là sàn trơn, hai bên sàn thường, 3 bục băng cao 3 ô `[SAU CỔNG]` (bục thường ở Thường; vỡ được chỉ bằng đòn Thử thách). Cryo đi 0,6 ô/s, giữ cách 5 ô.
+**Chủ đề:** Warden của Kho Lạnh, một khối máy làm lạnh hình người, cử động có dấu lặng. Đấu trường có vùng sàn trơn giữa phòng, đường thường bao quanh và các bục băng để né (bục thường ở Thường; vỡ được chỉ bằng đòn Thử thách). Cryo đi 0,6 ô/s, giữ cách 5 ô.
 
 | Thông số | Giá trị |
 | --- | --- |
@@ -575,13 +563,13 @@ Tháp khí tượng cao vượt mây, nền trời sáng, gió có hình (vệt 
 
 ### 5.2 Nhịp đoạn
 
-| Đoạn | Thời lượng / độ dài | Dạy gì | Kẻ địch | Cơ chế mới | Cường độ | Checkpoint |
+| Đoạn | Thời lượng dự kiến | Dạy gì | Kẻ địch | Cơ chế mới | Cường độ | Checkpoint |
 | --- | --- | --- | --- | --- | --- | --- |
-| **A. Chân tháp** | \~1,5 phút / 6 màn hình `[SAU CỔNG]` | Gió đẩy ngang cố định: đi ngược gió, nhảy xuôi gió. Có sàn đỡ dưới mọi khe (lưới an toàn), không hố chết | Chim Cắt Gió ×2, Bướm Sắt ×2 | Gió cố định, bệ mây đứng yên | 0,3 | CP1 cuối đoạn |
-| **B. Trục gió** | \~2,5 phút / 10 màn hình (dọc) | Gió đổi hướng theo chu kỳ có báo trước; bệ mây trôi | Cối Xoáy ×2, Chim Cắt Gió ×2, Bướm Sắt ×1 | Gió đổi hướng, bệ mây trôi | 0,5 | CP2 cuối đoạn |
-| **C. Phòng khóa trên không** | \~3 phút (1,5 + mini-boss 1,5) / 7 màn hình | Mở đầu bằng trục gió ngắn (đoạn thử nhiệm vụ "Gió mất hướng", ngay sau CP2); rồi chiến đấu trên bệ mây; phòng khóa có **sàn mây đặc** ở đáy (không hố chết trong phòng khóa) | Lính Kén ×2, Chim Cắt Gió ×2, Bướm Sắt ×1, Gale Roc | Không | 0,7 (0,8) | CP3 trước mini-boss; CP3b ở cửa ra phòng mini-boss |
-| **D. Đỉnh tháp** | \~2,5 phút / 9 màn hình | Gió + bệ mây tan | Chim Cắt Gió ×1, Cối Xoáy ×2, Bướm Sắt ×1, Lính Kén ×2 | Bệ mây tan | 0,6 | CP4 trước cửa boss |
-| **Phòng boss** | \~2,5 phút / 24 × 12 ô | Aeris | Aeris | Không | 1,0 | Trong phòng boss |
+| **A. Chân tháp** | \~1,5 phút | Gió đẩy ngang cố định: đi ngược gió, nhảy xuôi gió. Có sàn đỡ dưới mọi khe (lưới an toàn), không hố chết | Chim Cắt Gió ×2, Bướm Sắt ×2 | Gió cố định, bệ mây đứng yên | 0,3 | CP1 cuối đoạn |
+| **B. Trục gió** | \~2,5 phút | Gió đổi hướng theo chu kỳ có báo trước; bệ mây trôi | Cối Xoáy ×2, Chim Cắt Gió ×2, Bướm Sắt ×1 | Gió đổi hướng, bệ mây trôi | 0,5 | CP2 cuối đoạn |
+| **C. Phòng khóa trên không** | \~3 phút (1,5 + mini-boss 1,5) | Mở đầu bằng trục gió ngắn (đoạn thử nhiệm vụ "Gió mất hướng", ngay sau CP2); rồi chiến đấu trên bệ mây; phòng khóa có **sàn mây đặc** ở đáy (không hố chết trong phòng khóa) | Lính Kén ×2, Chim Cắt Gió ×2, Bướm Sắt ×1, Gale Roc | Không | 0,7 (0,8) | CP3 trước mini-boss; CP3b ở cửa ra phòng mini-boss |
+| **D. Đỉnh tháp** | \~2,5 phút | Gió + bệ mây tan | Chim Cắt Gió ×1, Cối Xoáy ×2, Bướm Sắt ×1, Lính Kén ×2 | Bệ mây tan | 0,6 | CP4 trước cửa boss |
+| **Phòng boss** | \~2,5 phút | Aeris | Aeris | Không | 1,0 | Trong phòng boss |
 
 Ghi chú: wireframe Stage 4 ghi bệ mây rơi ở D là "cơ chế" của đoạn tổng hợp; tài liệu này coi bệ mây tan là biến thể cuối của bệ mây (dạy ở đầu D bằng một bục tan đặt trên sàn an toàn).
 
@@ -616,7 +604,7 @@ Gió đẩy của Cối Xoáy không gây sát thương nhưng có thể đẩy 
 
 ### 5.5 Mini-boss: Gale Roc (`gale_roc`)
 
-Chim máy khổng lồ trong phòng khóa trên không 20 × 12 ô: 4 bệ mây đứng yên và sàn mây đặc ở đáy. Bay giữa độ cao 4–6 ô.
+Chim máy khổng lồ trong phòng khóa trên không với bốn bệ mây đứng yên và sàn đỡ ở đáy. Bay giữa độ cao 4–6 ô.
 
 | Thông số | Giá trị |
 | --- | --- |
@@ -636,7 +624,7 @@ Chim máy khổng lồ trong phòng khóa trên không 20 × 12 ô: 4 bệ mây 
 
 ### 5.6 Boss: Aeris (`aeris`)
 
-**Chủ đề:** Warden Khí tượng, hình dáng nửa chim nửa chong chóng, nói nhanh và cười "Ha!". Đấu trường 24 × 12 ô trên đỉnh tháp: sàn đặc, 3 bệ mây đứng yên (một chiều) cao 3 ô `[SAU CỔNG]`, gió toàn đấu trường tắt ở pha 1. Aeris **bay**: giữa độ cao 3–6 ô so với sàn (Q14), trôi ngang 1,5 ô/s, giữ cách 6 ô. Độ cao bay là tham số, chốt sau cổng (ST-17-01).
+**Chủ đề:** Warden Khí tượng, hình dáng nửa chim nửa chong chóng, nói nhanh và cười "Ha!". Đấu trường trên đỉnh tháp có sàn đặc và ba bệ mây đứng yên, bố trí lệch chiều sâu, gió toàn đấu trường tắt ở pha 1. Aeris **bay**: giữa độ cao 3–6 ô so với sàn (Q14), trôi ngang 1,5 ô/s, giữ cách 6 ô. Độ cao bay là tham số, chốt sau cổng (ST-17-01).
 
 | Thông số | Giá trị |
 | --- | --- |
@@ -661,7 +649,7 @@ Danh sách pha: pha 1 `shot, charge`; pha 2 `shot, gust, charge`; pha 3 `gust, s
 | Thông số | Giá trị | Ghi chú |
 | --- | --- | --- |
 | Báo trước | 0,8 s (pha 3: 0,67 s) | Phễu gió hình thành ở mép đấu trường phía Aeris, có tiếng hú riêng |
-| Lốc | 16 × 40 px (cao **≤ 2,5 ô**), chạy dọc sàn sang mép bên kia 4 ô/s | Cao ≤ 2,5 ô (Q14), thấp hơn hẳn nhảy tối đa 4,5 ô; độ cao phải nhảy qua `[SAU CỔNG]` |
+| Lốc | Thể tích lốc phải đủ thấp để nhảy qua, chạy dọc sàn sang mép bên kia 4 ô/s | Cao ≤ 2,5 ô (Q14), thấp hơn hẳn nhảy tối đa 4,5 ô; độ cao phải nhảy qua `[SAU CỔNG]` |
 | Sát thương | 16 | |
 | Kết hợp | Aeris bắn Lưỡi Gió sau khi lốc đã chạy 0,5 s (không ra đòn cùng lúc báo trước) | |
 | Hồi sau đòn | 0,6 s | |
@@ -707,7 +695,7 @@ Khiên mặt trước chặn sát thương và lưỡi tiếp tục bay. Boss đ
 | CP-S3 | Giữa D | Có | Không | Không | `"story"` |
 | CP4 | Trước cửa boss | Có | Có | Có | |
 
-Màn dọc: mọi checkpoint Stage 4 là vùng chữ nhật trên Tiled, xét theo thứ tự (QB-40).
+Màn leo cao: mọi checkpoint Stage 4 là vùng trong không gian, xét theo thứ tự (QB-40).
 
 ### 5.10 Lời NOVA dạy cơ chế (nháp)
 
@@ -759,10 +747,10 @@ Quy tắc điều chỉnh (như Stage 1): quá 30% người thử chết ở cù
 
 | Loại | Danh sách | Ghi chú |
 | --- | --- | --- |
-| Kẻ địch mới | Gương Quang, Tháp Laser, Người Tuyết Máy, Tháp Băng, Chim Cắt Gió, Cối Xoáy (đứng, di chuyển, báo trước, tấn công, trúng, chết; Gương Quang thêm vạch ngắm) | Bản Thử thách dùng chung sprite, thêm chấm báo nhịp |
-| Mini-boss | Prism Sentinel, Frost Titan, Gale Roc | 2 pha dùng chung sprite, đổi màu lõi |
+| Kẻ địch mới | Gương Quang, Tháp Laser, Người Tuyết Máy, Tháp Băng, Chim Cắt Gió, Cối Xoáy (đứng, di chuyển, báo trước, tấn công, trúng, chết; Gương Quang thêm vạch ngắm) | Bản Thử thách dùng chung model, thêm chấm báo nhịp |
+| Mini-boss | Prism Sentinel, Frost Titan, Gale Roc | 2 pha dùng chung model, đổi màu lõi |
 | Boss | Lumen (dịch chuyển, tư thế tím Tiêu Điểm), Cryo (tư thế chỉ tay Nứt Bục), Aeris (bay, đậu, choáng rơi) | 3 pha đổi màu lõi như Thorna |
-| Tile và nền | Viện quang học (gương 2 góc, cảm biến, khối chắn, dòng chất làm mát); trạm lạnh (ô băng, băng vỡ 3 bậc nứt, gai băng, sương lạnh); tháp mây (mây trắng, mây xám, sàn mây đá, cờ gió, vệt gió) | Mỗi màn ≤ 8 MB như Stage 1 |
+| Kit môi trường 3D | Viện quang học (gương 2 góc, cảm biến, khối chắn, dòng chất làm mát); trạm lạnh (ô băng, băng vỡ 3 bậc nứt, gai băng, sương lạnh); tháp mây (mây trắng, mây xám, sàn mây đá, cờ gió, vệt gió) | Mỗi màn ≤ 8 MB như Stage 1 |
 | Vũ khí | Prism Beam (tia, điểm dội), Frost Shard (đạn, khối băng bọc kẻ địch), Gale Cutter (lưỡi xoay) | Mỗi vũ khí một âm sắc |
 | UI | Mũi tên hướng gió ở mép màn, biểu tượng khóa "cần [vũ khí]" | Không che vùng nút cảm ứng |
 | SFX | Laser báo trước và bắn, gương xoay, cảm biến mở, băng nứt và vỡ, gió đổi, lốc hú, cảnh báo đòn boss | M12 |
@@ -805,7 +793,7 @@ Quy ước như EP-08 đến EP-10: Story ≤ 1–2 ngày, mỗi Story nhúng s�
 | ST-15-01a | Dữ liệu Stage 2 và khung kiểm tra chung: `enemies`, `bosses`, `weapons` (Prism Beam), `stages` (`expBudget`, `enemyRewardMul {exp, coreBit}`), `mechanics.laser`, `mirror`, `sensor`; ngân sách năng lượng, sức mạnh khắc chế ≥ 12, telegraph, không chết một đòn, Σ EXP = `expBudget` ± 5%. **Xong 15/11/2026, phạm vi đổi theo duyệt:** dữ liệu kẻ địch, mini-boss, boss Stage 2 (`enemies`, `bosses`) dời sang Story làm hành vi của chúng (06, 07, 09, 10), vì bộ kiểm dữ liệu từ chối hành vi, đòn chưa có; có `stages` (`expBudget`, `enemyRewardMul`, nối vào thưởng, mini-boss không nhân), `mechanics.laser/mirror/sensor`, Prism Beam (`beam`, chưa cấp được tới 03), kiểm ngân sách, sức mạnh khắc chế, trần đòn boss theo màn, laser không chết một đòn, EXP cộng dồn theo cấp khuyến nghị; Σ EXP ± 5% là hàm thuần (`logic/stage/stage-exp.ts`) dùng khi có bản đồ | | 1 ngày |
 | ST-15-01b | **Xong 21/11/2026.** Cấu hình và kiểm Frost Shard, `ice`, `crumble`, `coolant`. Người Tuyết Máy, Tháp Băng và Frost Titan đi cùng ST-15-06; dữ liệu Cryo đi cùng ST-15-11 để kiểm cùng hành vi | 01a | 0,5 ngày |
 | ST-15-01c | Dữ liệu Gale Cutter, `wind`, `cloud`, `crumble.sink` (xong 21/11/2026) | 01a | 0,5 ngày |
-| ST-15-02 | `LaserPath`, `LaserEmitter`, gương 2 góc, cảm biến mở cửa, dữ liệu Tiled và phòng thử laser. Đường tia dùng chung cho báo trước và sát thương. Góc ban đầu và vị trí gương khai báo theo bản đồ, chốt bố cục Stage 2 sau G1 (ST-17-01) | 01a | 2 ngày |
+| ST-15-02 | `LaserPath`, `LaserEmitter`, gương 2 góc, cảm biến mở cửa, dữ liệu bố trí phòng và phòng thử laser. Đường tia dùng chung cho báo trước và sát thương. Góc ban đầu và vị trí gương khai báo theo bản đồ, chốt bố cục Stage 2 sau G1 (ST-17-01) | 01a | 2 ngày |
 | ST-15-03 | Prism Beam (`beam`): bắn, phản xạ, xuyên, dừng ở khiên Lính Kén (QB-16, QB-18); `Barrier` nhận tia (rễ khô Két Stage 1) | 02 | 1,5 ngày |
 | ST-15-04 | **Xong 21/11/2026.** API vô hiệu QB-19, Frost Shard `shard` và `CoolantFlow`. Phòng thử băng cho mượn vũ khí, dùng ba bậc một chiều để lên gờ. **Điều kiện của Phase Step (ST-08-09)** | 01b | 2 ngày |
 | ST-15-05 | Gale Cutter (`boomerang`, hủy tối đa 2 đạn kẻ địch thường mỗi lần ném) và sương lạnh dùng `Barrier` (Két Stage 3). Xong 21/11/2026 | 01c | 1,5 ngày |
@@ -827,9 +815,9 @@ Quy ước như EP-08 đến EP-10: Story ≤ 1–2 ngày, mỗi Story nhúng s�
 | ST-15-11 | Boss Cryo: dữ liệu Cryo, `slam.slickFloorSec`, `shatter` (Thử thách); mô phỏng bot | 04, 08a, 08b, 14 | 2 ngày |
 | ST-15-12 | Dữ liệu Aeris (từ 01c), hành vi bay, `shot.aim`, `gust`, `rain` + hút, `twister` (Thử thách) và mô phỏng bot. Cần ST-15-05 để cấp Gale Cutter khi thắng. Tầm với Aeris (độ cao bay 3–6 ô, lốc ≤ 2,5 ô) chốt ở ST-17-01 | 05, 08b, 14 | 2,5 ngày |
 | ST-17-01 | Đo metric thật bằng thang khe trong phòng thử (có và không có gió, trên băng); chốt `ice.*`, `wind.*`, `crumble.triggerSec`, góc gương, độ cao bay và lốc Aeris, khe né đòn boss | Qua cổng, ST-15-08b, ST-15-13 | 1 ngày |
-| ST-17-02 | Bản đồ Tiled Stage 2 (A–D, phòng boss, checkpoint theo độ khó gồm CP3b, CP-S3, bí mật, Két, Gương Rối); test đồ thị đường chính chỉ cần bộ động tác gốc + Arc Cannon | ST-17-01; EP-16 (Tiled, camera QB-120); Story checkpoint vùng chữ nhật (QB-40); tài liệu truyện Memory Log 2–4 (Q10) | 2 ngày |
-| ST-17-03 | Bản đồ Tiled Stage 3 | Như ST-17-02; ST-15-11 | 2 ngày |
-| ST-17-04 | Bản đồ Tiled Stage 4 (cuộn dọc, checkpoint vùng chữ nhật) | Như ST-17-02; ST-15-07, ST-15-12 | 2 ngày |
+| ST-17-02 | Bản đồ 3D Stage 2 (A–D, phòng boss, checkpoint theo độ khó gồm CP3b, CP-S3, bí mật, Két, Gương Rối); test đồ thị đường chính chỉ cần bộ động tác gốc + Arc Cannon | ST-17-01; EP-16 (bố trí 3D, camera QB-120); Story vùng checkpoint trong không gian (QB-40); tài liệu truyện Memory Log 2–4 (Q10) | 2 ngày |
+| ST-17-03 | Bản đồ 3D Stage 3 | Như ST-17-02; ST-15-11 | 2 ngày |
+| ST-17-04 | Bản đồ 3D Stage 4 (leo cao, vùng checkpoint trong không gian) | Như ST-17-02; ST-15-07, ST-15-12 | 2 ngày |
 | ST-17-05 | Bước hướng dẫn NOVA Stage 2–4 trên bản đồ thật | ST-17-02…04 | 1 ngày |
 | ST-17-06 | Cân bằng: tính lại `enemyRewardMul {exp, coreBit}` theo số kẻ địch thật (giữ Σ EXP = `expBudget` ± 5%); chốt máu boss bằng mô phỏng; chốt số bản Thử thách | ST-17-02…04 | 1 ngày |
 | ST-17-07 | QA: chạy thử Chromium và Pixel 7 giả lập, ảnh Look Rule, nghiệm thu mục 3.12, 4.12, 5.12 | tất cả | 1 ngày |
@@ -854,13 +842,13 @@ Quy ước như EP-08 đến EP-10: Story ≤ 1–2 ngày, mỗi Story nhúng s�
 11. **Đổi góc gương.** Chốt: bằng đạn nạp vừa (mục 3.3).
 12. **Frost Shard đóng băng kẻ địch thành bục?** Chốt: không ở MVP.
 13. **Gió tác động đạn kẻ địch?** Chốt: không (mục 5.3).
-14. **Đấu trường Aeris.** Chốt: giữ 24 × 12; Aeris bay ở độ cao 3–6 ô, Lốc Xoáy cao ≤ 2,5 ô (mục 5.6); kiểm ở phòng thử ST-15-12, chốt số ở ST-17-01.
+14. **Đấu trường Aeris.** Giữ đường né ngang và theo chiều sâu. Kiểm cao độ bay và lốc với tầm nhảy trong phòng 3D (mục 5.6); kiểm ở phòng thử ST-15-12, chốt số ở ST-17-01.
 15. **Khoảng Thử thách ở ranh giới.** Chốt: thiết kế theo thời gian thiết kế; đợt MVP đo trung vị thời gian thật; khoảng nào vượt 4,5 phút thì rút ngắn đoạn (mục 2.4).
 
 ### 11.1 Rủi ro còn lại
 
 - **Vòng khắc chế mỏng:** vũ khí khắc chế chỉ mạnh khoảng 1,6 × Arc Cannon và bị `weakStunCooldownSec` cắt bớt choáng. Đo bằng mô phỏng ở ST-15-10…12.
-- **Stage 4 dồn rủi ro cảm ứng:** gió, bệ mây, cuộn dọc, Aeris bay và Chim Cắt Gió bổ nhào cùng một màn. Đo riêng số lần hỏng trên cảm ứng ở đợt MVP.
+- **Stage 4 dồn rủi ro cảm ứng:** gió, bệ mây lệch sâu, leo cao, Aeris bay và Chim Cắt Gió bổ nhào cùng một màn. Đo riêng số lần hỏng trên cảm ứng ở đợt MVP.
 - **Khối lượng:** EP-15/17/18 khoảng 50 ngày (39,5 ở mục 10 + 10,5 của EP-18; bản 1 ước 46 ngày, trước khi thêm ST-15-14…16). Cổng đổi thông số nhảy hoặc lướt thì phải làm lại EP-17.
 
 ## 12. Kết quả duyệt

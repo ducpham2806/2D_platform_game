@@ -336,7 +336,7 @@ Các yêu cầu dưới đây chưa có trong code hoặc dữ liệu. Đưa và
 | Mã rà soát | Yêu cầu | Số cụ thể | Luật |
 | --- | --- | --- | --- |
 | C05 | Cờ `weaknessKnown[boss]` trong bản lưu; màn Chuẩn bị và câu vũ khí của D06 đọc cờ; D10 hiện ở hộp gợi ý chết | Bật theo D03 hoặc D10, hoặc khi hạ boss; D10 không chạy ở Stage 1 | `QB-83` |
-| L03 | Hub dạng menu: Cổng Chiến dịch mở danh sách màn MVP rồi màn Chuẩn bị Stage 1 (hiện dẫn vào màn xám); thoát và chọn được bằng chạm, tay cầm, không chỉ phím Esc; chạy H01–H04 | 4 màn; từ Hub vào chơi ≤ 2 chạm sau màn Chuẩn bị | Đặc tả Hub mục 2 |
+| L03 | Hub dạng menu: Cổng Chiến dịch mở danh sách màn MVP rồi màn Chuẩn bị Stage 1; thoát và chọn được bằng chạm, tay cầm, không chỉ phím Esc; chạy H01–H04 | 4 màn; từ Hub vào chơi ≤ 2 chạm sau màn Chuẩn bị | Đặc tả Hub mục 2 |
 | N01 | Chữ vẽ trong canvas ≥ 11 px logic (≈ 16 dp trên Pixel 7), hoặc chuyển hộp hướng dẫn, hộp hội thoại, menu tạm dừng, màn Kết quả sang lớp HTML (ADR-001). Mọi nút ≥ 48 dp; menu tạm dừng chia 2 cột và ẩn mục "chưa có" | Hiện chữ 8–9 px (12–14 dp), nút 27–35 dp | `QB-74` |
 | N02 | Kiểm tra lúc nạp theo **số dòng** (≤ 2 dòng ở hộp hướng dẫn, đo theo phông thật sau khi thay mã nút, ở thiết bị có tên nút dài nhất) thay cho `maxTextChars` 120 | 120 ký tự + "NOVA: " đã ra 3 dòng trong hộp 196 px | `QB-73` |
 | N03 | Lớp nút cảm ứng, bảng HTML và lề HUD cộng `env(safe-area-inset-*)` | Nút II neo 32 dp, cần ảo cố định 90 dp tính từ mép an toàn | `QB-92` |

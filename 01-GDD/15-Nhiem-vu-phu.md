@@ -4,9 +4,9 @@
 - **Phân loại:** Gameplay, Meta, Persistence.
 - **Độ ưu tiên:** MVP (P0). Đây là nguồn module duy nhất của MVP, nên ST-08-09 (Module, Két giáp) chờ hệ thống này.
 - **Trạng thái:** **Bản 2, Approved (ủy quyền) 14/11/2026 sau duyệt Creative Director và Technical Director + Producer.** Người dùng giao toàn quyền; 8 quyết định ở mục 11 đã chốt, điểm duyệt và chỗ sửa ở mục 12. Mọi số là `[PLACEHOLDER]`.
-- **Phụ thuộc (upstream):** M7 (bí mật, vật chắn, mốc `section`, bản đồ Tiled), M11 bản lưu 4 (`SaveManager.update`, `transact`), M8 (`character.modules.owned` có từ bản lưu 2), EP-10 độ khó, `stages.json → sideQuestId`, `modules.json`, `economy.json → dataChipSources`.
+- **Phụ thuộc (upstream):** M7 (bí mật, vật chắn, mốc `section`, bố trí màn 3D), M11 bản lưu 4 (`SaveManager.update`, `transact`), M8 (`character.modules.owned` có từ bản lưu 2), EP-10 độ khó, `stages.json → sideQuestId`, `modules.json`, `economy.json → dataChipSources`.
 - **Bị ảnh hưởng (downstream):** ST-08-09 và Xưởng tab Module, HUD, màn Chuẩn bị, màn Kết quả, menu tạm dừng, radar Đầu Mk I, Data Chip, M16 đo lường, đặc tả Stage 2–4 (`16-Dac-ta-Stage2-4-nhap.md`).
-- **Nguồn:** đặc tả Hub mục 6–8; GDD chính 4, 6.1, 6.4, 8.3, 10; đặc tả Prologue & Stage 1 mục 3; GDD 10 mục 1, 2.2–2.3; kinh tế mục 5; kịch bản hướng dẫn mục 2, R05, D02, D04; giọng nhân vật; thoại Warden mục 2; `game/src/logic/save/save-data.ts`, `game/src/logic/world/stage-mechanics.ts`, `game/maps/README.md`.
+- **Nguồn:** đặc tả Hub mục 6–8; GDD chính 4, 6.1, 6.4, 8.3, 10; đặc tả Prologue & Stage 1 mục 3; GDD 10 mục 1, 2.2–2.3; kinh tế mục 5; kịch bản hướng dẫn mục 2, R05, D02, D04; giọng nhân vật; thoại Warden mục 2; `game/src/logic/save/save-data.ts`, `game/src/logic/world/stage-mechanics.ts`.
 - **Quy trình (Game Studio Agent):** `/design-system` theo `templates/gdd-system-template.md`, vai Level Designer + Narrative Designer (`level-designer`, `narrative-designer`, `save-systems`).
 - **Cổng Prototype:** quy tắc, dữ liệu, bản lưu, Bảng Nhiệm Vụ và cơ chế trong màn không phụ thuộc thông số cảm giác, nên viết và code được ngay. **Vị trí** vật nhiệm vụ trên bản đồ Stage 1 chỉ ghi thành quy tắc theo đoạn A–D (số là `[PLACEHOLDER]`), chốt sau cổng. Stage 2–4: quy tắc đặt theo `16-Dac-ta-Stage2-4-nhap.md` mục 3.8, 4.8, 5.8; bản đồ dựng sau cổng (EP-17).
 
@@ -121,7 +121,7 @@ Người giao là **Mira** (đặc tả Hub mục 6). NOVA chỉ bình luận tr
 
 ### 2.8 Đối tượng bản đồ và quy tắc đặt
 
-**Ba class Tiled mới** (thêm vào bảng ở `game/maps/README.md`; chỉ có trên bản đồ Tiled và mục `objects` của bản phác ASCII; không thêm ký hiệu chữ cho bản đồ ASCII):
+**Ba loại đối tượng 3D** dùng để đặt mục tiêu, vật và vùng nhiệm vụ:
 
 | Class | Dạng | Thuộc tính | Ý nghĩa |
 | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ Nhiệm vụ 2–4 có khối `lines` cùng dạng với nhiệm vụ 1 (chữ �
 
 ```json
 {
-  "_note": "Nhiệm vụ phụ Stage 1–4 (01-GDD/15-Nhiem-vu-phu.md). Kiểm tra ở game/src/core/quests-config.ts. Vị trí vật nằm trên bản đồ (Tiled: questItem, questTarget, questZone), không ở đây. Mọi số là [PLACEHOLDER].",
+  "_note": "Nhiệm vụ phụ Stage 1–4 (01-GDD/15-Nhiem-vu-phu.md). Kiểm tra ở game/src/core/quests-config.ts. Vị trí vật nằm trên bản đồ (`questItem`, `questTarget`, `questZone`), không ở đây. Mọi số là [PLACEHOLDER].",
   "rules": {
     "boardUnlockBosses": 3,
     "groundGraceSteps": 2,
@@ -313,7 +313,7 @@ Sai thì game dừng ở màn tải kèm thông báo lỗi, test báo đỏ (nh�
 
 ## 4. Giao tiếp hệ thống và bản lưu
 
-- **Logic thuần mới** `game/src/logic/quest/` (không import Phaser, có test Vitest):
+- **Logic thuần mới** `game/src/logic/quest/` (tách khỏi renderer, có test Vitest):
   - `questView(save, config)`: trạng thái suy ra và tiến độ, dùng cho Bảng, màn Chuẩn bị, menu, Kết quả.
   - `acceptQuest`, `markQuestSeen`, `recordQuestItem`, `completeQuestZone`, `claimQuest`: hàm thuần nhận bản lưu cũ, trả bản mới; không đổi gì thì trả lại đúng bản cũ (không ghi).
   - `normalizeQuests(save, config)`: một `SaveNormalizer` nữa trong chuỗi chạy sau `SaveManager.open` và sau khi nhập mã sao lưu.
@@ -368,7 +368,7 @@ Nâng N−1 → N trong parseSave: sideQuests = {}, dataChips = 0. Bản N gặp
 | Module thưởng đã có sẵn (dữ liệu đổi, nhập mã) | Chỉ cộng Data Chip và ghi `claimed` |
 | Dữ liệu đổi module thưởng sau khi đã `claimed` | Không cấp module mới (`claimed` là cuối) |
 | Phòng thử (4 phòng Stage 1 dùng `verdant_gardens`) | Không đặt vật nhiệm vụ: nếu không, người chơi làm xong nhiệm vụ thật trong phòng thử. Thử cơ chế bằng `?debug=1&quest=<id>`: nhiệm vụ coi như đang làm, StageSave bỏ qua sự kiện nhiệm vụ (không ghi) |
-| Màn xám (cổng Prototype) | Không có nhiệm vụ, không đọc và không ghi gì về nhiệm vụ |
+| Trạm phản lực | Không có nhiệm vụ, không đọc và không ghi gì về nhiệm vụ |
 | Người chơi không bao giờ mở Bảng | Chấm báo ở menu. Không ép, không popup |
 | Đổi độ khó giữa hai lượt | Tiến độ giữ nguyên (mục 2.7) |
 | Hai mốc mở trong một lần về menu (ví dụ boss 3 xong rồi nhận ngay module đầu) | R05 chạy trước. D04 chạy khi nhận thưởng, nên không trùng lượt |
@@ -466,7 +466,7 @@ Dùng ba bậc phản hồi của `ui.json → feedback`:
 **Nghiệm thu (test logic, test bản đồ, chạy thử):**
 
 - [ ] Bảng mở đúng khi đủ 3 boss chiến dịch (boss xám không tính). Nhiệm vụ chỉ `available` khi boss của màn đã hạ. Dòng khóa ghi đúng điều kiện.
-- [ ] Vật và đoạn thử chỉ có trong màn khi nhiệm vụ `active`. Không có ở `available`, `done`, `claimed`, phòng thử, màn xám.
+- [ ] Vật và đoạn thử chỉ có trong màn khi nhiệm vụ `active`. Không có ở `available`, `done`, `claimed`, phòng thử điều khiển.
 - [ ] Nhặt và phá ghi ngay. Chết, rơi hố, thoát, tải lại trang đều giữ. Không đếm trùng. Đủ `required` thì `done` ngay, không cần hạ boss.
 - [ ] Đoạn thử: hỏng đúng ba luật (hố, chết, sàn đặc ≥ 2 bước); bục một chiều, bệ di động và bám tường không hỏng; đứng mà ra qua mép vào thì hủy, nhảy hoặc rơi ra qua mép vào thì hỏng; bị đưa ra ngoài thì hỏng; test bản đồ báo lỗi khi `enter: bottom`; qua mép đích thì xong và ghi ngay; lần thử dở không lưu.
 - [ ] Nhận thưởng nguyên tử: module, Data Chip và `claimed` trong một lần ghi. Ghi lỗi thì hoàn tác. Bấm hai lần không nhận hai lần.
@@ -503,8 +503,8 @@ Tài liệu đã duyệt (bản 2, 14/11/2026). Bảng dưới theo bản 2; tr�
 | `04-Can-bang-kinh-te.md` mục 5 | MVP có tối đa 4 Data Chip từ nhiệm vụ nhưng **chưa có chỗ tiêu** (skin Sử thi ở Alpha). Hiện số dư, câu Mira "giữ cho kỹ". Bản lưu kế tiếp có `inventory.dataChips` |
 | `11-Do-kho.md` mục 3.1 | "Không nhân" thêm máu Gương Rối. Bỏ câu "Data Chip chưa có trong bản lưu" (bản lưu kế tiếp có). Tiến độ nhiệm vụ dùng chung mọi độ khó |
 | `03-Data/` | `quests.json` mới (mục 3.3, không có `rules.toastSec`). `ui.json → dialogue.speakers` thêm `mira = "Mira"` và `kai = "Kai"` (hiện chỉ có `nova`). `modules.json → name` (cùng `cost` ở ST-08-09). `stages.json` không đổi (`sideQuestId` đã khớp) |
-| `game/maps/README.md` | Ba class `questItem`, `questTarget`, `questZone` (mục 2.8) |
-| `04-Dev-Plan/07-Ban-do-he-thong.md` | **Dòng "Nhiệm vụ phụ":** tài liệu "Đủ (trừ vị trí trên bản đồ)", trỏ tài liệu này. **Danh mục tên:** id nhiệm vụ `sq_*`, id vật `seed_1…5`, `mirror_1…6`, class Tiled, `sideQuests`, `inventory.dataChips` |
+| Dữ liệu bố trí màn 3D | Ba loại đối tượng `questItem`, `questTarget`, `questZone` (mục 2.8) |
+| `04-Dev-Plan/07-Ban-do-he-thong.md` | **Dòng "Nhiệm vụ phụ":** tài liệu "Đủ (trừ vị trí trên bản đồ)", trỏ tài liệu này. **Danh mục tên:** id nhiệm vụ `sq_*`, id vật `seed_1…5`, `mirror_1…6`, loại đối tượng 3D, `sideQuests`, `inventory.dataChips` |
 | `04-Dev-Plan/02-Module.md` | Ghi nhiệm vụ phụ vào M7 (vật trong màn), M10 (Bảng), M11 (bản lưu kế tiếp); phân biệt với "nhiệm vụ ngày" của M13 |
 | `04-Dev-Plan/stories/ST-08-09-module-ket-giap.md` | Đổi chặn "Hệ thống nhiệm vụ phụ chưa có" thành "EP-18 (ST-18-01…06 không chờ cổng; phụ thuộc ở mục 10)". Tab Module mở khi có module đầu tiên |
 | `16-Dac-ta-Stage2-4-nhap.md` | Ràng buộc ở mục 2.8: 6 Gương Rối của Prism (A 1, B 2, C 2, D 1, không trong phòng mini-boss); đoạn băng trượt của Cryo; đoạn gió của Cirrus vào từ cạnh bên, ra mép trên, bệ mây là bục một chiều hoặc bệ di động, sàn an toàn trong vùng; bộ động tác gốc + Arc Cannon. Câu `hint` của hai đoạn thử viết ở ST-18-08 |
@@ -519,7 +519,7 @@ Tài liệu đã duyệt (bản 2, 14/11/2026). Bảng dưới theo bản 2; tr�
 | --- | --- | --- | --- | --- |
 | ST-18-01 | Dữ liệu `quests.json`, `core/quests-config.ts` (mục 3.4), `ui.json` thêm `mira` và `kai`, `STAGES_WITH_QUEST_DATA` | | 1 ngày | Danh mục module đã parse: `modules.json` hiện chỉ giữ thô (`raw`, `game/src/core/game-config.ts:116`), nên chưa kiểm được `reward.module` |
 | ST-18-02 | Bản lưu kế tiếp (`sideQuests`, `inventory.dataChips`), nâng N−1 → N, `normalizeQuests`, các hàm thuần của mục 4, `questView` | 01 | 1 ngày | Gộp với các trường MVP khác của cùng lần nâng, như `weaknessKnown` (QB-83); số phiên bản theo thứ tự merge (EP-16 có thể lấy số 5 trước) |
-| ST-18-03 | Vật nhiệm vụ trong màn: class `questItem`, `questTarget` (`tiled.ts`, `StageLayout`), `WorldSetup.quest`, sinh vật theo trạng thái, Gương Rối bằng `TrainingTarget`, `WorldEvents.questItem`, StageSave ghi ngay, test bản đồ (dòng *) | 02 | 1,5 ngày | Không |
+| ST-18-03 | Vật nhiệm vụ trong màn: class `questItem`, `questTarget` (trong dữ liệu bố trí màn 3D), `WorldSetup.quest`, sinh vật theo trạng thái, Gương Rối bằng `TrainingTarget`, `WorldEvents.questItem`, StageSave ghi ngay, test bản đồ (dòng *) | 02 | 1,5 ngày | Không |
 | ST-18-04 | Đoạn thử `questZone`: `QuestZoneRun` (mục 2.4), luật `pit`, `death`, `ground`, hủy (đứng ra qua mép vào) và hỏng (nhảy, rơi ra), ghi `done`, test bản đồ của đoạn thử (cấm `enter: bottom`) | 03 | 1,5 ngày | Không |
 | ST-18-05 | Bảng Nhiệm Vụ (HTML, ADR-001) từ menu (phím N, nút, chấm báo): Nhận, Nhận thưởng qua `transact`, thoại Mira, R05 với `introCache` (R05 chỉ ở Story này, không ở EP-14), `tutorial.done` | 02 | 2 ngày | Menu và i18n của EP-14. D04 chờ tab Module (ST-08-09) |
 | ST-18-06 | Hiển thị: `HudModel.quest`, bộ đếm theo đoạn, Báo ngắn "Nhiệm vụ xong!", câu NOVA ở hộp "Câu NOVA nhiệm vụ phụ", dòng ở màn Chuẩn bị, menu tạm dừng, Kết quả, Dữ liệu lưu | 03, 04 | 1 ngày | Hàng đợi hộp chữ QB-70…72 (EP-14) |

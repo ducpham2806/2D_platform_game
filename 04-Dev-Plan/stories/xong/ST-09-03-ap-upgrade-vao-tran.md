@@ -33,4 +33,4 @@ magnet      = magnet_range.magnetTilesPerLevel × lvl ô (Core Bit, tính từ t
 - [x] AC-4: Magnet Range cấp 1: viên Core Bit cách 0,9 ô bay tới và được nhặt; viên cách 1,5 ô nằm yên. Cấp 0: không viên nào bay. Viên máu không bị hút.
 - [x] AC-5: Trần sức mạnh cho cùng kết quả như trước (Arc Core và Armor Plating tối đa); test cũ đạt.
 
-- Test: `game/tests/upgrade-effects.test.ts` (6 test). Viên đã bị hút bay xuyên địa hình và không biến mất cho tới khi nhặt. Màn chơi thử (màn xám) vẫn dùng build trống, nên Upgrade không làm lệch số liệu chơi thử.
+- Test: `game/tests/upgrade-effects.test.ts` (6 test). Viên đã bị hút bay xuyên địa hình và không biến mất cho tới khi nhặt.

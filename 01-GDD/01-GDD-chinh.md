@@ -1,6 +1,6 @@
 # Cyber Vanguard – Game Design Document
 
-*Phiên bản 0.8 · 14/11/2026 · Thể loại: Action-Platformer nhập vai · Nền tảng: Android/iOS (app) + Web PC · Mô hình: free-to-play (IAP, quảng cáo, subscription) + endgame farm*
+*Phiên bản 0.9 · 30/11/2026 · Thể loại: Action-Platformer nhập vai 3D · Nền tảng: Android/iOS (app) + Web PC · Mô hình: free-to-play (IAP, quảng cáo, subscription) + endgame farm*
 
 **Chiến lược đã chốt từ bản 0.4:** free-to-play (quảng cáo, IAP, subscription Cyber+) cộng endgame farm sau cốt truyện. Chi tiết và lý do: file `05-Ke-hoach-kiem-tien.md`
 
@@ -12,8 +12,8 @@ Quy ước: mọi con số đánh dấu `[PLACEHOLDER]` là giả thuyết ban �
 
 | Hạng mục | Nội dung |
 | --- | --- |
-| Thể loại | Action-platformer 2D, tiến trình RPG nhẹ |
-| Góc nhìn | 2D cuộn ngang, pixel art độ phân giải cao |
+| Thể loại | Action-platformer 3D, tiến trình RPG nhẹ |
+| Góc nhìn | Camera phối cảnh bám góc 3/4. Kai di chuyển theo chiều sâu. |
 | Đối tượng | Người chơi 13+; fan Megaman/Mega Man X, Celeste, Hollow Knight-lite |
 | Phiên chơi | 8–15 phút/màn, ngắt giữa chừng được (mobile) |
 | Độ dài | \~8–10 giờ lần đầu, \~15 giờ hoàn thành 100% cốt truyện, thêm khoảng 30 giờ cho bộ trang bị đầu tiên, hơn 200 giờ cho toàn bộ endgame `[PLACEHOLDER]` |
@@ -197,16 +197,16 @@ Quy tắc biên (thứ tự hồi sinh, choáng điểm yếu, đổi vũ khí k
 
 | Động tác | Mô tả | Giá trị gợi ý `[PLACEHOLDER]` |
 | --- | --- | --- |
-| Chạy | Di chuyển ngang | 5,5 tile/giây |
+| Chạy | Di chuyển theo mặt phẳng X/Z, dựa trên góc camera | Cấu hình của tuyến 3D |
 | Nhảy | Nhảy biến thiên: nhấn lâu thì cao hơn | 1,2–4,5 tile; coyote time 0,1 s; jump buffer 0,12 s |
-| Lướt (Dash) | Lướt ngang, miễn nhiễm sát thương 0,1 s đầu | 3 tile / 0,25 s; hồi 0,6 s |
+| Lướt (Dash) | Lướt theo hướng di chuyển, miễn nhiễm sát thương 0,1 s đầu | 3 tile / 0,25 s; hồi 0,6 s |
 | Bám tường | Trượt chậm và nhảy tường | Tốc độ trượt 2 tile/s |
 | Bắn thường (Arc Cannon) | Bắn tự do, tối đa 3 đạn trên màn hình | Sát thương 1× |
 | Bắn nạp (Charge) | Giữ nút để nạp | 1,2 s → 3× sát thương, xuyên một kẻ địch |
 | Đổi vũ khí | Chuyển nhanh giữa Arc Cannon và vũ khí boss | Không dừng thời gian |
 | Bất tử sau bị đánh | Khung nhấp nháy | 1,0 s |
 
-Thông số vật lý bổ sung khi làm M3 (đều `[PLACEHOLDER]`, ở `03-Data/player.json`): thời gian lên đỉnh 0,4 s (trọng lực suy ra từ độ cao 4,5 ô nên độ cao luôn đúng bảng trên); rơi nặng gấp 1,6 lần lúc lên; tốc độ rơi tối đa 15 ô/s; hộp va chạm 12 × 24 px; nhảy tường bật ra 6 ô/s và khóa điều khiển ngang 0,15 s; bị đánh mất điều khiển 0,3 s, bật lùi 5 ô/s ngang và 6 ô/s lên. Lướt trên không là kỹ năng nhánh Phantom (mục 6.2), mặc định tắt; nhảy khi đang lướt giữ tốc độ lướt trên không (dash-jump).
+Thông số điều khiển của Trạm phản lực nằm trong [prototype3d.json](../03-Data/prototype3d.json). Tầm nhảy và lướt, thể tích va chạm, hướng bắn và các thông số trong bảng cần nghiệm thu trên tuyến 3D trước khi áp dụng cho chiến dịch.
 
 Thông số chiến đấu bổ sung khi làm M4 (đều `[PLACEHOLDER]`, ở `03-Data/weapons.json`): đạn Arc Cannon bay 14 ô/s, tầm 16 ô, cách nhau tối thiểu 0,12 s; mức nạp vừa sau 0,5 s (×2, chưa xuyên, chưa phá khiên); đạn nạp luôn bắn được khi thả nút (không tính vào giới hạn 3 đạn); tự bắn (cảm ứng) bắn mỗi 0,2 s trong lúc vẫn nạp; năng lượng vũ khí boss tự hồi 1 nấc/s sau 3 s không dùng; dừng hình (hit-stop) 3 bước khi trúng bằng đạn nạp đầy hoặc trúng điểm yếu.
 
@@ -222,15 +222,17 @@ Thông số chiến đấu bổ sung khi làm M4 (đều `[PLACEHOLDER]`, ở `0
 
 ### 5.2 Điều khiển theo nền tảng
 
+Trạm phản lực hỗ trợ đi, nhảy, lướt, bắn và tạm dừng bằng bàn phím hoặc cảm ứng. Tay cầm, nạp đạn, đổi vũ khí và Nano Cell trong bảng là đặc tả cho chiến dịch.
+
 | Thao tác | Bàn phím | Tay cầm | Cảm ứng |
 | --- | --- | --- | --- |
-| Di chuyển | A/D hoặc ←/→ | Cần trái | Cần ảo nổi bên trái |
-| Nhảy | K | A | Nút bên phải |
+| Di chuyển | WASD hoặc phím mũi tên | Cần trái | Cần ảo nổi bên trái |
+| Nhảy | Space | A | Nút bên phải |
 | Bắn / nạp | J | X | Nút bên phải (giữ để nạp) |
-| Lướt | L | B | Nút bên phải |
+| Lướt | Shift | B | Nút bên phải |
 | Đổi vũ khí | Q / E | LB / RB | Hai nút nhỏ ở góc, hoặc vuốt vào biểu tượng vũ khí |
 | Dùng Nano Cell (`heal`, mục 5.3) | H | RT | Chạm biểu tượng Nano Cell dưới thanh máu |
-| Tạm dừng | Esc | Start | Nút góc trên |
+| Tạm dừng | P hoặc Esc | Start | Nút góc trên |
 
 **Nguyên tắc cảm ứng:**
 
@@ -408,7 +410,7 @@ Mô hình cân bằng kinh tế toàn game (nguồn thu, giá Shop, Data Chip, n
 
 - Đoạn dạy cơ chế an toàn → đoạn kết hợp → đoạn thử thách, mini-boss ở cuối đoạn này → đoạn tổng hợp ngắn → boss (Stage 1: A, B, C có Bramble Golem, D, phòng boss).
 - Khoảng cách tối đa giữa hai điểm hồi sinh liền nhau: Cốt truyện ≤ 90 s, Thường ≤ 150 s, Thử thách ≤ 270 s chơi `[PLACEHOLDER]`. Cách đặt checkpoint theo độ khó: `11-Do-kho.md` mục 2.4.
-- **Checkpoint là vùng chữ nhật** đặt trên bản đồ Tiled; Kai chạm vùng thì kích hoạt. Checkpoint xét theo thứ tự trong danh sách: chỉ checkpoint đứng sau checkpoint hiện tại mới kích hoạt, nên dùng được cho màn dọc (Cirrus Tower), không chỉ màn chạy ngang. **Cần Story:** code hiện kích hoạt khi tâm Kai vượt qua một cột (`centerX`).
+- **Checkpoint** là một vùng trong không gian. Kai chạm khi đứng trên mặt hợp lệ và chỉ kích hoạt mốc nằm sau mốc hiện tại trong thứ tự tuyến (QB-40). Có thể đặt mốc theo chiều cao hoặc chiều sâu.
 - Mỗi màn có 3 phòng bí mật, chứa Memory Log, Két giáp (cần vũ khí mới) và một vật phẩm thứ ba (Stage 1: Nano Cell); cộng 1 nhiệm vụ phụ.
 - **Mục tiêu nhiệm vụ phụ** tới được bằng bộ động tác gốc + Arc Cannon, như mọi vật phẩm được lưu (`15-Nhiem-vu-phu.md` mục 2.8).
 - **Luật duyệt màn (bản 0.7):** mọi vật phẩm được lưu (Két giáp, Memory Log, bí mật, Data Chip, mục tiêu nhiệm vụ phụ) và đường chính đều tới được bằng **bộ động tác gốc** (lướt đất, lướt-nhảy, bám và nhảy tường). Lối chỉ lướt trên không (kỹ năng Phantom) mới tới là đường tắt, thưởng tối đa là Core Bit; cây kỹ năng không bao giờ chặn tiến trình.
@@ -620,7 +622,7 @@ Vị trí, hạn mức, luồng và kỹ thuật quảng cáo chi tiết (hồi 
 
 ## 14. Định hướng nghệ thuật và âm thanh
 
-- **Phong cách:** pixel art độ phân giải cao, bảng màu neon trên nền tối cho Nova Prime; mỗi màn một bảng màu chủ đạo dễ phân biệt. **Đang đổi (14/11/2026):** người dùng chọn 2.5D thời gian thực (three.js, model 3D, lối chơi 2D); mục này sửa sau khi duyệt `04-Dev-Plan/adr/ADR-003-do-hoa-25d-threejs.md` (demo `game/demo-25d.html`).
+- **Phong cách:** 3D low-poly thời gian thực, neon trên nền tối của Nova Prime, một bảng màu chủ đạo cho mỗi màn. Mặt đáp, mép bục và vùng báo đòn phải rõ ở góc camera chơi. [Định hướng hình khối](../05-Assets/prototype-3d/art-direction.md).
 - **Nhân vật:** Kai có hình dạng rõ ràng ở khoảng cách nhỏ (cần dễ nhìn trên màn hình điện thoại 6 inch).
 - **Âm nhạc:** chiptune pha synth, mỗi màn một chủ đề. MVP: một bản nhạc boss chung 3 lớp, mỗi pha thêm một lớp; nhạc riêng từng boss từ Alpha. Chi tiết âm thanh MVP (94 id âm, 5 bus, cue báo đòn): `12-Am-thanh.md`.
 - **SFX:** mỗi vũ khí có âm sắc riêng; âm thanh báo hiệu đòn boss (cảnh báo bằng âm thanh).
@@ -633,7 +635,7 @@ Vị trí, hạn mức, luồng và kỹ thuật quảng cáo chi tiết (hồi 
 | Hạng mục | Mục tiêu `[PLACEHOLDER]` |
 | --- | --- |
 | Nền tảng | App Android/iOS đóng gói (Capacitor) và bản web PC riêng; Android và web phát hành trước, iOS sau (bỏ hướng PWA từ bản 0.4: quảng cáo AdMob và thanh toán cửa hàng chỉ chạy trong app gốc) |
-| Công cụ | Phaser 3 + TypeScript + Vite |
+| Công cụ | Three.js + TypeScript + Vite |
 | Hiệu năng | 60 FPS trên điện thoại tầm trung (\~3 GB RAM), 60 FPS trên laptop phổ thông |
 | Dung lượng | Tải đầu ≤ 30 MB, mỗi màn tải thêm ≤ 8 MB (lazy-load) |
 | Độ trễ nhập | Từ nút bấm đến phản hồi ≤ 50 ms |
@@ -649,13 +651,13 @@ Lưu ý rủi ro: trình duyệt di động (đặc biệt Safari iOS) có thể
 
 ## 16. Phạm vi và lộ trình
 
-Dự án làm theo **hai giai đoạn có cổng chặn**. Giai đoạn 1 chỉ trả lời một câu hỏi: *game có vui không* (mục 1.2). Không làm máy chủ, quảng cáo, IAP hay live-ops cho đến khi qua cổng. Lý do: kế hoạch cũ cần khoảng 560 giờ (28 tuần × 20 giờ) cho 12 màn, 9 boss, 8 mini-boss, \~350 spritesheet, backend, kiếm tiền và endgame; riêng một màn kiểu này có boss đã mất khoảng 80–150 giờ với một người làm.
+Dự án làm theo **hai giai đoạn có cổng chặn**. Giai đoạn 1 chỉ trả lời một câu hỏi: *game có vui không* (mục 1.2). Không làm máy chủ, quảng cáo, IAP hay live-ops cho đến khi qua cổng. Lý do: kế hoạch cũ cần khoảng 560 giờ (28 tuần × 20 giờ) cho 12 màn, 9 boss, 8 mini-boss, asset môi trường và nhân vật, backend, kiếm tiền và endgame; riêng một màn kiểu này có boss đã mất khoảng 80–150 giờ với một người làm.
 
 **Giai đoạn 1: chứng minh game vui (MVP)**
 
 | Mốc | Nội dung | Tiêu chí hoàn thành |
 | --- | --- | --- |
-| **Prototype** | Điều khiển + 1 màn xám + 1 boss | Nhảy–lướt–bắn *sướng* trên cả PC và **cảm ứng** (cảm ứng là tiêu chí chính) |
+| **Prototype** | Trạm phản lực 3D, điều khiển theo chiều sâu và đọc điểm đáp | Nhảy–lướt–bắn *sướng* trên cả PC và **cảm ứng** (cảm ứng là tiêu chí chính) |
 | **Vertical slice** | Prologue + Stage 1 + Thorna, cây kỹ năng rút gọn | Onboarding ≥ 90% |
 | **MVP** | Prologue + Stage 1–4 (Verdant, Prism, Cryo, Cirrus) + 4 boss, Hub dạng menu, Xưởng (kỹ năng, module), Shop chỉ có Upgrade, 3 độ khó (Cốt truyện, Thường, Thử thách), lưu cục bộ + mã sao lưu, bản web | Qua **cổng MVP** bên dưới |
 
@@ -731,7 +733,7 @@ Không qua cổng thì sửa cảm giác chơi và thiết kế màn, **không**
 - Giữ Kai làm nhân vật chính duy nhất; skin đổi riêng từng bộ phận.
 - Có Shop skin, booster, upgrade và 3 độ khó mới (Ác mộng, Huyền thoại, Overclock). *Bản 0.6: bỏ ba độ khó này, thay bằng biến thể ở Mức Eclipse (mục 11).*
 - Không lồng tiếng.
-- Công cụ: Phaser 3 + TypeScript.
+- Đồ họa và lối chơi 3D theo [ADR-003](../04-Dev-Plan/adr/ADR-003-platformer-3d-threejs.md).
 - Chuyển sang free-to-play, mô hình A (tiện ích và mỹ phẩm, không bán ngẫu nhiên bằng tiền).
 - Độ tuổi 13+, có xác nhận tuổi và đồng ý quảng cáo.
 - Cyber+ tháng, năm và Lifetime; Gem mua tiện ích Farm trong giới hạn.
@@ -753,11 +755,12 @@ Không qua cổng thì sửa cảm giác chơi và thiết kế màn, **không**
 
 | Phiên bản | Ngày | Thay đổi |
 | --- | --- | --- |
+| 0.9 | 30/11/2026 | Chốt action-platformer 3D, camera bám góc 3/4 và pipeline Blender/GLB. Cập nhật thiết kế, kế hoạch và nghiệm thu theo không gian 3D. |
 | 0.8 | 14/11/2026 | Rà soát 14/11 (`/review-all-gdds`, `/consistency-check`): luật Nano Cell (mục 5.3, nút `heal`; bỏ khỏi nhánh Core); vật phẩm năng lượng và luật tự hồi theo dữ liệu (mục 7); checkpoint ≤ 90 / 150 / 270 s theo độ khó, là vùng chữ nhật xét theo thứ tự (8.3); cấp cuối cốt truyện 22–24, 31–33 SP (6.2); Thân Mk II thay Mk I, −15% kèm phản đòn 2; boss về 0 máu cùng bước Kai chết thì vẫn thắng; không chết một đòn ở mọi độ khó; hồi sinh tại chỗ theo `adplacements.json`; ngoại lệ Cyber+ ở trụ cột 5; ghi chú lỗi thời cloud save, bảng xếp hạng, PWA; KPI người trả tiền tính theo MAU; đánh dấu `[TBD-Alpha]` (Đầu Mk II, Chân, Echo Shot, Power Score, 2 sự kiện truyện); trỏ tới `16-Dac-ta-Stage2-4-nhap.md` và `17-Quy-tac-bien.md` |
 | 0.7 | 14/11/2026 | Duyệt đặc tả hệ thống RPG và Xưởng (`10-He-thong-RPG-Xuong.md`): cây kỹ năng MVP 3 × 3 nút có bậc (18 SP); công theo cấp `10 + 0,2 × (L − 1)`; cách đo trần sức mạnh (thường trực, có điều kiện, máu hiệu dụng); Vanguard thành nhánh nạp đầy (Đòn Trừng Phạt thay chí mạng ngẫu nhiên); Tay Mk I phá khiên bằng đạn nạp vừa; Energy Siphon 2 đơn vị; đổi kỹ năng trong menu tạm dừng; Tủ skin và Loadout dời sang Alpha |
 | 0.6 | 01/11/2026 | Thu gọn độ khó cốt truyện từ 6 xuống 3 (Cốt truyện, Thường, Thử thách); Thử thách mở theo từng màn và có mẫu đòn mới; Mức Eclipse dùng biến thể (Tinh nhuệ, mẫu đòn mới, bố cục remix, boss pha 4) với chỉ số +15% mỗi mức thay vì +25%; hạ giá upgrade (hệ số 1,25) để upgrade đủ sau lượt Thử thách; Data Chip và skin Thành tựu chuyển sang mốc Mức Eclipse; thêm thoại 3 biến thể cho 7 Warden và câu NOVA sau trận (`09-Thoai-Warden.md`, `03-Data/dialogue_wardens.json`) |
 | 0.5 | 01/11/2026 | Rà soát thiết kế: đánh số lại Stage 2–8 theo vòng khắc chế (vũ khí màn k là điểm yếu của boss màn k+1) và gán lại Két giáp; nén đường chỉ số RPG, thêm đồng bộ cấp và giới hạn 1 lần hồi sinh tại chỗ mỗi màn; lộ trình hai giai đoạn với MVP 4 màn và cổng chặn; mở dần hệ thống sau từng boss, chơi được trong 15 giây; viết lại cốt truyện (câu hỏi chủ đề, phe Hội đồng và Hale, nhịp truyện theo số boss do NPC ở Hub đảm nhận, 3 lớp lật mở với NOVA, hệ quả cho điểm chọn #1, Memory Log là lý lẽ cho kết thúc C, endgame theo từng kết thúc); đổi tên Unit-X, Buster, Sub-Tank, Capsule; thêm tài liệu giọng nhân vật; viết lại trụ cột 3 và 5, bỏ booster khỏi Starter Pack |
 | 0.4 | 16/10/2026 | Chuyển sang free-to-play: IAP (Gem), quảng cáo, subscription Cyber+; thêm endgame Vùng Eclipse (Farm Run, Boss Hunt, Rift), Chip Lõi, Weapon Mastery, live-ops; chốt các quyết định mô hình A, 13+, Android + web trước; cập nhật nền tảng, máy chủ, lộ trình, KPI, rủi ro; hiệu chỉnh kinh tế endgame và Gem bằng mô phỏng (Cyber+ +10 Gem/ngày, thời gian endgame) |
 | 0.3 | 16/10/2026 | Thêm đặc tả Prologue & Stage 1, Hub & Shop, cân bằng kinh tế; đưa tên kẻ địch/mini-boss Stage 2–8 và Capsule theo màn vào GDD; rà soát và sửa mâu thuẫn |
-| 0.2 | 15/10/2026 | Chốt câu hỏi mở: bỏ donate; thêm cloud save và bảng xếp hạng; thêm Shop (skin từng bộ phận, booster, upgrade); thêm 3 độ khó; không lồng tiếng; chọn Phaser 3 + TypeScript |
+| 0.2 | 15/10/2026 | Chốt câu hỏi mở: bỏ donate; thêm cloud save và bảng xếp hạng; thêm Shop (skin từng bộ phận, booster, upgrade); thêm 3 độ khó; không lồng tiếng |
 | 0.1 | 15/10/2026 | Bản nháp đầu tiên: tổng quan, cốt truyện, cơ chế, RPG, kinh tế, kỹ thuật, lộ trình |

@@ -41,40 +41,6 @@ Dùng cùng phòng và cấu hình Thường cấp 5. Bot đi qua cổng, không
 
 Kết quả xác nhận mục tiêu trong mô phỏng; không suy ra người thật thắng trong cùng thời gian. Máy đọc vị trí/báo đòn đúng từng bước 60 Hz; tỷ lệ trúng 84–87% chưa được xác thực trên người. Không chỉnh cân bằng hay gói chơi thử từ số liệu này.
 
-## Còn cần người chơi thật
+## Nghiệm thu trong đấu trường 3D
 
-- Từ bản cục bộ mở `/?debug=1&lumen=1` (không đặt `gate=1`). PC: A/D hoặc mũi tên, J bắn (giữ để nạp), K nhảy, L lướt, S+K để rơi xuyên bục. Trên Pixel 7 nằm ngang: cần trái và các nút Bắn/Nhảy/Lướt.
-- Ghi cấp, độ khó, số lần thử, thời gian từ đóng cổng đến lúc thắng, vũ khí đã dùng và ảnh mốc vào phòng/chuyển pha/thắng. Phân biệt kết quả phòng thử cấp 1 với tiêu chí cân bằng cấp 5. Thử riêng Thử thách để kiểm Tiêu Điểm.
-- Chưa có bằng chứng Chromium PC / Pixel 7 cho bản cục bộ; không đóng Story hoặc thay bản G1.
-
-## Gói QA ngoại tuyến (cấp 5)
-
-Gói riêng dùng Vite mode `lumen-qa`; URL không bật được mode này ở bản thường. Mở thẳng Lumen Thường, Arc Cannon là vũ khí duy nhất lúc bắt đầu. Không đăng ký menu chiến dịch, không mở bản lưu hay đo lường, cài đặt điều khiển chỉ ở bộ nhớ. Thêm `?challenge=1` để kiểm Tiêu Điểm riêng. Đồng hồ HUD đếm bước logic của từng trận; bảng kết quả hiện đúng thời gian lượt thắng. Khi tạm dừng hoặc đọc thoại, không có bước logic trận nên đồng hồ ngừng.
-
-Dựng từ thư mục `game` với Node 22, sau khi áp các lớp vá:
-
-```sh
-npm ci
-npm run sync-data
-npx --no-install vite build --mode lumen-qa --outDir dist-lumen-qa
-```
-
-Phục vụ thư mục kết quả qua HTTP loopback; nếu dùng gói ZIP đi kèm thì xem `README-VI.txt`. Không đưa bản QA lên Pages hay thay thế build cổng G1.
-
-
-## Hồi quy Arc Cannon khi tạm dừng hoặc có thoại
-
-```sh
-npm test -- tests/lumen-scene-input.test.ts
-```
-
-Ở bản trước, nhả Bắn trong menu tạm dừng có thể giữ lại đòn nạp; lần nhấn nhanh sau đó hoặc đóng menu ngay bằng chạm sẽ bắn nhầm đạn nạp. Thoại ở cổng cũng giữ lại nạp cũ. Hồi quy chạy `StageScene.update` và `StageWorld` thật: bỏ nạp nếu thao tác nhả bị giao diện giữ lại, không làm đồng hồ trận chạy; vẫn giữ nạp nếu phím Bắn còn giữ trên thiết bị khác hoặc nạp đã cất khi đổi sang Vine Lash. Không đổi thông số cân bằng.
-
-
-## Hồi quy khi hệ thống hủy điểm chạm
-
-```sh
-npm test -- tests/lumen-scene-input.test.ts tests/input-aggregator.test.ts
-```
-
-`pointercancel` và `lostpointercapture` phải bỏ giữ, không bắn nhầm Arc Cannon đã nạp hay bỏ sót lần nhả của ngón/thiết bị khác. Cần ảo mất điểm chạm phải dừng ngay; cử chỉ vuốt hoặc kéo chỉnh bị hủy không được đổi vũ khí hay lưu vị trí. Chạm thật (kể cả nhanh, đa chạm và khi trình duyệt báo mất bắt chạm sau khi nhả) vẫn hoạt động. Kiểm bằng lớp nhận sự kiện của TouchOverlay, InputAggregator, StageScene và StageWorld; DOM dựng tối thiểu, không tính là nghiệm thu trình duyệt hoặc thiết bị. Tự tạm dừng toàn trang khi ẩn và mất tay cầm vẫn là QB-90.
+Dùng các trường hợp trên làm đối chiếu logic. Khi có phòng Lumen 3D, thử Arc Cannon ở độ khó Thường và Tiêu Điểm ở Thử thách. Ghi cấp, số lần thử và thời gian từ đóng cửa đến thắng. Đánh giá khả năng nhìn báo đòn, né theo chiều sâu và theo dõi đòn phản xạ từ góc chơi.

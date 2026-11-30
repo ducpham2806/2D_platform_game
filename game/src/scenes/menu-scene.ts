@@ -141,7 +141,7 @@ export class MenuScene extends Phaser.Scene {
   }
 
   /**
-   * Menu cho người thử cổng Prototype (`?gate=1`, 05-Cong-Prototype.md mục 4): chỉ màn xám (nơi
+   * Menu cho người thử cổng Prototype (`?gate=1`): chỉ màn xám (nơi
    * duy nhất ghi nhật ký chơi thử), Điều khiển và Kết quả chơi thử. Không giải thích cách chơi.
    */
   private createGateMenu(cx: number): void {

@@ -37,7 +37,6 @@ function isManifest(value: unknown): value is DataManifest {
 
 /**
  * Nạp manifest dữ liệu, rồi mọi file JSON trong đó, hiện thanh tải, kiểm tra cấu hình.
- * Atlas hình sẽ được thêm vào đây khi có asset (05-Assets/manifest.csv).
  */
 export class PreloadScene extends Phaser.Scene {
   private bar?: Phaser.GameObjects.Rectangle;

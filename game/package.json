@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Cyber Vanguard: action-platformer 2D (Phaser 3 + TypeScript + Vite)",
+  "description": "Cyber Vanguard: action-platformer 3D (Three.js + TypeScript + Vite)",
   "engines": {
     "node": ">=20"
   },

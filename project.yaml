@@ -1,8 +1,8 @@
 # Cấu hình cho Game Studio Agent (router, rigor) — xem /Game_Studio_Agent/CLAUDE.md mục 1.
 # Ánh xạ đường dẫn: dự án này dùng tên thư mục riêng thay cho design/, production/.
 project: cyber-vanguard
-engine: phaser
-engineVersion: "3.90.0"   # Phaser 3, không phải Phaser 4
+engine: threejs
+engineVersion: "0.170.0"
 language: typescript
 modes:
   rigor: standard          # GDD hệ thống đủ 8 mục; Story nhúng thông số; Look rule có ảnh

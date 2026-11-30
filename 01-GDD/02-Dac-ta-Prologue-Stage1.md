@@ -1,6 +1,6 @@
 # Đặc tả chi tiết: Prologue & Stage 1 (Verdant Gardens)
 
-Đặc tả đủ để dựng và test hai màn đầu: Prologue (\~4 phút) và Stage 1 kèm boss Thorna (\~10 phút). Mọi con số đánh dấu `[PLACEHOLDER]` cần chỉnh sau playtest.
+Đặc tả nhịp, cơ chế và nội dung cho hai màn 3D đầu: Prologue (\~4 phút) và Stage 1 kèm boss Thorna (\~10 phút). Mọi con số đánh dấu `[PLACEHOLDER]` cần chỉnh sau playtest. Dựng bố trí theo chiều sâu và kiểm cự ly theo chuyển động thực tế của Kai.
 
 ## 1. Tổng quan hai màn
 
@@ -23,10 +23,10 @@ Mã bước P01–P13 theo `07-Kich-ban-huong-dan.md` mục 3.2.
 | Thời điểm | Nhịp (mã bước) | Cơ chế dạy | Thiết kế |
 | --- | --- | --- | --- |
 | 0:00–0:20 | Kai tỉnh dậy (P01) | Chạy | Cảnh tỉnh ngắn, NOVA nói, biểu tượng nút di chuyển; không kẻ địch |
-| 0:20–0:45 | Khe sàn (P02–P03) | Nhảy, nhảy biến thiên | Khe rộng 2 tile có sàn an toàn bên dưới (rơi nhẹ, không chết); 2 bục cao 1,5 tile và 1 bục 3,5 tile để thấy khác biệt khi nhấn lâu |
+| 0:20–0:45 | Khe sàn (P02–P03) | Nhảy, nhảy biến thiên | Khe có sàn an toàn và hai mặt đáp lệch chiều sâu. Tăng dần cao độ ở đoạn kế tiếp để dạy đọc bóng chân và mép bục |
 | 0:45–1:10 | Hộp phế liệu (P04) | Bắn | Thùng chắn đường, bắn 2 phát để phá; Core Bit rơi ra |
 | 1:10–1:50 | Drone đầu tiên (P05) | Chiến đấu cơ bản | Drone Lính chậm, xuất hiện từ xa, **chưa gây sát thương** (vô hại tới hết P09); thắng được ngay lần đầu |
-| 1:50–2:20 | Tường và drone bay (P06–P07) | Nhảy + bắn trên không | Drone bay ở độ cao 3 tile, vẫn vô hại; **checkpoint 1** ở cuối nhịp (P07) |
+| 1:50–2:20 | Tường và drone bay (P06–P07) | Nhảy + bắn trên không | Drone bay trên tầm đứng của Kai, vẫn vô hại; **checkpoint 1** ở cuối nhịp (P07) |
 | 2:20–2:50 | Khối chắn cam (P08) | Bắn nạp | Khối cần 1 phát nạp để phá; NOVA gợi ý giữ nút bắn; hiệu ứng ánh sáng rõ |
 | 2:50–3:05 | Hành lang đạn huấn luyện (P09) | Lướt | Hành lang hẹp buộc lướt qua khe đạn; đạn huấn luyện chỉ đẩy lùi, chưa gây sát thương |
 | 3:05–3:20 | Tháp pháo tập sự (P10–P11) | Không dạy thao tác mới: đọc telegraph, né bằng nhảy và lướt đã học | Sau một khoảng nghỉ ngắn; tháp bắn đạn lặp, telegraph 0,8 s; **từ P10 kẻ địch gây sát thương thật** (10 máu); vật phẩm hồi máu hiện sau lần mất máu đầu (P11) |
@@ -47,15 +47,15 @@ Mã bước P01–P13 theo `07-Kich-ban-huong-dan.md` mục 3.2.
 
 ## 3. Stage 1: Verdant Gardens
 
-Chủ đề: khu vườn sinh học bị Eclipse biến dị, ánh sáng xanh lục trên nền tối. Quy ước đo: 1 màn hình = 20 × 12 tile. Người chơi chọn được Stage 2–8 sau khi hoàn thành màn này.
+Chủ đề: khu vườn sinh học bị Eclipse biến dị, ánh sáng xanh lục trên nền tối. Người chơi chọn được Stage 2–8 sau khi hoàn thành màn này.
 
-| Đoạn | Thời gian / Độ dài | Nội dung chính | Kẻ địch | Cơ chế mới | Checkpoint |
+| Đoạn | Thời lượng dự kiến | Nội dung chính | Kẻ địch | Cơ chế mới | Checkpoint |
 | --- | --- | --- | --- | --- | --- |
-| **A. Lối vào vườn** | \~2 phút / 8 màn hình | Giếng cao 6 tile dạy bám tường; thang và dây leo đứng yên | Drone Lính ×3, Bướm Sắt ×2 | Bám tường, nhảy tường | CP1 cuối đoạn |
-| **B. Rừng dây leo** | \~2,5 phút / 10 màn hình | Dây leo đu bắc qua bẫy gai; platform dây di chuyển | Tháp Gai ×2, Bướm Sắt ×3 | Dây leo đu, bẫy gai | CP2 cuối đoạn |
-| **C. Nhà kính** | \~2,5 phút / 8 màn hình | Phòng khóa cho đến khi diệt hết kẻ địch; mini-boss ở cuối | Lính Kén ×2, Drone Lính ×2, Bramble Golem | Bắn nạp phá khiên, phòng khóa | CP3 trước mini-boss |
-| **D. Hành lang rễ cây** | \~1,5 phút / 6 màn hình | Tổng hợp bám tường, dây leo và lướt | Hỗn hợp (1 mỗi loại + Drone ×2) | Không có cơ chế mới | CP4 trước cửa boss |
-| **Phòng boss** | \~1,5 phút / 1 phòng 24 × 12 tile | Thorna, 3 bục cao 3 tile | Thorna | Không | Hồi sinh trong phòng boss, kẻ địch phụ không hồi |
+| **A. Lối vào vườn** | \~2 phút | Tuyến cao dạy bám tường, thang và dây leo đứng yên | Drone Lính ×3, Bướm Sắt ×2 | Bám tường, nhảy tường | CP1 cuối đoạn |
+| **B. Rừng dây leo** | \~2,5 phút | Dây leo đu bắc qua bẫy gai; platform dây di chuyển | Tháp Gai ×2, Bướm Sắt ×3 | Dây leo đu, bẫy gai | CP2 cuối đoạn |
+| **C. Nhà kính** | \~2,5 phút | Phòng khóa cho đến khi diệt hết kẻ địch; mini-boss ở cuối | Lính Kén ×2, Drone Lính ×2, Bramble Golem | Bắn nạp phá khiên, phòng khóa | CP3 trước mini-boss |
+| **D. Hành lang rễ cây** | \~1,5 phút | Tổng hợp bám tường, dây leo và lướt | Hỗn hợp (1 mỗi loại + Drone ×2) | Không có cơ chế mới | CP4 trước cửa boss |
+| **Phòng boss** | \~1,5 phút | Thorna, bục tránh đòn theo chiều cao và chiều sâu | Thorna | Không | Hồi sinh trong phòng boss, kẻ địch phụ không hồi |
 
 **Cơ chế môi trường**
 
@@ -64,7 +64,7 @@ Chủ đề: khu vườn sinh học bị Eclipse biến dị, ánh sáng xanh l�
 - **Platform dây di chuyển (đoạn B):** chạy 2 ô/s, dừng 0,5 s ở mỗi đầu mút `[PLACEHOLDER]`. **Cần Story** (chưa có trong dữ liệu; đề xuất `stages.json → mechanics.movingVine`).
 - **Bẫy gai (Thường):** gây 30 sát thương và đưa người chơi về ô an toàn gần nhất, có bất tử 1 giây; module Spike Guard miễn nhiễm. Gai không giết ngay.
 - **Phòng khóa:** cửa đóng khi vào, mở khi diệt hết kẻ địch; có biểu tượng đếm số kẻ địch còn lại.
-- **Hố rơi:** rơi khỏi màn hình thì mất 20 máu và về checkpoint gần nhất.
+- **Hố rơi:** rơi dưới ngưỡng hồi sinh thì mất 20 máu và về checkpoint gần nhất.
 
 **Bí mật và thu thập**
 
@@ -109,7 +109,7 @@ Số liệu và hành vi nằm ở `03-Data/enemies.json` (game kiểm tra teleg
 | Thông số | Giá trị `[PLACEHOLDER]` |
 | --- | --- |
 | HP | 250 (đơn vị phát Arc Cannon gốc). Bản đầu ghi 100, đổi 14/11/2026: Arc Cannon bắn 7,5 phát/giây nên 100 máu chỉ là khoảng 15 s bắn, không khớp mục tiêu cũ 60–90 s. Mô phỏng bot không né: 100 máu thì thắng sau 15 s; 250 máu thì thua ở cấp 4, kể cả build Core đủ bậc (`game/tests/power-cap.test.ts`). Rà soát 14/11/2026 giữ 250 máu và đổi thời gian trận mục tiêu thành 45–65 s (dòng dưới) |
-| Đấu trường | 24 × 12 tile, 3 bục cao 3 tile; Thorna đứng bên phải và di chuyển chậm |
+| Đấu trường | Sàn vòng quanh boss và các bục lệch theo chiều sâu. Giữ rõ chân boss, vùng báo đòn và mặt đáp từ góc chơi. |
 | Điểm yếu | Ember Burst (từ Stage 8, dùng ở trận tái đấu trong Citadel): 2,5× sát thương và choáng 0,5 s. Lần đầu luôn đánh bằng Arc Cannon |
 | Thắng chỉ bằng Arc Cannon | Có, thời gian dự kiến 45–65 giây với người né được (cấp 4: 7,40 × 1,06 ≈ 7,84 sát thương/s, bắn 50–75% thời gian) |
 | Phần thưởng | Vũ khí Vine Lash, 120 EXP, 80 Core Bit, 1 SP |
@@ -150,10 +150,10 @@ Quy tắc điều chỉnh: nếu quá 30% người thử chết ở cùng một 
 
 | Loại | Danh sách | Ghi chú |
 | --- | --- | --- |
-| Nhân vật Kai | Đứng yên, chạy (8 khung), nhảy lên/xuống, lướt, bám tường, bị đánh, bắn, nạp (3 mức), chết, hồi sinh | Sprite atlas ≤ 2048 × 2048 |
-| Kẻ địch | Drone Lính, Tháp Pháo Tập Sự, Bướm Sắt, Tháp Gai, Lính Kén, Bramble Golem (mỗi loại: đứng, di chuyển, tấn công, trúng đòn, chết) | Telegraph có khung riêng |
-| Boss Thorna | Đứng, Gai Quạt, Dây Quất, Rễ Trồi, Hoa Nở, choáng, trúng đòn, chết | 3 pha dùng chung bộ sprite, đổi màu lõi |
-| Tile và nền | Tileset phòng thí nghiệm (Prologue), tileset vườn (Stage 1) 3 lớp parallax, dây leo, gai, thùng, khối cam, cửa | Dung lượng Stage 1 ≤ 8 MB |
+| Nhân vật Kai | Model, rig và clip đứng yên, chạy, nhảy, lướt, bám, bị đánh, bắn, nạp và hồi sinh | Blender và GLB theo manifest |
+| Kẻ địch | Drone Lính, Tháp Pháo Tập Sự, Bướm Sắt, Tháp Gai, Lính Kén, Bramble Golem (mỗi loại: đứng, di chuyển, tấn công, trúng đòn, chết) | Dáng và hiệu ứng báo đòn riêng |
+| Boss Thorna | Đứng, Gai Quạt, Dây Quất, Rễ Trồi, Hoa Nở, choáng, trúng đòn, chết | 3 pha dùng chung model, đổi dáng và màu lõi |
+| Môi trường 3D | Kit phòng thí nghiệm và vườn. Dây leo, gai, thùng, vật chắn và cửa có model và thể tích tương ứng | Dung lượng Stage 1 ≤ 8 MB |
 | UI | Biểu tượng nút (cảm ứng, bàn phím, tay cầm), thanh máu, thanh năng lượng, hộp thoại, tiêu đề màn | Nút cảm ứng ≥ 48 dp |
 | Cutscene | Bóng dáng Vex, cảnh Kai tỉnh dậy | Bỏ qua được |
 | SFX | Bắn, nạp (3 mức), lướt, nhảy, đáp, bị thương, phá thùng, nhặt Core Bit, telegraph kẻ địch/boss, boss chết. Danh sách id và quy cách: `12-Am-thanh.md` mục 2 | Mỗi vũ khí một âm sắc |

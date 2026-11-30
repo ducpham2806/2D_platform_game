@@ -10,7 +10,7 @@
  *   objects : đối tượng hình chữ nhật hoặc có tên: { class, name?, rect: [c0, r0, c1, r1] }
  *             (ô, gồm hai đầu) hoặc { class, name?, col, row? }; props tùy chọn.
  * Tileset nhúng `graybox` (maps/graybox-tiles.png, tạo kèm nếu chưa có): 0 đặc, 1 bục một chiều,
- * 2 gai. Quy ước đọc bản đồ: src/logic/stage/tiled.ts và maps/README.md.
+ * 2 gai. Quy ước đọc bản đồ: src/logic/stage/tiled.ts.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';

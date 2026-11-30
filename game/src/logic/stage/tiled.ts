@@ -26,7 +26,7 @@ import {
 /**
  * Nạp bản đồ Tiled định dạng JSON (.json / .tmj, Tiled 1.8+) thành StageLayout (logic thuần).
  *
- * Quy ước (xem thêm game/maps/README.md):
+ * Quy ước bộ đọc bản đồ:
  * - Bản đồ trực giao, không vô hạn, ô vuông đúng `tileSize`; tileset nhúng trong bản đồ.
  * - Lớp ô `ground`: ô có thuộc tính bool `solid`, `oneway` hoặc `hazard`; ô không có thuộc
  *   tính nào tính là đặc. Lớp ô `hazards`: mọi ô là gai. Các lớp ô khác chỉ để trang trí.

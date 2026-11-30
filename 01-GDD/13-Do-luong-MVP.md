@@ -2,21 +2,14 @@
 
 - **Trạng thái:** Bản 1.2 (14/11/2026). Phần lõi (mục 3, 5, 8, 9 trong phạm vi ST-13-01): Technical Director duyệt kèm sửa 14/11, đã sửa và đã code (`game/src/logic/telemetry/`). Mục 6, 7: QA Lead duyệt kèm sửa 14/11, đã sửa (6.1, 6.2, 6.3, 6.5, 7.3, 7.4) và đã code báo cáo (ST-13-05a). Còn chờ: Producer (mục 2; kênh gửi chờ người dùng chọn ở ADR-002).
 - **Quy trình:** Game Studio Agent `/design-system` theo `templates/gdd-system-template.md`; vai UI/UX Lead + QA Lead (đo lường), kỹ năng `game-qa-playtest`.
-- **Nguồn:** GDD chính mục 12, 15, 16 (cổng MVP), 17; `04-Can-bang-kinh-te.md` mục 2, 4, 8, 15; `07-Kich-ban-huong-dan.md` mục 1, 9; `11-Do-kho.md` mục 7–8; `04-Dev-Plan/05-Cong-Prototype.md`, `04-Test-va-Launch.md`; code `game/src/logic/playtest/{recorder,summary}.ts`, `game/src/playtest/*.ts`, `game/src/scenes/stage/stage-playtest.ts`.
+- **Nguồn:** GDD chính mục 12, 15, 16 (cổng MVP), 17; `04-Can-bang-kinh-te.md` mục 2, 4, 8, 15; `07-Kich-ban-huong-dan.md` mục 1, 9; `11-Do-kho.md` mục 7–8; `04-Dev-Plan/05-Cong-Prototype.md`, `04-Test-va-Launch.md`; code `game/src/logic/telemetry/`.
 - **Phạm vi:** đợt thử bản web MVP (Prologue + Stage 1–4, Hub dạng menu, Xưởng, Quầy chỉ Upgrade, 3 độ khó) với khoảng 50 người, không quảng cáo, không IAP. Không có Remote Config và analytics thương mại (Firebase để Live-ops). Mọi ngưỡng và giới hạn là `[PLACEHOLDER]`.
 - **Story:** Epic EP-13 (mục 12). Tùy chọn trong Cài đặt: `14-Cai-dat-Tiep-can.md` mục 3.6.
 
 - **Mã chỉ số:** MV1–MV7 (đổi từ G1–G7 ngày 14/11/2026 để không trùng tên ba cổng G1–G3 của `04-Dev-Plan/01-Ke-hoach-lam-viec.md`).
 ## 0. Hiện trạng
 
-| Đã có (cổng Prototype) | Thiếu cho cổng MVP |
-| --- | --- |
-| `PlaytestRecorder`: mỗi lần vào màn xám là một phiên tổng hợp (giây theo thiết bị, chết theo đoạn, lượt đánh và thời gian thắng boss, điểm 1–5) | Chỉ màn xám ghi. Không có sự kiện theo thời gian, không có id cài đặt nên không tính được quay lại ngày sau, phễu nhiều màn |
-| `cv.playtest` (localStorage), tối đa 200 phiên, phiên < 10 s không lưu | Không có kinh tế, độ khó, vũ khí khắc chế, hướng dẫn, lỗi, FPS trên máy thật |
-| Xuất JSON (`makeExport`), gộp (`parseExport`, `mergeSessions`: trùng id giữ bản mới), tổng hợp theo GDD 17 (`summarize`), màn Kết quả chơi thử | Thu tay từng người: được với 5 người, không ổn với 50 (mục 2) |
-| `?gate=1` thu gọn menu cho người thử | `makeExport` ghi `userAgent` đầy đủ: thừa và có thể dùng để nhận dạng (mục 4) |
-
-Công cụ cổng Prototype giữ nguyên (`cv.playtest`, gói xuất `version: 1`) tới khi qua cổng. Đợt MVP dùng nhật ký mới `cv.telemetry` (lược đồ 2).
+Trạm phản lực có bộ đo tải, FPS và phản hồi điểm đáp theo [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md). Phần dưới định nghĩa đo lường chiến dịch MVP, các sự kiện và ngưỡng.
 
 ## 1. Mục tiêu đo
 
@@ -283,7 +276,7 @@ nửa   = z × √(p̂(1 − p̂)/n + z²/(4n²)) / (1 + z²/n)
 
 **Mẫu tin nhắn mời:**
 
-> Chào bạn, mình đang làm game hành động 2D chơi trên trình duyệt và cần người chơi thử trong tuần này.
+> Chào bạn, mình đang làm game hành động 3D chơi trên trình duyệt và cần người chơi thử trong tuần này.
 > Mở link (điện thoại thì cầm ngang): <link>?mvp=d1. Chơi lúc nào, bao lâu tùy bạn; không cần chơi hết.
 > Chơi trên một máy, đừng dùng tab ẩn danh. Game tự gửi nhật ký chơi ẩn danh; tắt ở Cài đặt → Dữ liệu.
 
@@ -452,7 +445,7 @@ grant execute on function public.delete_my_data(uuid) to anon;
 | `11-Do-kho.md` mục 8 | Mẫu số của giả thuyết "10–20% chọn Thử thách" là người đã mở Thử thách |
 | `04-Dev-Plan/04-Test-va-Launch.md` | Mục 1.1 thêm hàng M16 (lược đồ, bộ đệm, thử lại, báo cáo); mục 2 thêm mốc MVP với quy trình mục 7 |
 | `04-Dev-Plan/08-Cong-MVP.md` (mới) | Theo khuôn `05-Cong-Prototype.md`: tiêu chí, quy trình, kết quả các đợt |
-| `04-Dev-Plan/05-Cong-Prototype.md` | Không đổi cách đo. Nên bỏ `userAgent` đầy đủ trong `makeExport` (thay bằng `platform`, `browser`) |
+| `04-Dev-Plan/05-Cong-Prototype.md` | Ghi nhận xét người chơi ở Trạm phản lực. Báo cáo chỉ cần thiết bị và trình duyệt |
 | `04-Dev-Plan/01-Ke-hoach-lam-viec.md` | Sprint 17–18: EP-13 phải xong trước đợt thử 50 người |
 | `04-Dev-Plan/02-Module.md` | M16 tách "bản tối thiểu MVP" (sự kiện, điểm nhận, báo cáo) khỏi Remote Config; phụ thuộc: trước cổng MVP |
 | `04-Dev-Plan/07-Ban-do-he-thong.md` | Dòng M16: Tài liệu "Đủ (`13-Do-luong-MVP.md`)". Thêm tên sự kiện và thuộc tính chung vào danh mục tên chuẩn (mục 3) |

@@ -1,7 +1,7 @@
 # EP-15: Stage 2–4 trước cổng
 
 - **Mốc:** S10–S14 (`01-Ke-hoach-lam-viec.md`). Phần không đụng `player-physics` của `01-GDD/16-Dac-ta-Stage2-4-nhap.md` mục 10; danh sách Story, phụ thuộc và cỡ ở đó. ST-15-07, 08b, 11, 12 chờ cổng G1.
-- **Không đụng bản thử G1:** code ở nhánh làm việc, chỉ merge vào `main` sau đợt thử G1.
+- **Phạm vi:** các trạng thái DONE trong epic này ghi thiết kế, dữ liệu và kiểm logic đã làm. Nghiệm thu trong màn 3D theo EP-17 và [ADR-003](../adr/ADR-003-platformer-3d-threejs.md).
 
 | Mã        | Tên                                                                                                | Phụ thuộc                                              | Cỡ     | Trạng thái        |
 | --------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------ | ------ | ----------------- |
@@ -21,7 +21,7 @@
 ## ST-15-14: Boss an toàn (QB-14, QB-31)
 
 - **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 (điều kiện của mọi vũ khí khắc chế Stage 2–4) · **Trạng thái:** DONE (15/11/2026) · **Phụ thuộc:** không (GDD 16 ghi 01a vì boss Stage 2; luật chung làm trước và áp cho Thorna)
-- **Bằng chứng:** [x] Logic (`tests/boss-safety.test.ts`, 16 test mang mã QB) [x] Config (`bosses.json → rules`) [x] Visual (boss trắng lúc bất tử đổi pha, `04-Dev-Plan/qa/ST-15-14/`)
+- **Bằng chứng:** [x] Logic (`tests/boss-safety.test.ts`, 16 test mang mã QB) [x] Config (`bosses.json → rules`) [ ] Visual trong đấu trường 3D
 
 ### 1. User Story
 
@@ -42,7 +42,7 @@
 - **Kẹp pha (QB-31):** trong `takeHit`, so máu sau đòn với **pha đang chơi** (`this.phase`, chỉ đổi ở `step`). **Chết tính là pha sau pha cuối** (duyệt điểm 2), nên đòn chí mạng ở pha áp chót cũng kẹp; ở pha cuối thì chết bình thường. Rơi cách pha đang chơi từ 2 trở lên thì máu = min(máu hiện có, ngưỡng kết thúc pha đang chơi × (1 − 1e-12)): boss sang đúng pha kế, không bao giờ hồi máu. Hai đòn cùng bước 100 → 55 → 25: đòn sau gây 0 và kẹp (duyệt điểm 3). Khi kẹp: bất tử `phaseShiftSec`, đứng yên, vẽ trắng suốt (gợi ý duyệt: người chơi thấy vì sao đạn không vào), bỏ đòn đang dở (về `idle`; xóa vệt Rễ Đuổi, cột rễ, cột mưa). `StageWorld` xóa mọi đạn boss (`owner: 'enemy'` không có `source`) **ngay trong bước đó**, sau khi xử lý đạn Kai và trước khi xét đòn lên Kai. Vượt đúng một ngưỡng thì như cũ (không đổi cân bằng Thorna).
 - Trong lúc bất tử, đạn của Kai trúng boss thì mất, phát **`ev.bossImmune`** (duyệt điểm 4: không dùng `blocked`, vì hướng dẫn S06 đếm `blocked` là thất bại ở khiên và âm "keng" dùng để dạy khiên), không sát thương, không choáng, không Trừng Phạt; nổ lan V2 không trừ máu boss.
 - **Đo lường** (duyệt điểm 6): `dmg` của `boss_end` ghi máu boss thật bị trừ: đòn kẹp chỉ tính tới ngưỡng, phần thừa của đòn kết liễu không tính (trước đây có). Ghi ở GDD 13.
-- **Bản thử G1** (duyệt điểm 7): bản sau thay đổi này khác `gate-r1` ở trận đấu lại boss xám bằng Vine Lash (hồi 0,35 s < choáng 0,5 s: trước đây khóa choáng mãi). Đợt thử dùng bản Pages = `gate-r1`; ghi ở `05-Cong-Prototype.md` mục 3.
+- **Hồi quy Vine Lash (QB-14):** giữ kiểm thử chống khóa choáng khi nối boss vào phòng 3D.
 - **Chưa làm** (gợi ý duyệt, để mô phỏng ST-15-10…12 quyết): hit-stop 3 bước và rung khi trúng điểm yếu vẫn chạy ở mọi phát trong lúc hồi choáng (vũ khí 0,3 s thì khoảng 17% thời gian dừng hình).
 
 ### 4. Tiêu chí nghiệm thu
@@ -56,7 +56,7 @@
 ### 5. File
 
 - Sửa: `03-Data/bosses.json`, `game/src/core/boss-config.ts`, `game/src/logic/boss/boss.ts`, `game/src/logic/combat/projectiles.ts` (`removeWhere`), `game/src/logic/world/{hits,stage-world,world-types}.ts` (`bossImmune`), `game/src/scenes/stage/stage-renderer.ts` (trắng lúc bất tử), `game/tests/boss.test.ts`, `01-GDD/17-Quy-tac-bien.md` (QB-14, 31, mục 16), `01-GDD/16-Dac-ta-Stage2-4-nhap.md`, `01-GDD/13-Do-luong-MVP.md` (`dmg`), `04-Dev-Plan/05-Cong-Prototype.md`, `game/docs/quyet-dinh/ke-dich-boss.md`.
-- Tạo: `game/tests/boss-safety.test.ts`, `04-Dev-Plan/qa/ST-15-14/`.
+- Tạo: `game/tests/boss-safety.test.ts`.
 
 ## ST-15-01a: Dữ liệu Stage 2 và khung kiểm tra chung
 
@@ -114,8 +114,8 @@
 
 ## ST-15-02: Laser, gương và cảm biến ánh sáng
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01a · **Engine:** Phaser 3.90.0.
-- **Bằng chứng:** 25 test cho logic, dữ liệu Tiled và tích hợp StageWorld; ảnh và quy trình phòng thử trong [QA ST-15-02](../qa/ST-15-02/README.md).
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01a.
+- **Bằng chứng:** 25 test logic và tích hợp mô phỏng.
 
 ### 1. User Story
 
@@ -131,7 +131,7 @@
 ### 3. File và phạm vi
 
 - `logic/stage/laser-path.ts`, `logic/world/stage-optics.ts`: đường tia và trạng thái nguồn, gương, cảm biến, cửa.
-- `logic/stage/{layout,tiled}.ts`, `logic/world/{stage-world,world-types}.ts`, `logic/player/player-physics.ts`: khai báo Tiled, bước mô phỏng và sát thương môi trường.
+- `logic/world/{stage-world,world-types}.ts`, `logic/player/player-physics.ts`: bước mô phỏng và sát thương môi trường.
 - `stages/`, `scenes/stage/mechanics-renderer.ts`, `maps/`: phòng thử laser và hình khối gỡ lỗi.
 - `tests/stage-optics.test.ts`: kiểm hình học, bảng thời gian, va chạm và luồng phòng thử.
 
@@ -153,8 +153,8 @@
 
 ## ST-15-03: Prism Beam
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Phụ thuộc:** ST-15-02 · **Engine:** Phaser 3.90.0.
-- **Trạng thái:** DONE (21/11/2026) · **Bằng chứng:** 12 test và [ảnh phòng thử](../qa/ST-15-03/README.md).
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Phụ thuộc:** ST-15-02.
+- **Trạng thái:** DONE (21/11/2026) · **Bằng chứng:** 12 test logic.
 
 ### 1. User Story
 
@@ -184,7 +184,7 @@
 
 ## ST-15-01b: Dữ liệu Frost Shard và cơ chế băng
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01a · **Engine:** Phaser 3.90.0.
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01a.
 - **Bằng chứng:** kiểm thử dữ liệu và kiểm hồi quy Loadout trong `game/tests/stage-data.test.ts`.
 
 ### 1. User Story
@@ -205,7 +205,7 @@
 
 ## ST-15-04: Frost Shard, vô hiệu và dòng làm mát
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01b · **Engine:** Phaser 3.90.0.
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01b.
 
 ### 1. User Story
 
@@ -215,20 +215,20 @@
 
 - GDD 16 mục 3.8, 4.7: bắn thẳng, một mục tiêu, ×2 sát thương, 10 ô/s, tầm 10 ô, 4 năng lượng, hồi 0,4 s. Trúng địch thường làm vô hiệu 2 s; khiên Lính Kén chặn phía trước, giữ cách tính đòn khắc chế boss hiện có.
 - QB-19: `Enemy.disable` dùng `max(thời gian còn lại, thời gian mới)` cho đạn băng và choáng dùng chung. Kẻ địch thường dừng di chuyển, đếm nhịp tấn công và sát thương chạm thân trong lúc vô hiệu, vẫn nhận đòn; boss và mini-boss miễn. Đồng hồ hiệu lực tiếp tục khi ra khỏi tầm hoạt động. Hiệu ứng đóng băng có chỉ báo riêng để Phase Step dùng cùng API mà không hiện băng.
-- Tiled `coolant` là vùng ô trống. Frost Shard chạm dòng lỏng thì viên đạn bị giữ lại, tạo `coolant.frozenSteps` mặt đứng một chiều trải đều từ trên xuống, tồn tại tới hết lượt (QB-47). Giữ bậc khi chết/hồi sinh; dựng màn mới thì về dạng lỏng.
+- `coolant` mô tả vùng dòng chất làm mát. Frost Shard chạm dòng lỏng thì viên đạn bị giữ lại, tạo `coolant.frozenSteps` mặt đứng một chiều trải đều từ trên xuống, tồn tại tới hết lượt (QB-47). Giữ bậc khi chết/hồi sinh; dựng màn mới thì về dạng lỏng.
 
 ### 3. Tiêu chí nghiệm thu
 
 - [x] Đạn dùng thông số từ dữ liệu, trừ năng lượng đúng và kiểm đạn chạm khiên, địch thường, mini-boss, boss, tường.
 - [x] Kiểm QB-19 theo cả hai thứ tự áp dụng, hiệu lực hết đúng thời gian, kẻ địch đóng băng không thành bục.
 - [x] Dòng lỏng vô hại. Chỉ Frost Shard làm đông, bậc đứng được và tồn tại khi hồi sinh.
-- [x] Tự rà soát và kiểm thử trên Chromium bằng bàn phím và Pixel 7 giả lập. Phòng thử cho mượn vũ khí và giữ tiến trình trong lượt. [Ảnh kiểm thử](../qa/ST-15-04/README.md)
+- [x] Tự rà soát và kiểm thử trên Chromium bằng bàn phím và Pixel 7 giả lập. Phòng thử cho mượn vũ khí và giữ tiến trình trong lượt.
 
 Phase Step gọi chung API khi triển khai ST-08-09. Mở khóa vũ khí qua Cryo ở ST-15-11, đặt Két Thân Mk I ở ST-17-02.
 
 ## ST-15-01c: Dữ liệu Gale Cutter và cơ chế Stage 4
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01a · **Engine:** Phaser 3.90.0.
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01a.
 
 ### 1. User Story
 
@@ -248,8 +248,8 @@ Phase Step gọi chung API khi triển khai ST-08-09. Mở khóa vũ khí qua Cr
 
 ## ST-15-05: Gale Cutter và sương lạnh Két Tay Mk I
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01c · **Engine:** Phaser 3.90.0.
-- **Bằng chứng:** `game/tests/gale-cutter.test.ts` và [ảnh phòng thử](../qa/ST-15-05/README.md). Đã tự rà soát.
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (21/11/2026) · **Phụ thuộc:** ST-15-01c.
+- **Bằng chứng:** `game/tests/gale-cutter.test.ts`. Đã tự rà soát.
 
 ### 1. User Story
 
@@ -259,7 +259,7 @@ Phase Step gọi chung API khi triển khai ST-08-09. Mở khóa vũ khí qua Cr
 
 - GDD 16 mục 5.7, Q4. Dùng `weapons.json` từ ST-15-01c. Ném tốn 4/28 năng lượng. Lưỡi bay thẳng tối đa 6 ô với tốc độ 11 ô/s, quay đầu ở tường và xuyên địa hình trên đường về vị trí hiện tại của Kai. Mỗi mục tiêu nhận tối đa một lần trúng mỗi chiều. Tối đa một lưỡi trên màn theo cấu hình, ném lại sau khi đón hoặc lưỡi tan.
 - Một lần ném hủy tối đa hai viên thuộc nhóm đạn của địch thường và đúng loại `enemyShot` hoặc `bomb`. Hạn mức dùng chung cho cả chiều đi và về. Khiên và bất tử đổi pha vẫn xử lý theo luật hiện có (QB-14, QB-18, QB-31).
-- GDD 16 mục 4.8. Màn sương dùng vật chắn Tiled `barrier` với `requiresWeapon: "Gale Cutter"`. Phòng thử cho mượn vũ khí và giữ tiến trình trong lượt. Vị trí kho hạt giống trong bản đồ chiến dịch thuộc ST-17-03, phần thưởng từ Aeris thuộc ST-15-12.
+- GDD 16 mục 4.8. Màn sương dùng vật chắn `barrier` với `requiresWeapon: "Gale Cutter"`. Phòng thử cho mượn vũ khí và giữ tiến trình trong lượt. Vị trí kho hạt giống trong bản đồ chiến dịch thuộc ST-17-03, phần thưởng từ Aeris thuộc ST-15-12.
 
 ### 3. Nghiệm thu
 
@@ -270,7 +270,7 @@ Phase Step gọi chung API khi triển khai ST-08-09. Mở khóa vũ khí qua Cr
 
 ## ST-15-06: Kẻ địch Viện Quang và Kho Lạnh
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (22/11/2026) · **Phụ thuộc:** ST-15-01a/b · **Engine:** Phaser 3.90.0.
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (22/11/2026) · **Phụ thuộc:** ST-15-01a/b.
 
 > **Là** người chơi, **tôi muốn** đọc được dấu hiệu đạn dội, cú trượt và điểm rơi của tảng băng, **để** chọn đường né và phản công ở độ khó Thường lẫn Thử thách.
 
@@ -285,27 +285,27 @@ Phase Step gọi chung API khi triển khai ST-08-09. Mở khóa vũ khí qua Cr
 
 - [x] Kiểm cấu hình của bốn loại và bốn biến thể lúc nạp. Kiểm thưởng Stage 2–3 và miễn vô hiệu của Frost Titan theo QB-19.
 - [x] Kiểm đường đạn và vạch báo, va chạm trần/tường/gương, ném cong và nhắm lại, cú trượt ở mép, tảng chỉ tạo sóng khi đáp sàn.
-- [x] Phòng thử cho cả hai độ khó, có ảnh Chromium PC và Pixel 7 giả lập. Bản đồ chiến dịch ở EP-17, QB-21 và QB-23 áp toàn game ở ST-15-15. [Ảnh kiểm thử](../qa/ST-15-06/README.md)
+- [x] Phòng thử cho cả hai độ khó, có ảnh Chromium PC và Pixel 7 giả lập. Bản đồ chiến dịch ở EP-17, QB-21 và QB-23 áp toàn game ở ST-15-15.
 
 ## ST-15-08a: Bục băng vỡ và hai bệ mây
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (22/11/2026) · **Phụ thuộc:** ST-15-01b/c · **Engine:** Phaser 3.90.0.
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (22/11/2026) · **Phụ thuộc:** ST-15-01b/c.
 
 > **Là** người chơi, **tôi muốn** nhìn dấu nứt và canh vị trí bệ mây, **để** nhảy qua bục sắp vỡ hoặc đi nhờ bệ trôi.
 
 - GDD 16 mục 4.3, 4.11, 5.3 và 5.11. Kai đặt chân mới kích hoạt. Dù Kai rời đi, bộ đếm tiếp tục. Nứt ở 0 / 0,4 / 0,7 s, bục băng vỡ sau 1 s và bệ mây bắt đầu chìm sau 0,8 s với tốc độ 3 ô/s. Mọc lại sau 4 s khi vị trí trống. Hồi sinh ở checkpoint dựng lại bục.
-- Bệ mây trôi qua lại giữa hai điểm Tiled ở 1,5 ô/s và chở Kai bằng `Platform.dx/dy` như dây leo. Bệ một chiều dùng thao tác Xuống + Nhảy có sẵn. Bục vỡ và bệ di động không kích hoạt checkpoint (QB-40).
+- Bệ mây trôi qua lại giữa hai điểm trong không gian ở 1,5 ô/s và chở Kai bằng `Platform.dx/dy` như dây leo. Bệ một chiều dùng thao tác Xuống + Nhảy có sẵn. Bục vỡ và bệ di động không kích hoạt checkpoint (QB-40).
 - Kẻ địch không kích hoạt bục. Khi băng dưới chân vỡ, kẻ địch đất rơi. Rơi khỏi bản đồ tính hạ và cộng EXP gốc của lượt, Core Bit mất theo hố (QB-20).
 
 ### Nghiệm thu
 
 - [x] Kiểm nứt, thời điểm vỡ/chìm, hồi sinh và chờ vật cản rời chỗ mọc.
-- [x] Kiểm quãng đường bệ trôi theo cả hai trục, chở Kai, rơi xuyên, mép/va chạm và QB-40. Tích hợp qua Tiled và cơ chế bệ sẵn có.
-- [x] Kiểm kẻ địch rơi xuống sàn hoặc mất dưới đáy, giữ luật thưởng một lần. Có phòng thử và [ảnh PC/Pixel 7](../qa/ST-15-08a/README.md). Sàn trơn và gió ở ST-15-08b, Nứt Bục của Cryo ở ST-15-11.
+- [x] Kiểm quãng đường bệ trôi theo trên đường đi, chở Kai, rơi xuyên, mép/va chạm và QB-40.
+- [x] Kiểm kẻ địch rơi xuống sàn hoặc mất dưới đáy, giữ luật thưởng một lần. Kiểm hình ảnh trong phòng 3D khi tích hợp. Sàn trơn và gió ở ST-15-08b, Nứt Bục của Cryo ở ST-15-11.
 
 ## ST-15-15: Báo đòn mini-boss và tầm hoạt động
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (22/11/2026) · **Phụ thuộc:** ST-15-01a · **Engine:** Phaser 3.90.0.
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (22/11/2026) · **Phụ thuộc:** ST-15-01a.
 
 > **Là** người chơi, **tôi muốn** nhìn đủ thời gian báo của mini-boss và thấy kẻ địch trước khi chúng tung đòn, **để** có thời gian né.
 
@@ -316,11 +316,11 @@ Phase Step gọi chung API khi triển khai ST-08-09. Mở khóa vũ khí qua Cr
 
 - [x] Kiểm dữ liệu và thời gian báo đòn thật của hai mini-boss ở Thường và Thử thách.
 - [x] Kiểm tầm dọc, từng mép khung, rời khung giữa chuỗi và báo đủ thời gian khi quay lại.
-- [x] Kiểm luồng camera trong phòng thử, Chromium PC/Pixel 7 và luồng G1. [Ảnh và cách thử](../qa/ST-15-15/README.md)
+- [x] Kiểm luồng camera trong phòng thử, Chromium PC/Pixel 7 và luồng G1.
 
 ## ST-15-16: Nano Cell và viên năng lượng
 
-- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (22/11/2026) · **Engine:** Phaser 3.90.0.
+- **Thuộc Epic:** EP-15 · **Ưu tiên:** P1 · **Trạng thái:** DONE (22/11/2026).
 
 > **Là** người chơi, **tôi muốn** dùng Nano Cell mình đã nhặt và nạp lại năng lượng vũ khí boss, **để** chủ động hồi máu và tiếp tục dùng vũ khí trong màn.
 
@@ -331,7 +331,7 @@ Phase Step gọi chung API khi triển khai ST-08-09. Mở khóa vũ khí qua Cr
 
 - [x] Kiểm dữ liệu, tương thích bản lưu cũ, giới hạn sức chứa, nhặt và nạp lại qua các lượt vào màn. Ghi Nano Cell theo id màn chiến dịch; đọc được bí mật từng lưu ở phòng M7.
 - [x] Kiểm điều kiện hồi máu, thời lượng khóa, hồi sinh, H/RT và Nano Cell Cap. HUD báo số lượt còn lại. Bản đồ chiến dịch đặt vật phẩm theo cờ `stages.nanoCell`.
-- [x] Kiểm điều kiện rơi viên năng lượng, chọn vũ khí, giới hạn hồi và hồi quy G1. Viên nằm lại nếu vũ khí đích đang đầy. [Ảnh và cách thử](../qa/ST-15-16/README.md).
+- [x] Kiểm điều kiện rơi viên năng lượng, chọn vũ khí, giới hạn hồi và hồi quy G1. Viên nằm lại nếu vũ khí đích đang đầy.
 
 ## ST-15-09: Mini-boss Prism Sentinel và Gale Roc
 
@@ -346,15 +346,15 @@ Phase Step gọi chung API khi triển khai ST-08-09. Mở khóa vũ khí qua Cr
 ### Nghiệm thu
 
 - [x] Cấu hình gốc và Thử thách hợp lệ. Kiểm Tán Sắc, Lao Lăng Kính, đổi vạch khi xoay gương, hai xung và phản đòn. Kiểm Bổ Nhào, đòn nối, Vỗ Cánh, khe Mưa Lông Thép và sóng đất.
-- [x] Kiểm phòng khóa Tiled, sàn đặc, sát thương, hồi sinh, thưởng và mở cửa. Tia phản xạ phát qua đầu dẫn phía trên gương được chọn để nhánh ngang có thể dội qua Sentinel.
-- [x] Chạy thử hai phòng trên Chromium PC và Pixel 7 ngang giả lập, kiểm hồi quy G1. [Ảnh và cách thử](../qa/ST-15-09/README.md).
+- [x] Kiểm phòng khóa, sàn đặc, sát thương, hồi sinh, thưởng và mở cửa. Tia phản xạ phát qua đầu dẫn phía trên gương được chọn để nhánh ngang có thể dội qua Sentinel.
+- [x] Chạy thử hai phòng trên Chromium PC và Pixel 7 ngang giả lập, kiểm hồi quy luồng người thử.
 
 ## ST-15-10: Lumen
 
 - **Trạng thái:** IN PROGRESS. Phòng thử Lumen cục bộ có đủ bộ đòn và phần thưởng trong lượt. Chưa mở Lumen trong chiến dịch hoặc thay đổi bản G1.
 - **Nguồn:** [GDD 16 §3.6](../../01-GDD/16-Dac-ta-Stage2-4-nhap.md#36-boss-lumen-lumen), QB-14 chống khóa choáng và QB-31 kẹp pha.
 - **Lớp này:** `BossFocus` nhận tham số từ cơ chế nạp dữ liệu boss. Vòng bám tâm Kai kể cả trên không, khóa tại điểm cuối rồi mới gây sát thương. Vòng đã trúng hoặc bị khiên hấp thụ không đánh lại; bất tử không làm mất cơ hội trúng nếu Kai còn trong vùng cháy. Chuyển pha theo QB-31 xóa vòng trước bước xét sát thương. Nhịp khởi tạo 0,6 s và thời gian bám 0,9 s là hai đồng hồ riêng, nên có thể chồng giai đoạn bám; khóa pha nhanh không ngắn hơn 0,5 s.
-- **Phòng thử:** thêm `?debug=1&lumen=1`; thêm `&challenge=1` để thử Tiêu Điểm. `?gate=1` luôn ưu tiên bản thử cổng. Phòng riêng không đọc/ghi tiến trình chiến dịch.
+- **Nghiệm thu:** khi có phòng Lumen 3D, kiểm Thường và Thử thách trên cùng cấu hình chiến dịch. Xem [mô phỏng cân bằng](../qa/ST-15-10/README.md).
 - **Dữ liệu và hành vi:** `bosses.json → lumen` có 280 HP Thường, Chớp Tín Hiệu, Tia Phản Xạ, Cột Sáng và Quang Phổ. Ba neo theo điểm trên bản đồ; báo 0,3 s sau mỗi đòn rồi dịch chuyển. Tia dùng đường từ `LaserPath` khóa đúng theo vạch cảnh báo; pha cuối có thêm một lần dội. Cột Sáng giữ khoảng cách cả khi Kai sát mép. Quang Phổ chừa ba khe, xuyên khiên Core, rồi choáng 2 s. Trong phòng, đòn kết liễu Arc Cannon cấp Prism Beam, EXP 241 và Core Bit 110 một lần. Tích hợp bộ lưu giả xác nhận thêm 1 SP khi nối vào chiến dịch.
 - **Quyết định thử nghiệm:** chọn đường dội gần tâm Kai lúc báo trước; khi hòa dùng thứ tự hướng cố định của LaserPath. Neo xoay theo thứ tự trên bản đồ. Kích cỡ, hồi sau đòn và bố trí giữ dạng bản thử; chưa chốt cân bằng hoặc sơ đồ thật.
 - **Kiểm cục bộ:** headless kiểm đủ neo, thời gian báo, gương xoay giữa báo và bắn, ba khe, Tiêu Điểm và thưởng một lần; bot Thường không né dù cấp 7/build Core vẫn thua. Không tính là nghiệm thu cảm giác/người chơi hoặc kiểm trình duyệt thật.

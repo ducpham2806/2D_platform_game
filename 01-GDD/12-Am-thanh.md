@@ -9,24 +9,24 @@
   - GDD 10 mục 6; GDD 11 mục 2.6, 3.3, 6; kịch bản hướng dẫn (07) mục 3–5, 8.2;
   - `03-Data/{ui,bosses,enemies,weapons,skills,controls}.json`;
   - `game/src/logic/world/world-types.ts` (`WorldEvents`), `game/src/core/game-events.ts`, `game/CONTEXT.md`;
-  - wireframe `Audio.html`, `Access.html`; `05-Assets/01-Huong-dan-asset.md` mục 9;
+  - wireframe `Audio.html`, `Access.html`;
   - tài liệu viết song song: `14-Cai-dat-Tiep-can.md` (màn Cài đặt, `cv.settings`, rung tay cầm), `17-Quy-tac-bien.md` (QB-12, QB-23, QB-32, QB-90, QB-93), `13-Do-luong-MVP.md` (sự kiện đo).
 - **Phụ thuộc (upstream):** M1 (event bus), M2 (cài đặt rung), M4–M6 (sự kiện chiến đấu, kẻ địch, boss), M10 (HUD, hội thoại, menu tạm dừng, bảng HTML), màn Cài đặt của `14-Cai-dat-Tiep-can.md`.
 - **Bị ảnh hưởng (downstream):** M10 Cài đặt và tiếp cận; M16 (cờ âm thanh trong nhật ký chơi thử); M17 (bộ nhớ đệm PWA); đặc tả Stage 2–4 (mỗi đòn mới cần cue).
-- **Phạm vi MVP:** màn xám và Prologue, Stage 1 (6 loại kẻ địch thường, Bramble Golem, Thorna gồm bản Thử thách), boss xám, menu và các bảng HTML, màn Kết quả. Stage 2–4 dùng cùng khung, thêm id khi có đặc tả.
+- **Phạm vi MVP:** Trạm phản lực và Prologue, Stage 1 (6 loại kẻ địch thường, Bramble Golem, Thorna gồm bản Thử thách), menu và các bảng HTML, màn Kết quả. Stage 2–4 dùng cùng khung, thêm id khi có đặc tả.
 - **Số liệu:** mọi số là `[PLACEHOLDER]` trừ khi ghi khác. Âm thanh không phụ thuộc cổng Prototype, nhưng độ dài cue bám thời gian báo trước, nên kiểm lại khi cổng đổi số (bộ kiểm tra mục 7.2 tự báo).
 - **Story:** Epic đề xuất `04-Dev-Plan/stories/EP-12-am-thanh.md` (mục 12).
 
 ## 0. Hiện trạng trước tài liệu này
 
-- **Chưa có âm thanh nào:** không có file âm, không scene nào gọi `sound`. Phaser 3.90 để mặc định (Web Audio, `pauseOnBlur` bật).
+- **Trạng thái:** chưa tích hợp AudioService cho bản 3D.
 - **Đã có rung trên cảm ứng:** `navigator.vibrate(8)` khi chạm nút (`input/touch-overlay.ts`), tắt bằng `vibration` (mặc định bật, `logic/input/settings.ts`). Rung màn hình (camera shake) theo ba bậc ở `ui.json → feedback`.
 - **`WorldEvents`** (35 trường) đủ cho phần lớn chiến đấu, nhặt đồ, màn chơi, kỹ năng. Phần thiếu cho âm thanh:
   - Có ở tầng dưới nhưng chưa chuyển lên `WorldEvents`: `PlayerEvents.jumped`, `wallJumped`, `landed`, `dashed`; `BossEvents.attackStarted` (boss bắt đầu báo trước một đòn).
   - Chỉ đọc được dạng trạng thái, chưa có sự kiện: kẻ địch bắt đầu báo trước (`enemy.telegraphing`, `beats`), mức nạp (`loadout.chargeLevel`), bám tường (`player.state = wall_slide`), dấu Rễ Đuổi (`boss.stalkMarks`).
   - Chưa có gì: kẻ địch bắn hoặc lao, boss ra đòn (hết báo trước), rễ trồi, hạt nổ chạm đất, boss vào choáng, Golem sang pha 2, id và vị trí kẻ địch bị hạ.
 - **`GameEvents`** chỉ có cấu hình, cảnh, khung nhìn, thiết bị nhập, cài đặt điều khiển. Chưa có sự kiện cho âm giao diện.
-- **Tải đầu** đo 14/11: 1,50 MB (nén 0,42 MB); vào game 2,51 s ở CPU chậm 4× + 4G; ngưỡng 3 s (`05-Cong-Prototype.md`). Còn khoảng 0,49 s cho mọi thứ thêm vào đường tải đầu.
+- **Tải đầu:** đo lại trên build 3D theo cổng Prototype. Ngân sách âm chặn tải đầu ≤ 30 KB.
 - **Wireframe:** `Audio.html` có Tổng, Nhạc, Hiệu ứng, **Âm cảnh báo đòn boss**, "Tắt tiếng khi chuyển tab", "Nhạc theo nhịp pha boss". `Access.html` có "Cảnh báo bằng âm thanh cho đòn boss: BẬT".
 - **Lịch:** kế hoạch làm việc (bản 14/11) đã đưa EP-12 vào sprint S9 của Giai đoạn 1, trước EP-14 (Cài đặt, S10 cần "EP-12 có âm lượng"). Dòng S9 ghi "3 thanh âm lượng"; tài liệu này có 5 thanh và Tắt tiếng (mục 6.1, lan sang ở mục 11).
 
@@ -131,7 +131,7 @@
 | id | Sự kiện kích hoạt | Bus | Ưu tiên | Biến thể | Chồng | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- |
 | `hit.enemy` | `hitEnemy`, bỏ khi cùng bước có `enemyKilled` | sfx | 2 | 3 | 2 · 50 ms | −9 dB |
-| `hit.target` | `hitTarget` (bia tập bắn, màn xám) | sfx | 1 | alias `hit.enemy`, rate 0,9 | 2 · 50 ms | |
+| `hit.target` | `hitTarget` (bia tập bắn) | sfx | 1 | alias `hit.enemy`, rate 0,9 | 2 · 50 ms | |
 | `hit.boss` | `hitBoss`, không kèm `weakHit` | sfx | 2 | 3 | 2 · 70 ms | −8 dB; trầm, gỗ lẫn kim loại |
 | `hit.weak` | `weakHit` | sfx | 4 | 1 | 1 · 100 ms | −3 dB; sáng, giòn, khác hẳn `hit.boss`: khoảnh khắc "à, thì ra thế" (GDD 1.2) |
 | `hit.blocked` | `blocked` (đạn thường chạm khiên Lính Kén hoặc bia khiên) | sfx | 3 | 2 | 1 · 120 ms | −7 dB, "keng"; dạy "khiên chặn đạn thường" (S06) |
@@ -286,7 +286,7 @@ Phát bằng sự kiện `audio:play` (mới, mục 7.4), không nằm trong `Wo
 | id | Dùng ở | BPM | Vòng lặp | Lớp | Tính chất |
 | --- | --- | --- | --- | --- | --- |
 | `music.menu` | Menu, Hub dạng menu, Xưởng, Quầy Mira, Chuẩn bị, Điều khiển, Dữ liệu lưu, Kết quả chơi thử | 100 | 16 ô nhịp = 38,4 s | 1, stereo | Chủ đề Nova Prime, nhẹ, neon. Đi giữa các màn menu thì chạy tiếp, không phát lại từ đầu |
-| `music.prologue` | Màn xám (cổng Prototype); Prologue khi có | 90 | 24 ô = 64 s | 1 | Hồi hộp (đặc tả mục 7) |
+| `music.prologue` | Trạm phản lực và Prologue khi có | 90 | 24 ô = 64 s | 1 | Hồi hộp (đặc tả mục 7) |
 | `music.stage1` | Verdant Gardens (đoạn A–D; phòng thử kẻ địch, màn chơi, Golem) | 120 | 32 ô = 64 s (A 16 + B 16) | 1 | Chiptune pha synth, xanh lục. Golem, phòng khóa không đổi bản |
 | `music.boss` | Đấu trường mọi Warden MVP và boss xám | 140 | 24 ô = 41,1 s | 3 stem: `base` (stereo), `drive`, `peak` (mono) | Pha 1–3 thêm lớp (mục 3.2). Thorna có stinger mở đầu 2 ô nhịp riêng (P1) |
 | `music.win` | Hạ boss | — | 4 s, không lặp | 1 | Jingle thắng |
@@ -325,7 +325,7 @@ Phát bằng sự kiện `audio:play` (mới, mục 7.4), không nằm trong `Wo
 | bất kỳ | Hộp thoại mở; menu tạm dừng hoặc bảng HTML đè lên màn | giữ nguyên | nhạc giảm `dialogue` −6 dB hoặc `pause` −8 dB (mục 4.4) |
 | bất kỳ | Ẩn trang | giữ nguyên, AudioContext tạm ngưng | hiện lại: nhạc lên trong 300 ms từ đúng chỗ dừng |
 
-Phòng thử Thorna bắt đầu ở `stage` (bản Stage 1) cho tới khi cửa đóng. Màn xám dùng `music.prologue`, boss xám dùng `music.boss`.
+Phòng thử Thorna bắt đầu ở `stage` (bản Stage 1) cho tới khi cửa đóng. Phòng thử dùng `music.prologue` khi có âm thanh.
 
 ### 3.4 Im lặng có chủ đích
 
@@ -372,7 +372,7 @@ rate = 2^(p / 12) × rateAlias
   p ∈ [−pitchJitterSemis, +pitchJitterSemis], mặc định 0,5 cung (±2,9%); cue báo trước p = 0
 
 Chỉ âm có vị trí (kẻ địch bắn, bị hạ, hạt nổ, rễ, dấu Rễ Đuổi); dx = khoảng cách ngang (ô) tới tâm camera:
-A(dx) = 1                                            nếu |dx| ≤ panFullTiles (10 = nửa khung 20 ô)
+A(dx) = 1                                            nếu |dx| ≤ panFullTiles (cự ly suy giảm cần kiểm trong cảnh 3D)
       = 1 − (1 − edgeGain) × (|dx| − 10) / (R − 10)   nếu 10 < |dx| ≤ R; edgeGain = 0,5
       = không phát                                   nếu |dx| > R
   R = enemies.json → rules.activeRangeTiles (12), đọc từ dữ liệu, không chép số
@@ -431,17 +431,17 @@ pan = clamp(dx / 10, −1, 1) × maxPan; maxPan = 0,6 (đeo tai nghe không bị
 
 ## 5. Kỹ thuật web
 
-### 5.1 Cách dựng trên Phaser 3.90
+### 5.1 Web Audio trong bản web 3D
 
-- Dùng Web Audio của Phaser (mặc định). `AudioService` (thư mục `src/audio/`, phần nối Phaser) là chỗ duy nhất gọi `scene.sound`. Gameplay và UI chỉ phát sự kiện (`WorldEvents`, `audio:play`), không giữ đối tượng âm.
-- **Bus là hệ số trong AudioService**, không chèn GainNode vào đồ thị âm của Phaser. Khi thanh hoặc mức giảm đổi, cập nhật `setVolume` của các kênh đang phát (≤ 18 kênh). Lý do: không đụng phần trong của Phaser; đổi sang GainNode thật nếu sau MVP cần lọc hay vang.
-- **Pool:** lúc nạp gói, dựng sẵn `maxInstances` đối tượng âm cho mỗi id (`sound.addAudioSprite`); phát chỉ chọn marker trên đối tượng rảnh. Không gọi `sound.add` hay `play(key)` tạo mới mỗi lần phát (`rules/core-and-ai-rules.md`).
-- Âm có vị trí: StageScene truyền `x` của sự kiện và tâm camera; AudioService tính `A(dx)`, `pan` (`setPan`).
-- Đặt `sound.pauseOnBlur = false`; ẩn trang do AudioService tự xử lý (mục 5.3).
+- `AudioService` nạp mẫu âm và nhận sự kiện gameplay, UI. Renderer và gameplay phát tín hiệu `WorldEvents` hoặc `audio:play`.
+- Bus là hệ số trong AudioService. Thay đổi mức tổng hoặc mức giảm cập nhật âm lượng của các kênh đang phát. Giữ giới hạn 18 kênh.
+- Giải mã gói âm và marker trước khi vào khu vực dùng chúng. Giới hạn số âm chạy đồng thời theo `maxInstances`.
+- Âm có vị trí lấy tọa độ thế giới của nguồn và vị trí camera. Chiếu độ lệch lên hướng ngang để tính pan, dùng khoảng cách thế giới để tính suy giảm.
+- Tạm dừng và tiếp tục âm theo vòng đời hiển thị ở mục 5.3.
 
 ### 5.2 Mở khóa AudioContext
 
-- Trình duyệt chỉ cho phát sau cử chỉ người dùng. Phaser tự mở khóa ở lần chạm hoặc bấm đầu. Thêm lớp `AudioUnlock` nghe `pointerup`, `touchend`, `keydown` trên `window` ở pha capture (nút cảm ứng là lớp HTML phủ trên canvas), gọi `context.resume()`, gỡ nghe khi `context.state = running`.
+- Trình duyệt chỉ cho phát sau cử chỉ người dùng. Thêm lớp `AudioUnlock` nghe `pointerup`, `touchend`, `keydown` trên `window` ở pha capture (nút cảm ứng là lớp HTML phủ trên canvas), gọi `context.resume()`, gỡ nghe khi `context.state = running`.
 - Lần mở game đầu, người chơi điều khiển Kai trong ≤ 15 s (07, F01), nên **không** thêm màn "Chạm để bắt đầu". Âm phát khi chưa mở khóa thì bỏ qua, không xếp hàng phát bù (tránh một tràng âm cũ lúc mở khóa).
 - **Tay cầm:** ở một số trình duyệt, bấm nút tay cầm không tính là cử chỉ mở khóa. Nếu thiết bị gần nhất là tay cầm và sau `unlockHintAfterSec` = 3 s context vẫn khóa, Menu hiện dòng nhỏ "Bấm phím bất kỳ hoặc chạm để bật âm thanh" (ẩn khi có `audio:unlocked`).
 - **iOS:** AudioContext có thể sang `interrupted` (cuộc gọi, Siri, đổi app). Trang hiện lại thì gọi `resume()`; không được thì gắn lại lớp mở khóa cho cử chỉ kế tiếp.
@@ -451,19 +451,19 @@ pan = clamp(dx / 10, −1, 1) × maxPan; maxPan = 0,6 (đeo tai nghe không bị
 
 | Lúc | Việc |
 | --- | --- |
-| `visibilitychange` sang ẩn, hoặc `pagehide` (đổi tab, thu nhỏ, khóa màn hình, đổi app) | (1) Dừng mọi kênh `sfx`, `alert`, `ui` (20 ms), ghi lại vòng lặp nào đang bật; (2) ghi vị trí nhạc; (3) `context.suspend()`. Vòng lặp game của Phaser cũng ngủ (đã có), nên nhạc và trận dừng cùng lúc |
+| `visibilitychange` sang ẩn, hoặc `pagehide` (đổi tab, thu nhỏ, khóa màn hình, đổi app) | (1) Dừng mọi kênh `sfx`, `alert`, `ui` (20 ms), ghi lại vòng lặp nào đang bật; (2) ghi vị trí nhạc; (3) `context.suspend()`. Đồng bộ với lúc dừng mô phỏng |
 | Đang trong màn mà ẩn trang, mất tay cầm, hoặc cầm dọc | Trận mở menu tạm dừng (QB-90, QB-93; Story MVP ở `17-Quy-tac-bien.md`); âm theo luật tạm dừng (mục 4.4). Quay lại thì không bị đánh ngay |
 | Ẩn sang hiện | `context.resume()`; nhạc lên từ 0 tới mức đích trong 300 ms, từ đúng vị trí cũ (đồng hồ context đứng yên nên các stem vẫn khớp); vòng lặp SFX (ù nạp, bám tường) dựng lại từ trạng thái ở bước kế tiếp; không phát lại âm một lần (one-shot) cũ |
 | Bù bước sau khi ngủ | `FixedStep` đã bỏ phần dư (tối đa `maxStepsPerFrame` bước); âm các bước bù gộp theo khung (mục 4.5, luật 1), nên không có tràng âm |
-| `blur` (cửa sổ mất focus nhưng vẫn hiện) | Không tắt tiếng: vòng lặp game vẫn chạy (Phaser chỉ ngủ khi ẩn trang), âm đi theo hình |
+| `blur` (cửa sổ mất focus nhưng vẫn hiện) | Không tắt tiếng: vòng lặp game vẫn chạy, âm đi theo hình |
 
 ### 5.4 Định dạng và sprite âm thanh
 
-- Mỗi âm có hai bản: **`.ogg` (Vorbis)** cho Chrome, Firefox, Edge, Android; **`.m4a` (AAC-LC)** dự phòng cho Safari, iOS. Phaser chọn định dạng đầu tiên trình duyệt phát được (`load.audio(key, [ogg, m4a])`).
+- Mỗi âm có hai bản: **`.ogg` (Vorbis)** cho Chrome, Firefox, Edge, Android; **`.m4a` (AAC-LC)** dự phòng cho Safari, iOS. Lớp nạp chọn định dạng trình duyệt phát được.
 - **Không dùng `.mp3`** cho nhạc: khoảng đệm của bộ mã hóa làm hở chỗ lặp.
 - **SFX:** 44,1 kHz mono, Vorbis khoảng 64 kb/s (≈ 8 KB/s).
 - **Nhạc:** 44,1 kHz; bản một lớp và stem `base` stereo khoảng 96 kb/s (≈ 12 KB/s); stem `drive`, `peak` mono 64 kb/s (≈ 8 KB/s). AAC cùng tốc độ.
-- **Sprite âm thanh:** một file kèm JSON marker, định dạng của công cụ `audiosprite`, Phaser đọc bằng `load.audioSprite`.
+- **Sprite âm thanh:** một file kèm JSON marker, định dạng của công cụ `audiosprite`. Lớp nạp đọc marker để phát đúng đoạn.
   - 4 gói theo lúc dùng (mục 5.5); giữa hai marker có 0,25 s im.
   - Biến thể là marker `id_1`…`id_n`; tiếng tích của đòn nhiều nhịp là marker `id_tick`.
   - Vòng lặp SFX (ù nạp, bám tường) nằm trong sprite; nếu nghe tiếng "tách" ở chỗ nối thì tách ra file riêng.
@@ -506,14 +506,14 @@ RAM = Σ (thời lượng × sampleRate × số kênh × 4 byte)
 - Ngân sách **≤ 64 MB** lúc cao nhất (máy tầm trung khoảng 3 GB RAM, GDD 15). Bỏ `music.stage1` ngay khi vào `bossIntro`.
 - Nếu đo trên máy thật mà vượt ngân sách, hoặc tab bị trình duyệt nạp lại:
   - (a) chỉ tải sẵn byte nén của bản boss, giải mã ở `bossIntro` sau khi bỏ nhạc màn (đỉnh còn khoảng 40 MB);
-  - (b) tạo AudioContext 32 kHz (Phaser cho truyền `audio.context`).
+  - (b) tạo AudioContext 32 kHz.
 - Không chuyển nhạc sang thẻ `<audio>`: lặp không liền, các stem không khớp nhau (mục 9).
 
 ### 5.7 Độ trễ và hiệu năng
 
 - Độ trễ đầu ra (`baseLatency + outputLatency`, hiện ở lớp debug `?debug=1`): ≤ 50 ms trên Chrome PC, ≤ 150 ms trên Chrome Android. Với báo trước ngắn nhất 0,4 s, trễ 150 ms vẫn còn ≥ 0,25 s; hình vẫn là tín hiệu chính.
 - Tai nghe Bluetooth trễ thêm khoảng 150–250 ms; trên web không bù được. Bảng Âm thanh ghi: "Âm báo có thể trễ với tai nghe Bluetooth, hình báo trước luôn đúng giờ."
-- AudioService ≤ 0,5 ms mỗi khung trên máy tầm trung; không giải mã giữa trận (giải mã lúc nạp gói); bật âm mà FPS không thấp hơn ngưỡng cổng (60 FPS, `gate-check` CPU chậm 4×).
+- AudioService ≤ 0,5 ms mỗi khung trên máy tầm trung; không giải mã giữa trận (giải mã lúc nạp gói); bật âm mà FPS không thấp hơn ngưỡng cổng trên cùng thiết bị và chất lượng vẽ.
 - Giảm tốc độ game (tùy chọn tiếp cận 70–100%): âm và nhạc giữ tốc độ gốc. Báo trước dài ra nên cue vẫn ngắn hơn báo trước.
 
 ### 5.8 Trường hợp biên
@@ -718,7 +718,7 @@ Rút gọn, mỗi nhóm một ví dụ; bản đủ có mọi id ở mục 2.
 - **Độ dài cue** (quy tắc 3): `markerSec / rate` (đòn nhiều nhịp: `(beats − 1) × beatTickGapSec + tickSec`) ≤ `cueMaxFractionOfTelegraph × telegraphMin`, với `telegraphMin` tính từ `bosses.json`, `enemies.json` như bảng 2.1. Đổi số báo trước sau cổng Prototype mà cue quá dài thì test đỏ.
 - Nhạc: độ dài file = `bars × 4 × 60 / bpm` ± 5 ms; các stem cùng độ dài.
 
-### 7.3 Logic thuần (`src/logic/audio/`, không import Phaser) và test
+### 7.3 Logic thuần (`src/logic/audio/`, tách khỏi trình duyệt) và test
 
 | File | Việc | Test chính |
 | --- | --- | --- |
@@ -772,7 +772,7 @@ Mọi thứ nằm trong `audio.json`, chỉnh không cần sửa code:
 | SFX chất liệu thật (kính vỡ, cửa, đất, gỗ) | Gói âm Kenney | CC0 | Ghi tên gói, URL |
 | SFX khác | Freesound, OpenGameArt | Chỉ **CC0**; CC-BY khi thật cần (ghi công ở màn Credits) | Không dùng CC-BY-NC (cấm thương mại), CC-BY-SA, GPL |
 | Nhạc | Tự soạn bằng BeepBox hoặc Bosca Ceoil | Tự làm (đọc lại điều khoản công cụ lúc dùng) | Xuất WAV rồi chạy `build-audio.mjs` |
-| Nhạc, âm làm bằng công cụ AI | Chỉ khi điều khoản cho dùng thương mại | Lưu bằng chứng điều khoản | Như `05-Assets/01-Huong-dan-asset.md` mục 9 |
+| Nhạc, âm làm bằng công cụ AI | Chỉ khi điều khoản cho dùng thương mại | Lưu bằng chứng điều khoản | Ghi nguồn và bằng chứng quyền sử dụng |
 
 - Mỗi file một dòng ở `05-Assets/licenses/audio.csv`: `id, file, nguồn, tác giả, giấy phép, URL, ngày lấy, đã chỉnh gì`. Story không được DONE nếu file chưa có dòng giấy phép.
 - Không dùng âm hay nhạc trích từ game khác; không mô tả "theo phong cách" của một nhạc sĩ còn sống khi dùng công cụ AI.
@@ -790,13 +790,13 @@ Mọi thứ nằm trong `audio.json`, chỉnh không cần sửa code:
   - hiện lại thì nhạc tiếp từ chỗ cũ (lệch ≤ 50 ms), lên trong 300 ms; ≤ 2 SFX trong 500 ms đầu;
   - không có khung > 50 ms do âm thanh; đang trong màn thì menu tạm dừng đang mở.
 - [ ] **Mở khóa:** có âm ngay từ thao tác đầu tiên (chạm nút cảm ứng, phím, chuột) trên Chrome, Firefox, Edge PC và Chrome Android; chỉ dùng tay cầm thì hiện dòng nhắc sau 3 s.
-- [ ] **Tải:** `gate-check` vẫn đạt vào game ≤ 3 s; âm chặn tải đầu ≤ 30 KB; âm riêng Stage 1 ≤ 2,5 MB; tổng âm một lượt Stage 1 ≤ 3,5 MB.
+- [ ] **Tải:** bản 3D vào game ≤ 3 s; âm chặn tải đầu ≤ 30 KB; âm riêng Stage 1 ≤ 2,5 MB; tổng âm một lượt Stage 1 ≤ 3,5 MB.
 - [ ] **RAM** âm đã giải mã ≤ 64 MB lúc cao nhất (tổng `length × numberOfChannels × 4` của các AudioBuffer, hiện ở lớp debug).
 - [ ] **Độ trễ** đầu ra ≤ 50 ms Chrome PC, ≤ 150 ms Chrome Android (lớp debug).
 - [ ] **Vòng lặp nhạc** không hở ≥ 5 ms ở chỗ nối (Chrome, Safari); đổi pha boss không làm lệch nhịp giữa các stem.
 - [ ] **Cài đặt:** thanh 0 thì im hẳn; Tắt tiếng giữ mức các thanh; tải lại trang vẫn giữ cài đặt; Cảnh báo = 0 thì không có cue boss nhưng hình báo trước vẫn đủ; dòng "Âm cảnh báo đòn boss" ở tab Tiếp cận và thanh Cảnh báo luôn cùng trạng thái.
 - [ ] Không thông tin nào chỉ có ở âm: bảng 6.3 toàn "Có".
-- [ ] Bật âm mà FPS không thấp hơn ngưỡng cổng (`gate-check` CPU chậm 4×); không lỗi console; `npm test && npm run lint && npm run format:check && npm run build` đạt.
+- [ ] Bật âm mà FPS không thấp hơn ngưỡng cổng; không lỗi console; `npm test && npm run lint && npm run format:check && npm run build` đạt.
 - [ ] Mỗi file âm có dòng giấy phép.
 - [ ] Bằng chứng nghe thử (bản ghi, ảnh lớp debug, kết quả đo) ở `04-Dev-Plan/qa/ST-12-08/`. Quy tắc "The Look Rule" áp cả cho âm: kiểm tra cú pháp không thay được việc nghe thật.
 
@@ -817,7 +817,7 @@ Mọi thứ nằm trong `audio.json`, chỉnh không cần sửa code:
 | 1 | Nhạc boss ở MVP | (a) 4 bản riêng; (b) 1 bản chung 3 lớp, stinger riêng | (b) | 4 bản là 4 lần soạn và khoảng 4,6 MB; một người làm, ưu tiên P1. Bản riêng từ Alpha; GDD 14 "boss có nhạc riêng" ghi lại thành đích sau MVP |
 | 2 | Nhạc theo pha | (a) xếp lớp dọc (stem); (b) đổi đoạn ngang ở ranh ô nhịp | (a) | Pha đổi bất kỳ lúc nào; stem không cần chờ ô nhịp, không cần logic lượng tử hóa; 3 stem nhẹ hơn 3 đoạn riêng có chuyển tiếp |
 | 3 | Cách phát nhạc | (a) Web Audio giải mã hết; (b) thẻ `<audio>` phát luồng | (a) | Lặp liền, stem khớp từng mẫu; cái giá là RAM (≤ 64 MB, có phương án giảm ở 5.6) |
-| 4 | Cách làm bus | (a) hệ số trong AudioService; (b) GainNode chèn vào Phaser | (a) | Không đụng phần trong của Phaser; cập nhật ≤ 18 kênh rất rẻ |
+| 4 | Cách làm bus | (a) hệ số trong AudioService; (b) GainNode riêng cho từng bus | (a) | Cập nhật ở tối đa 18 kênh đang phát |
 | 5 | Kiểu cue báo trước | (a) cue ngắn ở đầu báo trước, rồi tiếng ra đòn; (b) tiếng kéo dài đúng bằng báo trước | (a) | Báo trước co theo `speedMul` và độ khó; (b) phải đổi tốc độ phát nên lệch giọng; (a) dạy nhịp "cue → im → ra đòn" |
 | 6 | Cảnh báo boss có bus riêng | (a) bus `alert` có thanh riêng, không bị giảm; (b) chung `sfx`, ưu tiên cao | (a) | `Audio.html` đã có thanh riêng; bảo đảm không bao giờ bị giảm hay cắt |
 | 7 | Bước chân | (a) có; (b) không ở MVP | (b) | Chạy 5,5 ô/s ≈ 6 bước/s: thêm ồn, ít thông tin |
@@ -864,14 +864,14 @@ Mọi thứ nằm trong `audio.json`, chỉnh không cần sửa code:
 | `game/src/logic/world/world-types.ts` và nơi phát (`stage-world.ts`, `logic/player`, `logic/enemy`, `logic/boss`, `logic/combat/loadout.ts`) | Trường mới mục 2.11 |
 | `game/src/core/game-events.ts` | `audio:play`, `audio:settings-changed`, `audio:unlocked` |
 | `game/src/logic/playtest/` | Ghi cài đặt âm (5 mức, Tắt tiếng) vào phiên chơi thử cục bộ; thêm câu hỏi "Âm thanh có làm khó chịu?" (H1, H4), cùng tên với `13` |
-| `game/scripts/gate-check.mjs`, `04-Dev-Plan/05-Cong-Prototype.md` | Đo thêm âm chặn tải đầu và đổi tab (mục 8.2) |
+| `04-Dev-Plan/05-Cong-Prototype.md` | Đo thêm âm chặn tải đầu và đổi tab (mục 8.2) |
 | `game/CONTEXT.md` | Khi code: kiến trúc âm (AudioService, pool, bus là hệ số, MusicDirector), trạng thái M12 |
 | `04-Dev-Plan/07-Ban-do-he-thong.md` | Dòng M12: đổi Draft thành "Đủ" sau duyệt; danh mục tên chuẩn thêm nhóm "Âm thanh" (5 bus, quy ước id `nhóm.tên`) |
 | `04-Dev-Plan/01-Ke-hoach-lam-viec.md` | Dòng S9 (EP-12): "3 thanh âm lượng" thành "5 thanh (Tổng, Nhạc, Hiệu ứng, Cảnh báo, Giao diện) và Tắt tiếng"; thêm "cue cho mọi báo trước". Mốc Beta chỉ còn M12 đầy đủ (nhạc riêng từng boss, Stage 5–8, Citadel) |
 | `04-Dev-Plan/02-Module.md` | Dòng M12: thay "Không giật khi đổi tab" bằng tiêu chí đo được ở mục 8.2 |
 | `04-Dev-Plan/stories/EP-12-am-thanh.md` | Tạo Epic theo mục 12 |
-| `05-Assets/01-Huong-dan-asset.md` | Mục 9: "khoảng 25 SFX" thành danh sách mục 2 (94 id, 78 có file riêng); quy cách file (mục 5.4); thư mục `audio-src/`; giấy phép `licenses/audio.csv` |
-| `05-Assets/manifest.csv` (hoặc `audio-manifest.csv` mới) | Danh sách âm, gói, trạng thái làm |
+| Asset âm thanh | Dùng danh sách mục 2, quy cách file mục 5.4, nguồn `audio-src/` và hồ sơ quyền sử dụng |
+| Manifest âm thanh khi có asset | Danh sách âm, gói, trạng thái làm |
 
 ## 12. Story đề xuất (EP-12)
 
@@ -882,11 +882,11 @@ Quy ước như EP-08 đến EP-10: Story viết gọn trong file Epic, mỗi St
 | ST-12-01 | Dữ liệu và kiểm tra | `03-Data/audio.json` (đủ id mục 2, nhạc, bus, giảm nhạc); `core/audio-config.ts` (mục 7.2 trừ phần sprite); danh sách trigger ở `logic/audio/triggers.ts`; test | — | 1 ngày |
 | ST-12-02 | Logic trộn | `volume`, `variant-picker`, `voice-limiter`, `ducking`, `charge-hum`, `pitch-ladder`, `land`; test mục 7.3 | 01 | 1,5 ngày |
 | ST-12-03 | Sự kiện âm thanh | Trường mới mục 2.11 trong logic; `triggers` đổi `WorldEvents` thành yêu cầu, luật loại trừ, gộp theo khung; test mô phỏng Thorna (bao phủ, mật độ, chênh mức) | 01, 02 | 2 ngày |
-| ST-12-04 | AudioService | Nạp gói sprite (Preload, nền, theo màn), pool theo id, bus hệ số, `pan`, mở khóa, ẩn trang (phần âm; mở menu tạm dừng thuộc QB-90), giải phóng gói, lớp debug (kênh, độ trễ, RAM); mục nhanh "Âm thanh: Bật/Tắt" ở menu tạm dừng; nối StageScene, menu Phaser, bảng HTML qua `audio:play` | 02, 03 | 2 ngày |
+| ST-12-04 | AudioService | Nạp gói sprite (Preload, nền, theo màn), pool theo id, bus hệ số, `pan`, mở khóa, ẩn trang (phần âm; mở menu tạm dừng thuộc QB-90), giải phóng gói, lớp debug (kênh, độ trễ, RAM); mục nhanh "Âm thanh: Bật/Tắt" ở menu tạm dừng; nối phòng 3D, menu và bảng HTML qua `audio:play` | 02, 03 | 2 ngày |
 | ST-12-05 | Âm tạm | Làm bằng jsfxr các id P0 (khoảng 70); đóng sprite, xuất 2 định dạng bằng `scripts/build-audio.mjs`; kiểm marker, độ dài cue; ghi giấy phép | 01 | 2 ngày |
 | ST-12-06 | Nhạc | `music-director` (mục 3.3) và test; nối các scene; 6 bản (menu, prologue, stage1, boss 3 stem, win, result) bằng BeepBox; kiểm độ dài vòng | 02, 04 | 2 ngày |
 | ST-12-07 | Âm lượng và tiếp cận | Bảng Âm thanh (HTML, ADR-001; 5 thanh, Tắt tiếng, âm mẫu, dòng mẹo iOS và Bluetooth) mở từ Menu chính và mục Tùy chọn của menu tạm dừng; `cv.audio` (`parseAudioSettings`); chớp mất nạp; rung điện thoại (`ui.json → feedback`). EP-14 sau đó chuyển bảng này thành tab Âm thanh và thêm dòng Tiếp cận nối bus `alert` | 04 | 1,5 ngày |
-| ST-12-08 | QA | `gate-check` (tải, đổi tab); đo LUFS và đỉnh, RAM, độ trễ trên PC và Pixel 7; nghe thử 3 người (bài nghe H2 bản nhỏ); bằng chứng `04-Dev-Plan/qa/ST-12-08/` | tất cả | 1 ngày |
+| ST-12-08 | QA | Đo tải và kiểm đổi tab trên bản 3D; đo LUFS và đỉnh, RAM, độ trễ trên PC và Pixel 7; nghe thử 3 người (bài nghe H2 bản nhỏ); bằng chứng `04-Dev-Plan/qa/ST-12-08/` | tất cả | 1 ngày |
 
 - **Thứ tự:** 01 → 02 và 05 song song → 03 → 04 → 06 → 07 → 08. Tổng khoảng 13 ngày công.
 - **Cắt được nếu thiếu giờ:** các dòng (P1) ở mục 2; `peak` giảm lúc boss choáng; stinger riêng của Thorna; rung điện thoại theo sự kiện (giữ thanh âm lượng và Tắt tiếng).

@@ -223,7 +223,7 @@ SP còn lại             : skillPoints(cấp, boss) − Σ rank (không lưu)
 | Đạn nạp đầy xuyên 1 mục tiêu nên nổ 2 lần | Vụ nổ bỏ qua mục tiêu trong `p.hitIds` và thêm mục tiêu bị nổ vào đó: mỗi mục tiêu nhận tối đa một lần sát thương từ mỗi viên |
 | Nổ lan trúng Lính Kén có khiên | Không phá khiên (chỉ đạn nạp đầy trực tiếp phá) |
 | Lướt trong thời gian coyote | Tính là lướt đất, không tốn lượt lướt trên không |
-| Màn chơi thử cổng Prototype (màn xám) | Bỏ qua mọi kỹ năng, module, giáp; nhóm "Bộ kỹ năng" của bảng `?tune=1` tắt ở màn này |
+| Trạm phản lực | Dùng cùng cấu hình điều khiển cho người thử. Bỏ qua kỹ năng, module và giáp. |
 
 ## 6. Giao diện và phản hồi
 
@@ -253,7 +253,7 @@ SP còn lại             : skillPoints(cấp, boss) − Σ rank (không lưu)
 
 ## 7. Nút tinh chỉnh
 
-Mọi số ở mục 2–3 nằm trong `skills.json`, `modules.json`, `armor.json`, `player.json` (`level`, `moduleSlots`, `storyPowerCap`), `shop.json` (trường số mới), `ui.json` (bậc phản hồi). Bảng chỉnh cảm giác (`?tune=1`) thêm nhóm "Bộ kỹ năng" để bật/tắt từng nút khi chơi thử (tắt ở màn xám).
+Mọi số ở mục 2–3 nằm trong `skills.json`, `modules.json`, `armor.json`, `player.json` (`level`, `moduleSlots`, `storyPowerCap`), `shop.json` (trường số mới), `ui.json` (bậc phản hồi). Bảng chỉnh cảm giác (`?tune=1`) thêm nhóm "Bộ kỹ năng" để bật/tắt từng nút khi chơi thử (tắt ở Trạm phản lực).
 
 ## 8. Tiêu chí kiểm thử và giả thuyết
 

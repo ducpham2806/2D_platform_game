@@ -17,7 +17,7 @@ Cấu trúc theo `05-Cong-Prototype.md`: tiêu chí, cách đo, quy trình, quy 
 | 7 | Cân bằng điều khiển | Tỉ lệ thua trên cảm ứng không cao hơn bàn phím quá 40% ở cùng màn | GDD 17 | MV7 (chết theo thiết bị chính) |
 | 8 | Bỏ cuộc | Không đoạn nào có > 30% người bỏ cuộc dừng ở đó | GDD 17 ("hỏng") | Đoạn cuối của phiên không quay lại |
 | 9 | Build | Trung vị thời gian hạ boss của mỗi nhóm build (n ≥ 5) không dưới 10% thời gian thiết kế; trung vị thời gian hoàn thành màn (`runSec`) không lệch > 2× dự kiến. Dùng trung vị để một người bỏ máy (AFK) hay chơi rất chậm không làm trượt cổng | GDD 17 ("hỏng") | H2, H3 (`13` mục 6.3) |
-| 10 | Kỹ thuật | Crash-free ≥ 99% phiên; p75 thời gian vào game (`boot_timing`) ≤ 3 s theo từng nhóm máy; ≥ 55 FPS điện thoại tầm trung; lỗi mức Chặn/Cao = 0 | GDD 15, 17; `04-Test-va-Launch.md` | Lỗi JS gửi kèm sự kiện; `gate-check`; báo lỗi người thử |
+| 10 | Kỹ thuật | Crash-free ≥ 99% phiên; p75 thời gian vào game (`boot_timing`) ≤ 3 s theo từng nhóm máy; ≥ 55 FPS điện thoại tầm trung; lỗi mức Chặn/Cao = 0 | GDD 15, 17; `04-Test-va-Launch.md` | Lỗi JS gửi kèm sự kiện; đo hiệu năng bản 3D, báo lỗi người thử |
 
 ## 2. Cỡ mẫu và cách đọc số
 

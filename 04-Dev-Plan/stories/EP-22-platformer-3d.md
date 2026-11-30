@@ -1,0 +1,28 @@
+# EP-22 · Platformer 3D
+
+Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). Các mốc dưới đây theo dõi điều khiển theo chiều sâu, khả năng đọc địa hình, asset và kiểm trên thiết bị thật.
+
+| Mã | Phạm vi | Trạng thái |
+| --- | --- | --- |
+| ST-22-06 | Trạm phản lực, camera 3/4, Kai low-poly và kit địa hình | Hoàn tất bản thử ngày 23/11/2026 |
+| ST-22-07 | Đo tải, FPS và độ rõ điểm đáp của Trạm phản lực trên điện thoại thật | Đang chờ kết quả máy thật |
+| ST-22-08 | Nguồn Blender và GLB của Thorna | Có model và ảnh xem riêng. Còn tích hợp và kiểm trong phòng đấu 3D |
+
+## ST-22-06 · Trạm phản lực
+
+- [x] Một tuyến thử khoảng 60–90 giây có hai dãy bục lệch chiều sâu, bắn mở cổng, lướt, checkpoint và vòng thoát.
+- [x] Kai có rig, clip chuyển động và điểm gắn nòng. Bộ địa hình có sàn, bục, mép và vách. So vị trí các mặt đứng được bằng chế độ khối xám.
+- [x] Hoàn thành tuyến trong Chromium bằng bàn phím và Pixel 7 ngang giả lập. [Kết quả và ảnh](../qa/ST-22-06/README.md).
+
+Mở `/prototype-3d.html` khi Vite đang chạy. Tham số `?gray=1` dùng hình khối, `?q=low` dùng chất lượng thấp.
+
+## ST-22-07 · Điện thoại thật
+
+- [x] Bộ đo tải đến khung 3D đầu tiên và FPS trong lượt chơi.
+- [x] Biểu mẫu ghi mẫu máy, trình duyệt, chất lượng, nhận xét điểm đáp và số lần rơi theo đoạn.
+- [ ] Có báo cáo từ điện thoại thật. [Quy trình đo](../qa/ST-22-07/README.md).
+
+## ST-22-08 · Model Thorna
+
+- [x] Nguồn Blender, GLB, điểm xoay tán và dây leo, điểm sáng ở lõi. Model 1.668 tam giác, khoảng 107 KiB. [Tệp nguồn và ảnh model](../../05-Assets/prototype-3d/README.md).
+- [ ] Gắn model vào đấu trường 3D và kiểm gốc chân, tư thế, báo đòn nhìn từ nhiều hướng và lượt chơi lại.

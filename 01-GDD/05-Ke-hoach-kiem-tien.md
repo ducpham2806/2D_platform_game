@@ -46,7 +46,7 @@ Kế hoạch này đi theo **mô hình A**. Nếu bạn muốn mô hình B, cầ
 
 | Hạng mục | Mobile (Android, iOS) | Web PC |
 | --- | --- | --- |
-| Dạng phát hành | Đóng gói game Phaser trong app gốc (Capacitor hoặc tương đương) đăng lên Google Play và App Store | Chạy trên trình duyệt |
+| Dạng phát hành | Đóng gói game Three.js trong app gốc (Capacitor hoặc tương đương) đăng lên Google Play và App Store | Chạy trên trình duyệt |
 | Quảng cáo | AdMob (Google Mobile Ads SDK) | AdSense H5 Games Ads (Ad Placement API, cần đăng ký) hoặc mạng quảng cáo H5 khác |
 | Thanh toán | Google Play Billing, Apple In-App Purchase; dùng RevenueCat hoặc dịch vụ tương đương để quản lý IAP và subscription | Cổng thanh toán web (ví dụ Stripe hoặc PayPal, hoặc cổng nội địa); cần kiểm tra điều kiện từng nước |
 | Phân tích | Firebase Analytics, Crashlytics, Remote Config | Cùng bộ, qua SDK web |

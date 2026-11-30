@@ -77,7 +77,7 @@
     },
     {
       "id": "thorna",
-      "role": "Boss Thorna trong demo Verdant 2.5D",
+      "role": "Model thử cho boss Thorna trong đấu trường 3D",
       "path": "game/public/assets/prototype3d/thorna.glb",
       "status": "prototype",
       "technical": {
@@ -88,7 +88,11 @@
         "bytes": 109636,
         "textures": 0,
         "mesh_primitives": 17,
-        "bounds_xyz": [2.188, 3.15, 1.582],
+        "bounds_xyz": [
+          2.188,
+          3.15,
+          1.582
+        ],
         "clips": [],
         "forward": "+Z",
         "pivots": [
@@ -114,10 +118,9 @@
       },
       "verification": {
         "technical_checks_passed": true,
-        "native_scale_reviewed": true,
-        "in_engine_reviewed": true,
-        "reviewed_by": "studio_qa",
-        "evidence": "04-Dev-Plan/qa/ST-22-08/README.md"
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "preview": "05-Assets/prototype-3d/thorna-goc-3-4.png"
       }
     }
   ]

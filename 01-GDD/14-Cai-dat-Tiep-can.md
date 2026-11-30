@@ -50,7 +50,7 @@ Cài đặt
 
 - Đổi tên so với wireframe: "Trợ năng" → **Tiếp cận** (cùng chữ GDD 11), "Đồ họa" → **Hiển thị**, "Tài khoản" → **Dữ liệu** (đăng nhập, cloud ở Beta). Thêm **Ngôn ngữ**.
 - Trong trận (mở từ menu tạm dừng): đủ các mục, trừ "Xóa bản lưu" (mờ, "Thoát màn để xóa").
-- Bản `?gate=1` giữ như hiện nay (chỉ Điều khiển), để không đổi điều kiện cổng Prototype.
+- Trạm phản lực dùng bộ điều khiển thử dành cho cổng Prototype.
 
 ## 3. Tùy chọn
 
@@ -157,7 +157,7 @@ Nhỏ nhất: gốc 8 / 7 / 8, bảng mới 30 / 26 / 21. Với mắt thường,
 - Máu thấp: số máu (đã có) + viền thanh máu dày 2 px; khi giảm nhấp nháy tắt thì viền nhấp nháy 2 Hz.
 - Rễ Trồi: vết nứt ngang 12 × 2 px. Rễ Đuổi: vệt 18 × 3 px + cột mờ 14 × 28 px + tư thế giơ hai tay (đã có), thêm dấu ▼ trên vệt.
 - Báo trước và đang đánh: báo trước nhấp nháy hoặc có thanh tiến độ (mục 4.3); đang đánh là màu đặc.
-- Yêu cầu cho sprite (asset P1–P2): viên máu hình chữ thập, Core Bit hình thoi; đạn Kai hình chữ nhật ngang, đạn địch hình tròn.
+- Hình dạng và biểu tượng của asset 3D (P1–P2): viên máu hình chữ thập, Core Bit hình thoi; đạn Kai hình chữ nhật ngang, đạn địch hình tròn.
 
 ### 4.2 Rung màn hình
 
@@ -323,7 +323,7 @@ Ngoại lệ: `tutorial.off` vẫn ở bản lưu (gắn tiến trình, đã có
 | Đổi ngôn ngữ giữa hội thoại | Câu đang hiện giữ nguyên; câu sau theo ngôn ngữ mới |
 | Xóa bản lưu | Không đụng `cv.settings`, `cv.controls` |
 | Đặt lại mọi cài đặt | Bấm 2 lần; không đụng bản lưu, nhật ký chơi thử |
-| Bản `?gate=1` | Không có Cài đặt đầy đủ, chỉ Điều khiển (giữ điều kiện cổng Prototype) |
+| Trạm phản lực | Kiểm khả năng dùng cần và các nút ở màn hình ngang |
 | `?debug=1` và tắt Hiện FPS | Dòng gỡ lỗi vẫn hiện |
 | Giá trị trong `ui.json` sai (tốc độ ngoài (0; 1], hệ số rung âm, sp < 16) | Lỗi khi nạp dữ liệu (`core/ui-config.ts`) |
 
@@ -341,7 +341,7 @@ Ngoại lệ: `tutorial.off` vẫn ở bản lưu (gắn tiến trình, đã có
 - [ ] Tốc độ 70%: cùng chuỗi đầu vào theo bước thì trạng thái sau 600 bước giống hệt 100%; thời gian thật gấp 1/0,7; Kết quả ghi "Tốc độ 70%"; `stage_end.gameSpeedMin = 0,7`.
 - [ ] Độ nhạy cần ảo Thấp / Vừa / Cao: Kai bắt đầu chạy khi kéo 18 / 12 / 6 dp (test `stickVector`).
 - [ ] Hằng số hỗ trợ ngắm, ngưỡng Xuống, thời gian rung chạm, bảng rung camera đọc từ `03-Data` (không còn hằng số trong mã).
-- [ ] Ảnh PC và Pixel 7 (ngang, dọc) cho mỗi tab và cả 3 chế độ mù màu ở `04-Dev-Plan/qa/<mã Story>/`; không lỗi console; `gate-flow` vẫn đạt.
+- [ ] Ảnh PC và Pixel 7 (ngang, dọc) cho mỗi tab và cả 3 chế độ mù màu ở `04-Dev-Plan/qa/<mã Story>/`; không lỗi console; hồi quy tuyến 3D đạt.
 
 ## 10. Giả thuyết đo ở đợt thử MVP
 
@@ -385,7 +385,7 @@ Ngoại lệ: `tutorial.off` vẫn ở bản lưu (gắn tiến trình, đã có
 | ST-14-04 | Rung màn hình theo hệ số (`ui.json → shake`), giảm nhấp nháy (`blinkOn`, viền đổi pha, thanh tiến độ báo trước) | 01, 03 | 1 ngày | Mục 9 ý 6, 7 |
 | ST-14-05 | Cỡ chữ hội thoại (công thức sp → px, hộp tự cao, chia trang), tự tiến thoại | 01 | 1,5 ngày | Mục 9 ý 8, 9; QB-72, QB-73, QB-74, QB-80 |
 | ST-14-06 | Tốc độ game: hệ số ở `FixedStep`, nội suy vật thể di chuyển, nhãn Kết quả và menu tạm dừng, `gameSpeedMin` cho lượt | 01 | 1 ngày | Mục 9 ý 10 |
-| ST-14-07 | Độ nhạy cần (cảm ứng, tay cầm), rung tay cầm; QA trọn bộ: ảnh mỗi tab, 3 chế độ mù màu, `gate-flow` | 02–06 | 1 ngày | Mục 9 ý 11, 13 |
+| ST-14-07 | Độ nhạy cần (cảm ứng, tay cầm), rung tay cầm; QA trọn bộ: ảnh mỗi tab, 3 chế độ mù màu và hồi quy tuyến 3D | 02–06 | 1 ngày | Mục 9 ý 11, 13 |
 
 Thứ tự: 01 → 02 → (03, 05, 06 song song) → 04 → 07. Tổng khoảng 9,5 ngày.
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kiểm tra thư mục asset theo manifest.csv: file có đủ không, kích thước dải có khớp không.
 
-Ví dụ: python validate_assets.py ../manifest.csv ../../game/public/assets
+Ví dụ: python validate_assets.py <manifest-dau-vao.csv> <thu-muc-hinh>
 Mỗi dòng manifest dùng cột: id, file, frame_w, frame_h, frames (frames > 1 thì kiểm tra chiều rộng = frame_w * frames).
 """
 import csv, os, sys

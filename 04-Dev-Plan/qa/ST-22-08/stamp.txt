@@ -1,5 +1,0 @@
-c263bf6a21fbf06a63f11b6f53023c8fbec85f06bd946409797d6c9f61cde305  game/demo-25d.html
-d6def78fdad559b34edfdce13d2adb5e09511d7c87799fb51d1a8329ebb83123  game/src/demo25d/actors.ts
-116c16d7397f7e8ce4f7464543f8bf98bba6a685c1f07bdc4ad7ab2ccdaaf745  game/src/demo25d/main.ts
-8772be0e52d08ada3cbc8290f35c6131c73d4a1618f0b986f62823b73aa25604  game/src/demo25d/thorna-asset.ts
-d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91  game/public/assets/prototype3d/thorna.glb

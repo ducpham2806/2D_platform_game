@@ -39,7 +39,7 @@
   - Đòn không phải đạn (sóng đất trong test) vẫn trúng ở phần thêm; đạn đi xuyên, sượt đạn tính 1 lần mỗi viên.
   - Loại đòn tính là đạn: `skills.json → rules.bulletKinds` (đạn thường, mưa đạn, hạt Hoa Nở, bom; không gồm sóng đất, roi, rễ).
 - [x] AC-3: Lướt bị hủy bằng nhảy ở bước 2 thì phần bất tử thêm mất ngay. P2 bậc 2: rời tường 4 bước vẫn nhảy tường được; 8 bước (quá 0,1 s) thì không; bậc 1 thì không có ân hạn.
-- [x] AC-4: Chạy thử Chromium (bản lưu cấp 6, P1 + P2 + P3), ảnh ở `04-Dev-Plan/qa/ST-08-06/`:
+- [x] AC-4: Chạy thử Chromium (bản lưu cấp 6, P1 + P2 + P3) :
   - Nhảy: đèn chân màu cam (đổi từ lục lam vì trùng màu thân Kai lúc nhảy).
   - Lướt trên không: lượt về 0, bóng mờ và viền lục lam ở phần bất tử thêm.
   - Đáp đất thì hồi lượt. Không lỗi console.

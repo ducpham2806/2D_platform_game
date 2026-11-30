@@ -8,7 +8,7 @@ Mọi con số là `[PLACEHOLDER]`; chốt sau soft launch. Đây không phải 
 |---|---|---|---|
 | Logic thuần | Vitest | Công thức EXP/chỉ số, vật lý nhảy/lướt, kinh tế, xác suất rơi đồ và pity, tính tiền, xung đột lưu | Mỗi commit (CI) |
 | Dữ liệu | Script kiểm tra JSON | Schema, giá trị trong khoảng, tham chiếu đúng (màn, boss, vũ khí) | Mỗi commit |
-| Tích hợp | Playwright (web) | Luồng chính: menu, vào màn, mua hàng, lưu/tải; chụp ảnh so sánh màn quan trọng. Hiện có `npm run gate-flow` (luồng người thử `?gate=1`); EP-19 thêm e2e toàn chiến dịch vào CI | Mỗi Story có giao diện; CI từ EP-19 |
+| Tích hợp | Playwright (web) | Luồng chính: menu, vào màn, mua hàng, lưu/tải; chụp ảnh so sánh màn quan trọng. Dùng kịch bản Trạm phản lực (ST-22-06) để kiểm điều khiển 3D. EP-19 thêm e2e toàn chiến dịch vào CI | Mỗi Story có giao diện; CI từ EP-19 |
 | Tài liệu | `npm run docs-check` | Nhật ký ≤ 3 mục, ngân sách file đầu phiên, đường dẫn trong file chỉ mục | Mỗi commit (CI) |
 | Chơi thử | Người thật | Cảm giác điều khiển, độ khó, hiểu giao diện | Cuối mỗi sprint |
 | Thiết bị | Máy thật | Hiệu năng, cảm ứng, quảng cáo, thanh toán | Từ Alpha |
@@ -18,7 +18,7 @@ Mọi con số là `[PLACEHOLDER]`; chốt sau soft launch. Đây không phải 
 
 | Module | Trường hợp phải có |
 |---|---|
-| M3 Nhân vật | Độ cao nhảy tối thiểu/tối đa; coyote 0,1 s; buffer 0,12 s; lướt 3 ô và hồi 0,6 s; bám tường trượt 2 ô/giây; bất tử 1 s |
+| M3 Nhân vật | Di chuyển X/Z, nhảy Y, mặt đáp lệch chiều sâu, coyote time, jump buffer, tầm lướt theo cấu hình phòng, hồi sinh đúng checkpoint |
 | M4 Chiến đấu | Tối đa 3 đạn; nạp 1,2 s ×3; điểm yếu ×2,5; xuyên 1 kẻ địch |
 | M7 Màn chơi | Hồi sinh ≤ 1,5 s; giữ Core Bit và EXP; gai 30 sát thương và về ô an toàn; phòng khóa mở khi hết kẻ địch; kẻ địch dựng lại không trả thưởng lần nữa (QB-20) |
 | M6 Boss | Boss và Kai hết máu cùng bước thì thắng (QB-30); một đòn qua hai ngưỡng pha bị kẹp (QB-31); báo trước ≥ 0,5 s sau `speedMul` |

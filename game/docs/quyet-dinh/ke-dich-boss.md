@@ -2,7 +2,7 @@
 
 Hành vi kẻ địch, boss Thorna, Golem, cân bằng Thorna. Tách từ `game/CONTEXT.md` ngày 15/11/2026 để giảm phần đọc đầu phiên; chỉ đọc khi làm việc với module này.
 
-- **ST-15-09 (22/11/2026).** Prism Sentinel và Gale Roc dùng `Boss` qua bộ chuyển `RoomBoss`. Tiled xác định phòng chịu trách nhiệm theo điểm `miniBoss`; sàn phải đặc. Thưởng qua luồng kẻ địch, nhân độ khó, miễn hệ số thường của màn. Hạ mini-boss dọn riêng đạn của nó trong bước đó; xung đã phát giữ đường tia tới khi hết hiệu lực hoặc boss đổi pha theo QB-31.
+- **ST-15-09 (22/11/2026).** Prism Sentinel và Gale Roc dùng `Boss` qua bộ chuyển `RoomBoss`. Định danh `miniBoss` liên kết boss với phòng; sàn phải đặc. Thưởng qua luồng kẻ địch, nhân độ khó, miễn hệ số thường của màn. Hạ mini-boss dọn riêng đạn của nó trong bước đó; xung đã phát giữ đường tia tới khi hết hiệu lực hoặc boss đổi pha theo QB-31.
 - **Tia Phản Xạ.** Hai gương trong phòng nằm ngang làn bay. Sentinel chọn gương xa hơn và bắn qua đầu dẫn phía trên gương để nhánh dội có thể trúng thân. Dùng chung `traceLaser` cho vạch, hình và va chạm. Xoay gương lúc vạch còn báo là điều kiện phản đòn. Trong Thử thách, vạch tím là xung đảo góc. Hai xung dùng hai đường đã báo, và phần đang chờ bị hủy khi mất điều kiện QB-23 hoặc bị phản đòn.
 - **Gale Roc.** Bổ Nhào khóa đường lúc báo, xuyên bệ một chiều tới mặt đặc. Pha hai lấy đích mới cho cú nối và vẫn báo riêng. Mưa Lông Thép dùng bộ chọn khe của Hoa Nở. Vỗ Cánh phát trạng thái có độ lớn, hướng và thời gian cho ST-15-08b nối `WindZone`.
 

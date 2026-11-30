@@ -6,11 +6,9 @@ Người dùng giao toàn quyền quyết định (14/11/2026). Các quyết đ�
 
 1. **Kênh gửi dữ liệu đo lường cho cổng MVP** (`adr/ADR-002-do-luong-mvp.md`): đề xuất một bảng chỉ-ghi trên Supabase gói miễn phí; phương án khác là thu JSON bằng tay. Kèm hai lựa chọn: mặc định gửi hay chạm đồng ý một lần.
 2. **Pháp lý** trước đợt thử MVP: phiếu đồng ý, độ tuổi tối thiểu người thử (đề xuất 16).
-3. **Hướng đồ họa** (thêm 14/11; chặn ST-21-05 và asset P0, P1). **Người dùng đã chọn (c) 2.5D thời gian thực bằng three.js (14/11/2026).** Demo: `game/demo-25d.html`, video `qa/DEMO-25D/`; kiến trúc và cách chuyển: `adr/ADR-003-do-hoa-25d-threejs.md` (Proposed), Epic EP-22. ST-21-05 bỏ. GDD chính mục 14 ghi pixel art; ngày 13/11 (phiên của PR #9) anh nói muốn 2.5D: model 3D, lối chơi 2D. Ba lựa chọn:
-   - (a) **Giữ pixel art**, dùng bộ hình vẽ bằng mã của PR #9 làm nền rồi thay dần bằng hình vẽ tay. Rẻ nhất; ảnh để xem ở `qa/ST-21-05/` (so sánh với bản hình khối hiện tại). Cần chốt thêm: Kai cao 28 px (PR #9) hay 40 px (hướng dẫn asset).
-   - (b) **2.5D render sẵn:** dựng model 3D, render thành spritesheet, giữ Phaser và toàn bộ code. Cần công cụ 3D và người dựng model; đổi `05-Assets` (manifest, prompt), xem lại quyết định 320 × 192 + `pixelArt`.
-   - (c) **2.5D thời gian thực** bằng three.js: giữ `src/logic`, viết lại lớp scene. Đắt nhất, rủi ro tải (ngân sách 30 MB) và hiệu năng trên Android yếu.
-   Đề xuất: (a) cho MVP, vì G1 và G3 đo lối chơi, không đo hình; cân nhắc (b) sau cổng MVP khi có ngân sách asset.
+## Hướng đã chốt
+
+Chủ dự án xác nhận action-platformer 3D ngày 30/11/2026. Xem [ADR-003](adr/ADR-003-platformer-3d-threejs.md) và [EP-22](stories/EP-22-platformer-3d.md).
 
 ## Gameplay lõi (GDD chính 0.8, `10`, `11`, `17`)
 
@@ -50,4 +48,4 @@ Người dùng giao toàn quyền quyết định (14/11/2026). Các quyết đ�
 ## Quy trình
 
 - Kế hoạch S9–S21, epic EP-11…EP-20, ba cổng G1/G2/G3 (`01-Ke-hoach-lam-viec.md`).
-- Đóng băng bản thử G1 (tag `gate-r1`) trước khi code tiếp; sửa safe-area trước khi phát link cho người thử.
+- Ghi SHA của bản 3D dùng cho G1 và kiểm vùng an toàn trước khi mời người thử.
