@@ -25,6 +25,12 @@ Mẫu:
 
 ---
 
+## 2026-11-30: Đối chiếu bắn nạp trong bản 3D
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `6e8b375`.
+- **Đối chiếu:** Trạm phản lực và Thorna dùng một viên Arc Cannon thường. Giữ nút Bắn tự lặp đạn thường. Bản trận dùng 4 sát thương mỗi viên trước các quy tắc chuyển pha của boss.
+- **Thiết kế:** mã chiến dịch đã có giữ rồi thả, với mức vừa 0,5 giây ×2 và đầy 1,2 giây ×3. Bản 3D chưa nối cơ chế này. [Thông số chiến dịch](../03-Data/weapons.json).
+
 ## 2026-11-30: ST-22-20, hoạt ảnh cửa kỹ thuật Verdant
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `dc9f69e`.
@@ -41,12 +47,3 @@ Mẫu:
 - **Quyết định:** các mô-đun dùng lại điểm đặt cảnh quan và để cửa ở dạng đạo cụ ngoài vách sàn.
 - **Kiểm:** 848 test, lint, format, build, docs-check và LAN loopback đạt. Chromium hiển thị cửa cùng vùng báo trên PC và màn ngang giả lập. Trận vẫn vào được khi GLB cảnh quan trả 404. [Ảnh và kết quả](qa/ST-22-19/README.md).
 - **Còn lại:** duyệt tạo hình tại góc chơi trên thiết bị thật.
-
-## 2026-11-30: ST-22-18, kiểm repo và tích hợp Verdant
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `b9a318e`. Đích là `main` cục bộ theo yêu cầu.
-- **Đã làm:** thêm bọt ở điểm nước đổ, dao động ±0,065 m theo chu kỳ 3,6 giây và nguồn tiếng riêng của bể. Dòng đổ theo mực nước.
-- **Kiểm repo:** 848 test, lint, format, build, docs-check và hai LAN loopback đạt. Gói Verdant độc lập đạt 219 test, TypeScript strict và checksum build. Git và liên kết Markdown tương đối đã được kiểm.
-- **Kiểm trình duyệt:** nguồn tiếng bể, tạm dừng, chơi lại và hai phòng ở màn ngang giả lập đạt. [Ảnh và video có tiếng](qa/ST-22-18/README.md).
-- **Quyết định:** nhánh Verdant đã chứa `main` cục bộ và `origin/main`, phù hợp tích hợp fast-forward.
-- **Còn lại:** lượt điện thoại thật và nghiệm thu G1 vẫn chờ.
