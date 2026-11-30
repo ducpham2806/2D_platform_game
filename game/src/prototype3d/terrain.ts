@@ -150,6 +150,7 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
     const backdrop = new THREE.Group();
     const water = arena.waterAnimation && new VerdantWaterEffects(arena.waterAnimation);
     if (water?.spray) backdrop.add(water.spray.root);
+    if (water?.drainage) backdrop.add(water.drainage.root);
     for (const [name, template] of arena.modules) {
       const placements = arena.placements
         .filter((prop) => prop.module === name)

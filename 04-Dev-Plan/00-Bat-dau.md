@@ -11,6 +11,7 @@
 - Bể chứa và máy bơm nối vào tuyến tưới phía tây, với máng thoát chạy dọc lối kỹ thuật. [ST-22-13](stories/EP-22-platformer-3d.md), [ảnh cụm bơm](../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).
 - Nước chảy trong máng, rô-to bơm quay và hai van chuyển động lệch nhịp trong trận. [ST-22-14](stories/EP-22-platformer-3d.md), [video](../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).
 - Vòi phun vào bồn ươm. Tiếng từ máng nước và máy bơm nghe rõ hơn khi Kai tiến lại gần. [ST-22-15](stories/EP-22-platformer-3d.md), [video có tiếng](../05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm).
+- Năm bồn thoát nước xuống máng phía tây và phía sau, với gợn lan ở từng điểm rơi. [ST-22-16](stories/EP-22-platformer-3d.md), [video cận cảnh](../05-Assets/prototype-3d/verdant-xa-nuoc-trong-tran.webm).
 
 ## Việc đang chờ
 

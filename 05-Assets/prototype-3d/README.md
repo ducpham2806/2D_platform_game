@@ -46,6 +46,8 @@ Giữ tên `PumpRotor` và `ValveHandwheel` cùng trục quay +Z khi chỉnh ngu
 
 Mép vòi tưới tại X=±0,94, Y=1,065 và Z=+0,43 trong mô-đun ống. Khi dời vòi hoặc bồn trong đấu trường, chỉnh cặp điểm thế giới `from` và `to` trong `waterAnimation.spray.jets`. Điểm `to` nằm vừa trên lớp đất của bồn. Tiếng nước và tiếng bơm được tạo bằng Web Audio khi bắt đầu trận. [Video có tiếng trong đấu trường](verdant-voi-tuoi-va-am-thanh.webm).
 
+`waterAnimation.drainage.outlets` đặt điểm bắt ống vào bồn (`from`) và điểm rơi trên mặt máng (`to`) theo tọa độ thế giới. Đầu xả nằm phía trên `to` một khoảng `dropHeight`. Các đoạn máng dùng lại mô-đun `DrainChannel`. Gợn được vẽ trong vật liệu mặt nước ngay tại điểm rơi. [Video nước xả và gợn trong máng](verdant-xa-nuoc-trong-tran.webm).
+
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py
 ```

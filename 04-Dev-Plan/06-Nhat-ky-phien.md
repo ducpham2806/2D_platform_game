@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-16, nước xả từ bồn ươm xuống máng
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `bc381dd`.
+- **Đã làm:** nối năm bồn vào hai tuyến máng phía tây và phía sau. Dùng lại mô-đun máng và sinh ống từ tọa độ bồn–máng.
+- **Hiệu ứng:** giọt rơi từ đầu xả, mở gợn tại điểm chạm. Gợn lan và mờ trong phạm vi mặt nước, đồng bộ theo đồng hồ trận.
+- **File chính:** `03-Data/thorna-arena.json`, `verdant-drainage.ts`, `verdant-water.ts`.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video cận cảnh trong trận](../05-Assets/prototype-3d/verdant-xa-nuoc-trong-tran.webm).
+
 ## 2026-11-30: ST-22-15, vòi tưới và âm thanh Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `376a975`.
@@ -40,11 +48,3 @@ Mẫu:
 - **Thông số:** nước chạy 0,84 m/s, bơm quay 1,65 vòng/s, mỗi tay van xoay 105° theo chu kỳ 5 giây và hai van lệch pha. Chỉnh trong `waterAnimation`.
 - **Quyết định:** hiệu ứng cảnh quan dùng đồng hồ trận, giữ pha khi tạm dừng và trở về pha đầu khi chơi lại.
 - **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video trong trận](../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).
-
-## 2026-11-30: ST-22-13, cụm bơm và máng thoát Verdant
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `f483e0e`.
-- **Đã làm:** dựng máy bơm có gân, bể trụ có thước nước và máng có song chắn trong nguồn Blender và GLB. Toàn bộ GLB có 2.904 tam giác, 183.020 byte.
-- **Bố trí:** ghép bể với máy bơm và tuyến ống tưới phía tây, đặt ba đoạn máng liền nhau. Dời một bồn ươm và một cây để chừa khoảng cho cụm mới.
-- **Quyết định:** mô-đun là cảnh quan ngoài sàn đấu, mặt nước trong máng dùng hình học tĩnh.
-- **Bản chạy:** `npm run build` đạt, lưu ảnh trong trận. Bỏ lượt QA theo yêu cầu. [Ảnh cụm bơm và máng](../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).

@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-13, cụm bơm và máng thoát Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `f483e0e`.
+- **Đã làm:** dựng máy bơm có gân, bể trụ có thước nước và máng có song chắn trong nguồn Blender và GLB. Toàn bộ GLB có 2.904 tam giác, 183.020 byte.
+- **Bố trí:** ghép bể với máy bơm và tuyến ống tưới phía tây, đặt ba đoạn máng liền nhau. Dời một bồn ươm và một cây để chừa khoảng cho cụm mới.
+- **Quyết định:** mô-đun là cảnh quan ngoài sàn đấu, mặt nước trong máng dùng hình học tĩnh.
+- **Bản chạy:** `npm run build` đạt, lưu ảnh trong trận. Bỏ lượt QA theo yêu cầu. [Ảnh cụm bơm và máng](../../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).
+
 ## 2026-11-30: ST-22-12, bồn ươm và hệ tưới Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `3463b30`.

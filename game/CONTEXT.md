@@ -33,6 +33,8 @@ Verdant nạp `verdant-kit.glb` với bốn mô-đun dùng chung quy ước củ
 
 `verdant-spray.ts` gom vệt phun và giọt bắn vào hai lô hình học theo cặp vòi–bồn trong `waterAnimation.spray`. `verdant-audio.ts` tạo hai vòng âm và đặt nguồn tại các đoạn máng và máy bơm. Âm thanh bắt đầu bằng thao tác vào trận, giảm theo khoảng cách từ Kai và dừng khi tạm dừng hoặc kết thúc. [Video có tiếng](../05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm).
 
+`verdant-drainage.ts` lắp ống và vẽ nước rơi từ `waterAnimation.drainage`. Shader trong `verdant-water.ts` dùng cùng pha để mở gợn ở điểm chạm và giới hạn gợn trong mặt nước. Hai tuyến máng phía tây và phía sau nhận nước từ năm bồn. [Video thoát nước](../05-Assets/prototype-3d/verdant-xa-nuoc-trong-tran.webm).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

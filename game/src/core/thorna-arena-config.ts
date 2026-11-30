@@ -27,8 +27,16 @@ export interface VerdantWaterAnimation {
   pumpRevolutionsPerSec: number;
   valveCycleSec: number;
   valveTravelDeg: number;
+  drainage: VerdantDrainageConfig | undefined;
   spray: VerdantSprayConfig | undefined;
   audio: VerdantAudioConfig | undefined;
+}
+
+export interface VerdantDrainageConfig {
+  dropHeight: number;
+  pulseIntervalSec: number;
+  rippleRadius: number;
+  outlets: readonly { from: Position3; to: Position3 }[];
 }
 
 export interface VerdantSprayConfig {
@@ -115,6 +123,28 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   );
   const waterPath = `${path}.waterAnimation`;
   const water = o.waterAnimation === undefined ? undefined : obj(o.waterAnimation, waterPath);
+  let drainage: VerdantDrainageConfig | undefined;
+  if (water?.drainage !== undefined) {
+    const drainagePath = `${waterPath}.drainage`;
+    const spec = obj(water.drainage, drainagePath);
+    const dropHeight = positiveNum(spec.dropHeight, `${drainagePath}.dropHeight`);
+    drainage = {
+      dropHeight,
+      pulseIntervalSec: positiveNum(spec.pulseIntervalSec, `${drainagePath}.pulseIntervalSec`),
+      rippleRadius: positiveNum(spec.rippleRadius, `${drainagePath}.rippleRadius`),
+      outlets: arr(spec.outlets, `${drainagePath}.outlets`).map((value, i) => {
+        const label = `${drainagePath}.outlets[${i}]`;
+        const outlet = obj(value, label);
+        const from = pointOf(outlet.from, `${label}.from`);
+        const to = pointOf(outlet.to, `${label}.to`);
+        const tipY = to.y + dropHeight;
+        if (from.y < tipY || (from.y === tipY && from.x === to.x && from.z === to.z)) {
+          throw new ConfigError(`${label}: ống cần kéo từ bồn đến phía trên máng`);
+        }
+        return { from, to };
+      }),
+    };
+  }
   const sprayPath = `${waterPath}.spray`;
   const spray = water?.spray === undefined ? undefined : obj(water.spray, sprayPath);
   const audioPath = `${waterPath}.audio`;
@@ -132,6 +162,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     ),
     valveCycleSec: positiveNum(water.valveCycleSec, `${waterPath}.valveCycleSec`),
     valveTravelDeg: positiveNum(water.valveTravelDeg, `${waterPath}.valveTravelDeg`),
+    drainage,
     spray: spray && {
       flightSec: positiveNum(spray.flightSec, `${sprayPath}.flightSec`),
       arcHeight: num(spray.arcHeight, `${sprayPath}.arcHeight`, { min: 0 }),

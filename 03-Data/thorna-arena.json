@@ -88,15 +88,35 @@
     { "module": "WaterValve", "x": -11.04, "y": -1.15, "z": -3.05, "yawDeg": 90, "scale": 1 },
     { "module": "WaterPump", "x": -11.04, "y": -1.15, "z": 1.47, "yawDeg": 90, "scale": 1 },
     { "module": "WaterTank", "x": -11.04, "y": -1.15, "z": 3.82, "yawDeg": 90, "scale": 1 },
+    { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": -6.65, "yawDeg": 90, "scale": 1 },
+    { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": -3.85, "yawDeg": 90, "scale": 1 },
+    { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": -1.05, "yawDeg": 90, "scale": 1 },
     { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": 1.75, "yawDeg": 90, "scale": 1 },
     { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": 4.55, "yawDeg": 90, "scale": 1 },
-    { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": 7.35, "yawDeg": 90, "scale": 1 }
+    { "module": "DrainChannel", "x": -12.62, "y": -1.15, "z": 7.35, "yawDeg": 90, "scale": 1 },
+    { "module": "DrainChannel", "x": -6.4, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
+    { "module": "DrainChannel", "x": -3.6, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
+    { "module": "DrainChannel", "x": -0.8, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
+    { "module": "DrainChannel", "x": 2.0, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
+    { "module": "DrainChannel", "x": 4.8, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 }
   ],
   "waterAnimation": {
     "flowMetersPerSec": 0.84,
     "pumpRevolutionsPerSec": 1.65,
     "valveCycleSec": 5,
     "valveTravelDeg": 105,
+    "drainage": {
+      "dropHeight": 0.35,
+      "pulseIntervalSec": 0.42,
+      "rippleRadius": 0.38,
+      "outlets": [
+        { "from": { "x": -6.74, "y": -0.53, "z": -11.44 }, "to": { "x": -6.74, "y": -0.974, "z": -13.3 } },
+        { "from": { "x": 1.86, "y": -0.53, "z": -11.44 }, "to": { "x": 1.86, "y": -0.974, "z": -13.3 } },
+        { "from": { "x": 5.66, "y": -0.53, "z": -11.44 }, "to": { "x": 5.66, "y": -0.974, "z": -13.3 } },
+        { "from": { "x": -10.64, "y": -0.53, "z": -5.94 }, "to": { "x": -12.62, "y": -0.974, "z": -5.94 } },
+        { "from": { "x": -10.32, "y": -0.53, "z": 1.89 }, "to": { "x": -12.62, "y": -0.974, "z": 1.89 } }
+      ]
+    },
     "spray": {
       "flightSec": 0.44,
       "arcHeight": 0.092,
