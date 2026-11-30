@@ -25,6 +25,15 @@ Mẫu:
 
 ---
 
+## 2026-11-30: Tích hợp đợt Verdant và âm thanh 3D vào main
+
+- **Nhánh:** `main`, fast-forward từ `bd8f185` đến `4b7dc25`. Mốc `origin/main` trước khi đẩy là `4270696`.
+- **Đã làm:** tích hợp mọi commit cục bộ, gồm cửa kỹ thuật Verdant, âm báo, âm chiến đấu, bảng Âm thanh và nhạc hai phòng (ST-22-19 đến ST-22-26).
+- **Quyết định:** giữ PR #9 trên nhánh nguồn để chuyển phần phù hợp theo [EP-21](stories/EP-21-chuyen-PR9.md). Dùng fast-forward để bảo toàn lịch sử.
+- **Kiểm:** 858 test game, lint, format, typecheck, build và docs-check đạt. Gói Verdant độc lập đạt 219 test và trùng checksum bản dựng. Chromium kiểm hai phòng, nhạc qua ba pha, cài đặt và chạm trên Pixel 7 ngang giả lập.
+- **Còn lại:** bỏ lượt đo theo yêu cầu. Quyết định G1 vẫn theo [cổng Prototype](05-Cong-Prototype.md).
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho nhà kính Verdant theo EP-22.
+
 ## 2026-11-30: ST-22-26, nhạc nền hai phòng 3D
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `b70583d`.
@@ -44,14 +53,3 @@ Mẫu:
 - **Kiểm:** 857 test, lint, format, build và docs-check đạt. Chromium kiểm bàn phím, lưu và tải lại, tắt tiếng, âm mẫu và chạm trên Pixel 7 ngang giả lập. [Ảnh và kết quả](qa/ST-22-25/README.md).
 - **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
 - **Tiếp theo:** nhạc nền và thanh Nhạc theo EP-12, song song asset Verdant theo EP-22.
-
-## 2026-11-30: ST-22-24, âm đổi pha, choáng và kết quả Thorna
-
-- **Nhánh:** `codex/verdant-service-assets`, nền `c69ebe6`.
-- **Mục tiêu:** bổ sung phản hồi âm khi trạng thái trận thay đổi.
-- **Đã làm:** bốn âm tạm cho đổi pha, choáng, thắng và thua. Nối thời điểm phát với bước mô phỏng rồi dùng nhóm âm chiến đấu hiện có.
-- **File chính:** `03-Data/thorna-arena.json`, `game/src/core/thorna-arena-config.ts`, `game/src/prototype3d/main.ts`, `game/src/prototype3d/verdant-audio.ts`.
-- **Quyết định:** âm kết quả nằm trong hoạt ảnh kết trận hiện có. Giữ âm trúng và âm ra đòn ở bước kết thúc hợp lệ (QB-30).
-- **Kiểm:** 854 test, lint, format, build và docs-check đạt. Chromium kiểm đổi pha, choáng, thắng, thua, tạm dừng, chơi lại và cảnh quan dự phòng. [Ảnh và video](qa/ST-22-24/README.md).
-- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
-- **Tiếp theo:** tiếp tục các mục âm lượng và tắt tiếng của bản 3D theo EP-12, cùng asset Verdant theo EP-22.
