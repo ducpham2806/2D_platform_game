@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan, hệ nước và cụm cửa kỹ thuật Verdant. 3.572 tam giác, khoảng 227 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan, hệ nước, cửa và lối kỹ thuật, cụm sang chậu Verdant. 5.372 tam giác, khoảng 345 KiB. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -57,6 +57,8 @@ Mép vòi tưới tại X=±0,94, Y=1,065 và Z=+0,43 trong mô-đun ống. Khi 
 Hai cánh `ServiceLeafLeft` và `ServiceLeafRight` lấy tư thế đóng trong GLB. Runtime trượt mỗi cánh theo X cục bộ vào hốc hai bên. `serviceAnimation` đặt quãng trượt và thời gian đóng. Vật liệu `Service lens` trên cửa và tủ đổi độ sáng cùng chuyển động. [Ảnh và video cửa chạy trong trận](../../04-Dev-Plan/qa/ST-22-20/README.md).
 
 `PottingBench`, `NurseryRack` và `NurseryCart` lấy gốc giữa chân hoặc bánh tại Y=0, hướng mặt về +Z. Ba mô-đun cao lần lượt 1,40 m, 2,11 m và 1,08 m ở tỉ lệ 1. Bàn và kệ dùng chung hình khay, xe đẩy có khay cây non và tay nắm. Dựng lại bằng script cảnh quan với hình học trong [build_verdant_nursery.py](build_verdant_nursery.py). [Ảnh cụm sang chậu trong trận](../../04-Dev-Plan/qa/ST-22-27/README.md).
+
+`ServiceSlab` lấy gốc ở đáy, rộng 2,90 m theo X và ghép mỗi 3,60 m theo Z. Mặt kê đạo cụ cao 0,10 m. `ServiceGuardrail` dài theo X cục bộ và cao 0,81 m tính từ chân. `SupplyCase` lấy gốc giữa chân thùng, tay xách hướng +Z. Dựng lại cùng GLB cảnh quan với [build_verdant_walkway.py](build_verdant_walkway.py). [Ảnh lối kỹ thuật trong trận](../../04-Dev-Plan/qa/ST-22-28/README.md).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py

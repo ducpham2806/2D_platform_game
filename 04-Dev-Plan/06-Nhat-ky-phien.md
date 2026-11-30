@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-28, lối kỹ thuật phía đông Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `b508c08`.
+- **Mục tiêu:** nối cụm sang chậu thành một lối kỹ thuật với các mô-đun dùng lại được.
+- **Đã làm:** dựng tấm nền, lan can thấp và thùng vật tư rồi xuất cùng GLB cảnh quan. Ghép bốn tấm dọc vách đông và kê các đạo cụ lên mặt nền.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_walkway.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** đặt lan can ngoài mép nền và chừa khoảng mở cạnh xe đẩy. Giữ lối kỹ thuật trong lớp cảnh quan.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm GLB, góc chơi máy tính, Pixel 7 ngang giả lập, phông dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-28/README.md).
+- **Còn lại:** bỏ lượt đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset dùng lại được cho nhà kính Verdant.
+
 ## 2026-11-30: ST-22-27, cụm sang chậu Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, từ `main` và `origin/main` tại `09a3b02`.
@@ -43,14 +54,4 @@ Mẫu:
 - **Quyết định:** giữ PR #9 trên nhánh nguồn để chuyển phần phù hợp theo [EP-21](stories/EP-21-chuyen-PR9.md). Dùng fast-forward để bảo toàn lịch sử.
 - **Kiểm:** 858 test game, lint, format, typecheck, build và docs-check đạt. Gói Verdant độc lập đạt 219 test và trùng checksum bản dựng. Chromium kiểm hai phòng, nhạc qua ba pha, cài đặt và chạm trên Pixel 7 ngang giả lập.
 - **Còn lại:** bỏ lượt đo theo yêu cầu. Quyết định G1 vẫn theo [cổng Prototype](05-Cong-Prototype.md).
-- **Tiếp theo:** tiếp tục asset tái sử dụng cho nhà kính Verdant theo EP-22.
-
-## 2026-11-30: ST-22-26, nhạc nền hai phòng 3D
-
-- **Nhánh:** `codex/verdant-service-assets`, nền `b70583d`.
-- **Đã làm:** nhạc riêng cho Trạm phản lực, ba lớp đồng bộ cho Thorna và thanh Nhạc lưu qua `cv.audio`. Nhạc hạ lúc báo đòn và tạm dừng. Mất tiêu điểm ngưng cả Web Audio.
-- **File chính:** `03-Data/audio.json`, `05-Assets/prototype-3d/build_music.py`, `game/public/assets/audio/`, `game/src/prototype3d/room-music.ts` và `verdant-audio.ts`.
-- **Quyết định:** phối nhạc tổng hợp nguyên bản, đóng gói bằng M4A/AAC. Nạp nhạc sau thao tác bắt đầu, dùng âm hiệu ứng nếu tệp nhạc lỗi.
-- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Chromium kiểm ba pha, choáng, báo đòn, tạm dừng, kết trận, chơi lại, chạm chỉnh và lỗi nạp. [Ảnh và video](qa/ST-22-26/README.md).
-- **Còn lại:** bỏ lượt đo theo yêu cầu. Các bản nhạc menu và kết quả theo EP-12.
 - **Tiếp theo:** tiếp tục asset tái sử dụng cho nhà kính Verdant theo EP-22.

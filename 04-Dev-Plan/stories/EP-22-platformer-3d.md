@@ -26,6 +26,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-25 | Cài đặt âm thanh, âm mẫu và tắt tiếng nhanh trong bản 3D | Có bản thử cho bốn nhóm âm đang dùng |
 | ST-22-26 | Nhạc Trạm phản lực, nhạc boss ba lớp và thanh Nhạc | Có bản thử trong game |
 | ST-22-27 | Bàn sang chậu, kệ khay ươm và xe đẩy cây non Verdant | Có bản thử trong game |
+| ST-22-28 | Nền ghép, lan can và thùng vật tư cho lối kỹ thuật Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -190,3 +191,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Đặt ba mô-đun dọc lối kỹ thuật phía đông, bên ngoài vách sàn đấu. Kiểm cả góc máy tính và màn ngang khi Thorna báo Gai Quạt.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-27/README.md).
+
+## ST-22-28 · Lối kỹ thuật phía đông Verdant
+
+- [x] Có ba mô-đun Blender và GLB cho tấm nền, lan can thấp và thùng vật tư có tay xách.
+- [x] Ghép bốn tấm dưới cụm sang chậu, chừa khoảng mở cạnh xe đẩy. Đặt thùng vật tư và đèn trên nền, bên ngoài vách đông của sàn đấu.
+- [x] Kiểm tại góc chơi máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-28/README.md).

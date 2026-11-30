@@ -4,6 +4,16 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-26, nhạc nền hai phòng 3D
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `b70583d`.
+- **Đã làm:** nhạc riêng cho Trạm phản lực, ba lớp đồng bộ cho Thorna và thanh Nhạc lưu qua `cv.audio`. Nhạc hạ lúc báo đòn và tạm dừng. Mất tiêu điểm ngưng cả Web Audio.
+- **File chính:** `03-Data/audio.json`, `05-Assets/prototype-3d/build_music.py`, `game/public/assets/audio/`, `game/src/prototype3d/room-music.ts` và `verdant-audio.ts`.
+- **Quyết định:** phối nhạc tổng hợp nguyên bản, đóng gói bằng M4A/AAC. Nạp nhạc sau thao tác bắt đầu, dùng âm hiệu ứng nếu tệp nhạc lỗi.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Chromium kiểm ba pha, choáng, báo đòn, tạm dừng, kết trận, chơi lại, chạm chỉnh và lỗi nạp. [Ảnh và video](../qa/ST-22-26/README.md).
+- **Còn lại:** bỏ lượt đo theo yêu cầu. Các bản nhạc menu và kết quả theo EP-12.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho nhà kính Verdant theo EP-22.
+
 ## 2026-11-30: ST-22-25, cài đặt âm thanh 3D
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `93eb285`.
