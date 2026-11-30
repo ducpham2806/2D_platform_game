@@ -23,6 +23,9 @@ export const VERDANT_MODULES = [
   'ServiceSlab',
   'ServiceGuardrail',
   'SupplyCase',
+  'FernCluster',
+  'BroadleafCluster',
+  'GroundcoverPatch',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 

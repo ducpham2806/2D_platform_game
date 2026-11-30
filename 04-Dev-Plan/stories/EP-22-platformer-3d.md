@@ -27,6 +27,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-26 | Nhạc Trạm phản lực, nhạc boss ba lớp và thanh Nhạc | Có bản thử trong game |
 | ST-22-27 | Bàn sang chậu, kệ khay ươm và xe đẩy cây non Verdant | Có bản thử trong game |
 | ST-22-28 | Nền ghép, lan can và thùng vật tư cho lối kỹ thuật Verdant | Có bản thử trong game |
+| ST-22-29 | Bộ cây tầng thấp của nhà kính Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -199,3 +200,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm tại góc chơi máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-28/README.md).
+
+## ST-22-29 · Cây tầng thấp Verdant
+
+- [x] Có ba mô-đun dựng riêng trong Blender và GLB gồm dương xỉ, bụi lá bản rộng và thảm lá.
+- [x] Bố trí mười cụm quanh mép nhà kính, bên ngoài sàn đấu và lối kỹ thuật phía đông.
+- [x] Kiểm từng mẫu ở cùng tỉ lệ và xem bố cục trong trận trên máy tính và màn ngang giả lập.
+
+[Ảnh ba mẫu và kết quả kiểm](../qa/ST-22-29/README.md).

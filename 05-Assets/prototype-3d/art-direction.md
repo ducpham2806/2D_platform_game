@@ -21,6 +21,7 @@
 - **Cụm cửa Verdant:** cánh đôi có nẹp chéo, tủ điều khiển với ô hiển thị nhỏ và đèn cột thấp. Thân dùng thép xanh xám. Mặt đèn xanh dịu `#93C7BE` đặt ngoài sàn đấu để dành màu cam và tím cho vùng báo đòn.
 - **Cụm sang chậu Verdant:** mặt bàn màu xám be `#AEAB8F`, kệ thép ba tầng có khoảng hở và xe đẩy thấp có tay nắm. Khay có viền nhạt, đất sẫm và lá nhỏ. Đặt ngoài vách sàn để giữ đường viền của bục đáp và vùng báo đòn rõ ràng.
 - **Lối kỹ thuật Verdant:** ghép tấm nền bê tông xanh xám `#4B5C53` có khe nối. Lan can hai thanh và thùng vật tư thấp hơn mặt sàn đấu. Chừa khoảng mở cạnh xe đẩy.
+- **Cây tầng thấp Verdant:** dương xỉ xòe lá kép theo cung, bụi lá bản rộng có cuống vươn lên, thảm lá mọc thành cụm sát đất. Phối xanh lá trầm `#416551` và xanh ngọc xỉn `#568879` quanh chân cây và cạnh ngoài lối kỹ thuật.
 
 ## Quy cách bàn giao
 

@@ -15,6 +15,9 @@ from build_verdant_nursery import (
     NURSERY_PALETTE, make_nursery_cart, make_nursery_rack, make_potting_bench,
 )
 from build_verdant_service import SERVICE_PALETTE, make_service_cabinet, make_service_gate, make_service_lamp
+from build_verdant_understory import (
+    UNDERSTORY_PALETTE, make_broadleaf_cluster, make_fern_cluster, make_groundcover_patch,
+)
 from build_verdant_walkway import (
     WALKWAY_PALETTE, make_service_guardrail, make_service_slab, make_supply_case,
 )
@@ -24,6 +27,7 @@ PALETTE = {
     **SERVICE_PALETTE,
     **NURSERY_PALETTE,
     **WALKWAY_PALETTE,
+    **UNDERSTORY_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -336,6 +340,9 @@ def build():
         (make_service_slab(), (-4.7, -10.1, 0)),
         (make_service_guardrail(), (-0.8, -10.1, 0)),
         (make_supply_case(), (1.95, -10.1, 0)),
+        (make_fern_cluster(), (-6.8, -13.0, 0)),
+        (make_broadleaf_cluster(), (-4.0, -13.0, 0)),
+        (make_groundcover_patch(), (-1.0, -13.0, 0)),
     ):
         root = part.create(materials)
         root.location = location
@@ -347,9 +354,9 @@ def build():
         for area in screen.areas:
             if area.type == "VIEW_3D":
                 view = area.spaces.active
-                view.region_3d.view_location = (-1.65, -3.50, 2.55)
+                view.region_3d.view_location = (-1.65, -4.65, 2.55)
                 view.region_3d.view_rotation = Vector((-3, 8, -3)).to_track_quat("-Z", "Y")
-                view.region_3d.view_distance = 19
+                view.region_3d.view_distance = 21
                 view.shading.color_type = "MATERIAL"
 
     bpy.context.preferences.filepaths.save_version = 0

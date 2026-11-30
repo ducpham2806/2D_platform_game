@@ -4,6 +4,15 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: Tích hợp đợt Verdant và âm thanh 3D vào main
+
+- **Nhánh:** `main`, fast-forward từ `bd8f185` đến `4b7dc25`. Mốc `origin/main` trước khi đẩy là `4270696`.
+- **Đã làm:** tích hợp mọi commit cục bộ, gồm cửa kỹ thuật Verdant, âm báo, âm chiến đấu, bảng Âm thanh và nhạc hai phòng (ST-22-19 đến ST-22-26).
+- **Quyết định:** giữ PR #9 trên nhánh nguồn để chuyển phần phù hợp theo [EP-21](../stories/EP-21-chuyen-PR9.md). Dùng fast-forward để bảo toàn lịch sử.
+- **Kiểm:** 858 test game, lint, format, typecheck, build và docs-check đạt. Gói Verdant độc lập đạt 219 test và trùng checksum bản dựng. Chromium kiểm hai phòng, nhạc qua ba pha, cài đặt và chạm trên Pixel 7 ngang giả lập.
+- **Còn lại:** bỏ lượt đo theo yêu cầu. Quyết định G1 vẫn theo [cổng Prototype](../05-Cong-Prototype.md).
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho nhà kính Verdant theo EP-22.
+
 ## 2026-11-30: ST-22-26, nhạc nền hai phòng 3D
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `b70583d`.

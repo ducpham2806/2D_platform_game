@@ -24,6 +24,7 @@
 - Trạm phản lực có nhạc riêng. Trận Thorna dùng ba lớp vào theo pha, với thanh Nhạc trong bảng Âm thanh. [ST-22-26](stories/EP-22-platformer-3d.md), [video và kết quả kiểm](qa/ST-22-26/README.md).
 - Lối kỹ thuật Verdant có bàn sang chậu, kệ khay ươm và xe đẩy cây non. [ST-22-27](stories/EP-22-platformer-3d.md), [ảnh PC và màn ngang](qa/ST-22-27/README.md).
 - Nền ghép, lan can thấp và thùng vật tư tạo thành lối kỹ thuật phía đông quanh cụm sang chậu. [ST-22-28](stories/EP-22-platformer-3d.md), [ảnh trong trận](qa/ST-22-28/README.md).
+- Dương xỉ, bụi lá bản rộng và thảm lá phủ các dải đất cạnh lối kỹ thuật và chân cây. [ST-22-29](stories/EP-22-platformer-3d.md), [ảnh mẫu và trong trận](qa/ST-22-29/README.md).
 
 ## Việc đang chờ
 

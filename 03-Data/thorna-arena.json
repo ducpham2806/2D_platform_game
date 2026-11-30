@@ -116,7 +116,17 @@
     { "module": "NurseryRack", "x": 9.67, "y": -1.05, "z": -8.38, "yawDeg": 67, "scale": 1 },
     { "module": "NurseryCart", "x": 9.69, "y": -1.05, "z": -1.40, "yawDeg": 62, "scale": 1 },
     { "module": "SupplyCase", "x": 9.67, "y": -1.05, "z": 0.66, "yawDeg": 26, "scale": 1 },
-    { "module": "SupplyCase", "x": 10.86, "y": -1.05, "z": 1.24, "yawDeg": 14, "scale": 0.78 }
+    { "module": "SupplyCase", "x": 10.86, "y": -1.05, "z": 1.24, "yawDeg": 14, "scale": 0.78 },
+    { "module": "FernCluster", "x": 12.65, "y": -1.15, "z": -5.84, "yawDeg": 42, "scale": 0.94 },
+    { "module": "FernCluster", "x": 10.77, "y": -1.15, "z": -12.64, "yawDeg": 11, "scale": 1.09 },
+    { "module": "FernCluster", "x": -14.01, "y": -1.15, "z": -3.32, "yawDeg": 35, "scale": 0.90 },
+    { "module": "BroadleafCluster", "x": 12.87, "y": -1.15, "z": -8.97, "yawDeg": -14, "scale": 1.05 },
+    { "module": "BroadleafCluster", "x": 12.68, "y": -1.15, "z": 0.59, "yawDeg": 14, "scale": 0.84 },
+    { "module": "BroadleafCluster", "x": -11.22, "y": -1.15, "z": -13.93, "yawDeg": 62, "scale": 1.03 },
+    { "module": "GroundcoverPatch", "x": 12.53, "y": -1.15, "z": -3.01, "yawDeg": -18, "scale": 0.91 },
+    { "module": "GroundcoverPatch", "x": 12.21, "y": -1.15, "z": -10.68, "yawDeg": 81, "scale": 0.90 },
+    { "module": "GroundcoverPatch", "x": -13.79, "y": -1.15, "z": 2.75, "yawDeg": 90, "scale": 1.10 },
+    { "module": "GroundcoverPatch", "x": -8.72, "y": -1.15, "z": -15.09, "yawDeg": 12, "scale": 0.94 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "waterAnimation": {
