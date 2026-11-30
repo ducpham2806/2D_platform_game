@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import type { VerdantWaterAnimation } from '../core/thorna-arena-config';
+import { VerdantSpray } from './verdant-spray';
 
 const FORWARD = new THREE.Vector3(0, 0, 1);
 const FULL_TURN = Math.PI * 2;
@@ -8,6 +9,7 @@ type Pivot = { node: THREE.Object3D; rest: THREE.Quaternion };
 
 export class VerdantWaterEffects {
   readonly surface: THREE.ShaderMaterial;
+  readonly spray: VerdantSpray | undefined;
   private readonly elapsed = { value: 0 };
   private readonly pumps: Pivot[] = [];
   private readonly valves: Pivot[] = [];
@@ -15,6 +17,7 @@ export class VerdantWaterEffects {
   private readonly valveTravel: number;
 
   constructor(private readonly settings: VerdantWaterAnimation) {
+    this.spray = settings.spray?.jets.length ? new VerdantSpray(settings.spray) : undefined;
     this.valveTravel = THREE.MathUtils.degToRad(settings.valveTravelDeg);
     this.surface = new THREE.ShaderMaterial({
       fog: true,
@@ -74,6 +77,7 @@ export class VerdantWaterEffects {
 
   update(elapsed: number) {
     this.elapsed.value = elapsed;
+    this.spray?.update(elapsed);
     const pumpAngle = ((elapsed * this.settings.pumpRevolutionsPerSec) % 1) * FULL_TURN;
     this.turn.setFromAxisAngle(FORWARD, pumpAngle);
     for (const { node, rest } of this.pumps) node.quaternion.copy(rest).multiply(this.turn);

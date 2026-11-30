@@ -7,6 +7,7 @@ import { PrototypeInput } from './input';
 import { RoomMeasurement } from './measurement';
 import { loadModels, loadVerdantScenery } from './models';
 import { loadThornaAsset } from './thorna-asset';
+import { VerdantAudio } from './verdant-audio';
 import { PrototypeView } from './view';
 import './style.css';
 
@@ -79,6 +80,7 @@ let world: PrototypeRoom | undefined;
 let arenaConfig: ThornaArenaConfig | undefined;
 let clock: FixedStep | undefined;
 let view: PrototypeView | undefined;
+let verdantAudio: VerdantAudio | undefined;
 let toastUntil = 0;
 let lastObjective: Objective3 | undefined;
 let lastFrame = 0;
@@ -116,6 +118,8 @@ function phaseTo(value: Phase, error?: string) {
   clock?.reset();
   measurement?.breakFrames();
   const live = value === 'playing';
+  verdantAudio?.setPlaying(live);
+  if (live && world) verdantAudio?.listenAt(world.position);
   liveStats.hidden = !(live || value === 'paused' || value === 'finished');
   mission.hidden = !live;
   pause.hidden = !live;
@@ -218,6 +222,8 @@ function frame(now: number) {
       }
     }
 
+    verdantAudio?.listenAt(world.position);
+
     setText(time, labelTime(world.elapsed));
     setText(checkpoints, `${world.checkpoint + 1}/${world.config.checkpoints.length}`);
     if (world instanceof ThornaRoom) updateArenaHud(world);
@@ -318,6 +324,15 @@ async function boot() {
         }
       : undefined;
     view = new PrototypeView(canvas, world.config, models, low, arenaView);
+    const water = arenaConfig?.waterAnimation;
+    if (arenaConfig && scenery && water?.audio) {
+      verdantAudio = new VerdantAudio(
+        water.audio,
+        arenaConfig.scenery,
+        arenaConfig.room.camera.yawDeg,
+        water.pumpRevolutionsPerSec,
+      );
+    }
     measurement?.setFallback(
       arenaMode && !gray && (!thorna || models?.terrain !== 'verdant' || !scenery),
     );

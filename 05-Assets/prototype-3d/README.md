@@ -44,6 +44,8 @@ blender --background --python 05-Assets/prototype-3d/build_verdant_kit.py
 
 Giữ tên `PumpRotor` và `ValveHandwheel` cùng trục quay +Z khi chỉnh nguồn. Three.js quay hai bộ phận từ đồng hồ trận. Vật liệu `Drain water` nhận shader với gợn chảy theo −X cục bộ và nối pha giữa các đoạn máng. Sửa tốc độ và chu kỳ trong trường `waterAnimation` của [thorna-arena.json](../../03-Data/thorna-arena.json). [Video hiệu ứng trong trận](verdant-nuoc-chay-trong-tran.webm).
 
+Mép vòi tưới tại X=±0,94, Y=1,065 và Z=+0,43 trong mô-đun ống. Khi dời vòi hoặc bồn trong đấu trường, chỉnh cặp điểm thế giới `from` và `to` trong `waterAnimation.spray.jets`. Điểm `to` nằm vừa trên lớp đất của bồn. Tiếng nước và tiếng bơm được tạo bằng Web Audio khi bắt đầu trận. [Video có tiếng trong đấu trường](verdant-voi-tuoi-va-am-thanh.webm).
+
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py
 ```

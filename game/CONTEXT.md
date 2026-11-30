@@ -31,6 +31,8 @@ Verdant nạp `verdant-kit.glb` với bốn mô-đun dùng chung quy ước củ
 
 `verdant-water.ts` cập nhật shader mặt nước, rô-to máy bơm và tay van theo thời gian trong trận. Shader dùng tọa độ thế giới dọc máng để các đoạn thẳng nối tiếp có cùng pha. Các đạo cụ động giữ điểm xoay từ GLB, dừng cùng trận và về pha ban đầu khi chơi lại. [Video hiệu ứng](../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).
 
+`verdant-spray.ts` gom vệt phun và giọt bắn vào hai lô hình học theo cặp vòi–bồn trong `waterAnimation.spray`. `verdant-audio.ts` tạo hai vòng âm và đặt nguồn tại các đoạn máng và máy bơm. Âm thanh bắt đầu bằng thao tác vào trận, giảm theo khoảng cách từ Kai và dừng khi tạm dừng hoặc kết thúc. [Video có tiếng](../05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

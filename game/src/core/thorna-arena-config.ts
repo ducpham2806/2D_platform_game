@@ -27,6 +27,20 @@ export interface VerdantWaterAnimation {
   pumpRevolutionsPerSec: number;
   valveCycleSec: number;
   valveTravelDeg: number;
+  spray: VerdantSprayConfig | undefined;
+  audio: VerdantAudioConfig | undefined;
+}
+
+export interface VerdantSprayConfig {
+  flightSec: number;
+  arcHeight: number;
+  jets: readonly { from: Position3; to: Position3 }[];
+}
+
+export interface VerdantAudioConfig {
+  waterGain: number;
+  pumpGain: number;
+  referenceDistance: number;
 }
 
 interface AttackTiming {
@@ -101,6 +115,15 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   );
   const waterPath = `${path}.waterAnimation`;
   const water = o.waterAnimation === undefined ? undefined : obj(o.waterAnimation, waterPath);
+  const sprayPath = `${waterPath}.spray`;
+  const spray = water?.spray === undefined ? undefined : obj(water.spray, sprayPath);
+  const audioPath = `${waterPath}.audio`;
+  const audio = water?.audio === undefined ? undefined : obj(water.audio, audioPath);
+  const gain = (value: unknown, label: string) => {
+    const level = num(value, label, { min: 0 });
+    if (level > 1) throw new ConfigError(`${label}: âm lượng phải ≤ 1`);
+    return level;
+  };
   const waterAnimation = water && {
     flowMetersPerSec: positiveNum(water.flowMetersPerSec, `${waterPath}.flowMetersPerSec`),
     pumpRevolutionsPerSec: positiveNum(
@@ -109,6 +132,20 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     ),
     valveCycleSec: positiveNum(water.valveCycleSec, `${waterPath}.valveCycleSec`),
     valveTravelDeg: positiveNum(water.valveTravelDeg, `${waterPath}.valveTravelDeg`),
+    spray: spray && {
+      flightSec: positiveNum(spray.flightSec, `${sprayPath}.flightSec`),
+      arcHeight: num(spray.arcHeight, `${sprayPath}.arcHeight`, { min: 0 }),
+      jets: arr(spray.jets, `${sprayPath}.jets`).map((value, i) => {
+        const label = `${sprayPath}.jets[${i}]`;
+        const jet = obj(value, label);
+        return { from: pointOf(jet.from, `${label}.from`), to: pointOf(jet.to, `${label}.to`) };
+      }),
+    },
+    audio: audio && {
+      waterGain: gain(audio.waterGain, `${audioPath}.waterGain`),
+      pumpGain: gain(audio.pumpGain, `${audioPath}.pumpGain`),
+      referenceDistance: positiveNum(audio.referenceDistance, `${audioPath}.referenceDistance`),
+    },
   };
   const radius = bossNumber('radius');
   const playerMaxHp = bossNumber('playerMaxHp');

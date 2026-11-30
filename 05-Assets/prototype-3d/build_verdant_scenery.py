@@ -162,7 +162,7 @@ def make_irrigation_pipe():
         x = side * 0.94
         pipe.stem([(x, 0, 0), (x, 0, 0.16), (x, 0, 0.82)],
                   (0.18, 0.10, 0.082), "Frame mount", sides=6)
-        pipe.stem([(x, 0, 0.91), (x, -0.26, 0.90), (x, -0.37, 0.78)],
+        pipe.stem([(x, 0, 0.91), (x, -0.24, 1.11), (x, -0.43, 1.065)],
                   (0.075, 0.057, 0.050), "Irrigation fittings", sides=6)
     return pipe
 

@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-12, bồn ươm và hệ tưới Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `3463b30`.
+- **Đã làm:** thêm bồn ươm cây non, ống có mặt bích và van tay quay vào nguồn Blender và GLB cảnh quan. Toàn bộ GLB có 1.872 tam giác, 123.360 byte.
+- **Bố trí:** đặt 5 bồn, 7 đoạn ống và 2 van theo hai cạnh nhà kính trong `03-Data/thorna-arena.json`. Ghép đầu ống và van theo cùng tâm nối. Dùng lớp vẽ lặp hiện có.
+- **Quyết định:** hệ tưới là đạo cụ cảnh quan ngoài sàn đấu.
+- **Bản chạy:** `npm run build` đạt và lưu ảnh trong trận. Bỏ lượt QA theo yêu cầu. [Ảnh hệ tưới](../../05-Assets/prototype-3d/verdant-tuoi-trong-tran.png).
+
 ## 2026-11-30: ST-22-11, cảnh quan nhà kính Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `6c9dcee`.

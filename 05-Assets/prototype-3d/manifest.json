@@ -168,7 +168,7 @@
         "up": "+Y",
         "forward": "+Z",
         "triangles": 3010,
-        "bytes": 191368,
+        "bytes": 191364,
         "textures": 0,
         "mesh_primitives": 40,
         "clips": [],
@@ -188,7 +188,7 @@
         "technical_checks_passed": false,
         "native_scale_reviewed": false,
         "in_engine_reviewed": false,
-        "preview": "05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm"
+        "preview": "05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm"
       }
     }
   ]

@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-15, vòi tưới và âm thanh Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `376a975`.
+- **Đã làm:** chỉnh đầu vòi trong Blender/GLB, thêm tám tia cong vào năm bồn và giọt bắn khi chạm đất. Điểm đầu và cuối nằm trong `waterAnimation.spray`.
+- **Âm thanh:** tạo vòng tiếng nước và mô-tơ bằng Web Audio. Nguồn đặt tại máng và bơm, suy giảm theo khoảng cách từ Kai. Khởi động bằng thao tác vào trận và dừng theo trạng thái chơi.
+- **Quyết định:** các tia là hiệu ứng cảnh quan và dùng cùng đồng hồ trận với mặt nước.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video có tiếng](../05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm).
+
 ## 2026-11-30: ST-22-14, nước chảy và hoạt ảnh hệ tưới Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `e5ef51e`.
@@ -40,11 +48,3 @@ Mẫu:
 - **Bố trí:** ghép bể với máy bơm và tuyến ống tưới phía tây, đặt ba đoạn máng liền nhau. Dời một bồn ươm và một cây để chừa khoảng cho cụm mới.
 - **Quyết định:** mô-đun là cảnh quan ngoài sàn đấu, mặt nước trong máng dùng hình học tĩnh.
 - **Bản chạy:** `npm run build` đạt, lưu ảnh trong trận. Bỏ lượt QA theo yêu cầu. [Ảnh cụm bơm và máng](../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).
-
-## 2026-11-30: ST-22-12, bồn ươm và hệ tưới Verdant
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `3463b30`.
-- **Đã làm:** thêm bồn ươm cây non, ống có mặt bích và van tay quay vào nguồn Blender và GLB cảnh quan. Toàn bộ GLB có 1.872 tam giác, 123.360 byte.
-- **Bố trí:** đặt 5 bồn, 7 đoạn ống và 2 van theo hai cạnh nhà kính trong `03-Data/thorna-arena.json`. Ghép đầu ống và van theo cùng tâm nối. Dùng lớp vẽ lặp hiện có.
-- **Quyết định:** hệ tưới là đạo cụ cảnh quan ngoài sàn đấu.
-- **Bản chạy:** `npm run build` đạt và lưu ảnh trong trận. Bỏ lượt QA theo yêu cầu. [Ảnh hệ tưới](../05-Assets/prototype-3d/verdant-tuoi-trong-tran.png).

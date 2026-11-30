@@ -10,6 +10,7 @@
 - Bồn ươm, ống tưới và van tay quay đã đặt dọc hai cạnh nhà kính. [ST-22-12](stories/EP-22-platformer-3d.md), [ảnh hệ tưới](../05-Assets/prototype-3d/verdant-tuoi-trong-tran.png).
 - Bể chứa và máy bơm nối vào tuyến tưới phía tây, với máng thoát chạy dọc lối kỹ thuật. [ST-22-13](stories/EP-22-platformer-3d.md), [ảnh cụm bơm](../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).
 - Nước chảy trong máng, rô-to bơm quay và hai van chuyển động lệch nhịp trong trận. [ST-22-14](stories/EP-22-platformer-3d.md), [video](../05-Assets/prototype-3d/verdant-nuoc-chay-trong-tran.webm).
+- Vòi phun vào bồn ươm. Tiếng từ máng nước và máy bơm nghe rõ hơn khi Kai tiến lại gần. [ST-22-15](stories/EP-22-platformer-3d.md), [video có tiếng](../05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm).
 
 ## Việc đang chờ
 
