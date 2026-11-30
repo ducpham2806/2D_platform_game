@@ -12,6 +12,7 @@
 | ST-22-05 | Pipeline model glTF (Kai, kẻ địch, boss), hoạt ảnh xương, ngân sách tam giác/kết cấu | 22-03 | chưa ước lượng | Chưa |
 | ST-22-06 | Phòng thử 3D platformer và asset mẫu Kai, kit địa hình | Người dùng chọn thử 3D | 1 phiên | DONE (23/11/2026) |
 | ST-22-07 | Đo tải, FPS và khả năng đọc điểm đáp của phòng 3D trên điện thoại thật | 22-06, điện thoại cùng Wi-Fi | 1 phiên + người chơi | Đang làm |
+| ST-22-08 | Asset thử Thorna low-poly trong demo Verdant 2.5D | 22-01, đặc tả Stage 1 mục 5 | 1 phiên | DONE (bản thử, 30/11/2026) |
 
 ## ST-22-01: Demo 2.5D
 
@@ -39,3 +40,13 @@ Chạy `npm run dev` trong `game/` và mở `/prototype-3d.html`. Thêm `?gray=1
 - [x] Bản đo ghi từ lúc mở trang đến khung 3D đầu tiên và FPS trong lượt chơi. Loại thời gian tạm dừng và tab ẩn.
 - [x] Biểu mẫu ghi mẫu máy, trình duyệt, mức chất lượng, nhận xét về điểm đáp và số lần rơi theo đoạn.
 - [ ] Chạy ít nhất một lượt trên điện thoại thật. [Quy trình và kết quả kiểm bộ đo](../qa/ST-22-07/README.md).
+
+## ST-22-08: Asset thử Thorna low-poly
+
+Người chơi cần nhận ra Warden thực vật có lõi máy và phân biệt được lúc chuẩn bị ra đòn ở góc nhìn của demo. Đặc tả Stage 1 mục 5 giữ các dấu hiệu Gai Quạt, Dây Quất, Rễ Trồi và Hoa Nở. `StageWorld` tiếp tục xác định đòn và va chạm. ADR-003 đang ở trạng thái Proposed, gói này là asset thử trong demo.
+
+- [x] Nguồn Blender, GLB, định hướng hình khối và manifest nêu xuất xứ, gốc chân và điểm xoay.
+- [x] GLB mặc định trong demo, với tán lá, dây leo và lõi đổi theo trạng thái. Demo tự chơi khởi tạo lại boss và có hình dựng sẵn khi GLB không tải được.
+- [x] QA độc lập (`studio_qa`) kiểm trong Chromium lúc vào đấu, báo Gai Quạt, tự chơi lại và ép lỗi tải GLB. [Ảnh và kết quả QA](../qa/ST-22-08/README.md).
+
+**Tệp:** `05-Assets/prototype-3d/`, `game/public/assets/prototype3d/thorna.glb`, `game/src/demo25d/`, `game/tests/demo25d.test.ts`, `04-Dev-Plan/qa/ST-22-08/`.

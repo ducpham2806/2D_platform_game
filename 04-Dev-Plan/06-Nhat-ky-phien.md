@@ -25,6 +25,16 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-08, Thorna low-poly trong demo Verdant 2.5D
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền refactor `8a3ca7f`.
+- **Mục tiêu:** dùng Game Studio Agent theo O-W-R để dựng và kiểm một asset boss ở kích thước trong game.
+- **Đã làm:** hai Worker dựng nguồn Blender và GLB của Thorna, nối điểm xoay và màu lõi với trạng thái boss trong demo. Asset có 1.668 tam giác, 107,1 KiB. Demo dùng lại model khi tự phát lại và có hình khối dự phòng khi tải lỗi.
+- **File chính:** `05-Assets/prototype-3d/`, `game/src/demo25d/`, [ảnh và quy trình QA](qa/ST-22-08/README.md).
+- **Quyết định:** gói thử theo ADR-003 Proposed. Giữ luật đòn và va chạm từ StageWorld. Bục bên phải che một phần tán khi boss đứng dưới.
+- **Kiểm tra:** Reviewer độc lập kiểm Chromium desktop, Pixel 7 ngang giả lập, tự chơi lại và lỗi 404. 831/831 test, lint, format, build, docs-check và smoke gate-flow đều đạt.
+- **Tiếp theo:** duyệt tạo hình Thorna và dùng manifest cho gói asset thử tiếp theo. ST-22-07 vẫn chờ điện thoại thật.
+
 ## 2026-11-30: Rà soát và refactor vòng lặp game, báo cáo MVP
 
 - **Nhánh:** `codex/refactor-cyber-vanguard`, từ mốc `origin/main` đã có trong repo ở `4270696`. Mốc này có phòng Lumen, bản sửa lưu và gói QA Verdant 3D.
@@ -43,12 +53,3 @@ Mẫu:
 - **Đã làm:** mã V-B/V-C/Bramble/V-D, fixture, asset thử và hướng dẫn chạy riêng tại `qa/cyber-verdant-3d-rehearsal/README.md`. Chỉ đổi hai đường test đọc GLB về cùng nguồn đóng gói; không sửa mã trò chơi.
 - **Kiểm:** 219/219 test, TypeScript strict và 23 tệp dựng lại khớp bản thử. Main không có tệp nào trùng cây QA mới; Kai giữ đúng dữ liệu đang có. Giữ lịch sử nguyên văn và giới hạn 3 mục mới.
 - **Còn dở / tiếp theo:** chưa kiểm trên trình duyệt/điện thoại thật, chưa đổi G1 hoặc các mốc khác; không liên kết bản tập với bản phát hành.
-
-## 2026-11-29 17:23 ICT: Chừa chỗ cho tín hiệu gân ghìm Bramble
-
-- **Nhánh:** bản tập Bramble 3D nối gói 16:56; nền tài liệu exact main `99c196d0`.
-- **Mục tiêu:** ở màn ngang 600–700 CSS px, giảm chồng giữa bảng trái và VFX báo chỗ bắt đầu cú lao, không dịch camera hoặc thay nhịp tập.
-- **Đã làm:** `chargebrace=1&bracehud=1` thu bảng trái từ 340 xuống tối đa 280 px trong dải thử. Trang khác, màn dọc và bản chỉ bật gân ghìm giữ nguyên. Bảng không đổi cỡ khi đòn bắt đầu. Giữ nút, chữ dẫn, camera, thời lượng, va chạm, Kai và mặc định.
-- **Kiểm:** 219/219 tổng, TypeScript strict, 23 tệp dựng lại khớp. Nhánh kiểm tập trung 89/89, bản trước 81/89; đối chứng để bảng vẫn rộng chỉ đạt 19/21 kiểm camera. BBOX VFX hở ≥22,52 CSS px khỏi mép bảng ước lượng ở 600×360 trong đủ 30 tick, 0/8 tâm tam giác nằm sau bảng thay vì 8/8 ở mẫu giữa. 5/8 tâm còn thấy sau đối chiếu che khuất của hình 3D.
-- **File:** `bramble.html`, `bramble-page.ts`, `rehearsal-route.ts` và test. Studio Master Router → UI/Design/Dev → QA. Chưa sửa log chiến dịch.
-- **Còn dở/Tiếp theo:** chưa thử WebGL/CSS/render thật hoặc đọc được nút khi đổi dòng; kiểm ở thiết bị kích thước tương ứng trước khi cân nhắc bật mặc định. Không thay cổng/nghiệm thu.

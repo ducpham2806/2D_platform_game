@@ -62,7 +62,7 @@ src/
                           phòng thử màn chơi M7 (Tiled)
   scenes/                 Boot → Preload → Menu, Hub, Stage, Controls, Playtest (kết quả chơi thử)
   demo25d/                demo 2.5D three.js (EP-22, ADR-003): trang riêng demo-25d.html dựng phòng Thorna từ StageWorld
-                          thật (coords thuần có test, input, stage3d, actors, main: camera, bloom, tự chơi, quay từng khung)
+                          thật (camera, bloom, tự chơi, quay từng khung). Thorna nạp GLB, có hình khối dự phòng.
   prototype3d/            phòng thử ST-22-06 (prototype-3d.html), camera 3/4 và GLB. Luật X/Z ở logic/prototype3d/.
                           ST-22-07: ?measure=1 đo tải, FPS, lần rơi, điểm đáp và hoạt ảnh. Lưu trên trình duyệt và qua LAN.
   scenes/telemetry/       lớp nối đo lường (EP-13): telemetry-service (bật bằng ?debug=1&telemetry=1, session_start,

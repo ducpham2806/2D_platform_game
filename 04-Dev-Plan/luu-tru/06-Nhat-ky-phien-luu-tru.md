@@ -4,6 +4,15 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-29 17:23 ICT: Chừa chỗ cho tín hiệu gân ghìm Bramble
+
+- **Nhánh:** bản tập Bramble 3D nối gói 16:56; nền tài liệu exact main `99c196d0`.
+- **Mục tiêu:** ở màn ngang 600–700 CSS px, giảm chồng giữa bảng trái và VFX báo chỗ bắt đầu cú lao, không dịch camera hoặc thay nhịp tập.
+- **Đã làm:** `chargebrace=1&bracehud=1` thu bảng trái từ 340 xuống tối đa 280 px trong dải thử. Trang khác, màn dọc và bản chỉ bật gân ghìm giữ nguyên. Bảng không đổi cỡ khi đòn bắt đầu. Giữ nút, chữ dẫn, camera, thời lượng, va chạm, Kai và mặc định.
+- **Kiểm:** 219/219 tổng, TypeScript strict, 23 tệp dựng lại khớp. Nhánh kiểm tập trung 89/89, bản trước 81/89; đối chứng để bảng vẫn rộng chỉ đạt 19/21 kiểm camera. BBOX VFX hở ≥22,52 CSS px khỏi mép bảng ước lượng ở 600×360 trong đủ 30 tick, 0/8 tâm tam giác nằm sau bảng thay vì 8/8 ở mẫu giữa. 5/8 tâm còn thấy sau đối chiếu che khuất của hình 3D.
+- **File:** `bramble.html`, `bramble-page.ts`, `rehearsal-route.ts` và test. Studio Master Router → UI/Design/Dev → QA. Chưa sửa log chiến dịch.
+- **Còn dở/Tiếp theo:** chưa thử WebGL/CSS/render thật hoặc đọc được nút khi đổi dòng; kiểm ở thiết bị kích thước tương ứng trước khi cân nhắc bật mặc định. Không thay cổng/nghiệm thu.
+
 ## 2026-11-29 16:56 ICT: VFX gân ghìm trước đòn lao Bramble
 
 - **Nhánh:** bản tập Bramble 3D cục bộ nối gói 16:23; tài liệu exact main `99c196d0`.

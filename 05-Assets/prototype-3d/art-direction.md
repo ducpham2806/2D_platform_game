@@ -1,0 +1,22 @@
+# Định hướng asset thử 3D · Cyber Vanguard
+
+## Khung xem trong game
+
+| Mục | Quy ước |
+| --- | --- |
+| Bản thử | three.js r170. Trạm phản lực cho Kai và kit địa hình, demo 2.5D phòng Verdant cho Thorna. |
+| Góc nhìn | Camera phối cảnh góc 3/4. Kiểm ở kích thước đang chơi, gồm cả màn ngang 960 × 576 CSS px và Pixel 7 ngang giả lập. |
+| Tỉ lệ | Gốc ở chân hoặc mặt lắp ghép. GLB dùng +Y lên và +Z về trước cho nhân vật. Demo 2.5D dùng một đơn vị cho một ô và xoay model vào hướng của lớp vẽ. |
+| Dữ liệu | Model cung cấp hình dạng, vật liệu và điểm xoay. Hộp va chạm và vùng báo đòn lấy từ gameplay. |
+
+## Ngôn ngữ hình khối
+
+- **Kai:** giáp sáng `#C9DED9`, mặt cắt gọn, khe nối `#142833`. Kính và năng lượng `#56ECE4`, điểm vàng `#F9AD51` ở nòng và khớp. Giữ khoảng trống giữa tay pháo và thân để nhìn được từ xa.
+- **Địa hình:** mặt bước xanh xám `#2B5B5F`, kết cấu chịu lực `#2B434C`, mép `#84E7D3`. Đặt chi tiết sát mép để người chơi ước lượng chiều sâu và điểm đáp.
+- **Thorna:** khối thân tỏa từ cụm rễ nặng ở chân. Tán lá mở thành quạt, hai dây leo có khoảng hở với thân. Vỏ cây `#414936` và lá `#4D9068` làm nền cho lõi máy `#E8FB8B`. Khi báo đòn, dành cam `#FFA94D` hoặc tím `#C084FC` cho phản hồi của game. Lớp vùng nguy hiểm giữ độ tương phản trên sàn.
+
+## Quy cách bàn giao
+
+- Dùng các model Kai và kit hiện có làm mẫu tỉ lệ và mật độ chi tiết. Thorna là mẫu đầu cho boss thực vật–cơ khí. Ưu tiên mặt phẳng rõ, mảng màu lớn và điểm phát sáng nhỏ. Đo trước tại góc camera của game.
+- Lưu nguồn `.blend` và mã dựng cùng thư mục. Bản chạy là GLB, dùng vật liệu PBR và màu trực tiếp cho gói này. Ghi dung lượng và tam giác theo model trong manifest. Ngân sách thử riêng Thorna là tối đa 2.500 tam giác và 250 KiB.
+- Họa sĩ ghi trục, gốc, điểm xoay và clip nếu có. QA kiểm tại bố cục trong game, cả lúc chờ và lúc báo đòn. Các model trong gói này dùng cho bản thử của ADR-003.

@@ -25,6 +25,7 @@ import { KaiModel, ProjectileLayer, Sparks, TelegraphLayer, ThornaModel } from '
 import { approach, boxCenter, clampCameraX } from './coords';
 import { DemoInput } from './input';
 import { buildStage3D, PALETTE } from './stage3d';
+import { loadThornaAsset } from './thorna-asset';
 
 const params = new URLSearchParams(location.search);
 const AUTO = params.has('auto');
@@ -130,7 +131,7 @@ function hud(): {
 }
 
 async function start(): Promise<void> {
-  const config = await loadConfig();
+  const [config, thornaAsset] = await Promise.all([loadConfig(), loadThornaAsset(location.href)]);
   let world = makeWorld(config);
   const map = world.map;
   const gate =
@@ -170,7 +171,7 @@ async function start(): Promise<void> {
   const input = new DemoInput();
   input.bindTouch(document.getElementById('touch') as HTMLElement);
   let kai = new KaiModel(scene);
-  let thorna = world.boss ? new ThornaModel(scene, world.boss) : undefined;
+  const thorna = world.boss ? new ThornaModel(scene, world.boss, thornaAsset) : undefined;
   const shots = new ProjectileLayer(scene);
   const warn = new TelegraphLayer(scene);
   const sparks = new Sparks(scene);
@@ -241,14 +242,13 @@ async function start(): Promise<void> {
     }
     // Tự chơi: thắng xong 5 giây thì chơi lại từ đầu.
     if (AUTO && wonAt > 0 && clock.t - wonAt > 5) {
-      for (const o of [kai.root, thorna?.root]) if (o) scene.remove(o);
+      scene.remove(kai.root);
       world = makeWorld(config);
       kai = new KaiModel(scene);
-      thorna = world.boss ? new ThornaModel(scene, world.boss) : undefined;
       wonAt = 0;
       step = 0;
     }
-    thorna?.update(map, clock.t, dt);
+    thorna?.update(world.boss, map, clock.t, dt);
     shots.update(world.pool.all, map, clock.t);
     warn.update(world.boss, map, clock.t);
     sparks.update(dt);

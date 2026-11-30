@@ -1,9 +1,12 @@
-# Asset mẫu của phòng thử 3D
+# Asset mẫu three.js của Cyber Vanguard
+
+[Định hướng hình khối](art-direction.md) và [manifest 3D](manifest.json) dùng cho Trạm phản lực và demo Verdant 2.5D.
 
 | Nguồn Blender | Tệp chạy trong game | Nội dung |
 | --- | --- | --- |
 | [kai.blend](kai.blend) | [kai.glb](../../game/public/assets/prototype3d/kai.glb) | Kai low-poly, 2.020 tam giác, 11 xương, điểm `Muzzle` và bảy clip `Idle`, `Run`, `Jump`, `Fall`, `Land`, `Dash`, `Shoot` |
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
+| [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong `demo-25d.html`. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -16,3 +19,11 @@ blender --background --python 05-Assets/prototype-3d/build_assets.py
 ```
 
 Script tái tạo cả hai nguồn `.blend` và hai bản `.glb`. Khi chỉnh asset thủ công, lưu nguồn trước rồi xuất GLB với tên mô-đun và clip như trong bảng. Trong tùy chọn xuất GLB, bật **Set All glTF Animation Starting at 0** để mỗi clip phát từ giây 0, dù các dải NLA đặt nối tiếp nhau trên timeline Blender.
+
+Thorna dùng gốc chân, GLB hướng +Z và cao 3,15 đơn vị. `ThornaCrown` và `ThornaVineLeft`/`ThornaVineRight` giữ điểm xoay khi xuất. `ThornaCoreFocus` nằm ở lõi. Demo xoay các chi tiết và tô `ThornaShell`/`ThornaCore` theo trạng thái boss. Dựng lại riêng Thorna từ gốc repo.
+
+```sh
+blender --background --python 05-Assets/prototype-3d/build_thorna.py
+```
+
+Xem bản dựng trong [demo 2.5D](http://localhost:5173/demo-25d.html) khi chạy `npm run dev` trong `game/`. [Bằng chứng ST-22-08](../../04-Dev-Plan/qa/ST-22-08/README.md) có ảnh đấu trường, báo đòn và đường dự phòng.

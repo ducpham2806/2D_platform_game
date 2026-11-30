@@ -1,5 +1,5 @@
 /**
- * Nhân vật và hiệu ứng của demo 2.5D: Kai, Thorna (dựng từ khối 3D, không cần file mô hình), đạn,
+ * Nhân vật và hiệu ứng của demo 2.5D: Kai, Thorna, đạn,
  * vùng cảnh báo đòn boss, hạt va chạm. Mọi vị trí lấy từ StageWorld (logic không đổi); lớp này chỉ
  * vẽ và tạo hoạt ảnh. Mô hình dựng hướng mặt +x rồi xoay quanh trục y theo hướng nhìn, nghiêng về
  * phía camera để thấy 3/4 thân (cảm giác 2.5D).
@@ -11,6 +11,7 @@ import type { PlayerPhysics } from '../logic/player/player-physics';
 import type { TileMap } from '../logic/tilemap';
 import { approach, boxCenter, boxFoot } from './coords';
 import { PALETTE } from './stage3d';
+import type { ThornaAsset } from './thorna-asset';
 
 const TILE = 16;
 /** Góc nghiêng về phía camera khi nhìn sang phải (rad). */
@@ -221,153 +222,230 @@ export class KaiModel {
 
 // ───────────────────────────── Thorna ─────────────────────────────
 
+function proceduralThorna(W: number, H: number): ThornaAsset {
+  const root = new THREE.Group();
+  const crown = new THREE.Group();
+  const bark = std(0x3a4a2c, { roughness: 0.9, metalness: 0.05 });
+  const skin = std(0x3f8f5a, { roughness: 0.6 });
+  const eyeMat = glow(0xd9ff5a, 3);
+  const leaf = std(0x2f7a46, {
+    emissive: 0x1a5a2c,
+    emissiveIntensity: 0.4,
+    roughness: 0.5,
+    side: THREE.DoubleSide,
+  });
+  const trunk = new THREE.Mesh(new THREE.CylinderGeometry(W * 0.32, W * 0.46, H * 0.68, 12), bark);
+  trunk.position.y = H * 0.34;
+  // Gân sáng trên thân.
+  const veinMat = glow(PALETTE.moss, 1.4);
+  for (let i = 0; i < 3; i += 1) {
+    const vein = new THREE.Mesh(new THREE.BoxGeometry(0.06, H * 0.5, 0.06), veinMat);
+    const a = (i / 3) * Math.PI * 2 + 0.4;
+    vein.position.set(Math.cos(a) * W * 0.38, H * 0.33, Math.sin(a) * W * 0.38);
+    vein.rotation.z = 0.12;
+    root.add(vein);
+  }
+  const head = new THREE.Mesh(new THREE.SphereGeometry(W * 0.44, 16, 12), skin);
+  head.scale.y = 0.85;
+  head.position.y = H * 0.76;
+  const eyeGeo = new THREE.SphereGeometry(W * 0.07, 8, 6);
+  for (const z of [-0.18, 0.18]) {
+    const eye = new THREE.Mesh(eyeGeo, eyeMat);
+    eye.position.set(W * 0.36, H * 0.8, z * W);
+    root.add(eye);
+  }
+  // Tán lá và nụ hoa.
+  for (let i = 0; i < 9; i += 1) {
+    const blade = new THREE.Mesh(new THREE.ConeGeometry(W * 0.16, H * 0.42, 5), leaf);
+    const a = (i / 9) * Math.PI * 2;
+    blade.position.set(Math.cos(a) * W * 0.3, H * 0.98, Math.sin(a) * W * 0.3);
+    blade.rotation.set(Math.sin(a) * 0.7, 0, -Math.cos(a) * 0.7);
+    crown.add(blade);
+  }
+  const bud = new THREE.Mesh(
+    new THREE.IcosahedronGeometry(W * 0.2, 0),
+    std(0xd94f9b, { emissive: 0xff4fa8, emissiveIntensity: 0.9 }),
+  );
+  bud.position.y = H * 1.08;
+  crown.add(bud);
+  // Tay dây leo: chuỗi đốt lắc lư.
+  const vine = (side: number): THREE.Group => {
+    const arm = new THREE.Group();
+    let parent: THREE.Object3D = arm;
+    for (let k = 0; k < 5; k += 1) {
+      const seg = new THREE.Mesh(
+        new THREE.SphereGeometry(W * (0.11 - k * 0.012), 8, 6),
+        k % 2 ? bark : skin,
+      );
+      seg.position.set(W * 0.18, -H * 0.06, 0);
+      parent.add(seg);
+      parent = seg;
+    }
+    arm.position.set(W * 0.1, H * 0.6, side * W * 0.42);
+    return arm;
+  };
+  // Rễ quanh chân.
+  for (let i = 0; i < 6; i += 1) {
+    const foot = new THREE.Mesh(new THREE.ConeGeometry(W * 0.09, W * 0.7, 5), bark);
+    const a = (i / 6) * Math.PI * 2;
+    foot.position.set(Math.cos(a) * W * 0.5, W * 0.05, Math.sin(a) * W * 0.5);
+    foot.rotation.set(Math.sin(a) * 1.3, 0, -Math.cos(a) * 1.3);
+    root.add(foot);
+  }
+  const vines = [vine(-1), vine(1)] as const;
+  const coreFocus = new THREE.Object3D();
+  coreFocus.position.set(W * 0.6, H * 0.55, 0.8);
+  root.add(trunk, head, crown, ...vines, coreFocus);
+  return { root, crown, vines, coreFocus, shell: [skin], core: [eyeMat] };
+}
+
+function restingMaterial(material: THREE.MeshStandardMaterial) {
+  return {
+    material,
+    color: material.color.clone(),
+    emissive: material.emissive.clone(),
+    intensity: material.emissiveIntensity,
+  };
+}
+
 export class ThornaModel {
   readonly root = new THREE.Group();
   private readonly body = new THREE.Group();
-  private readonly crown = new THREE.Group();
-  private readonly arms: THREE.Group[] = [];
-  private readonly skin: THREE.MeshStandardMaterial;
-  private readonly bark: THREE.MeshStandardMaterial;
-  private readonly eyeMat: THREE.MeshStandardMaterial;
-  private readonly coreLight: THREE.PointLight;
+  private readonly visual: ThornaAsset;
+  private readonly authored: boolean;
+  private readonly shell: ReturnType<typeof restingMaterial>[];
+  private readonly core: ReturnType<typeof restingMaterial>[];
+  private readonly coreLight = new THREE.PointLight(PALETTE.moss, 3, 9);
+  private readonly crownRest: { yaw: number; scale: THREE.Vector3 };
+  private readonly vineRest: readonly THREE.Euler[];
+  private boss: Boss | undefined;
   private yaw = yawFor(-1);
   private sink = 0;
 
-  constructor(
-    scene: THREE.Scene,
-    private readonly boss: Boss,
-  ) {
-    const W = boss.box.w / TILE;
-    const H = boss.box.h / TILE;
-    this.bark = std(0x3a4a2c, { roughness: 0.9, metalness: 0.05 });
-    this.skin = std(0x3f8f5a, { roughness: 0.6 });
-    this.eyeMat = glow(0xd9ff5a, 3);
-    const leaf = std(0x2f7a46, {
-      emissive: 0x1a5a2c,
-      emissiveIntensity: 0.4,
-      roughness: 0.5,
-      side: THREE.DoubleSide,
-    });
-    const trunk = new THREE.Mesh(
-      new THREE.CylinderGeometry(W * 0.32, W * 0.46, H * 0.68, 12),
-      this.bark,
-    );
-    trunk.position.y = H * 0.34;
-    // Gân sáng trên thân.
-    const veinMat = glow(PALETTE.moss, 1.4);
-    for (let i = 0; i < 3; i += 1) {
-      const vein = new THREE.Mesh(new THREE.BoxGeometry(0.06, H * 0.5, 0.06), veinMat);
-      const a = (i / 3) * Math.PI * 2 + 0.4;
-      vein.position.set(Math.cos(a) * W * 0.38, H * 0.33, Math.sin(a) * W * 0.38);
-      vein.rotation.z = 0.12;
-      this.body.add(vein);
-    }
-    const head = new THREE.Mesh(new THREE.SphereGeometry(W * 0.44, 16, 12), this.skin);
-    head.scale.y = 0.85;
-    head.position.y = H * 0.76;
-    const eyeGeo = new THREE.SphereGeometry(W * 0.07, 8, 6);
-    for (const z of [-0.18, 0.18]) {
-      const eye = new THREE.Mesh(eyeGeo, this.eyeMat);
-      eye.position.set(W * 0.36, H * 0.8, z * W);
-      this.body.add(eye);
-    }
-    // Tán lá và nụ hoa.
-    for (let i = 0; i < 9; i += 1) {
-      const blade = new THREE.Mesh(new THREE.ConeGeometry(W * 0.16, H * 0.42, 5), leaf);
-      const a = (i / 9) * Math.PI * 2;
-      blade.position.set(Math.cos(a) * W * 0.3, H * 0.98, Math.sin(a) * W * 0.3);
-      blade.rotation.set(Math.sin(a) * 0.7, 0, -Math.cos(a) * 0.7);
-      this.crown.add(blade);
-    }
-    const bud = new THREE.Mesh(
-      new THREE.IcosahedronGeometry(W * 0.2, 0),
-      std(0xd94f9b, { emissive: 0xff4fa8, emissiveIntensity: 0.9 }),
-    );
-    bud.position.y = H * 1.08;
-    this.crown.add(bud);
-    // Tay dây leo: chuỗi đốt lắc lư.
-    for (const side of [-1, 1]) {
-      const arm = new THREE.Group();
-      let parent: THREE.Object3D = arm;
-      for (let k = 0; k < 5; k += 1) {
-        const seg = new THREE.Mesh(
-          new THREE.SphereGeometry(W * (0.11 - k * 0.012), 8, 6),
-          k % 2 ? this.bark : this.skin,
-        );
-        seg.position.set(W * 0.18, -H * 0.06, 0);
-        parent.add(seg);
-        parent = seg;
-      }
-      arm.position.set(W * 0.1, H * 0.6, side * W * 0.42);
-      arm.userData.side = side;
-      this.arms.push(arm);
-      this.body.add(arm);
-    }
-    // Rễ quanh chân.
-    for (let i = 0; i < 6; i += 1) {
-      const root = new THREE.Mesh(new THREE.ConeGeometry(W * 0.09, W * 0.7, 5), this.bark);
-      const a = (i / 6) * Math.PI * 2;
-      root.position.set(Math.cos(a) * W * 0.5, W * 0.05, Math.sin(a) * W * 0.5);
-      root.rotation.set(Math.sin(a) * 1.3, 0, -Math.cos(a) * 1.3);
-      this.body.add(root);
-    }
-    this.coreLight = new THREE.PointLight(PALETTE.moss, 3, 9);
-    this.coreLight.position.set(W * 0.6, H * 0.55, 0.8);
-    this.body.add(trunk, head, this.crown, this.coreLight);
+  constructor(scene: THREE.Scene, boss: Boss, asset?: ThornaAsset) {
+    this.authored = asset !== undefined;
+    this.root.name = this.authored ? 'ThornaGLB' : 'ThornaFallback';
+    this.visual = asset ?? proceduralThorna(boss.box.w / TILE, boss.box.h / TILE);
+    this.boss = boss;
+    const aligned = new THREE.Group();
+    // GLB mặt +Z. Lớp hướng nhìn của demo lấy +X làm trục đứng trước.
+    if (asset) aligned.rotation.y = Math.PI / 2;
+    aligned.add(this.visual.root);
+    this.body.add(aligned);
+    this.visual.coreFocus.add(this.coreLight);
+    this.shell = this.visual.shell.map(restingMaterial);
+    this.core = this.visual.core.map(restingMaterial);
+    this.crownRest = {
+      yaw: this.visual.crown.rotation.y,
+      scale: this.visual.crown.scale.clone(),
+    };
+    this.vineRest = this.visual.vines.map((vine) => vine.rotation.clone());
     shadowAll(this.body);
     this.root.add(this.body);
     scene.add(this.root);
   }
 
-  update(map: TileMap, t: number, dt: number): void {
-    const b = this.boss;
-    const foot = boxFoot(b.box, map.heightPx, TILE);
+  update(boss: Boss | undefined, map: TileMap, t: number, dt: number): void {
+    this.root.visible = boss !== undefined;
+    // StageWorld dựng boss mới khi hồi sinh, rời đấu trường đã thắng hoặc phát lại demo.
+    if (boss !== this.boss) {
+      this.boss = boss;
+      this.yaw = yawFor(boss?.facing ?? -1);
+      this.sink = 0;
+    }
+    if (!boss) return;
+    const foot = boxFoot(boss.box, map.heightPx, TILE);
     this.root.position.set(foot.x, foot.y - this.sink, -0.2);
-    this.yaw = approach(this.yaw, yawFor(b.facing), 8, dt);
+    this.yaw = approach(this.yaw, yawFor(boss.facing), 8, dt);
     this.root.rotation.y = this.yaw;
-    const tele = b.state === 'telegraph';
-    const k = b.telegraphProgress;
-    // Lắc lư khi chờ; rung mạnh dần khi sắp ra đòn.
+    this.pose(boss, t);
+    this.light(boss, t);
+    if (boss.state === 'dead') {
+      this.sink = Math.min((boss.box.h / TILE) * 0.7, this.sink + dt * 0.8);
+      this.body.rotation.z = -0.3 * Math.min(1, this.sink);
+    }
+  }
+
+  private pose(boss: Boss, t: number): void {
+    const tele = boss.state === 'telegraph';
+    const k = boss.telegraphProgress;
     const shake = tele ? Math.sin(t * (30 + 40 * k)) * 0.04 * (0.5 + k) : 0;
     this.body.rotation.z = Math.sin(t * 1.4) * 0.04 + shake;
-    this.crown.rotation.y = t * 0.3;
-    for (const arm of this.arms) {
-      const side = arm.userData.side as number;
-      const reach = b.state === 'active' ? 0.9 : tele ? -0.5 * k : 0;
-      arm.rotation.z = Math.sin(t * 2 + side) * 0.35 + reach;
-      arm.rotation.x = side * 0.3;
+    const { crown, vines } = this.visual;
+    crown.rotation.y = this.crownRest.yaw + (this.authored ? Math.sin(t * 1.8) * 0.14 : t * 0.3);
+    if (this.authored) {
+      const spread =
+        boss.attack === 'bloom' ? (tele ? 1 - 0.18 * k : boss.state === 'active' ? 1.1 : 1) : 1;
+      const rest = this.crownRest.scale;
+      crown.scale.set(rest.x * spread, rest.y, rest.z * spread);
     }
+    const reach = boss.state === 'active' ? 0.9 : tele ? -0.5 * k : 0;
+    for (let i = 0; i < vines.length; i += 1) {
+      const vine = vines[i]!;
+      const side = i === 0 ? -1 : 1;
+      const swing = Math.sin(t * 2 + side) * 0.35 + reach;
+      if (this.authored) {
+        const rest = this.vineRest[i]!;
+        vine.rotation.x = rest.x - swing;
+        vine.rotation.z = rest.z + side * 0.15;
+      } else {
+        vine.rotation.z = swing;
+        vine.rotation.x = side * 0.3;
+      }
+    }
+  }
+
+  private light(boss: Boss, t: number): void {
+    const tele = boss.state === 'telegraph';
+    const k = boss.telegraphProgress;
     const blink = Math.floor(t * (6 + 14 * k)) % 2 === 0;
-    let skin = 0x3f8f5a;
+    let shellColor: number | undefined;
+    let shellGlow: number | undefined;
+    let shellIntensity = 0;
+    let coreGlow: number | undefined;
     let light = PALETTE.moss;
-    let lightI = 3;
-    if (b.flash > 0) {
-      skin = 0xffffff;
-      lightI = 6;
-    } else if (b.stunned) {
-      skin = 0x9be7ff;
-      light = 0x9be7ff;
+    let intensity = 3;
+    if (boss.state === 'dead') {
+      shellColor = 0x2a3344;
+      intensity = 0;
+    } else if (boss.flash > 0) {
+      shellColor = 0xffffff;
+      shellGlow = 0xffffff;
+      shellIntensity = 1;
+      coreGlow = 0xffffff;
+      intensity = 6;
+    } else if (boss.stunned) {
+      shellColor = 0x9be7ff;
+      light = coreGlow = 0x9be7ff;
     } else if (tele) {
-      const stalk = b.attack === 'stalk';
-      skin = blink ? (stalk ? 0xc084fc : 0xffa94d) : 0x3f8f5a;
-      light = stalk ? 0xc084fc : PALETTE.warn;
-      lightI = 3 + 7 * k;
-    } else if (b.state === 'active') {
-      light = PALETTE.danger;
-      lightI = 6;
+      light = coreGlow = boss.attack === 'stalk' ? 0xc084fc : PALETTE.warn;
+      intensity = 3 + 7 * k;
+      if (blink) {
+        shellColor = light;
+        shellGlow = light;
+        shellIntensity = 0.6;
+      }
+    } else if (boss.state === 'active') {
+      light = coreGlow = PALETTE.danger;
+      intensity = 6;
     }
-    this.skin.color.setHex(skin);
-    this.skin.emissive.setHex(b.flash > 0 ? 0xffffff : tele && blink ? light : 0x000000);
-    this.skin.emissiveIntensity = b.flash > 0 ? 1 : tele ? 0.6 : 0;
+    for (const rest of this.shell) {
+      const { material } = rest;
+      if (shellColor === undefined) material.color.copy(rest.color);
+      else material.color.setHex(shellColor);
+      if (shellGlow === undefined) material.emissive.copy(rest.emissive);
+      else material.emissive.setHex(shellGlow);
+      material.emissiveIntensity =
+        boss.state === 'dead' ? 0 : shellGlow === undefined ? rest.intensity : shellIntensity;
+    }
+    for (const rest of this.core) {
+      const glow = this.authored ? coreGlow : tele ? light : undefined;
+      if (glow === undefined) rest.material.emissive.copy(rest.emissive);
+      else rest.material.emissive.setHex(glow);
+      rest.material.emissiveIntensity = this.authored && boss.state === 'dead' ? 0 : rest.intensity;
+    }
     this.coreLight.color.setHex(light);
-    this.coreLight.intensity = lightI;
-    this.eyeMat.emissive.setHex(tele ? light : 0xd9ff5a);
-    if (b.state === 'dead') {
-      this.sink = Math.min((b.box.h / TILE) * 0.7, this.sink + dt * 0.8);
-      this.body.rotation.z = -0.3 * Math.min(1, this.sink);
-      this.coreLight.intensity = 0;
-      this.skin.color.setHex(0x2a3344);
-    }
+    this.coreLight.intensity = intensity;
   }
 }
 

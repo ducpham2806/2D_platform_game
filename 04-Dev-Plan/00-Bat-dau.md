@@ -31,7 +31,7 @@ Mỗi việc: viết Story trước (`/story-readiness`, mẫu Story của Game 
 
 ## Asset
 
-Bản G1 dùng hình khối. Phòng thử 3D có Kai và kit địa hình ở `game/public/assets/prototype3d/`; nguồn Blender nằm trong `05-Assets/prototype-3d/`. Bản tập Verdant 3D đóng gói riêng ở [vùng QA](../qa/cyber-verdant-3d-rehearsal/README.md). Lộ trình chuyển PR #9 ở `stories/EP-21-chuyen-PR9.md`. Danh sách asset chiến dịch ở `05-Assets/manifest.csv`.
+Bản G1 dùng hình khối. Phòng thử 3D có Kai và kit địa hình. Demo Verdant 2.5D có Thorna low-poly, đã kiểm ở ST-22-08. [Nguồn Blender và manifest 3D](../05-Assets/prototype-3d/README.md). Bản tập Verdant 3D đóng gói riêng ở [vùng QA](../qa/cyber-verdant-3d-rehearsal/README.md). Lộ trình chuyển PR #9 ở `stories/EP-21-chuyen-PR9.md`. Danh sách asset chiến dịch ở `05-Assets/manifest.csv`.
 
 ## Đọc gì theo loại việc
 
