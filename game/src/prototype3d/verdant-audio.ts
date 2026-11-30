@@ -1,15 +1,20 @@
 import type { Position3 } from '../core/prototype3d-config';
-import type { VerdantAudioConfig, VerdantPlacement } from '../core/thorna-arena-config';
+import type {
+  VerdantAudioConfig,
+  VerdantPlacement,
+  VerdantReturnConfig,
+} from '../core/thorna-arena-config';
 
 const TAU = 2 * Math.PI;
 const LOOP_SECONDS = 5;
+type Sound = 'water' | 'pump' | 'pour';
 
-function makeLoop(context: AudioContext, kind: 'water' | 'pump', rotorHz: number) {
+function makeLoop(context: AudioContext, kind: Sound, rateParameter: number) {
   const rate = context.sampleRate;
   const length = Math.round(rate * LOOP_SECONDS);
   const fade = Math.round(rate * 0.12);
   const samples = new Float32Array(length + fade);
-  let seed = kind === 'water' ? 9813 : 1741;
+  let seed = { water: 9813, pump: 1741, pour: 6719 }[kind];
   let low = 0;
   let mid = 0;
   let high = 0;
@@ -27,8 +32,13 @@ function makeLoop(context: AudioContext, kind: 'water' | 'pump', rotorHz: number
     if (kind === 'water') {
       const turbulence = 0.69 + 0.19 * Math.sin(TAU * 1.4 * t) + 0.12 * Math.sin(TAU * 3.2 * t);
       samples[i] = ((mid - low) * 1.36 + (high - mid) * 0.48) * turbulence;
+    } else if (kind === 'pour') {
+      const pulse = (t / rateParameter) % 1;
+      const splash = Math.min(pulse * 19, 1) * Math.exp(-4.6 * pulse);
+      const fizz = 0.74 + 0.26 * Math.sin(TAU * 6.4 * t + Math.sin(TAU * 1.6 * t));
+      samples[i] = ((mid - low) * 1.38 + (high - mid) * 0.84 * fizz + low * 0.42) * (0.55 + splash);
     } else {
-      const rotor = TAU * rotorHz * 4 * t;
+      const rotor = TAU * rateParameter * 4 * t;
       const motor =
         0.19 * Math.sin(TAU * 51 * t) +
         0.13 * Math.sin(TAU * 102 * t + 0.24 * Math.sin(rotor)) +
@@ -58,6 +68,7 @@ export class VerdantAudio {
     private readonly placements: readonly VerdantPlacement[],
     private readonly yawDeg: number,
     private readonly rotorHz: number,
+    private readonly returnFlow: VerdantReturnConfig | undefined,
   ) {}
 
   private createMix() {
@@ -70,20 +81,40 @@ export class VerdantAudio {
       context.listener.forwardX.value = -Math.sin(yaw);
       context.listener.forwardZ.value = -Math.cos(yaw);
 
-      for (const kind of ['water', 'pump'] as const) {
-        const sources = this.placements.filter(
-          ({ module }) => module === (kind === 'water' ? 'DrainChannel' : 'WaterPump'),
-        );
-        const volume = kind === 'water' ? this.config.waterGain : this.config.pumpGain;
+      const sourcesAt = (module: 'DrainChannel' | 'WaterPump', height: number) =>
+        this.placements
+          .filter((p) => p.module === module)
+          .map((p) => ({ ...p, y: p.y + height * p.scale }));
+      const layers = [
+        {
+          kind: 'water',
+          sources: sourcesAt('DrainChannel', 0.18),
+          volume: this.config.waterGain,
+          parameter: 1,
+        },
+        {
+          kind: 'pump',
+          sources: sourcesAt('WaterPump', 0.91),
+          volume: this.config.pumpGain,
+          parameter: this.rotorHz,
+        },
+        {
+          kind: 'pour',
+          sources: this.returnFlow?.outlets.map(({ to }) => to) ?? [],
+          volume: this.returnFlow?.tank?.pourGain ?? 0,
+          parameter: this.returnFlow?.pulseIntervalSec ?? 1,
+        },
+      ] as const;
+      for (const { kind, sources, volume, parameter } of layers) {
         if (sources.length === 0 || volume === 0) continue;
-        const buffer = makeLoop(context, kind, this.rotorHz);
+        const buffer = makeLoop(context, kind, parameter);
         for (const [i, prop] of sources.entries()) {
           const emitter = context.createPanner();
           emitter.panningModel = 'equalpower';
           emitter.distanceModel = 'inverse';
           emitter.refDistance = this.config.referenceDistance;
           emitter.positionX.value = prop.x;
-          emitter.positionY.value = prop.y + (kind === 'water' ? 0.18 : 0.91) * prop.scale;
+          emitter.positionY.value = prop.y;
           emitter.positionZ.value = prop.z;
           const gain = context.createGain();
           gain.gain.value = volume;

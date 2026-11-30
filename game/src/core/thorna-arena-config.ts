@@ -42,6 +42,14 @@ export interface VerdantDrainageConfig {
 
 export interface VerdantReturnConfig extends VerdantDrainageConfig {
   routes: readonly (readonly Position3[])[];
+  tank: VerdantTankConfig | undefined;
+}
+
+export interface VerdantTankConfig {
+  levelAmplitude: number;
+  levelCycleSec: number;
+  foamRadius: number;
+  pourGain: number;
 }
 
 export interface VerdantSprayConfig {
@@ -155,8 +163,22 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   const returnPath = `${waterPath}.returnFlow`;
   const returnSpec =
     water?.returnFlow === undefined ? undefined : obj(water.returnFlow, returnPath);
+  const gain = (value: unknown, label: string) => {
+    const level = num(value, label, { min: 0 });
+    if (level > 1) throw new ConfigError(`${label}: âm lượng phải ≤ 1`);
+    return level;
+  };
+  const tankPath = `${returnPath}.tank`;
+  const tankSpec = returnSpec?.tank === undefined ? undefined : obj(returnSpec.tank, tankPath);
+  const tank = tankSpec && {
+    levelAmplitude: num(tankSpec.levelAmplitude, `${tankPath}.levelAmplitude`, { min: 0 }),
+    levelCycleSec: positiveNum(tankSpec.levelCycleSec, `${tankPath}.levelCycleSec`),
+    foamRadius: positiveNum(tankSpec.foamRadius, `${tankPath}.foamRadius`),
+    pourGain: gain(tankSpec.pourGain, `${tankPath}.pourGain`),
+  };
   const returnFlow = returnSpec && {
     ...drainageOf(returnSpec, returnPath),
+    tank,
     routes: arr(returnSpec.routes, `${returnPath}.routes`).map((value, i) => {
       const label = `${returnPath}.routes[${i}]`;
       const route = arr(value, label).map((point, j) => pointOf(point, `${label}[${j}]`));
@@ -170,15 +192,13 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
       return route;
     }),
   };
+  if (returnFlow?.tank && returnFlow.tank.levelAmplitude >= returnFlow.dropHeight) {
+    throw new ConfigError(`${tankPath}.levelAmplitude: phải thấp hơn độ cao đầu xả`);
+  }
   const sprayPath = `${waterPath}.spray`;
   const spray = water?.spray === undefined ? undefined : obj(water.spray, sprayPath);
   const audioPath = `${waterPath}.audio`;
   const audio = water?.audio === undefined ? undefined : obj(water.audio, audioPath);
-  const gain = (value: unknown, label: string) => {
-    const level = num(value, label, { min: 0 });
-    if (level > 1) throw new ConfigError(`${label}: âm lượng phải ≤ 1`);
-    return level;
-  };
   const waterAnimation = water && {
     flowMetersPerSec: positiveNum(water.flowMetersPerSec, `${waterPath}.flowMetersPerSec`),
     pumpRevolutionsPerSec: positiveNum(

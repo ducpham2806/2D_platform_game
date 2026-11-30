@@ -15,6 +15,7 @@ export class VerdantWaterEffects {
   readonly drainage: VerdantDrainage | undefined;
   readonly returnFlow: VerdantDrainage | undefined;
   private readonly elapsed = { value: 0 };
+  private readonly tankLevel = { value: 0 };
   private readonly pumps: Pivot[] = [];
   private readonly valves: Pivot[] = [];
   private readonly turn = new THREE.Quaternion();
@@ -45,6 +46,9 @@ export class VerdantWaterEffects {
       vertexShader: /* glsl */ `
         varying vec2 vDrain;
         varying vec2 vSurfaceXZ;
+        #ifdef VERDANT_TANK
+          uniform float uLevelOffset;
+        #endif
         #include <fog_pars_vertex>
         void main() {
           vec4 local = vec4(position, 1.0);
@@ -54,6 +58,9 @@ export class VerdantWaterEffects {
             axis = instanceMatrix[0].xyz;
           #endif
           vec4 world = modelMatrix * local;
+          #ifdef VERDANT_TANK
+            world.y += uLevelOffset;
+          #endif
           vec3 direction = normalize(mat3(modelMatrix) * axis);
           // Measure along the channel in world units so adjacent sections share phase.
           vDrain = vec2(dot(world.xz, direction.xz), position.z);
@@ -70,6 +77,10 @@ export class VerdantWaterEffects {
         uniform vec3 uRipple;
         varying vec2 vDrain;
         varying vec2 vSurfaceXZ;
+        #ifdef VERDANT_TANK
+          uniform float uFoamRadius;
+          uniform vec3 uFoamColor;
+        #endif
         #if DRAIN_OUTLETS > 0
           uniform vec3 uImpactPoints[DRAIN_OUTLETS];
           uniform float uPulseInterval;
@@ -83,11 +94,32 @@ export class VerdantWaterEffects {
           float broken = 0.36 + 0.64 * smoothstep(-0.30, 0.5, sin(30.0 * across - 2.0 * along));
           float glint = smoothstep(0.71, 0.98, wave) * broken;
           float colorMix = 0.14 + 0.10 * sin(6.0 * along + 25.0 * across) + 0.53 * glint;
+          #ifdef VERDANT_TANK
+            float foam = 0.0;
+          #endif
           #if DRAIN_OUTLETS > 0
             float impactRipple = 0.0;
             for (int outlet = 0; outlet < DRAIN_OUTLETS; ++outlet) {
               vec3 impact = uImpactPoints[outlet];
               float distanceToImpact = length(vSurfaceXZ - impact.xy);
+              #ifdef VERDANT_TANK
+                if (distanceToImpact < uFoamRadius + 0.048) {
+                  for (int bubble = 0; bubble < 14; ++bubble) {
+                    float i = float(bubble);
+                    float clock = 1.08 * uElapsed + i * 0.173 + impact.z;
+                    float life = fract(clock);
+                    float angle = 2.39996 * i + 0.81 * floor(clock);
+                    vec2 dir = vec2(cos(angle), sin(angle));
+                    float drift = uFoamRadius * (0.08 + 0.91 * life) * (0.65 + 0.35 * fract(i * 0.73));
+                    float radius = (0.017 + 0.022 * fract(i * 0.61)) * (0.72 + 0.50 * life);
+                    float distanceToBubble = length(vSurfaceXZ - impact.xy - dir * drift);
+                    float body = 1.0 - smoothstep(radius * 0.74, radius * 1.16, distanceToBubble);
+                    float rim = smoothstep(radius * 0.35, radius * 0.65, distanceToBubble);
+                    float fade = smoothstep(0.0, 0.08, life) * (1.0 - smoothstep(0.50, 1.0, life));
+                    foam = max(foam, body * (0.48 + 0.52 * rim) * fade);
+                  }
+                }
+              #endif
               if (distanceToImpact <= uRippleRadius + 0.04) {
                 float first = fract(uElapsed / uPulseInterval + impact.z);
                 for (int ring = 0; ring < 3; ++ring) {
@@ -100,7 +132,11 @@ export class VerdantWaterEffects {
             }
             colorMix += impactRipple * 0.85;
           #endif
-          gl_FragColor = vec4(mix(uDeep, uRipple, min(colorMix, 1.0)), 1.0);
+          vec3 color = mix(uDeep, uRipple, min(colorMix, 1.0));
+          #ifdef VERDANT_TANK
+            color = mix(color, uFoamColor, foam * 0.89);
+          #endif
+          gl_FragColor = vec4(color, 1.0);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
           #include <fog_fragment>
@@ -119,6 +155,14 @@ export class VerdantWaterEffects {
         uPulseInterval: { value: returnSettings.pulseIntervalSec },
         uRippleRadius: { value: returnSettings.rippleRadius },
       });
+      if (returnSettings.tank) {
+        tank.defines.VERDANT_TANK = 1;
+        Object.assign(tank.uniforms, {
+          uLevelOffset: this.tankLevel,
+          uFoamRadius: { value: returnSettings.tank.foamRadius },
+          uFoamColor: { value: new THREE.Color(0xb2ddd3) },
+        });
+      }
       this.tankSurface = tank;
     }
   }
@@ -132,7 +176,11 @@ export class VerdantWaterEffects {
     this.elapsed.value = elapsed;
     this.spray?.update(elapsed);
     this.drainage?.update(elapsed);
-    this.returnFlow?.update(elapsed);
+    const tank = this.settings.returnFlow?.tank;
+    this.tankLevel.value = tank
+      ? tank.levelAmplitude * Math.sin((FULL_TURN * elapsed) / tank.levelCycleSec)
+      : 0;
+    this.returnFlow?.update(elapsed, this.tankLevel.value);
     const pumpAngle = ((elapsed * this.settings.pumpRevolutionsPerSec) % 1) * FULL_TURN;
     this.turn.setFromAxisAngle(FORWARD, pumpAngle);
     for (const { node, rest } of this.pumps) node.quaternion.copy(rest).multiply(this.turn);

@@ -16,6 +16,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-15 | Vòi tưới và âm thanh nhà kính Verdant | Có bản thử trong game |
 | ST-22-16 | Nước thoát từ bồn và gợn tại điểm rơi | Có bản thử trong game |
 | ST-22-17 | Đường hồi nước từ máng về bể Verdant | Có bản thử trong game |
+| ST-22-18 | Bọt, mực nước dao động và tiếng nước đổ vào bể | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -105,3 +106,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Bể hở có dòng nước đổ xuống và gợn bên trong. Hiệu ứng dùng đồng hồ trận.
 
 [Video nước hồi vào bể trong trận Thorna](../../05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm).
+
+## ST-22-18 · Mặt nước và âm thanh bể Verdant
+
+- [x] Bọt hiện tại điểm đổ rồi tỏa và tan trên mặt bể. Mực nước dao động theo thời gian trận.
+- [x] Độ dài dòng đổ theo mực nước. Tiếng nước đổ phát tại điểm chạm và giảm khi Kai đi xa.
+
+[Kết quả kiểm trình duyệt và video có tiếng](../qa/ST-22-18/README.md).

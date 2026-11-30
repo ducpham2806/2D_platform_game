@@ -13,6 +13,7 @@
 - Vòi phun vào bồn ươm. Tiếng từ máng nước và máy bơm nghe rõ hơn khi Kai tiến lại gần. [ST-22-15](stories/EP-22-platformer-3d.md), [video có tiếng](../05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm).
 - Năm bồn thoát nước xuống máng phía tây và phía sau, với gợn lan ở từng điểm rơi. [ST-22-16](stories/EP-22-platformer-3d.md), [video cận cảnh](../05-Assets/prototype-3d/verdant-xa-nuoc-trong-tran.webm).
 - Hai máng nối qua bơm hồi về bể hở. Nước đổ vào bể và tạo gợn tại điểm chạm. [ST-22-17](stories/EP-22-platformer-3d.md), [video hồi nước](../05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm).
+- Bể có bọt, mực nước dao động và nguồn tiếng nước đổ riêng. [ST-22-18](stories/EP-22-platformer-3d.md), [ảnh và video có tiếng](qa/ST-22-18/README.md).
 
 ## Việc đang chờ
 

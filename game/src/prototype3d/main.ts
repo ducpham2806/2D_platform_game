@@ -331,6 +331,7 @@ async function boot() {
         arenaConfig.scenery,
         arenaConfig.room.camera.yawDeg,
         water.pumpRevolutionsPerSec,
+        water.returnFlow,
       );
     }
     measurement?.setFallback(

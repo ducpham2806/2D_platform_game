@@ -50,6 +50,8 @@ Mép vòi tưới tại X=±0,94, Y=1,065 và Z=+0,43 trong mô-đun ống. Khi 
 
 `waterAnimation.returnFlow.routes` đặt ba nhánh ống gồm hai đường thu về bơm hồi và một đường đẩy lên bể. Miệng bể hở để thấy mặt nước `Tank water` ở Y=2,32 tính từ gốc bể. Chỉnh điểm rơi trong `returnFlow.outlets` khi đổi miệng xả hoặc vị trí bể. [Video nước đổ lại vào bể](verdant-hoi-nuoc-ve-be.webm).
 
+`returnFlow.tank` đặt biên độ và chu kỳ dao động mực nước, bán kính bọt cùng âm lượng nước đổ. Three.js dịch mặt nước và chân dòng đổ theo cùng độ cao để dòng luôn chạm bể. Nguồn tiếng nằm ở điểm rơi. [Cận cảnh bể và bản ghi có tiếng](../../04-Dev-Plan/qa/ST-22-18/README.md).
+
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py
 ```

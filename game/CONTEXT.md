@@ -37,6 +37,8 @@ Verdant nạp `verdant-kit.glb` với bốn mô-đun dùng chung quy ước củ
 
 `waterAnimation.returnFlow` dẫn nước từ cuối hai tuyến máng qua bơm hồi đến miệng bể hở. Dùng lại ống và hiệu ứng nước rơi của `verdant-drainage.ts`. Vật liệu `Tank water` dùng shader gợn theo đồng hồ trận với điểm rơi riêng. Bể cấp lại tuyến tưới qua máy bơm cũ. [Video hồi nước](../05-Assets/prototype-3d/verdant-hoi-nuoc-ve-be.webm).
 
+`returnFlow.tank` bổ sung bọt, dao động mặt nước và tiếng nước đổ theo vị trí. Shader bể và độ dài dòng hồi đọc cùng độ lệch mực nước. Bọt hiện quanh điểm rơi và tan trên mặt nước. Tiếng nước đổ dùng chung vòng đời Web Audio của các nguồn Verdant. [Kết quả kiểm ST-22-18](../04-Dev-Plan/qa/ST-22-18/README.md).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

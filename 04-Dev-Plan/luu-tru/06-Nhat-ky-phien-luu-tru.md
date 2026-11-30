@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-15, vòi tưới và âm thanh Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `376a975`.
+- **Đã làm:** chỉnh đầu vòi trong Blender/GLB, thêm tám tia cong vào năm bồn và giọt bắn khi chạm đất. Điểm đầu và cuối nằm trong `waterAnimation.spray`.
+- **Âm thanh:** tạo vòng tiếng nước và mô-tơ bằng Web Audio. Nguồn đặt tại máng và bơm, suy giảm theo khoảng cách từ Kai. Khởi động bằng thao tác vào trận và dừng theo trạng thái chơi.
+- **Quyết định:** các tia là hiệu ứng cảnh quan và dùng cùng đồng hồ trận với mặt nước.
+- **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Video có tiếng](../../05-Assets/prototype-3d/verdant-voi-tuoi-va-am-thanh.webm).
+
 ## 2026-11-30: ST-22-14, nước chảy và hoạt ảnh hệ tưới Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `e5ef51e`.

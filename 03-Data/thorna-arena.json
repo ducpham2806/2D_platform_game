@@ -122,6 +122,12 @@
       "dropHeight": 0.49,
       "pulseIntervalSec": 0.29,
       "rippleRadius": 0.57,
+      "tank": {
+        "levelAmplitude": 0.065,
+        "levelCycleSec": 3.6,
+        "foamRadius": 0.29,
+        "pourGain": 0.37
+      },
       "outlets": [
         { "from": { "x": -11.35, "y": 1.78, "z": 5.7 }, "to": { "x": -11.35, "y": 1.17, "z": 4.22 } }
       ],

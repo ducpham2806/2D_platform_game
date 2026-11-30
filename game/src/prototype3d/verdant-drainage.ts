@@ -11,6 +11,7 @@ export class VerdantDrainage {
   private readonly outletTips: readonly THREE.Vector3[];
   private readonly drops: THREE.BufferAttribute;
   private readonly streamSpread: number;
+  private readonly streams: THREE.Mesh[] = [];
 
   constructor(
     private readonly config: VerdantDrainageConfig,
@@ -90,6 +91,7 @@ export class VerdantDrainage {
       for (const tip of this.outletTips) {
         const water = new THREE.Mesh(stream, material);
         water.position.set(tip.x, tip.y - config.dropHeight / 2, tip.z);
+        this.streams.push(water);
         this.root.add(water);
       }
     }
@@ -111,18 +113,24 @@ export class VerdantDrainage {
     this.root.add(pipes, drops);
   }
 
-  update(elapsed: number) {
+  update(elapsed: number, levelOffset = 0) {
     const pulse = elapsed / this.config.pulseIntervalSec;
+    const height = this.config.dropHeight - levelOffset;
     let vertex = 0;
     for (const [i, tip] of this.outletTips.entries()) {
       const phase = pulse + this.impacts[i]!.z;
+      const stream = this.streams[i];
+      if (stream) {
+        stream.position.y = tip.y - height / 2;
+        stream.scale.y = height / this.config.dropHeight;
+      }
       for (let drop = 0; drop < PULSES_PER_OUTLET; drop++) {
         const head = (phase + drop / PULSES_PER_OUTLET) % 1;
         const tail = Math.max(0, head - 0.22);
         const x = tip.x + (drop === 0 ? 0 : drop === 1 ? this.streamSpread : -this.streamSpread);
         // The main drop reaches the surface when the shader starts a new ring.
-        this.drops.setXYZ(vertex++, x, tip.y - this.config.dropHeight * tail * tail, tip.z);
-        this.drops.setXYZ(vertex++, x, tip.y - this.config.dropHeight * head * head, tip.z);
+        this.drops.setXYZ(vertex++, x, tip.y - height * tail * tail, tip.z);
+        this.drops.setXYZ(vertex++, x, tip.y - height * head * head, tip.z);
       }
     }
     this.drops.needsUpdate = true;
