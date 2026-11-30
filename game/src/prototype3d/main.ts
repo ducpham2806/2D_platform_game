@@ -5,7 +5,7 @@ import { PrototypeRoom, type Objective3 } from '../logic/prototype3d/room';
 import { ThornaRoom } from '../logic/prototype3d/thorna-room';
 import { PrototypeInput } from './input';
 import { RoomMeasurement } from './measurement';
-import { loadModels } from './models';
+import { loadModels, loadVerdantScenery } from './models';
 import { loadThornaAsset } from './thorna-asset';
 import { PrototypeView } from './view';
 import './style.css';
@@ -288,6 +288,7 @@ function resize() {
 
 async function boot() {
   const base = new URL('./', location.href);
+  const assets = new URL('assets/prototype3d/', base);
   configureRoomLink();
   try {
     const loadConfig = async (name: string): Promise<unknown> => {
@@ -295,18 +296,24 @@ async function boot() {
       if (!response.ok) throw new Error('Không đọc được dữ liệu phòng thử.');
       return response.json() as Promise<unknown>;
     };
-    const [raw, models, rawArena, thorna] = await Promise.all([
+    const [raw, models, rawArena, thorna, scenery] = await Promise.all([
       loadConfig('prototype3d'),
-      gray ? undefined : loadModels(new URL('assets/prototype3d/', base), arenaMode),
+      gray ? undefined : loadModels(assets, arenaMode),
       arenaMode ? loadConfig('thorna-arena') : undefined,
       arenaMode && !gray ? loadThornaAsset(base.href) : undefined,
+      arenaMode && !gray ? loadVerdantScenery(assets) : undefined,
     ]);
     const config = parsePrototype3d(raw);
     arenaConfig = arenaMode ? parseThornaArena(rawArena, config) : undefined;
     world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(config);
     clock = new FixedStep(world.config.stepSec * 1000, 5);
-    view = new PrototypeView(canvas, world.config, models, low, arenaMode ? { thorna } : undefined);
-    measurement?.setFallback(arenaMode && !gray && (!thorna || models?.terrain !== 'verdant'));
+    const arenaView = arenaConfig
+      ? { thorna, backdrop: { modules: scenery, placements: arenaConfig.scenery } }
+      : undefined;
+    view = new PrototypeView(canvas, world.config, models, low, arenaView);
+    measurement?.setFallback(
+      arenaMode && !gray && (!thorna || models?.terrain !== 'verdant' || !scenery),
+    );
     resize();
     element('view-mode').hidden = !gray;
     phaseTo('ready');

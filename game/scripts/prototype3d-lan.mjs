@@ -198,7 +198,7 @@ async function verify(origin) {
     }
   }
   for (const name of arena
-    ? ['kai', 'terrain-kit', 'thorna', 'verdant-kit']
+    ? ['kai', 'terrain-kit', 'thorna', 'verdant-kit', 'verdant-scenery']
     : ['kai', 'terrain-kit']) {
     const model = await get(`/assets/prototype3d/${name}.glb`);
     const bytes = Buffer.from(await model.arrayBuffer());
@@ -291,7 +291,7 @@ if (!check) {
       throw new Error('Không mở được cổng kiểm tra.');
     await verify(`http://${host}:${address.port}`);
     console.log(
-      `Kiểm cục bộ đạt: trang, dữ liệu, ${arena ? 'bốn' : 'hai'} model GLB, quyền gửi, HTTP 201 và đúng một dòng JSONL. Chưa thử Wi-Fi hay điện thoại.`,
+      `Kiểm cục bộ đạt: trang, dữ liệu, ${arena ? 'năm' : 'hai'} model GLB, quyền gửi, HTTP 201 và đúng một dòng JSONL. Chưa thử Wi-Fi hay điện thoại.`,
     );
   } finally {
     try {

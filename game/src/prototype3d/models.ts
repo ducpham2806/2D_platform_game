@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { GLTFLoader, type GLTF } from 'three/addons/loaders/GLTFLoader.js';
 import type { KaiClip, PrototypeRoom } from '../logic/prototype3d/room';
+import { VERDANT_MODULES } from '../core/thorna-arena-config';
 
 export type KitPart = 'Floor' | 'Platform' | 'Edge' | 'Wall';
 
@@ -13,27 +14,42 @@ export interface Models3d {
   terrain: 'standard' | 'verdant';
 }
 
+async function loadKit<T extends string>(
+  loader: GLTFLoader,
+  url: URL,
+  names: readonly T[],
+): Promise<ReadonlyMap<T, THREE.Object3D>> {
+  const { scene } = await loader.loadAsync(url.href);
+  const kit = new Map<T, THREE.Object3D>();
+  for (const id of names) {
+    const module = scene.getObjectByName(id);
+    if (!module?.getObjectByProperty('isMesh', true)) {
+      throw new Error(`Thiếu hình học mô-đun ${id} trong ${url.pathname}`);
+    }
+    kit.set(id, module);
+  }
+  return kit;
+}
+
+export async function loadVerdantScenery(base: URL) {
+  try {
+    return await loadKit(new GLTFLoader(), new URL('verdant-scenery.glb', base), VERDANT_MODULES);
+  } catch (error) {
+    console.warn('Đấu trường Verdant: dùng phông nền dự phòng.', error);
+    return undefined;
+  }
+}
+
 export async function loadModels(base: URL, arena: boolean): Promise<Models3d> {
   const loader = new GLTFLoader();
-  const loadKit = async (name: string) => {
-    const { scene } = await loader.loadAsync(new URL(name, base).href);
-    const kit = new Map<KitPart, THREE.Object3D>();
-    for (const id of KIT_PARTS) {
-      const module = scene.getObjectByName(id);
-      if (!module?.getObjectByProperty('isMesh', true)) {
-        throw new Error(`Thiếu hình học mô-đun ${id} trong ${name}`);
-      }
-      kit.set(id, module);
-    }
-    return kit;
-  };
   const standardKit = async () => ({
-    kit: await loadKit('terrain-kit.glb'),
+    kit: await loadKit(loader, new URL('terrain-kit.glb', base), KIT_PARTS),
     terrain: 'standard' as const,
   });
   const verdantKit = async () => {
     try {
-      return { kit: await loadKit('verdant-kit.glb'), terrain: 'verdant' as const };
+      const kit = await loadKit(loader, new URL('verdant-kit.glb', base), KIT_PARTS);
+      return { kit, terrain: 'verdant' as const };
     } catch (error) {
       console.warn('Đấu trường Verdant: dùng địa hình mẫu dự phòng.', error);
       return standardKit();

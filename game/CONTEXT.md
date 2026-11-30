@@ -27,6 +27,8 @@ Thêm `&measure=1` để đo tải, FPS, các đòn đã vào pha báo và phả
 
 Verdant nạp `verdant-kit.glb` với bốn mô-đun dùng chung quy ước của kit Trạm phản lực. `terrain.ts` ghép theo vị trí và kích thước trong dữ liệu phòng. Khi GLB của Verdant lỗi hoặc thiếu hình học, đấu trường dùng kit mẫu và bộ đo ghi `art: fallback`. [Nguồn kit Verdant](../05-Assets/prototype-3d/README.md).
 
+`verdant-scenery.glb` chứa cây, dây leo và khung nhà kính. Trường `scenery` của cấu hình đặt mô-đun theo X/Y/Z, góc quay và tỉ lệ. `terrain.ts` hiển thị các bản lặp bằng `InstancedMesh`. Đồ trang trí nằm ngoài mô phỏng. Khi GLB lỗi hoặc ở chế độ khối xám, đấu trường dùng phông nền cây đơn giản. [Ảnh cảnh quan](../05-Assets/prototype-3d/verdant-canh-quan-thorna.png).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

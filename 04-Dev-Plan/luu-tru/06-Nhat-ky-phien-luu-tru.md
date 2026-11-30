@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-08, Thorna vào đấu trường Verdant 3D
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `27516fb`.
+- **Đã làm:** theo O-W-R, hai Worker dựng mô phỏng trận và nối GLB vào cảnh Three.js. Trận tập có ba pha, bốn đòn, máu, tạm dừng và chơi lại. Mở từ màn đầu hoặc `/?arena=thorna`.
+- **Quyết định:** bảng báo đòn dùng vùng của mô phỏng. Bục cao là chỗ né Rễ Trồi và Hoa Nở. Dời HUD PC lên trên sau khi Reviewer thấy che một phần vòng báo.
+- **Kiểm:** 846 test, lint, format, build, docs-check và LAN loopback đạt. Reviewer độc lập xác nhận 6 ca Chromium gồm PC, Pixel 7 ngang giả lập và GLB 404. [Ảnh và số đo mô phỏng](../qa/ST-22-08/README.md).
+- **Còn lại:** kiểm cảm giác trận với người chơi. ST-22-07 vẫn chờ điện thoại thật.
+
 ## 2026-11-30: ST-22-09, mở game thẳng vào Trạm phản lực
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `7c7c3a4`.

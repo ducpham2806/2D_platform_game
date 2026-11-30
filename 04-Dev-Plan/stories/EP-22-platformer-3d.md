@@ -9,6 +9,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-08 | Model Thorna và trận tập trong đấu trường Verdant 3D | Hoàn tất bản tập 30/11/2026 |
 | ST-22-09 | Trạm phản lực là trang chơi mặc định và duy nhất trong build | Hoàn tất 30/11/2026 |
 | ST-22-10 | Kit địa hình low-poly riêng cho đấu trường Verdant | Có bản thử trong game |
+| ST-22-11 | Cây, dây leo và khung nhà kính của Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -49,3 +50,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Đấu trường nạp kit Verdant theo bố trí hiện tại. Khi GLB lỗi, phòng nạp kit mẫu.
 
 [Nguồn và ảnh trong trận](../../05-Assets/prototype-3d/README.md).
+
+## ST-22-11 · Cảnh quan nhà kính Verdant
+
+- [x] Có nguồn Blender và GLB cho `CanopyTree`, `ClimbingVine` và `GreenhouseBay`.
+- [x] Đặt cảnh quan phía sau và bên trái sàn đấu từ cấu hình. Lặp mô-đun bằng `InstancedMesh` và dùng phông nền dự phòng khi GLB lỗi.
+
+[Ảnh cảnh quan khi Thorna báo Gai Quạt](../../05-Assets/prototype-3d/verdant-canh-quan-thorna.png).

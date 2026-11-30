@@ -156,6 +156,39 @@
         "in_engine_reviewed": false,
         "preview": "05-Assets/prototype-3d/verdant-trong-tran.png"
       }
+    },
+    {
+      "id": "verdant-scenery",
+      "role": "Cây, dây leo và khung nhà kính quanh đấu trường Verdant",
+      "path": "game/public/assets/prototype3d/verdant-scenery.glb",
+      "status": "prototype",
+      "technical": {
+        "format": "GLB 2.0",
+        "anchor": "gốc chân cây và khung, điểm treo dây leo",
+        "up": "+Y",
+        "forward": "+Z",
+        "triangles": 960,
+        "bytes": 62256,
+        "textures": 0,
+        "mesh_primitives": 10,
+        "clips": []
+      },
+      "source": {
+        "kind": "authored",
+        "tool": "Blender 4.5 LTS",
+        "creator": "Cyber Vanguard",
+        "created_at": "2026-11-30",
+        "editable": "05-Assets/prototype-3d/verdant-scenery.blend",
+        "recipe": "05-Assets/prototype-3d/build_verdant_scenery.py",
+        "provenance": "Dựng riêng cho dự án từ hình học và vật liệu trong script.",
+        "license": "Tài nguyên nội bộ. Chưa ghi nhận giấy phép phân phối riêng."
+      },
+      "verification": {
+        "technical_checks_passed": false,
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "preview": "05-Assets/prototype-3d/verdant-canh-quan-thorna.png"
+      }
     }
   ]
 }

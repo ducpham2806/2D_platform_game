@@ -1,7 +1,16 @@
-import { ConfigError, num, obj, positiveNum } from './json-check';
+import { ConfigError, arr, num, obj, positiveNum } from './json-check';
 import { parsePrototype3d, type Position3, type Prototype3dConfig } from './prototype3d-config';
 
 export type ThornaAttack = 'thorns' | 'lash' | 'roots' | 'bloom';
+
+export const VERDANT_MODULES = ['CanopyTree', 'ClimbingVine', 'GreenhouseBay'] as const;
+export type VerdantModule = (typeof VERDANT_MODULES)[number];
+
+export interface VerdantPlacement extends Position3 {
+  module: VerdantModule;
+  yawDeg: number;
+  scale: number;
+}
 
 interface AttackTiming {
   warningSec: number;
@@ -11,6 +20,7 @@ interface AttackTiming {
 
 export interface ThornaArenaConfig {
   room: Prototype3dConfig;
+  scenery: readonly VerdantPlacement[];
   boss: {
     position: Position3;
     radius: number;
@@ -57,6 +67,20 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     };
   };
   const position = pointOf(author.position, `${path}.boss.position`);
+  const scenery = (o.scenery === undefined ? [] : arr(o.scenery, `${path}.scenery`)).map(
+    (value, i): VerdantPlacement => {
+      const label = `${path}.scenery[${i}]`;
+      const placement = obj(value, label);
+      const module = VERDANT_MODULES.find((name) => name === placement.module);
+      if (!module) throw new ConfigError(`${label}.module: mô-đun Verdant không hợp lệ`);
+      return {
+        ...pointOf(placement, label),
+        module,
+        yawDeg: num(placement.yawDeg, `${label}.yawDeg`),
+        scale: positiveNum(placement.scale, `${label}.scale`),
+      };
+    },
+  );
   const radius = bossNumber('radius');
   const playerMaxHp = bossNumber('playerMaxHp');
   const spawn = pointOf(o.spawn, `${path}.spawn`);
@@ -111,6 +135,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
 
   return {
     room: { ...room, checkpoints: [] },
+    scenery,
     boss: {
       position,
       radius,

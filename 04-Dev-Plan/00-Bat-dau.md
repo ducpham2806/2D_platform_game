@@ -6,6 +6,7 @@
 - Trang gốc mở thẳng [Trạm phản lực](../game/README.md). Đã chạy trọn tuyến với bàn phím và cảm ứng giả lập. [Bản tập Verdant](../qa/cyber-verdant-3d-rehearsal/README.md) có tuyến riêng cho V-B, V-C, Bramble và V-D.
 - Kai, kit địa hình và Thorna có nguồn Blender và GLB. Chọn **Đấu với Thorna** ở màn đầu để mở trận tập Verdant 3D. [Gói asset và manifest](../05-Assets/prototype-3d/README.md).
 - Sàn, bục và vách trong đấu trường dùng kit Verdant riêng. [ST-22-10](stories/EP-22-platformer-3d.md), [ảnh kit trong trận](../05-Assets/prototype-3d/verdant-trong-tran.png).
+- Cây, dây leo và khung nhà kính nằm quanh trận Thorna. [ST-22-11](stories/EP-22-platformer-3d.md), [ảnh cảnh quan](../05-Assets/prototype-3d/verdant-canh-quan-thorna.png).
 
 ## Việc đang chờ
 

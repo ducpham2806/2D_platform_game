@@ -15,6 +15,7 @@ const arenaFiles = [
   'data/thorna-arena.json',
   'assets/prototype3d/thorna.glb',
   'assets/prototype3d/verdant-kit.glb',
+  'assets/prototype3d/verdant-scenery.glb',
 ];
 
 /** Dấu vân tay của bản build phòng 3D. */

@@ -4,7 +4,7 @@ import { segmentHit } from '../logic/prototype3d/geometry';
 import type { PrototypeRoom } from '../logic/prototype3d/room';
 import { ThornaRoom } from '../logic/prototype3d/thorna-room';
 import { KaiActor, type Models3d } from './models';
-import { makeTerrain } from './terrain';
+import { makeTerrain, type ArenaBackdrop } from './terrain';
 import { ThornaActor } from './thorna-actor';
 import type { ThornaAsset } from './thorna-asset';
 import { ThornaSignals } from './thorna-signals';
@@ -171,7 +171,7 @@ export class PrototypeView {
     private readonly config: Prototype3dConfig,
     model: Models3d | undefined,
     private readonly low: boolean,
-    arena?: { thorna: ThornaAsset | undefined },
+    arena?: { thorna: ThornaAsset | undefined; backdrop: ArenaBackdrop },
   ) {
     this.renderer = new THREE.WebGLRenderer({
       canvas,
@@ -196,7 +196,7 @@ export class PrototypeView {
       Math.cos(yaw) * config.camera.distance,
     );
 
-    makeTerrain(this.scene, config, model?.kit, arena !== undefined);
+    makeTerrain(this.scene, config, model?.kit, arena?.backdrop);
     this.actor = new KaiActor(model?.kai);
     if (arena) this.thorna = makeThorna(this.scene, arena.thorna);
     else this.course = makeCourse(this.scene, config);

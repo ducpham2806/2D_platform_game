@@ -1,16 +1,20 @@
 import * as THREE from 'three';
 import type { Position3, Prototype3dConfig } from '../core/prototype3d-config';
+import type { VerdantModule, VerdantPlacement } from '../core/thorna-arena-config';
 import { platformUnder } from '../logic/prototype3d/geometry';
 import type { KitPart, Models3d } from './models';
 
-type Placement = {
-  x: number;
-  y: number;
-  z: number;
+type Placement = Position3 & {
   width: number;
   depth: number;
   height: number;
+  yaw?: number;
 };
+
+export interface ArenaBackdrop {
+  modules: ReadonlyMap<VerdantModule, THREE.Object3D> | undefined;
+  placements: readonly VerdantPlacement[];
+}
 
 const COLORS: Record<KitPart, number> = {
   Floor: 0x426270,
@@ -19,53 +23,33 @@ const COLORS: Record<KitPart, number> = {
   Wall: 0x546773,
 };
 
-function placePart(
-  group: THREE.Group,
-  id: KitPart,
-  placements: Placement[],
-  kit: Models3d['kit'] | undefined,
-) {
-  if (placements.length === 0) return;
-  const template = kit?.get(id);
-  const meshes: {
-    geometry: THREE.BufferGeometry;
-    material: THREE.Material | THREE.Material[];
-    local: THREE.Matrix4;
-  }[] = [];
-  if (template) {
-    template.updateWorldMatrix(true, true);
-    const inverse = template.matrixWorld.clone().invert();
-    template.traverse((o) => {
-      if (o instanceof THREE.Mesh)
-        meshes.push({
-          geometry: o.geometry,
-          material: o.material,
-          local: inverse.clone().multiply(o.matrixWorld),
-        });
-    });
-  } else {
-    const geometry = new THREE.BoxGeometry(1, id === 'Wall' ? 1 : 0.18, 1);
-    geometry.translate(0, id === 'Wall' ? 0.5 : -0.09, 0);
-    meshes.push({
-      geometry,
-      material: new THREE.MeshStandardMaterial({ color: COLORS[id] }),
-      local: new THREE.Matrix4(),
-    });
-  }
+function fallbackDeckPart(id: KitPart) {
+  const geometry = new THREE.BoxGeometry(1, id === 'Wall' ? 1 : 0.18, 1);
+  geometry.translate(0, id === 'Wall' ? 0.5 : -0.09, 0);
+  return new THREE.Mesh(geometry, new THREE.MeshStandardMaterial({ color: COLORS[id] }));
+}
 
+function placePart(group: THREE.Group, template: THREE.Object3D, placements: Placement[]) {
+  if (placements.length === 0) return;
+  template.updateWorldMatrix(true, true);
+  const inverse = template.matrixWorld.clone().invert();
   const dummy = new THREE.Object3D();
-  for (const part of meshes) {
+  const matrix = new THREE.Matrix4();
+  template.traverse((part) => {
+    if (!(part instanceof THREE.Mesh)) return;
+    const local = new THREE.Matrix4().multiplyMatrices(inverse, part.matrixWorld);
     const batch = new THREE.InstancedMesh(part.geometry, part.material, placements.length);
     for (const [i, p] of placements.entries()) {
       dummy.position.set(p.x, p.y, p.z);
+      dummy.rotation.y = p.yaw ?? 0;
       dummy.scale.set(p.width, p.height, p.depth);
       dummy.updateMatrix();
-      batch.setMatrixAt(i, dummy.matrix.clone().multiply(part.local));
+      batch.setMatrixAt(i, matrix.multiplyMatrices(dummy.matrix, local));
     }
     batch.receiveShadow = true;
     batch.computeBoundingSphere();
     group.add(batch);
-  }
+  });
 }
 
 function deckPieces(config: Prototype3dConfig) {
@@ -118,21 +102,25 @@ export function makeTerrain(
   scene: THREE.Scene,
   config: Prototype3dConfig,
   kit: Models3d['kit'] | undefined,
-  arena = false,
+  arena?: ArenaBackdrop,
 ) {
   const layout = new THREE.Group();
-  for (const [id, placements] of Object.entries(deckPieces(config)))
-    placePart(layout, id as KitPart, placements, kit);
+  for (const [id, placements] of Object.entries(deckPieces(config))) {
+    if (placements.length > 0) {
+      const part = id as KitPart;
+      placePart(layout, kit?.get(part) ?? fallbackDeckPart(part), placements);
+    }
+  }
   scene.add(layout);
   if (arena) {
-    makeArenaBackdrop(scene, config);
+    makeArenaBackdrop(scene, config, arena);
     return;
   }
   makeUndercroft(scene, config);
   makeRoute(scene, config);
 }
 
-function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig) {
+function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena: ArenaBackdrop) {
   const left = Math.min(...config.platforms.map((p) => p.x - p.width / 2));
   const right = Math.max(...config.platforms.map((p) => p.x + p.width / 2));
   const far = Math.min(...config.platforms.map((p) => p.z - p.depth / 2));
@@ -144,6 +132,27 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig) {
   );
   earth.rotation.x = -Math.PI / 2;
   earth.position.set((left + right) / 2, floorY, (far + near) / 2);
+  scene.add(earth);
+
+  if (arena.modules && arena.placements.length) {
+    const backdrop = new THREE.Group();
+    for (const [name, template] of arena.modules) {
+      const placements = arena.placements
+        .filter((prop) => prop.module === name)
+        .map(({ x, y, z, yawDeg, scale }) => ({
+          x,
+          y,
+          z,
+          yaw: THREE.MathUtils.degToRad(yawDeg),
+          width: scale,
+          height: scale,
+          depth: scale,
+        }));
+      placePart(backdrop, template, placements);
+    }
+    scene.add(backdrop);
+    return;
+  }
 
   // Hàng cây ở phía xa và bên trái sân, tránh cắt qua góc máy bám bên phải.
   const count = 22;
@@ -173,7 +182,7 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig) {
     prop.updateMatrix();
     moss.setMatrixAt(i, prop.matrix);
   }
-  scene.add(earth, pillars, moss);
+  scene.add(pillars, moss);
 }
 
 function makeUndercroft(scene: THREE.Scene, config: Prototype3dConfig) {
