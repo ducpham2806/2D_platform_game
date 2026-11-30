@@ -297,7 +297,7 @@ async function boot() {
     };
     const [raw, models, rawArena, thorna] = await Promise.all([
       loadConfig('prototype3d'),
-      gray ? undefined : loadModels(new URL('assets/prototype3d/', base)),
+      gray ? undefined : loadModels(new URL('assets/prototype3d/', base), arenaMode),
       arenaMode ? loadConfig('thorna-arena') : undefined,
       arenaMode && !gray ? loadThornaAsset(base.href) : undefined,
     ]);
@@ -306,7 +306,7 @@ async function boot() {
     world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(config);
     clock = new FixedStep(world.config.stepSec * 1000, 5);
     view = new PrototypeView(canvas, world.config, models, low, arenaMode ? { thorna } : undefined);
-    measurement?.setFallback(arenaMode && !gray && !thorna);
+    measurement?.setFallback(arenaMode && !gray && (!thorna || models?.terrain !== 'verdant'));
     resize();
     element('view-mode').hidden = !gray;
     phaseTo('ready');

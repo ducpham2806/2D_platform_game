@@ -39,6 +39,7 @@ function runCheck(corrupt?: 'page' | 'data' | 'model' | 'arena-model', arena = f
     writeFileSync(join(assets, 'kai.glb'), corrupt === 'model' ? '<html></html>' : model);
     if (arena) {
       writeFileSync(join(data, 'thorna-arena.json'), '{"platforms":[],"boss":{"maxHp":250}}');
+      writeFileSync(join(assets, 'verdant-kit.glb'), model);
       writeFileSync(
         join(assets, 'thorna.glb'),
         corrupt === 'arena-model' ? '<html></html>' : model,
@@ -93,7 +94,7 @@ describe('ST-22-07 LAN preflight CLI', () => {
   it('verifies the arena route and receiver with its own report type', () => {
     const result = runCheck(undefined, true);
     expect(result.status).toBe(0);
-    expect(result.stdout).toContain('ba model GLB');
+    expect(result.stdout).toContain('bốn model GLB');
     expect(result.stdout).toContain('HTTP 201 và đúng một dòng JSONL.');
   });
 

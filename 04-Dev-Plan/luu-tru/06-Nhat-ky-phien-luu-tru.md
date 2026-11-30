@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-09, mở game thẳng vào Trạm phản lực
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `7c7c3a4`.
+- **Đã làm:** chuyển Trạm phản lực sang `index.html`, gỡ trang chạy, điểm vào và lệnh build/QA của các bản cũ. Đồng bộ JSON riêng cho phòng 3D. Phaser còn là phụ thuộc phát triển cho kiểm thử hồi quy.
+- **Quyết định:** trang gốc là điểm vào duy nhất trong build. Link LAN đã gửi được chuyển tiếp cùng query. Dấu vân tay build và lưu theo phiên hoạt động ở trang gốc.
+- **Kiểm:** 831 test, lint, format, build, docs-check và LAN loopback đạt. Chromium đã mở và chơi từ gốc bản dev, bản build và thư mục con trên PC hoặc Pixel 7 giả lập. [Ảnh và kết quả](../qa/ST-22-09/README.md).
+- **Tiếp theo:** ST-22-07 vẫn chờ lượt điện thoại thật.
+
 ## 2026-11-30: Chuẩn hóa tài liệu theo game 3D
 
 - **Nhánh:** `codex/asset-thorna-3d`.

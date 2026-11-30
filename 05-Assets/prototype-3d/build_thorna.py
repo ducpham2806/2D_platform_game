@@ -1,4 +1,4 @@
-"""Build Thorna for the Cyber Vanguard 2.5D demo with Blender 4.5 LTS.
+"""Build Thorna for the Cyber Vanguard 3D arena with Blender 4.5 LTS.
 
 Authoring space is +Z up, -Y forward, foot at the origin. The GLB
 exporter converts this to +Y up and +Z forward. Named empty objects

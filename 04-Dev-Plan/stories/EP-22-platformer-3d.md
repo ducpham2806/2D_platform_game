@@ -5,9 +5,10 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | Mã | Phạm vi | Trạng thái |
 | --- | --- | --- |
 | ST-22-06 | Trạm phản lực, camera 3/4, Kai low-poly và kit địa hình | Hoàn tất bản thử ngày 23/11/2026 |
-| ST-22-07 | Đo tải, FPS và độ rõ điểm đáp của Trạm phản lực trên điện thoại thật | Đang chờ kết quả máy thật |
+| ST-22-07 | Đo tải, FPS và độ rõ điểm đáp của Trạm phản lực trên điện thoại thật | Tạm hoãn lượt đo |
 | ST-22-08 | Model Thorna và trận tập trong đấu trường Verdant 3D | Hoàn tất bản tập 30/11/2026 |
 | ST-22-09 | Trạm phản lực là trang chơi mặc định và duy nhất trong build | Hoàn tất 30/11/2026 |
+| ST-22-10 | Kit địa hình low-poly riêng cho đấu trường Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -22,6 +23,8 @@ Mở `/` khi Vite đang chạy. Tham số `?gray=1` dùng hình khối, `?q=low`
 - [x] Bộ đo tải đến khung 3D đầu tiên và FPS trong lượt chơi.
 - [x] Biểu mẫu ghi mẫu máy, trình duyệt, chất lượng, nhận xét điểm đáp và số lần rơi theo đoạn.
 - [ ] Có báo cáo từ điện thoại thật. [Quy trình đo](../qa/ST-22-07/README.md).
+
+Tạm hoãn lượt đo để ưu tiên asset 3D.
 
 ## ST-22-08 · Thorna trong đấu trường Verdant
 
@@ -39,3 +42,10 @@ Mở `/` khi Vite đang chạy. Tham số `?gray=1` dùng hình khối, `?q=low`
 - [x] Link đo LAN mở trang gốc. Link đo đã gửi trước đó giữ được tham số và báo cáo còn mở lại được.
 
 [Ảnh và kết quả QA](../qa/ST-22-09/README.md).
+
+## ST-22-10 · Kit địa hình Verdant
+
+- [x] Bốn mô-đun Blender và GLB dùng cho nền nhà kính, bục đáp, viền và vách.
+- [x] Đấu trường nạp kit Verdant theo bố trí hiện tại. Khi GLB lỗi, phòng nạp kit mẫu.
+
+[Nguồn và ảnh trong trận](../../05-Assets/prototype-3d/README.md).

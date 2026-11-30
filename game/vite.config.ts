@@ -11,7 +11,11 @@ const roomFiles = [
   'assets/prototype3d/kai.glb',
   'assets/prototype3d/terrain-kit.glb',
 ];
-const arenaFiles = ['data/thorna-arena.json', 'assets/prototype3d/thorna.glb'];
+const arenaFiles = [
+  'data/thorna-arena.json',
+  'assets/prototype3d/thorna.glb',
+  'assets/prototype3d/verdant-kit.glb',
+];
 
 /** Dấu vân tay của bản build phòng 3D. */
 function prototypeRoomArtifact(): Plugin {

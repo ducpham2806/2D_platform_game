@@ -14,6 +14,7 @@
 - **Kai:** giáp sáng `#C9DED9`, mặt cắt gọn, khe nối `#142833`. Kính và năng lượng `#56ECE4`, điểm vàng `#F9AD51` ở nòng và khớp. Giữ khoảng trống giữa tay pháo và thân để nhìn được từ xa.
 - **Địa hình:** mặt bước xanh xám `#2B5B5F`, kết cấu chịu lực `#2B434C`, mép `#84E7D3`. Đặt chi tiết sát mép để người chơi ước lượng chiều sâu và điểm đáp.
 - **Thorna:** khối thân tỏa từ cụm rễ nặng ở chân. Tán lá mở thành quạt, hai dây leo có khoảng hở với thân. Vỏ cây `#414936` và lá `#4D9068` làm nền cho lõi máy `#E8FB8B`. Khi báo đòn, dành cam `#FFA94D` hoặc tím `#C084FC` cho phản hồi của game. Lớp vùng nguy hiểm giữ độ tương phản trên sàn.
+- **Verdant:** sàn men xám lục mờ `#344944`, vân ôxy hóa `#405649`, gờ thấp và khung tối `#23352F`. Bục đáp có đai sứ xanh nhạt `#8CC4AA` gắn vào mặt trên. Giữ dải cam và tím trên nền cho đòn của Thorna.
 
 ## Quy cách bàn giao
 

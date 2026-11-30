@@ -5,11 +5,12 @@
 - Cyber Vanguard là action-platformer 3D. Kai đi theo chiều sâu, camera phối cảnh bám góc 3/4. [Quyết định kỹ thuật](adr/ADR-003-platformer-3d-threejs.md).
 - Trang gốc mở thẳng [Trạm phản lực](../game/README.md). Đã chạy trọn tuyến với bàn phím và cảm ứng giả lập. [Bản tập Verdant](../qa/cyber-verdant-3d-rehearsal/README.md) có tuyến riêng cho V-B, V-C, Bramble và V-D.
 - Kai, kit địa hình và Thorna có nguồn Blender và GLB. Chọn **Đấu với Thorna** ở màn đầu để mở trận tập Verdant 3D. [Gói asset và manifest](../05-Assets/prototype-3d/README.md).
+- Sàn, bục và vách trong đấu trường dùng kit Verdant riêng. [ST-22-10](stories/EP-22-platformer-3d.md), [ảnh kit trong trận](../05-Assets/prototype-3d/verdant-trong-tran.png).
 
 ## Việc đang chờ
 
-1. Có lượt Android hoặc iPhone thật để ghi tải, FPS và phản hồi điểm đáp theo [ST-22-07](qa/ST-22-07/README.md).
-2. Đọc lượt điện thoại thật của Thorna để đối chiếu tải, FPS và độ rõ vùng báo đòn. [ST-22-08 qua LAN](qa/ST-22-08/do-lan.md).
+1. Tiếp tục asset tái sử dụng cho Verdant 3D theo [EP-22](stories/EP-22-platformer-3d.md).
+2. Lượt đo trên điện thoại thật tạm hoãn. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).
 

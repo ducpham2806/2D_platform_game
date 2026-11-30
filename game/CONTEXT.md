@@ -25,10 +25,12 @@ Kai đứng và di chuyển trên mặt phẳng X/Z, nhảy theo Y. Hướng cam
 
 Thêm `&measure=1` để đo tải, FPS, các đòn đã vào pha báo và phản hồi về vùng nguy hiểm. Công cụ LAN dùng `--arena` và chỉ nhận báo cáo `thorna-arena` cho phiên đó. Bản lưu trình duyệt và dấu vân tay bản build của trận Verdant có định danh riêng. [Cách kiểm qua LAN](../04-Dev-Plan/qa/ST-22-08/do-lan.md).
 
+Verdant nạp `verdant-kit.glb` với bốn mô-đun dùng chung quy ước của kit Trạm phản lực. `terrain.ts` ghép theo vị trí và kích thước trong dữ liệu phòng. Khi GLB của Verdant lỗi hoặc thiếu hình học, đấu trường dùng kit mẫu và bộ đo ghi `art: fallback`. [Nguồn kit Verdant](../05-Assets/prototype-3d/README.md).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
-- **Đo thiết bị thật:** đã kiểm biểu mẫu và đường nhận cục bộ. Chờ lượt điện thoại có báo cáo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
+- **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
 - **Verdant:** [bản tập 3D riêng](../qa/cyber-verdant-3d-rehearsal/README.md) có V-B, V-C, Bramble và bài tập V-D. Trận Thorna trong bản build `game/` là phòng tập ST-22-08. Chiến dịch còn chờ tích hợp.
 
 ## Nguồn đặc tả hệ thống

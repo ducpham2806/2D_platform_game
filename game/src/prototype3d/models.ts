@@ -10,26 +10,45 @@ const CLIPS: readonly KaiClip[] = ['Idle', 'Run', 'Jump', 'Fall', 'Land', 'Dash'
 export interface Models3d {
   kai: GLTF;
   kit: ReadonlyMap<KitPart, THREE.Object3D>;
+  terrain: 'standard' | 'verdant';
 }
 
-export async function loadModels(base: URL): Promise<Models3d> {
+export async function loadModels(base: URL, arena: boolean): Promise<Models3d> {
   const loader = new GLTFLoader();
+  const loadKit = async (name: string) => {
+    const { scene } = await loader.loadAsync(new URL(name, base).href);
+    const kit = new Map<KitPart, THREE.Object3D>();
+    for (const id of KIT_PARTS) {
+      const module = scene.getObjectByName(id);
+      if (!module?.getObjectByProperty('isMesh', true)) {
+        throw new Error(`Thiếu hình học mô-đun ${id} trong ${name}`);
+      }
+      kit.set(id, module);
+    }
+    return kit;
+  };
+  const standardKit = async () => ({
+    kit: await loadKit('terrain-kit.glb'),
+    terrain: 'standard' as const,
+  });
+  const verdantKit = async () => {
+    try {
+      return { kit: await loadKit('verdant-kit.glb'), terrain: 'verdant' as const };
+    } catch (error) {
+      console.warn('Đấu trường Verdant: dùng địa hình mẫu dự phòng.', error);
+      return standardKit();
+    }
+  };
   const [kai, terrain] = await Promise.all([
     loader.loadAsync(new URL('kai.glb', base).href),
-    loader.loadAsync(new URL('terrain-kit.glb', base).href),
+    arena ? verdantKit() : standardKit(),
   ]);
-  const kit = new Map<KitPart, THREE.Object3D>();
-  for (const id of KIT_PARTS) {
-    const module = terrain.scene.getObjectByName(id);
-    if (!module) throw new Error(`Thiếu mô-đun ${id} trong terrain-kit.glb`);
-    kit.set(id, module);
-  }
   for (const clip of CLIPS) {
     if (!kai.animations.some((animation) => animation.name === clip))
       throw new Error(`Thiếu hoạt ảnh Kai ${clip}`);
   }
   if (!kai.scene.getObjectByName('Muzzle')) throw new Error('Thiếu điểm nòng Arc Cannon trên Kai');
-  return { kai, kit };
+  return { kai, ...terrain };
 }
 
 export class KaiActor {

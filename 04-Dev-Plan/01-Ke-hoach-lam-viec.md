@@ -38,7 +38,7 @@
 | --- | --- | --- | --- | --- |
 | S9 | Có build Trạm phản lực | EP-11 Cổng Prototype 3D | Chơi thử 5 người, ít nhất 3 người cảm ứng. Ghi kết quả theo commit và thiết bị. | `05-Cong-Prototype.md` |
 | S9–S13 (xen) | Có chỗ trong sprint | EP-21 Phần còn giá trị | Chuỗi hướng dẫn QB-88 đã có. Còn bộ âm tạm, bản địa hóa, phản hồi và smoke test phù hợp bản 3D. | `stories/EP-21-chuyen-PR9.md` |
-| S9–S13 (xen) | Hướng 3D đã chốt | EP-22 Platformer 3D | Trang gốc mở Trạm phản lực (ST-22-09) và có lối vào trận tập Thorna ở Verdant (ST-22-08). Còn đo điện thoại thật (ST-22-07). | `adr/ADR-003-platformer-3d-threejs.md`, `stories/EP-22-platformer-3d.md` |
+| S9–S13 (xen) | Hướng 3D đã chốt | EP-22 Platformer 3D | Trang gốc mở Trạm phản lực (ST-22-09). Trận Thorna dùng kit riêng cho Verdant (ST-22-08, ST-22-10). Tạm hoãn đo điện thoại thật. | `adr/ADR-003-platformer-3d-threejs.md`, `stories/EP-22-platformer-3d.md` |
 | S9–S10 | Ngay | EP-13 Đo lường MVP, phần lõi | Logger thuần, bộ đệm, xuất JSON (ST-13-01, 02 **xong 14/11**); báo cáo cổng (ST-13-05a/b **xong 14/11**): không cần ADR-002, dùng được cho G2. Kênh gửi (ST-13-03, 04) theo ADR-002 khi người dùng chọn | `01-GDD/13-Do-luong-MVP.md`, `adr/ADR-002-do-luong-mvp.md` |
 | S9–S10 | Ngay | EP-12 Âm thanh MVP (M12) | AudioService (dừng khi ẩn tab), SFX theo `WorldEvents`, cue âm cho mọi báo trước (bus `alert`), một bản nhạc boss chung 3 lớp theo pha, 5 thanh âm lượng và Tắt tiếng; chạy được với âm câm khi chưa có file (ST-12-01…08) | `01-GDD/12-Am-thanh.md` |
 | S9–S10 | Song song tuyến thử | Asset P0 | Model Kai và kit địa hình, kiểm hoạt ảnh và mặt đáp. | [Pipeline GLB](../05-Assets/prototype-3d/README.md) |
