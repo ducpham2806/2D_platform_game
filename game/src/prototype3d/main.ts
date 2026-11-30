@@ -218,8 +218,11 @@ function frame(now: number) {
     const arena = world instanceof ThornaRoom ? world : undefined;
     for (let i = 0; i < steps; i++) {
       const wasWarning = arena?.boss.state === 'telegraph';
+      const shotsBefore = world.shots;
+      const hpBefore = arena?.boss.hp;
       world.step(input.read((world.config.camera.yawDeg * Math.PI) / 180));
-      if (arena?.boss.state === 'telegraph' && arena.boss.attack) {
+      if (!arena) continue;
+      if (arena.boss.state === 'telegraph' && arena.boss.attack) {
         const { attack } = arena.boss;
         measurement?.warn(attack);
         const cue = arena.arena.attacks[attack].warningAudio;
@@ -227,6 +230,8 @@ function frame(now: number) {
       } else if (wasWarning) {
         verdantAudio?.stopWarning();
       }
+      if (world.shots > shotsBefore) verdantAudio?.playEffect('shot');
+      if (hpBefore !== undefined && arena.boss.hp < hpBefore) verdantAudio?.playEffect('hit');
     }
 
     verdantAudio?.listenAt(world.position);
@@ -343,7 +348,11 @@ async function boot() {
               returnFlow: water.returnFlow,
             }
           : undefined;
-      verdantAudio = new VerdantAudio(arenaConfig.room.camera.yawDeg, ambience);
+      verdantAudio = new VerdantAudio(
+        arenaConfig.room.camera.yawDeg,
+        ambience,
+        arenaConfig.combatAudio,
+      );
     }
     measurement?.setFallback(
       arenaMode && !gray && (!thorna || models?.terrain !== 'verdant' || !scenery),

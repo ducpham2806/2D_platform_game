@@ -103,6 +103,24 @@ describe('Đấu trường Thorna 3D', () => {
     ).toThrow(/warningAudio.durationSec/);
   });
 
+  it('giới hạn độ dài âm bắn và trúng sau khi hạ cao độ', () => {
+    expect(arena.combatAudio?.shot.pitchCents).toHaveLength(4);
+    expect(arena.combatAudio?.hit.pitchCents).toHaveLength(3);
+    const { combatAudio } = arenaData;
+    expect(() =>
+      parseThornaArena(
+        {
+          ...arenaData,
+          combatAudio: { ...combatAudio, shot: { ...combatAudio.shot, durationSec: 0.1 } },
+        },
+        base,
+      ),
+    ).toThrow(/combatAudio.shot.durationSec/);
+    expect(
+      parseThornaArena({ ...arenaData, combatAudio: undefined }, base).combatAudio,
+    ).toBeUndefined();
+  });
+
   it('báo Gai Quạt ≥ 0,5 giây, khóa đường tia theo hai chiều và tạo đạn 3D', () => {
     const room = new ThornaRoom(arena);
     warn(room, 'thorns');

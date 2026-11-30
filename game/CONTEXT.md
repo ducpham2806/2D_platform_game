@@ -43,6 +43,8 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `attacks.*.warningAudio` định nghĩa âm tạm cho bốn đòn. Vòng lặp gọi `verdant-audio.ts` đúng lúc mô phỏng vào pha báo. Âm báo phát đều hai bên qua cùng Web Audio với âm nền, kể cả khi cảnh quan GLB lỗi. Tạm dừng ngắt âm báo đang phát. [Kiểm âm báo ST-22-21](../04-Dev-Plan/qa/ST-22-21/README.md).
 
+`combatAudio` định nghĩa âm bắn và âm trúng Thorna. Vòng lặp so số viên đã bắn và máu boss trước với sau mỗi bước cố định. `verdant-audio.ts` dùng lại bộ tạo âm, luân phiên cao độ khi bắn và giảm nhóm âm chiến đấu trong lúc phát âm báo đòn. [Kiểm âm bắn ST-22-22](../04-Dev-Plan/qa/ST-22-22/README.md).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

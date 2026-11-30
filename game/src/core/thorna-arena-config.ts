@@ -72,7 +72,7 @@ export interface VerdantAudioConfig {
   referenceDistance: number;
 }
 
-export interface ThornaWarningAudio {
+export interface VerdantTone {
   durationSec: number;
   startHz: number;
   endHz: number;
@@ -80,13 +80,24 @@ export interface ThornaWarningAudio {
   overtone: number;
   peakAt: number;
   tremoloHz: number;
+  noiseMix: number;
+}
+
+interface ThornaCombatTone extends VerdantTone {
+  pitchCents: readonly number[];
+}
+
+export interface ThornaCombatAudio {
+  shot: ThornaCombatTone;
+  hit: ThornaCombatTone;
+  gainDuringWarning: number;
 }
 
 interface AttackTiming {
   warningSec: number;
   activeSec: number;
   damage: number;
-  warningAudio: ThornaWarningAudio | undefined;
+  warningAudio: VerdantTone | undefined;
 }
 
 export interface ThornaArenaConfig {
@@ -94,6 +105,7 @@ export interface ThornaArenaConfig {
   scenery: readonly VerdantPlacement[];
   serviceAnimation: VerdantServiceAnimation | undefined;
   waterAnimation: VerdantWaterAnimation | undefined;
+  combatAudio: ThornaCombatAudio | undefined;
   boss: {
     position: Position3;
     radius: number;
@@ -129,11 +141,11 @@ function gain(value: unknown, path: string) {
   return level;
 }
 
-function parseWarningAudio(raw: unknown, path: string, warningSec: number): ThornaWarningAudio {
+function parseTone(raw: unknown, path: string, maxDurationSec: number): VerdantTone {
   const cue = obj(raw, path);
   const durationSec = positiveNum(cue.durationSec, `${path}.durationSec`);
-  if (durationSec > warningSec * 0.75) {
-    throw new ConfigError(`${path}.durationSec: phải ≤ 75% thời gian báo đòn`);
+  if (durationSec > maxDurationSec) {
+    throw new ConfigError(`${path}.durationSec: phải ≤ ${maxDurationSec} giây`);
   }
   const peakAt = positiveNum(cue.peakAt, `${path}.peakAt`);
   if (peakAt >= 1) throw new ConfigError(`${path}.peakAt: phải nằm giữa 0 và 1`);
@@ -145,6 +157,29 @@ function parseWarningAudio(raw: unknown, path: string, warningSec: number): Thor
     gain: gain(cue.gain, `${path}.gain`),
     overtone: gain(cue.overtone, `${path}.overtone`),
     tremoloHz: num(cue.tremoloHz ?? 0, `${path}.tremoloHz`, { min: 0 }),
+    noiseMix: gain(cue.noiseMix ?? 0, `${path}.noiseMix`),
+  };
+}
+
+function parseCombatAudio(raw: unknown, path: string): ThornaCombatAudio {
+  const config = obj(raw, path);
+  function effect(kind: 'shot' | 'hit'): ThornaCombatTone {
+    const label = `${path}.${kind}`;
+    const spec = obj(config[kind], label);
+    const pitchCents = arr(spec.pitchCents, `${label}.pitchCents`).map((value, i) =>
+      num(value, `${label}.pitchCents[${i}]`),
+    );
+    if (pitchCents.length === 0 || pitchCents.some((cents) => Math.abs(cents) > 50)) {
+      throw new ConfigError(`${label}.pitchCents: cần các biến thể lệch tối đa 50 cent`);
+    }
+    // Tốc độ phát thấp nhất kéo dài âm. Tính giới hạn trước khi đổi cao độ.
+    const slowestRate = 2 ** (pitchCents.reduce((min, cents) => Math.min(min, cents)) / 1200);
+    return { ...parseTone(spec, label, 0.1 * slowestRate), pitchCents };
+  }
+  return {
+    shot: effect('shot'),
+    hit: effect('hit'),
+    gainDuringWarning: gain(config.gainDuringWarning, `${path}.gainDuringWarning`),
   };
 }
 
@@ -154,6 +189,10 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   const author = obj(o.boss, `${path}.boss`);
   const timings = obj(o.timing, `${path}.timing`);
   const attacks = obj(o.attacks, `${path}.attacks`);
+  const combatAudio =
+    o.combatAudio === undefined
+      ? undefined
+      : parseCombatAudio(o.combatAudio, `${path}.combatAudio`);
   const bossNumber = (key: string) => positiveNum(author[key], `${path}.boss.${key}`);
   const timing = (key: string) => positiveNum(timings[key], `${path}.timing.${key}`);
   const pointOf = (value: unknown, label: string) => {
@@ -312,7 +351,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     const warningAudio =
       spec.warningAudio === undefined
         ? undefined
-        : parseWarningAudio(spec.warningAudio, `${label}.warningAudio`, warningSec);
+        : parseTone(spec.warningAudio, `${label}.warningAudio`, 0.75 * warningSec);
     return { timing: { warningSec, activeSec: field('activeSec'), damage, warningAudio }, field };
   }
 
@@ -332,6 +371,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     scenery,
     serviceAnimation,
     waterAnimation,
+    combatAudio,
     boss: {
       position,
       radius,

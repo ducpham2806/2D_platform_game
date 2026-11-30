@@ -25,6 +25,16 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-22, âm bắn và âm trúng Thorna
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `3fdf778`.
+- **Mục tiêu:** bổ sung âm tạm của Arc Cannon và phản hồi sát thương trong trận Verdant.
+- **Đã làm:** tiếng bắn phát theo viên đạn rời nòng, tiếng trúng theo lần HP của Thorna giảm. Nhóm âm chiến đấu nhỏ đi trong lúc âm báo đòn phát.
+- **File chính:** `03-Data/thorna-arena.json`, `game/src/core/thorna-arena-config.ts`, `game/src/prototype3d/verdant-audio.ts`, `game/src/prototype3d/main.ts`.
+- **Kiểm:** 850 test, lint, format, build và docs-check đạt. Chromium kiểm bắn trúng, bắn hụt, giữ bắn, tạm dừng và QB-30, QB-31. [Ảnh và video](qa/ST-22-22/README.md).
+- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
+- **Tiếp theo:** tiếp tục asset Verdant và âm tạm cho thời điểm Thorna ra đòn.
+
 ## 2026-11-30: ST-22-21, âm báo đòn Thorna
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `555af73`.
@@ -41,9 +51,3 @@ Mẫu:
 - **Nhánh:** `codex/verdant-service-assets`, nền `2ab44d2`.
 - **Đối chiếu:** EP-16 ở S12–S13, sau khi qua G1 và có lõi EP-13, triển khai Prologue 3D. P08 dạy giữ rồi thả nút Bắn để phá khối chắn cam. [Lộ trình](01-Ke-hoach-lam-viec.md) · [Đặc tả Prologue](../01-GDD/02-Dac-ta-Prologue-Stage1.md).
 - **Trạng thái:** G1 chưa chốt. EP-22 chưa có Story hoặc ngày riêng để đưa nạp vào phòng thử Thorna.
-
-## 2026-11-30: Đối chiếu bắn nạp trong bản 3D
-
-- **Nhánh:** `codex/verdant-service-assets`, nền `6e8b375`.
-- **Đối chiếu:** Trạm phản lực và Thorna dùng một viên Arc Cannon thường. Giữ nút Bắn tự lặp đạn thường. Bản trận dùng 4 sát thương mỗi viên trước các quy tắc chuyển pha của boss.
-- **Thiết kế:** mã chiến dịch đã có giữ rồi thả, với mức vừa 0,5 giây ×2 và đầy 1,2 giây ×3. Bản 3D chưa nối cơ chế này. [Thông số chiến dịch](../03-Data/weapons.json).

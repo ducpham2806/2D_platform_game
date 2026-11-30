@@ -4,6 +4,12 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: Đối chiếu bắn nạp trong bản 3D
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `6e8b375`.
+- **Đối chiếu:** Trạm phản lực và Thorna dùng một viên Arc Cannon thường. Giữ nút Bắn tự lặp đạn thường. Bản trận dùng 4 sát thương mỗi viên trước các quy tắc chuyển pha của boss.
+- **Thiết kế:** mã chiến dịch đã có giữ rồi thả, với mức vừa 0,5 giây ×2 và đầy 1,2 giây ×3. Bản 3D chưa nối cơ chế này. [Thông số chiến dịch](../../03-Data/weapons.json).
+
 ## 2026-11-30: ST-22-20, hoạt ảnh cửa kỹ thuật Verdant
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `dc9f69e`.

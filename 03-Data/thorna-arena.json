@@ -199,6 +199,29 @@
     "invulnerabilitySec": 0.7,
     "resultSec": 1.05
   },
+  "combatAudio": {
+    "gainDuringWarning": 0.5,
+    "shot": {
+      "durationSec": 0.075,
+      "startHz": 1380,
+      "endHz": 285,
+      "gain": 0.14,
+      "overtone": 0.35,
+      "peakAt": 0.08,
+      "noiseMix": 0.18,
+      "pitchCents": [0, -42, 35, -19]
+    },
+    "hit": {
+      "durationSec": 0.09,
+      "startHz": 315,
+      "endHz": 145,
+      "gain": 0.19,
+      "overtone": 0.46,
+      "peakAt": 0.09,
+      "noiseMix": 0.32,
+      "pitchCents": [0, 46, -35]
+    }
+  },
   "attacks": {
     "thorns": {
       "warningSec": 0.65,

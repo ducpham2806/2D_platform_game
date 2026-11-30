@@ -1,14 +1,16 @@
 import type { Position3 } from '../core/prototype3d-config';
 import type {
-  ThornaWarningAudio,
+  ThornaCombatAudio,
   VerdantAudioConfig,
   VerdantPlacement,
   VerdantReturnConfig,
+  VerdantTone,
 } from '../core/thorna-arena-config';
 
 const TAU = 2 * Math.PI;
 const LOOP_SECONDS = 5;
 type Sound = 'water' | 'pump' | 'pour';
+type CombatSound = 'shot' | 'hit';
 
 interface Ambience {
   config: VerdantAudioConfig;
@@ -66,10 +68,13 @@ function makeLoop(context: AudioContext, kind: Sound, rateParameter: number) {
   return buffer;
 }
 
-function makeWarning(context: AudioContext, cue: ThornaWarningAudio) {
+function makeTone(context: AudioContext, cue: VerdantTone) {
   const length = Math.max(2, Math.round(context.sampleRate * cue.durationSec));
   const buffer = context.createBuffer(1, length, context.sampleRate);
   const samples = buffer.getChannelData(0);
+  const noiseFilter = 1 - Math.exp((-TAU * 2600) / context.sampleRate);
+  let seed = 4729;
+  let noise = 0;
   for (let i = 0; i < length; i++) {
     const progress = i / (length - 1);
     const t = i / context.sampleRate;
@@ -79,21 +84,27 @@ function makeWarning(context: AudioContext, cue: ThornaWarningAudio) {
     const envelope = Math.sin((Math.PI / 2) * level) ** 2;
     const tremolo = 0.625 + 0.375 * Math.cos(TAU * cue.tremoloHz * t);
     const tone = (1 - cue.overtone) * Math.sin(phase) + cue.overtone * Math.sin(3 * phase);
-    samples[i] = cue.gain * envelope * tremolo * tone;
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    noise += (seed / 0x80000000 - 1 - noise) * noiseFilter;
+    const signal = (1 - cue.noiseMix) * tone + cue.noiseMix * noise;
+    samples[i] = cue.gain * envelope * tremolo * signal;
   }
   return buffer;
 }
 
 export class VerdantAudio {
-  private mix: { context: AudioContext; master: GainNode } | undefined;
-  private readonly warningBuffers = new WeakMap<ThornaWarningAudio, AudioBuffer>();
+  private mix: { context: AudioContext; master: GainNode; effects: GainNode } | undefined;
+  private readonly toneBuffers = new WeakMap<VerdantTone, AudioBuffer>();
+  private readonly effectSources = new Map<CombatSound, AudioBufferSourceNode>();
+  private readonly effectVariant = { shot: 0, hit: 0 };
   private warningSource: AudioBufferSourceNode | undefined;
   private suspendTimer: number | undefined;
   private unavailable = false;
 
   constructor(
     private readonly yawDeg: number,
-    private readonly ambience?: Ambience,
+    private readonly ambience: Ambience | undefined,
+    private readonly combat: ThornaCombatAudio | undefined,
   ) {}
 
   private createMix() {
@@ -102,7 +113,9 @@ export class VerdantAudio {
       const master = context.createGain();
       master.gain.value = 0;
       master.connect(context.destination);
-      if (!this.ambience) return { context, master };
+      const effects = context.createGain();
+      effects.connect(master);
+      if (!this.ambience) return { context, master, effects };
       const { config, placements, rotorHz, returnFlow } = this.ambience;
       const yaw = (this.yawDeg * Math.PI) / 180;
       context.listener.forwardX.value = -Math.sin(yaw);
@@ -152,7 +165,7 @@ export class VerdantAudio {
           source.start(0, (i * 1.37) % buffer.duration);
         }
       }
-      return { context, master };
+      return { context, master, effects };
     } catch (error) {
       void context.close().catch(() => {});
       throw error;
@@ -179,35 +192,76 @@ export class VerdantAudio {
       void context.resume().catch(() => {});
     } else {
       this.stopWarning();
+      for (const source of this.effectSources.values()) source.stop();
+      this.effectSources.clear();
       this.suspendTimer = window.setTimeout(() => {
         void context.suspend().catch(() => {});
       }, 120);
     }
   }
 
-  playWarning(cue: ThornaWarningAudio) {
-    if (this.mix?.context.state !== 'running') return;
-    this.stopWarning();
-    const { context, master } = this.mix;
-    let buffer = this.warningBuffers.get(cue);
+  private createToneSource(context: AudioContext, cue: VerdantTone) {
+    let buffer = this.toneBuffers.get(cue);
     if (!buffer) {
-      buffer = makeWarning(context, cue);
-      this.warningBuffers.set(cue, buffer);
+      buffer = makeTone(context, cue);
+      this.toneBuffers.set(cue, buffer);
     }
     const source = context.createBufferSource();
     source.buffer = buffer;
+    return source;
+  }
+
+  private duckEffects(duck: boolean) {
+    if (!this.mix || !this.combat) return;
+    const { context, effects } = this.mix;
+    effects.gain.setTargetAtTime(
+      duck ? this.combat.gainDuringWarning : 1,
+      context.currentTime,
+      0.01,
+    );
+  }
+
+  playWarning(cue: VerdantTone) {
+    if (this.mix?.context.state !== 'running') return;
+    this.stopWarning();
+    const { context, master } = this.mix;
+    const source = this.createToneSource(context, cue);
     source.connect(master);
     source.onended = () => {
-      if (this.warningSource === source) this.warningSource = undefined;
+      if (this.warningSource === source) {
+        this.warningSource = undefined;
+        this.duckEffects(false);
+      }
       source.disconnect();
     };
     source.start();
     this.warningSource = source;
+    this.duckEffects(true);
   }
 
   stopWarning() {
-    this.warningSource?.stop();
+    if (!this.warningSource) return;
+    this.warningSource.stop();
     this.warningSource = undefined;
+    this.duckEffects(false);
+  }
+
+  playEffect(kind: CombatSound) {
+    if (this.mix?.context.state !== 'running' || !this.combat) return;
+    const { context, effects } = this.mix;
+    const cue = this.combat[kind];
+    const source = this.createToneSource(context, cue);
+    const variant = this.effectVariant[kind];
+    source.detune.value = cue.pitchCents[variant]!;
+    this.effectVariant[kind] = (variant + 1) % cue.pitchCents.length;
+    source.connect(effects);
+    source.onended = () => {
+      if (this.effectSources.get(kind) === source) this.effectSources.delete(kind);
+      source.disconnect();
+    };
+    this.effectSources.get(kind)?.stop();
+    source.start();
+    this.effectSources.set(kind, source);
   }
 
   listenAt(player: Position3) {
