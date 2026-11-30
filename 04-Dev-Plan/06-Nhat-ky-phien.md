@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-13, cụm bơm và máng thoát Verdant
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `f483e0e`.
+- **Đã làm:** dựng máy bơm có gân, bể trụ có thước nước và máng có song chắn trong nguồn Blender và GLB. Toàn bộ GLB có 2.904 tam giác, 183.020 byte.
+- **Bố trí:** ghép bể với máy bơm và tuyến ống tưới phía tây, đặt ba đoạn máng liền nhau. Dời một bồn ươm và một cây để chừa khoảng cho cụm mới.
+- **Quyết định:** mô-đun là cảnh quan ngoài sàn đấu, mặt nước trong máng dùng hình học tĩnh.
+- **Bản chạy:** `npm run build` đạt, lưu ảnh trong trận. Bỏ lượt QA theo yêu cầu. [Ảnh cụm bơm và máng](../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).
+
 ## 2026-11-30: ST-22-12, bồn ươm và hệ tưới Verdant
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `3463b30`.
@@ -40,12 +48,3 @@ Mẫu:
 - **Bố trí:** đặt 9 cây, 8 dây và 5 khung ở phía sau và bên trái sàn đấu theo `03-Data/thorna-arena.json`. Dùng `InstancedMesh` cho các bản lặp.
 - **Quyết định:** cảnh quan là lớp vẽ. Giữ phông cây đơn giản cho chế độ khối xám hoặc khi bộ GLB lỗi.
 - **Bản chạy:** `npm run build` đạt. Bỏ lượt QA theo yêu cầu. [Ảnh khi Thorna báo Gai Quạt](../05-Assets/prototype-3d/verdant-canh-quan-thorna.png).
-
-## 2026-11-30: ST-22-10, bộ địa hình Verdant 3D
-
-- **Nhánh:** `codex/asset-thorna-3d`, nền `450e3d6`.
-- **Yêu cầu:** tạm hoãn lượt đo QA và làm tiếp asset.
-- **Đã làm:** dựng sàn, bục, gờ và vách Verdant trong Blender. GLB gồm 360 tam giác, 26.560 byte. Đấu trường ưu tiên kit mới và có kit mẫu dự phòng.
-- **Quyết định:** giữ mặt đáp tại Y=0 và để dữ liệu đang có quyết định bố trí, va chạm và vùng báo. Dùng sàn xanh trầm và đai sứ xanh nhạt trên bục.
-- **Bản chạy:** xuất được Blender và GLB, `npm run build` đạt, lưu ảnh để xem trong trận. Tạm hoãn QA theo yêu cầu và dừng máy chủ LAN của lượt Thorna. [Ảnh khi Gai Quạt báo đòn](../05-Assets/prototype-3d/verdant-trong-tran.png).
-- **Tiếp theo:** dùng lại quy ước kit khi làm thêm asset cho Verdant. [EP-22](stories/EP-22-platformer-3d.md).

@@ -4,6 +4,15 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-10, bộ địa hình Verdant 3D
+
+- **Nhánh:** `codex/asset-thorna-3d`, nền `450e3d6`.
+- **Yêu cầu:** tạm hoãn lượt đo QA và làm tiếp asset.
+- **Đã làm:** dựng sàn, bục, gờ và vách Verdant trong Blender. GLB gồm 360 tam giác, 26.560 byte. Đấu trường ưu tiên kit mới và có kit mẫu dự phòng.
+- **Quyết định:** giữ mặt đáp tại Y=0 và để dữ liệu đang có quyết định bố trí, va chạm và vùng báo. Dùng sàn xanh trầm và đai sứ xanh nhạt trên bục.
+- **Bản chạy:** xuất được Blender và GLB, `npm run build` đạt, lưu ảnh để xem trong trận. Tạm hoãn QA theo yêu cầu và dừng máy chủ LAN của lượt Thorna. [Ảnh khi Gai Quạt báo đòn](../../05-Assets/prototype-3d/verdant-trong-tran.png).
+- **Tiếp theo:** dùng lại quy ước kit khi làm thêm asset cho Verdant. [EP-22](../stories/EP-22-platformer-3d.md).
+
 ## 2026-11-30: ST-22-08, đo trận Thorna qua Wi-Fi
 
 - **Nhánh:** `codex/asset-thorna-3d`, nền `be108ec`.

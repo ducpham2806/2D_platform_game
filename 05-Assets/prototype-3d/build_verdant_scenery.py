@@ -28,6 +28,11 @@ PALETTE = {
     "Irrigation steel": ("547775", 0.63, 0.37, 0.0),
     "Irrigation fittings": ("82918D", 0.68, 0.42, 0.0),
     "Valve handwheel": ("77AFA5", 0.68, 0.21, 0.0),
+    "Pump enamel": ("52776E", 0.68, 0.37, 0.0),
+    "Reservoir steel": ("455F58", 0.76, 0.31, 0.0),
+    "Sight glass": ("77AE9C", 0.40, 0.10, 0.0),
+    "Drain concrete": ("5C685A", 0.90, 0.04, 0.0),
+    "Drain water": ("365A53", 0.33, 0.10, 0.0),
 }
 
 
@@ -189,6 +194,82 @@ def make_water_valve():
     return valve
 
 
+def make_water_pump():
+    pump = ModelPart("WaterPump", None)
+    # The horizontal outlet meets the existing irrigation pipe at X=0.80, Z=0.91.
+    pump.stem([(-0.80, 0, 0.91), (0.80, 0, 0.91)], (0.12, 0.12),
+              "Irrigation steel", sides=8)
+    for side in (-1, 1):
+        pump.stem([(0.65 * side, 0, 0.91), (0.79 * side, 0, 0.91)],
+                  (0.17, 0.17), "Irrigation fittings", sides=8)
+        pump.stem([(0.43 * side, 0, 0), (0.43 * side, 0, 0.25)], (0.43, 0.38),
+                  "Frame mount", sides=4, roll=pi / 4)
+        pump.stem([(0.28 * side, 0, 0.22), (0.28 * side, 0, 0.74)], (0.16, 0.17),
+                  "Frame mount", sides=4, roll=pi / 4)
+    pump.stem([(0, 0.61, 0.91), (0, 0.45, 0.91), (0, 0.08, 0.91), (0, -0.25, 0.91)],
+              (0.29, 0.36, 0.36, 0.31), "Pump enamel", sides=10)
+    for y in (0.43, 0.31, 0.19):
+        pump.stem([(0, y - 0.025, 0.91), (0, y + 0.025, 0.91)], (0.39, 0.39),
+                  "Frame mount", sides=10)
+    pump.stem([(0, -0.24, 0.91), (0, -0.36, 0.91), (0, -0.41, 0.91)],
+              (0.30, 0.27, 0.21), "Irrigation fittings", sides=10)
+    pump.stem([(0, -0.415, 0.91), (0, -0.40, 0.91)], (0.16, 0.16),
+              "Frame mount", sides=10)
+    for z in (0.85, 0.91, 0.97):
+        pump.stem([(-0.11, -0.43, z), (0.11, -0.43, z)], (0.014, 0.014),
+                  "Irrigation fittings", sides=4, roll=pi / 4)
+    pump.stem([(0, 0.18, 1.14), (0, 0.18, 1.40)], (0.21, 0.20),
+              "Frame mount", sides=4, roll=pi / 4)
+    return pump
+
+
+def make_water_tank():
+    tank = ModelPart("WaterTank", None)
+    tank.stem([(0, 0, 0.36), (0, 0, 0.53), (0, 0, 0.77), (0, 0, 2.18),
+               (0, 0, 2.41), (0, 0, 2.51)], (0.59, 0.83, 0.91, 0.91, 0.77, 0.51),
+              "Reservoir steel", sides=12)
+    for z in (0.76, 2.15):
+        tank.stem([(0, 0, z - 0.055), (0, 0, z + 0.055)], (0.938, 0.938),
+                  "Irrigation steel", sides=12)
+    for x in (-0.45, 0.45):
+        for y in (-0.42, 0.42):
+            tank.stem([(x, y, 0), (x, y, 0.59)], (0.16, 0.13),
+                      "Frame mount", sides=4, roll=pi / 4)
+    tank.stem([(0, 0, 2.42), (0, 0, 2.63), (0, 0, 2.69)], (0.34, 0.34, 0.29),
+              "Irrigation fittings", sides=10)
+    tank.stem([(0.65, 0, 0.91), (1.55, 0, 0.91)], (0.12, 0.12),
+              "Irrigation steel", sides=8)
+    tank.stem([(1.39, 0, 0.91), (1.54, 0, 0.91)], (0.17, 0.17),
+              "Irrigation fittings", sides=8)
+
+    # Recessed sight glass and gauge marks on the forward-facing side of the tank.
+    tank.plate_front([(-0.16, 0.96), (0.16, 0.96), (0.16, 1.99), (-0.16, 1.99)],
+                     -0.97, 0.16, "Frame mount")
+    tank.plate_front([(-0.09, 1.03), (0.035, 1.03), (0.035, 1.91), (-0.09, 1.91)],
+                     -0.991, 0.038, "Sight glass", bevel=0.91)
+    for z in (1.18, 1.40, 1.62, 1.84):
+        tank.stem([(0.068, -0.971, z), (0.125, -0.971, z)], (0.017, 0.017),
+                  "Irrigation fittings", sides=4)
+    return tank
+
+
+def make_drain_channel():
+    drain = ModelPart("DrainChannel", None)
+    # Extrude a U-shaped section. The channel ends meet at X=±1.40 between instances.
+    profile = [(-0.44, 0), (0.44, 0), (0.44, 0.32), (0.36, 0.32),
+               (0.27, 0.095), (-0.27, 0.095), (-0.36, 0.32), (-0.44, 0.32)]
+    vertices = [(x, y, z) for x in (-1.40, 1.40) for y, z in profile]
+    faces = [tuple(reversed(range(8))), tuple(range(8, 16))]
+    faces.extend((i, (i + 1) % 8, (i + 1) % 8 + 8, i + 8) for i in range(8))
+    drain.add(vertices, faces, "Drain concrete")
+    drain.stem([(-1.40, 0, 0.14), (1.40, 0, 0.14)], (0.424, 0.424),
+               "Drain water", sides=4, section=(1, 0.12), roll=pi / 4)
+    for x in (-1.23, -1.09, -0.95, 1.09, 1.23):
+        drain.stem([(x, -0.37, 0.29), (x, 0.37, 0.29)], (0.044, 0.044),
+                   "Frame mount", sides=4, roll=pi / 4)
+    return drain
+
+
 def build():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     materials = {name: material(name, *params) for name, params in PALETTE.items()}
@@ -199,6 +280,9 @@ def build():
         (make_seedling_bed(), (-5.7, -3.4, 0)),
         (make_irrigation_pipe(), (-2.05, -3.4, 0)),
         (make_water_valve(), (0.15, -3.4, 0)),
+        (make_water_pump(), (2.05, -3.4, 0)),
+        (make_water_tank(), (4.35, -3.4, 0)),
+        (make_drain_channel(), (0.0, -5.65, 0)),
     ):
         part.create(materials).location = location
 
@@ -206,7 +290,7 @@ def build():
         for area in screen.areas:
             if area.type == "VIEW_3D":
                 view = area.spaces.active
-                view.region_3d.view_location = (-2.35, -1.5, 2.65)
+                view.region_3d.view_location = (-1.65, -2.15, 2.55)
                 view.region_3d.view_rotation = Vector((-3, 8, -3)).to_track_quat("-Z", "Y")
                 view.region_3d.view_distance = 17
                 view.shading.color_type = "MATERIAL"

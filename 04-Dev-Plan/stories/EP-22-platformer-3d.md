@@ -11,6 +11,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-10 | Kit địa hình low-poly riêng cho đấu trường Verdant | Có bản thử trong game |
 | ST-22-11 | Cây, dây leo và khung nhà kính của Verdant | Có bản thử trong game |
 | ST-22-12 | Bồn ươm, ống tưới và van nước của nhà kính Verdant | Có bản thử trong game |
+| ST-22-13 | Máy bơm, bể chứa và máng thoát nước của Verdant | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -65,3 +66,10 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Đặt hai tuyến ống nối van dọc cạnh xa và cạnh trái, cùng năm bồn ươm. Cảnh quan nằm ngoài mô phỏng trận.
 
 [Ảnh hệ tưới trong trận Thorna](../../05-Assets/prototype-3d/verdant-tuoi-trong-tran.png).
+
+## ST-22-13 · Cụm bơm và máng thoát Verdant
+
+- [x] Có nguồn Blender và GLB cho máy bơm, bể chứa có thước nước và máng thoát có song chắn.
+- [x] Ghép bể với máy bơm rồi nối vào tuyến tưới phía tây. Xếp ba đoạn máng liền nhau ngoài vách sàn đấu.
+
+[Ảnh cụm bơm và máng trong trận Thorna](../../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).

@@ -8,6 +8,7 @@
 - Sàn, bục và vách trong đấu trường dùng kit Verdant riêng. [ST-22-10](stories/EP-22-platformer-3d.md), [ảnh kit trong trận](../05-Assets/prototype-3d/verdant-trong-tran.png).
 - Cây, dây leo và khung nhà kính nằm quanh trận Thorna. [ST-22-11](stories/EP-22-platformer-3d.md), [ảnh cảnh quan](../05-Assets/prototype-3d/verdant-canh-quan-thorna.png).
 - Bồn ươm, ống tưới và van tay quay đã đặt dọc hai cạnh nhà kính. [ST-22-12](stories/EP-22-platformer-3d.md), [ảnh hệ tưới](../05-Assets/prototype-3d/verdant-tuoi-trong-tran.png).
+- Bể chứa và máy bơm nối vào tuyến tưới phía tây, với máng thoát chạy dọc lối kỹ thuật. [ST-22-13](stories/EP-22-platformer-3d.md), [ảnh cụm bơm](../05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png).
 
 ## Việc đang chờ
 

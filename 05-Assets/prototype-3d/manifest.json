@@ -159,7 +159,7 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cây, dây leo, khung nhà kính và hệ tưới quanh đấu trường Verdant",
+      "role": "Cảnh quan, hệ tưới, cụm bơm và máng thoát quanh đấu trường Verdant",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
@@ -167,10 +167,10 @@
         "anchor": "gốc chân cây và khung, điểm treo dây leo",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 1872,
-        "bytes": 123360,
+        "triangles": 2904,
+        "bytes": 183020,
         "textures": 0,
-        "mesh_primitives": 24,
+        "mesh_primitives": 36,
         "clips": []
       },
       "source": {
@@ -187,7 +187,7 @@
         "technical_checks_passed": false,
         "native_scale_reviewed": false,
         "in_engine_reviewed": false,
-        "preview": "05-Assets/prototype-3d/verdant-tuoi-trong-tran.png"
+        "preview": "05-Assets/prototype-3d/verdant-bom-va-mang-trong-tran.png"
       }
     }
   ]

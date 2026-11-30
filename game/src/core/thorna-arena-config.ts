@@ -10,6 +10,9 @@ export const VERDANT_MODULES = [
   'SeedlingBed',
   'IrrigationPipe',
   'WaterValve',
+  'WaterPump',
+  'WaterTank',
+  'DrainChannel',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 
