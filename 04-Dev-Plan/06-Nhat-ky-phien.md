@@ -25,6 +25,16 @@ Mẫu:
 
 ---
 
+## 2026-11-30: ST-22-26, nhạc nền hai phòng 3D
+
+- **Nhánh:** `codex/verdant-service-assets`, nền `b70583d`.
+- **Đã làm:** nhạc riêng cho Trạm phản lực, ba lớp đồng bộ cho Thorna và thanh Nhạc lưu qua `cv.audio`. Nhạc hạ lúc báo đòn và tạm dừng. Mất tiêu điểm ngưng cả Web Audio.
+- **File chính:** `03-Data/audio.json`, `05-Assets/prototype-3d/build_music.py`, `game/public/assets/audio/`, `game/src/prototype3d/room-music.ts` và `verdant-audio.ts`.
+- **Quyết định:** phối nhạc tổng hợp nguyên bản, đóng gói bằng M4A/AAC. Nạp nhạc sau thao tác bắt đầu, dùng âm hiệu ứng nếu tệp nhạc lỗi.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Chromium kiểm ba pha, choáng, báo đòn, tạm dừng, kết trận, chơi lại, chạm chỉnh và lỗi nạp. [Ảnh và video](qa/ST-22-26/README.md).
+- **Còn lại:** bỏ lượt đo theo yêu cầu. Các bản nhạc menu và kết quả theo EP-12.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho nhà kính Verdant theo EP-22.
+
 ## 2026-11-30: ST-22-25, cài đặt âm thanh 3D
 
 - **Nhánh:** `codex/verdant-service-assets`, nền `93eb285`.
@@ -45,14 +55,3 @@ Mẫu:
 - **Kiểm:** 854 test, lint, format, build và docs-check đạt. Chromium kiểm đổi pha, choáng, thắng, thua, tạm dừng, chơi lại và cảnh quan dự phòng. [Ảnh và video](qa/ST-22-24/README.md).
 - **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
 - **Tiếp theo:** tiếp tục các mục âm lượng và tắt tiếng của bản 3D theo EP-12, cùng asset Verdant theo EP-22.
-
-## 2026-11-30: ST-22-23, âm ra đòn Thorna
-
-- **Nhánh:** `codex/verdant-service-assets`, nền `59f4ff8`.
-- **Mục tiêu:** hoàn thiện bản âm tạm khi bốn đòn của Thorna kích hoạt.
-- **Đã làm:** bổ sung cấu hình âm ra đòn và tín hiệu một bước trong mô phỏng. Phát qua nhóm âm chiến đấu và ngắt khi tạm dừng.
-- **File chính:** `03-Data/thorna-arena.json`, `game/src/core/thorna-arena-config.ts`, `game/src/logic/prototype3d/thorna-room.ts`, `game/src/prototype3d/verdant-audio.ts`, `game/src/prototype3d/main.ts`.
-- **Quyết định:** phát một âm đất bật cho cả cụm Rễ Trồi. Giữ âm khi đòn hạ Kai ngay lúc kích hoạt. Hủy âm nếu đòn chưa được tung (QB-30, QB-31).
-- **Kiểm:** 853 test, lint, format, build và docs-check đạt. Chromium kiểm bốn cặp âm, hủy đòn, đòn kết liễu, tạm dừng và cảnh quan dự phòng. [Ảnh và video](qa/ST-22-23/README.md).
-- **Còn lại:** bỏ lượt đo theo yêu cầu. G1 chưa chốt.
-- **Tiếp theo:** tiếp tục asset Verdant và âm phản hồi khi Thorna đổi pha, choáng hoặc kết thúc trận.

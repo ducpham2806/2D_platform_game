@@ -31,4 +31,20 @@ describe('Cài đặt âm thanh 3D', () => {
       parseAudioConfig({ ...data, buses: { ...data.buses, ui: { default: 0.23 } } }),
     ).toThrow(/buses.ui.default/);
   });
+
+  it('tính vòng nhạc từ số ô nhịp và yêu cầu ba lớp boss riêng biệt', () => {
+    expect(config.music?.prologue.loopSec).toBe(64);
+    expect(config.music?.boss.loopSec).toBeCloseTo((24 * 4 * 60) / 140);
+    expect(config.music?.boss.stems).toHaveLength(3);
+    expect(parseAudioConfig({ ...data, music: undefined }).music).toBeUndefined();
+    expect(() =>
+      parseAudioConfig({
+        ...data,
+        music: {
+          ...data.music,
+          boss: { ...data.music.boss, stems: Array(3).fill(data.music.boss.stems[0]) },
+        },
+      }),
+    ).toThrow(/boss.stems/);
+  });
 });

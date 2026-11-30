@@ -288,7 +288,7 @@ h1 {
 
 #audio-dialog {
   width: min(
-    620px,
+    720px,
     calc(100% - 2 * max(12px, env(safe-area-inset-left), env(safe-area-inset-right)))
   );
   max-height: calc(100dvh - 2 * max(12px, env(safe-area-inset-top), env(safe-area-inset-bottom)));
@@ -362,7 +362,6 @@ h1 {
   align-items: center;
   gap: 10px;
   min-height: 48px;
-  width: fit-content;
   padding: 0 12px;
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -402,6 +401,12 @@ h1 {
 
   #audio-form {
     gap: 10px;
+  }
+}
+
+@media (min-width: 600px) {
+  .audio-levels {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

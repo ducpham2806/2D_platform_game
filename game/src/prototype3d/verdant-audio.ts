@@ -6,6 +6,7 @@ import type {
   VerdantPlacement,
   VerdantReturnConfig,
 } from '../core/thorna-arena-config';
+import type { RoomMusic } from './room-music';
 
 const TAU = 2 * Math.PI;
 const LOOP_SECONDS = 5;
@@ -99,7 +100,9 @@ export class VerdantAudio {
   private readonly effectVariant = { shot: 0, hit: 0 };
   private warningSource: AudioBufferSourceNode | undefined;
   private preview: { bus: SampleBus; source: AudioBufferSourceNode } | undefined;
-  private playing = false;
+  private roomState: 'playing' | 'paused' | 'idle' = 'idle';
+  private backgrounded = false;
+  private musicEnded = false;
   private suspendTimer: number | undefined;
   private unavailable = false;
 
@@ -109,9 +112,10 @@ export class VerdantAudio {
     private readonly yawDeg: number,
     private readonly ambience: Ambience | undefined,
     private readonly combat: ThornaCombatAudio | undefined,
+    private readonly music: RoomMusic | undefined,
   ) {}
 
-  private level(bus: keyof Pick<AudioSettings, 'master' | SampleBus>) {
+  private level(bus: 'master' | 'music' | SampleBus) {
     return this.settings[bus] ** this.audioConfig.sliderCurve;
   }
 
@@ -138,7 +142,12 @@ export class VerdantAudio {
       effects.connect(sfx);
       const preview = context.createGain();
       preview.connect(master);
-      const mix = { context, master, gameplay, effects, sfx, alert, preview };
+      const music = context.createGain();
+      music.gain.value = this.level('music');
+      music.connect(master);
+      const musicBed = context.createGain();
+      musicBed.connect(music);
+      const mix = { context, master, gameplay, effects, sfx, alert, preview, music, musicBed };
       if (!this.ambience) return mix;
       const { config, placements, rotorHz, returnFlow } = this.ambience;
       const yaw = (this.yawDeg * Math.PI) / 180;
@@ -211,17 +220,20 @@ export class VerdantAudio {
   private suspendIfIdle() {
     window.clearTimeout(this.suspendTimer);
     const context = this.mix?.context;
-    if (context && !this.playing && !this.preview) {
+    const pausedMusic = this.roomState === 'paused' && this.music?.active;
+    if (context && this.roomState !== 'playing' && !pausedMusic && !this.preview) {
       this.suspendTimer = window.setTimeout(() => {
         void context.suspend().catch(() => {});
       }, 120);
     }
   }
 
-  setPlaying(playing: boolean) {
-    this.playing = playing;
+  setRoomState(state: 'playing' | 'paused' | 'idle') {
+    const playing = state === 'playing';
+    this.roomState = state;
+    if (playing) this.backgrounded = false;
+    if (state === 'idle') this.music?.stop();
     this.stopPreview();
-    // Open Web Audio directly from the action that starts a room or a sample.
     const mix = playing ? this.openMix() : this.mix;
     if (!mix) return;
     const { context, gameplay } = mix;
@@ -229,20 +241,60 @@ export class VerdantAudio {
     gameplay.gain.setTargetAtTime(playing ? 1 : 0, context.currentTime, 0.025);
     if (playing) {
       void context.resume().catch(() => {});
+      if (!this.musicEnded) {
+        this.music?.play(
+          context,
+          mix.musicBed,
+          () => this.roomState === 'playing' && !this.backgrounded && !this.musicEnded,
+        );
+      }
     } else {
       this.stopWarning();
       for (const source of this.effectSources.values()) source.stop();
       this.effectSources.clear();
     }
+    this.applyMusicMix();
+  }
+
+  suspendInBackground() {
+    this.backgrounded = true;
+    this.stopPreview();
+    void this.mix?.context.suspend().catch(() => {});
+  }
+
+  resetMusic() {
+    this.music?.stop();
+    this.music?.setPhase(1, false);
+    this.musicEnded = false;
+  }
+
+  fadeMusicOnResult() {
+    this.musicEnded = true;
+    this.music?.stop(this.audioConfig.music?.outcomeFadeSec);
+  }
+
+  setBossMusic(phase: number, stunned: boolean) {
+    if (!this.musicEnded) this.music?.setPhase(phase, stunned);
+  }
+
+  private applyMusicMix() {
+    if (!this.mix || !this.audioConfig.music) return;
+    const { pauseGain, warningGain } = this.audioConfig.music;
+    const level = Math.min(
+      this.roomState === 'paused' ? pauseGain : 1,
+      this.warningSource ? warningGain : 1,
+    );
+    this.mix.musicBed.gain.setTargetAtTime(level, this.mix.context.currentTime, 0.035);
   }
 
   setSettings(settings: AudioSettings) {
     this.settings = settings;
     if (!this.mix) return;
-    const { context, master, sfx, alert, preview } = this.mix;
+    const { context, master, sfx, alert, preview, music } = this.mix;
     master.gain.setTargetAtTime(this.masterLevel, context.currentTime, 0.025);
     sfx.gain.setTargetAtTime(this.level('sfx'), context.currentTime, 0.025);
     alert.gain.setTargetAtTime(this.level('alert'), context.currentTime, 0.025);
+    music.gain.setTargetAtTime(this.level('music'), context.currentTime, 0.025);
     if (!this.preview) return;
     if (this.masterLevel === 0 || this.level(this.preview.bus) === 0) this.stopPreview();
     else preview.gain.setTargetAtTime(this.level(this.preview.bus), context.currentTime, 0.025);
@@ -250,9 +302,10 @@ export class VerdantAudio {
 
   playPreview(bus: SampleBus, cue = this.audioConfig.uiConfirm) {
     this.stopPreview();
-    if (this.playing || this.masterLevel === 0 || this.level(bus) === 0) return;
+    if (this.roomState === 'playing' || this.masterLevel === 0 || this.level(bus) === 0) return;
     const mix = this.openMix();
     if (!mix) return;
+    this.backgrounded = false;
     window.clearTimeout(this.suspendTimer);
     const { context, gameplay, preview } = mix;
     gameplay.gain.cancelScheduledValues(context.currentTime);
@@ -292,6 +345,7 @@ export class VerdantAudio {
   }
 
   private duckEffects(duck: boolean) {
+    this.applyMusicMix();
     if (!this.mix || !this.combat) return;
     const { context, effects } = this.mix;
     effects.gain.setTargetAtTime(

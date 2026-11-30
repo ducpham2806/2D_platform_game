@@ -59,3 +59,15 @@ Hai cánh `ServiceLeafLeft` và `ServiceLeafRight` lấy tư thế đóng trong 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py
 ```
+
+## Nhạc nền hai phòng
+
+[build_music.py](build_music.py) chứa phần phối nguyên bản, tạo nhạc từ sóng tổng hợp và bộ gõ tạo bằng mã. Nhạc Trạm phản lực gồm một lớp stereo. Nhạc Verdant gồm lớp nền stereo và hai lớp bổ sung mono. Tệp M4A/AAC có sẵn trong [thư mục âm thanh bản phát hành](../../game/public/assets/audio/). BPM, số ô nhịp, âm lượng và thứ tự lớp lấy từ [audio.json](../../03-Data/audio.json).
+
+Dựng lại trên macOS từ thư mục gốc bằng Python 3 và `afconvert` có sẵn.
+
+```sh
+python3 05-Assets/prototype-3d/build_music.py
+```
+
+[Video nhạc Verdant qua ba pha](../../04-Dev-Plan/qa/ST-22-26/README.md).

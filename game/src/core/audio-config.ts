@@ -1,4 +1,4 @@
-import { ConfigError, isObject, num, obj, positiveNum } from './json-check';
+import { ConfigError, arr, isObject, num, obj, positiveNum, str } from './json-check';
 
 const BUSES = ['master', 'music', 'sfx', 'alert', 'ui'] as const;
 type AudioBus = (typeof BUSES)[number];
@@ -22,6 +22,22 @@ export interface AudioConfig {
   sliderSteps: number;
   sliderCurve: number;
   uiConfirm: VerdantTone;
+  music: MusicConfig | undefined;
+}
+
+export interface MusicTrack {
+  loopSec: number;
+  stems: readonly { file: string; gain: number }[];
+}
+
+export interface MusicConfig {
+  prologue: MusicTrack;
+  boss: MusicTrack;
+  layerFadeSec: number;
+  outcomeFadeSec: number;
+  pauseGain: number;
+  warningGain: number;
+  stunnedPeakGain: number;
 }
 
 export function parseGain(value: unknown, path: string) {
@@ -55,6 +71,38 @@ function isSliderLevel(value: unknown, steps: number): value is number {
   return Math.abs(value * steps - Math.round(value * steps)) < 1e-6;
 }
 
+function parseMusic(raw: unknown): MusicConfig {
+  const path = 'audio.music';
+  const spec = obj(raw, path);
+  function track(key: 'prologue' | 'boss', count: number): MusicTrack {
+    const label = `${path}.${key}`;
+    const track = obj(spec[key], label);
+    const bpm = positiveNum(track.bpm, `${label}.bpm`);
+    const bars = positiveNum(track.bars, `${label}.bars`);
+    if (!Number.isSafeInteger(bars)) throw new ConfigError(`${label}.bars: cần số ô nhịp nguyên`);
+    const stems = arr(track.stems, `${label}.stems`).map((value, i) => {
+      const at = `${label}.stems[${i}]`;
+      const stem = obj(value, at);
+      const file = str(stem.file, `${at}.file`);
+      if (!/^[a-z0-9-]+\.m4a$/.test(file))
+        throw new ConfigError(`${at}.file: cần tên tệp M4A trong thư mục asset`);
+      return { file, gain: parseGain(stem.gain, `${at}.gain`) };
+    });
+    if (stems.length !== count || new Set(stems.map(({ file }) => file)).size !== count)
+      throw new ConfigError(`${label}.stems: cần ${count} lớp riêng biệt`);
+    return { loopSec: (bars * 4 * 60) / bpm, stems };
+  }
+  return {
+    prologue: track('prologue', 1),
+    boss: track('boss', 3),
+    layerFadeSec: positiveNum(spec.layerFadeSec, `${path}.layerFadeSec`),
+    outcomeFadeSec: positiveNum(spec.outcomeFadeSec, `${path}.outcomeFadeSec`),
+    pauseGain: parseGain(spec.pauseGain, `${path}.pauseGain`),
+    warningGain: parseGain(spec.warningGain, `${path}.warningGain`),
+    stunnedPeakGain: parseGain(spec.stunnedPeakGain, `${path}.stunnedPeakGain`),
+  };
+}
+
 export function parseAudioConfig(raw: unknown): AudioConfig {
   const spec = obj(raw, 'audio');
   const buses = obj(spec.buses, 'audio.buses');
@@ -84,6 +132,7 @@ export function parseAudioConfig(raw: unknown): AudioConfig {
     sliderSteps,
     sliderCurve: positiveNum(mix.sliderCurve, 'audio.mix.sliderCurve'),
     uiConfirm: parseTone(spec.uiConfirm, 'audio.uiConfirm', 1),
+    music: spec.music === undefined ? undefined : parseMusic(spec.music),
   };
 }
 

@@ -12,6 +12,7 @@ import { bindAudioPanel, loadAudioSettings } from './audio-panel';
 import { PrototypeInput } from './input';
 import { RoomMeasurement } from './measurement';
 import { loadModels, loadVerdantScenery } from './models';
+import { RoomMusic } from './room-music';
 import { loadThornaAsset } from './thorna-asset';
 import { VerdantAudio } from './verdant-audio';
 import { PrototypeView } from './view';
@@ -127,7 +128,7 @@ function phaseTo(value: Phase, error?: string) {
   clock?.reset();
   measurement?.breakFrames();
   const live = value === 'playing';
-  verdantAudio?.setPlaying(live && arenaMode);
+  verdantAudio?.setRoomState(live ? 'playing' : value === 'paused' ? 'paused' : 'idle');
   if (live && world) verdantAudio?.listenAt(world.position);
   liveStats.hidden = !(live || value === 'paused' || value === 'finished');
   mission.hidden = !live;
@@ -178,6 +179,7 @@ function phaseTo(value: Phase, error?: string) {
 
 function start() {
   if (!world) return;
+  verdantAudio?.resetMusic();
   world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(world.config);
   view?.reset();
   measurement?.restart();
@@ -236,8 +238,10 @@ function stepArena(arena: ThornaRoom, controls: RoomInput) {
   }
 
   let status: ThornaStatus | undefined;
-  if (arena.outcome !== outcome) status = arena.outcome;
-  else if (arena.boss.phase !== bossPhase) status = 'phase';
+  if (arena.outcome !== outcome) {
+    verdantAudio?.fadeMusicOnResult();
+    status = arena.outcome;
+  } else if (arena.boss.phase !== bossPhase) status = 'phase';
   else if (arena.boss.state === 'stunned' && state !== 'stunned') status = 'stunned';
   const cue = status && arena.arena.statusAudio?.[status];
   if (cue) verdantAudio?.playStatus(cue, status === 'phase' ? 'alert' : 'sfx');
@@ -264,8 +268,10 @@ function frame(now: number) {
 
     setText(time, labelTime(world.elapsed));
     setText(checkpoints, `${world.checkpoint + 1}/${world.config.checkpoints.length}`);
-    if (arena) updateArenaHud(arena);
-    else if (lastObjective !== world.objective) {
+    if (arena) {
+      verdantAudio?.setBossMusic(arena.boss.phase, arena.boss.state === 'stunned');
+      updateArenaHud(arena);
+    } else if (lastObjective !== world.objective) {
       const [goal, description] = OBJECTIVES[world.objective];
       objective.textContent = goal;
       detail.textContent = description;
@@ -314,7 +320,7 @@ window.addEventListener('keydown', (event) => {
 });
 function pauseOnBlur() {
   if (phase === 'playing') phaseTo('paused');
-  else verdantAudio?.stopPreview();
+  verdantAudio?.suspendInBackground();
 }
 window.addEventListener('blur', pauseOnBlur);
 document.addEventListener('visibilitychange', () => {
@@ -352,6 +358,7 @@ async function boot() {
     ]);
     const config = parsePrototype3d(raw);
     const audioConfig = parseAudioConfig(rawAudio);
+    const music = audioConfig.music;
     const audioSettings = loadAudioSettings(audioConfig);
     arenaConfig = arenaMode ? parseThornaArena(rawArena, config) : undefined;
     world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(config);
@@ -384,6 +391,12 @@ async function boot() {
       world.config.camera.yawDeg,
       ambience,
       arenaConfig?.combatAudio,
+      music &&
+        new RoomMusic(
+          new URL('assets/audio/', base),
+          music,
+          arenaMode ? music.boss : music.prologue,
+        ),
     );
     bindAudioPanel(audioConfig, audioSettings, verdantAudio, {
       sfx: arenaConfig?.combatAudio?.shot,

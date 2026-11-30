@@ -51,6 +51,8 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `audio-panel.ts` lưu thiết lập hai phòng ở `cv.audio` và áp dụng mặc định từ [audio.json](../03-Data/audio.json). Nhóm Hiệu ứng điều khiển âm trận và tiếng môi trường, còn Cảnh báo điều khiển âm báo trước và âm đổi pha. Nút tắt tiếng đặt mức tổng về im lặng và giữ các thanh. Âm mẫu đi qua một đường riêng để nghe khi trận tạm dừng. [Kiểm bảng Âm thanh ST-22-25](../04-Dev-Plan/qa/ST-22-25/README.md).
 
+`room-music.ts` giải mã nhạc khi vào phòng và phát các lớp cùng mốc thời gian Web Audio. Nhạc Trạm phản lực có một lớp, nhạc Thorna đổi mức ba lớp theo pha và trạng thái choáng. Nhóm Nhạc đứng riêng để chỉnh được khi tạm dừng. Khi mất tiêu điểm, Web Audio ngưng từ vị trí hiện tại. [Nguồn nhạc](../05-Assets/prototype-3d/README.md) · [Kiểm ST-22-26](../04-Dev-Plan/qa/ST-22-26/README.md).
+
 ## Phạm vi đã kiểm
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).

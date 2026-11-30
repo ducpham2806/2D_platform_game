@@ -14,5 +14,26 @@
     "gain": 0.22,
     "overtone": 0.1,
     "peakAt": 0.18
+  },
+  "music": {
+    "layerFadeSec": 1,
+    "outcomeFadeSec": 0.6,
+    "pauseGain": 0.4,
+    "warningGain": 0.63,
+    "stunnedPeakGain": 0.5,
+    "prologue": {
+      "bpm": 90,
+      "bars": 24,
+      "stems": [{ "file": "jet-prologue.m4a", "gain": 0.67 }]
+    },
+    "boss": {
+      "bpm": 140,
+      "bars": 24,
+      "stems": [
+        { "file": "verdant-base.m4a", "gain": 0.64 },
+        { "file": "verdant-drive.m4a", "gain": 0.42 },
+        { "file": "verdant-peak.m4a", "gain": 0.38 }
+      ]
+    }
   }
 }

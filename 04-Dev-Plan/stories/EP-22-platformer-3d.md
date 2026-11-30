@@ -24,6 +24,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-23 | Âm ra đòn cho bốn đòn Thorna | Có bản thử trong game |
 | ST-22-24 | Âm đổi pha, choáng và kết quả trận Thorna | Có bản thử trong game |
 | ST-22-25 | Cài đặt âm thanh, âm mẫu và tắt tiếng nhanh trong bản 3D | Có bản thử cho bốn nhóm âm đang dùng |
+| ST-22-26 | Nhạc Trạm phản lực, nhạc boss ba lớp và thanh Nhạc | Có bản thử trong game |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -170,6 +171,14 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Mở bảng Âm thanh ở màn đầu, màn tạm dừng và màn kết quả. Điều chỉnh Tổng, Hiệu ứng, Cảnh báo đòn boss và Giao diện theo nấc 0–10. Có nút tắt tiếng nhanh khi tạm dừng.
 - [x] Lưu `cv.audio` dùng chung hai phòng. Tắt tiếng giữ các mức đã chọn. Khi đọc lại, trường lỗi về mặc định, khi ghi bị chặn vẫn áp dụng trong phiên.
 - [x] Âm mẫu nghe được trong bảng khi trò chơi đứng yên. Âm trận tạm dừng, mẫu dừng khi đóng bảng hoặc mất tiêu điểm (QB-140, QB-145).
-- [ ] Thanh Nhạc đi cùng phần nhạc nền của EP-12.
+- [x] Thanh Nhạc đi cùng phần nhạc nền của EP-12 ở ST-22-26.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-25/README.md).
+
+## ST-22-26 · Nhạc nền hai phòng 3D
+
+- [x] Trạm phản lực có một bản nhạc vòng. Thorna khởi chạy đồng bộ ba lớp và trộn thêm lớp ở mỗi ngưỡng pha, cùng tốc độ phát (QB-31, QB-146).
+- [x] Nhạc hạ trong lúc báo đòn, tạm dừng và cửa sổ choáng theo thiết lập. Mất tiêu điểm ngắt âm, tiếp tục giữ vị trí phát và chơi lại trở về lớp đầu (QB-140, QB-145).
+- [x] Thanh Nhạc thay đổi và lưu mức riêng qua `cv.audio`. Thiếu tệp nhạc vẫn vào được trận với âm hiệu ứng.
+
+[Video ba pha, ảnh và kết quả kiểm](../qa/ST-22-26/README.md).

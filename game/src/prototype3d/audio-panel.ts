@@ -54,7 +54,7 @@ export function bindAudioPanel(
   }
 
   for (const slider of dialog.querySelectorAll<HTMLInputElement>('input[data-audio-bus]')) {
-    const bus = slider.dataset.audioBus as 'master' | SampleBus;
+    const bus = slider.dataset.audioBus as 'master' | 'music' | SampleBus;
     const readout = dialog.querySelector<HTMLOutputElement>(`output[for="${slider.id}"]`)!;
     slider.max = String(config.sliderSteps);
     slider.value = readout.value = String(Math.round(settings[bus] * config.sliderSteps));
@@ -65,7 +65,7 @@ export function bindAudioPanel(
     });
     slider.addEventListener('change', () => {
       save();
-      if (bus !== 'master') audio.playPreview(bus, sampleCues[bus]);
+      if (bus !== 'master' && bus !== 'music') audio.playPreview(bus, sampleCues[bus]);
     });
   }
 
