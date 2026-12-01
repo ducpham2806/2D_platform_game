@@ -49,6 +49,8 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `RoofSpan`, `RoofGlazing` và `RoofVent` là mô-đun cảnh quan cho hàng khung phía sau. Gốc xà và kính trùng gốc khung trong `scenery`. Kính dùng vật liệu trong mờ của GLB. [Ảnh và kết quả ST-22-30](../04-Dev-Plan/qa/ST-22-30/README.md).
 
+`WallGlazing`, `WallKickplate` và `WallBrace` lắp sau mặt khung ở hai ô phía sau và một ô phía tây. Ô kính dùng chung vật liệu với mái. Ba mô-đun tĩnh dùng danh sách `scenery` và nằm ngoài sàn đấu. [Ảnh và kết quả ST-22-31](../04-Dev-Plan/qa/ST-22-31/README.md).
+
 `attacks.*.warningAudio` định nghĩa âm tạm cho bốn đòn. Vòng lặp gọi `verdant-audio.ts` đúng lúc mô phỏng vào pha báo. Âm báo phát đều hai bên qua cùng Web Audio với âm nền, kể cả khi cảnh quan GLB lỗi. Tạm dừng ngắt âm báo đang phát. [Kiểm âm báo ST-22-21](../04-Dev-Plan/qa/ST-22-21/README.md).
 
 `combatAudio` định nghĩa âm bắn và âm trúng Thorna. Vòng lặp so số viên đã bắn và máu boss trước với sau mỗi bước cố định. `verdant-audio.ts` dùng lại bộ tạo âm, luân phiên cao độ khi bắn và giảm nhóm âm chiến đấu trong lúc phát âm báo đòn. [Kiểm âm bắn ST-22-22](../04-Dev-Plan/qa/ST-22-22/README.md).

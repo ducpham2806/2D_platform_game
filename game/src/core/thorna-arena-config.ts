@@ -29,6 +29,9 @@ export const VERDANT_MODULES = [
   'RoofSpan',
   'RoofGlazing',
   'RoofVent',
+  'WallGlazing',
+  'WallKickplate',
+  'WallBrace',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 

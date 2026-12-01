@@ -4,6 +4,16 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-29, cây tầng thấp Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `eaa01de`.
+- **Mục tiêu:** bổ sung kiểu lá và chiều cao cho các dải đất quanh nhà kính.
+- **Đã làm:** dựng dương xỉ lá kép, bụi lá bản rộng và thảm lá. Xuất cùng nguồn Blender và GLB cảnh quan. Đặt mười cụm ngoài sàn đấu và lối kỹ thuật.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_understory.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm đỉnh GLB, ảnh Blender, Chromium, Pixel 7 ngang giả lập và phông dự phòng. [Ảnh và kết quả](../qa/ST-22-29/README.md).
+- **Còn lại:** bỏ lượt đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset dùng lại được cho nhà kính Verdant.
+
 ## 2026-11-30: ST-22-28, lối kỹ thuật phía đông Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `b508c08`.

@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan, mái nhà kính, cây tầng thấp, hệ nước và lối kỹ thuật Verdant. 7.264 tam giác, khoảng 479 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan, mái và vách nhà kính, cây tầng thấp, hệ nước và lối kỹ thuật Verdant. 7.772 tam giác, khoảng 510 KiB. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -63,6 +63,8 @@ Hai cánh `ServiceLeafLeft` và `ServiceLeafRight` lấy tư thế đóng trong 
 `FernCluster`, `BroadleafCluster` và `GroundcoverPatch` lấy gốc ở chân tại Y=0 và cao lần lượt 0,87 m, 1,64 m và 0,32 m ở tỉ lệ 1. Dựng lại bằng script cảnh quan với hình học trong [build_verdant_understory.py](build_verdant_understory.py). [Ba mẫu Blender và ảnh trong trận](../../04-Dev-Plan/qa/ST-22-29/README.md).
 
 `RoofSpan` và `RoofGlazing` dùng cùng gốc và hướng với `GreenhouseBay`, lắp phía sau khung theo −Z trong GLB. Xà mái nối sâu 2,20 m tính từ mặt khung. Kính dùng vật liệu hai mặt với alpha 0,43. `RoofVent` lấy gốc ở tâm ô trên mặt dốc phải. Dựng lại cùng GLB cảnh quan với [build_verdant_roof.py](build_verdant_roof.py). [Ảnh Blender và góc chơi](../../04-Dev-Plan/qa/ST-22-30/README.md).
+
+`WallGlazing`, `WallKickplate` và `WallBrace` lấy gốc trên mặt đất, lùi 0,12 m sau mặt khung theo −Z trong GLB. Ray kính và gối giằng bám hai thanh ngang ở cao độ 0,75 m và 3,75 m. Ô kính dùng vật liệu của mái, với hai cánh cố định trên hai ray để tạo dáng cửa hé. [Mã dựng](build_verdant_wall.py) · [Ảnh Blender và góc chơi](../../04-Dev-Plan/qa/ST-22-31/README.md).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py

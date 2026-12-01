@@ -132,7 +132,15 @@
     { "module": "RoofSpan", "x": 6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
     { "module": "RoofGlazing", "x": -6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
     { "module": "RoofGlazing", "x": 6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
-    { "module": "RoofVent", "x": 1.55, "y": 3.942, "z": -13.49, "yawDeg": 0, "scale": 1 }
+    { "module": "RoofVent", "x": 1.55, "y": 3.942, "z": -13.49, "yawDeg": 0, "scale": 1 },
+    { "module": "WallGlazing", "x": -7.98, "y": -1.15, "z": -12.47, "yawDeg": 0, "scale": 1 },
+    { "module": "WallGlazing", "x": 1.48, "y": -1.15, "z": -12.47, "yawDeg": 0, "scale": 1 },
+    { "module": "WallGlazing", "x": -11.72, "y": -1.15, "z": -9.58, "yawDeg": 90, "scale": 1 },
+    { "module": "WallKickplate", "x": -6.5, "y": -1.15, "z": -12.47, "yawDeg": 0, "scale": 1 },
+    { "module": "WallKickplate", "x": 0, "y": -1.15, "z": -12.47, "yawDeg": 0, "scale": 1 },
+    { "module": "WallKickplate", "x": -11.72, "y": -1.15, "z": -8.1, "yawDeg": 90, "scale": 1 },
+    { "module": "WallBrace", "x": -5.02, "y": -1.15, "z": -12.47, "yawDeg": 0, "scale": 1 },
+    { "module": "WallBrace", "x": -11.72, "y": -1.15, "z": -6.62, "yawDeg": 90, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "waterAnimation": {

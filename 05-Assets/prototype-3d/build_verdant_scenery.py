@@ -25,6 +25,7 @@ from build_verdant_understory import (
 from build_verdant_walkway import (
     WALKWAY_PALETTE, make_service_guardrail, make_service_slab, make_supply_case,
 )
+from build_verdant_wall import make_wall_brace, make_wall_glazing, make_wall_kickplate
 
 
 PALETTE = {
@@ -355,6 +356,9 @@ def build():
         (make_roof_span(), (6.2, 2.2, 0)),
         (make_roof_glazing(), (6.2, 5.4, 0)),
         (make_roof_vent(), (7.9, -10.3, 0.4)),
+        (make_wall_glazing(), (-3.5, 4.9, 0)),
+        (make_wall_kickplate(), (-2.0, 7.1, 0)),
+        (make_wall_brace(), (0.0, 4.9, 0)),
     ):
         root = part.create(materials)
         root.location = location

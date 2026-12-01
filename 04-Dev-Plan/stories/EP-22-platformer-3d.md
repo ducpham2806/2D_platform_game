@@ -217,3 +217,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm bộ mái trên ảnh Blender và góc chơi của đấu trường.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-30/README.md).
+
+## ST-22-31 · Bộ vách nhà kính Verdant
+
+- [x] Có nguồn Blender và GLB cho ô kính hé, tấm chân vách có gân và giằng chéo. Ray kính và gối giằng ăn vào hai thanh ngang của khung.
+- [x] Lắp tám mô-đun quanh hai khung sau và một khung tây. Chừa khoảng trống giữa các ô kính để nhìn thấy cây và dây leo.
+- [x] Kiểm điểm lắp Blender và góc chơi trên máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-31/README.md).

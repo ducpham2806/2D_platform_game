@@ -15,7 +15,7 @@
 - **Địa hình:** mặt bước xanh xám `#2B5B5F`, kết cấu chịu lực `#2B434C`, mép `#84E7D3`. Đặt chi tiết sát mép để người chơi ước lượng chiều sâu và điểm đáp.
 - **Thorna:** khối thân tỏa từ cụm rễ nặng ở chân. Tán lá mở thành quạt, hai dây leo có khoảng hở với thân. Vỏ cây `#414936` và lá `#4D9068` làm nền cho lõi máy `#E8FB8B`. Khi báo đòn, dành cam `#FFA94D` hoặc tím `#C084FC` cho phản hồi của game. Lớp vùng nguy hiểm giữ độ tương phản trên sàn.
 - **Verdant:** sàn men xám lục mờ `#344944`, vân ôxy hóa `#405649`, gờ thấp và khung tối `#23352F`. Bục đáp có đai sứ xanh nhạt `#8CC4AA` gắn vào mặt trên. Giữ dải cam và tím trên nền cho đòn của Thorna.
-- **Cảnh quan Verdant:** tán cây lệch trên nhánh chẻ, dây leo rủ và các ô khung thép xanh xám `#51655F`. Khung còn một mảnh kính mờ ở mái, để hở phần thân. Xếp mô-đun bên ngoài sàn đấu, về phía xa và bên trái camera. Dùng vật liệu mờ và xanh trầm cho hậu cảnh.
+- **Cảnh quan Verdant:** tán cây lệch trên nhánh chẻ, dây leo rủ và các ô khung thép xanh xám `#51655F`. Xếp mô-đun bên ngoài sàn đấu, về phía xa và bên trái camera. Dùng vật liệu mờ và xanh trầm cho hậu cảnh.
 - **Hệ tưới Verdant:** bồn thép thấp, viền xanh xám và mầm non trên nền đất sẫm. Ống xanh bạc có mặt bích và vòi ngắn. Tay quay xanh ngọc xỉn để nhận ra van từ góc 3/4. Xếp bồn phía trước ống, ngoài vách sàn đấu.
 - **Cụm bơm Verdant:** mô-tơ có gân, bể trụ có đai và thước nước xanh mờ `#77AE9C`. Máng đúc có lớp nước xanh tối và song chắn ở các mối nối. Dùng cụm này ở lối kỹ thuật bên ngoài sàn đấu.
 - **Cụm cửa Verdant:** cánh đôi có nẹp chéo, tủ điều khiển với ô hiển thị nhỏ và đèn cột thấp. Thân dùng thép xanh xám. Mặt đèn xanh dịu `#93C7BE` đặt ngoài sàn đấu để dành màu cam và tím cho vùng báo đòn.
@@ -23,6 +23,7 @@
 - **Lối kỹ thuật Verdant:** ghép tấm nền bê tông xanh xám `#4B5C53` có khe nối. Lan can hai thanh và thùng vật tư thấp hơn mặt sàn đấu. Chừa khoảng mở cạnh xe đẩy.
 - **Cây tầng thấp Verdant:** dương xỉ xòe lá kép theo cung, bụi lá bản rộng có cuống vươn lên, thảm lá mọc thành cụm sát đất. Phối xanh lá trầm `#416551` và xanh ngọc xỉn `#568879` quanh chân cây và cạnh ngoài lối kỹ thuật.
 - **Mái sau Verdant:** xà thép theo dốc khung cũ, kính mờ xanh xám `#76948B` và lá sách nghiêng trên dốc phải. Phân bố kính thưa để thấy tán cây qua mái.
+- **Vách Verdant:** dùng ô kính hé với tay nắm xỉn, tấm chân vách có gân và giằng chéo bắt vào thanh ngang. Lắp xen các khoảng trống để vẫn thấy cây và dây leo.
 
 ## Quy cách bàn giao
 

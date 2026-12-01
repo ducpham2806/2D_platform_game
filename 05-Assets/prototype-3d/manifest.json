@@ -159,18 +159,18 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cảnh quan, mái nhà kính, cây tầng thấp, hệ tưới và lối kỹ thuật Verdant",
+      "role": "Cảnh quan, mái và vách nhà kính, cây tầng thấp, hệ tưới và lối kỹ thuật Verdant",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
         "format": "GLB 2.0",
-        "anchor": "gốc chân, điểm treo dây leo hoặc điểm lắp mái",
+        "anchor": "gốc chân, điểm treo dây leo hoặc điểm lắp mái và vách",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 7264,
-        "bytes": 490768,
+        "triangles": 7772,
+        "bytes": 522088,
         "textures": 0,
-        "mesh_primitives": 120,
+        "mesh_primitives": 129,
         "clips": [],
         "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight"]
       },
@@ -188,8 +188,8 @@
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-30/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-30/mai-nha-kinh-man-cho.png"
+        "evidence": "04-Dev-Plan/qa/ST-22-31/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-31/vach-nha-kinh-trong-tran.png"
       }
     }
   ]
