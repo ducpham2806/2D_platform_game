@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-12-01: ST-22-36, hoạt ảnh quạt tuần hoàn Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `a6bc3ac`.
+- **Mục tiêu:** làm hai quạt tuần hoàn chuyển động trong đấu trường Thorna.
+- **Đã làm:** tách cánh và tâm `CirculationRotor` trong Blender, xuất GLB và điều khiển góc theo đồng hồ trận. Lồng quạt đứng yên.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_climate.py`, `verdant-scenery.glb`, `game/src/prototype3d/verdant-climate.ts` và `03-Data/thorna-arena.json`.
+- **Quyết định:** quạt tăng tốc trong 0,9 giây, giữ góc khi tạm dừng và về tư thế đầu khi chơi lại. GLB thiếu trục vẫn dùng quạt tĩnh.
+- **Kiểm:** 859 test, lint, format, build và docs-check đạt. So điểm trục và hình học GLB. Kiểm vòng đời quạt trong Chromium, màn ngang Pixel 7 giả lập, GLB cũ, cảnh quan dự phòng và Trạm phản lực. [Video và ảnh](qa/ST-22-36/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
 ## 2026-12-01: ST-22-35, quạt và cảm biến khí hậu Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `55759e2`.
@@ -44,16 +55,5 @@ Mẫu:
 - **File chính:** `05-Assets/prototype-3d/build_verdant_crossing.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
 - **Quyết định:** giữ chân cầu ngoài thành máng, dùng sàn thoáng để thấy nước và đặt một tay vịn cho mỗi cầu.
 - **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, khoảng hở ở điểm nước rơi, hai góc Chromium, màn ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-34/README.md).
-- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
-- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
-
-## 2026-12-01: ST-22-33, bồn hoa Verdant
-
-- **Nhánh:** `codex/verdant-nursery-assets`, nền `0df51fd`.
-- **Mục tiêu:** thêm cây có hoa với dáng dễ phân biệt quanh nhà kính.
-- **Đã làm:** dựng hoa ngà hai lớp cánh và cụm hoa xanh bạc dạng tháp. Dùng cùng hình bồn để trồng chín cây ở hai bồn sau và một bồn tây.
-- **File chính:** `05-Assets/prototype-3d/build_verdant_flowers.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
-- **Quyết định:** giữ mặt đất trồng và toàn bộ điểm tưới, thoát nước. Dùng màu ngà và xanh bạc với vật liệu mờ.
-- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm độ cao gốc, vị trí ngoài sàn, Chromium, Pixel 7 ngang giả lập, phông dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-33/README.md).
 - **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
 - **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.

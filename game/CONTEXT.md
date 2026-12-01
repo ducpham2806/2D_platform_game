@@ -57,7 +57,9 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `CrossingDeck`, `CrossingStep` và `CrossingRail` ghép thành hai cầu qua máng thuộc lớp `scenery`. Một cầu đặt trước cửa bảo trì và một cầu cạnh cụm bể phía tây. Dòng nước và vùng va chạm vẫn đọc từ các cấu hình hiện có. [Ảnh và kết quả ST-22-34](../04-Dev-Plan/qa/ST-22-34/README.md).
 
-`CirculationFan` gắn thanh ngang, `ClimateSensor` kẹp vào cột. Hai bộ gắn trên khung sau và khung tây, dùng hình học tĩnh trong `scenery`. [Ảnh và kết quả ST-22-35](../04-Dev-Plan/qa/ST-22-35/README.md).
+`CirculationFan` gắn thanh ngang, `ClimateSensor` kẹp vào cột. Hai bộ gắn trên khung sau và khung tây. [Ảnh và kết quả ST-22-35](../04-Dev-Plan/qa/ST-22-35/README.md).
+
+`verdant-climate.ts` tính góc quay của `CirculationRotor` từ `arena.elapsed`, với tốc độ và thời gian khởi động trong `climateAnimation`. Tạm dừng giữ góc quay, chơi lại đưa góc về tư thế đầu. GLB thiếu trục quay vẫn vẽ quạt tĩnh qua lớp `scenery`. [Video và kết quả ST-22-36](../04-Dev-Plan/qa/ST-22-36/README.md).
 
 `attacks.*.warningAudio` định nghĩa âm tạm cho bốn đòn. Vòng lặp gọi `verdant-audio.ts` đúng lúc mô phỏng vào pha báo. Âm báo phát đều hai bên qua cùng Web Audio với âm nền, kể cả khi cảnh quan GLB lỗi. Tạm dừng ngắt âm báo đang phát. [Kiểm âm báo ST-22-21](../04-Dev-Plan/qa/ST-22-21/README.md).
 

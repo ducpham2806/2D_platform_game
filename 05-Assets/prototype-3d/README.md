@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, thiết bị khí hậu, giàn ươm, hệ tưới và lối kỹ thuật Verdant. 10.358 tam giác, khoảng 677 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, thiết bị khí hậu, giàn ươm, hệ tưới và lối kỹ thuật Verdant. 10.358 tam giác, khoảng 678 KiB. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -72,7 +72,9 @@ Hai cánh `ServiceLeafLeft` và `ServiceLeafRight` lấy tư thế đóng trong 
 
 `CrossingDeck` lấy gốc ở giữa cầu, trên mặt đất. Cầu dài theo Z trong GLB và cao 0,422 m đến mép sàn. Cặp `CrossingStep` đặt cách tâm cầu 0,93 m về hai đầu, quay mặt bậc thấp ra ngoài. `CrossingRail` đặt trên mép dầm ở cao độ mặt sàn. [Mã dựng](build_verdant_crossing.py) · [Ảnh lắp qua máng](../../04-Dev-Plan/qa/ST-22-34/README.md).
 
-`CirculationFan` lấy gốc ở thanh ngang của khung. Tâm quạt thấp hơn gốc 0,82 m, đường kính ngoài khoảng 1,39 m. `ClimateSensor` lấy gốc giữa pát kẹp vào cột và cao 0,74 m ở tỉ lệ 1. Cả hai hướng mặt +Z trong GLB và dùng hình học tĩnh. [Mã dựng](build_verdant_climate.py) · [Ảnh lắp trên khung](../../04-Dev-Plan/qa/ST-22-35/README.md).
+`CirculationFan` lấy gốc ở thanh ngang của khung và có đường kính ngoài khoảng 1,39 m. `ClimateSensor` lấy gốc giữa pát kẹp vào cột và cao 0,74 m ở tỉ lệ 1. Cả hai hướng mặt +Z trong GLB. [Mã dựng](build_verdant_climate.py) · [Ảnh lắp trên khung](../../04-Dev-Plan/qa/ST-22-35/README.md).
+
+`CirculationRotor` chứa năm cánh và lấy gốc ở tâm trục của quạt, thấp hơn giá treo 0,82 m. Game quay mô-đun con quanh Z cục bộ theo `climateAnimation` và đồng hồ trận. [Video hoạt ảnh](../../04-Dev-Plan/qa/ST-22-36/README.md).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py

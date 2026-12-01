@@ -345,7 +345,10 @@ def build():
     valve, wheel = make_water_valve()
     pump, rotor = make_water_pump()
     gate, leaves = make_service_gate()
-    animated_parts = {valve.name: (wheel,), pump.name: (rotor,), gate.name: leaves}
+    fan, fan_rotor = make_circulation_fan()
+    animated_parts = {
+        valve.name: (wheel,), pump.name: (rotor,), gate.name: leaves, fan.name: (fan_rotor,),
+    }
     for part, location in (
         (make_tree(), (-6.8, 0, 0)),
         (make_vine(), (-3.6, -0.45, 3.75)),
@@ -383,7 +386,7 @@ def build():
         (make_crossing_deck(), (4.3, 9.9, 0)),
         (make_crossing_step(), (4.3, 8.62, 0)),
         (make_crossing_rail(), (5.65, 9.9, 0)),
-        (make_circulation_fan(), (-4.35, 7.1, 3.75)),
+        (fan, (-4.35, 7.1, 3.75)),
         (make_climate_sensor(), (-6.0, 7.1, 2.05)),
     ):
         root = part.create(materials)

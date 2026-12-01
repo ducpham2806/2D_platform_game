@@ -13,6 +13,7 @@ CLIMATE_PALETTE = {
 }
 
 FAN_CENTER = -0.82
+ROTOR_DEPTH = -0.408
 
 
 def revolve_fan(part, sections, surface):
@@ -44,13 +45,14 @@ def make_circulation_fan():
     box(fan, (0, -0.26, FAN_CENTER), (1.22, 0.078, 0.113), "Service chassis")
     fan.stem([(0, -0.54, FAN_CENTER), (0, -0.27, FAN_CENTER), (0, -0.19, FAN_CENTER)],
              (0.155, 0.155, 0.111), "Service chassis", sides=10)
+    rotor = ModelPart("CirculationRotor", None, (0, ROTOR_DEPTH, FAN_CENTER))
     blade = ((0.10, -0.045), (0.29, -0.10), (0.50, -0.072),
              (0.545, 0.035), (0.37, 0.125), (0.15, 0.085))
     for i in range(5):
         angle = (i + 0.24) * tau / 5
         dx, dz = cos(angle), sin(angle)
         outline = [(x * dx - z * dz, FAN_CENTER + x * dz + z * dx) for x, z in blade]
-        fan.plate_front(outline, -0.435, 0.060, "Fan vane", bevel=0.94)
+        rotor.plate_front(outline, -0.435, 0.060, "Fan vane", bevel=0.94)
 
     revolve_fan(fan, ((-0.583, 0.394), (-0.583, 0.416),
                      (-0.561, 0.416), (-0.561, 0.394)), "Service trim")
@@ -61,7 +63,7 @@ def make_circulation_fan():
              (dx * 0.62, -0.563, FAN_CENTER + dz * 0.62), 0.021, "Frame mount")
     fan.stem([(0, -0.537, FAN_CENTER), (0, -0.594, FAN_CENTER)],
              (0.157, 0.129), "Service trim", sides=10)
-    return fan
+    return fan, rotor
 
 
 def make_climate_sensor():

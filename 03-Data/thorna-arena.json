@@ -173,6 +173,7 @@
     { "module": "ClimateSensor", "x": -11.49, "y": 1.03, "z": 1.5, "yawDeg": 90, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
+  "climateAnimation": { "fanRevolutionsPerSec": 0.82, "fanStartupSec": 0.9 },
   "waterAnimation": {
     "flowMetersPerSec": 0.84,
     "pumpRevolutionsPerSec": 1.65,

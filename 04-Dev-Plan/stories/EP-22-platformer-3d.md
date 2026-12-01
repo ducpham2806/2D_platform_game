@@ -257,3 +257,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm điểm lắp trong Blender, hai góc máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-35/README.md).
+
+## ST-22-36 · Hoạt ảnh quạt tuần hoàn Verdant
+
+- [x] Cánh có trục riêng trong Blender và GLB. Lồng, vỏ và giá treo giữ nguyên vị trí.
+- [x] Hai quạt tăng tốc theo thời gian trận. Tạm dừng giữ đúng góc quay, tiếp tục quay từ góc đó, chơi lại khởi động lại.
+- [x] Kiểm quạt trong trình duyệt máy tính và màn ngang giả lập. GLB thiếu trục quay vẫn hiển thị quạt tĩnh.
+
+[Video và kết quả kiểm](../qa/ST-22-36/README.md).

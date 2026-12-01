@@ -57,6 +57,11 @@ export interface VerdantServiceAnimation {
   closeSec: number;
 }
 
+export interface VerdantClimateAnimation {
+  fanRevolutionsPerSec: number;
+  fanStartupSec: number;
+}
+
 export interface VerdantWaterAnimation {
   flowMetersPerSec: number;
   pumpRevolutionsPerSec: number;
@@ -123,6 +128,7 @@ export interface ThornaArenaConfig {
   room: Prototype3dConfig;
   scenery: readonly VerdantPlacement[];
   serviceAnimation: VerdantServiceAnimation | undefined;
+  climateAnimation: VerdantClimateAnimation | undefined;
   waterAnimation: VerdantWaterAnimation | undefined;
   combatAudio: ThornaCombatAudio | undefined;
   statusAudio: Record<ThornaStatus, VerdantTone> | undefined;
@@ -218,6 +224,16 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   const serviceAnimation = service && {
     travelMeters: positiveNum(service.travelMeters, `${servicePath}.travelMeters`),
     closeSec: positiveNum(service.closeSec, `${servicePath}.closeSec`),
+  };
+  const climatePath = `${path}.climateAnimation`;
+  const climate =
+    o.climateAnimation === undefined ? undefined : obj(o.climateAnimation, climatePath);
+  const climateAnimation = climate && {
+    fanRevolutionsPerSec: positiveNum(
+      climate.fanRevolutionsPerSec,
+      `${climatePath}.fanRevolutionsPerSec`,
+    ),
+    fanStartupSec: positiveNum(climate.fanStartupSec, `${climatePath}.fanStartupSec`),
   };
   const waterPath = `${path}.waterAnimation`;
   const water = o.waterAnimation === undefined ? undefined : obj(o.waterAnimation, waterPath);
@@ -381,6 +397,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     room: { ...room, checkpoints: [] },
     scenery,
     serviceAnimation,
+    climateAnimation,
     waterAnimation,
     combatAudio,
     statusAudio,

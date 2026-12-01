@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import type { Position3, Prototype3dConfig } from '../core/prototype3d-config';
 import type {
+  VerdantClimateAnimation,
   VerdantModule,
   VerdantPlacement,
   VerdantServiceAnimation,
@@ -8,6 +9,7 @@ import type {
 } from '../core/thorna-arena-config';
 import { platformUnder } from '../logic/prototype3d/geometry';
 import type { KitPart, Models3d } from './models';
+import { VerdantClimate } from './verdant-climate';
 import { VerdantService } from './verdant-service';
 import { VerdantWaterEffects } from './verdant-water';
 
@@ -22,6 +24,7 @@ export interface ArenaBackdrop {
   modules: ReadonlyMap<VerdantModule, THREE.Object3D> | undefined;
   placements: readonly VerdantPlacement[];
   serviceAnimation: VerdantServiceAnimation | undefined;
+  climateAnimation: VerdantClimateAnimation | undefined;
   waterAnimation: VerdantWaterAnimation | undefined;
 }
 
@@ -162,6 +165,7 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
     const backdrop = new THREE.Group();
     const water = arena.waterAnimation && new VerdantWaterEffects(arena.waterAnimation);
     const service = arena.serviceAnimation && new VerdantService(arena.serviceAnimation);
+    const climate = arena.climateAnimation && new VerdantClimate(arena.climateAnimation);
     if (water?.spray) backdrop.add(water.spray.root);
     if (water?.drainage) backdrop.add(water.drainage.root);
     if (water?.returnFlow) backdrop.add(water.returnFlow.root);
@@ -191,6 +195,13 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
         for (const p of placements) service.bind(placeModel(backdrop, template, p));
         continue;
       }
+      if (climate && name === 'CirculationFan' && template.getObjectByName('CirculationRotor')) {
+        for (const p of placements) {
+          const model = placeModel(backdrop, template, p);
+          climate.bind(model.getObjectByName('CirculationRotor')!);
+        }
+        continue;
+      }
       const waterSurface =
         name === 'DrainChannel' && water
           ? { name: 'Drain water', shader: water.surface }
@@ -200,7 +211,7 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
       placePart(backdrop, template, placements, waterSurface);
     }
     scene.add(backdrop);
-    return { water, service };
+    return { water, service, climate };
   }
 
   // Hàng cây ở phía xa và bên trái sân, tránh cắt qua góc máy bám bên phải.

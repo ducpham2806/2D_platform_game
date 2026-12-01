@@ -168,11 +168,11 @@
         "up": "+Y",
         "forward": "+Z",
         "triangles": 10358,
-        "bytes": 693728,
+        "bytes": 693896,
         "textures": 0,
         "mesh_primitives": 181,
         "clips": [],
-        "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight"]
+        "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight", "CirculationRotor"]
       },
       "source": {
         "kind": "authored",
@@ -188,8 +188,8 @@
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-35/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-35/quat-sau-trong-tran.png"
+        "evidence": "04-Dev-Plan/qa/ST-22-36/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-36/quat-dang-quay.png"
       }
     }
   ]

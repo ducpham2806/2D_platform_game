@@ -31,6 +31,7 @@
 - Ba bồn phía sau và phía tây trồng xen hoa cánh ngà và cụm hoa xanh bạc dạng tháp. [ST-22-33](stories/EP-22-platformer-3d.md), [ảnh mẫu và góc chơi](qa/ST-22-33/README.md).
 - Hai cầu sàn song bắc qua máng trước cửa bảo trì và cạnh bể phía tây. [ST-22-34](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-34/README.md).
 - Khung sau và khung tây có thêm quạt tuần hoàn và hộp cảm biến khí hậu. [ST-22-35](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-35/README.md).
+- Hai quạt tăng tốc khi vào trận, giữ góc khi tạm dừng và khởi động lại khi chơi lại. [ST-22-36](stories/EP-22-platformer-3d.md), [video và ảnh góc chơi](qa/ST-22-36/README.md).
 
 ## Việc đang chờ
 
