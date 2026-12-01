@@ -273,3 +273,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm tư thế đóng và mở trong Blender, các bước điều khiển trong Chromium và màn ngang giả lập. GLB cũ vẫn hiển thị ô mái tĩnh.
 
 [Video và kết quả kiểm](../qa/ST-22-37/README.md).
+
+## ST-22-38 · Trạm soi mẫu cây Verdant
+
+- [x] Nguồn Blender và GLB có bàn thao tác, kính soi với lam mẫu lá và khay bốn ngăn chứa hạt.
+- [x] Nối thêm một tấm nền ở lối phía đông. Chân bàn kê trên nền, kính và khay kê trên mặt bàn.
+- [x] Kiểm vị trí lắp trong Blender và bố cục đấu trường khi Kai tiến về mép đông nam.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-38/README.md).

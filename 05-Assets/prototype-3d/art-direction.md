@@ -28,6 +28,7 @@
 - **Hoa Verdant:** hoa màu ngà `#D9DAC1` có hai lớp cánh, cụm tháp xanh bạc `#789F93` thuôn dần về ngọn. Dùng vật liệu mờ cho cả hai loại và phối độ cao khác nhau trên cùng bồn.
 - **Cầu kỹ thuật Verdant:** dùng song thép xám lục `#6C8178` để nhìn xuyên xuống nước. Hai bậc có gờ chạy ngang, tay vịn thấp đặt một bên để giữ dáng cầu thoáng.
 - **Thiết bị khí hậu Verdant:** quạt năm cánh màu xanh xám `#739084`, có vỏ tròn và lồng nan thưa. Cánh quay đều sau khi vào trận, lồng giữ cố định. Hộp cảm biến nhỏ gắn cột, có khe gió ngang và ba vạch xanh dịu.
+- **Trạm soi mẫu Verdant:** bàn thép chân thoáng có mặt xám be, kính soi có thị kính nghiêng và lam mẫu lá. Khay chia bốn ngăn chứa ba mẫu hạt màu đất.
 
 ## Quy cách bàn giao
 

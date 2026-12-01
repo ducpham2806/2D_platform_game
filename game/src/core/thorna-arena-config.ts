@@ -43,6 +43,9 @@ export const VERDANT_MODULES = [
   'CrossingRail',
   'CirculationFan',
   'ClimateSensor',
+  'InspectionDesk',
+  'InspectionScope',
+  'SpecimenTray',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 

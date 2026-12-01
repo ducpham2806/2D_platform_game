@@ -170,7 +170,11 @@
     { "module": "CirculationFan", "x": 0.28, "y": 2.6, "z": -12.31, "yawDeg": 0, "scale": 1 },
     { "module": "ClimateSensor", "x": -3.1, "y": 1.03, "z": -12.24, "yawDeg": 0, "scale": 1 },
     { "module": "CirculationFan", "x": -11.56, "y": 2.6, "z": -1.6, "yawDeg": 90, "scale": 1 },
-    { "module": "ClimateSensor", "x": -11.49, "y": 1.03, "z": 1.5, "yawDeg": 90, "scale": 1 }
+    { "module": "ClimateSensor", "x": -11.49, "y": 1.03, "z": 1.5, "yawDeg": 90, "scale": 1 },
+    { "module": "ServiceSlab", "x": 10.2, "y": -1.15, "z": 6.0, "yawDeg": 0, "scale": 1 },
+    { "module": "InspectionDesk", "x": 10.55, "y": -1.05, "z": 5.40, "yawDeg": -70, "scale": 1 },
+    { "module": "InspectionScope", "x": 10.326, "y": -0.05, "z": 4.96, "yawDeg": -70, "scale": 1 },
+    { "module": "SpecimenTray", "x": 10.681, "y": -0.05, "z": 5.863, "yawDeg": -70, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "climateAnimation": {

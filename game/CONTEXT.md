@@ -63,6 +63,8 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `climateAnimation.roofVent` mở năm lá sách của `RoofVent` từ tư thế đóng theo cùng đồng hồ trận. Mỗi lá xoay quanh trục X cục bộ đã đặt theo dốc mái trong GLB. GLB cũ vẫn hiển thị ô mái tĩnh. [Video và kết quả ST-22-37](../04-Dev-Plan/qa/ST-22-37/README.md).
 
+`InspectionDesk`, `InspectionScope` và `SpecimenTray` ghép thành trạm soi mẫu trên tấm `ServiceSlab` cuối lối kỹ thuật phía đông. Cụm dùng hình học tĩnh trong `scenery` ngoài sàn đấu. [Ảnh và kết quả ST-22-38](../04-Dev-Plan/qa/ST-22-38/README.md).
+
 `attacks.*.warningAudio` định nghĩa âm tạm cho bốn đòn. Vòng lặp gọi `verdant-audio.ts` đúng lúc mô phỏng vào pha báo. Âm báo phát đều hai bên qua cùng Web Audio với âm nền, kể cả khi cảnh quan GLB lỗi. Tạm dừng ngắt âm báo đang phát. [Kiểm âm báo ST-22-21](../04-Dev-Plan/qa/ST-22-21/README.md).
 
 `combatAudio` định nghĩa âm bắn và âm trúng Thorna. Vòng lặp so số viên đã bắn và máu boss trước với sau mỗi bước cố định. `verdant-audio.ts` dùng lại bộ tạo âm, luân phiên cao độ khi bắn và giảm nhóm âm chiến đấu trong lúc phát âm báo đòn. [Kiểm âm bắn ST-22-22](../04-Dev-Plan/qa/ST-22-22/README.md).

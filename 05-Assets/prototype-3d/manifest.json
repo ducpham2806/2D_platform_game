@@ -159,7 +159,7 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cảnh quan nhà kính, thiết bị khí hậu, bồn ươm, hệ tưới và lối kỹ thuật Verdant",
+      "role": "Cảnh quan nhà kính, thiết bị khí hậu, bồn ươm, trạm soi mẫu, hệ tưới và lối kỹ thuật Verdant",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
@@ -167,10 +167,10 @@
         "anchor": "gốc chân hoặc mặt lắp, điểm treo hoặc điểm lắp vào khung",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 10588,
-        "bytes": 712880,
+        "triangles": 11292,
+        "bytes": 757696,
         "textures": 0,
-        "mesh_primitives": 195,
+        "mesh_primitives": 211,
         "clips": [],
         "runtime_pivots": [
           "PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight", "CirculationRotor",
@@ -191,8 +191,8 @@
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-37/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-37/cua-mai-da-mo.png"
+        "evidence": "04-Dev-Plan/qa/ST-22-38/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-38/tram-soi-trong-tran.png"
       }
     }
   ]

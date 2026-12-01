@@ -19,6 +19,9 @@ from build_verdant_flowers import FLOWER_PALETTE, make_ivory_rosette, make_verda
 from build_verdant_grow_station import (
     GROW_STATION_PALETTE, make_grow_lamp, make_grow_rail, make_hanging_planter,
 )
+from build_verdant_inspection import (
+    INSPECTION_PALETTE, make_inspection_desk, make_inspection_scope, make_specimen_tray,
+)
 from build_verdant_nursery import (
     NURSERY_PALETTE, make_nursery_cart, make_nursery_rack, make_potting_bench,
 )
@@ -46,6 +49,7 @@ PALETTE = {
     **FLOWER_PALETTE,
     **CROSSING_PALETTE,
     **CLIMATE_PALETTE,
+    **INSPECTION_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -390,6 +394,9 @@ def build():
         (make_crossing_rail(), (5.65, 9.9, 0)),
         (fan, (-4.35, 7.1, 3.75)),
         (make_climate_sensor(), (-6.0, 7.1, 2.05)),
+        (make_inspection_desk(), (-5.4, 9.65, 0)),
+        (make_inspection_scope(), (-6.95, 9.65, 0)),
+        (make_specimen_tray(), (-7.3, 8.7, 0)),
     ):
         root = part.create(materials)
         root.location = location
