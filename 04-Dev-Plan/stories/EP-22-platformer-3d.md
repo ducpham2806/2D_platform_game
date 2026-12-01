@@ -225,3 +225,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm điểm lắp Blender và góc chơi trên máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-31/README.md).
+
+## ST-22-32 · Giàn ươm treo Verdant
+
+- [x] Có nguồn Blender và GLB cho ray treo, đèn ươm và giỏ lá rủ. Đèn và giỏ lắp ở các vị trí khác nhau dọc ray.
+- [x] Ba giàn treo gắn vào thanh ngang của hai khung sau và một khung tây, phía trên các bồn hiện có.
+- [x] Kiểm điểm lắp Blender và góc chơi trên máy tính và màn ngang giả lập lúc Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-32/README.md).

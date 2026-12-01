@@ -32,6 +32,9 @@ export const VERDANT_MODULES = [
   'WallGlazing',
   'WallKickplate',
   'WallBrace',
+  'GrowRail',
+  'GrowLamp',
+  'HangingPlanter',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 

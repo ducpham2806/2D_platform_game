@@ -11,6 +11,9 @@ SOURCE = Path(__file__).resolve().parent
 OUTPUT = SOURCE.parents[1] / "game/public/assets/prototype3d"
 sys.path.insert(0, str(SOURCE))
 from build_thorna import ModelPart, material
+from build_verdant_grow_station import (
+    GROW_STATION_PALETTE, make_grow_lamp, make_grow_rail, make_hanging_planter,
+)
 from build_verdant_nursery import (
     NURSERY_PALETTE, make_nursery_cart, make_nursery_rack, make_potting_bench,
 )
@@ -34,6 +37,7 @@ PALETTE = {
     **WALKWAY_PALETTE,
     **UNDERSTORY_PALETTE,
     **ROOF_PALETTE,
+    **GROW_STATION_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -359,6 +363,9 @@ def build():
         (make_wall_glazing(), (-3.5, 4.9, 0)),
         (make_wall_kickplate(), (-2.0, 7.1, 0)),
         (make_wall_brace(), (0.0, 4.9, 0)),
+        (make_grow_rail(), (4.9, 4.9, 3.75)),
+        (make_grow_lamp(), (4.2, 3.45, 3.59)),
+        (make_hanging_planter(), (5.95, 3.45, 3.59)),
     ):
         root = part.create(materials)
         root.location = location
