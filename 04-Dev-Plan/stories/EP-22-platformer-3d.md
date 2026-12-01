@@ -289,3 +289,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm bộ lắp trong Blender, góc chơi phía đông và màn ngang giả lập.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-39/README.md).
+
+## ST-22-40 · Trạm rửa dụng cụ Verdant
+
+- [x] Có nguồn Blender và GLB cho bồn rửa có vòi, cuộn vòi treo và khay hong có cọ.
+- [x] Kê chân bồn trên lối phía đông, ghép cuộn vòi và khay đúng cao độ. Chừa khoảng hở với bàn sang chậu, lan can và xe đẩy.
+- [x] Kiểm bộ lắp trong Blender, góc chơi phía đông và màn ngang giả lập.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-40/README.md).

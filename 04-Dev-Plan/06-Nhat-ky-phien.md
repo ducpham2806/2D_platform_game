@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-12-01: ST-22-40, trạm rửa dụng cụ Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `2099f9b`.
+- **Mục tiêu:** bổ sung đạo cụ rửa và hong dụng cụ cho lối kỹ thuật phía đông.
+- **Đã làm:** dựng bồn có vòi cổ cao, cuộn vòi gắn hông và khay hong có cọ. Xuất Blender và GLB rồi ghép bộ giữa bàn sang chậu và xe đẩy.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_wash_station.py`, `verdant-scenery.blend`, `verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** đặt bộ dạng đạo cụ tĩnh ngoài sàn đấu, dịch nhẹ chân bồn để tránh khe nền và vị trí cuộn vòi để chừa lan can.
+- **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm chân bồn, điểm ghép, Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-40/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
 ## 2026-12-01: ST-22-39, giàn dây leo Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `643dc74`.
@@ -44,16 +55,5 @@ Mẫu:
 - **File chính:** `05-Assets/prototype-3d/build_verdant_inspection.py`, `verdant-scenery.blend`, `verdant-scenery.glb` và `03-Data/thorna-arena.json`.
 - **Quyết định:** nối một tấm nền có sẵn và kê trạm ngoài sàn đấu. Dùng góc chơi gần mép đông nam để thấy trọn trạm.
 - **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm chân bàn, cao độ các đạo cụ, Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-38/README.md).
-- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
-- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
-
-## 2026-12-01: ST-22-37, hoạt ảnh lá sách trên mái Verdant
-
-- **Nhánh:** `codex/verdant-nursery-assets`, nền `5457a0b`.
-- **Mục tiêu:** cho ô thông gió trên mái mở khi bắt đầu trận.
-- **Đã làm:** dựng năm lá sách và pát bản lề theo dốc mái. Điều khiển góc mở bằng đồng hồ trận. Nâng bản lề khi kiểm khoảng hở với xà.
-- **File chính:** `05-Assets/prototype-3d/build_verdant_roof.py`, `verdant-scenery.glb`, `game/src/prototype3d/verdant-climate.ts` và `03-Data/thorna-arena.json`.
-- **Quyết định:** mở tới 42° trong 2,6 giây. Tạm dừng giữ góc hiện tại, chơi lại bắt đầu từ tư thế đóng. GLB cũ hiển thị ô mái tĩnh.
-- **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm điểm trục, khoảng hở đến 60°, Chromium, Pixel 7 ngang giả lập, GLB cũ và phông dự phòng. [Video và ảnh](qa/ST-22-37/README.md).
 - **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
 - **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.

@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, thiết bị khí hậu, giàn ươm, giàn dây leo, trạm soi mẫu và hệ tưới Verdant. 12.112 tam giác, khoảng 794 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, thiết bị khí hậu, khu ươm, trạm soi mẫu, trạm rửa và hệ tưới Verdant. 13.370 tam giác, khoảng 867 KiB. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -81,6 +81,8 @@ Hai cánh `ServiceLeafLeft` và `ServiceLeafRight` lấy tư thế đóng trong 
 `InspectionDesk` lấy gốc ở giữa chân bàn, với mặt kê cao 1 m. `InspectionScope` và `SpecimenTray` lấy gốc ở đáy, hướng mặt +Z trong GLB. Lắp riêng kính và khay trên mặt bàn qua `scenery`. [Mã dựng](build_verdant_inspection.py) · [Ảnh trạm soi mẫu](../../04-Dev-Plan/qa/ST-22-38/README.md).
 
 `TrellisPlanter` lấy gốc giữa chân bồn, mặt đất trồng cao 0,44 m. Ở tỉ lệ 1, gốc `TrellisScreen` cao 0,42 m và lùi 0,24 m theo −Z so với gốc bồn. `TrellisVine` có gốc cao 0,43 m và lùi 0,15 m. Nhân các độ lệch này theo tỉ lệ của cả bộ trong `scenery`. [Mã dựng](build_verdant_trellis.py) · [Ảnh giàn dây leo](../../04-Dev-Plan/qa/ST-22-39/README.md).
+
+`WashStation` lấy gốc giữa chân bồn. `HoseReel` lấy gốc ở pát gắn, đặt tại (0,83, 0,64, 0,15) trong hệ X/Y/Z cục bộ của bồn và quay thêm 90° quanh Y. `WashTray` lấy gốc ở đáy và đặt trên mặt hong cao 1,066 m. [Mã dựng](build_verdant_wash_station.py) · [Ảnh bộ lắp](../../04-Dev-Plan/qa/ST-22-40/README.md).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py

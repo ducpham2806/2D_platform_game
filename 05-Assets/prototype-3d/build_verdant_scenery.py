@@ -40,6 +40,9 @@ from build_verdant_walkway import (
     WALKWAY_PALETTE, make_service_guardrail, make_service_slab, make_supply_case,
 )
 from build_verdant_wall import make_wall_brace, make_wall_glazing, make_wall_kickplate
+from build_verdant_wash_station import (
+    WASH_PALETTE, make_hose_reel, make_wash_station, make_wash_tray,
+)
 
 
 PALETTE = {
@@ -54,6 +57,7 @@ PALETTE = {
     **CLIMATE_PALETTE,
     **INSPECTION_PALETTE,
     **TRELLIS_PALETTE,
+    **WASH_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -404,6 +408,9 @@ def build():
         (make_trellis_planter(), (-5.4, 12.1, 0)),
         (make_trellis_screen(), (-2.7, 11.8, 0)),
         (make_trellis_vine(), (-0.25, 12.1, 0)),
+        (make_wash_station(), (3.2, 12.3, 0)),
+        (make_hose_reel(), (4.9, 12.3, 0.63)),
+        (make_wash_tray(), (6.1, 12.3, 0)),
     ):
         root = part.create(materials)
         root.location = location

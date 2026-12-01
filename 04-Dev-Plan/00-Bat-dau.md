@@ -35,6 +35,7 @@
 - Năm lá sách trên mái mở đến 42° khi vào trận, giữ góc khi tạm dừng và đóng lại khi chơi lại. [ST-22-37](stories/EP-22-platformer-3d.md), [video và ảnh Blender](qa/ST-22-37/README.md).
 - Cuối lối kỹ thuật phía đông có trạm soi mẫu gồm bàn, kính soi lá và khay hạt. [ST-22-38](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-38/README.md).
 - Mép ngoài lối kỹ thuật phía đông có hai bồn dây leo mang quả non trên giàn ô vuông. [ST-22-39](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-39/README.md).
+- Trạm rửa dụng cụ nằm giữa bàn sang chậu và xe đẩy, gồm bồn rửa, cuộn vòi và khay hong. [ST-22-40](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-40/README.md).
 
 ## Việc đang chờ
 

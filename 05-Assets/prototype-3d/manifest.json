@@ -159,7 +159,7 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cảnh quan nhà kính, thiết bị khí hậu, bồn ươm, giàn dây leo, trạm soi mẫu và hệ tưới Verdant",
+      "role": "Cảnh quan nhà kính, thiết bị khí hậu, khu ươm, trạm soi mẫu, trạm rửa và hệ tưới Verdant",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
@@ -167,10 +167,10 @@
         "anchor": "gốc chân hoặc mặt lắp, điểm treo hoặc điểm lắp vào khung",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 12112,
-        "bytes": 813240,
+        "triangles": 13370,
+        "bytes": 887880,
         "textures": 0,
-        "mesh_primitives": 224,
+        "mesh_primitives": 242,
         "clips": [],
         "runtime_pivots": [
           "PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight", "CirculationRotor",
@@ -191,8 +191,8 @@
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-39/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-39/gian-day-leo-trong-tran.png"
+        "evidence": "04-Dev-Plan/qa/ST-22-40/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-40/tram-rua-trong-tran.png"
       }
     }
   ]

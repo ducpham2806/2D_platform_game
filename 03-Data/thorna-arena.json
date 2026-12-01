@@ -180,7 +180,10 @@
     { "module": "TrellisVine", "x": 12.78595, "y": -0.72, "z": -1.40339, "yawDeg": -65, "scale": 1 },
     { "module": "TrellisPlanter", "x": 13.51, "y": -1.15, "z": -11.72, "yawDeg": -65, "scale": 0.86 },
     { "module": "TrellisScreen", "x": 13.69706, "y": -0.7888, "z": -11.80723, "yawDeg": -65, "scale": 0.86 },
-    { "module": "TrellisVine", "x": 13.62691, "y": -0.7802, "z": -11.77452, "yawDeg": -65, "scale": 0.86 }
+    { "module": "TrellisVine", "x": 13.62691, "y": -0.7802, "z": -11.77452, "yawDeg": -65, "scale": 0.86 },
+    { "module": "WashStation", "x": 10.42, "y": -1.05, "z": -3.455, "yawDeg": -38, "scale": 1 },
+    { "module": "HoseReel", "x": 10.9817, "y": -0.41, "z": -2.8258, "yawDeg": 52, "scale": 1 },
+    { "module": "WashTray", "x": 10.81817, "y": 0.016, "z": -3.12488, "yawDeg": -38, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "climateAnimation": {
