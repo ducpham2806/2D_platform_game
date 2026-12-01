@@ -447,6 +447,7 @@ async function boot() {
               arenaPose: view?.thornaSnapshot,
               service: view?.serviceSnapshot,
               fanAngles: view?.fanAngles,
+              roofVentAngles: view?.roofVentAngles,
             }),
           };
         },

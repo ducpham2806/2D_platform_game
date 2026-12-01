@@ -98,6 +98,22 @@ describe('Đấu trường Thorna 3D', () => {
     }
   });
 
+  it('giới hạn góc ô thông gió và đọc cấu hình khí hậu chỉ có quạt', () => {
+    const { fanRevolutionsPerSec, fanStartupSec, roofVent } = arenaData.climateAnimation;
+    const fans = { fanRevolutionsPerSec, fanStartupSec };
+    expect(
+      parseThornaArena({ ...arenaData, climateAnimation: fans }, base).climateAnimation,
+    ).toEqual(fans);
+    for (const patch of [{ openDeg: 61 }, { openSec: 0 }]) {
+      expect(() =>
+        parseThornaArena(
+          { ...arenaData, climateAnimation: { ...fans, roofVent: { ...roofVent, ...patch } } },
+          base,
+        ),
+      ).toThrow(/roofVent/);
+    }
+  });
+
   it('cấu hình cả bốn âm báo và chừa khoảng lặng trước khi ra đòn', () => {
     for (const { warningAudio, warningSec } of Object.values(arena.attacks)) {
       expect(warningAudio?.gain).toBeGreaterThan(0);

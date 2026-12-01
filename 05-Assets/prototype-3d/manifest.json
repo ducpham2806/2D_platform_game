@@ -167,12 +167,15 @@
         "anchor": "gốc chân hoặc mặt lắp, điểm treo hoặc điểm lắp vào khung",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 10358,
-        "bytes": 693896,
+        "triangles": 10588,
+        "bytes": 712880,
         "textures": 0,
-        "mesh_primitives": 181,
+        "mesh_primitives": 195,
         "clips": [],
-        "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight", "CirculationRotor"]
+        "runtime_pivots": [
+          "PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight", "CirculationRotor",
+          "RoofLouver1", "RoofLouver2", "RoofLouver3", "RoofLouver4", "RoofLouver5"
+        ]
       },
       "source": {
         "kind": "authored",
@@ -188,8 +191,8 @@
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-36/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-36/quat-dang-quay.png"
+        "evidence": "04-Dev-Plan/qa/ST-22-37/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-37/cua-mai-da-mo.png"
       }
     }
   ]

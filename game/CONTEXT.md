@@ -61,6 +61,8 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `verdant-climate.ts` tính góc quay của `CirculationRotor` từ `arena.elapsed`, với tốc độ và thời gian khởi động trong `climateAnimation`. Tạm dừng giữ góc quay, chơi lại đưa góc về tư thế đầu. GLB thiếu trục quay vẫn vẽ quạt tĩnh qua lớp `scenery`. [Video và kết quả ST-22-36](../04-Dev-Plan/qa/ST-22-36/README.md).
 
+`climateAnimation.roofVent` mở năm lá sách của `RoofVent` từ tư thế đóng theo cùng đồng hồ trận. Mỗi lá xoay quanh trục X cục bộ đã đặt theo dốc mái trong GLB. GLB cũ vẫn hiển thị ô mái tĩnh. [Video và kết quả ST-22-37](../04-Dev-Plan/qa/ST-22-37/README.md).
+
 `attacks.*.warningAudio` định nghĩa âm tạm cho bốn đòn. Vòng lặp gọi `verdant-audio.ts` đúng lúc mô phỏng vào pha báo. Âm báo phát đều hai bên qua cùng Web Audio với âm nền, kể cả khi cảnh quan GLB lỗi. Tạm dừng ngắt âm báo đang phát. [Kiểm âm báo ST-22-21](../04-Dev-Plan/qa/ST-22-21/README.md).
 
 `combatAudio` định nghĩa âm bắn và âm trúng Thorna. Vòng lặp so số viên đã bắn và máu boss trước với sau mỗi bước cố định. `verdant-audio.ts` dùng lại bộ tạo âm, luân phiên cao độ khi bắn và giảm nhóm âm chiến đấu trong lúc phát âm báo đòn. [Kiểm âm bắn ST-22-22](../04-Dev-Plan/qa/ST-22-22/README.md).

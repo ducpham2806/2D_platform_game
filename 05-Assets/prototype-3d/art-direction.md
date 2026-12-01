@@ -22,7 +22,7 @@
 - **Cụm sang chậu Verdant:** mặt bàn màu xám be `#AEAB8F`, kệ thép ba tầng có khoảng hở và xe đẩy thấp có tay nắm. Khay có viền nhạt, đất sẫm và lá nhỏ. Đặt ngoài vách sàn để giữ đường viền của bục đáp và vùng báo đòn rõ ràng.
 - **Lối kỹ thuật Verdant:** ghép tấm nền bê tông xanh xám `#4B5C53` có khe nối. Lan can hai thanh và thùng vật tư thấp hơn mặt sàn đấu. Chừa khoảng mở cạnh xe đẩy.
 - **Cây tầng thấp Verdant:** dương xỉ xòe lá kép theo cung, bụi lá bản rộng có cuống vươn lên, thảm lá mọc thành cụm sát đất. Phối xanh lá trầm `#416551` và xanh ngọc xỉn `#568879` quanh chân cây và cạnh ngoài lối kỹ thuật.
-- **Mái sau Verdant:** xà thép theo dốc khung cũ, kính mờ xanh xám `#76948B` và lá sách nghiêng trên dốc phải. Phân bố kính thưa để thấy tán cây qua mái.
+- **Mái sau Verdant:** xà thép theo dốc khung cũ, kính mờ xanh xám `#76948B` và năm lá sách mở trên dốc phải. Dùng gờ và pát bản lề thấp, để lộ khoảng hở giữa các lá khi mở.
 - **Vách Verdant:** dùng ô kính hé với tay nắm xỉn, tấm chân vách có gân và giằng chéo bắt vào thanh ngang. Lắp xen các khoảng trống để vẫn thấy cây và dây leo.
 - **Giàn ươm Verdant:** ray thép hẹp gắn bằng hai tay đỡ. Đèn có dải tán quang xanh bạc `#8AA99E`, giỏ màu xám đất `#817661` và lá rủ qua miệng. Cặp đèn và giỏ lệch nhau dọc ray để đọc rõ từng hình từ góc 3/4.
 - **Hoa Verdant:** hoa màu ngà `#D9DAC1` có hai lớp cánh, cụm tháp xanh bạc `#789F93` thuôn dần về ngọn. Dùng vật liệu mờ cho cả hai loại và phối độ cao khác nhau trên cùng bồn.

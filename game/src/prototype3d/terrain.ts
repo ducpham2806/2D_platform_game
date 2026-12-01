@@ -202,6 +202,15 @@ function makeArenaBackdrop(scene: THREE.Scene, config: Prototype3dConfig, arena:
         }
         continue;
       }
+      if (
+        climate &&
+        arena.climateAnimation?.roofVent &&
+        name === 'RoofVent' &&
+        template.getObjectByName('RoofLouver1')
+      ) {
+        for (const p of placements) climate.bindVent(placeModel(backdrop, template, p));
+        continue;
+      }
       const waterSurface =
         name === 'DrainChannel' && water
           ? { name: 'Drain water', shader: water.surface }

@@ -265,3 +265,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm quạt trong trình duyệt máy tính và màn ngang giả lập. GLB thiếu trục quay vẫn hiển thị quạt tĩnh.
 
 [Video và kết quả kiểm](../qa/ST-22-36/README.md).
+
+## ST-22-37 · Hoạt ảnh lá sách trên mái Verdant
+
+- [x] Năm lá sách có bản lề theo dốc mái trong Blender và GLB. Khung ô giữ cố định, lá mở qua xà với khoảng hở.
+- [x] Ô mái mở từ từ tới 42° trong 2,6 giây và giữ ở góc mở. Tạm dừng giữ góc hiện tại, chơi lại đưa về tư thế đóng.
+- [x] Kiểm tư thế đóng và mở trong Blender, các bước điều khiển trong Chromium và màn ngang giả lập. GLB cũ vẫn hiển thị ô mái tĩnh.
+
+[Video và kết quả kiểm](../qa/ST-22-37/README.md).

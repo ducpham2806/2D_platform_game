@@ -4,6 +4,17 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-01: ST-22-34, cầu kỹ thuật qua máng Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `270dda9`.
+- **Mục tiêu:** bổ sung cầu nhỏ có thể lắp lại cho hệ máng thoát của nhà kính.
+- **Đã làm:** dựng mặt cầu sàn song, bậc và tay vịn. Lắp một cầu trước cửa bảo trì và một cầu cạnh bể phía tây. Sửa giao mặt ở góc sàn khi kiểm Blender.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_crossing.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** giữ chân cầu ngoài thành máng, dùng sàn thoáng để thấy nước và đặt một tay vịn cho mỗi cầu.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, khoảng hở ở điểm nước rơi, hai góc Chromium, màn ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-34/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
 ## 2026-12-01: ST-22-33, bồn hoa Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `0df51fd`.

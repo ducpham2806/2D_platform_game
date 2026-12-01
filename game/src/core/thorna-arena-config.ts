@@ -60,6 +60,7 @@ export interface VerdantServiceAnimation {
 export interface VerdantClimateAnimation {
   fanRevolutionsPerSec: number;
   fanStartupSec: number;
+  roofVent?: { openDeg: number; openSec: number };
 }
 
 export interface VerdantWaterAnimation {
@@ -228,12 +229,20 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   const climatePath = `${path}.climateAnimation`;
   const climate =
     o.climateAnimation === undefined ? undefined : obj(o.climateAnimation, climatePath);
+  const ventPath = `${climatePath}.roofVent`;
+  const vent = climate?.roofVent === undefined ? undefined : obj(climate.roofVent, ventPath);
+  const roofVent = vent && {
+    openDeg: positiveNum(vent.openDeg, `${ventPath}.openDeg`),
+    openSec: positiveNum(vent.openSec, `${ventPath}.openSec`),
+  };
+  if (roofVent && roofVent.openDeg > 60) throw new ConfigError(`${ventPath}.openDeg: tối đa 60°`);
   const climateAnimation = climate && {
     fanRevolutionsPerSec: positiveNum(
       climate.fanRevolutionsPerSec,
       `${climatePath}.fanRevolutionsPerSec`,
     ),
     fanStartupSec: positiveNum(climate.fanStartupSec, `${climatePath}.fanStartupSec`),
+    ...(roofVent && { roofVent }),
   };
   const waterPath = `${path}.waterAnimation`;
   const water = o.waterAnimation === undefined ? undefined : obj(o.waterAnimation, waterPath);

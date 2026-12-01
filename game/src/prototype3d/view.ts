@@ -234,6 +234,10 @@ export class PrototypeView {
     return this.verdantEffects?.climate?.snapshot;
   }
 
+  get roofVentAngles() {
+    return this.verdantEffects?.climate?.roofVentAngles;
+  }
+
   render(world: PrototypeRoom, dt: number, time: number, preview: boolean) {
     const arena = world instanceof ThornaRoom ? world : undefined;
     const snap = this.lastReset || (this.lastFalls !== world.falls && world.respawnLeft <= 0);

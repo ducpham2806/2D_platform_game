@@ -32,6 +32,7 @@
 - Hai cầu sàn song bắc qua máng trước cửa bảo trì và cạnh bể phía tây. [ST-22-34](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-34/README.md).
 - Khung sau và khung tây có thêm quạt tuần hoàn và hộp cảm biến khí hậu. [ST-22-35](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-35/README.md).
 - Hai quạt tăng tốc khi vào trận, giữ góc khi tạm dừng và khởi động lại khi chơi lại. [ST-22-36](stories/EP-22-platformer-3d.md), [video và ảnh góc chơi](qa/ST-22-36/README.md).
+- Năm lá sách trên mái mở đến 42° khi vào trận, giữ góc khi tạm dừng và đóng lại khi chơi lại. [ST-22-37](stories/EP-22-platformer-3d.md), [video và ảnh Blender](qa/ST-22-37/README.md).
 
 ## Việc đang chờ
 

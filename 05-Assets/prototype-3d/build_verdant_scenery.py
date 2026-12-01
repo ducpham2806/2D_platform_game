@@ -23,7 +23,7 @@ from build_verdant_nursery import (
     NURSERY_PALETTE, make_nursery_cart, make_nursery_rack, make_potting_bench,
 )
 from build_verdant_roof import (
-    ROOF_PALETTE, ROOF_PROFILE, finish_roof_materials,
+    ROOF_PALETTE, ROOF_PROFILE, VENT_SLOPE_ANGLE, finish_roof_materials,
     make_roof_glazing, make_roof_span, make_roof_vent,
 )
 from build_verdant_service import SERVICE_PALETTE, make_service_cabinet, make_service_gate, make_service_lamp
@@ -346,8 +346,10 @@ def build():
     pump, rotor = make_water_pump()
     gate, leaves = make_service_gate()
     fan, fan_rotor = make_circulation_fan()
+    vent, louvers = make_roof_vent()
     animated_parts = {
         valve.name: (wheel,), pump.name: (rotor,), gate.name: leaves, fan.name: (fan_rotor,),
+        vent.name: louvers,
     }
     for part, location in (
         (make_tree(), (-6.8, 0, 0)),
@@ -373,7 +375,7 @@ def build():
         (make_groundcover_patch(), (-1.0, -13.0, 0)),
         (make_roof_span(), (6.2, 2.2, 0)),
         (make_roof_glazing(), (6.2, 5.4, 0)),
-        (make_roof_vent(), (7.9, -10.3, 0.4)),
+        (vent, (7.9, -10.3, 0.4)),
         (make_wall_glazing(), (-3.5, 4.9, 0)),
         (make_wall_kickplate(), (-2.0, 7.1, 0)),
         (make_wall_brace(), (0.0, 4.9, 0)),
@@ -393,7 +395,10 @@ def build():
         root.location = location
         for moving in animated_parts.get(part.name, ()):
             moving.parent = root
-            moving.create(materials).location = moving.origin
+            child = moving.create(materials)
+            child.location = moving.origin
+            if part is vent:
+                child.rotation_euler.y = VENT_SLOPE_ANGLE
 
     for screen in bpy.data.screens:
         for area in screen.areas:
