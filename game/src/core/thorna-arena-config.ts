@@ -38,6 +38,9 @@ export const VERDANT_MODULES = [
   'SeedlingTrough',
   'IvoryRosette',
   'VerdantSpire',
+  'CrossingDeck',
+  'CrossingStep',
+  'CrossingRail',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 

@@ -241,3 +241,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm mẫu Blender và góc chơi trên máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-33/README.md).
+
+## ST-22-34 · Cầu kỹ thuật qua máng Verdant
+
+- [x] Có nguồn Blender và GLB cho mặt cầu sàn song, bậc lên xuống và tay vịn.
+- [x] Ghép hai cầu ngoài sàn đấu. Chân cầu nằm ngoài lòng máng và chừa khoảng trống ở các điểm nước rơi.
+- [x] Kiểm điểm lắp Blender, hai góc chơi máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-34/README.md).

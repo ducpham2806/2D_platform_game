@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-12-01: ST-22-34, cầu kỹ thuật qua máng Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `270dda9`.
+- **Mục tiêu:** bổ sung cầu nhỏ có thể lắp lại cho hệ máng thoát của nhà kính.
+- **Đã làm:** dựng mặt cầu sàn song, bậc và tay vịn. Lắp một cầu trước cửa bảo trì và một cầu cạnh bể phía tây. Sửa giao mặt ở góc sàn khi kiểm Blender.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_crossing.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** giữ chân cầu ngoài thành máng, dùng sàn thoáng để thấy nước và đặt một tay vịn cho mỗi cầu.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, khoảng hở ở điểm nước rơi, hai góc Chromium, màn ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-34/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
 ## 2026-12-01: ST-22-33, bồn hoa Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `0df51fd`.
@@ -45,15 +56,4 @@ Mẫu:
 - **Quyết định:** đặt giỏ lệch đèn dọc ray. Dùng mặt tán quang phát sáng dịu trong vật liệu.
 - **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp Blender, góc chơi Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-32/README.md).
 - **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
-- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
-
-## 2026-12-01: ST-22-31, bộ vách nhà kính Verdant
-
-- **Nhánh:** `codex/verdant-nursery-assets`, nền `6cc38d3`.
-- **Mục tiêu:** bổ sung chiều sâu cho vách dưới và giữ các khoảng nhìn qua dây leo.
-- **Đã làm:** dựng ô kính hé, tấm chân vách và giằng chéo. Xuất cùng nguồn Blender và GLB cảnh quan. Lắp tám điểm ở hai khung sau và một khung tây.
-- **File chính:** `05-Assets/prototype-3d/build_verdant_wall.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
-- **Quyết định:** kính cố định trên hai ray. Giữ các ô khác hở để lộ tán cây.
-- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, góc chơi Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-31/README.md).
-- **Còn lại:** bỏ lượt đo tải và FPS theo yêu cầu.
 - **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.

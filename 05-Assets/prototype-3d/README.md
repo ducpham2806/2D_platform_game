@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, giàn ươm treo, bồn hoa, hệ tưới và lối kỹ thuật Verdant. 9.006 tam giác, khoảng 601 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan nhà kính, giàn ươm, bồn hoa, hệ tưới, lối kỹ thuật và cầu qua máng Verdant. 9.462 tam giác, khoảng 630 KiB. |
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -69,6 +69,8 @@ Hai cánh `ServiceLeafLeft` và `ServiceLeafRight` lấy tư thế đóng trong 
 `GrowRail` lấy gốc tại cao độ thanh ngang của khung. Tâm ray nhô 1,01 m theo +Z trong GLB và thấp hơn gốc 0,16 m. Gốc của `GrowLamp` và `HangingPlanter` nằm trên đường tâm ray, có thể dịch dọc ray theo chiều X. Đèn dùng vật liệu phát sáng dịu trên mặt tán quang. [Mã dựng](build_verdant_grow_station.py) · [Ảnh lắp thử](../../04-Dev-Plan/qa/ST-22-32/README.md).
 
 `SeedlingTrough` dùng hình bồn của `SeedlingBed` với mặt đất ở Y=0,81 m tính từ chân. `IvoryRosette` và `VerdantSpire` lấy gốc ngay dưới mặt đất trồng, cao lần lượt khoảng 0,78 m và 1,04 m ở tỉ lệ 1. Có thể phối vị trí, góc quay và tỉ lệ riêng của từng cây trong `scenery`. [Mã dựng cây](build_verdant_flowers.py) · [Ảnh mẫu](../../04-Dev-Plan/qa/ST-22-33/README.md).
+
+`CrossingDeck` lấy gốc ở giữa cầu, trên mặt đất. Cầu dài theo Z trong GLB và cao 0,422 m đến mép sàn. Cặp `CrossingStep` đặt cách tâm cầu 0,93 m về hai đầu, quay mặt bậc thấp ra ngoài. `CrossingRail` đặt trên mép dầm ở cao độ mặt sàn. [Mã dựng](build_verdant_crossing.py) · [Ảnh lắp qua máng](../../04-Dev-Plan/qa/ST-22-34/README.md).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py

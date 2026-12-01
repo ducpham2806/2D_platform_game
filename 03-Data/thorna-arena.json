@@ -158,7 +158,15 @@
     { "module": "VerdantSpire", "x": 6.68, "y": -0.35, "z": -11.09, "yawDeg": 43, "scale": 0.8 },
     { "module": "IvoryRosette", "x": -9.83, "y": -0.35, "z": 2.26, "yawDeg": 110, "scale": 0.93 },
     { "module": "VerdantSpire", "x": -9.96, "y": -0.35, "z": 1.59, "yawDeg": 75, "scale": 1.02 },
-    { "module": "IvoryRosette", "x": -9.8, "y": -0.35, "z": 0.9, "yawDeg": 137, "scale": 0.88 }
+    { "module": "IvoryRosette", "x": -9.8, "y": -0.35, "z": 0.9, "yawDeg": 137, "scale": 0.88 },
+    { "module": "CrossingDeck", "x": 4.45, "y": -1.15, "z": -13.3, "yawDeg": 0, "scale": 1 },
+    { "module": "CrossingStep", "x": 4.45, "y": -1.15, "z": -12.37, "yawDeg": 0, "scale": 1 },
+    { "module": "CrossingStep", "x": 4.45, "y": -1.15, "z": -14.23, "yawDeg": 180, "scale": 1 },
+    { "module": "CrossingRail", "x": 3.86, "y": -0.728, "z": -13.3, "yawDeg": 0, "scale": 1 },
+    { "module": "CrossingDeck", "x": -12.62, "y": -1.15, "z": 7.25, "yawDeg": 90, "scale": 1 },
+    { "module": "CrossingStep", "x": -11.69, "y": -1.15, "z": 7.25, "yawDeg": 90, "scale": 1 },
+    { "module": "CrossingStep", "x": -13.55, "y": -1.15, "z": 7.25, "yawDeg": 270, "scale": 1 },
+    { "module": "CrossingRail", "x": -12.62, "y": -0.728, "z": 7.84, "yawDeg": 90, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "waterAnimation": {
