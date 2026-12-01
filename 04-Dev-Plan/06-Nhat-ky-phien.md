@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-12-01: ST-22-35, quạt và cảm biến khí hậu Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `55759e2`.
+- **Mục tiêu:** bổ sung thiết bị lưu thông không khí cho khung nhà kính.
+- **Đã làm:** dựng quạt năm cánh có lồng, giá treo và hộp cảm biến có khe gió. Xuất Blender và GLB, bố trí hai bộ trên khung sau và khung tây.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_climate.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** dùng quạt và cảm biến dạng đạo cụ tĩnh. Giá gắn vào thanh ngang và cột, ngoài sàn đấu.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, hai góc Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-35/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
 ## 2026-12-01: ST-22-34, cầu kỹ thuật qua máng Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `270dda9`.
@@ -44,16 +55,5 @@ Mẫu:
 - **File chính:** `05-Assets/prototype-3d/build_verdant_flowers.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
 - **Quyết định:** giữ mặt đất trồng và toàn bộ điểm tưới, thoát nước. Dùng màu ngà và xanh bạc với vật liệu mờ.
 - **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm độ cao gốc, vị trí ngoài sàn, Chromium, Pixel 7 ngang giả lập, phông dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-33/README.md).
-- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
-- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
-
-## 2026-12-01: ST-22-32, giàn ươm treo Verdant
-
-- **Nhánh:** `codex/verdant-nursery-assets`, nền `8d9790e`.
-- **Mục tiêu:** bổ sung chi tiết ươm cây ở lớp giữa của nhà kính.
-- **Đã làm:** dựng ray treo, đèn ươm và giỏ lá rủ trong Blender. Xuất ba mô-đun cùng GLB cảnh quan và lắp trên hai khung sau, một khung tây.
-- **File chính:** `05-Assets/prototype-3d/build_verdant_grow_station.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
-- **Quyết định:** đặt giỏ lệch đèn dọc ray. Dùng mặt tán quang phát sáng dịu trong vật liệu.
-- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp Blender, góc chơi Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-32/README.md).
 - **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
 - **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.

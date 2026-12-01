@@ -166,7 +166,11 @@
     { "module": "CrossingDeck", "x": -12.62, "y": -1.15, "z": 7.25, "yawDeg": 90, "scale": 1 },
     { "module": "CrossingStep", "x": -11.69, "y": -1.15, "z": 7.25, "yawDeg": 90, "scale": 1 },
     { "module": "CrossingStep", "x": -13.55, "y": -1.15, "z": 7.25, "yawDeg": 270, "scale": 1 },
-    { "module": "CrossingRail", "x": -12.62, "y": -0.728, "z": 7.84, "yawDeg": 90, "scale": 1 }
+    { "module": "CrossingRail", "x": -12.62, "y": -0.728, "z": 7.84, "yawDeg": 90, "scale": 1 },
+    { "module": "CirculationFan", "x": 0.28, "y": 2.6, "z": -12.31, "yawDeg": 0, "scale": 1 },
+    { "module": "ClimateSensor", "x": -3.1, "y": 1.03, "z": -12.24, "yawDeg": 0, "scale": 1 },
+    { "module": "CirculationFan", "x": -11.56, "y": 2.6, "z": -1.6, "yawDeg": 90, "scale": 1 },
+    { "module": "ClimateSensor", "x": -11.49, "y": 1.03, "z": 1.5, "yawDeg": 90, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "waterAnimation": {

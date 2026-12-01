@@ -27,6 +27,7 @@
 - **Giàn ươm Verdant:** ray thép hẹp gắn bằng hai tay đỡ. Đèn có dải tán quang xanh bạc `#8AA99E`, giỏ màu xám đất `#817661` và lá rủ qua miệng. Cặp đèn và giỏ lệch nhau dọc ray để đọc rõ từng hình từ góc 3/4.
 - **Hoa Verdant:** hoa màu ngà `#D9DAC1` có hai lớp cánh, cụm tháp xanh bạc `#789F93` thuôn dần về ngọn. Dùng vật liệu mờ cho cả hai loại và phối độ cao khác nhau trên cùng bồn.
 - **Cầu kỹ thuật Verdant:** dùng song thép xám lục `#6C8178` để nhìn xuyên xuống nước. Hai bậc có gờ chạy ngang, tay vịn thấp đặt một bên để giữ dáng cầu thoáng.
+- **Thiết bị khí hậu Verdant:** quạt năm cánh màu xanh xám `#739084`, có vỏ tròn và lồng nan thưa. Hộp cảm biến nhỏ gắn cột, có khe gió ngang và ba vạch xanh dịu.
 
 ## Quy cách bàn giao
 

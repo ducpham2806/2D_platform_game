@@ -11,6 +11,7 @@ SOURCE = Path(__file__).resolve().parent
 OUTPUT = SOURCE.parents[1] / "game/public/assets/prototype3d"
 sys.path.insert(0, str(SOURCE))
 from build_thorna import ModelPart, material
+from build_verdant_climate import CLIMATE_PALETTE, make_circulation_fan, make_climate_sensor
 from build_verdant_crossing import (
     CROSSING_PALETTE, make_crossing_deck, make_crossing_rail, make_crossing_step,
 )
@@ -44,6 +45,7 @@ PALETTE = {
     **GROW_STATION_PALETTE,
     **FLOWER_PALETTE,
     **CROSSING_PALETTE,
+    **CLIMATE_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -381,6 +383,8 @@ def build():
         (make_crossing_deck(), (4.3, 9.9, 0)),
         (make_crossing_step(), (4.3, 8.62, 0)),
         (make_crossing_rail(), (5.65, 9.9, 0)),
+        (make_circulation_fan(), (-4.35, 7.1, 3.75)),
+        (make_climate_sensor(), (-6.0, 7.1, 2.05)),
     ):
         root = part.create(materials)
         root.location = location

@@ -159,7 +159,7 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cảnh quan nhà kính, bồn ươm, hệ tưới, lối kỹ thuật và cầu qua máng Verdant",
+      "role": "Cảnh quan nhà kính, thiết bị khí hậu, bồn ươm, hệ tưới và lối kỹ thuật Verdant",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
@@ -167,10 +167,10 @@
         "anchor": "gốc chân hoặc mặt lắp, điểm treo hoặc điểm lắp vào khung",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 9462,
-        "bytes": 644840,
+        "triangles": 10358,
+        "bytes": 693728,
         "textures": 0,
-        "mesh_primitives": 171,
+        "mesh_primitives": 181,
         "clips": [],
         "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight"]
       },
@@ -188,8 +188,8 @@
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-34/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-34/cau-trong-tran-man-ngang.png"
+        "evidence": "04-Dev-Plan/qa/ST-22-35/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-35/quat-sau-trong-tran.png"
       }
     }
   ]

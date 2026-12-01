@@ -249,3 +249,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm điểm lắp Blender, hai góc chơi máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-34/README.md).
+
+## ST-22-35 · Quạt và cảm biến khí hậu Verdant
+
+- [x] Có nguồn Blender và GLB cho quạt tuần hoàn năm cánh có lồng bảo vệ và hộp cảm biến có khe gió.
+- [x] Lắp hai bộ tĩnh trên thanh ngang và cột của khung sau, khung tây, ngoài sàn đấu.
+- [x] Kiểm điểm lắp trong Blender, hai góc máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-35/README.md).

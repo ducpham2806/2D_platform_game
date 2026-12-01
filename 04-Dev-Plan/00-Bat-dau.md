@@ -30,6 +30,7 @@
 - Ba bồn phía sau và phía tây có giàn ươm treo gồm ray, đèn và giỏ cây lá rủ. [ST-22-32](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-32/README.md).
 - Ba bồn phía sau và phía tây trồng xen hoa cánh ngà và cụm hoa xanh bạc dạng tháp. [ST-22-33](stories/EP-22-platformer-3d.md), [ảnh mẫu và góc chơi](qa/ST-22-33/README.md).
 - Hai cầu sàn song bắc qua máng trước cửa bảo trì và cạnh bể phía tây. [ST-22-34](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-34/README.md).
+- Khung sau và khung tây có thêm quạt tuần hoàn và hộp cảm biến khí hậu. [ST-22-35](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-35/README.md).
 
 ## Việc đang chờ
 
