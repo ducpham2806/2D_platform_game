@@ -30,6 +30,9 @@ from build_verdant_roof import (
     make_roof_glazing, make_roof_span, make_roof_vent,
 )
 from build_verdant_service import SERVICE_PALETTE, make_service_cabinet, make_service_gate, make_service_lamp
+from build_verdant_trellis import (
+    TRELLIS_PALETTE, make_trellis_planter, make_trellis_screen, make_trellis_vine,
+)
 from build_verdant_understory import (
     UNDERSTORY_PALETTE, make_broadleaf_cluster, make_fern_cluster, make_groundcover_patch,
 )
@@ -50,6 +53,7 @@ PALETTE = {
     **CROSSING_PALETTE,
     **CLIMATE_PALETTE,
     **INSPECTION_PALETTE,
+    **TRELLIS_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -397,6 +401,9 @@ def build():
         (make_inspection_desk(), (-5.4, 9.65, 0)),
         (make_inspection_scope(), (-6.95, 9.65, 0)),
         (make_specimen_tray(), (-7.3, 8.7, 0)),
+        (make_trellis_planter(), (-5.4, 12.1, 0)),
+        (make_trellis_screen(), (-2.7, 11.8, 0)),
+        (make_trellis_vine(), (-0.25, 12.1, 0)),
     ):
         root = part.create(materials)
         root.location = location

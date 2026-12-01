@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-12-01: ST-22-39, giàn dây leo Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `643dc74`.
+- **Mục tiêu:** bổ sung lớp cây leo độc lập ngoài khu sang chậu.
+- **Đã làm:** dựng bồn, giàn ô vuông và hai nhánh dây leo mang quả non. Xuất Blender và GLB rồi ghép hai bộ ở mép ngoài lối kỹ thuật phía đông.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_trellis.py`, `verdant-scenery.blend`, `verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** dùng hai tỉ lệ và đặt giàn hơi chéo để thấy mặt khung từ trong trận. Chừa khoảng hở giữa bồn và lối kỹ thuật.
+- **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm gốc lắp hai tỉ lệ, Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](qa/ST-22-39/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
 ## 2026-12-01: ST-22-38, trạm soi mẫu cây Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `2215ffd`.
@@ -44,16 +55,5 @@ Mẫu:
 - **File chính:** `05-Assets/prototype-3d/build_verdant_roof.py`, `verdant-scenery.glb`, `game/src/prototype3d/verdant-climate.ts` và `03-Data/thorna-arena.json`.
 - **Quyết định:** mở tới 42° trong 2,6 giây. Tạm dừng giữ góc hiện tại, chơi lại bắt đầu từ tư thế đóng. GLB cũ hiển thị ô mái tĩnh.
 - **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm điểm trục, khoảng hở đến 60°, Chromium, Pixel 7 ngang giả lập, GLB cũ và phông dự phòng. [Video và ảnh](qa/ST-22-37/README.md).
-- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
-- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
-
-## 2026-12-01: ST-22-36, hoạt ảnh quạt tuần hoàn Verdant
-
-- **Nhánh:** `codex/verdant-nursery-assets`, nền `a6bc3ac`.
-- **Mục tiêu:** làm hai quạt tuần hoàn chuyển động trong đấu trường Thorna.
-- **Đã làm:** tách cánh và tâm `CirculationRotor` trong Blender, xuất GLB và điều khiển góc theo đồng hồ trận. Lồng quạt đứng yên.
-- **File chính:** `05-Assets/prototype-3d/build_verdant_climate.py`, `verdant-scenery.glb`, `game/src/prototype3d/verdant-climate.ts` và `03-Data/thorna-arena.json`.
-- **Quyết định:** quạt tăng tốc trong 0,9 giây, giữ góc khi tạm dừng và về tư thế đầu khi chơi lại. GLB thiếu trục vẫn dùng quạt tĩnh.
-- **Kiểm:** 859 test, lint, format, build và docs-check đạt. So điểm trục và hình học GLB. Kiểm vòng đời quạt trong Chromium, màn ngang Pixel 7 giả lập, GLB cũ, cảnh quan dự phòng và Trạm phản lực. [Video và ảnh](qa/ST-22-36/README.md).
 - **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
 - **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.

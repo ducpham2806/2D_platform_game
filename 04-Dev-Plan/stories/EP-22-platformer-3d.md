@@ -281,3 +281,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm vị trí lắp trong Blender và bố cục đấu trường khi Kai tiến về mép đông nam.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-38/README.md).
+
+## ST-22-39 · Giàn dây leo Verdant
+
+- [x] Có nguồn Blender và GLB cho bồn, khung ô vuông và dây leo mang quả non.
+- [x] Lắp hai bồn theo hai tỉ lệ ở ngoài mép lối phía đông. Gốc dây và chân khung ghép đúng mặt đất trong bồn.
+- [x] Kiểm bộ lắp trong Blender, góc chơi phía đông và màn ngang giả lập.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-39/README.md).

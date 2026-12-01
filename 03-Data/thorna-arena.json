@@ -174,7 +174,13 @@
     { "module": "ServiceSlab", "x": 10.2, "y": -1.15, "z": 6.0, "yawDeg": 0, "scale": 1 },
     { "module": "InspectionDesk", "x": 10.55, "y": -1.05, "z": 5.40, "yawDeg": -70, "scale": 1 },
     { "module": "InspectionScope", "x": 10.326, "y": -0.05, "z": 4.96, "yawDeg": -70, "scale": 1 },
-    { "module": "SpecimenTray", "x": 10.681, "y": -0.05, "z": 5.863, "yawDeg": -70, "scale": 1 }
+    { "module": "SpecimenTray", "x": 10.681, "y": -0.05, "z": 5.863, "yawDeg": -70, "scale": 1 },
+    { "module": "TrellisPlanter", "x": 12.65, "y": -1.15, "z": -1.34, "yawDeg": -65, "scale": 1 },
+    { "module": "TrellisScreen", "x": 12.86751, "y": -0.73, "z": -1.44143, "yawDeg": -65, "scale": 1 },
+    { "module": "TrellisVine", "x": 12.78595, "y": -0.72, "z": -1.40339, "yawDeg": -65, "scale": 1 },
+    { "module": "TrellisPlanter", "x": 13.51, "y": -1.15, "z": -11.72, "yawDeg": -65, "scale": 0.86 },
+    { "module": "TrellisScreen", "x": 13.69706, "y": -0.7888, "z": -11.80723, "yawDeg": -65, "scale": 0.86 },
+    { "module": "TrellisVine", "x": 13.62691, "y": -0.7802, "z": -11.77452, "yawDeg": -65, "scale": 0.86 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "climateAnimation": {
