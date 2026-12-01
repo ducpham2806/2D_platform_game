@@ -233,3 +233,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm điểm lắp Blender và góc chơi trên máy tính và màn ngang giả lập lúc Thorna báo Gai Quạt.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-32/README.md).
+
+## ST-22-33 · Bồn hoa Verdant
+
+- [x] Có nguồn Blender và GLB cho hoa cánh màu ngà, cụm hoa xanh bạc dạng tháp và bồn để phối cây riêng.
+- [x] Trồng chín cụm vào ba bồn bên ngoài sàn đấu. Giữ chân bồn, cao độ mặt đất trồng và các điểm của hệ tưới.
+- [x] Kiểm mẫu Blender và góc chơi trên máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-33/README.md).

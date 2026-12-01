@@ -11,6 +11,7 @@ SOURCE = Path(__file__).resolve().parent
 OUTPUT = SOURCE.parents[1] / "game/public/assets/prototype3d"
 sys.path.insert(0, str(SOURCE))
 from build_thorna import ModelPart, material
+from build_verdant_flowers import FLOWER_PALETTE, make_ivory_rosette, make_verdant_spire
 from build_verdant_grow_station import (
     GROW_STATION_PALETTE, make_grow_lamp, make_grow_rail, make_hanging_planter,
 )
@@ -38,6 +39,7 @@ PALETTE = {
     **UNDERSTORY_PALETTE,
     **ROOF_PALETTE,
     **GROW_STATION_PALETTE,
+    **FLOWER_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -139,8 +141,8 @@ def make_greenhouse_bay():
     return bay
 
 
-def make_seedling_bed():
-    bed = ModelPart("SeedlingBed", None)
+def make_seedling_bed(planted=True):
+    bed = ModelPart("SeedlingBed" if planted else "SeedlingTrough", None)
 
     def rim(x, y, z):
         cut = 0.11
@@ -168,6 +170,9 @@ def make_seedling_bed():
                      "Frame mount", sides=4, roll=pi / 4)
         bed.stem([(x, -0.39, 0.68), (x, -0.46, 0.87)], (0.10, 0.08),
                  "Nursery rim", sides=4, section=(0.8, 1.8), roll=pi / 4)
+
+    if not planted:
+        return bed
 
     for i, (x, y) in enumerate(((-0.79, -0.15), (-0.52, 0.20), (-0.12, -0.11),
                                 (0.24, 0.18), (0.57, -0.15), (0.79, 0.14))):
@@ -366,6 +371,9 @@ def build():
         (make_grow_rail(), (4.9, 4.9, 3.75)),
         (make_grow_lamp(), (4.2, 3.45, 3.59)),
         (make_hanging_planter(), (5.95, 3.45, 3.59)),
+        (make_seedling_bed(planted=False), (0.35, 9.7, 0)),
+        (make_ivory_rosette(), (-1.5, 10.1, 0)),
+        (make_verdant_spire(), (2.1, 10.1, 0)),
     ):
         root = part.create(materials)
         root.location = location

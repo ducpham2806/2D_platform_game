@@ -25,6 +25,7 @@
 - **Mái sau Verdant:** xà thép theo dốc khung cũ, kính mờ xanh xám `#76948B` và lá sách nghiêng trên dốc phải. Phân bố kính thưa để thấy tán cây qua mái.
 - **Vách Verdant:** dùng ô kính hé với tay nắm xỉn, tấm chân vách có gân và giằng chéo bắt vào thanh ngang. Lắp xen các khoảng trống để vẫn thấy cây và dây leo.
 - **Giàn ươm Verdant:** ray thép hẹp gắn bằng hai tay đỡ. Đèn có dải tán quang xanh bạc `#8AA99E`, giỏ màu xám đất `#817661` và lá rủ qua miệng. Cặp đèn và giỏ lệch nhau dọc ray để đọc rõ từng hình từ góc 3/4.
+- **Hoa Verdant:** hoa màu ngà `#D9DAC1` có hai lớp cánh, cụm tháp xanh bạc `#789F93` thuôn dần về ngọn. Dùng vật liệu mờ cho cả hai loại và phối độ cao khác nhau trên cùng bồn.
 
 ## Quy cách bàn giao
 

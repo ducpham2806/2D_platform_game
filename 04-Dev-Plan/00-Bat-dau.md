@@ -28,6 +28,7 @@
 - Ba khung sau nhà kính có xà nối mái, hai bộ kính mờ và một ô thông gió lá sách. [ST-22-30](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-30/README.md).
 - Hai khung sau và một khung tây có ô kính hé, tấm chân vách và giằng chéo xen các khoảng hở. [ST-22-31](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-31/README.md).
 - Ba bồn phía sau và phía tây có giàn ươm treo gồm ray, đèn và giỏ cây lá rủ. [ST-22-32](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-32/README.md).
+- Ba bồn phía sau và phía tây trồng xen hoa cánh ngà và cụm hoa xanh bạc dạng tháp. [ST-22-33](stories/EP-22-platformer-3d.md), [ảnh mẫu và góc chơi](qa/ST-22-33/README.md).
 
 ## Việc đang chờ
 

@@ -159,18 +159,18 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cảnh quan, mái và vách nhà kính, giàn ươm treo, hệ tưới và lối kỹ thuật Verdant",
+      "role": "Cảnh quan, nhà kính, giàn ươm treo, bồn hoa, hệ tưới và lối kỹ thuật Verdant",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
         "format": "GLB 2.0",
-        "anchor": "gốc chân, điểm treo hoặc điểm lắp vào khung",
+        "anchor": "gốc chân hoặc mặt đất trồng, điểm treo hoặc điểm lắp vào khung",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 8412,
-        "bytes": 567924,
+        "triangles": 9006,
+        "bytes": 615684,
         "textures": 0,
-        "mesh_primitives": 145,
+        "mesh_primitives": 159,
         "clips": [],
         "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight"]
       },
@@ -188,8 +188,8 @@
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-32/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-32/gian-uom-trong-tran.png"
+        "evidence": "04-Dev-Plan/qa/ST-22-33/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-33/bon-hoa-trong-tran.png"
       }
     }
   ]
