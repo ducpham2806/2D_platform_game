@@ -1,0 +1,63 @@
+{
+  "role": "OWR independent Reviewer / studio_qa",
+  "reviewedAt": "2026-12-02T14:13:40.138266+00:00",
+  "baseline": "77c681add3556133e8a38b615b770988bfcd735d",
+  "status": "PASS",
+  "scope": "Internal technical contracts for these five unchanged prototype GLBs; not Khronos validation, DCC topology/deformation, performance or art-direction acceptance.",
+  "checks": {
+    "arbitraryCwdCLI": "PASS: executed original CLI from /tmp and found canonical repo manifest",
+    "shippedAssets": 5,
+    "nodeTests": 17,
+    "independentRealAssetNegativeCases": 12,
+    "targetedFixtureHashHandling": "Mutated GLB bytes/sha refreshed except cases intentionally testing metadata; verifies deep contracts rather than failing only on oldhash."
+  },
+  "gateSourceSha256": {
+    "game/scripts/asset-check.mjs": "d87e2a147b4173db69e67fa3d04f1e30aaec6f9a760e89472d0d3f47c1a86338",
+    "game/scripts/asset-check-lib.mjs": "236a251934ac2df8cf56cd2df4258d3fcc414613aa1e00ba4fbf6e69d4d434e6",
+    "game/scripts/asset-check.test.mjs": "4deba697c4403adb6a003a5d8a07275e4e39bfdac669c3a55574962e37b9f82e"
+  },
+  "manifestSha256": "6d0c7393917eabcfabdfe928f0bc5e34d7e816fee8eea98ff973ab22e9ae0665",
+  "models": {
+    "game/public/assets/prototype3d/kai.glb": {
+      "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "bytes": 327412,
+      "exactBaseline77c681a": true
+    },
+    "game/public/assets/prototype3d/terrain-kit.glb": {
+      "sha256": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "bytes": 62584,
+      "exactBaseline77c681a": true
+    },
+    "game/public/assets/prototype3d/thorna.glb": {
+      "sha256": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "bytes": 109636,
+      "exactBaseline77c681a": true
+    },
+    "game/public/assets/prototype3d/verdant-kit.glb": {
+      "sha256": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "bytes": 26560,
+      "exactBaseline77c681a": true
+    },
+    "game/public/assets/prototype3d/verdant-scenery.glb": {
+      "sha256": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+      "bytes": 554968,
+      "exactBaseline77c681a": true
+    }
+  },
+  "artAcceptance": {
+    "kai": "BLOCKED — requested slender blue-armored model is still unavailable; technical PASS does not accept this old prototype.",
+    "g1": "NOT VERIFIED"
+  },
+  "evidence": [
+    "reviewer-asset-report.json",
+    "reviewer-node-tests.txt",
+    "reviewer-negative-report.json"
+  ],
+  "reproduction": {
+    "command": "node 04-Dev-Plan/qa/ST-22-33/reviewer-negative-fixtures.mjs",
+    "defaultOutput": "game/.prototype3d-playtests/asset-review/",
+    "overrides": "REVIEW_REPO (alternate repo) and REVIEW_OUT (report folder)",
+    "fixturePolicy": "Copies real files to a newly-created temporary fixture directory, never modifies shipped assets."
+  },
+  "productFilesEditedByReviewer": []
+}

@@ -24,7 +24,12 @@
           "Dash",
           "Shoot"
         ],
-        "forward": "+Z"
+        "forward": "+Z",
+        "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+        "required_nodes": [
+          "Muzzle"
+        ],
+        "rig_joints": 11
       },
       "source": {
         "kind": "authored",
@@ -58,7 +63,14 @@
         "bytes": 62584,
         "textures": 0,
         "mesh_primitives": 16,
-        "clips": []
+        "clips": [],
+        "sha256": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+        "modules": [
+          "Floor",
+          "Platform",
+          "Edge",
+          "Wall"
+        ]
       },
       "source": {
         "kind": "authored",
@@ -106,7 +118,8 @@
         "state_materials": [
           "ThornaShell",
           "ThornaCore"
-        ]
+        ],
+        "sha256": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91"
       },
       "source": {
         "kind": "authored",
@@ -140,7 +153,14 @@
         "bytes": 26560,
         "textures": 0,
         "mesh_primitives": 14,
-        "clips": []
+        "clips": [],
+        "sha256": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+        "modules": [
+          "Floor",
+          "Platform",
+          "Edge",
+          "Wall"
+        ]
       },
       "source": {
         "kind": "authored",
@@ -194,6 +214,60 @@
             "triangles": 224,
             "anchor": "gốc chân tại Y=0"
           }
+        },
+        "modules": [
+          "CanopyTree",
+          "ClimbingVine",
+          "GreenhouseBay",
+          "SeedlingBed",
+          "IrrigationPipe",
+          "WaterValve",
+          "WaterPump",
+          "WaterTank",
+          "DrainChannel",
+          "ServiceGate",
+          "ServiceCabinet",
+          "ServiceLamp",
+          "PottingBench",
+          "NurseryRack",
+          "NurseryCart",
+          "ServiceSlab",
+          "ServiceGuardrail",
+          "SupplyCase",
+          "FernCluster",
+          "BroadleafCluster",
+          "GroundcoverPatch",
+          "RoofSpan",
+          "RoofGlazing",
+          "RoofVent",
+          "CableTray",
+          "JunctionCabinet",
+          "ServiceSupport"
+        ],
+        "state_materials": [
+          "Service lens",
+          "Drain water",
+          "Tank water"
+        ],
+        "pivot_parents": {
+          "PumpRotor": "WaterPump",
+          "ValveHandwheel": "WaterValve",
+          "ServiceLeafLeft": "ServiceGate",
+          "ServiceLeafRight": "ServiceGate"
+        },
+        "module_materials": {
+          "WaterTank": [
+            "Tank water"
+          ],
+          "DrainChannel": [
+            "Drain water"
+          ],
+          "ServiceGate": [
+            "Service lens"
+          ],
+          "ServiceCabinet": [
+            "Service lens"
+          ]
         }
       },
       "source": {

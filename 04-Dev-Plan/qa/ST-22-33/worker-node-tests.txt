@@ -1,0 +1,25 @@
+✔ reads embedded indexed geometry and verifies a reachable module/pivot/material/clip contract (3.808858ms)
+✔ rejects bad header magic, version, file length, truncated/changing chunk lengths and JSON (1.11142ms)
+✔ rejects external buffer/image resources even if otherwise structurally valid (0.52246ms)
+✔ rejects bufferView/accessor overruns, invalid stride and sparse payloads (1.067073ms)
+✔ rejects unsupported geometry modes, compression and morph extensions rather than reporting a misleading pass (1.147164ms)
+✔ rejects non-finite geometry, an out-of-range vertex index and incomplete triangle index data (0.341536ms)
+✔ rejects absent and detached required nodes instead of accepting a JSON node name alone (0.697595ms)
+✔ rejects empty named modules despite a different reachable mesh existing (3.597778ms)
+✔ checks actual material usage, including per-module bindings, rather than unused global definitions (0.927181ms)
+✔ rejects a named pivot detached from the runtime-owned parent and cyclic/ambiguous hierarchies (1.797557ms)
+✔ detects numeric manifest mismatches, incorrect clip lists and altered declared hashes (2.382952ms)
+✔ checks clip sampler/target and skin references without claiming deformation correctness (1.81268ms)
+✔ requires existing editable source/recipe and constrains repository paths (3.171464ms)
+✔ rejects source symlinks escaping the repository (1.148536ms)
+✔ requires exact shipped asset ids and returns failure as JSON-compatible data (1.985566ms)
+✔ declared model contracts stay aligned with runtime consumers (2.602033ms)
+✔ checks all five shipped GLBs and CLI works from arbitrary cwd with an optional JSON file (171.808625ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 274.408211

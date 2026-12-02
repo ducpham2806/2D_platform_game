@@ -31,6 +31,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-30 | Xà nối mái, kính mờ và ô thông gió Verdant | Có bản thử trong game |
 | ST-22-31 | [Tìm đúng Kai thân gọn, giáp xanh](ST-22-31-kai-silhouette.md) | BLOCKED — chờ nguồn đúng; bản chỉnh giáp sáng đã loại |
 | ST-22-32 | [Bộ máng cáp, tủ nối và giá đỡ Verdant](ST-22-32-verdant-maintenance.md) | Có bản thử trong game — Reviewer PASS 02/12/2026 |
+| ST-22-33 | [Cổng kiểm hợp đồng GLB từ manifest](ST-22-33-asset-contract.md) | DONE hợp đồng kỹ thuật; Reviewer PASS 02/12/2026 |
 
 ## ST-22-06 · Trạm phản lực
 

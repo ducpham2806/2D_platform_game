@@ -87,3 +87,9 @@ python3 05-Assets/prototype-3d/build_music.py
 Đợt ST-22-32 dựng lại scenery bằng Blender 4.3.2, giữ nguyên hình học/vật liệu/pivot cũ. Lệnh tái tạo từ gốc repo: `blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py`. Các nguồn asset khác vẫn giữ phiên bản và quy trình riêng ghi trong manifest.
 
 Âm hành động/mục tiêu Trạm phản lực ở `audio.json → station` được tạo trực tiếp bằng bộ tổng hợp Web Audio của dự án trong `verdant-audio.ts`, không tải thêm file âm hoặc dùng nguồn ngoài. Chín cue có biến thể/ngưỡng được kiểm khi nạp. [Phạm vi, nguồn và bản ghi ST-12-03a](../../04-Dev-Plan/qa/ST-12-03a/README.md); đây là âm tạm, chưa phải duyệt âm cuối hoặc phép đo mệt tai.
+
+## Cổng kiểm asset trước tích hợp
+
+Trong `game/`, `npm run assets-check -- --out .prototype3d-playtests/assets/report.json` đối chiếu năm GLB với manifest; `npm run assets-test` kiểm các ca lỗi. CI chạy cả hai. Manifest giữ hash, số liệu và tên module/clip/socket/pivot/vật liệu được runtime sử dụng; khi nguồn đổi có chủ đích, phải cập nhật và review hợp đồng tương ứng.
+
+[ST-22-33](../../04-Dev-Plan/stories/ST-22-33-asset-contract.md) chỉ kiểm cấu trúc/hợp đồng kỹ thuật nội bộ, không thay cho Khronos glTF Validator, kiểm topology, rig deformation, hướng trục bằng mắt hoặc duyệt tạo hình trong game. Kai hiện tại vẫn là prototype cũ, `art_direction_accepted: false`; cổng đạt không làm model này thành mẫu Kai đúng.

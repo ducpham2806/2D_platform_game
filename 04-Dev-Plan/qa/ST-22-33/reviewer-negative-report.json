@@ -1,0 +1,107 @@
+{
+  "scope": "Independent mutations of real shipped asset copies; mutation hashes/byte metadata refreshed except when intentionally testing those fields. No product assets changed.",
+  "fixture": "/tmp/cv-independent-asset-fixture-leBUHQ",
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "truncatedGLB",
+      "asset": "kai",
+      "status": "PASS",
+      "errors": [
+        "GLB declared length differs from file"
+      ]
+    },
+    {
+      "case": "unreachableMuzzle",
+      "asset": "kai",
+      "status": "PASS",
+      "errors": [
+        "Required reachable node Muzzle: expected one, found 0"
+      ]
+    },
+    {
+      "case": "missingIdleClip",
+      "asset": "kai",
+      "status": "PASS",
+      "errors": [
+        "Manifest clips differ: actual AbsentIdle, Run, Jump, Fall, Land, Dash, Shoot"
+      ]
+    },
+    {
+      "case": "unreachableCableTray",
+      "asset": "verdant-scenery",
+      "status": "PASS",
+      "errors": [
+        "Required reachable node CableTray: expected one, found 0"
+      ]
+    },
+    {
+      "case": "emptyCableTrayModule",
+      "asset": "verdant-scenery",
+      "status": "PASS",
+      "errors": [
+        "Required module CableTray has no reachable mesh"
+      ]
+    },
+    {
+      "case": "pivotParentMustBeImmediate",
+      "asset": "verdant-scenery",
+      "status": "PASS",
+      "errors": [
+        "Required pivot PumpRotor: expected direct parent WaterPump"
+      ]
+    },
+    {
+      "case": "globalMaterialExistsButUnbound",
+      "asset": "verdant-scenery",
+      "status": "PASS",
+      "errors": [
+        "Required used material Tank water missing"
+      ]
+    },
+    {
+      "case": "materialBoundGloballyButWrongModule",
+      "asset": "verdant-scenery",
+      "status": "PASS",
+      "errors": [
+        "Required material Tank water missing from module WaterTank"
+      ]
+    },
+    {
+      "case": "bufferViewOutsideBIN",
+      "asset": "kai",
+      "status": "PASS",
+      "errors": [
+        "bufferView 0: outside embedded buffer"
+      ]
+    },
+    {
+      "case": "declaredBytesWrong",
+      "asset": "kai",
+      "status": "PASS",
+      "errors": [
+        "Manifest bytes: expected 327416, actual 327412"
+      ]
+    },
+    {
+      "case": "declaredHashWrong",
+      "asset": "kai",
+      "status": "PASS",
+      "errors": [
+        "Manifest sha256 differs from file"
+      ]
+    },
+    {
+      "case": "missingSourceLicense",
+      "asset": "kai",
+      "status": "PASS",
+      "errors": [
+        "Manifest source.license is missing"
+      ]
+    }
+  ],
+  "control": {
+    "status": "PASS",
+    "assets": 5
+  }
+}

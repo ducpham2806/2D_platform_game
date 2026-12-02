@@ -23,7 +23,9 @@
     "mvp-report": "node scripts/mvp-report.mjs",
     "docs-check": "node scripts/docs-check.mjs",
     "smoke": "node scripts/smoke-check.mjs",
-    "route": "node scripts/route-check.mjs"
+    "route": "node scripts/route-check.mjs",
+    "assets-check": "node scripts/asset-check.mjs",
+    "assets-test": "node --test scripts/asset-check.test.mjs"
   },
   "dependencies": {
     "three": "^0.170.0"

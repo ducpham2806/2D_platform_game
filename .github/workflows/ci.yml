@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   game:
-    name: Lint, test, build (game/)
+    name: Assets, lint, test, build (game/)
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -23,6 +23,8 @@ jobs:
           cache: npm
           cache-dependency-path: game/package-lock.json
       - run: npm ci
+      - run: npm run assets-test
+      - run: npm run assets-check -- --out .prototype3d-playtests/assets/report.json
       - run: npm run sync-data
       - run: npm run lint
       - run: npm run format:check
@@ -30,6 +32,12 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: asset-contract-report
+          path: game/.prototype3d-playtests/assets/report.json
+          if-no-files-found: ignore
 
   smoke:
     name: Smoke 3D PC and touch (non-blocking)
