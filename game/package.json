@@ -22,7 +22,8 @@
     "format:check": "prettier --check .",
     "mvp-report": "node scripts/mvp-report.mjs",
     "docs-check": "node scripts/docs-check.mjs",
-    "smoke": "node scripts/smoke-check.mjs"
+    "smoke": "node scripts/smoke-check.mjs",
+    "route": "node scripts/route-check.mjs"
   },
   "dependencies": {
     "three": "^0.170.0"

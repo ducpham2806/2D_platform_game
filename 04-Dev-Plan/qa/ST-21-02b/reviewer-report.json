@@ -1,0 +1,94 @@
+{
+  "role": "OWR independent Reviewer / studio_qa",
+  "baseline": "e46b92b1ee12cefb641595fdea2ee13d40cee4f2",
+  "reviewedAt": "2026-12-02T05:31:25.441678+00:00",
+  "status": "PASS for ST-12-03a and ST-21-02b within documented scopes",
+  "testedBuild": {
+    "javascript": "assets/index-Dqh1NtcG.js",
+    "javascriptSha256": "cd3749143a7de32c3835f531875dd0afef4b746531d7555a49a10532c4948940",
+    "audioJsonSha256": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034"
+  },
+  "shortSmoke": {
+    "status": "PASS",
+    "cases": 8,
+    "scope": "PC/touch; station/Thorna; models/gray; controls, pause, retry and no browser errors",
+    "report": "../../owr/2026-12-02-station-audio-route-smoke.json"
+  },
+  "fullRoute": {
+    "status": "PASS",
+    "finalScriptSha256": "cad6f227efbc053249a4895af6cd6702285226e79ba600e1803429ca7d7fdca7",
+    "pc": {
+      "status": "PASS",
+      "timing": "Native browser RAF, real keyboard input; functional only, not FPS/device performance/G1",
+      "gameElapsedSeconds": 70.91666666666393,
+      "scriptSha256": "cad6f227efbc053249a4895af6cd6702285226e79ba600e1803429ca7d7fdca7",
+      "report": "reviewer-pc-report.json",
+      "finishImage": "reviewer-pc-finished.png",
+      "retryImage": "reviewer-pc-retry.png",
+      "sourceFilesChangedDuringRun": [],
+      "resultCapture": "Native browser RAF screenshot; finished elapsed/position verified unchanged."
+    },
+    "touch": {
+      "status": "PASS",
+      "timing": "Playwright virtual RAF in <=80ms slices, unchanged fixed-step physics; functional only, not host performance/device latency/G1",
+      "gameElapsedSeconds": 66.96666666666415,
+      "observedScriptSha256": "2279199b50faaeaf918e633883660da057748b9c79c422c6cd2a7e2d59a51d77",
+      "report": "reviewer-touch-report.json",
+      "finishImage": "reviewer-touch-finished.png",
+      "retryImage": "reviewer-touch-retry.png",
+      "sourceFilesChangedDuringRun": [],
+      "finalScriptEquivalenceReview": "Prior passing touch run used2279199b50faaeaf918e633883660da057748b9c79c422c6cd2a7e2d59a51d77. Finalcad6f227 changes PC to nativeRAF/read-only active-state observer and native screenshots; touch keeps the same virtualclock, advance slices, joystick/action remaining-finger payload and finish-capture path. Added launched.grounded assertion only observes accepted lift; original touch run traversed all six jumps. This is explicit source-review provenance, not a claim of rerunning finalcad6 on touch."
+    },
+    "assertions": [
+      "relay opens after actual shot",
+      "jumps A/B/C/D and upper deck",
+      "two checkpoints",
+      "one deliberate fall and checkpoint respawn preserving relay",
+      "dash displacement",
+      "finish reached",
+      "finish elapsed/position stable during screenshot",
+      "retry resets position/checkpoint/shots/falls/relay/finished",
+      "no browser errors",
+      "served build hashes stable"
+    ],
+    "imagesPersonallyInspected": true,
+    "retention": "Only final/retry images retained here for compactness; raw reports retain filenames of earlier captured waypoint images not packaged in this folder.",
+    "historicalPCFailure": "Earlier virtual-PC run2279199b reached70.5167s but result capture timedout. It remained NEEDS WORK until the final native-PC run independently passed including image and retry. No game physics were changed to make it pass."
+  },
+  "audio": {
+    "status": "PASS",
+    "nativeAppReport": "../ST-12-03a/reviewer-native-report.json",
+    "serviceReport": "../ST-12-03a/reviewer-service-report.json",
+    "serviceLifecycleCases": 13,
+    "acceptedAllNineIdsOnInstrumentedPCFullRoute": {
+      "jump": 6,
+      "land": 6,
+      "checkpoint": 2,
+      "shot": 1,
+      "relay": 1,
+      "fall": 1,
+      "respawn": 1,
+      "dash": 1,
+      "finish": 1
+    },
+    "allNineProof": "../ST-12-03a/route-identified-events.json",
+    "allNineProvenance": "Passive observation of real WebAudio on earlier controlled-PC route2279199b, same final app JS/data. That run proves action-to-cue mapping despite its capture failure; final supported native-PC path is verified separately above.",
+    "nativeRecordings": [
+      "../ST-12-03a/pc-station-actions.webm",
+      "../ST-12-03a/touch-station-actions.webm",
+      "../ST-12-03a/service-cues.webm"
+    ],
+    "nativeMix": "music0,SFX1,UI1 to isolate cues; recorded actual master output viaMediaStreamAudioDestinationNode/MediaRecorder. Service lifecycle uses real clocks and actual WebAudio outside game simulation.",
+    "visibility": "Simulated blur/visibility-handler checks PASS with actual AudioContext suspension. Native hidden-tab signaling NOT VERIFIED.",
+    "listeningAndLoudness": "NOT VERIFIED: human listening, LUFS, truepeak, realdevice latency, production mix and performance."
+  },
+  "sourcePreservation": "Game physics/fixedstep/prototype3d data/Kai exact baseline; reviewer modified no runtime or harness product files.",
+  "stillNotAccepted": [
+    "correct requested slender blue-armored Kai",
+    "G1/G2/G3",
+    "real phones",
+    "Safari/iOS",
+    "human game feel",
+    "full GDD AudioService/voice-priority/production loudness system"
+  ]
+}

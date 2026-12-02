@@ -1,0 +1,443 @@
+{
+  "before": {
+    "phase": "finished",
+    "gray": false,
+    "low": true,
+    "position": {
+      "x": -2.919521092512172,
+      "y": 2.1,
+      "z": -198.01628517203252
+    },
+    "grounded": true,
+    "facing": {
+      "x": -0.45399049973954675,
+      "z": -0.8910065241883679
+    },
+    "camera": [
+      0.6907254011188235,
+      9.950000000000001,
+      -190.97810474695953
+    ],
+    "yawDeg": 27,
+    "clip": "Run",
+    "elapsed": 70.51666666666395,
+    "falls": 1,
+    "shots": 1,
+    "checkpoint": 1,
+    "relayPowered": true,
+    "aimingAtRelay": false,
+    "finished": true
+  },
+  "viewportBefore": {
+    "width": 960,
+    "height": 576
+  },
+  "expectedFov": 46,
+  "probes": [
+    {
+      "strategy": "native-baseline",
+      "status": "NEEDS WORK",
+      "error": "TimeoutError: page.screenshot: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 1,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 15979
+    },
+    {
+      "strategy": "native-css",
+      "status": "NEEDS WORK",
+      "error": "TimeoutError: page.screenshot: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m    - disabled all CSS animations\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 1,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 3299
+    },
+    {
+      "strategy": "cdp-view",
+      "status": "NEEDS WORK",
+      "error": "Error: Capture strategy exceeded 3000ms",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 1,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 15669
+    },
+    {
+      "strategy": "viewport-repaint",
+      "status": "NEEDS WORK",
+      "error": "TimeoutError: page.screenshot: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 1,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 2803
+    },
+    {
+      "strategy": "bring-front",
+      "status": "NEEDS WORK",
+      "error": "TimeoutError: page.screenshot: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 1,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 2128
+    },
+    {
+      "strategy": "dpr2-native",
+      "status": "NEEDS WORK",
+      "error": "TimeoutError: page.screenshot: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 2,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 13158
+    },
+    {
+      "strategy": "dpr2-cdp-view",
+      "status": "NEEDS WORK",
+      "error": "Error: Capture strategy exceeded 3000ms",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 2,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 3270
+    },
+    {
+      "strategy": "dpr2-cdp-surface-clip",
+      "status": "NEEDS WORK",
+      "error": "Error: Capture strategy exceeded 3000ms",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 2,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 3013
+    },
+    {
+      "strategy": "dpr2-screencast",
+      "status": "NEEDS WORK",
+      "error": "Error: Capture strategy exceeded 3000ms",
+      "metrics": {
+        "inner": [
+          960,
+          576
+        ],
+        "dpr": 1,
+        "canvas": [
+          960,
+          576
+        ],
+        "cssCanvas": [
+          960,
+          576
+        ],
+        "title": "Đã tới đích",
+        "bounds": [
+          {
+            "id": "brief-title",
+            "x": 38.390625,
+            "y": 203.828125,
+            "width": 570,
+            "height": 76.78125
+          },
+          {
+            "id": "results",
+            "x": 38.390625,
+            "y": 337.328125,
+            "width": 269,
+            "height": 68
+          },
+          {
+            "id": "proceed",
+            "x": 38.390625,
+            "y": 423.328125,
+            "width": 88.53125,
+            "height": 49
+          }
+        ]
+      },
+      "hostMs": 14880
+    }
+  ]
+}

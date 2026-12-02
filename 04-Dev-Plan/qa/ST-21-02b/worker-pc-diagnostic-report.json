@@ -1,0 +1,430 @@
+{
+  "status": "NEEDS WORK",
+  "input": "pc",
+  "commit": "e46b92b1ee12cefb641595fdea2ee13d40cee4f2",
+  "startedAt": "2026-12-02T05:03:51.784Z",
+  "timing": "Playwright virtual clock fastForward in <=80ms slices, each RAF runs unchanged fixed-step physics; reduced rendering cadence. Functionality only, not host performance/FPS/device latency/G1",
+  "checks": [
+    "jump A/B, relay shot and first checkpoint",
+    "pause freezes physics and resume continues",
+    "one deliberate fall, checkpoint respawn preserves relay",
+    "jumps C/D/upper, second checkpoint, dash, full route reaches finish"
+  ],
+  "waypoints": [
+    {
+      "label": "xuất phát",
+      "elapsed": 2.6166666666666623,
+      "position": {
+        "x": -0.011223372311411304,
+        "y": 0,
+        "z": -6.221224925224046
+      },
+      "grounded": true,
+      "falls": 0,
+      "checkpoint": -1
+    },
+    {
+      "label": "sàn lấy đà",
+      "elapsed": 5.949999999999984,
+      "position": {
+        "x": 0.024187902303419644,
+        "y": 0,
+        "z": -19.70015270568307
+      },
+      "grounded": true,
+      "falls": 0,
+      "checkpoint": -1
+    },
+    {
+      "label": "bục A",
+      "elapsed": 7.066666666666647,
+      "position": {
+        "x": 1.5574336713950894,
+        "y": 0.52,
+        "z": -23.31473455530798
+      },
+      "grounded": true,
+      "falls": 0,
+      "checkpoint": -1
+    },
+    {
+      "label": "mép A",
+      "elapsed": 7.599999999999978,
+      "position": {
+        "x": 0.831897466402309,
+        "y": 0.52,
+        "z": -24.711350223355524
+      },
+      "grounded": true,
+      "falls": 0,
+      "checkpoint": -1
+    },
+    {
+      "label": "bục B",
+      "elapsed": 8.71666666666668,
+      "position": {
+        "x": -1.1602722328638055,
+        "y": 1,
+        "z": -28.593874093888658
+      },
+      "grounded": true,
+      "falls": 0,
+      "checkpoint": -1
+    },
+    {
+      "label": "mép B",
+      "elapsed": 9.400000000000047,
+      "position": {
+        "x": -1.4928698418984392,
+        "y": 1,
+        "z": -30.6678133052169
+      },
+      "grounded": true,
+      "falls": 0,
+      "checkpoint": -1
+    },
+    {
+      "label": "checkpoint 1",
+      "elapsed": 10.583333333333439,
+      "position": {
+        "x": -2.649516773784696,
+        "y": 1,
+        "z": -34.21978888099129
+      },
+      "grounded": true,
+      "falls": 0,
+      "checkpoint": 0
+    },
+    {
+      "label": "hướng Arc Cannon",
+      "elapsed": 11.366666666666811,
+      "position": {
+        "x": -2.6515206297998555,
+        "y": 1,
+        "z": -36.74268135227147
+      },
+      "grounded": true,
+      "falls": 0,
+      "checkpoint": 0
+    },
+    {
+      "label": "khúc cua đông",
+      "elapsed": 22.000000000000032,
+      "position": {
+        "x": -2.498977282473144,
+        "y": 1,
+        "z": -69.75484690386367
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 0
+    },
+    {
+      "label": "qua khúc cua",
+      "elapsed": 25.483333333333167,
+      "position": {
+        "x": 11.643312418101738,
+        "y": 1,
+        "z": -69.99435292083501
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 0
+    },
+    {
+      "label": "mép dãy trên",
+      "elapsed": 28.616666666666323,
+      "position": {
+        "x": 11.79540379699616,
+        "y": 1,
+        "z": -82.65860625696388
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 0
+    },
+    {
+      "label": "bục C",
+      "elapsed": 29.699999999999594,
+      "position": {
+        "x": 12.938280349404279,
+        "y": 1.65,
+        "z": -86.13578940422292
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 0
+    },
+    {
+      "label": "mép C",
+      "elapsed": 30.516666666666215,
+      "position": {
+        "x": 12.12507554973727,
+        "y": 1.65,
+        "z": -88.81724404300769
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 0
+    },
+    {
+      "label": "bục D",
+      "elapsed": 31.649999999999483,
+      "position": {
+        "x": 10.33067809951675,
+        "y": 2.1,
+        "z": -92.53449376616136
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 0
+    },
+    {
+      "label": "mép D",
+      "elapsed": 32.48333333333277,
+      "position": {
+        "x": 9.51747329984974,
+        "y": 2.1,
+        "z": -95.21594840494613
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 0
+    },
+    {
+      "label": "sàn trên",
+      "elapsed": 33.66666666666604,
+      "position": {
+        "x": 8.263427125581895,
+        "y": 2.1,
+        "z": -98.72603911122606
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 0
+    },
+    {
+      "label": "checkpoint 2",
+      "elapsed": 34.849999999999305,
+      "position": {
+        "x": 8.126597909577661,
+        "y": 2.1,
+        "z": -102.96205021015602
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 1
+    },
+    {
+      "label": "khúc cua tây",
+      "elapsed": 39.566666666665704,
+      "position": {
+        "x": 8.146178005095766,
+        "y": 2.1,
+        "z": -124.19175990173068
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 1
+    },
+    {
+      "label": "cầu cuối",
+      "elapsed": 43.649999999998805,
+      "position": {
+        "x": -8.565789636953646,
+        "y": 2.1,
+        "z": -124.24047248993776
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 1
+    },
+    {
+      "label": "bến quay",
+      "elapsed": 48.866666666665175,
+      "position": {
+        "x": -8.479832062603549,
+        "y": 2.1,
+        "z": -145.91256024439238
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 1
+    },
+    {
+      "label": "rẽ vòng quanh lõi",
+      "elapsed": 52.89999999999828,
+      "position": {
+        "x": -25.01256393410887,
+        "y": 2.1,
+        "z": -145.96819541394595
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 1
+    },
+    {
+      "label": "cầu ngang",
+      "elapsed": 58.683333333331284,
+      "position": {
+        "x": -24.955393974424528,
+        "y": 2.1,
+        "z": -170.04468696249586
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 1
+    },
+    {
+      "label": "cận đích",
+      "elapsed": 63.96666666666432,
+      "position": {
+        "x": -3.076147203096404,
+        "y": 2.1,
+        "z": -170.05910239481122
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 1
+    },
+    {
+      "label": "đích",
+      "elapsed": 70.51666666666395,
+      "position": {
+        "x": -2.919521092512172,
+        "y": 2.1,
+        "z": -198.01628517203252
+      },
+      "grounded": true,
+      "falls": 1,
+      "checkpoint": 1
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "pc-01-tram-phan-luc.png",
+    "pc-02-nhay-lech-chieu-sau.png",
+    "pc-03-cong-da-mo.png",
+    "pc-03b-checkpoint-respawn.png"
+  ],
+  "sources": {
+    "scripts/route-check.mjs": "844500a307589428981b19022e1e1b1d51123870fcfb97d13aa1b714fa81a088",
+    "package.json": "7ac50549d68b404c88f374e114dd13e1efcbde2ed1d65e62bc04a5f4803d7a84",
+    "index.html": "79fce012f654057839e968977ccd6ae3b060a50135f3d3395a9114c9ed59f647",
+    "src/prototype3d/main.ts": "4c2be2058bb37bec56bd7a07bc5b941876d80dc92ab2115581635cab2386cf6a",
+    "src/prototype3d/input.ts": "bcafcb87b7bcbef58608503142d7b5a740f6c1a8a9a0dce3e00c1b0cbeef183a",
+    "src/logic/fixed-step.ts": "4a296e5bd19d0a330c0386e9e755f46e00975330abddfdf36764687388014100",
+    "src/logic/prototype3d/room.ts": "ff1b34e111fef60b85cd5814dc47c0add1ded09b46f5974b902358d24d09c815",
+    "src/logic/prototype3d/geometry.ts": "223aea11a56c010a786f655bf07c3b24b13de52479c13c44e26dd8e040a3c03c",
+    "src/core/prototype3d-config.ts": "8c9d7374146abbdddbd168d3453fc669600e2eafed2dfaaa52aa74e26f3bafe5",
+    "../03-Data/prototype3d.json": "3823d68030797fa05769653bb4593dba2d07df91db592bd5aa93e1defd01308d"
+  },
+  "servedBuild": {
+    "assets/audio/jet-prologue.m4a": "9f46a57b465e36a0021ce7fe6075c1abd33d31ee9a0b444c5166ac2cd4bb0de2",
+    "assets/audio/verdant-base.m4a": "5a93d8fe6a83ff912dd1903b4ad9145cdb111ee87355a942e077fdbca6608452",
+    "assets/audio/verdant-drive.m4a": "5e729c635b3103829e3c68b64684cc265213516ba6b9a629faf9c5e3300eb935",
+    "assets/audio/verdant-peak.m4a": "8fd99aa247fe244c96ad33ff2f6c4bfbe9783a56625666a653ca28aef1725a79",
+    "assets/index-4WGQgdX6.js": "21e530a28d190f14dcb73f6c91b18005e51978016a19b4b5fbee6421843bcaaf",
+    "assets/index-CCe6HFao.css": "804cc92336a40444c6cf9f3f77983963db8d8e452b045344448a0533b16fffb9",
+    "assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "assets/prototype3d/verdant-scenery.glb": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+    "data/audio.json": "b9fefdfdb4e3cb0328e815e692c32233d54a8ff1461df01e4552311b995e8da4",
+    "data/prototype3d.json": "3823d68030797fa05769653bb4593dba2d07df91db592bd5aa93e1defd01308d",
+    "data/thorna-arena.json": "9f8974659d2371c28c27a195147401b0cdec4b2d3a6f7fd6782175f7733def32",
+    "favicon.svg": "ae0d3aa3e813408f96084f14e547fb9e0930320f8db8a28e0339b7a7820c32a8",
+    "index.html": "9c5e4d022a99dbcbb941968bef92d1cbac3f1bcf7181b94bd2e73f9690a414bf"
+  },
+  "quality": "low (existing q=low option); visual quality is covered separately by short smoke",
+  "respawn": {
+    "phase": "playing",
+    "gray": false,
+    "low": true,
+    "position": {
+      "x": -2.6,
+      "y": 1,
+      "z": -35.8
+    },
+    "grounded": true,
+    "facing": {
+      "x": 0,
+      "z": -1
+    },
+    "camera": [
+      1.7129097475256945,
+      8.85,
+      -29.035438020210506
+    ],
+    "yawDeg": 27,
+    "clip": "Idle",
+    "elapsed": 13.90000000000027,
+    "falls": 1,
+    "shots": 1,
+    "checkpoint": 0,
+    "relayPowered": true,
+    "aimingAtRelay": false,
+    "finished": false
+  },
+  "finish": {
+    "phase": "finished",
+    "gray": false,
+    "low": true,
+    "position": {
+      "x": -2.919521092512172,
+      "y": 2.1,
+      "z": -198.01628517203252
+    },
+    "grounded": true,
+    "facing": {
+      "x": -0.45399049973954675,
+      "z": -0.8910065241883679
+    },
+    "camera": [
+      0.6907254011188235,
+      9.950000000000001,
+      -190.97810474695953
+    ],
+    "yawDeg": 27,
+    "clip": "Run",
+    "elapsed": 70.51666666666395,
+    "falls": 1,
+    "shots": 1,
+    "checkpoint": 1,
+    "relayPowered": true,
+    "aimingAtRelay": false,
+    "finished": true
+  },
+  "failure": "TimeoutError: page.screenshot: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+  "lastSnapshot": {
+    "phase": "finished",
+    "gray": false,
+    "low": true,
+    "position": {
+      "x": -2.919521092512172,
+      "y": 2.1,
+      "z": -198.01628517203252
+    },
+    "grounded": true,
+    "facing": {
+      "x": -0.45399049973954675,
+      "z": -0.8910065241883679
+    },
+    "camera": [
+      0.6216048054934853,
+      9.950000000000001,
+      -191.06643428331571
+    ],
+    "yawDeg": 27,
+    "clip": "Run",
+    "elapsed": 70.51666666666395,
+    "falls": 1,
+    "shots": 1,
+    "checkpoint": 1,
+    "relayPowered": true,
+    "aimingAtRelay": false,
+    "finished": true
+  },
+  "finishedAt": "2026-12-02T05:05:43.989Z"
+}
