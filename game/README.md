@@ -27,6 +27,8 @@ Thông số của trận tập nằm trong [thorna-arena.json](../03-Data/thorna
 
 Chọn **Âm thanh** ở màn đầu hoặc khi tạm dừng để chỉnh âm lượng. Nút **Âm thanh: Bật/Tắt** trong màn tạm dừng đổi nhanh trạng thái tắt tiếng và giữ các mức đã đặt. Hai phòng dùng cùng cài đặt trên trình duyệt.
 
+Trạm phản lực có âm tạm cho nhảy, đáp đủ mạnh, lướt, bắn, rơi/hồi sinh, mở relay, checkpoint và về đích. Thanh Hiệu ứng điều khiển âm hành động; Giao diện điều khiển relay/checkpoint/kết quả. Tạm dừng, thử lại và tắt tiếng dừng đúng các âm đang phát; âm về đích có thể kết thúc tự nhiên trên màn kết quả.
+
 Nhạc bắt đầu khi vào chơi. Trận Verdant thêm lớp nhạc khi Thorna đổi pha. Thanh **Nhạc** chỉnh riêng phần nhạc nền và áp dụng ngay trong lúc tạm dừng.
 
 Để đo trận trên điện thoại cùng Wi-Fi, chạy `npm run build` rồi `node scripts/prototype3d-lan.mjs <IPv4-cua-may> 4190 --arena`. Mở link in ra, chơi qua vài đòn và chọn **Tạm dừng → Kết quả đo → Lưu kết quả**. [Cách đọc báo cáo Thorna](../04-Dev-Plan/qa/ST-22-08/do-lan.md).
@@ -43,7 +45,7 @@ npm run docs-check
 
 Sau khi build, chạy `npm run smoke` để kiểm nhanh cả hai phòng với bàn phím và Pixel 7 ngang giả lập. Cần Chromium có sẵn (`CHROMIUM_PATH=/usr/bin/chromium npm run smoke`) hoặc trình duyệt được Playwright chuẩn bị riêng. Script không tự cài trình duyệt. Chọn `pc`, `touch` hoặc `all`, ví dụ `npm run smoke -- touch --out .prototype3d-playtests/touch`. [Phạm vi, cách chạy và giới hạn](../04-Dev-Plan/qa/ST-21-02/README.md). Job smoke trong CI chạy riêng, không chặn job kiểm chính, và giữ ảnh/báo cáo làm artifact.
 
-Sau khi build, dùng [kịch bản Trạm phản lực](../04-Dev-Plan/qa/ST-22-06/README.md) để kiểm bàn phím và cảm ứng giả lập.
+Kiểm trọn tuyến bằng lệnh riêng `npm run route -- all`: bàn phím và cảm ứng đi qua bục, relay, checkpoint, lướt, một lượt rơi/hồi sinh, về đích và thử lại. Có thể chọn `pc` hoặc `touch`, dùng `--out` đổi nơi lưu báo cáo/ảnh. Runner dùng chất lượng thấp có sẵn; PC dùng RAF tự nhiên, cảm ứng dùng đồng hồ ảo điều khiển RAF, giữ nguyên mô phỏng/input; kết quả là hồi quy chức năng, không phải FPS/độ trễ hoặc G1. [Chi tiết ST-21-02b](../04-Dev-Plan/qa/ST-21-02b/README.md). Kịch bản ST-22-06 cũ giữ làm bằng chứng lịch sử.
 
 `dist/index.html` là trang chơi duy nhất. GitHub Pages và các site đặt dưới thư mục con mở trực tiếp từ gốc site.
 

@@ -31,6 +31,10 @@
 
 - Đợt [OWR 02/12](owr/2026-12-02-assets-3d.md): bộ bảo trì Verdant ST-22-32 và smoke 3D ST-21-02 đã qua kiểm độc lập. Kai phải thân gọn/giáp xanh; [đang tìm model đúng](qa/kai-provenance-2026-12-02.md), bản chỉnh giáp sáng đã loại.
 
+## Đợt vừa hoàn tất
+
+- [ST-12-03a](stories/ST-12-03a-station-audio.md): chín âm hành động/mục tiêu Trạm phản lực; [ST-21-02b](stories/ST-21-02b-route-3d.md): hồi quy trọn tuyến PC/cảm ứng và retry đã đạt. [Bàn giao OWR](owr/2026-12-02-station-audio-route.md); chưa thay nghiệm thu G1/máy thật.
+
 ## Việc đang chờ
 
 1. Tìm worktree/nhánh/file nguồn chứa đúng Kai thân gọn, giáp xanh theo [ST-22-31](stories/ST-22-31-kai-silhouette.md). Các worktree chưa đồng bộ trên máy chủ dự án hiện chưa truy cập được.

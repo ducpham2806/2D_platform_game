@@ -19,6 +19,10 @@
 
 Kai đứng và di chuyển trên mặt phẳng X/Z, nhảy theo Y. Hướng camera, vị trí bục, thể tích va chạm, checkpoint và thông số phòng nằm trong cấu hình. Renderer đọc mô phỏng. Dựng và kiểm tuyến với `?gray=1` khi cần đối chiếu hình mẫu với luật đáp.
 
+`src/logic/audio/station-feedback.ts` phân loại thay đổi trạng thái Trạm phản lực sau từng bước cố định. `audio.json → station` định nghĩa chín tone tạm và ngưỡng đáp; parser kiểm trước khi chạy. `VerdantAudio.playStation` phát qua SFX/UI hiện có; cue về đích qua bus UI riêng để không bị cắt khi gameplay chuyển idle, nhưng dừng khi retry/ẩn tab/mute. Không dùng clip hoặc nút bấm để suy ra âm, không đổi mô phỏng. [ST-12-03a](../04-Dev-Plan/stories/ST-12-03a-station-audio.md).
+
+`npm run route -- all` kiểm riêng trọn tuyến Trạm phản lực và retry bằng input thật/read-only `cv3d()`: PC dùng RAF tự nhiên, cảm ứng dùng RAF ảo trong lát tối đa 80 ms. Có hash build, timeout, ảnh và JSON; không thay `npm run smoke` tám ca và không phải đo hiệu năng/G1. [ST-21-02b](../04-Dev-Plan/qa/ST-21-02b/README.md).
+
 ## Đấu trường Verdant
 
 `?arena=thorna` mở trận tập trong cùng điểm vào. [thorna-arena.json](../03-Data/thorna-arena.json) định nghĩa bố trí, thời gian báo đòn và thông số. `ThornaRoom` dùng bước cố định và đầu vào của `PrototypeRoom`. Các vùng báo trên sàn và gai bay lấy tọa độ thế giới từ mô phỏng. Lớp vẽ điều khiển tán, dây leo và lõi của GLB từ trạng thái trận. Giao diện có máu Kai, máu Thorna, tên đòn và nút chơi lại.

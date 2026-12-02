@@ -7,12 +7,12 @@
 | Mã          | Tên                                                                                                                         | Phụ thuộc          | Cỡ        | Trạng thái |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------ | --------- | ---------- |
 | ST-14-01…07 | Cài đặt và tiếp cận                                                                                                         | Xem GDD 14 mục 10  | —         | Chưa       |
-| ST-14-08    | Hộp chữ thuần: thứ tự ưu tiên, hiện lại sau khi bị che, hủy khi chờ quá lâu, thời gian đọc chung, dừng đồng hồ khi tạm dừng | —                  | 0,5 phiên | Đang làm   |
+| ST-14-08    | Hộp chữ thuần: thứ tự ưu tiên, hiện lại sau khi bị che, hủy khi chờ quá lâu, thời gian đọc chung, dừng đồng hồ khi tạm dừng | —                  | 0,5 phiên | DONE logic 15/11; chờ HUD 3D |
 | ST-14-09    | Câu NOVA nhiệm vụ phụ và Báo ngắn (Nhận vũ khí, Lên cấp, Nhiệm vụ xong) dùng hàng đợi của ST-14-08                          | 08; EP-18 ST-18-06 | 0,5 phiên | Chưa       |
 
 ## ST-14-08: Hộp chữ thuần (QB-70, QB-71, QB-72)
 
-- **Thuộc Epic:** EP-14 · **Ưu tiên:** P1 (sửa lỗi đã biết) · **Trạng thái:** DONE (14/11/2026) · **Phụ thuộc:** không
+- **Thuộc Epic:** EP-14 · **Ưu tiên:** P1 (sửa lỗi đã biết) · **Trạng thái:** DONE phần logic (15/11/2026, commit 429c42e); chưa nghiệm thu Visual HUD 3D · **Phụ thuộc:** không
 - **Bằng chứng:** [x] Logic (Vitest `tests/text-boxes.test.ts`) [x] Config (`ui.json → reading`) [ ] Visual với HUD 3D
 
 ### 1. User Story
