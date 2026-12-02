@@ -52,6 +52,8 @@ export const VERDANT_MODULES = [
   'WashStation',
   'HoseReel',
   'WashTray',
+  'ServiceCanopy',
+  'ServiceMarker',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 

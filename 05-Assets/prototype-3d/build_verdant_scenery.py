@@ -15,6 +15,7 @@ from build_verdant_climate import CLIMATE_PALETTE, make_circulation_fan, make_cl
 from build_verdant_crossing import (
     CROSSING_PALETTE, make_crossing_deck, make_crossing_rail, make_crossing_step,
 )
+from build_verdant_entry import ENTRY_PALETTE, make_service_canopy, make_service_marker
 from build_verdant_flowers import FLOWER_PALETTE, make_ivory_rosette, make_verdant_spire
 from build_verdant_grow_station import (
     GROW_STATION_PALETTE, make_grow_lamp, make_grow_rail, make_hanging_planter,
@@ -58,6 +59,7 @@ PALETTE = {
     **INSPECTION_PALETTE,
     **TRELLIS_PALETTE,
     **WASH_PALETTE,
+    **ENTRY_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -411,6 +413,8 @@ def build():
         (make_wash_station(), (3.2, 12.3, 0)),
         (make_hose_reel(), (4.9, 12.3, 0.63)),
         (make_wash_tray(), (6.1, 12.3, 0)),
+        (make_service_canopy(), (3.2, 15.45, 2.0)),
+        (make_service_marker(), (5.45, 15.4, 1.2)),
     ):
         root = part.create(materials)
         root.location = location
