@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "mode": "measure",
+  "commit": "7b9f1e573aae6c5435a69bbd94e9064fac37b7f6",
+  "scope": "Synthetic forms and browser-emulated input on a private loopback receiver; functional behavior only.",
+  "sources": {
+    "game/index.html": "37e0ff4fa6c99b0bc20bded9d773ed3b0a962bccb20ffddccea4884bb2b4fb86",
+    "game/src/prototype3d/main.ts": "1474082e8b058ffe98e7ffc7313818beb85adec88732a2f7cb1796bb956dba52",
+    "game/src/prototype3d/measurement.ts": "4969e5dc80a53e03ff285996005161af53736b4577c22964b94162e2788ae85c",
+    "game/src/prototype3d/style.css": "e3fd6b9009855b4416499c06db01a476a93b01cd148c405bc4ded8bfc84d25b3",
+    "game/scripts/prototype3d-lan.mjs": "bf2178331a30dd08c3658609b766a9919e766965d676a71e4e89cbe531d497b8",
+    "game/vite.config.ts": "1722f68b089bb9c34ddaabc987027b35698dd86ae37a1b8fcee5994e3d90963c"
+  },
+  "build": {
+    "index.html": "94ebe4e4111b614fe4ab2002618fd4535879e483a153639ebf37356c89d93b4d",
+    "data/prototype3d.json": "3823d68030797fa05769653bb4593dba2d07df91db592bd5aa93e1defd01308d",
+    "data/thorna-arena.json": "9f8974659d2371c28c27a195147401b0cdec4b2d3a6f7fd6782175f7733def32",
+    "data/audio.json": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034",
+    "assets/index-9OwDgwVb.js": "c922a5ff5c285124ec15bd023edeeb9f7dd490cf10db075766fd7c422a793753",
+    "assets/index-Brh49P8f.css": "66ffd57b0bb489bb39510166af09c85321b39c2b0fc167d819ff72d07b762022"
+  },
+  "startedAt": "2026-12-02T23:04:29.145Z",
+  "cases": [
+    {
+      "name": "station-roundtrip",
+      "status": "PASS",
+      "checks": [
+        "Typing P in notes and native Escape do not resume the paused room",
+        "Unanswered initial form, five answered fields, local reload, raw JSON export, LAN 201, idempotent resend and distinct revised submission"
+      ],
+      "errors": [],
+      "screenshots": [
+        "station-roundtrip-feedback.png"
+      ]
+    },
+    {
+      "name": "legacy-v1",
+      "status": "PASS",
+      "checks": [
+        "Saved v1 has empty UI fields, exports and resaves original payload with the same id and no duplicate"
+      ],
+      "errors": [],
+      "screenshots": []
+    },
+    {
+      "name": "thorna-form",
+      "status": "PASS",
+      "checks": [
+        "G1 prompts hidden and disabled for Thorna, native save excludes their fields"
+      ],
+      "errors": [],
+      "screenshots": []
+    }
+  ],
+  "chromium": "156.0.8078.79",
+  "finishedAt": "2026-12-02T23:04:40.809Z"
+}

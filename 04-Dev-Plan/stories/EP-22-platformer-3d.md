@@ -6,6 +6,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | --- | --- | --- |
 | ST-22-06 | Trạm phản lực, camera 3/4, Kai low-poly và kit địa hình | Hoàn tất bản thử ngày 23/11/2026 |
 | ST-22-07 | Đo tải, FPS và độ rõ điểm đáp của Trạm phản lực trên điện thoại thật | Tạm hoãn lượt đo |
+| ST-22-07a | [Phản hồi G1 trong biểu mẫu Trạm phản lực](ST-22-07a-g1-feedback.md) | Đã kiểm 03/12/2026 |
 | ST-22-08 | Model Thorna và trận tập trong đấu trường Verdant 3D | Hoàn tất bản tập 30/11/2026 |
 | ST-22-09 | Trạm phản lực là trang chơi mặc định và duy nhất trong build | Hoàn tất 30/11/2026 |
 | ST-22-10 | Kit địa hình low-poly riêng cho đấu trường Verdant | Có bản thử trong game |

@@ -36,7 +36,7 @@
 
 | Sprint | Điều kiện bắt đầu | Epic | Nội dung chính | Tài liệu nguồn |
 | --- | --- | --- | --- | --- |
-| S9 | Có build Trạm phản lực | EP-11 Cổng Prototype 3D | Chơi thử 5 người, ít nhất 3 người cảm ứng. Ghi kết quả theo commit và thiết bị. | `05-Cong-Prototype.md` |
+| S9 | Có build Trạm phản lực | EP-11 Cổng Prototype 3D | Chơi thử 5 người, ít nhất 3 người cảm ứng. Ghi kết quả theo commit và thiết bị. ST-22-07a bổ sung kiểu điều khiển và câu hỏi G1 vào biểu mẫu đo. | `05-Cong-Prototype.md` |
 | S9–S13 (xen) | Có chỗ trong sprint | EP-21 Phần còn giá trị | Chuỗi hướng dẫn QB-88 đã có; smoke ngắn hai phòng 3D ST-21-02 đã qua review độc lập, job CI riêng không chặn. ST-21-02b đã đạt hồi quy trọn tuyến PC/cảm ứng và retry; còn âm toàn MVP, bản địa hóa và phản hồi. | `stories/EP-21-chuyen-PR9.md` |
 | S9–S13 (xen) | Hướng 3D đã chốt | EP-22 Platformer 3D | Trang gốc mở Trạm phản lực (ST-22-09). Verdant có mái sau, cây tầng thấp, vòng tưới, lối kỹ thuật, âm phản hồi và nhạc ba lớp. Bảng Âm thanh dùng chung hai phòng (ST-22-08, ST-22-10 đến ST-22-30). Bộ bảo trì ST-22-32 đã qua review; ST-22-31 chờ tìm đúng nguồn Kai thân gọn/giáp xanh. Cổng hợp đồng GLB ST-22-33 đã qua review độc lập, kiểm đủ năm model và được nối CI. Tạm hoãn đo điện thoại thật. | `adr/ADR-003-platformer-3d-threejs.md`, `stories/EP-22-platformer-3d.md` |
 | S9–S10 | Ngay | EP-13 Đo lường MVP, phần lõi | Logger thuần, bộ đệm, xuất JSON (ST-13-01, 02 **xong 14/11**); báo cáo cổng (ST-13-05a/b **xong 14/11**): không cần ADR-002, dùng được cho G2. Kênh gửi (ST-13-03, 04) theo ADR-002 khi người dùng chọn | `01-GDD/13-Do-luong-MVP.md`, `adr/ADR-002-do-luong-mvp.md` |

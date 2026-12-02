@@ -22,7 +22,7 @@ Tuyển năm người chưa từng chơi, ít nhất ba người dùng điện t
 
 ## 4. Chơi và ghi nhận
 
-Mở [Trạm phản lực qua HTTP](../game/README.md). Dùng đường truyền Wi-Fi cục bộ theo ST-22-07 để đo trên điện thoại. Để người chơi tự xem hướng dẫn trong game và đi tuyến. Cuối lượt, hỏi điểm Nhảy/Lướt/Bắn (1–5), đoạn khó đọc và họ muốn chơi tiếp hay không. Nếu đang ở lượt có bộ đo, mở **Kết quả đo** để ghi nhận xét và lưu báo cáo.
+Mở [Trạm phản lực qua HTTP](../game/README.md). Dùng đường truyền Wi-Fi cục bộ theo ST-22-07 để đo trên điện thoại. Để người chơi tự xem hướng dẫn trong game và đi tuyến. Cuối lượt, hỏi điểm Nhảy/Lướt/Bắn (1–5), đoạn khó đọc và họ muốn chơi tiếp hay không. Nếu đang ở lượt có bộ đo, mở **Kết quả đo**, chọn kiểu điều khiển thực tế, ghi điểm riêng cho Nhảy, Lướt và Bắn, rồi chọn có muốn chơi tiếp hay không. Có thể để trống câu chưa thử hoặc chưa đánh giá được. Dùng **Lưu kết quả** để giữ báo cáo và sao chép JSON khi cần. Khi đối chiếu tiêu chí bàn phím và cảm ứng, ghi riêng lượt dùng cả hai hoặc kiểu điều khiển khác.
 
 ## 5. Điều chỉnh
 

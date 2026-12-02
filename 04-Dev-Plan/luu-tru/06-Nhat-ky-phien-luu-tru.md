@@ -4,6 +4,21 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-02: Game Studio Agents OWR, asset Verdant và rà lại nguồn Kai
+
+- **Nhánh / nền:** `codex/owr-3d-batch-20261202`, nền main `4f16cfc`.
+- **Mục tiêu:** tiếp tục dự án bằng Game Studio Agents/OWR, giao các bộ phận song song, ưu tiên asset 3D.
+- **Quy trình:** đọc Hub `4bb7c55`, router/orchestrator/asset/GLTF/QA; Director chia phạm vi, ba Worker chạy song song, Reviewer kiểm độc lập, Orchestrator tích hợp. [Bảng OWR](owr/2026-12-02-assets-3d.md).
+- **Đã làm ST-22-32:** thêm CableTray/JunctionCabinet/ServiceSupport vào nguồn Blender và GLB, nối lối kỹ thuật phía đông qua dữ liệu. Tăng 1.132 tam giác/64.200 byte; 28 node và pivot cũ giữ nguyên.
+- **Đã làm ST-21-02:** smoke 3D PC/cảm ứng, Playwright ghim phiên bản, favicon, job CI riêng không chặn và giữ artifact. Không đổi vật lý để ép test đạt.
+- **Sửa phạm vi Kai:** chủ dự án yêu cầu thân gọn/giáp xanh. Bản Worker chỉnh theo giáp sáng bị loại trước commit; các file Kai trả nguyên byte về main. Không dùng kiểm rig đạt để nghiệm thu mẫu sai.
+- **Rà nguồn Kai:** một worktree game trong Cloud, 12 nhánh nguồn, 15 PR head và 1.298 blob mã lịch sử; chỉ thấy GLB giáp sáng. Tìm được prompt 2D cũ mô tả lean/navy/cyan. [Báo cáo](qa/kai-provenance-2026-12-02.md).
+- **File chính:** builder/scenery GLB/Blender, config đặt cảnh/parser, smoke/favicon/CI, manifest, Story, tài liệu và QA.
+- **Kiểm:** 858/858 test, lint, format, build, docs-check, kiểm LAN cục bộ; smoke Reviewer 8/8. Ảnh PC/Pixel 7 ngang, cảnh báo boss, hai ca GLB lỗi và thử lại đều đạt cho phần môi trường.
+- **Quyết định:** ST-22-32 và ST-21-02 DONE phạm vi prototype/smoke. ST-22-31 BLOCKED chờ worktree/nhánh/file đúng; worktree chưa đồng bộ trên máy chủ dự án không truy cập được từ Cloud.
+- **Còn dở:** tạo hình Kai đúng, trọn tuyến cảm ứng tự động, thiết bị thật và G1/G2/G3 chưa nghiệm thu. Giữ bản tập Verdant khóa checksum.
+- **Tiếp theo:** nhận đường dẫn/nguồn chứa Kai thân gọn giáp xanh, xác minh ứng viên rồi tích hợp và review; không dựng tiếp từ mẫu giáp sáng bị từ chối.
+
 ## 2026-12-02: Rà soát tiến độ và gộp toàn bộ lịch sử nhánh
 
 - **Nhánh / nền:** `codex/review-and-merge-all-20261202`, main `6cc38d3`; đích `main` theo yêu cầu chủ dự án.

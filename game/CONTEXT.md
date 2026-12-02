@@ -23,6 +23,8 @@ Kai đứng và di chuyển trên mặt phẳng X/Z, nhảy theo Y. Hướng cam
 
 `npm run route -- all` kiểm riêng trọn tuyến Trạm phản lực và retry bằng input thật/read-only `cv3d()`: PC dùng RAF tự nhiên, cảm ứng dùng RAF ảo trong lát tối đa 80 ms. Có hash build, timeout, ảnh và JSON; không thay `npm run smoke` tám ca và không phải đo hiệu năng/G1. [ST-21-02b](../04-Dev-Plan/qa/ST-21-02b/README.md).
 
+`RoomMeasurement` ghi phản hồi G1 tùy chọn trong báo cáo v1 của Trạm phản lực: kiểu điều khiển, điểm Nhảy/Lướt/Bắn và ý muốn chơi tiếp. Form và bản sao JSON dùng chung luồng lưu cục bộ/gửi LAN. [ST-22-07a](../04-Dev-Plan/stories/ST-22-07a-g1-feedback.md).
+
 ## Đấu trường Verdant
 
 `?arena=thorna` mở trận tập trong cùng điểm vào. [thorna-arena.json](../03-Data/thorna-arena.json) định nghĩa bố trí, thời gian báo đòn và thông số. `ThornaRoom` dùng bước cố định và đầu vào của `PrototypeRoom`. Các vùng báo trên sàn và gai bay lấy tọa độ thế giới từ mô phỏng. Lớp vẽ điều khiển tán, dây leo và lõi của GLB từ trạng thái trận. Giao diện có máu Kai, máu Thorna, tên đòn và nút chơi lại.

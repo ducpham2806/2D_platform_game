@@ -37,6 +37,8 @@
 
 - [Cổng asset ST-22-33](stories/ST-22-33-asset-contract.md) đã kiểm đủ năm GLB và được nối CI; [bảng âm ST-12-07a](stories/ST-12-07a-audio-access.md) có nút −/+ và kiểm UI/AX độc lập. [Bàn giao OWR](owr/2026-12-02-asset-gate-audio-access.md).
 
+- [ST-22-07a](stories/ST-22-07a-g1-feedback.md) đã bổ sung bộ câu hỏi G1 trong biểu mẫu Trạm phản lực và kiểm lưu/mở lại/gửi báo cáo.
+
 ## Việc đang chờ
 
 1. Tìm worktree/nhánh/file nguồn chứa đúng Kai thân gọn, giáp xanh theo [ST-22-31](stories/ST-22-31-kai-silhouette.md). Các worktree chưa đồng bộ trên máy chủ dự án hiện chưa truy cập được.
