@@ -47,4 +47,29 @@ describe('Cài đặt âm thanh 3D', () => {
       }),
     ).toThrow(/boss.stems/);
   });
+
+  it('kiểm đủ cue Trạm phản lực, thời lượng ngắn và bus kết quả UI', () => {
+    expect(config.station?.cues.jump.durationSec).toBeLessThanOrEqual(0.12);
+    expect(config.station?.cues.dash.durationSec).toBeLessThanOrEqual(0.25);
+    expect(config.station?.cues.finish.bus).toBe('ui');
+    expect(parseAudioConfig({ ...data, station: undefined }).station).toBeUndefined();
+    const change = (id: keyof typeof data.station.cues, values: object) => ({
+      ...data,
+      station: {
+        ...data.station,
+        cues: { ...data.station.cues, [id]: { ...data.station.cues[id], ...values } },
+      },
+    });
+    expect(() => parseAudioConfig(change('jump', { durationSec: 0.13 }))).toThrow(
+      /jump.durationSec/,
+    );
+    expect(() => parseAudioConfig(change('finish', { bus: 'sfx' }))).toThrow(/finish.bus/);
+    expect(() => parseAudioConfig(change('shot', { pitchCents: [] }))).toThrow(/shot.pitchCents/);
+    expect(() => parseAudioConfig(change('shot', { pitchCents: [Infinity] }))).toThrow(
+      /pitchCents/,
+    );
+    expect(() =>
+      parseAudioConfig({ ...data, station: { ...data.station, landMinSpeed: 0 } }),
+    ).toThrow(/landMinSpeed/);
+  });
 });

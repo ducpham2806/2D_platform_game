@@ -1,0 +1,51 @@
+{
+  "scope": "Passive actual WebAudio observation during supported virtual-RAF route. This is action-to-cue proof, not timing/performance/listening/loudness acceptance. Real-clock finish lifecycle tested separately.",
+  "mode": "pc",
+  "counts": {
+    "jump": 6,
+    "land": 6,
+    "checkpoint": 2,
+    "shot": 1,
+    "relay": 1,
+    "fall": 1,
+    "respawn": 1,
+    "dash": 1,
+    "finish": 1
+  },
+  "recordings": [
+    {
+      "context": 1,
+      "mimeType": "audio/webm;codecs=opus",
+      "bytes": 936660
+    }
+  ],
+  "finalSnapshot": {
+    "phase": "finished",
+    "gray": false,
+    "low": true,
+    "position": {
+      "x": -2.919521092512172,
+      "y": 2.1,
+      "z": -198.01628517203252
+    },
+    "grounded": true,
+    "facing": {
+      "x": -0.45399049973954675,
+      "z": -0.8910065241883679
+    },
+    "camera": [
+      0.6216058406701399,
+      9.950000000000001,
+      -191.0664329604586
+    ],
+    "yawDeg": 27,
+    "clip": "Run",
+    "elapsed": 70.51666666666395,
+    "falls": 1,
+    "shots": 1,
+    "checkpoint": 1,
+    "relayPowered": true,
+    "aimingAtRelay": false,
+    "finished": true
+  }
+}

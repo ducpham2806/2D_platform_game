@@ -1,0 +1,719 @@
+[
+  {
+    "type": "start",
+    "source": 12,
+    "context": 1,
+    "wallTime": 3463.5,
+    "contextTime": 0.11029478458049886,
+    "times": [],
+    "buffer": 1,
+    "duration": 0.1,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "native-jump",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0.13283333333333333,
+        "z": 4.2
+      },
+      "clip": "Jump",
+      "elapsed": 0.016666666666666666,
+      "grounded": false,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "jump"
+  },
+  {
+    "type": "ended",
+    "source": 12,
+    "wallTime": 4418.399999999907,
+    "contextTime": 0.9723356009070295,
+    "game": {
+      "stage": "native-jump",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 1.0274999999999999,
+        "z": 4.2
+      },
+      "clip": "Jump",
+      "elapsed": 0.15,
+      "grounded": false,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 13,
+    "context": 1,
+    "wallTime": 5010.699999999721,
+    "contextTime": 1.5005895691609978,
+    "times": [
+      1.5255895691609977
+    ],
+    "buffer": 2,
+    "duration": 64,
+    "loop": true,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "rejected-air-jump",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 1.5653333333333328,
+        "z": 4.2
+      },
+      "clip": "Jump",
+      "elapsed": 0.26666666666666666,
+      "grounded": false,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "music"
+  },
+  {
+    "type": "start",
+    "source": 15,
+    "context": 1,
+    "wallTime": 7646.600000000093,
+    "contextTime": 3.851609977324263,
+    "times": [],
+    "buffer": 3,
+    "duration": 0.1,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "rejected-air-jump",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Land",
+      "elapsed": 0.966666666666668,
+      "grounded": true,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "land"
+  },
+  {
+    "type": "ended",
+    "source": 15,
+    "wallTime": 7757.699999999721,
+    "contextTime": 3.9502947845804988,
+    "game": {
+      "stage": "rejected-air-jump",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Land",
+      "elapsed": 1.0000000000000013,
+      "grounded": true,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 16,
+    "context": 1,
+    "wallTime": 8214.299999999814,
+    "contextTime": 4.362448979591837,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.18,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "native-dash",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.008333333333334
+      },
+      "clip": "Dash",
+      "elapsed": 1.100000000000001,
+      "grounded": true,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "dash"
+  },
+  {
+    "type": "ended",
+    "source": 16,
+    "wallTime": 8417.600000000093,
+    "contextTime": 4.551111111111111,
+    "game": {
+      "stage": "cooldown-dash-rejected",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 3.241666666666668
+      },
+      "clip": "Dash",
+      "elapsed": 1.1666666666666674,
+      "grounded": true,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 17,
+    "context": 1,
+    "wallTime": 8754.899999999907,
+    "contextTime": 4.8500680272108845,
+    "times": [],
+    "buffer": 5,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "native-shot",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 2.0916666666666694
+      },
+      "clip": "Dash",
+      "elapsed": 1.266666666666667,
+      "grounded": true,
+      "shots": 1,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "ended",
+    "source": 17,
+    "wallTime": 9670.799999999814,
+    "contextTime": 5.680181405895691,
+    "game": {
+      "stage": "native-shot",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 1.5500000000000027
+      },
+      "clip": "Shoot",
+      "elapsed": 1.3166666666666669,
+      "grounded": true,
+      "shots": 1,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 18,
+    "context": 1,
+    "wallTime": 10535.19999999972,
+    "contextTime": 6.460952380952381,
+    "times": [],
+    "buffer": 6,
+    "duration": 0.12,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "native-shot",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.3583333333333358
+      },
+      "clip": "Run",
+      "elapsed": 1.5333333333333328,
+      "grounded": true,
+      "shots": 1,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "uiConfirm"
+  },
+  {
+    "type": "stop",
+    "source": 18,
+    "wallTime": 10562,
+    "contextTime": 6.492879818594104,
+    "times": [],
+    "game": {
+      "stage": "native-shot",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.3583333333333358
+      },
+      "clip": "Run",
+      "elapsed": 1.5333333333333328,
+      "grounded": true,
+      "shots": 1,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 18,
+    "wallTime": 10657.799999999814,
+    "contextTime": 6.582857142857143,
+    "game": {
+      "stage": "native-shot",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.3583333333333358
+      },
+      "clip": "Run",
+      "elapsed": 1.5333333333333328,
+      "grounded": true,
+      "shots": 1,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 19,
+    "context": 1,
+    "wallTime": 15307.19999999972,
+    "contextTime": 10.750839002267574,
+    "times": [],
+    "buffer": 6,
+    "duration": 0.12,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "native-mastermute-shot",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.34166666666666906
+      },
+      "clip": "Idle",
+      "elapsed": 1.9999999999999978,
+      "grounded": true,
+      "shots": 3,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "uiConfirm"
+  },
+  {
+    "type": "stop",
+    "source": 19,
+    "wallTime": 15340,
+    "contextTime": 10.791473922902494,
+    "times": [],
+    "game": {
+      "stage": "native-mastermute-shot",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.34166666666666906
+      },
+      "clip": "Idle",
+      "elapsed": 1.9999999999999978,
+      "grounded": true,
+      "shots": 3,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 20,
+    "context": 1,
+    "wallTime": 15340.100000000093,
+    "contextTime": 10.791473922902494,
+    "times": [],
+    "buffer": 6,
+    "duration": 0.12,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "native-mastermute-shot",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.34166666666666906
+      },
+      "clip": "Idle",
+      "elapsed": 1.9999999999999978,
+      "grounded": true,
+      "shots": 3,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "uiConfirm"
+  },
+  {
+    "type": "ended",
+    "source": 19,
+    "wallTime": 15405.899999999907,
+    "contextTime": 10.840816326530613,
+    "game": {
+      "stage": "native-mastermute-shot",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.34166666666666906
+      },
+      "clip": "Idle",
+      "elapsed": 1.9999999999999978,
+      "grounded": true,
+      "shots": 3,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 20,
+    "wallTime": 15491,
+    "contextTime": 10.922086167800453,
+    "game": {
+      "stage": "native-mastermute-shot",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.34166666666666906
+      },
+      "clip": "Idle",
+      "elapsed": 1.9999999999999978,
+      "grounded": true,
+      "shots": 3,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 21,
+    "context": 1,
+    "wallTime": 24822.19999999972,
+    "contextTime": 18.57015873015873,
+    "times": [],
+    "buffer": 7,
+    "duration": 0.28,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "native-fall-respawn",
+      "phase": "playing",
+      "position": {
+        "x": 5.295788629075762,
+        "y": -4.414666666666667,
+        "z": 10.603241371122335
+      },
+      "clip": "Fall",
+      "elapsed": 4.666666666666655,
+      "grounded": false,
+      "shots": 3,
+      "falls": 1,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "fall"
+  },
+  {
+    "type": "ended",
+    "source": 21,
+    "wallTime": 25131.399999999907,
+    "contextTime": 18.85170068027211,
+    "game": {
+      "stage": "native-fall-respawn",
+      "phase": "playing",
+      "position": {
+        "x": 5.295788629075762,
+        "y": -4.414666666666667,
+        "z": 10.603241371122335
+      },
+      "clip": "Fall",
+      "elapsed": 4.799999999999988,
+      "grounded": false,
+      "shots": 3,
+      "falls": 1,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 22,
+    "context": 1,
+    "wallTime": 25415.899999999907,
+    "contextTime": 19.11002267573696,
+    "times": [],
+    "buffer": 8,
+    "duration": 0.32,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "native-fall-respawn",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Idle",
+      "elapsed": 5.099999999999987,
+      "grounded": true,
+      "shots": 3,
+      "falls": 1,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "respawn"
+  },
+  {
+    "type": "ended",
+    "source": 22,
+    "wallTime": 25764.69999999972,
+    "contextTime": 19.43219954648526,
+    "game": {
+      "stage": "native-fall-respawn",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Idle",
+      "elapsed": 5.28333333333332,
+      "grounded": true,
+      "shots": 3,
+      "falls": 1,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 23,
+    "context": 1,
+    "wallTime": 26402.5,
+    "contextTime": 20.012698412698413,
+    "times": [],
+    "buffer": 5,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -42,
+    "rate": 1,
+    "game": {
+      "stage": "hold-shot-resources",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Shoot",
+      "elapsed": 5.466666666666653,
+      "grounded": true,
+      "shots": 4,
+      "falls": 1,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "ended",
+    "source": 23,
+    "wallTime": 26491.799999999814,
+    "contextTime": 20.09106575963719,
+    "game": {
+      "stage": "hold-shot-resources",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Shoot",
+      "elapsed": 5.533333333333319,
+      "grounded": true,
+      "shots": 4,
+      "falls": 1,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 13,
+    "wallTime": 27923.899999999907,
+    "contextTime": 21.391383219954648,
+    "times": [
+      21.391383219954648
+    ],
+    "game": {
+      "stage": "hold-shot-resources",
+      "phase": "paused",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Idle",
+      "elapsed": 5.716666666666652,
+      "grounded": true,
+      "shots": 4,
+      "falls": 1,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 24,
+    "context": 1,
+    "wallTime": 27924.399999999907,
+    "contextTime": 21.391383219954648,
+    "times": [
+      21.416383219954646
+    ],
+    "buffer": 2,
+    "duration": 64,
+    "loop": true,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "hold-shot-resources",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Idle",
+      "elapsed": 0,
+      "grounded": true,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": "music"
+  },
+  {
+    "type": "ended",
+    "source": 13,
+    "wallTime": 27996.600000000093,
+    "contextTime": 21.440725623582768,
+    "game": {
+      "stage": "hold-shot-resources",
+      "phase": "playing",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "clip": "Idle",
+      "elapsed": 0,
+      "grounded": true,
+      "shots": 0,
+      "falls": 0,
+      "checkpoint": -1,
+      "relayPowered": false,
+      "finished": false
+    },
+    "cue": null
+  }
+]

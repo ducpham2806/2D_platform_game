@@ -1,4 +1,10 @@
-import type { AudioConfig, AudioSettings, SampleBus, VerdantTone } from '../core/audio-config';
+import type {
+  AudioConfig,
+  AudioSettings,
+  SampleBus,
+  StationSound,
+  VerdantTone,
+} from '../core/audio-config';
 import type { Position3 } from '../core/prototype3d-config';
 import type {
   ThornaCombatAudio,
@@ -98,6 +104,8 @@ export class VerdantAudio {
   private readonly toneBuffers = new WeakMap<VerdantTone, AudioBuffer>();
   private readonly effectSources = new Map<CombatSound, AudioBufferSourceNode>();
   private readonly effectVariant = { shot: 0, hit: 0 };
+  private readonly stationSources = new Map<StationSound, AudioBufferSourceNode>();
+  private readonly stationVariants = new Map<StationSound, number>();
   private warningSource: AudioBufferSourceNode | undefined;
   private preview: { bus: SampleBus; source: AudioBufferSourceNode } | undefined;
   private roomState: 'playing' | 'paused' | 'idle' = 'idle';
@@ -140,6 +148,9 @@ export class VerdantAudio {
       alert.connect(gameplay);
       const effects = context.createGain();
       effects.connect(sfx);
+      const ui = context.createGain();
+      ui.gain.value = this.level('ui');
+      ui.connect(master);
       const preview = context.createGain();
       preview.connect(master);
       const music = context.createGain();
@@ -147,7 +158,7 @@ export class VerdantAudio {
       music.connect(master);
       const musicBed = context.createGain();
       musicBed.connect(music);
-      const mix = { context, master, gameplay, effects, sfx, alert, preview, music, musicBed };
+      const mix = { context, master, gameplay, effects, sfx, alert, ui, preview, music, musicBed };
       if (!this.ambience) return mix;
       const { config, placements, rotorHz, returnFlow } = this.ambience;
       const yaw = (this.yawDeg * Math.PI) / 180;
@@ -221,7 +232,13 @@ export class VerdantAudio {
     window.clearTimeout(this.suspendTimer);
     const context = this.mix?.context;
     const pausedMusic = this.roomState === 'paused' && this.music?.active;
-    if (context && this.roomState !== 'playing' && !pausedMusic && !this.preview) {
+    if (
+      context &&
+      this.roomState !== 'playing' &&
+      !pausedMusic &&
+      !this.preview &&
+      !this.stationSources.has('finish')
+    ) {
       this.suspendTimer = window.setTimeout(() => {
         void context.suspend().catch(() => {});
       }, 120);
@@ -252,17 +269,24 @@ export class VerdantAudio {
       this.stopWarning();
       for (const source of this.effectSources.values()) source.stop();
       this.effectSources.clear();
+      for (const id of this.stationSources.keys()) {
+        // The result cue is UI audio: it is allowed to finish after the gameplay gate closes.
+        if (state !== 'idle' || id !== 'finish') this.stopStation(id);
+      }
     }
     this.applyMusicMix();
   }
 
   suspendInBackground() {
     this.backgrounded = true;
+    for (const id of this.stationSources.keys()) this.stopStation(id);
     this.stopPreview();
     void this.mix?.context.suspend().catch(() => {});
   }
 
   resetMusic() {
+    for (const id of this.stationSources.keys()) this.stopStation(id);
+    this.stationVariants.clear();
     this.music?.stop();
     this.music?.setPhase(1, false);
     this.musicEnded = false;
@@ -290,10 +314,15 @@ export class VerdantAudio {
   setSettings(settings: AudioSettings) {
     this.settings = settings;
     if (!this.mix) return;
-    const { context, master, sfx, alert, preview, music } = this.mix;
+    const { context, master, sfx, alert, ui, preview, music } = this.mix;
     master.gain.setTargetAtTime(this.masterLevel, context.currentTime, 0.025);
     sfx.gain.setTargetAtTime(this.level('sfx'), context.currentTime, 0.025);
     alert.gain.setTargetAtTime(this.level('alert'), context.currentTime, 0.025);
+    ui.gain.setTargetAtTime(this.level('ui'), context.currentTime, 0.025);
+    for (const id of this.stationSources.keys()) {
+      const bus = this.audioConfig.station?.cues[id].bus;
+      if (this.masterLevel === 0 || (bus && this.level(bus) === 0)) this.stopStation(id);
+    }
     music.gain.setTargetAtTime(this.level('music'), context.currentTime, 0.025);
     if (!this.preview) return;
     if (this.masterLevel === 0 || this.level(this.preview.bus) === 0) this.stopPreview();
@@ -383,6 +412,42 @@ export class VerdantAudio {
     this.warningSource.stop();
     this.warningSource = undefined;
     this.duckEffects(false);
+  }
+
+  private stopStation(id: StationSound) {
+    const source = this.stationSources.get(id);
+    if (!source) return;
+    this.stationSources.delete(id);
+    source.stop();
+    source.disconnect();
+  }
+
+  playStation(id: StationSound) {
+    const cue = this.audioConfig.station?.cues[id];
+    if (
+      !cue ||
+      this.roomState !== 'playing' ||
+      this.backgrounded ||
+      this.mix?.context.state !== 'running' ||
+      this.masterLevel === 0 ||
+      this.level(cue.bus) === 0
+    )
+      return false;
+    const { context, effects, ui } = this.mix;
+    const source = this.createToneSource(context, cue);
+    const variant = this.stationVariants.get(id) ?? 0;
+    source.detune.value = cue.pitchCents[variant]!;
+    source.connect(cue.bus === 'ui' ? ui : effects);
+    this.stopStation(id);
+    source.onended = () => {
+      if (this.stationSources.get(id) === source) this.stationSources.delete(id);
+      source.disconnect();
+      this.suspendIfIdle();
+    };
+    this.stationSources.set(id, source);
+    source.start();
+    this.stationVariants.set(id, (variant + 1) % cue.pitchCents.length);
+    return true;
   }
 
   playEffect(kind: 'shot' | 'hit') {

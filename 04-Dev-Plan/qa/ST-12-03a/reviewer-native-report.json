@@ -1,0 +1,91 @@
+{
+  "scope": "Real-clock actual built app PC + Pixel7-emulated accepted actions and passive master-output capture. Isolated mix settings music0/SFX1/UI1; no human-listening or loudness/performance claims.",
+  "audioConfigSha256": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034",
+  "cases": [
+    {
+      "mode": "pc",
+      "status": "PASS",
+      "checks": [
+        "oneacceptedjump+onehardland; rejectedairjumpnocue",
+        "oneaccepteddash, rejectedcooldownnocue",
+        "shotcuecountmatchesactualacceptedshots",
+        "sfx0:shotacceptedwithnocue",
+        "mastermute:nocue/silentactualmix",
+        "simulatedblurhandler:gamepaused/contextactuallysuspended/resumeworks",
+        "simulatedhiddenhandler:gamepaused/contextactuallysuspended/resumeworks",
+        "actualfall+respawnonecueeach,nofalseland",
+        "heldshoot:allacceptedshotsmap1to1",
+        "retryreset,nooldoneshottail,onecontext"
+      ],
+      "counts": {
+        "jump": 1,
+        "music": 2,
+        "land": 1,
+        "dash": 1,
+        "shot": 2,
+        "uiConfirm": 3,
+        "fall": 1,
+        "respawn": 1
+      },
+      "mutedLevels": [
+        {
+          "context": 1,
+          "state": "running",
+          "rms": 0,
+          "peak": 0
+        }
+      ],
+      "recordings": [
+        {
+          "context": 1,
+          "mimeType": "audio/webm;codecs=opus",
+          "bytes": 75216
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "touch",
+      "status": "PASS",
+      "checks": [
+        "oneacceptedjump+onehardland; rejectedairjumpnocue",
+        "oneaccepteddash, rejectedcooldownnocue",
+        "shotcuecountmatchesactualacceptedshots",
+        "sfx0:shotacceptedwithnocue",
+        "mastermute:nocue/silentactualmix",
+        "simulatedblurhandler:gamepaused/contextactuallysuspended/resumeworks",
+        "simulatedhiddenhandler:gamepaused/contextactuallysuspended/resumeworks",
+        "actualfall+respawnonecueeach,nofalseland",
+        "heldshoot:allacceptedshotsmap1to1",
+        "retryreset,nooldoneshottail,onecontext"
+      ],
+      "counts": {
+        "music": 2,
+        "jump": 1,
+        "land": 1,
+        "dash": 1,
+        "shot": 6,
+        "uiConfirm": 3,
+        "fall": 1,
+        "respawn": 1
+      },
+      "mutedLevels": [
+        {
+          "context": 1,
+          "state": "running",
+          "rms": 0,
+          "peak": 0
+        }
+      ],
+      "recordings": [
+        {
+          "context": 1,
+          "mimeType": "audio/webm;codecs=opus",
+          "bytes": 93391
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "status": "PASS"
+}

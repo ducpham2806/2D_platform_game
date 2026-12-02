@@ -85,3 +85,5 @@ python3 05-Assets/prototype-3d/build_music.py
 `CableTray`, `JunctionCabinet` và `ServiceSupport` dùng lại vật liệu của cụm kỹ thuật. Máng dài 2,8 m dọc X, đáy tại Y=0; tủ và chân giá đỡ đặt trên nền tại Y=0. Yên giá đỡ cao 0,72 m, trùng đáy máng khi ghép. Đặt tuyến ngoài vách đông từ cấu hình `scenery`; hình học không thêm va chạm. [Nguồn dựng](build_verdant_maintenance.py), [ảnh và kiểm ST-22-32](../../04-Dev-Plan/qa/ST-22-32/README.md).
 
 Đợt ST-22-32 dựng lại scenery bằng Blender 4.3.2, giữ nguyên hình học/vật liệu/pivot cũ. Lệnh tái tạo từ gốc repo: `blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py`. Các nguồn asset khác vẫn giữ phiên bản và quy trình riêng ghi trong manifest.
+
+Âm hành động/mục tiêu Trạm phản lực ở `audio.json → station` được tạo trực tiếp bằng bộ tổng hợp Web Audio của dự án trong `verdant-audio.ts`, không tải thêm file âm hoặc dùng nguồn ngoài. Chín cue có biến thể/ngưỡng được kiểm khi nạp. [Phạm vi, nguồn và bản ghi ST-12-03a](../../04-Dev-Plan/qa/ST-12-03a/README.md); đây là âm tạm, chưa phải duyệt âm cuối hoặc phép đo mệt tai.

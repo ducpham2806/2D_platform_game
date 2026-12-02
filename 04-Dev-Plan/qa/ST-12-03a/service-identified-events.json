@@ -1,0 +1,1520 @@
+[
+  {
+    "type": "start",
+    "source": 12,
+    "context": 1,
+    "wallTime": 805.1000000000931,
+    "contextTime": 0.08126984126984127,
+    "times": [],
+    "buffer": 1,
+    "duration": 0.1,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "jump-native"
+    },
+    "cue": "jump"
+  },
+  {
+    "type": "ended",
+    "source": 12,
+    "wallTime": 912.6000000000931,
+    "contextTime": 0.18285714285714286,
+    "game": {
+      "stage": "jump-native"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 13,
+    "context": 1,
+    "wallTime": 1070.7999999998137,
+    "contextTime": 0.31056689342403626,
+    "times": [],
+    "buffer": 2,
+    "duration": 0.18,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "dash-native"
+    },
+    "cue": "dash"
+  },
+  {
+    "type": "ended",
+    "source": 13,
+    "wallTime": 1272.6000000000931,
+    "contextTime": 0.5021315192743764,
+    "game": {
+      "stage": "dash-native"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 14,
+    "context": 1,
+    "wallTime": 1336.6000000000931,
+    "contextTime": 0.5601814058956917,
+    "times": [],
+    "buffer": 3,
+    "duration": 0.1,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "land-native"
+    },
+    "cue": "land"
+  },
+  {
+    "type": "ended",
+    "source": 14,
+    "wallTime": 1462.6000000000931,
+    "contextTime": 0.6617687074829932,
+    "game": {
+      "stage": "land-native"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 15,
+    "context": 1,
+    "wallTime": 1525.1000000000931,
+    "contextTime": 0.7227210884353742,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "shot-native"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "ended",
+    "source": 15,
+    "wallTime": 1612.6000000000931,
+    "contextTime": 0.8010884353741496,
+    "game": {
+      "stage": "shot-native"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 16,
+    "context": 1,
+    "wallTime": 1692.3999999999069,
+    "contextTime": 0.8504308390022676,
+    "times": [],
+    "buffer": 5,
+    "duration": 0.38,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "relay-native"
+    },
+    "cue": "relay"
+  },
+  {
+    "type": "ended",
+    "source": 16,
+    "wallTime": 2092.5,
+    "contextTime": 1.230657596371882,
+    "game": {
+      "stage": "relay-native"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 17,
+    "context": 1,
+    "wallTime": 2167.899999999907,
+    "contextTime": 1.28,
+    "times": [],
+    "buffer": 6,
+    "duration": 0.24,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "checkpoint-native"
+    },
+    "cue": "checkpoint"
+  },
+  {
+    "type": "ended",
+    "source": 17,
+    "wallTime": 2402.600000000093,
+    "contextTime": 1.5209070294784581,
+    "game": {
+      "stage": "checkpoint-native"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 18,
+    "context": 1,
+    "wallTime": 2499.1999999997206,
+    "contextTime": 1.5905668934240362,
+    "times": [],
+    "buffer": 7,
+    "duration": 0.28,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "fall-native"
+    },
+    "cue": "fall"
+  },
+  {
+    "type": "ended",
+    "source": 18,
+    "wallTime": 2804.600000000093,
+    "contextTime": 1.872108843537415,
+    "game": {
+      "stage": "fall-native"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 19,
+    "context": 1,
+    "wallTime": 2870.899999999907,
+    "contextTime": 1.9127437641723355,
+    "times": [],
+    "buffer": 8,
+    "duration": 0.32,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "respawn-native"
+    },
+    "cue": "respawn"
+  },
+  {
+    "type": "ended",
+    "source": 19,
+    "wallTime": 3232.5,
+    "contextTime": 2.2407256235827666,
+    "game": {
+      "stage": "respawn-native"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 20,
+    "context": 1,
+    "wallTime": 3317.2999999998137,
+    "contextTime": 2.3103854875283445,
+    "times": [],
+    "buffer": 5,
+    "duration": 0.38,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "sfx-zero-ui-positive"
+    },
+    "cue": "relay"
+  },
+  {
+    "type": "ended",
+    "source": 20,
+    "wallTime": 3762.899999999907,
+    "contextTime": 2.690612244897959,
+    "game": {
+      "stage": "sfx-zero-ui-positive"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 21,
+    "context": 1,
+    "wallTime": 3786,
+    "contextTime": 2.7109297052154195,
+    "times": [],
+    "buffer": 1,
+    "duration": 0.1,
+    "loop": false,
+    "detune": 42,
+    "rate": 1,
+    "game": {
+      "stage": "ui-zero"
+    },
+    "cue": "jump"
+  },
+  {
+    "type": "ended",
+    "source": 21,
+    "wallTime": 3892.600000000093,
+    "contextTime": 2.812517006802721,
+    "game": {
+      "stage": "ui-zero"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 22,
+    "context": 1,
+    "wallTime": 4182.5,
+    "contextTime": 3.0621315192743763,
+    "times": [],
+    "buffer": 2,
+    "duration": 0.18,
+    "loop": false,
+    "detune": -36,
+    "rate": 1,
+    "game": {
+      "stage": "pause-mid-dash"
+    },
+    "cue": "dash"
+  },
+  {
+    "type": "stop",
+    "source": 22,
+    "wallTime": 4217.799999999814,
+    "contextTime": 3.102766439909297,
+    "times": [],
+    "game": {
+      "stage": "pause-mid-dash"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 22,
+    "wallTime": 4222.5,
+    "contextTime": 3.111473922902494,
+    "game": {
+      "stage": "pause-mid-dash"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 23,
+    "context": 1,
+    "wallTime": 4335.299999999814,
+    "contextTime": 3.201451247165533,
+    "times": [],
+    "buffer": 9,
+    "duration": 0.85,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "finish-natural"
+    },
+    "cue": "finish"
+  },
+  {
+    "type": "ended",
+    "source": 23,
+    "wallTime": 5322.600000000093,
+    "contextTime": 4.051882086167801,
+    "game": {
+      "stage": "finish-natural"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 24,
+    "context": 1,
+    "wallTime": 5571.5,
+    "contextTime": 4.191201814058957,
+    "times": [],
+    "buffer": 9,
+    "duration": 0.85,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "finish-retry"
+    },
+    "cue": "finish"
+  },
+  {
+    "type": "stop",
+    "source": 24,
+    "wallTime": 5633.399999999907,
+    "contextTime": 4.260861678004535,
+    "times": [],
+    "game": {
+      "stage": "finish-retry"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 24,
+    "wallTime": 5644.5,
+    "contextTime": 4.272471655328798,
+    "game": {
+      "stage": "finish-retry"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 25,
+    "context": 1,
+    "wallTime": 5800.899999999907,
+    "contextTime": 4.420498866213152,
+    "times": [],
+    "buffer": 9,
+    "duration": 0.85,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "finish-background-api"
+    },
+    "cue": "finish"
+  },
+  {
+    "type": "stop",
+    "source": 25,
+    "wallTime": 5812.699999999721,
+    "contextTime": 4.4321088435374145,
+    "times": [],
+    "game": {
+      "stage": "finish-background-api"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 25,
+    "wallTime": 5943.199999999721,
+    "contextTime": 4.461133786848072,
+    "game": {
+      "stage": "finish-background-api"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 26,
+    "context": 1,
+    "wallTime": 5990,
+    "contextTime": 4.49015873015873,
+    "times": [],
+    "buffer": 9,
+    "duration": 0.85,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "finish-mute"
+    },
+    "cue": "finish"
+  },
+  {
+    "type": "stop",
+    "source": 26,
+    "wallTime": 6063,
+    "contextTime": 4.551111111111111,
+    "times": [],
+    "game": {
+      "stage": "finish-mute"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 26,
+    "wallTime": 6064.699999999721,
+    "contextTime": 4.571428571428571,
+    "game": {
+      "stage": "finish-mute"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 27,
+    "context": 1,
+    "wallTime": 6238.5,
+    "contextTime": 4.710748299319728,
+    "times": [],
+    "buffer": 1,
+    "duration": 0.1,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "jump"
+  },
+  {
+    "type": "start",
+    "source": 28,
+    "context": 1,
+    "wallTime": 6239.600000000093,
+    "contextTime": 4.710748299319728,
+    "times": [],
+    "buffer": 2,
+    "duration": 0.18,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "dash"
+  },
+  {
+    "type": "start",
+    "source": 29,
+    "context": 1,
+    "wallTime": 6241.5,
+    "contextTime": 4.710748299319728,
+    "times": [],
+    "buffer": 3,
+    "duration": 0.1,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "land"
+  },
+  {
+    "type": "start",
+    "source": 30,
+    "context": 1,
+    "wallTime": 6262.799999999814,
+    "contextTime": 4.7194557823129255,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "start",
+    "source": 31,
+    "context": 1,
+    "wallTime": 6268.600000000093,
+    "contextTime": 4.742675736961451,
+    "times": [],
+    "buffer": 5,
+    "duration": 0.38,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "relay"
+  },
+  {
+    "type": "start",
+    "source": 32,
+    "context": 1,
+    "wallTime": 6272.799999999814,
+    "contextTime": 4.742675736961451,
+    "times": [],
+    "buffer": 6,
+    "duration": 0.24,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "checkpoint"
+  },
+  {
+    "type": "start",
+    "source": 33,
+    "context": 1,
+    "wallTime": 6274.699999999721,
+    "contextTime": 4.751383219954649,
+    "times": [],
+    "buffer": 7,
+    "duration": 0.28,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "fall"
+  },
+  {
+    "type": "start",
+    "source": 34,
+    "context": 1,
+    "wallTime": 6275.5,
+    "contextTime": 4.751383219954649,
+    "times": [],
+    "buffer": 8,
+    "duration": 0.32,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "respawn"
+  },
+  {
+    "type": "start",
+    "source": 35,
+    "context": 1,
+    "wallTime": 6277.699999999721,
+    "contextTime": 4.751383219954649,
+    "times": [],
+    "buffer": 9,
+    "duration": 0.85,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "finish"
+  },
+  {
+    "type": "stop",
+    "source": 30,
+    "wallTime": 6312.100000000093,
+    "contextTime": 4.780408163265306,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 36,
+    "context": 1,
+    "wallTime": 6312.100000000093,
+    "contextTime": 4.780408163265306,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -42,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 36,
+    "wallTime": 6316.600000000093,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 37,
+    "context": 1,
+    "wallTime": 6316.600000000093,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 35,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "ended",
+    "source": 30,
+    "wallTime": 6316.699999999721,
+    "contextTime": 4.792018140589569,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 37,
+    "wallTime": 6317.5,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 38,
+    "context": 1,
+    "wallTime": 6317.600000000093,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -19,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 38,
+    "wallTime": 6318.100000000093,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 39,
+    "context": 1,
+    "wallTime": 6318.100000000093,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 39,
+    "wallTime": 6319.5,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 40,
+    "context": 1,
+    "wallTime": 6319.5,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -42,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 40,
+    "wallTime": 6320.199999999721,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 41,
+    "context": 1,
+    "wallTime": 6320.199999999721,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 35,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 41,
+    "wallTime": 6322.5,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 42,
+    "context": 1,
+    "wallTime": 6322.5,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -19,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 42,
+    "wallTime": 6323.299999999814,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 43,
+    "context": 1,
+    "wallTime": 6323.299999999814,
+    "contextTime": 4.792018140589569,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "ended",
+    "source": 37,
+    "wallTime": 6323.899999999907,
+    "contextTime": 4.792018140589569,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 41,
+    "wallTime": 6323.899999999907,
+    "contextTime": 4.797823129251701,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 39,
+    "wallTime": 6324,
+    "contextTime": 4.797823129251701,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 36,
+    "wallTime": 6324,
+    "contextTime": 4.797823129251701,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 38,
+    "wallTime": 6324,
+    "contextTime": 4.800725623582767,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 40,
+    "wallTime": 6324,
+    "contextTime": 4.800725623582767,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 42,
+    "wallTime": 6324,
+    "contextTime": 4.800725623582767,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 43,
+    "wallTime": 6324.5,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 44,
+    "context": 1,
+    "wallTime": 6324.600000000093,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -42,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 44,
+    "wallTime": 6325.199999999721,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 45,
+    "context": 1,
+    "wallTime": 6325.199999999721,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 35,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 45,
+    "wallTime": 6328,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 46,
+    "context": 1,
+    "wallTime": 6328,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -19,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 46,
+    "wallTime": 6328.600000000093,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 47,
+    "context": 1,
+    "wallTime": 6328.600000000093,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 47,
+    "wallTime": 6329.199999999721,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 48,
+    "context": 1,
+    "wallTime": 6329.199999999721,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -42,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 48,
+    "wallTime": 6330.799999999814,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 49,
+    "context": 1,
+    "wallTime": 6330.799999999814,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 35,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 49,
+    "wallTime": 6331.399999999907,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 50,
+    "context": 1,
+    "wallTime": 6331.399999999907,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -19,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 50,
+    "wallTime": 6332.600000000093,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 51,
+    "context": 1,
+    "wallTime": 6332.600000000093,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 51,
+    "wallTime": 6333.399999999907,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 52,
+    "context": 1,
+    "wallTime": 6333.399999999907,
+    "contextTime": 4.800725623582767,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -42,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "ended",
+    "source": 48,
+    "wallTime": 6334,
+    "contextTime": 4.800725623582767,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 50,
+    "wallTime": 6334,
+    "contextTime": 4.806530612244898,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 44,
+    "wallTime": 6334,
+    "contextTime": 4.806530612244898,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 51,
+    "wallTime": 6334,
+    "contextTime": 4.806530612244898,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 45,
+    "wallTime": 6334,
+    "contextTime": 4.8094331065759635,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 46,
+    "wallTime": 6334,
+    "contextTime": 4.8094331065759635,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 49,
+    "wallTime": 6334.100000000093,
+    "contextTime": 4.812335600907029,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 47,
+    "wallTime": 6334.100000000093,
+    "contextTime": 4.812335600907029,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 43,
+    "wallTime": 6334.100000000093,
+    "contextTime": 4.812335600907029,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 27,
+    "wallTime": 6334.100000000093,
+    "contextTime": 4.812335600907029,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 29,
+    "wallTime": 6334.100000000093,
+    "contextTime": 4.812335600907029,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 52,
+    "wallTime": 6336.600000000093,
+    "contextTime": 4.812335600907029,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 53,
+    "context": 1,
+    "wallTime": 6336.699999999721,
+    "contextTime": 4.812335600907029,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 35,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 53,
+    "wallTime": 6337.5,
+    "contextTime": 4.812335600907029,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 54,
+    "context": 1,
+    "wallTime": 6337.5,
+    "contextTime": 4.812335600907029,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": -19,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "stop",
+    "source": 54,
+    "wallTime": 6338.199999999721,
+    "contextTime": 4.812335600907029,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "start",
+    "source": 55,
+    "context": 1,
+    "wallTime": 6338.199999999721,
+    "contextTime": 4.812335600907029,
+    "times": [],
+    "buffer": 4,
+    "duration": 0.07501133786848073,
+    "loop": false,
+    "detune": 0,
+    "rate": 1,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": "shot"
+  },
+  {
+    "type": "ended",
+    "source": 53,
+    "wallTime": 6367.100000000093,
+    "contextTime": 4.841360544217687,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 52,
+    "wallTime": 6367.100000000093,
+    "contextTime": 4.841360544217687,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 54,
+    "wallTime": 6367.100000000093,
+    "contextTime": 4.841360544217687,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 55,
+    "wallTime": 6414,
+    "contextTime": 4.890702947845805,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 28,
+    "wallTime": 6419.5,
+    "contextTime": 4.890702947845805,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 31,
+    "wallTime": 6419.5,
+    "contextTime": 4.890702947845805,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 32,
+    "wallTime": 6419.5,
+    "contextTime": 4.890702947845805,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 33,
+    "wallTime": 6419.5,
+    "contextTime": 4.890702947845805,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 34,
+    "wallTime": 6419.5,
+    "contextTime": 4.890702947845805,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "stop",
+    "source": 35,
+    "wallTime": 6419.5,
+    "contextTime": 4.890702947845805,
+    "times": [],
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 33,
+    "wallTime": 6424.299999999814,
+    "contextTime": 4.896507936507937,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 32,
+    "wallTime": 6424.299999999814,
+    "contextTime": 4.902312925170068,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 34,
+    "wallTime": 6424.299999999814,
+    "contextTime": 4.902312925170068,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 35,
+    "wallTime": 6424.399999999907,
+    "contextTime": 4.902312925170068,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 31,
+    "wallTime": 6424.399999999907,
+    "contextTime": 4.902312925170068,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  },
+  {
+    "type": "ended",
+    "source": 28,
+    "wallTime": 6424.399999999907,
+    "contextTime": 4.902312925170068,
+    "game": {
+      "stage": "ninevoicesbounded"
+    },
+    "cue": null
+  }
+]

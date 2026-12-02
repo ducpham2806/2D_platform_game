@@ -1,12 +1,25 @@
 {
   "buses": {
-    "master": { "default": 1 },
-    "music": { "default": 0.7 },
-    "sfx": { "default": 0.9 },
-    "alert": { "default": 1 },
-    "ui": { "default": 0.8 }
+    "master": {
+      "default": 1
+    },
+    "music": {
+      "default": 0.7
+    },
+    "sfx": {
+      "default": 0.9
+    },
+    "alert": {
+      "default": 1
+    },
+    "ui": {
+      "default": 0.8
+    }
   },
-  "mix": { "sliderStep": 0.1, "sliderCurve": 2 },
+  "mix": {
+    "sliderStep": 0.1,
+    "sliderCurve": 2
+  },
   "uiConfirm": {
     "durationSec": 0.12,
     "startHz": 435,
@@ -24,16 +37,134 @@
     "prologue": {
       "bpm": 90,
       "bars": 24,
-      "stems": [{ "file": "jet-prologue.m4a", "gain": 0.67 }]
+      "stems": [
+        {
+          "file": "jet-prologue.m4a",
+          "gain": 0.67
+        }
+      ]
     },
     "boss": {
       "bpm": 140,
       "bars": 24,
       "stems": [
-        { "file": "verdant-base.m4a", "gain": 0.64 },
-        { "file": "verdant-drive.m4a", "gain": 0.42 },
-        { "file": "verdant-peak.m4a", "gain": 0.38 }
+        {
+          "file": "verdant-base.m4a",
+          "gain": 0.64
+        },
+        {
+          "file": "verdant-drive.m4a",
+          "gain": 0.42
+        },
+        {
+          "file": "verdant-peak.m4a",
+          "gain": 0.38
+        }
       ]
+    }
+  },
+  "station": {
+    "landMinSpeed": 6,
+    "cues": {
+      "jump": {
+        "durationSec": 0.1,
+        "startHz": 490,
+        "endHz": 850,
+        "gain": 0.18,
+        "overtone": 0.14,
+        "peakAt": 0.16,
+        "noiseMix": 0,
+        "bus": "sfx",
+        "pitchCents": [0, 42]
+      },
+      "dash": {
+        "durationSec": 0.18,
+        "startHz": 760,
+        "endHz": 170,
+        "gain": 0.19,
+        "overtone": 0.12,
+        "peakAt": 0.12,
+        "noiseMix": 0.35,
+        "bus": "sfx",
+        "pitchCents": [0, -36]
+      },
+      "land": {
+        "durationSec": 0.1,
+        "startHz": 180,
+        "endHz": 65,
+        "gain": 0.17,
+        "overtone": 0.2,
+        "peakAt": 0.12,
+        "noiseMix": 0.25,
+        "bus": "sfx",
+        "pitchCents": [0, 35]
+      },
+      "shot": {
+        "durationSec": 0.075,
+        "startHz": 1380,
+        "endHz": 285,
+        "gain": 0.14,
+        "overtone": 0.35,
+        "peakAt": 0.08,
+        "noiseMix": 0.18,
+        "bus": "sfx",
+        "pitchCents": [0, -42, 35, -19]
+      },
+      "relay": {
+        "durationSec": 0.38,
+        "startHz": 390,
+        "endHz": 880,
+        "gain": 0.21,
+        "overtone": 0.2,
+        "peakAt": 0.3,
+        "noiseMix": 0,
+        "bus": "ui",
+        "pitchCents": [0]
+      },
+      "checkpoint": {
+        "durationSec": 0.24,
+        "startHz": 520,
+        "endHz": 780,
+        "gain": 0.18,
+        "overtone": 0.12,
+        "peakAt": 0.18,
+        "noiseMix": 0,
+        "bus": "ui",
+        "pitchCents": [0]
+      },
+      "fall": {
+        "durationSec": 0.28,
+        "startHz": 540,
+        "endHz": 90,
+        "gain": 0.18,
+        "overtone": 0.1,
+        "peakAt": 0.12,
+        "noiseMix": 0.13,
+        "bus": "sfx",
+        "pitchCents": [0]
+      },
+      "respawn": {
+        "durationSec": 0.32,
+        "startHz": 220,
+        "endHz": 660,
+        "gain": 0.18,
+        "overtone": 0.25,
+        "peakAt": 0.25,
+        "noiseMix": 0,
+        "bus": "sfx",
+        "pitchCents": [0]
+      },
+      "finish": {
+        "durationSec": 0.85,
+        "startHz": 420,
+        "endHz": 1050,
+        "gain": 0.23,
+        "overtone": 0.25,
+        "peakAt": 0.35,
+        "noiseMix": 0,
+        "bus": "ui",
+        "pitchCents": [0]
+      }
     }
   }
 }

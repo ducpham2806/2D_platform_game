@@ -1,0 +1,76 @@
+{
+  "scope": "Actual current-source VerdantAudio service in native WebAudio, trusted unlock click, isolated from game simulation/music. This verifies service lifecycle, not fullgameaction mapping or realdeviceaudio.",
+  "cases": [
+    {
+      "case": "preunlock dropped/noqueue",
+      "status": "PASS"
+    },
+    {
+      "case": "actualaudiblejump",
+      "status": "PASS",
+      "level": [
+        {
+          "context": 1,
+          "state": "running",
+          "rms": 0.06314065481306914,
+          "peak": 0.1281995326280594
+        }
+      ]
+    },
+    {
+      "case": "ninecuebuffers recorded (finish follows)",
+      "status": "PASS"
+    },
+    {
+      "case": "sfx0blocksaction, relayUIstillplays",
+      "status": "PASS"
+    },
+    {
+      "case": "ui0blocksresult, sfxstillplays",
+      "status": "PASS"
+    },
+    {
+      "case": "master0nosources/nonsignal",
+      "status": "PASS"
+    },
+    {
+      "case": "mutednosources",
+      "status": "PASS"
+    },
+    {
+      "case": "pausestop, resume notailreplay",
+      "status": "PASS"
+    },
+    {
+      "case": "finishsurvivesidle&120ms, endsnaturallythencontextsuspends",
+      "status": "PASS",
+      "source": 23
+    },
+    {
+      "case": "retrystopsfinish",
+      "status": "PASS"
+    },
+    {
+      "case": "backgroundAPIstopsfinishandsuspends/notailreplay",
+      "status": "PASS",
+      "nativeTabVisibility": "NOT VERIFIED"
+    },
+    {
+      "case": "mutemidfinishstops/noreplayunmute",
+      "status": "PASS"
+    },
+    {
+      "case": "onevoiceperid<=9, repeatedshotbounded, resetclears, onecontext",
+      "status": "PASS",
+      "peakActive": 9
+    }
+  ],
+  "audioConfigSha256": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034",
+  "recording": {
+    "path": "service-cues.webm",
+    "mime": "audio/webm;codecs=opus",
+    "bytes": 75350
+  },
+  "status": "PASS",
+  "errors": []
+}

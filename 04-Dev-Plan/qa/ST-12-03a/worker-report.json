@@ -1,0 +1,21 @@
+{
+  "baseline": "e46b92b",
+  "status": "PASS scoped18tests/typecheck/ESLint; browser/listening not verified",
+  "files": {
+    "03-Data/audio.json": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034",
+    "game/src/core/audio-config.ts": "972d28b72c764b1bbe696ad90e4987dda54f56f0cc5d06ed8ca570c03da1542e",
+    "game/src/logic/audio/station-feedback.ts": "ea0dd431d9cf7825407b19f38f4fe84ed5c555107f8eb0372894b8b75f6fe9de",
+    "game/src/prototype3d/main.ts": "4c2be2058bb37bec56bd7a07bc5b941876d80dc92ab2115581635cab2386cf6a",
+    "game/src/prototype3d/verdant-audio.ts": "b502ee32085187710f20997e26c968e0215023253c0684c1690bd4f12e3d76f7",
+    "game/tests/audio-config.test.ts": "a24833c4cff1a073e7c17d05bc4c36d2e5f78aa077f02b460b8a92e2e87b94fa",
+    "game/tests/station-feedback.test.ts": "3633ad354496c356d7a83ffbb4cb98f19da14992b6f5c5384ae23d7f86afe7e0",
+    "game/tests/station-audio.test.ts": "083e87146407c87dc99154ceb38f7f5f634f0aa98f5cf88c045e1344a7b85890"
+  },
+  "not_verified": [
+    "browser playback",
+    "human listening",
+    "device performance",
+    "LUFS",
+    "G1"
+  ]
+}

@@ -15,11 +15,12 @@
 - **Bị ảnh hưởng (downstream):** M10 Cài đặt và tiếp cận; M16 (cờ âm thanh trong nhật ký chơi thử); M17 (bộ nhớ đệm PWA); đặc tả Stage 2–4 (mỗi đòn mới cần cue).
 - **Phạm vi MVP:** Trạm phản lực và Prologue, Stage 1 (6 loại kẻ địch thường, Bramble Golem, Thorna gồm bản Thử thách), menu và các bảng HTML, màn Kết quả. Stage 2–4 dùng cùng khung, thêm id khi có đặc tả.
 - **Số liệu:** mọi số là `[PLACEHOLDER]` trừ khi ghi khác. Âm thanh không phụ thuộc cổng Prototype, nhưng độ dài cue bám thời gian báo trước, nên kiểm lại khi cổng đổi số (bộ kiểm tra mục 7.2 tự báo).
-- **Story:** Epic đề xuất `04-Dev-Plan/stories/EP-12-am-thanh.md` (mục 12).
+- **Story:** [Epic và trạng thái triển khai hiện hành](../04-Dev-Plan/stories/EP-12-am-thanh.md); mục 12 giữ phạm vi MVP đề xuất.
 
-## 0. Hiện trạng trước tài liệu này
+## 0. Hiện trạng trước tài liệu này (mốc lịch sử 14/11/2026)
 
-- **Trạng thái:** chưa tích hợp AudioService cho bản 3D.
+- **Mốc lịch sử 14/11:** chưa tích hợp AudioService cho bản 3D.
+- **Cập nhật triển khai 02/12/2026:** hai phòng prototype đã có VerdantAudio, âm Thorna/môi trường, năm bus, bảng âm lượng và nhạc theo ST-22-21…26. Khung AudioService/danh mục âm MVP đầy đủ vẫn chưa hoàn tất; tiến độ hiện hành ở `04-Dev-Plan/stories/EP-12-am-thanh.md`. ST-12-03a bổ sung âm hành động Trạm phản lực, không đổi trạng thái duyệt Draft của tài liệu.
 - **Đã có rung trên cảm ứng:** `navigator.vibrate(8)` khi chạm nút (`input/touch-overlay.ts`), tắt bằng `vibration` (mặc định bật, `logic/input/settings.ts`). Rung màn hình (camera shake) theo ba bậc ở `ui.json → feedback`.
 - **`WorldEvents`** (35 trường) đủ cho phần lớn chiến đấu, nhặt đồ, màn chơi, kỹ năng. Phần thiếu cho âm thanh:
   - Có ở tầng dưới nhưng chưa chuyển lên `WorldEvents`: `PlayerEvents.jumped`, `wallJumped`, `landed`, `dashed`; `BossEvents.attackStarted` (boss bắt đầu báo trước một đòn).

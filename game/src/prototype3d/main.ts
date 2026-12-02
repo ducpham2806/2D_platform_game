@@ -6,6 +6,7 @@ import {
   type ThornaStatus,
 } from '../core/thorna-arena-config';
 import { FixedStep } from '../logic/fixed-step';
+import { stationFeedback, stationFeedbackState } from '../logic/audio/station-feedback';
 import { PrototypeRoom, type Objective3, type RoomInput } from '../logic/prototype3d/room';
 import { ThornaRoom } from '../logic/prototype3d/thorna-room';
 import { bindAudioPanel, loadAudioSettings } from './audio-panel';
@@ -91,6 +92,7 @@ let arenaConfig: ThornaArenaConfig | undefined;
 let clock: FixedStep | undefined;
 let view: PrototypeView | undefined;
 let verdantAudio: VerdantAudio | undefined;
+let stationAudio: ReturnType<typeof parseAudioConfig>['station'];
 let toastUntil = 0;
 let lastObjective: Objective3 | undefined;
 let lastFrame = 0;
@@ -261,7 +263,18 @@ function frame(now: number) {
     for (let i = 0; i < steps; i++) {
       const controls = input.read((world.config.camera.yawDeg * Math.PI) / 180);
       if (arena) stepArena(arena, controls);
-      else world.step(controls);
+      else {
+        const before = stationFeedbackState(world);
+        world.step(controls);
+        if (stationAudio) {
+          for (const cue of stationFeedback(
+            before,
+            stationFeedbackState(world),
+            stationAudio.landMinSpeed,
+          ))
+            verdantAudio?.playStation(cue);
+        }
+      }
     }
 
     verdantAudio?.listenAt(world.position);
@@ -358,6 +371,7 @@ async function boot() {
     ]);
     const config = parsePrototype3d(raw);
     const audioConfig = parseAudioConfig(rawAudio);
+    stationAudio = audioConfig.station;
     const music = audioConfig.music;
     const audioSettings = loadAudioSettings(audioConfig);
     arenaConfig = arenaMode ? parseThornaArena(rawArena, config) : undefined;

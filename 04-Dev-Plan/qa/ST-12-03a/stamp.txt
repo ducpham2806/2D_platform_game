@@ -1,0 +1,13 @@
+ST-12-03a: source/build SHA-256, base e46b92b; worktree reviewed before commit.
+e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034  03-Data/audio.json
+972d28b72c764b1bbe696ad90e4987dda54f56f0cc5d06ed8ca570c03da1542e  game/src/core/audio-config.ts
+ea0dd431d9cf7825407b19f38f4fe84ed5c555107f8eb0372894b8b75f6fe9de  game/src/logic/audio/station-feedback.ts
+4c2be2058bb37bec56bd7a07bc5b941876d80dc92ab2115581635cab2386cf6a  game/src/prototype3d/main.ts
+b502ee32085187710f20997e26c968e0215023253c0684c1690bd4f12e3d76f7  game/src/prototype3d/verdant-audio.ts
+a24833c4cff1a073e7c17d05bc4c36d2e5f78aa077f02b460b8a92e2e87b94fa  game/tests/audio-config.test.ts
+3633ad354496c356d7a83ffbb4cb98f19da14992b6f5c5384ae23d7f86afe7e0  game/tests/station-feedback.test.ts
+083e87146407c87dc99154ceb38f7f5f634f0aa98f5cf88c045e1344a7b85890  game/tests/station-audio.test.ts
+8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12  game/public/assets/prototype3d/kai.glb
+b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e  game/public/assets/prototype3d/verdant-scenery.glb
+cd3749143a7de32c3835f531875dd0afef4b746531d7555a49a10532c4948940  game/dist/assets/index-Dqh1NtcG.js
+e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034  game/dist/data/audio.json

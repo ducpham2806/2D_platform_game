@@ -1,0 +1,23 @@
+{
+  "scope": "Actual nativeapp master-outputrecordings withmusic0,SFX1,UI1 and scriptedcontrols; samplepeak only, noLUFS,truepeak,humanlistening,deviceperformance acceptance",
+  "recordings": [
+    {
+      "mode": "pc",
+      "seconds": 22.92,
+      "sampleRate": 48000,
+      "channels": 2,
+      "samplePeak": 0.186309814453125,
+      "rms": 0.015270320696606589,
+      "nonzeroSamples": 198392
+    },
+    {
+      "mode": "touch",
+      "seconds": 20.52,
+      "sampleRate": 48000,
+      "channels": 2,
+      "samplePeak": 0.1776123046875,
+      "rms": 0.016535299526694566,
+      "nonzeroSamples": 271214
+    }
+  ]
+}

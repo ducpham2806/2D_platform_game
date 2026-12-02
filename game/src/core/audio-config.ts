@@ -17,12 +17,36 @@ export interface VerdantTone {
   noiseMix: number;
 }
 
+export const STATION_SOUNDS = [
+  'jump',
+  'dash',
+  'land',
+  'shot',
+  'relay',
+  'checkpoint',
+  'fall',
+  'respawn',
+  'finish',
+] as const;
+export type StationSound = (typeof STATION_SOUNDS)[number];
+
+export interface StationTone extends VerdantTone {
+  bus: 'sfx' | 'ui';
+  pitchCents: readonly number[];
+}
+
+export interface StationAudioConfig {
+  landMinSpeed: number;
+  cues: Record<StationSound, StationTone>;
+}
+
 export interface AudioConfig {
   defaults: AudioSettings;
   sliderSteps: number;
   sliderCurve: number;
   uiConfirm: VerdantTone;
   music: MusicConfig | undefined;
+  station: StationAudioConfig | undefined;
 }
 
 export interface MusicTrack {
@@ -103,6 +127,43 @@ function parseMusic(raw: unknown): MusicConfig {
   };
 }
 
+function parseStationAudio(raw: unknown): StationAudioConfig {
+  const station = obj(raw, 'audio.station');
+  const cues = obj(station.cues, 'audio.station.cues');
+  const maxDuration: Record<StationSound, number> = {
+    jump: 0.12,
+    dash: 0.25,
+    land: 0.18,
+    shot: 0.1,
+    relay: 0.6,
+    checkpoint: 0.4,
+    fall: 0.35,
+    respawn: 0.5,
+    finish: 1.2,
+  };
+  const parsed = {} as Record<StationSound, StationTone>;
+  for (const id of STATION_SOUNDS) {
+    const path = `audio.station.cues.${id}`;
+    const cue = obj(cues[id], path);
+    if (cue.bus !== 'sfx' && cue.bus !== 'ui')
+      throw new ConfigError(`${path}.bus: cần sfx hoặc ui`);
+    if (id === 'finish' && cue.bus !== 'ui')
+      throw new ConfigError(`${path}.bus: âm kết quả phải ở bus ui`);
+    const pitchCents = arr(cue.pitchCents, `${path}.pitchCents`).map((value, i) => {
+      const pitch = num(value, `${path}.pitchCents[${i}]`, { min: -1200 });
+      if (pitch > 1200) throw new ConfigError(`${path}.pitchCents[${i}]: phải ≤ 1200`);
+      return pitch;
+    });
+    if (pitchCents.length === 0)
+      throw new ConfigError(`${path}.pitchCents: cần ít nhất một biến thể`);
+    parsed[id] = { ...parseTone(cue, path, maxDuration[id]), bus: cue.bus, pitchCents };
+  }
+  return {
+    landMinSpeed: positiveNum(station.landMinSpeed, 'audio.station.landMinSpeed'),
+    cues: parsed,
+  };
+}
+
 export function parseAudioConfig(raw: unknown): AudioConfig {
   const spec = obj(raw, 'audio');
   const buses = obj(spec.buses, 'audio.buses');
@@ -133,6 +194,7 @@ export function parseAudioConfig(raw: unknown): AudioConfig {
     sliderCurve: positiveNum(mix.sliderCurve, 'audio.mix.sliderCurve'),
     uiConfirm: parseTone(spec.uiConfirm, 'audio.uiConfirm', 1),
     music: spec.music === undefined ? undefined : parseMusic(spec.music),
+    station: spec.station === undefined ? undefined : parseStationAudio(spec.station),
   };
 }
 
