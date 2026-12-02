@@ -12,6 +12,7 @@ import { ThornaSignals } from './thorna-signals';
 const MINT = 0x72f0db;
 const AMBER = 0xffbd6e;
 const RADIANS = Math.PI / 180;
+const LANDING_RADIUS = 0.53;
 
 function ring(radius: number, band: number, color: number) {
   const mesh = new THREE.Mesh(
@@ -158,14 +159,15 @@ export class PrototypeView {
   private readonly thorna?: ReturnType<typeof makeThorna>;
   private readonly verdantEffects: ReturnType<typeof makeTerrain>;
   private readonly shadow = playerShadow();
-  private readonly landing = ring(0.53, 0.035, MINT);
-  private readonly boltMeshes = new Map<number, THREE.Mesh>();
+  private readonly landing = ring(LANDING_RADIUS, 0.035, MINT);
+  private readonly boltVisuals = new Map<number, { mesh: THREE.Mesh; barrel: THREE.Vector3 }>();
   private readonly boltGeometry = new THREE.CylinderGeometry(0.035, 0.07, 0.55, 6);
   private readonly boltMaterial = new THREE.MeshBasicMaterial({ color: 0x8bffed });
   private readonly up = new THREE.Vector3(0, 1, 0);
   private readonly dir = new THREE.Vector3();
   private lastFalls = 0;
   private lastReset = true;
+  private courseFixtureTime: number | undefined;
 
   constructor(
     canvas: HTMLCanvasElement,
@@ -206,14 +208,20 @@ export class PrototypeView {
   }
 
   size(width: number, height: number) {
+    // Keep the last drawable surface and projection through transient collapsed layout.
+    if (!Number.isFinite(width) || !Number.isFinite(height) || width < 1 || height < 1) return;
     this.renderer.setPixelRatio(this.low ? 1 : Math.min(devicePixelRatio || 1, 1.6));
     this.renderer.setSize(width, height, false);
-    this.camera.aspect = width / Math.max(1, height);
+    this.camera.aspect = width / height;
     this.camera.updateProjectionMatrix();
   }
 
   reset() {
     this.lastReset = true;
+    this.actor.restartPose();
+    this.actor.resetShotFlash();
+    for (const { mesh } of this.boltVisuals.values()) mesh.removeFromParent();
+    this.boltVisuals.clear();
   }
 
   get thornaSnapshot() {
@@ -238,9 +246,10 @@ export class PrototypeView {
     return this.verdantEffects?.climate?.roofVentAngles;
   }
 
-  render(world: PrototypeRoom, dt: number, time: number, preview: boolean) {
+  render(world: PrototypeRoom, dt: number, time: number, preview: boolean, paused = false) {
     const arena = world instanceof ThornaRoom ? world : undefined;
-    const snap = this.lastReset || (this.lastFalls !== world.falls && world.respawnLeft <= 0);
+    const roomReset = this.lastReset;
+    const snap = roomReset || (this.lastFalls !== world.falls && world.respawnLeft <= 0);
     if (world.respawnLeft <= 0) this.lastFalls = world.falls;
     this.lastReset = false;
     this.actor.update(
@@ -248,9 +257,17 @@ export class PrototypeView {
       dt,
       snap,
       preview && !arena ? this.config.camera.yawDeg * RADIANS + 0.22 : undefined,
+      paused,
     );
-    this.follow(world, dt, snap, preview, arena?.boss.position);
-    this.updateFixtures(world, dt, time);
+    // Keep the last shot on Pause, but initialize the camera for a new run.
+    if (!paused || roomReset) this.follow(world, dt, snap, preview, arena?.boss.position);
+    if (this.course) {
+      // Jet markers and gate share the visual frame clock; paused RAFs do not move them.
+      const fixtureDt = paused ? 0 : Math.max(0, dt);
+      this.courseFixtureTime =
+        this.courseFixtureTime === undefined ? time : this.courseFixtureTime + fixtureDt;
+      this.updateFixtures(world, fixtureDt, this.courseFixtureTime, roomReset);
+    } else this.updateFixtures(world, dt, time, roomReset);
     this.updateBolts(world);
     if (arena && this.thorna) {
       this.verdantEffects?.water?.update(arena.elapsed);
@@ -304,13 +321,15 @@ export class PrototypeView {
     this.camera.lookAt(this.focus);
   }
 
-  private updateFixtures(world: PrototypeRoom, dt: number, time: number) {
+  private updateFixtures(world: PrototypeRoom, dt: number, time: number, roomReset: boolean) {
     const pulse = 0.78 + Math.sin(time * 3.4) * 0.19;
     if (this.course) {
       const { gate, relay, checkpoints, exit } = this.course;
       const active = world.relayPowered;
       const open = active ? this.config.gate.height + 0.15 : 0;
-      gate.block.position.y += (open - gate.block.position.y) * (1 - Math.exp(-12 * dt));
+      // A new room restores collision immediately; only live relay activation should ease.
+      if (roomReset) gate.block.position.y = open;
+      else gate.block.position.y += (open - gate.block.position.y) * (1 - Math.exp(-12 * dt));
       relay.decoration.rotation.y = time * 1.6;
       relay.decoration.rotation.x = 0.16 * Math.sin(time * 2.2);
       relay.body.material.color.setHex(active ? MINT : AMBER);
@@ -324,14 +343,40 @@ export class PrototypeView {
       exit.outline.material.opacity = pulse;
     }
 
-    const landing = world.landingY;
+    const landing = world.landingPlatform;
     const p = world.position;
     this.landing.visible = landing !== undefined && !world.grounded && world.respawnLeft <= 0;
     this.shadow.visible = landing !== undefined && world.respawnLeft <= 0;
     if (landing !== undefined) {
-      this.shadow.position.set(p.x, landing + 0.018, p.z);
-      this.shadow.material.opacity = 1 - Math.min(0.68, (p.y - landing) * 0.22);
-      this.landing.position.set(p.x, landing + 0.021, p.z);
+      // A partial contact still supports Kai; keep the cue centered on the deck surface.
+      const x = THREE.MathUtils.clamp(
+        p.x,
+        landing.x - landing.width / 2,
+        landing.x + landing.width / 2,
+      );
+      const z = THREE.MathUtils.clamp(
+        p.z,
+        landing.z - landing.depth / 2,
+        landing.z + landing.depth / 2,
+      );
+      this.shadow.position.set(x, landing.y + 0.018, z);
+      this.shadow.material.opacity = 1 - Math.min(0.68, (p.y - landing.y) * 0.22);
+      // In the Jet course, keep the full landing cue on supported ground. The
+      // shadow still marks Kai's actual contact projection near an edge.
+      let cueX = x;
+      let cueZ = z;
+      let radius = LANDING_RADIUS;
+      if (this.course && this.landing.visible) {
+        const halfWidth = landing.width / 2;
+        const halfDepth = landing.depth / 2;
+        radius = Math.min(radius, halfWidth, halfDepth);
+        const travelX = halfWidth - radius;
+        const travelZ = halfDepth - radius;
+        cueX = landing.x + THREE.MathUtils.clamp(p.x - landing.x, -travelX, travelX);
+        cueZ = landing.z + THREE.MathUtils.clamp(p.z - landing.z, -travelZ, travelZ);
+      }
+      this.landing.scale.setScalar(radius / LANDING_RADIUS);
+      this.landing.position.set(cueX, landing.y + 0.021, cueZ);
       this.landing.material.opacity = pulse;
     }
   }
@@ -340,23 +385,26 @@ export class PrototypeView {
     const ids = new Set<number>();
     for (const bolt of world.bolts) {
       ids.add(bolt.id);
-      let mesh = this.boltMeshes.get(bolt.id);
-      if (!mesh) {
-        mesh = new THREE.Mesh(this.boltGeometry, this.boltMaterial);
+      let visual = this.boltVisuals.get(bolt.id);
+      if (!visual) {
+        const mesh = new THREE.Mesh(this.boltGeometry, this.boltMaterial);
+        // Capture the barrel once: turning or moving Kai must not pull an existing bolt.
+        visual = { mesh, barrel: this.actor.barrel };
         this.scene.add(mesh);
-        this.boltMeshes.set(bolt.id, mesh);
+        this.boltVisuals.set(bolt.id, visual);
       }
+      const { mesh, barrel } = visual;
       const { x, y, z } = bolt.position;
       const start = Math.max(0, 1 - (this.config.shotLifetimeSec - bolt.remaining) * 14);
       mesh.position.set(x, y, z);
-      if (start > 0) mesh.position.lerp(this.actor.barrel, start);
+      if (start > 0) mesh.position.lerp(barrel, start);
       this.dir.set(bolt.velocity.x, bolt.velocity.y, bolt.velocity.z).normalize();
       mesh.quaternion.setFromUnitVectors(this.up, this.dir);
     }
-    for (const [id, mesh] of this.boltMeshes) {
+    for (const [id, { mesh }] of this.boltVisuals) {
       if (ids.has(id)) continue;
       mesh.removeFromParent();
-      this.boltMeshes.delete(id);
+      this.boltVisuals.delete(id);
     }
   }
 }

@@ -1,3 +1,4 @@
+import { isObject } from '../core/json-check';
 import type { ThornaAttack } from '../core/thorna-arena-config';
 import type { Objective3, PrototypeRoom } from '../logic/prototype3d/room';
 import { ThornaRoom, type ThornaOutcome, type ThornaPhase } from '../logic/prototype3d/thorna-room';
@@ -63,6 +64,14 @@ export function roomFrameMetrics(stats: FrameStats): RoomFrameMetrics {
   };
 }
 
+type RoomViewport = { width: number; height: number; dpr: number };
+
+const readViewport = (): RoomViewport => ({
+  width: innerWidth,
+  height: innerHeight,
+  dpr: devicePixelRatio,
+});
+
 interface RoomReport {
   version: 1;
   page: MeasuredPage;
@@ -71,7 +80,7 @@ interface RoomReport {
   quality: 'low' | 'default';
   art: 'gray' | 'glb' | 'fallback';
   navigation: string | undefined;
-  viewport: { width: number; height: number; dpr: number };
+  viewport: RoomViewport;
   browser: string;
   metrics: RoomFrameMetrics & { loadMs: number | null };
   run: {
@@ -106,9 +115,49 @@ export function roomCapture(now: Date, artifact: string | undefined): RoomCaptur
   };
 }
 
+function isNonnegativeNumber(value: unknown) {
+  return typeof value === 'number' && Number.isFinite(value) && value >= 0;
+}
+
+function isNumberOrNull(value: unknown) {
+  return value === null || isNonnegativeNumber(value);
+}
+
+// A local report may outlive a previous build or be partially restored.
+// Validate the fields read by the dialog; preserve the rest of a valid v1 export.
+function isSavedReport(value: unknown, page: MeasuredPage): value is RoomReport {
+  if (!isObject(value) || value.version !== 1 || value.page !== page) return false;
+  const { metrics, run, feedback } = value;
+  if (!isObject(metrics) || !isObject(run) || !isNumberOrNull(metrics.loadMs)) return false;
+  for (const field of ['fpsAverage', 'fpsMedian', 'fpsMedianUpperBound']) {
+    if (metrics[field] !== undefined && !isNumberOrNull(metrics[field])) return false;
+  }
+  if (page === 'thorna-arena') {
+    const { arena } = run;
+    if (!isObject(arena) || ![1, 2, 3].some((phase) => phase === arena.phase)) return false;
+    if (
+      !Array.isArray(arena.warningCues) ||
+      !arena.warningCues.every((cue) => typeof cue === 'string')
+    )
+      return false;
+  } else if (run.arena !== undefined || !isNonnegativeNumber(run.falls)) {
+    return false;
+  }
+  return (
+    feedback === undefined ||
+    (isObject(feedback) &&
+      feedbackByPage[page].every(
+        (key) => feedback[key] === undefined || typeof feedback[key] === 'string',
+      ))
+  );
+}
+
 export class RoomMeasurement {
   private stats = new FrameStats(1000 / 30, Infinity);
   private prevFrame: number | undefined;
+  private firstEligibleFrame = 0;
+  private layoutViewport: RoomViewport | undefined;
+  private sampledViewport: RoomViewport | undefined;
   private loadMs: number | undefined;
   private fallback = false;
   private readonly warningCues = new Set<ThornaAttack>();
@@ -140,13 +189,26 @@ export class RoomMeasurement {
     this.loadMs ??= performance.now();
   }
 
+  recordViewport() {
+    const viewport = readViewport();
+    if (
+      [viewport.width, viewport.height, viewport.dpr].every(Number.isFinite) &&
+      viewport.width >= 1 &&
+      viewport.height >= 1 &&
+      viewport.dpr > 0
+    )
+      this.layoutViewport = viewport;
+  }
+
   breakFrames() {
     this.prevFrame = undefined;
+    this.firstEligibleFrame = performance.now();
   }
 
   restart() {
     this.breakFrames();
     this.stats = new FrameStats(1000 / 30, Infinity);
+    this.sampledViewport = undefined;
     this.warningCues.clear();
     for (const section of ['cross', 'relay', 'ridge', 'exit'] as const)
       this.fallsBySection[section] = 0;
@@ -157,7 +219,19 @@ export class RoomMeasurement {
       this.breakFrames();
       return;
     }
-    if (this.prevFrame !== undefined) this.stats.add(now - this.prevFrame);
+    // RAF timestamps are shared across callbacks and may predate the phase event.
+    // Neither those callbacks nor a backward timestamp may seed a measured interval.
+    if (
+      !Number.isFinite(now) ||
+      now < this.firstEligibleFrame ||
+      (this.prevFrame !== undefined && now <= this.prevFrame)
+    )
+      return;
+    if (this.prevFrame !== undefined) {
+      const frames = this.stats.frames;
+      this.stats.add(now - this.prevFrame);
+      if (this.stats.frames !== frames) this.sampledViewport = this.layoutViewport;
+    }
     this.prevFrame = now;
   }
 
@@ -178,9 +252,8 @@ export class RoomMeasurement {
     try {
       const copy = localStorage.getItem(this.storageKey);
       if (!copy) return undefined;
-      const report = JSON.parse(copy) as RoomReport;
-      if (report.version === 1 && report.page === this.page && report.metrics && report.run)
-        return report;
+      const report: unknown = JSON.parse(copy);
+      if (isSavedReport(report, this.page)) return report;
     } catch {
       // The textarea remains available when storage is blocked or the copy cannot be read.
     }
@@ -198,7 +271,9 @@ export class RoomMeasurement {
 
   openSaved() {
     const report = this.savedReport;
-    if (report) this.showReport(report);
+    if (!report) return false;
+    this.showReport(report, true);
+    return true;
   }
 
   open(world: PrototypeRoom) {
@@ -216,7 +291,7 @@ export class RoomMeasurement {
       quality: this.low ? 'low' : 'default',
       art: this.gray ? 'gray' : this.fallback ? 'fallback' : 'glb',
       navigation: navigation?.type,
-      viewport: { width: innerWidth, height: innerHeight, dpr: devicePixelRatio },
+      viewport: this.sampledViewport ?? readViewport(),
       browser: navigator.userAgent,
       metrics,
       run: {
@@ -239,7 +314,7 @@ export class RoomMeasurement {
     });
   }
 
-  private showReport(report: RoomReport) {
+  private showReport(report: RoomReport, fromStorage = false) {
     const feedbackFields = roomFeedbackFields(report.page);
     const dialog = document.querySelector<HTMLDialogElement>('#measure-dialog')!;
     const form = document.querySelector<HTMLFormElement>('#measure-form')!;
@@ -262,20 +337,22 @@ export class RoomMeasurement {
     const saved = report.feedback;
     let latestFeedback = saved;
     let submissionId = report.submissionId;
-    status.hidden = !saved;
-    output.parentElement!.hidden = !saved;
+    // Older saved V1 reports may predate optional feedback, but are still exportable.
+    status.hidden = !fromStorage;
+    status.textContent = fromStorage ? 'Đã mở bản lưu trên trình duyệt.' : '';
+    output.parentElement!.hidden = !fromStorage;
+    output.value = fromStorage ? JSON.stringify(report) : '';
     if (saved) {
       for (const name of feedbackFields) {
         const field = form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
         field.value = saved[name] ?? '';
       }
-      status.textContent = 'Đã mở bản lưu trên trình duyệt.';
-      output.value = JSON.stringify(report);
     }
     document.querySelector<HTMLButtonElement>('#measure-close')!.onclick = () => dialog.close();
-    form.onsubmit = async (event) => {
+    const stillShown = () => dialog.open && form.onsubmit === submit;
+    const submit = async (event: SubmitEvent) => {
       event.preventDefault();
-      if (button.disabled) return;
+      if (!stillShown() || button.disabled) return;
       const feedback = roomFeedback(report.page, new FormData(form));
       if (
         !submissionId ||
@@ -311,15 +388,19 @@ export class RoomMeasurement {
           body: json,
         });
         if (response.status !== 201) throw new Error('Máy chủ chưa nhận báo cáo');
-        status.textContent = 'Đã lưu kết quả trên máy chạy bản thử.';
+        if (stillShown()) status.textContent = 'Đã lưu kết quả trên máy chạy bản thử.';
       } catch {
+        if (!stillShown()) return;
         status.textContent = savedLocally
           ? 'Đã lưu trên trình duyệt. Hãy sao chép dữ liệu bên dưới hoặc gửi lại qua Wi-Fi.'
           : 'Chưa lưu được qua Wi-Fi. Hãy sao chép dữ liệu bên dưới.';
       } finally {
-        button.disabled = false;
+        if (stillShown()) button.disabled = false;
       }
     };
+    // This opening owns its own Save button and asynchronous status updates.
+    button.disabled = false;
+    form.onsubmit = submit;
     dialog.showModal();
   }
 }

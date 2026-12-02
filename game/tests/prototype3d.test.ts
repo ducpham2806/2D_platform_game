@@ -60,6 +60,27 @@ describe('Phòng thử 3D', () => {
     expect(ahead.shots).toBe(1);
   });
 
+  it('dự báo mặt đáp dựa vào cùng phần chân chồng lên mép sàn', () => {
+    const p = config.platforms.find(({ id }) => id === 'runway')!;
+    const edge = p.x + p.width / 2;
+    const world = new PrototypeRoom(config);
+    Object.assign(world.position, { x: edge + config.radius * 0.25, y: p.y + 0.04, z: p.z });
+    world.grounded = false;
+    world.velocity.y = -4;
+    expect(world.landingPlatform).toBe(p);
+    world.step(STILL_3D);
+    expect(world.position.y).toBe(p.y);
+    expect(world.grounded).toBe(true);
+
+    Object.assign(world.position, { x: edge + config.radius * 0.75, y: p.y + 0.04, z: p.z });
+    world.grounded = false;
+    world.velocity.y = -4;
+    expect(world.landingPlatform).toBeUndefined();
+    world.step(STILL_3D);
+    expect(world.grounded).toBe(false);
+    expect(world.position.y).toBeLessThan(p.y);
+  });
+
   it('tia chạm vách ở đúng khoảng trên đoạn, kể cả tia nhanh hơn bề dày vách', () => {
     const box = wallBounds({ x: 0, y: 0, z: 0, width: 1, depth: 0.1, height: 2 });
     expect(segmentHit({ x: 0, y: 1, z: 2 }, { x: 0, y: 1, z: -2 }, box)).toBeCloseTo(0.4875);

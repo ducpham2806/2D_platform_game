@@ -109,8 +109,8 @@ export class PrototypeRoom {
     return Math.hypot(this.velocity.x, this.velocity.z) > 0.36 ? 'Run' : 'Idle';
   }
 
-  get landingY(): number | undefined {
-    return platformUnder(this.position, this.config.platforms)?.y;
+  get landingPlatform() {
+    return platformUnder(this.position, this.config.platforms, this.config.radius * 0.5);
   }
 
   get aimingAtRelay(): boolean {
@@ -199,9 +199,7 @@ export class PrototypeRoom {
     const descending = this.velocity.y <= 0;
     this.velocity.y = Math.max(-c.maxFallSpeed, this.velocity.y - c.gravity * dt);
     const to = from + this.velocity.y * dt;
-    const floor = descending
-      ? platformUnder(this.position, c.platforms, c.radius * 0.5)
-      : undefined;
+    const floor = descending ? this.landingPlatform : undefined;
     if (floor && to <= floor.y + EPS) {
       if (!this.grounded) this.landCue = 0.16;
       this.grounded = true;

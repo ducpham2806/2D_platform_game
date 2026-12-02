@@ -5,3 +5,6 @@ coverage
 package-lock.json
 # Bản đồ do Tiled ghi ra (Tiled tự định dạng lại mỗi lần lưu)
 maps/*.json
+
+# Báo cáo asset do CI sinh, không phải mã nguồn.
+/.prototype3d-playtests/assets/report.json

@@ -109,7 +109,7 @@ export class KaiActor {
     }
   }
 
-  update(world: PrototypeRoom, dt: number, snap: boolean, previewYaw?: number) {
+  update(world: PrototypeRoom, dt: number, snap: boolean, previewYaw?: number, rigPaused = false) {
     const p = world.position;
     this.root.position.set(p.x, p.y, p.z);
     const yaw = previewYaw ?? Math.atan2(world.facing.x, world.facing.z);
@@ -123,13 +123,30 @@ export class KaiActor {
       this.actions.get(clip)?.reset().fadeIn(0.085).play();
       this.current = clip;
     }
-    this.mixer?.update(dt);
+    // Pause only the authored pose clock; the muzzle cue keeps its existing lifetime.
+    if (!rigPaused) this.mixer?.update(dt);
     if (world.shots > this.previousShots) this.flashTime = 0.09;
     this.previousShots = world.shots;
     this.flashTime = Math.max(0, this.flashTime - dt);
     this.flash.visible = this.flashTime > 0;
     this.flash.material.opacity = this.flashTime / 0.09;
     this.root.visible = world.respawnLeft <= 0;
+  }
+
+  resetShotFlash() {
+    // A new room starts its shot counter at zero, even before its first render.
+    this.previousShots = 0;
+    this.flashTime = 0;
+    this.flash.visible = false;
+  }
+
+  restartPose() {
+    // Start a fresh Idle blend, not the pose or scheduled fades of the previous run.
+    const idle = this.actions.get('Idle');
+    if (!idle) return;
+    this.mixer?.stopAllAction();
+    idle.reset().setEffectiveWeight(1).play();
+    this.current = 'Idle';
   }
 
   get barrel(): THREE.Vector3 {

@@ -25,7 +25,7 @@
       <p>Trên điện thoại, dùng link Wi-Fi của bản đo.</p>
     </main>
     <main class="lab" id="prototype-room" aria-label="Phòng thử 3D">
-      <canvas id="viewport" aria-label="Tuyến vượt chướng ngại của Kai"></canvas>
+      <canvas id="viewport" aria-label="Tuyến vượt chướng ngại của Kai" tabindex="-1"></canvas>
       <div class="shade" aria-hidden="true"></div>
       <header class="hud">
         <div class="brand">
@@ -36,7 +36,10 @@
           </div>
         </div>
         <div class="stats" id="live-stats" hidden>
-          <div class="stat"><span>ĐỒNG HỒ</span><output id="time">00:00</output></div>
+          <div class="stat">
+            <span id="time-label">ĐỒNG HỒ</span>
+            <output id="time" role="timer" aria-labelledby="time-label">00:00</output>
+          </div>
           <div class="stat" id="checkpoint-stat">
             <span>CHECKPOINT</span><output id="checkpoints">0/2</output>
           </div>
@@ -81,8 +84,8 @@
           <button class="secondary" type="button" id="audio-open" aria-haspopup="dialog" hidden>
             Âm thanh
           </button>
-          <button class="secondary" type="button" id="audio-quick" aria-label="Tắt tiếng" hidden>
-            Âm thanh: Bật
+          <button class="secondary" type="button" id="audio-quick" hidden>
+            Tắt tiếng<span id="audio-quick-state" aria-hidden="true"> · Không</span>
           </button>
           <button class="secondary" type="button" id="measure-open" hidden>Kết quả đo</button>
           <button class="secondary" type="button" id="measure-saved" hidden>Kết quả đã lưu</button>
