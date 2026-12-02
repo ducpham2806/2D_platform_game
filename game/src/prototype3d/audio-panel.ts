@@ -28,6 +28,7 @@ export function bindAudioPanel(
   const quick = document.querySelector<HTMLButtonElement>('#audio-quick')!;
   const mute = document.querySelector<HTMLInputElement>('#audio-muted')!;
   const storageStatus = document.querySelector<HTMLElement>('#audio-storage-status')!;
+  const levelFeedback = document.querySelector<HTMLElement>('#audio-level-feedback')!;
   const sampleCues = { ...samples, ui: config.uiConfirm };
   let settings = initialSettings;
 
@@ -56,17 +57,48 @@ export function bindAudioPanel(
   for (const slider of dialog.querySelectorAll<HTMLInputElement>('input[data-audio-bus]')) {
     const bus = slider.dataset.audioBus as 'master' | 'music' | SampleBus;
     const readout = dialog.querySelector<HTMLOutputElement>(`output[for="${slider.id}"]`)!;
+    const row = slider.closest('.audio-level')!;
+    const decrease = row.querySelector<HTMLButtonElement>('[data-audio-step="-1"]')!;
+    const increase = row.querySelector<HTMLButtonElement>('[data-audio-step="1"]')!;
+    const label = slider.labels![0]!.textContent!;
     slider.max = String(config.sliderSteps);
-    slider.value = readout.value = String(Math.round(settings[bus] * config.sliderSteps));
-    slider.addEventListener('input', () => {
-      readout.value = slider.value;
-      settings = { ...settings, [bus]: slider.valueAsNumber / config.sliderSteps };
+
+    function showLevel(level: number) {
+      slider.value = String(level);
+      readout.value = `${level} / ${config.sliderSteps}`;
+      slider.setAttribute('aria-valuetext', `${level} trên ${config.sliderSteps}`);
+      // Keep boundary buttons focusable so reaching 0/max does not discard focus.
+      decrease.setAttribute('aria-disabled', String(level === 0));
+      increase.setAttribute('aria-disabled', String(level === config.sliderSteps));
+    }
+
+    function applyLevel(level: number) {
+      showLevel(level);
+      settings = { ...settings, [bus]: level / config.sliderSteps };
       audio.setSettings(settings);
-    });
-    slider.addEventListener('change', () => {
+    }
+
+    function commitLevel() {
       save();
       if (bus !== 'master' && bus !== 'music') audio.playPreview(bus, sampleCues[bus]);
-    });
+    }
+
+    showLevel(Math.round(settings[bus] * config.sliderSteps));
+    slider.addEventListener('input', () => applyLevel(slider.valueAsNumber));
+    slider.addEventListener('change', commitLevel);
+    for (const button of [decrease, increase]) {
+      button.addEventListener('click', () => {
+        const current = slider.valueAsNumber;
+        const next = Math.max(
+          0,
+          Math.min(config.sliderSteps, current + Number(button.dataset.audioStep)),
+        );
+        if (next === current) return;
+        applyLevel(next);
+        levelFeedback.textContent = `${label}: ${next} trên ${config.sliderSteps}`;
+        commitLevel();
+      });
+    }
   }
 
   showMuteState();

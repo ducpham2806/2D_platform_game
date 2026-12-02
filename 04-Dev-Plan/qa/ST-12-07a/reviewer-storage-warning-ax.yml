@@ -1,0 +1,30 @@
+- dialog "Âm thanh":
+  - heading "Âm thanh" [level=2]
+  - button "Đóng"
+  - text: Tổng
+  - button "Giảm âm lượng Tổng": −
+  - slider "Tổng": "1"
+  - button "Tăng âm lượng Tổng": +
+  - text: Nhạc
+  - button "Giảm âm lượng Nhạc": −
+  - slider "Nhạc": "7"
+  - button "Tăng âm lượng Nhạc": +
+  - text: Hiệu ứng
+  - button "Giảm âm lượng Hiệu ứng": −
+  - slider "Hiệu ứng": "9"
+  - button "Tăng âm lượng Hiệu ứng": +
+  - text: Cảnh báo đòn boss
+  - button "Giảm âm lượng Cảnh báo đòn boss": −
+  - slider "Cảnh báo đòn boss": "10"
+  - button "Tăng âm lượng Cảnh báo đòn boss" [disabled]: +
+  - text: Giao diện
+  - button "Giảm âm lượng Giao diện": −
+  - slider "Giao diện": "8"
+  - button "Tăng âm lượng Giao diện": +
+  - checkbox "Tắt tiếng"
+  - text: Tắt tiếng
+  - paragraph: Dùng nút − / +, hoặc phím ← / → khi chọn thanh trượt.
+  - paragraph: Âm báo có thể trễ với tai nghe Bluetooth. Hãy quan sát cả tín hiệu trên màn hình.
+  - paragraph: Trên iPhone/iPad, nếu không nghe thấy âm thanh, hãy kiểm tra chế độ im lặng và âm lượng của máy.
+  - status: "Tổng: 1 trên 10"
+  - status: Không thể lưu cài đặt. Mức âm lượng vẫn áp dụng trong phiên này.

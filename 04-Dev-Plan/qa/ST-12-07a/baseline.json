@@ -1,0 +1,1036 @@
+{
+  "cases": [
+    {
+      "input": "pc",
+      "before": {
+        "phase": "ready",
+        "open": true,
+        "focus": "Đóng",
+        "sliders": [
+          {
+            "id": "volume-master",
+            "max": "10",
+            "value": "10",
+            "label": "Tổng"
+          },
+          {
+            "id": "volume-music",
+            "max": "10",
+            "value": "7",
+            "label": "Nhạc"
+          },
+          {
+            "id": "volume-sfx",
+            "max": "10",
+            "value": "9",
+            "label": "Hiệu ứng"
+          },
+          {
+            "id": "volume-alert",
+            "max": "10",
+            "value": "10",
+            "label": "Cảnh báo đòn boss"
+          },
+          {
+            "id": "volume-ui",
+            "max": "10",
+            "value": "8",
+            "label": "Giao diện"
+          }
+        ],
+        "stepButtons": 0,
+        "storageRole": "status"
+      },
+      "tabs": [
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-master"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-music"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-sfx"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-alert"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-ui"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "audio-muted"
+        },
+        {
+          "inside": false,
+          "tag": "BODY",
+          "id": ""
+        },
+        {
+          "inside": true,
+          "tag": "BUTTON",
+          "id": ""
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-master"
+        }
+      ],
+      "after": {
+        "phase": "ready",
+        "focus": "audio-open"
+      },
+      "pausedAfter": {
+        "phase": "paused",
+        "focus": "audio-open"
+      },
+      "toggle": {
+        "name": "Tắt tiếng",
+        "pressed": "true",
+        "text": "Âm thanh: Tắt"
+      },
+      "ax": [
+        {
+          "role": "dialog",
+          "name": "Âm thanh",
+          "properties": [
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "modal",
+              "value": {
+                "type": "boolean",
+                "value": true
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 119,
+                    "idref": "audio-title",
+                    "text": "Âm thanh"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Tổng",
+          "value": 10,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "10"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 122,
+                    "text": "Tổng"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Nhạc",
+          "value": 7,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "7"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 128,
+                    "text": "Nhạc"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Hiệu ứng",
+          "value": 9,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "9"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 134,
+                    "text": "Hiệu ứng"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Cảnh báo đòn boss",
+          "value": 10,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "10"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 140,
+                    "text": "Cảnh báo đòn boss"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Giao diện",
+          "value": 8,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "8"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 146,
+                    "text": "Giao diện"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "checkbox",
+          "name": "Tắt tiếng",
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "checked",
+              "value": {
+                "type": "tristate",
+                "value": "false"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 151,
+                    "text": "Tắt tiếng"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "input": "touch",
+      "before": {
+        "phase": "ready",
+        "open": true,
+        "focus": "Đóng",
+        "sliders": [
+          {
+            "id": "volume-master",
+            "max": "10",
+            "value": "10",
+            "label": "Tổng"
+          },
+          {
+            "id": "volume-music",
+            "max": "10",
+            "value": "7",
+            "label": "Nhạc"
+          },
+          {
+            "id": "volume-sfx",
+            "max": "10",
+            "value": "9",
+            "label": "Hiệu ứng"
+          },
+          {
+            "id": "volume-alert",
+            "max": "10",
+            "value": "10",
+            "label": "Cảnh báo đòn boss"
+          },
+          {
+            "id": "volume-ui",
+            "max": "10",
+            "value": "8",
+            "label": "Giao diện"
+          }
+        ],
+        "stepButtons": 0,
+        "storageRole": "status"
+      },
+      "tabs": [
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-master"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-music"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-sfx"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-alert"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-ui"
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "audio-muted"
+        },
+        {
+          "inside": false,
+          "tag": "BODY",
+          "id": ""
+        },
+        {
+          "inside": true,
+          "tag": "BUTTON",
+          "id": ""
+        },
+        {
+          "inside": true,
+          "tag": "INPUT",
+          "id": "volume-master"
+        }
+      ],
+      "after": {
+        "phase": "ready",
+        "focus": "audio-open"
+      },
+      "pausedAfter": {
+        "phase": "paused",
+        "focus": "audio-open"
+      },
+      "toggle": {
+        "name": "Tắt tiếng",
+        "pressed": "true",
+        "text": "Âm thanh: Tắt"
+      },
+      "ax": [
+        {
+          "role": "dialog",
+          "name": "Âm thanh",
+          "properties": [
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "modal",
+              "value": {
+                "type": "boolean",
+                "value": true
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 120,
+                    "idref": "audio-title",
+                    "text": "Âm thanh"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Tổng",
+          "value": 10,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "10"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 123,
+                    "text": "Tổng"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Nhạc",
+          "value": 7,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "7"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 129,
+                    "text": "Nhạc"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Hiệu ứng",
+          "value": 9,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "9"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 135,
+                    "text": "Hiệu ứng"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Cảnh báo đòn boss",
+          "value": 10,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "10"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 141,
+                    "text": "Cảnh báo đòn boss"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "slider",
+          "name": "Giao diện",
+          "value": 8,
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "settable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "orientation",
+              "value": {
+                "type": "token",
+                "value": "horizontal"
+              }
+            },
+            {
+              "name": "valuemin",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            {
+              "name": "valuemax",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            {
+              "name": "valuetext",
+              "value": {
+                "type": "string",
+                "value": "8"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 147,
+                    "text": "Giao diện"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "role": "checkbox",
+          "name": "Tắt tiếng",
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "checked",
+              "value": {
+                "type": "tristate",
+                "value": "false"
+              }
+            },
+            {
+              "name": "labelledby",
+              "value": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 152,
+                    "text": "Tắt tiếng"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+ST-12-07a Worker evidence
+Baseline commit: 77c681add3556133e8a38b615b770988bfcd735d
+Actual browser + native AX, 5/5 PASS; fixtures explicitly listed in report.json.
+Source SHA-256:
+7f9d5cf85c0d0de1dc5be5e6a3877efb9dc88b0615bf9692e0aabf6da1c0b82d  game/index.html
+26885cdd130b027aef5c6952adfedddf937881c2e3a0891c64657ddd65773afa  game/src/prototype3d/audio-panel.ts
+e3fd6b9009855b4416499c06db01a476a93b01cd148c405bc4ded8bfc84d25b3  game/src/prototype3d/style.css
+b854dbc59e32874f0acd7e69395cbd622cdddd78d4da643b81b3e5d691104507  04-Dev-Plan/qa/ST-12-07a/check.mjs
+Built index SHA-256: 2ef995bb6ce6fa28cf6dc96b8c8aff7550eba096fb386f69c855413cc7deea46

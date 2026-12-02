@@ -1,0 +1,82 @@
+{
+  "dom": {
+    "value": "9",
+    "valuetext": "9 trên 10",
+    "html": "<input id=\"volume-master\" data-audio-bus=\"master\" type=\"range\" min=\"0\" step=\"1\" max=\"10\" aria-valuetext=\"9 trên 10\">"
+  },
+  "nativeAX": {
+    "role": {
+      "type": "role",
+      "value": "slider"
+    },
+    "name": "Tổng",
+    "value": {
+      "type": "number",
+      "value": 9
+    },
+    "properties": [
+      {
+        "name": "invalid",
+        "value": {
+          "type": "token",
+          "value": "false"
+        }
+      },
+      {
+        "name": "focusable",
+        "value": {
+          "type": "booleanOrUndefined",
+          "value": true
+        }
+      },
+      {
+        "name": "settable",
+        "value": {
+          "type": "booleanOrUndefined",
+          "value": true
+        }
+      },
+      {
+        "name": "orientation",
+        "value": {
+          "type": "token",
+          "value": "horizontal"
+        }
+      },
+      {
+        "name": "valuemin",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      {
+        "name": "valuemax",
+        "value": {
+          "type": "number",
+          "value": 10
+        }
+      },
+      {
+        "name": "valuetext",
+        "value": {
+          "type": "string",
+          "value": "9"
+        }
+      },
+      {
+        "name": "labelledby",
+        "value": {
+          "type": "nodeList",
+          "relatedNodes": [
+            {
+              "backendDOMNodeId": 54,
+              "text": "Tổng"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "interpretation": "Authored aria-valuetext and native numeric AX value/range are recorded separately; no real screen-reader speech has been verified."
+}

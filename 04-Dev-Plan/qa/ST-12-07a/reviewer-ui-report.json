@@ -1,0 +1,1829 @@
+{
+  "scope": "Native Chromium PC/Pixel7-emulated UI and AX data; no realphone/screenreader/gamepad/G1/artapproval claim.",
+  "sources": {
+    "game/index.html": "7f9d5cf85c0d0de1dc5be5e6a3877efb9dc88b0615bf9692e0aabf6da1c0b82d",
+    "game/src/prototype3d/audio-panel.ts": "26885cdd130b027aef5c6952adfedddf937881c2e3a0891c64657ddd65773afa",
+    "game/src/prototype3d/style.css": "e3fd6b9009855b4416499c06db01a476a93b01cd148c405bc4ded8bfc84d25b3",
+    "game/src/prototype3d/main.ts": "4c2be2058bb37bec56bd7a07bc5b941876d80dc92ab2115581635cab2386cf6a",
+    "game/src/prototype3d/input.ts": "bcafcb87b7bcbef58608503142d7b5a740f6c1a8a9a0dce3e00c1b0cbeef183a",
+    "game/src/prototype3d/verdant-audio.ts": "b502ee32085187710f20997e26c968e0215023253c0684c1690bd4f12e3d76f7"
+  },
+  "indexSha256": "2ef995bb6ce6fa28cf6dc96b8c8aff7550eba096fb386f69c855413cc7deea46",
+  "audioJsonSha256": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034",
+  "cases": [
+    {
+      "mode": "pc",
+      "status": "PASS",
+      "checks": [
+        "Tab reaches17controls, ShiftTab reverses, touch targets>=48CSSpx",
+        "all5 +/-controls step1 and clampat0/configuredmax usingrealpointerinput",
+        "nativearrow increments1; AX numericcurrent/min/max and authoredDOMvaluetext/readout agree",
+        "mute/unmute preservesallsliderlevels and synchronizescheckbox/pressed/label",
+        "Esccloses/restoresopenfocus/stopsactualpreview; readyphaseunchanged",
+        "closebuttonfocusrestore; open/closefrompausekeepsphaseandphysicselapsedunchanged"
+      ],
+      "focusRecords": [
+        {
+          "key": "Đóng",
+          "tag": "BUTTON",
+          "type": "submit",
+          "width": 78.390625,
+          "height": 49,
+          "top": 77.71875,
+          "bottom": 126.71875,
+          "left": 734.609375,
+          "right": 813,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Giảm âm lượng Tổng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 160,
+          "right": 208,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "volume-master",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 77.328125,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 216,
+          "right": 293.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Tổng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 301.328125,
+          "right": 349.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Nhạc",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 385.328125,
+          "right": 433.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "volume-music",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 77.328125,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 441.328125,
+          "right": 518.65625,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Nhạc",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 526.65625,
+          "right": 574.65625,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Hiệu ứng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 610.65625,
+          "right": 658.65625,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "volume-sfx",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 77.328125,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 666.65625,
+          "right": 743.984375,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Hiệu ứng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 751.984375,
+          "right": 799.984375,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Cảnh báo đòn boss",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 309.71875,
+          "bottom": 357.71875,
+          "left": 160,
+          "right": 208,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "volume-alert",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 77.328125,
+          "height": 48,
+          "top": 309.71875,
+          "bottom": 357.71875,
+          "left": 216,
+          "right": 293.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Cảnh báo đòn boss",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 309.71875,
+          "bottom": 357.71875,
+          "left": 301.328125,
+          "right": 349.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Giao diện",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 304.21875,
+          "bottom": 352.21875,
+          "left": 385.328125,
+          "right": 433.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "volume-ui",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 77.328125,
+          "height": 48,
+          "top": 304.21875,
+          "bottom": 352.21875,
+          "left": 441.328125,
+          "right": 518.65625,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Giao diện",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 304.21875,
+          "bottom": 352.21875,
+          "left": 526.65625,
+          "right": 574.65625,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "audio-muted",
+          "tag": "INPUT",
+          "type": "checkbox",
+          "width": 215.328125,
+          "height": 119,
+          "top": 247.71875,
+          "bottom": 366.71875,
+          "left": 597.65625,
+          "right": 812.984375,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Đóng",
+          "tag": "BUTTON",
+          "type": "submit",
+          "width": 78.390625,
+          "height": 49,
+          "top": 77.71875,
+          "bottom": 126.71875,
+          "left": 734.609375,
+          "right": 813,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Giảm âm lượng Tổng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 160,
+          "right": 208,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "volume-master",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 77.328125,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 216,
+          "right": 293.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Tổng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 301.328125,
+          "right": 349.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Nhạc",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 180.71875,
+          "bottom": 228.71875,
+          "left": 385.328125,
+          "right": 433.328125,
+          "dialog": {
+            "x": 120,
+            "y": 50.71875,
+            "width": 720,
+            "height": 474.5625,
+            "top": 50.71875,
+            "right": 840,
+            "bottom": 525.28125,
+            "left": 120
+          },
+          "headerBottom": 126.71875,
+          "font": 20
+        }
+      ],
+      "fonts": [
+        {
+          "text": "Âm thanh",
+          "font": 30,
+          "width": 148.234375,
+          "height": 34.5
+        },
+        {
+          "text": "Đóng",
+          "font": 16,
+          "width": 78.390625,
+          "height": 49
+        },
+        {
+          "text": "Tổng",
+          "font": 16,
+          "width": 128.4375,
+          "height": 22
+        },
+        {
+          "text": "10 / 10",
+          "font": 16,
+          "width": 50.890625,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Nhạc",
+          "font": 16,
+          "width": 137.59375,
+          "height": 22
+        },
+        {
+          "text": "7 / 10",
+          "font": 16,
+          "width": 41.734375,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Hiệu ứng",
+          "font": 16,
+          "width": 137.59375,
+          "height": 22
+        },
+        {
+          "text": "9 / 10",
+          "font": 16,
+          "width": 41.734375,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Cảnh báo đòn boss",
+          "font": 16,
+          "width": 128.4375,
+          "height": 44
+        },
+        {
+          "text": "10 / 10",
+          "font": 16,
+          "width": 50.890625,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Giao diện",
+          "font": 16,
+          "width": 137.59375,
+          "height": 22
+        },
+        {
+          "text": "8 / 10",
+          "font": 16,
+          "width": 41.734375,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Tắt tiếng",
+          "font": 16,
+          "width": 215.328125,
+          "height": 119
+        },
+        {
+          "text": "Dùng nút − / +, hoặc phím ← / → khi chọn thanh trượt.",
+          "font": 16,
+          "width": 666,
+          "height": 22.390625
+        },
+        {
+          "text": "Âm báo có thể trễ với tai nghe Bluetooth. Hãy quan sát cả tín hiệu trên màn hình.",
+          "font": 16,
+          "width": 666,
+          "height": 22.390625
+        },
+        {
+          "text": "Trên iPhone/iPad, nếu không nghe thấy âm thanh, hãy kiểm tra chế độ im lặng và âm lượng\n          của máy.",
+          "font": 16,
+          "width": 666,
+          "height": 44.78125
+        }
+      ],
+      "sliderAX": {
+        "nodeId": "11",
+        "ignored": false,
+        "role": {
+          "type": "role",
+          "value": "slider"
+        },
+        "chromeRole": {
+          "type": "internalRole",
+          "value": 155
+        },
+        "name": {
+          "type": "computedString",
+          "value": "Tổng",
+          "sources": [
+            {
+              "type": "relatedElement",
+              "attribute": "aria-labelledby"
+            },
+            {
+              "type": "attribute",
+              "attribute": "aria-label"
+            },
+            {
+              "type": "relatedElement",
+              "value": {
+                "type": "computedString",
+                "value": "Tổng"
+              },
+              "nativeSource": "labelfor",
+              "nativeSourceValue": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 67,
+                    "text": "Tổng"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "attribute",
+              "attribute": "title",
+              "superseded": true
+            }
+          ]
+        },
+        "value": {
+          "type": "number",
+          "value": 2
+        },
+        "properties": [
+          {
+            "name": "invalid",
+            "value": {
+              "type": "token",
+              "value": "false"
+            }
+          },
+          {
+            "name": "focusable",
+            "value": {
+              "type": "booleanOrUndefined",
+              "value": true
+            }
+          },
+          {
+            "name": "focused",
+            "value": {
+              "type": "booleanOrUndefined",
+              "value": true
+            }
+          },
+          {
+            "name": "settable",
+            "value": {
+              "type": "booleanOrUndefined",
+              "value": true
+            }
+          },
+          {
+            "name": "orientation",
+            "value": {
+              "type": "token",
+              "value": "horizontal"
+            }
+          },
+          {
+            "name": "valuemin",
+            "value": {
+              "type": "number",
+              "value": 0
+            }
+          },
+          {
+            "name": "valuemax",
+            "value": {
+              "type": "number",
+              "value": 10
+            }
+          },
+          {
+            "name": "valuetext",
+            "value": {
+              "type": "string",
+              "value": "2"
+            }
+          },
+          {
+            "name": "labelledby",
+            "value": {
+              "type": "nodeList",
+              "relatedNodes": [
+                {
+                  "backendDOMNodeId": 67,
+                  "text": "Tổng"
+                }
+              ]
+            }
+          }
+        ],
+        "parentId": "70",
+        "childIds": [],
+        "backendDOMNodeId": 11
+      },
+      "previewStop": {
+        "before": {
+          "id": 51,
+          "started": true,
+          "active": true,
+          "stops": 0,
+          "ended": false,
+          "duration": 0.35,
+          "loop": false,
+          "startAt": 2.440997732426304,
+          "wallStart": 12314.60000000149
+        },
+        "after": {
+          "id": 51,
+          "started": true,
+          "active": false,
+          "stops": 1,
+          "ended": true,
+          "duration": 0.35,
+          "loop": false,
+          "startAt": 2.440997732426304,
+          "wallStart": 12314.60000000149,
+          "wallStop": 12485.80000000447,
+          "wallEnd": 12492.39999999851
+        }
+      },
+      "errors": []
+    },
+    {
+      "mode": "touch",
+      "status": "PASS",
+      "checks": [
+        "Tab reaches17controls, ShiftTab reverses, touch targets>=48CSSpx",
+        "all5 +/-controls step1 and clampat0/configuredmax usingrealpointerinput",
+        "nativearrow increments1; AX numericcurrent/min/max and authoredDOMvaluetext/readout agree",
+        "mute/unmute preservesallsliderlevels and synchronizescheckbox/pressed/label",
+        "Esccloses/restoresopenfocus/stopsactualpreview; readyphaseunchanged",
+        "closebuttonfocusrestore; open/closefrompausekeepsphaseandphysicselapsedunchanged"
+      ],
+      "focusRecords": [
+        {
+          "key": "Đóng",
+          "tag": "BUTTON",
+          "type": "submit",
+          "width": 78.390625,
+          "height": 49,
+          "top": 29,
+          "bottom": 78,
+          "left": 696.109375,
+          "right": 774.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Giảm âm lượng Tổng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 101.5,
+          "right": 149.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "volume-master",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 84,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 157.5,
+          "right": 241.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Tổng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 249.5,
+          "right": 297.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Nhạc",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 333.5,
+          "right": 381.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "volume-music",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 84,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 389.5,
+          "right": 473.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Nhạc",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 481.5,
+          "right": 529.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Hiệu ứng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 565.5,
+          "right": 613.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "volume-sfx",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 84,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 621.5,
+          "right": 705.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Hiệu ứng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 713.5,
+          "right": 761.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Cảnh báo đòn boss",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 257,
+          "bottom": 305,
+          "left": 101.5,
+          "right": 149.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "volume-alert",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 84,
+          "height": 48,
+          "top": 257,
+          "bottom": 305,
+          "left": 157.5,
+          "right": 241.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Cảnh báo đòn boss",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 257,
+          "bottom": 305,
+          "left": 249.5,
+          "right": 297.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "Giảm âm lượng Giao diện",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 251.5,
+          "bottom": 299.5,
+          "left": 333.5,
+          "right": 381.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "volume-ui",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 84,
+          "height": 48,
+          "top": 251.5,
+          "bottom": 299.5,
+          "left": 389.5,
+          "right": 473.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Giao diện",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 251.5,
+          "bottom": 299.5,
+          "left": 481.5,
+          "right": 529.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "audio-muted",
+          "tag": "INPUT",
+          "type": "checkbox",
+          "width": 222,
+          "height": 119,
+          "top": 195,
+          "bottom": 314,
+          "left": 552.5,
+          "right": 774.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "audio-dialog",
+          "tag": "DIALOG",
+          "width": 720,
+          "height": 336,
+          "top": 12,
+          "bottom": 348,
+          "left": 71.5,
+          "right": 791.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Đóng",
+          "tag": "BUTTON",
+          "type": "submit",
+          "width": 78.390625,
+          "height": 49,
+          "top": 29,
+          "bottom": 78,
+          "left": 696.109375,
+          "right": 774.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Giảm âm lượng Tổng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 101.5,
+          "right": 149.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        },
+        {
+          "key": "volume-master",
+          "tag": "INPUT",
+          "type": "range",
+          "width": 84,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 157.5,
+          "right": 241.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 16
+        },
+        {
+          "key": "Tăng âm lượng Tổng",
+          "tag": "BUTTON",
+          "type": "button",
+          "width": 48,
+          "height": 48,
+          "top": 128,
+          "bottom": 176,
+          "left": 249.5,
+          "right": 297.5,
+          "dialog": {
+            "x": 71.5,
+            "y": 12,
+            "width": 720,
+            "height": 336,
+            "top": 12,
+            "right": 791.5,
+            "bottom": 348,
+            "left": 71.5
+          },
+          "headerBottom": 78,
+          "font": 20
+        }
+      ],
+      "fonts": [
+        {
+          "text": "Âm thanh",
+          "font": 30,
+          "width": 148.234375,
+          "height": 34.5
+        },
+        {
+          "text": "Đóng",
+          "font": 16,
+          "width": 78.390625,
+          "height": 49
+        },
+        {
+          "text": "Tổng",
+          "font": 16,
+          "width": 135.109375,
+          "height": 22
+        },
+        {
+          "text": "10 / 10",
+          "font": 16,
+          "width": 50.890625,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Nhạc",
+          "font": 16,
+          "width": 144.265625,
+          "height": 22
+        },
+        {
+          "text": "7 / 10",
+          "font": 16,
+          "width": 41.734375,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Hiệu ứng",
+          "font": 16,
+          "width": 144.265625,
+          "height": 22
+        },
+        {
+          "text": "9 / 10",
+          "font": 16,
+          "width": 41.734375,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Cảnh báo đòn boss",
+          "font": 16,
+          "width": 135.109375,
+          "height": 44
+        },
+        {
+          "text": "10 / 10",
+          "font": 16,
+          "width": 50.890625,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Giao diện",
+          "font": 16,
+          "width": 144.265625,
+          "height": 22
+        },
+        {
+          "text": "8 / 10",
+          "font": 16,
+          "width": 41.734375,
+          "height": 22
+        },
+        {
+          "text": "−",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "+",
+          "font": 20,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "text": "Tắt tiếng",
+          "font": 16,
+          "width": 222,
+          "height": 119
+        },
+        {
+          "text": "Dùng nút − / +, hoặc phím ← / → khi chọn thanh trượt.",
+          "font": 16,
+          "width": 686,
+          "height": 22.390625
+        },
+        {
+          "text": "Âm báo có thể trễ với tai nghe Bluetooth. Hãy quan sát cả tín hiệu trên màn hình.",
+          "font": 16,
+          "width": 686,
+          "height": 22.390625
+        },
+        {
+          "text": "Trên iPhone/iPad, nếu không nghe thấy âm thanh, hãy kiểm tra chế độ im lặng và âm lượng\n          của máy.",
+          "font": 16,
+          "width": 686,
+          "height": 44.78125
+        }
+      ],
+      "sliderAX": {
+        "nodeId": "12",
+        "ignored": false,
+        "role": {
+          "type": "role",
+          "value": "slider"
+        },
+        "chromeRole": {
+          "type": "internalRole",
+          "value": 155
+        },
+        "name": {
+          "type": "computedString",
+          "value": "Tổng",
+          "sources": [
+            {
+              "type": "relatedElement",
+              "attribute": "aria-labelledby"
+            },
+            {
+              "type": "attribute",
+              "attribute": "aria-label"
+            },
+            {
+              "type": "relatedElement",
+              "value": {
+                "type": "computedString",
+                "value": "Tổng"
+              },
+              "nativeSource": "labelfor",
+              "nativeSourceValue": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 70,
+                    "text": "Tổng"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "attribute",
+              "attribute": "title",
+              "superseded": true
+            }
+          ]
+        },
+        "value": {
+          "type": "number",
+          "value": 2
+        },
+        "properties": [
+          {
+            "name": "invalid",
+            "value": {
+              "type": "token",
+              "value": "false"
+            }
+          },
+          {
+            "name": "focusable",
+            "value": {
+              "type": "booleanOrUndefined",
+              "value": true
+            }
+          },
+          {
+            "name": "focused",
+            "value": {
+              "type": "booleanOrUndefined",
+              "value": true
+            }
+          },
+          {
+            "name": "settable",
+            "value": {
+              "type": "booleanOrUndefined",
+              "value": true
+            }
+          },
+          {
+            "name": "orientation",
+            "value": {
+              "type": "token",
+              "value": "horizontal"
+            }
+          },
+          {
+            "name": "valuemin",
+            "value": {
+              "type": "number",
+              "value": 0
+            }
+          },
+          {
+            "name": "valuemax",
+            "value": {
+              "type": "number",
+              "value": 10
+            }
+          },
+          {
+            "name": "valuetext",
+            "value": {
+              "type": "string",
+              "value": "2"
+            }
+          },
+          {
+            "name": "labelledby",
+            "value": {
+              "type": "nodeList",
+              "relatedNodes": [
+                {
+                  "backendDOMNodeId": 70,
+                  "text": "Tổng"
+                }
+              ]
+            }
+          }
+        ],
+        "parentId": "73",
+        "childIds": [],
+        "backendDOMNodeId": 12
+      },
+      "previewStop": {
+        "before": {
+          "id": 51,
+          "started": true,
+          "active": true,
+          "stops": 0,
+          "ended": false,
+          "duration": 0.35,
+          "loop": false,
+          "startAt": 2.440997732426304,
+          "wallStart": 14603.5
+        },
+        "after": {
+          "id": 51,
+          "started": true,
+          "active": false,
+          "stops": 1,
+          "ended": true,
+          "duration": 0.35,
+          "loop": false,
+          "startAt": 2.440997732426304,
+          "wallStart": 14603.5,
+          "wallStop": 14637.29999999702,
+          "wallEnd": 14641.59999999404
+        }
+      },
+      "errors": []
+    },
+    {
+      "case": "syntheticvalid20-stepconfig",
+      "status": "PASS",
+      "storedMusic": 0.75,
+      "ax": {
+        "nodeId": "14",
+        "ignored": false,
+        "role": {
+          "type": "role",
+          "value": "slider"
+        },
+        "chromeRole": {
+          "type": "internalRole",
+          "value": 155
+        },
+        "name": {
+          "type": "computedString",
+          "value": "Nhạc",
+          "sources": [
+            {
+              "type": "relatedElement",
+              "attribute": "aria-labelledby"
+            },
+            {
+              "type": "attribute",
+              "attribute": "aria-label"
+            },
+            {
+              "type": "relatedElement",
+              "value": {
+                "type": "computedString",
+                "value": "Nhạc"
+              },
+              "nativeSource": "labelfor",
+              "nativeSourceValue": {
+                "type": "nodeList",
+                "relatedNodes": [
+                  {
+                    "backendDOMNodeId": 59,
+                    "text": "Nhạc"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "attribute",
+              "attribute": "title",
+              "superseded": true
+            }
+          ]
+        },
+        "value": {
+          "type": "number",
+          "value": 15
+        },
+        "properties": [
+          {
+            "name": "invalid",
+            "value": {
+              "type": "token",
+              "value": "false"
+            }
+          },
+          {
+            "name": "focusable",
+            "value": {
+              "type": "booleanOrUndefined",
+              "value": true
+            }
+          },
+          {
+            "name": "settable",
+            "value": {
+              "type": "booleanOrUndefined",
+              "value": true
+            }
+          },
+          {
+            "name": "orientation",
+            "value": {
+              "type": "token",
+              "value": "horizontal"
+            }
+          },
+          {
+            "name": "valuemin",
+            "value": {
+              "type": "number",
+              "value": 0
+            }
+          },
+          {
+            "name": "valuemax",
+            "value": {
+              "type": "number",
+              "value": 20
+            }
+          },
+          {
+            "name": "valuetext",
+            "value": {
+              "type": "string",
+              "value": "15"
+            }
+          },
+          {
+            "name": "labelledby",
+            "value": {
+              "type": "nodeList",
+              "relatedNodes": [
+                {
+                  "backendDOMNodeId": 59,
+                  "text": "Nhạc"
+                }
+              ]
+            }
+          }
+        ],
+        "parentId": "63",
+        "childIds": [],
+        "backendDOMNodeId": 14
+      }
+    },
+    {
+      "case": "syntheticcv.audio-writefailure",
+      "status": "PASS",
+      "warning": "\n          Không thể lưu cài đặt. Mức âm lượng vẫn áp dụng trong phiên này.\n        ",
+      "actualMasterGainTargets": [
+        {
+          "id": 1,
+          "master": true,
+          "value": 0,
+          "when": 0.14222222222222222,
+          "constant": 0.025
+        },
+        {
+          "id": 1,
+          "master": true,
+          "value": 0.010000000000000002,
+          "when": 0.2612244897959184,
+          "constant": 0.025
+        }
+      ]
+    }
+  ],
+  "status": "PASS",
+  "reusedPassingCaseEvidence": "PC case retained from the same-source/index-hash native run; source hash equality asserted before reuse. Touch and fixtures ran separately on unchanged frozen build.",
+  "reviewerNotes": {
+    "visualInspection": "Reviewer viewed PC top and Pixel7 landscape top/bottom/storage-warning PNGs. Controls are readable; lower content is reachable through native dialog scrolling; sticky Close remains visible.",
+    "nativeFocus": "Pixel7 Chromium adds a native DIALOG scroll-focus stop. All17 required interactive controls remain reachable; no background controls were focused.",
+    "previewStop": "Actual 0.35s WebAudio source observed started and active; native Escape resulted in stop() before natural end: PC171.2ms, touch33.8ms after start.",
+    "axLimit": "Native Chromium AX exposes numeric current/min/max but valuetext is numeric; authored DOM aria-valuetext and visible output checked separately. No actual screenreader or spoken-phrase claim.",
+    "fixtures": "20-step config is a response override of otherwise real audio config. localStorage cv.audio writes deliberately throw; actual master gain .01 still applied in memory.",
+    "harnessCorrections": "An initial short fixed-delay preview assertion and exact17 Tab-stop assumption were corrected in scratch only using active-source stop trace and allowing native modal scroll focus. No app fix was required.",
+    "runtime": "Native clock; real keyboard/mouse/CDP touch inputs. Passive WebAudio hook observes gain/source methods and triggers native Escape after observed long preview start. No game/physics/camera mutation."
+  }
+}

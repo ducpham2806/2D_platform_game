@@ -109,7 +109,7 @@
       </footer>
       <div class="toast" id="toast" role="status" hidden></div>
     </main>
-    <dialog id="audio-dialog" aria-labelledby="audio-title">
+    <dialog id="audio-dialog" aria-labelledby="audio-title" aria-describedby="audio-help">
       <form method="dialog" id="audio-form">
         <div class="audio-header">
           <h2 id="audio-title">Âm thanh</h2>
@@ -119,34 +119,153 @@
           <div class="audio-level">
             <label for="volume-master">Tổng</label>
             <output for="volume-master" aria-hidden="true"></output>
-            <input id="volume-master" data-audio-bus="master" type="range" min="0" step="1" />
+            <div class="audio-stepper">
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="-1"
+                aria-label="Giảm âm lượng Tổng"
+                aria-controls="volume-master"
+              >
+                −
+              </button>
+              <input id="volume-master" data-audio-bus="master" type="range" min="0" step="1" />
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="1"
+                aria-label="Tăng âm lượng Tổng"
+                aria-controls="volume-master"
+              >
+                +
+              </button>
+            </div>
           </div>
           <div class="audio-level">
             <label for="volume-music">Nhạc</label>
             <output for="volume-music" aria-hidden="true"></output>
-            <input id="volume-music" data-audio-bus="music" type="range" min="0" step="1" />
+            <div class="audio-stepper">
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="-1"
+                aria-label="Giảm âm lượng Nhạc"
+                aria-controls="volume-music"
+              >
+                −
+              </button>
+              <input id="volume-music" data-audio-bus="music" type="range" min="0" step="1" />
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="1"
+                aria-label="Tăng âm lượng Nhạc"
+                aria-controls="volume-music"
+              >
+                +
+              </button>
+            </div>
           </div>
           <div class="audio-level">
             <label for="volume-sfx">Hiệu ứng</label>
             <output for="volume-sfx" aria-hidden="true"></output>
-            <input id="volume-sfx" data-audio-bus="sfx" type="range" min="0" step="1" />
+            <div class="audio-stepper">
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="-1"
+                aria-label="Giảm âm lượng Hiệu ứng"
+                aria-controls="volume-sfx"
+              >
+                −
+              </button>
+              <input id="volume-sfx" data-audio-bus="sfx" type="range" min="0" step="1" />
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="1"
+                aria-label="Tăng âm lượng Hiệu ứng"
+                aria-controls="volume-sfx"
+              >
+                +
+              </button>
+            </div>
           </div>
           <div class="audio-level">
             <label for="volume-alert">Cảnh báo đòn boss</label>
             <output for="volume-alert" aria-hidden="true"></output>
-            <input id="volume-alert" data-audio-bus="alert" type="range" min="0" step="1" />
+            <div class="audio-stepper">
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="-1"
+                aria-label="Giảm âm lượng Cảnh báo đòn boss"
+                aria-controls="volume-alert"
+              >
+                −
+              </button>
+              <input id="volume-alert" data-audio-bus="alert" type="range" min="0" step="1" />
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="1"
+                aria-label="Tăng âm lượng Cảnh báo đòn boss"
+                aria-controls="volume-alert"
+              >
+                +
+              </button>
+            </div>
           </div>
           <div class="audio-level">
             <label for="volume-ui">Giao diện</label>
             <output for="volume-ui" aria-hidden="true"></output>
-            <input id="volume-ui" data-audio-bus="ui" type="range" min="0" step="1" />
+            <div class="audio-stepper">
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="-1"
+                aria-label="Giảm âm lượng Giao diện"
+                aria-controls="volume-ui"
+              >
+                −
+              </button>
+              <input id="volume-ui" data-audio-bus="ui" type="range" min="0" step="1" />
+              <button
+                class="secondary"
+                type="button"
+                data-audio-step="1"
+                aria-label="Tăng âm lượng Giao diện"
+                aria-controls="volume-ui"
+              >
+                +
+              </button>
+            </div>
           </div>
           <label class="audio-mute">
             <input id="audio-muted" type="checkbox" />
             Tắt tiếng
           </label>
         </div>
-        <p id="audio-storage-status" role="status" hidden>Mức âm lượng chỉ lưu trong phiên này.</p>
+        <p id="audio-help" class="audio-help">
+          Dùng nút − / +, hoặc phím ← / → khi chọn thanh trượt.
+        </p>
+        <p class="audio-help">
+          Âm báo có thể trễ với tai nghe Bluetooth. Hãy quan sát cả tín hiệu trên màn hình.
+        </p>
+        <p class="audio-help">
+          Trên iPhone/iPad, nếu không nghe thấy âm thanh, hãy kiểm tra chế độ im lặng và âm lượng
+          của máy.
+        </p>
+        <p
+          id="audio-level-feedback"
+          class="audio-feedback"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        ></p>
+        <p id="audio-storage-status" role="status" aria-live="polite" aria-atomic="true" hidden>
+          Không thể lưu cài đặt. Mức âm lượng vẫn áp dụng trong phiên này.
+        </p>
       </form>
     </dialog>
     <dialog id="measure-dialog" aria-labelledby="measure-title">

@@ -14,6 +14,7 @@
 | ST-12-05 | Khoảng 70 id âm tạm và đóng sprite | Một phần: tổng hợp âm Thorna/môi trường; chưa có toàn bộ danh mục và đóng gói sprite |
 | ST-12-06 | Sáu nhạc nền/jingle và nhạc thích ứng | Một phần: hai phòng, boss ba stem; menu/thắng/kết quả còn thiếu |
 | ST-12-07 | Âm lượng/tiếp cận | Đã có bảng năm bus, mute và lưu cv.audio cho hai phòng prototype; tích hợp Cài đặt MVP còn theo EP-14 |
+| ST-12-07a | [Bảng Âm thanh: bàn phím/cảm ứng](ST-12-07a-audio-access.md) | DONE (02/12/2026): −/+ theo config, kiểm UI/AX độc lập; chưa đóng toàn MVP |
 | ST-12-08 | QA, độ trễ, bộ nhớ, LUFS, người nghe | Có kiểm local từng Story; chưa nghiệm thu đầy đủ, đo máy thật đang hoãn |
 
 ## Đợt làm tiếp 02/12

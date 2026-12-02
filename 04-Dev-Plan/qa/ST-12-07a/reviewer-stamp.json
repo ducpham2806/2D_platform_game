@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "baseline": "77c681add3556133e8a38b615b770988bfcd735d",
+  "reviewHead": "8a82ec47dfc2cf8a571f5b9c9bacd24ff8d007c9",
+  "sources": {
+    "game/index.html": "7f9d5cf85c0d0de1dc5be5e6a3877efb9dc88b0615bf9692e0aabf6da1c0b82d",
+    "game/src/prototype3d/audio-panel.ts": "26885cdd130b027aef5c6952adfedddf937881c2e3a0891c64657ddd65773afa",
+    "game/src/prototype3d/style.css": "e3fd6b9009855b4416499c06db01a476a93b01cd148c405bc4ded8bfc84d25b3",
+    "game/src/prototype3d/main.ts": "4c2be2058bb37bec56bd7a07bc5b941876d80dc92ab2115581635cab2386cf6a",
+    "game/src/prototype3d/input.ts": "bcafcb87b7bcbef58608503142d7b5a740f6c1a8a9a0dce3e00c1b0cbeef183a",
+    "game/src/prototype3d/verdant-audio.ts": "b502ee32085187710f20997e26c968e0215023253c0684c1690bd4f12e3d76f7"
+  },
+  "sourceHashesUnchanged": true,
+  "build": {
+    "game/dist/index.html": "2ef995bb6ce6fa28cf6dc96b8c8aff7550eba096fb386f69c855413cc7deea46",
+    "game/dist/assets/index-CnZph98z.js": "5615ec36ca63706bf6ba4a778c062b2b9de04df09b59a3270f6f5e93cfdac356",
+    "game/dist/assets/index-Brh49P8f.css": "66ffd57b0bb489bb39510166af09c85321b39c2b0fc167d819ff72d07b762022",
+    "game/dist/data/audio.json": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034"
+  },
+  "executedScratchHarness": {
+    "reviewer-access/audio-ui-review.mjs": "9e3c35b0f5c4738a90fc527ca6aa79b3a9a78448f3a72837225cb96b7bdf18a1",
+    "reviewer-access/audio-ui-probe-init.js": "53300e99bf109b6cf968966018375dcdd9661d3ca3b55f893854c41f4cf822d8"
+  },
+  "portableReproduction": "From repo: REVIEW_OUT=/tmp/st12-07a-review node 04-Dev-Plan/qa/ST-12-07a/reviewer-ui-review.mjs (requires existing declared game dependencies and frozen npm run build output). Optional CHROMIUM_PATH; synthetic config/storage fixtures labelled. Packaged script differs only by probe filename and formatting.",
+  "scopeLimits": [
+    "Pixel7 is Chromium device emulation, no real phone",
+    "AX tree and native keyboard verified; no screenreader spoken output",
+    "No gamepad, human audio listening, LUFS, performance or G1/art approval",
+    "Kai remains blocked for requested original art source; this batch changes no GLB bytes"
+  ],
+  "packagedReproduction": {
+    "reviewer-ui-review.mjs": "e97a4b3ef1ee4adc97abd74da4ba0d1975c3b08e31245e862ce8273bf91c1693",
+    "reviewer-audio-ui-probe-init.js": "6083ed324a6d029b2c09e15f8f5b84ae833b581630fd7f6e11cbb95da05f326e"
+  },
+  "syntaxChecks": "node --check passed for both packaged reproduction scripts; package changes only probe filename and Prettier formatting, no test rerun for packaging.",
+  "unchangedRuntimeAgainstBaseline": {
+    "game/src/prototype3d/main.ts": {
+      "sha256": "4c2be2058bb37bec56bd7a07bc5b941876d80dc92ab2115581635cab2386cf6a",
+      "equalBaseline": true
+    },
+    "game/src/prototype3d/input.ts": {
+      "sha256": "bcafcb87b7bcbef58608503142d7b5a740f6c1a8a9a0dce3e00c1b0cbeef183a",
+      "equalBaseline": true
+    },
+    "game/src/prototype3d/verdant-audio.ts": {
+      "sha256": "b502ee32085187710f20997e26c968e0215023253c0684c1690bd4f12e3d76f7",
+      "equalBaseline": true
+    }
+  },
+  "shortsmoke": "reviewer-shortsmoke-report.json: PASS8/8, two rooms, PC/touch, gray/non-gray; real controls, pause/retry. Full route was not repeated because no gameplay/runtime changes."
+}
