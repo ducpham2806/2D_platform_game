@@ -111,6 +111,10 @@ export class ThornaRoom extends PrototypeRoom {
     return this.projectiles;
   }
 
+  get isPhaseShifting() {
+    return this.phaseShiftLeft > EPS;
+  }
+
   override get obstacles() {
     return this.walls;
   }
@@ -128,7 +132,7 @@ export class ThornaRoom extends PrototypeRoom {
   }
 
   protected override onShotTargetHit() {
-    if (this.phaseShiftLeft > EPS) return;
+    if (this.isPhaseShifting) return;
     const boss = this.boss;
     const hp = Math.max(0, boss.hp - this.arena.boss.boltDamage);
     const threshold = boss.maxHp * (boss.phase === 1 ? 0.6 : 0.3);

@@ -28,6 +28,8 @@ const OBJECTIVES: Record<Objective3, readonly [string, string]> = {
   exit: ['Tới vòng thoát', 'Theo mũi tên qua vòng cầu đến sàn cuối.'],
 };
 
+const RELAY_AIMED_DETAIL = 'Đã ngắm đúng lõi. Bấm Bắn để mở cổng.';
+
 const THORNA_CUES = {
   thorns: ['Gai Quạt', 'Ra khỏi các đường báo hoặc nhảy qua gai.'],
   lash: ['Dây Quất', 'Nhảy hoặc thoát khỏi dải quét sát sàn.'],
@@ -97,7 +99,6 @@ let view: PrototypeView | undefined;
 let verdantAudio: VerdantAudio | undefined;
 let stationAudio: ReturnType<typeof parseAudioConfig>['station'];
 let toastUntil = 0;
-let lastObjective: Objective3 | undefined;
 let lastFrame = 0;
 
 function labelTime(seconds: number) {
@@ -126,6 +127,7 @@ function configureRoomLink() {
 }
 
 function phaseTo(value: Phase, error?: string) {
+  if (value === 'playing' && phase === 'paused') lastFrame = performance.now();
   phase = value;
   document.body.dataset.phase = value;
   input.enabled = value === 'playing';
@@ -188,7 +190,7 @@ function start() {
   world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(world.config);
   view?.reset();
   measurement?.restart();
-  lastObjective = undefined;
+  if (!(world instanceof ThornaRoom)) updateJetMission(world);
   phaseTo('playing');
 }
 
@@ -214,6 +216,12 @@ function updateArenaHud(arena: ThornaRoom) {
       ? THORNA_CUES[boss.attack]
       : undefined;
   mission.classList.toggle('warning', cue !== undefined);
+  if (!arena.outcome && !cue && arena.isPhaseShifting) {
+    setText(objectiveLabel, 'ĐỔI PHA');
+    setText(objective, 'Thorna đang đổi pha');
+    setText(detail, 'Thorna đang miễn sát thương. Di chuyển để chuẩn bị né đòn tiếp theo.');
+    return;
+  }
   setText(objectiveLabel, cue ? (boss.state === 'active' ? 'ĐANG RA ĐÒN' : 'BÁO ĐÒN') : 'MỤC TIÊU');
   const [goal, description] =
     cue ??
@@ -222,6 +230,24 @@ function updateArenaHud(arena: ThornaRoom) {
       : ['Đấu với Thorna', 'Hướng Kai về Thorna rồi bắn bằng Arc Cannon.']);
   setText(objective, goal);
   setText(detail, description);
+}
+
+function updateJetMission(room: PrototypeRoom) {
+  if (room.respawnLeft > 0) {
+    setText(objectiveLabel, 'HỒI SINH');
+    setText(objective, 'Kai đang trở lại');
+    setText(
+      detail,
+      room.checkpoint < 0 ? 'Đang trở lại điểm xuất phát.' : 'Đang trở lại checkpoint.',
+    );
+    return;
+  }
+  const target = room.objective;
+  const [goal, description] = OBJECTIVES[target];
+  setText(objectiveLabel, 'MỤC TIÊU');
+  setText(objective, goal);
+  // Use the same check that highlights the relay in the 3D scene.
+  setText(detail, target === 'relay' && room.aimingAtRelay ? RELAY_AIMED_DETAIL : description);
 }
 
 function stepArena(arena: ThornaRoom, controls: RoomInput) {
@@ -254,8 +280,9 @@ function stepArena(arena: ThornaRoom, controls: RoomInput) {
 }
 
 function frame(now: number) {
-  const dt = Math.min(0.08, (now - (lastFrame || now)) / 1000);
-  lastFrame = now;
+  const dt = Math.max(0, Math.min(0.08, (now - (lastFrame || now)) / 1000));
+  // A RAF queued before Resume must not move the playing-interval anchor back.
+  lastFrame = Math.max(lastFrame, now);
   if (!world || !view || !clock) return;
   if (phase === 'playing') {
     measurement?.frame(now);
@@ -288,12 +315,7 @@ function frame(now: number) {
     if (arena) {
       verdantAudio?.setBossMusic(arena.boss.phase, arena.boss.state === 'stunned');
       updateArenaHud(arena);
-    } else if (lastObjective !== world.objective) {
-      const [goal, description] = OBJECTIVES[world.objective];
-      objective.textContent = goal;
-      detail.textContent = description;
-      lastObjective = world.objective;
-    }
+    } else updateJetMission(world);
     if (world.falls > oldFalls) {
       if (!(world instanceof ThornaRoom))
         measurement?.fall(world.objective, world.falls - oldFalls);
@@ -303,11 +325,18 @@ function frame(now: number) {
     if (now > toastUntil) toast.hidden = true;
     if (world.finished) phaseTo('finished');
   }
-  view.render(world, dt, now / 1000, phase === 'ready');
+  view.render(world, dt, now / 1000, phase === 'ready', phase === 'paused');
   if (phase === 'ready') measurement?.ready();
   requestAnimationFrame(frame);
 }
 
+// The native button default still clicks even when the global repeat shortcut
+// returns early. Focus may already be on Continue after the first Enter.
+for (const button of [proceed, pause, restart]) {
+  button.addEventListener('keydown', (event) => {
+    if (event.repeat && event.key === 'Enter') event.preventDefault();
+  });
+}
 proceed.addEventListener('click', proceedWithPhase);
 openMeasurement.addEventListener('click', () => {
   if (world) measurement?.open(world);

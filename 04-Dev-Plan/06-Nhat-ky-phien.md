@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-12-03: Gom nguồn thử Cyber và sửa lỗi định dạng CI
+
+- **Nhánh / nền:** `codex/cyber-handoff-20261203`, main `49c4385`.
+- **Mục tiêu:** đưa nguồn đã bàn giao vào repo để tiếp tục làm, giữ thay đổi Verdant mới.
+- **Mỹ thuật:** khôi phục bản gốc Kai, asset 3D rời và Bramble vào thư mục review. Không thay model Kai mặc định, không dùng mẫu Tripo hay nhánh 2D/2.5D.
+- **Runtime:** chặn Enter lặp, báo đúng điểm hồi sinh, báo khóa ngắm lõi, đứng yên hiệu ứng cổng khi tạm dừng và nhắc né lúc Thorna đổi pha. Không đổi điều khiển di chuyển, va chạm hay checkpoint.
+- **CI:** Prettier chỉ bỏ qua đúng JSON báo cáo asset do CI sinh. Kiểm nguồn khác và upload artifact giữ nguyên.
+- **Kiểm tra:** Blender 35 nguồn mở được; 33 GLB qua kiểm cấu trúc. Runtime mô phỏng 84/84 Enter, 30/30 hồi sinh, 32/32 khóa ngắm, 26/26 hiệu ứng cổng và 46/46 chỉ dẫn đổi pha; test 877/877, asset 17/17, typecheck, build và lint đạt. Prettier đỏ→xanh đúng một JSON.
+- **Còn dở:** chưa có model Kai giáp xanh navy đúng đích. Không gộp nguyên bản vá cũ có xung đột vào main. Không coi kiểm cục bộ là nghiệm thu thiết bị.
+- **Tiếp theo:** mở nguồn trong thư mục review; đối chiếu từng thay đổi cũ có xung đột với thiết kế hiện tại trước khi tích hợp.
+
 ## 2026-12-03: Rà toàn bộ nhánh và gộp Verdant
 
 - **Nền:** GitHub main `68540f8`, nhánh Verdant `d63e18f` (PR #16).
@@ -46,19 +57,3 @@ Mẫu:
 - **Kiểm:** 875 test, lint, format, build và docs-check. Kiểm LAN loopback hai phòng. Reviewer đạt ba ca gồm lưu/mở lại/gửi, bản v1 và lọc trường Thorna. [QA](qa/ST-22-07a/README.md).
 - **Nhánh QB-93:** ST-14-02a tự tạm dừng khi xoay dọc trên cảm ứng, giữ bản nháp và đợi bấm Tiếp tục sau khi xoay ngang. Reviewer đạt hai phòng và PC cửa sổ hẹp. [QA](qa/ST-14-02a/README.md). Nhánh chờ tích hợp sau lượt G1 theo EP-14.
 - **Tiếp theo:** thu đủ lượt G1 trên cùng build. Kai thân gọn giáp xanh chờ đúng nguồn.
-
-## 2026-12-02: Cổng asset GLB và bảng Âm thanh tiếp cận
-
-- **Nhánh / nền:** `codex/owr-asset-gate-audio-access-20261202`, main `77c681a`; asset `8a82ec4`, UI `6dc8ca2`.
-- **Mục tiêu:** tiếp tục theo yêu cầu “tiếp tục đi e”, ưu tiên chất lượng pipeline model và một lát cắt giao diện độc lập G1/Kai.
-- **OWR:** Director chọn phạm vi; Worker 3D và Engineering chạy song song; Reviewer độc lập; Orchestrator giữ manifest/CI/kế hoạch. [Bàn giao](owr/2026-12-02-asset-gate-audio-access.md).
-- **ST-22-33 DONE kỹ thuật:** cổng Node kiểm đủ năm GLB từ manifest, không cần Blender; clip/socket/module reachable/material binding/pivot đúng cha, số liệu và checksum. Nối test/gate vào CI trước build và giữ JSON artifact.
-- **ST-12-07a DONE:** thêm mười nút −/+ theo config, chặn biên giữ focus, giá trị hỗ trợ đọc và live feedback; núm28px, vùng chạm48px/chữ16px, cuộn và header Đóng cố định, mẹo iOS/Bluetooth.
-- **Giữ phần đã đúng:** native dialog/Tab/Esc/focus restore, toggle tên ổn định cùng aria-pressed; thông báo lỗi lưu vẫn áp dụng cài đặt trong phiên. Không gọi các phần native có sẵn là lỗi.
-- **Kiểm logic/tooling:** 872 test/74 file, lint, format, TypeScript/build và docs-check đạt; 17 Node test và năm GLB đạt; Reviewer thêm12 fixture lỗi độc lập trên bản sao GLB thực.
-- **Kiểm UI:** Worker5/5 (PC, Pixel7 ngang visible/fullscreen, lỗi lưu và config `sliderSteps=5`); Reviewer PASS PC/Pixel7 ngang, fixture20 bước và lỗi lưu; xác minh source.stop khi Esc đóng bảng; smoke cuối8/8 đạt trên cùng source/build.
-- **AX:** Chromium CDP đọc numeric value/min/max nhưng không phản ánh nguyên chuỗi aria-valuetext; lưu cả AX và DOM, không suy ra câu đọc của screen reader thực.
-- **File chính:** asset-check/helper/test, manifest/package/CI; index/audio-panel/CSS, QA/Story/Epic/README/CONTEXT và kế hoạch.
-- **Giữ nguyên:** mọi GLB/Blender/Kai, logic/physics/input/map/runtime âm và bản tập Verdant. Gate đạt không duyệt tạo hình Kai giáp sáng.
-- **Chưa nghiệm thu:** Kai thân gọn/giáp xanh vẫn chờ nguồn; G1/G2/G3, thiết bị thật, gamepad/screen reader thực, iOS/Bluetooth và âm MVP đầy đủ.
-- **Tiếp theo:** nhận đúng nguồn Kai để tích hợp/review; gameplay/chiến dịch theo G1, các lát cắt âm/UI độc lập theo Epic hiện trạng.

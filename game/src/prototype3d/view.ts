@@ -166,6 +166,7 @@ export class PrototypeView {
   private readonly dir = new THREE.Vector3();
   private lastFalls = 0;
   private lastReset = true;
+  private courseFixtureTime: number | undefined;
 
   constructor(
     canvas: HTMLCanvasElement,
@@ -238,9 +239,10 @@ export class PrototypeView {
     return this.verdantEffects?.climate?.roofVentAngles;
   }
 
-  render(world: PrototypeRoom, dt: number, time: number, preview: boolean) {
+  render(world: PrototypeRoom, dt: number, time: number, preview: boolean, paused = false) {
     const arena = world instanceof ThornaRoom ? world : undefined;
-    const snap = this.lastReset || (this.lastFalls !== world.falls && world.respawnLeft <= 0);
+    const roomReset = this.lastReset;
+    const snap = roomReset || (this.lastFalls !== world.falls && world.respawnLeft <= 0);
     if (world.respawnLeft <= 0) this.lastFalls = world.falls;
     this.lastReset = false;
     this.actor.update(
@@ -250,7 +252,13 @@ export class PrototypeView {
       preview && !arena ? this.config.camera.yawDeg * RADIANS + 0.22 : undefined,
     );
     this.follow(world, dt, snap, preview, arena?.boss.position);
-    this.updateFixtures(world, dt, time);
+    if (this.course) {
+      // The Jet gate and markers share a clock that stops on pause.
+      const fixtureDt = paused ? 0 : Math.max(0, dt);
+      this.courseFixtureTime =
+        this.courseFixtureTime === undefined ? time : this.courseFixtureTime + fixtureDt;
+      this.updateFixtures(world, fixtureDt, this.courseFixtureTime, roomReset);
+    } else this.updateFixtures(world, dt, time, roomReset);
     this.updateBolts(world);
     if (arena && this.thorna) {
       this.verdantEffects?.water?.update(arena.elapsed);
@@ -304,13 +312,14 @@ export class PrototypeView {
     this.camera.lookAt(this.focus);
   }
 
-  private updateFixtures(world: PrototypeRoom, dt: number, time: number) {
+  private updateFixtures(world: PrototypeRoom, dt: number, time: number, roomReset: boolean) {
     const pulse = 0.78 + Math.sin(time * 3.4) * 0.19;
     if (this.course) {
       const { gate, relay, checkpoints, exit } = this.course;
       const active = world.relayPowered;
       const open = active ? this.config.gate.height + 0.15 : 0;
-      gate.block.position.y += (open - gate.block.position.y) * (1 - Math.exp(-12 * dt));
+      if (roomReset) gate.block.position.y = open;
+      else gate.block.position.y += (open - gate.block.position.y) * (1 - Math.exp(-12 * dt));
       relay.decoration.rotation.y = time * 1.6;
       relay.decoration.rotation.x = 0.16 * Math.sin(time * 2.2);
       relay.body.material.color.setHex(active ? MINT : AMBER);
