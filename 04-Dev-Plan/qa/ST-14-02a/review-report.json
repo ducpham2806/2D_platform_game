@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "mode": "rotate",
+  "commit": "7b9f1e573aae6c5435a69bbd94e9064fac37b7f6",
+  "scope": "Synthetic forms and browser-emulated input on a private loopback receiver; functional behavior only.",
+  "sources": {
+    "game/index.html": "ee5c3bfb20e1c47bc95dfe710954634b9b15b631e6a7fdc0472d77378a117787",
+    "game/src/prototype3d/main.ts": "f3c34eb1d55290c26ed7a35a86c384edd6e6517a798478d63c59777d9eaa8ae8",
+    "game/src/prototype3d/measurement.ts": "4969e5dc80a53e03ff285996005161af53736b4577c22964b94162e2788ae85c",
+    "game/src/prototype3d/style.css": "ca49a42531626357c2c77da25a204955d781cd4938edd5a53b660de33e668964",
+    "game/scripts/prototype3d-lan.mjs": "bf2178331a30dd08c3658609b766a9919e766965d676a71e4e89cbe531d497b8",
+    "game/vite.config.ts": "1722f68b089bb9c34ddaabc987027b35698dd86ae37a1b8fcee5994e3d90963c"
+  },
+  "build": {
+    "index.html": "ee8649dd94c2bdabbb6b8c164949895b71ec4547eb45912f12145f5ff1bcbd44",
+    "data/prototype3d.json": "3823d68030797fa05769653bb4593dba2d07df91db592bd5aa93e1defd01308d",
+    "data/thorna-arena.json": "9f8974659d2371c28c27a195147401b0cdec4b2d3a6f7fd6782175f7733def32",
+    "data/audio.json": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034",
+    "assets/index-D7LBmy9k.css": "e38681de842640bde9929163052f3377001e2f1d79f3fcc176b8c7b6847bc03f",
+    "assets/index-S19l6XPm.js": "5f7d695956bb1a2d4922f4d2cfb7165c8b738aebd4ba2fbb237ea8dc90856336"
+  },
+  "startedAt": "2026-12-02T23:04:49.972Z",
+  "cases": [
+    {
+      "name": "station-rotate",
+      "status": "PASS",
+      "checks": [
+        "Ready blocked by viewport shield, live run rotated to pause during held shoot, clock and state frozen, no stale shoot on explicit resume",
+        "Native Audio/Measurement preserved underneath rotate modal, keyboard phase shortcuts isolated, draft and focus restored"
+      ],
+      "errors": [],
+      "screenshots": [
+        "station-rotate-portrait-ready.png",
+        "station-rotate-portrait-pause.png",
+        "station-rotate-landscape-pause.png"
+      ]
+    },
+    {
+      "name": "thorna-rotate",
+      "status": "PASS",
+      "checks": [
+        "Ready blocked by viewport shield, live run rotated to pause during held shoot, clock and state frozen, no stale shoot on explicit resume",
+        "Native Audio/Measurement preserved underneath rotate modal, keyboard phase shortcuts isolated, draft and focus restored"
+      ],
+      "errors": [],
+      "screenshots": [
+        "thorna-rotate-portrait-ready.png",
+        "thorna-rotate-portrait-pause.png",
+        "thorna-rotate-landscape-pause.png"
+      ]
+    },
+    {
+      "name": "narrow-pc",
+      "status": "PASS",
+      "checks": [
+        "Portrait-shaped fine-pointer viewport can start and pause"
+      ],
+      "errors": [],
+      "screenshots": []
+    }
+  ],
+  "chromium": "156.0.8078.79",
+  "finishedAt": "2026-12-02T23:05:10.327Z"
+}

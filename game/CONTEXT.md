@@ -25,6 +25,8 @@ Kai đứng và di chuyển trên mặt phẳng X/Z, nhảy theo Y. Hướng cam
 
 `RoomMeasurement` ghi phản hồi G1 tùy chọn trong báo cáo v1 của Trạm phản lực: kiểu điều khiển, điểm Nhảy/Lướt/Bắn và ý muốn chơi tiếp. Form và bản sao JSON dùng chung luồng lưu cục bộ/gửi LAN. [ST-22-07a](../04-Dev-Plan/stories/ST-22-07a-g1-feedback.md).
 
+Trên nhánh QB-93, thiết bị có con trỏ chính dạng cảm ứng mở native modal khi khung nhìn dọc. Lượt đang chơi chuyển qua luồng tạm dừng hiện có và cần Tiếp tục sau khi quay ngang. Modal xếp trên Âm thanh và Kết quả đo để giữ focus và nội dung đang điền. [ST-14-02a](../04-Dev-Plan/stories/ST-14-02a-qb93-xoay-ngang.md).
+
 ## Đấu trường Verdant
 
 `?arena=thorna` mở trận tập trong cùng điểm vào. [thorna-arena.json](../03-Data/thorna-arena.json) định nghĩa bố trí, thời gian báo đòn và thông số. `ThornaRoom` dùng bước cố định và đầu vào của `PrototypeRoom`. Các vùng báo trên sàn và gai bay lấy tọa độ thế giới từ mô phỏng. Lớp vẽ điều khiển tán, dây leo và lõi của GLB từ trạng thái trận. Giao diện có máu Kai, máu Thorna, tên đòn và nút chơi lại.

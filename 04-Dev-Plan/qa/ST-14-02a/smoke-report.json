@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "commit": "d92aa482f3e74f122362da1f36e86223f8f9ae66",
+  "indexSha256": "ee8649dd94c2bdabbb6b8c164949895b71ec4547eb45912f12145f5ff1bcbd44",
+  "stationArtifact": "fb6efa03c69478fa7b4a52dd093ef73aa962fccfa72526476f5883d19513ffbb",
+  "arenaArtifact": "a972346ae487cc5d7ca3040b7ea194f0b5ec2e844bd042a6e6c6d62c66579f31",
+  "startedAt": "2026-12-02T23:05:42.542Z",
+  "scope": "Short browser smoke: real controls, two rooms, pause/retry, gray fallback. No full-route, human-play or device-performance claim.",
+  "cases": [
+    {
+      "input": "pc",
+      "room": "station",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes time, resume, retry resets state"
+      ],
+      "errors": []
+    },
+    {
+      "input": "pc",
+      "room": "station",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "pause freezes time, resume, retry resets state"
+      ],
+      "errors": []
+    },
+    {
+      "input": "pc",
+      "room": "thorna",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes time, resume, retry resets state"
+      ],
+      "errors": []
+    },
+    {
+      "input": "pc",
+      "room": "thorna",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "pause freezes time, resume, retry resets state"
+      ],
+      "errors": []
+    },
+    {
+      "input": "touch",
+      "room": "station",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes time, resume, retry resets state"
+      ],
+      "errors": []
+    },
+    {
+      "input": "touch",
+      "room": "station",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "pause freezes time, resume, retry resets state"
+      ],
+      "errors": []
+    },
+    {
+      "input": "touch",
+      "room": "thorna",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes time, resume, retry resets state"
+      ],
+      "errors": []
+    },
+    {
+      "input": "touch",
+      "room": "thorna",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "pause freezes time, resume, retry resets state"
+      ],
+      "errors": []
+    }
+  ],
+  "finishedAt": "2026-12-02T23:06:26.757Z"
+}

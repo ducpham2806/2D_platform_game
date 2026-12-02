@@ -61,6 +61,8 @@ const audioOpen = element<HTMLButtonElement>('audio-open');
 const audioQuick = element<HTMLButtonElement>('audio-quick');
 const audioDialog = element<HTMLDialogElement>('audio-dialog');
 const measureDialog = element<HTMLDialogElement>('measure-dialog');
+const rotateDialog = element<HTMLDialogElement>('rotate-dialog');
+const portrait = matchMedia('(pointer: coarse) and (orientation: portrait)');
 const touch = element('touch');
 const roomSwitch = element<HTMLAnchorElement>('room-switch');
 const kaiHp = element('kai-hp');
@@ -181,7 +183,7 @@ function phaseTo(value: Phase, error?: string) {
 }
 
 function start() {
-  if (!world) return;
+  if (!world || portrait.matches) return;
   verdantAudio?.resetMusic();
   world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(world.config);
   view?.reset();
@@ -191,6 +193,7 @@ function start() {
 }
 
 function proceedWithPhase() {
+  if (portrait.matches) return;
   if (phase === 'ready' || phase === 'finished') start();
   else if (phase === 'paused') phaseTo('playing');
   else if (phase === 'error') location.reload();
@@ -318,6 +321,7 @@ restart.addEventListener('click', () => {
 });
 window.addEventListener('keydown', (event) => {
   if (
+    portrait.matches ||
     audioDialog.open ||
     measureDialog.open ||
     event.repeat ||
@@ -340,6 +344,30 @@ window.addEventListener('keydown', (event) => {
     else if (phase === 'paused') phaseTo('playing');
   }
 });
+function syncOrientation() {
+  if (!portrait.matches) {
+    if (!rotateDialog.open) return;
+    rotateDialog.close();
+    if (
+      phase === 'paused' &&
+      !audioDialog.open &&
+      !measureDialog.open &&
+      document.activeElement === document.body
+    )
+      proceed.focus();
+    return;
+  }
+  if (phase === 'playing') phaseTo('paused');
+  if (audioDialog.open) verdantAudio?.stopPreview();
+  // QB-93: the top layer shields any open dialog without closing it or losing its draft.
+  if (!rotateDialog.open) rotateDialog.showModal();
+}
+rotateDialog.addEventListener('cancel', (event) => event.preventDefault());
+if (location.protocol !== 'file:') {
+  portrait.addEventListener('change', syncOrientation);
+  syncOrientation();
+}
+
 function pauseOnBlur() {
   if (phase === 'playing') phaseTo('paused');
   verdantAudio?.suspendInBackground();
