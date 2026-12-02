@@ -7,7 +7,7 @@
 | Mã          | Tên                                                                                                                         | Phụ thuộc          | Cỡ        | Trạng thái |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------ | --------- | ---------- |
 | ST-14-01…07 | Cài đặt và tiếp cận                                                                                                         | Xem GDD 14 mục 10  | —         | Chưa       |
-| ST-14-02a | [Nhắc xoay ngang và tự tạm dừng theo QB-93](ST-14-02a-qb93-xoay-ngang.md) | Bản 3D | — | Đã kiểm trên nhánh, chờ lượt G1 trước khi gộp |
+| ST-14-02a | [Nhắc xoay ngang và tự tạm dừng theo QB-93](ST-14-02a-qb93-xoay-ngang.md) | Bản 3D | — | Có trên main từ `68540f8`; G1 chờ lượt thử |
 | ST-14-08    | Hộp chữ thuần: thứ tự ưu tiên, hiện lại sau khi bị che, hủy khi chờ quá lâu, thời gian đọc chung, dừng đồng hồ khi tạm dừng | —                  | 0,5 phiên | DONE logic 15/11; chờ HUD 3D |
 | ST-14-09    | Câu NOVA nhiệm vụ phụ và Báo ngắn (Nhận vũ khí, Lên cấp, Nhiệm vụ xong) dùng hàng đợi của ST-14-08                          | 08; EP-18 ST-18-06 | 0,5 phiên | Chưa       |
 

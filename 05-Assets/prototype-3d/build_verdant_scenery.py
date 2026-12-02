@@ -14,19 +14,38 @@ from build_thorna import ModelPart, material
 from build_verdant_maintenance import (
     make_cable_tray, make_junction_cabinet, make_service_support,
 )
+from build_verdant_climate import CLIMATE_PALETTE, make_circulation_fan, make_climate_sensor
+from build_verdant_crossing import (
+    CROSSING_PALETTE, make_crossing_deck, make_crossing_rail, make_crossing_step,
+)
+from build_verdant_entry import ENTRY_PALETTE, make_service_canopy, make_service_marker
+from build_verdant_flowers import FLOWER_PALETTE, make_ivory_rosette, make_verdant_spire
+from build_verdant_grow_station import (
+    GROW_STATION_PALETTE, make_grow_lamp, make_grow_rail, make_hanging_planter,
+)
+from build_verdant_inspection import (
+    INSPECTION_PALETTE, make_inspection_desk, make_inspection_scope, make_specimen_tray,
+)
 from build_verdant_nursery import (
     NURSERY_PALETTE, make_nursery_cart, make_nursery_rack, make_potting_bench,
 )
 from build_verdant_roof import (
-    ROOF_PALETTE, ROOF_PROFILE, finish_roof_materials,
+    ROOF_PALETTE, ROOF_PROFILE, VENT_SLOPE_ANGLE, finish_roof_materials,
     make_roof_glazing, make_roof_span, make_roof_vent,
 )
 from build_verdant_service import SERVICE_PALETTE, make_service_cabinet, make_service_gate, make_service_lamp
+from build_verdant_trellis import (
+    TRELLIS_PALETTE, make_trellis_planter, make_trellis_screen, make_trellis_vine,
+)
 from build_verdant_understory import (
     UNDERSTORY_PALETTE, make_broadleaf_cluster, make_fern_cluster, make_groundcover_patch,
 )
 from build_verdant_walkway import (
     WALKWAY_PALETTE, make_service_guardrail, make_service_slab, make_supply_case,
+)
+from build_verdant_wall import make_wall_brace, make_wall_glazing, make_wall_kickplate
+from build_verdant_wash_station import (
+    WASH_PALETTE, make_hose_reel, make_wash_station, make_wash_tray,
 )
 
 
@@ -36,6 +55,14 @@ PALETTE = {
     **WALKWAY_PALETTE,
     **UNDERSTORY_PALETTE,
     **ROOF_PALETTE,
+    **GROW_STATION_PALETTE,
+    **FLOWER_PALETTE,
+    **CROSSING_PALETTE,
+    **CLIMATE_PALETTE,
+    **INSPECTION_PALETTE,
+    **TRELLIS_PALETTE,
+    **WASH_PALETTE,
+    **ENTRY_PALETTE,
     "Bark": ("3C4031", 0.94, 0.0, 0.0),
     "Canopy shadow": ("29483B", 0.93, 0.0, 0.0),
     "Canopy leaf": ("477256", 0.90, 0.0, 0.0),
@@ -137,8 +164,8 @@ def make_greenhouse_bay():
     return bay
 
 
-def make_seedling_bed():
-    bed = ModelPart("SeedlingBed", None)
+def make_seedling_bed(planted=True):
+    bed = ModelPart("SeedlingBed" if planted else "SeedlingTrough", None)
 
     def rim(x, y, z):
         cut = 0.11
@@ -166,6 +193,9 @@ def make_seedling_bed():
                      "Frame mount", sides=4, roll=pi / 4)
         bed.stem([(x, -0.39, 0.68), (x, -0.46, 0.87)], (0.10, 0.08),
                  "Nursery rim", sides=4, section=(0.8, 1.8), roll=pi / 4)
+
+    if not planted:
+        return bed
 
     for i, (x, y) in enumerate(((-0.79, -0.15), (-0.52, 0.20), (-0.12, -0.11),
                                 (0.24, 0.18), (0.57, -0.15), (0.79, 0.14))):
@@ -332,7 +362,12 @@ def build():
     valve, wheel = make_water_valve()
     pump, rotor = make_water_pump()
     gate, leaves = make_service_gate()
-    animated_parts = {valve.name: (wheel,), pump.name: (rotor,), gate.name: leaves}
+    fan, fan_rotor = make_circulation_fan()
+    vent, louvers = make_roof_vent()
+    animated_parts = {
+        valve.name: (wheel,), pump.name: (rotor,), gate.name: leaves, fan.name: (fan_rotor,),
+        vent.name: louvers,
+    }
     for part, location in (
         (make_tree(), (-6.8, 0, 0)),
         (make_vine(), (-3.6, -0.45, 3.75)),
@@ -357,7 +392,32 @@ def build():
         (make_groundcover_patch(), (-1.0, -13.0, 0)),
         (make_roof_span(), (6.2, 2.2, 0)),
         (make_roof_glazing(), (6.2, 5.4, 0)),
-        (make_roof_vent(), (7.9, -10.3, 0.4)),
+        (vent, (7.9, -10.3, 0.4)),
+        (make_wall_glazing(), (-3.5, 4.9, 0)),
+        (make_wall_kickplate(), (-2.0, 7.1, 0)),
+        (make_wall_brace(), (0.0, 4.9, 0)),
+        (make_grow_rail(), (4.9, 4.9, 3.75)),
+        (make_grow_lamp(), (4.2, 3.45, 3.59)),
+        (make_hanging_planter(), (5.95, 3.45, 3.59)),
+        (make_seedling_bed(planted=False), (0.35, 9.7, 0)),
+        (make_ivory_rosette(), (-1.5, 10.1, 0)),
+        (make_verdant_spire(), (2.1, 10.1, 0)),
+        (make_crossing_deck(), (4.3, 9.9, 0)),
+        (make_crossing_step(), (4.3, 8.62, 0)),
+        (make_crossing_rail(), (5.65, 9.9, 0)),
+        (fan, (-4.35, 7.1, 3.75)),
+        (make_climate_sensor(), (-6.0, 7.1, 2.05)),
+        (make_inspection_desk(), (-5.4, 9.65, 0)),
+        (make_inspection_scope(), (-6.95, 9.65, 0)),
+        (make_specimen_tray(), (-7.3, 8.7, 0)),
+        (make_trellis_planter(), (-5.4, 12.1, 0)),
+        (make_trellis_screen(), (-2.7, 11.8, 0)),
+        (make_trellis_vine(), (-0.25, 12.1, 0)),
+        (make_wash_station(), (3.2, 12.3, 0)),
+        (make_hose_reel(), (4.9, 12.3, 0.63)),
+        (make_wash_tray(), (6.1, 12.3, 0)),
+        (make_service_canopy(), (3.2, 15.45, 2.0)),
+        (make_service_marker(), (5.45, 15.4, 1.2)),
         (make_cable_tray(), (-4.7, -16.0, 0.72)),
         (make_junction_cabinet(), (-1.4, -15.5, 0)),
         (make_service_support(), (-6.4, -16.0, 0)),
@@ -366,7 +426,10 @@ def build():
         root.location = location
         for moving in animated_parts.get(part.name, ()):
             moving.parent = root
-            moving.create(materials).location = moving.origin
+            child = moving.create(materials)
+            child.location = moving.origin
+            if part is vent:
+                child.rotation_euler.y = VENT_SLOPE_ANGLE
 
     for screen in bpy.data.screens:
         for area in screen.areas:

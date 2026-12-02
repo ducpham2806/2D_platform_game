@@ -421,6 +421,7 @@ async function boot() {
             modules: scenery,
             placements: arenaConfig.scenery,
             serviceAnimation: arenaConfig.serviceAnimation,
+            climateAnimation: arenaConfig.climateAnimation,
             waterAnimation: arenaConfig.waterAnimation,
           },
         }
@@ -496,6 +497,8 @@ async function boot() {
               outcome: arena.outcome,
               arenaPose: view?.thornaSnapshot,
               service: view?.serviceSnapshot,
+              fanAngles: view?.fanAngles,
+              roofVentAngles: view?.roofVentAngles,
             }),
           };
         },

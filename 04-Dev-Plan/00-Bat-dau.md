@@ -39,6 +39,8 @@
 
 - [ST-22-07a](stories/ST-22-07a-g1-feedback.md) đã bổ sung bộ câu hỏi G1 trong biểu mẫu Trạm phản lực và kiểm lưu/mở lại/gửi báo cáo.
 
+- Gộp thêm nhà kính, lối kỹ thuật và hoạt ảnh quạt/cửa mái Verdant từ PR #16. QB-93 đã có trên main. [Đối chiếu và kết quả kiểm](qa/2026-12-03-gop-verdant/README.md).
+
 ## Việc đang chờ
 
 1. Tìm worktree/nhánh/file nguồn chứa đúng Kai thân gọn, giáp xanh theo [ST-22-31](stories/ST-22-31-kai-silhouette.md). Các worktree chưa đồng bộ trên máy chủ dự án hiện chưa truy cập được.

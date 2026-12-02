@@ -8,7 +8,7 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan, mái nhà kính, cây, hệ nước và lối kỹ thuật với máng cáp/tủ nối/giá đỡ. 8.396 tam giác, khoảng 542 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan Verdant gồm cụm bảo trì, nhà kính, hệ nước, khu ươm và các trạm kỹ thuật. Số đo hiện tại trong [manifest](manifest.json). |
 
 **Kai đang chờ tìm nguồn đúng:** chủ dự án yêu cầu bản thân gọn, giáp xanh. GLB giáp sáng ở bảng vẫn là prototype cũ, không phải mẫu tạo hình được duyệt. [Báo cáo rà nguồn/worktree](../../04-Dev-Plan/qa/kai-provenance-2026-12-02.md).
 
@@ -65,6 +65,28 @@ Hai cánh `ServiceLeafLeft` và `ServiceLeafRight` lấy tư thế đóng trong 
 `FernCluster`, `BroadleafCluster` và `GroundcoverPatch` lấy gốc ở chân tại Y=0 và cao lần lượt 0,87 m, 1,64 m và 0,32 m ở tỉ lệ 1. Dựng lại bằng script cảnh quan với hình học trong [build_verdant_understory.py](build_verdant_understory.py). [Ba mẫu Blender và ảnh trong trận](../../04-Dev-Plan/qa/ST-22-29/README.md).
 
 `RoofSpan` và `RoofGlazing` dùng cùng gốc và hướng với `GreenhouseBay`, lắp phía sau khung theo −Z trong GLB. Xà mái nối sâu 2,20 m tính từ mặt khung. Kính dùng vật liệu hai mặt với alpha 0,43. `RoofVent` lấy gốc ở tâm ô trên mặt dốc phải. Dựng lại cùng GLB cảnh quan với [build_verdant_roof.py](build_verdant_roof.py). [Ảnh Blender và góc chơi](../../04-Dev-Plan/qa/ST-22-30/README.md).
+
+`WallGlazing`, `WallKickplate` và `WallBrace` lấy gốc trên mặt đất, lùi 0,12 m sau mặt khung theo −Z trong GLB. Ray kính và gối giằng bám hai thanh ngang ở cao độ 0,75 m và 3,75 m. Ô kính dùng vật liệu của mái, với hai cánh cố định trên hai ray để tạo dáng cửa hé. [Mã dựng](build_verdant_wall.py) · [Ảnh Blender và góc chơi](../../04-Dev-Plan/qa/ST-22-41/README.md).
+
+`GrowRail` lấy gốc tại cao độ thanh ngang của khung. Tâm ray nhô 1,01 m theo +Z trong GLB và thấp hơn gốc 0,16 m. Gốc của `GrowLamp` và `HangingPlanter` nằm trên đường tâm ray, có thể dịch dọc ray theo chiều X. Đèn dùng vật liệu phát sáng dịu trên mặt tán quang. [Mã dựng](build_verdant_grow_station.py) · [Ảnh lắp thử](../../04-Dev-Plan/qa/ST-22-42/README.md).
+
+`SeedlingTrough` dùng hình bồn của `SeedlingBed` với mặt đất ở Y=0,81 m tính từ chân. `IvoryRosette` và `VerdantSpire` lấy gốc ngay dưới mặt đất trồng, cao lần lượt khoảng 0,78 m và 1,04 m ở tỉ lệ 1. Có thể phối vị trí, góc quay và tỉ lệ riêng của từng cây trong `scenery`. [Mã dựng cây](build_verdant_flowers.py) · [Ảnh mẫu](../../04-Dev-Plan/qa/ST-22-43/README.md).
+
+`CrossingDeck` lấy gốc ở giữa cầu, trên mặt đất. Cầu dài theo Z trong GLB và cao 0,422 m đến mép sàn. Cặp `CrossingStep` đặt cách tâm cầu 0,93 m về hai đầu, quay mặt bậc thấp ra ngoài. `CrossingRail` đặt trên mép dầm ở cao độ mặt sàn. [Mã dựng](build_verdant_crossing.py) · [Ảnh lắp qua máng](../../04-Dev-Plan/qa/ST-22-34/README.md).
+
+`CirculationFan` lấy gốc ở thanh ngang của khung và có đường kính ngoài khoảng 1,39 m. `ClimateSensor` lấy gốc giữa pát kẹp vào cột và cao 0,74 m ở tỉ lệ 1. Cả hai hướng mặt +Z trong GLB. [Mã dựng](build_verdant_climate.py) · [Ảnh lắp trên khung](../../04-Dev-Plan/qa/ST-22-35/README.md).
+
+`CirculationRotor` chứa năm cánh và lấy gốc ở tâm trục của quạt, thấp hơn giá treo 0,82 m. Game quay mô-đun con quanh Z cục bộ theo `climateAnimation` và đồng hồ trận. [Video hoạt ảnh](../../04-Dev-Plan/qa/ST-22-36/README.md).
+
+`RoofVent` có năm bản lề `RoofLouver1` đến `RoofLouver5`. Trục X cục bộ của từng lá bám dốc mái. Bản lề được kê lên 0,168 m so với mặt dốc tại tâm ô để lá có khoảng hở với xà. Game điều khiển góc mở từ `climateAnimation.roofVent`. [So hai tư thế và video](../../04-Dev-Plan/qa/ST-22-37/README.md).
+
+`InspectionDesk` lấy gốc ở giữa chân bàn, với mặt kê cao 1 m. `InspectionScope` và `SpecimenTray` lấy gốc ở đáy, hướng mặt +Z trong GLB. Lắp riêng kính và khay trên mặt bàn qua `scenery`. [Mã dựng](build_verdant_inspection.py) · [Ảnh trạm soi mẫu](../../04-Dev-Plan/qa/ST-22-38/README.md).
+
+`TrellisPlanter` lấy gốc giữa chân bồn, mặt đất trồng cao 0,44 m. Ở tỉ lệ 1, gốc `TrellisScreen` cao 0,42 m và lùi 0,24 m theo −Z so với gốc bồn. `TrellisVine` có gốc cao 0,43 m và lùi 0,15 m. Nhân các độ lệch này theo tỉ lệ của cả bộ trong `scenery`. [Mã dựng](build_verdant_trellis.py) · [Ảnh giàn dây leo](../../04-Dev-Plan/qa/ST-22-39/README.md).
+
+`WashStation` lấy gốc giữa chân bồn. `HoseReel` lấy gốc ở pát gắn, đặt tại (0,83, 0,64, 0,15) trong hệ X/Y/Z cục bộ của bồn và quay thêm 90° quanh Y. `WashTray` lấy gốc ở đáy và đặt trên mặt hong cao 1,066 m. [Mã dựng](build_verdant_wash_station.py) · [Ảnh bộ lắp](../../04-Dev-Plan/qa/ST-22-40/README.md).
+
+`ServiceCanopy` và `ServiceMarker` ghép bên cửa kỹ thuật từ `scenery`. [Nguồn dựng](build_verdant_entry.py), [kiểm tích hợp](../../04-Dev-Plan/qa/2026-12-03-gop-verdant/README.md).
 
 ```sh
 blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py

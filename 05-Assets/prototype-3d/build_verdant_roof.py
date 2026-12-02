@@ -1,14 +1,17 @@
 """Roof modules for the rear Verdant bays, authored Z-up in Blender."""
 
-from math import pi
+from math import atan, hypot, pi
 
 from build_thorna import ModelPart
+from build_verdant_service import box
 
 
 ROOF_PROFILE = (
     (-3.10, 3.75), (-2.43, 4.69), (0, 5.80), (2.43, 4.69), (3.10, 3.75),
 )
 INNER_SLOPE = (ROOF_PROFILE[2][1] - ROOF_PROFILE[3][1]) / ROOF_PROFILE[3][0]
+VENT_SLOPE_ANGLE = atan(INNER_SLOPE)
+LOUVER_LIFT = 0.168
 ROOF_DEPTH = 2.20
 GLASS = "Roof glazing"
 GLASS_OPACITY = 0.43
@@ -76,13 +79,17 @@ def make_roof_vent():
     )]
     for a, b in zip(rim, rim[1:] + rim[:1]):
         beam(vent, a, b, 0.085, "Frame mount")
-    for y in (-0.39, -0.20, -0.01, 0.18, 0.37):
-        points = [
-            on_slope(-0.54, y - 0.089, 0.106),
-            on_slope(0.54, y - 0.089, 0.106),
-            on_slope(0.54, y + 0.071, 0.209),
-            on_slope(-0.54, y + 0.071, 0.209),
-        ]
-        vent.add(points, [(0, 1, 2, 3)], "Vent louver")
-        beam(vent, points[2], points[3], 0.030, "Vent louver")
-    return vent
+    louvers = []
+    half_span = hypot(0.54, 0.54 * INNER_SLOPE)
+    for i, y in enumerate((-0.39, -0.20, -0.01, 0.18, 0.37), start=1):
+        origin = on_slope(0, y, LOUVER_LIFT)
+        leaf = ModelPart(f"RoofLouver{i}", None, origin)
+        box(leaf, origin, (2 * half_span, 0.176, 0.021), "Vent louver")
+        box(leaf, (0, y + 0.067, origin[2] + 0.013),
+            (2 * half_span - 0.022, 0.028, 0.022), "Frame enamel")
+        beam(leaf, (-half_span - 0.047, y, origin[2]), (half_span + 0.047, y, origin[2]),
+             0.028, "Frame mount")
+        for x in (-0.577, 0.577):
+            beam(vent, on_slope(x, y, 0.105), on_slope(x, y, LOUVER_LIFT), 0.044, "Frame mount")
+        louvers.append(leaf)
+    return vent, louvers

@@ -4,6 +4,22 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-02: Rà kế hoạch, âm Trạm phản lực và hồi quy trọn tuyến
+
+- **Nhánh / nền:** `codex/owr-station-audio-route-20261202`, main `e46b92b`; âm `36019b7`, route `b1ce8c5`.
+- **Mục tiêu:** đọc lại kế hoạch và làm tiếp bằng Game Studio Agents/OWR, không đợi nguồn Kai để dừng toàn dự án.
+- **Phân công:** Director rà phạm vi; Audio và Engineering chạy song song; Reviewer kiểm độc lập; Orchestrator tích hợp. [Bảng OWR](owr/2026-12-02-station-audio-route.md).
+- **ST-12-03a DONE:** chín cue Trạm phản lực, dữ liệu/parser và classifier thuần sau từng fixed-step; không dựa vào clip/input. Âm về đích sống qua idle, dừng khi retry/ẩn tab/mute.
+- **ST-21-02b DONE:** lệnh `npm run route -- all` riêng với smoke; đi hết tuyến, relay/checkpoint, pause, một lần rơi/hồi sinh, lướt, màn kết quả và retry.
+- **Lỗi harness:** PC clock ảo tới đích nhưng compositor treo capture; giữ nguyên lượt lỗi. PC cuối dùng RAF tự nhiên và observer chỉ đọc trước input; Touch giữ clock ảo đã đạt, không sửa game để ép test.
+- **Kế hoạch:** sửa trạng thái M12/audio.json, mốc lịch sử GDD12 và ST-14-08 DONE logic15/11; HUD3D và AudioService MVP đầy đủ vẫn chưa nghiệm thu.
+- **File chính:** audio.json/config, station-feedback, main/VerdantAudio và test; route-check/package; Story/Epic/CONTEXT/QA và điểm bắt đầu.
+- **Kiểm:** 872 test/74 file, lint, format, typecheck/build, docs-check đạt; Reviewer smoke8/8. PC cuối70,92 giây game, Touch66,97 giây mô phỏng; ảnh kết quả/retry đạt, hash runner từng lượt được ghi riêng.
+- **Âm độc lập:** native app PC/cảm ứng, 13 ca Web Audio service, mapping đủ chín cue và bản ghi thực; chưa thay duyệt nghe/LUFS.
+- **Giữ nguyên:** Kai/model, physics/input/map và bản tập Verdant khóa checksum. Kai thân gọn/giáp xanh vẫn BLOCKED chờ nguồn đúng.
+- **Còn dở:** G1/G2/G3, máy thật, native tab-hidden, âm MVP đầy đủ; thời gian route không phải phép đo hiệu năng.
+- **Tiếp theo:** nhận worktree/nhánh/file Kai đúng để tích hợp/review; quyết định G1 trước việc nối chiến dịch và chốt cảm giác điều khiển, các lát cắt âm độc lập theo EP-12.
+
 ## 2026-12-02: Game Studio Agents OWR, asset Verdant và rà lại nguồn Kai
 
 - **Nhánh / nền:** `codex/owr-3d-batch-20261202`, nền main `4f16cfc`.
@@ -32,6 +48,116 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 - **Còn dở:** không coi gộp lịch sử là đã chuyển tính năng EP-21. Giữ nguyên trạng thái hoãn đo máy thật và lựa chọn kênh đo ADR-002.
 - **Đối chiếu Kai:** bản GLB mới nhất trong toàn bộ nhánh repo là `f10bba9` (23/11/2026), đã có trên main và được cả hai phòng 3D nạp. Bản tập riêng trùng byte; 2.020 tam giác, 11 xương, bảy clip; manifest vẫn ghi prototype.
 - **Tiếp theo:** rà runner cảm ứng, hoàn thành lượt G1 rồi nối tuyến chiến dịch 3D theo EP-16.
+
+## 2026-12-01: ST-22-40, trạm rửa dụng cụ Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `2099f9b`.
+- **Mục tiêu:** bổ sung đạo cụ rửa và hong dụng cụ cho lối kỹ thuật phía đông.
+- **Đã làm:** dựng bồn có vòi cổ cao, cuộn vòi gắn hông và khay hong có cọ. Xuất Blender và GLB rồi ghép bộ giữa bàn sang chậu và xe đẩy.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_wash_station.py`, `verdant-scenery.blend`, `verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** đặt bộ dạng đạo cụ tĩnh ngoài sàn đấu, dịch nhẹ chân bồn để tránh khe nền và vị trí cuộn vòi để chừa lan can.
+- **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm chân bồn, điểm ghép, Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-40/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-39, giàn dây leo Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `643dc74`.
+- **Mục tiêu:** bổ sung lớp cây leo độc lập ngoài khu sang chậu.
+- **Đã làm:** dựng bồn, giàn ô vuông và hai nhánh dây leo mang quả non. Xuất Blender và GLB rồi ghép hai bộ ở mép ngoài lối kỹ thuật phía đông.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_trellis.py`, `verdant-scenery.blend`, `verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** dùng hai tỉ lệ và đặt giàn hơi chéo để thấy mặt khung từ trong trận. Chừa khoảng hở giữa bồn và lối kỹ thuật.
+- **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm gốc lắp hai tỉ lệ, Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-39/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-38, trạm soi mẫu cây Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `2215ffd`.
+- **Mục tiêu:** bổ sung trạm kiểm mẫu bên cạnh khu sang chậu.
+- **Đã làm:** dựng bàn, kính soi với lam mẫu lá và khay bốn ngăn chứa hạt. Xuất Blender và GLB, đặt ở cuối lối kỹ thuật phía đông.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_inspection.py`, `verdant-scenery.blend`, `verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** nối một tấm nền có sẵn và kê trạm ngoài sàn đấu. Dùng góc chơi gần mép đông nam để thấy trọn trạm.
+- **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm chân bàn, cao độ các đạo cụ, Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-38/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-37, hoạt ảnh lá sách trên mái Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `5457a0b`.
+- **Mục tiêu:** cho ô thông gió trên mái mở khi bắt đầu trận.
+- **Đã làm:** dựng năm lá sách và pát bản lề theo dốc mái. Điều khiển góc mở bằng đồng hồ trận. Nâng bản lề khi kiểm khoảng hở với xà.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_roof.py`, `verdant-scenery.glb`, `game/src/prototype3d/verdant-climate.ts` và `03-Data/thorna-arena.json`.
+- **Quyết định:** mở tới 42° trong 2,6 giây. Tạm dừng giữ góc hiện tại, chơi lại bắt đầu từ tư thế đóng. GLB cũ hiển thị ô mái tĩnh.
+- **Kiểm:** 860 test, lint, format, build và docs-check đạt. Kiểm điểm trục, khoảng hở đến 60°, Chromium, Pixel 7 ngang giả lập, GLB cũ và phông dự phòng. [Video và ảnh](../qa/ST-22-37/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-36, hoạt ảnh quạt tuần hoàn Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `a6bc3ac`.
+- **Mục tiêu:** làm hai quạt tuần hoàn chuyển động trong đấu trường Thorna.
+- **Đã làm:** tách cánh và tâm `CirculationRotor` trong Blender, xuất GLB và điều khiển góc theo đồng hồ trận. Lồng quạt đứng yên.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_climate.py`, `verdant-scenery.glb`, `game/src/prototype3d/verdant-climate.ts` và `03-Data/thorna-arena.json`.
+- **Quyết định:** quạt tăng tốc trong 0,9 giây, giữ góc khi tạm dừng và về tư thế đầu khi chơi lại. GLB thiếu trục vẫn dùng quạt tĩnh.
+- **Kiểm:** 859 test, lint, format, build và docs-check đạt. So điểm trục và hình học GLB. Kiểm vòng đời quạt trong Chromium, màn ngang Pixel 7 giả lập, GLB cũ, cảnh quan dự phòng và Trạm phản lực. [Video và ảnh](../qa/ST-22-36/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-35, quạt và cảm biến khí hậu Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `55759e2`.
+- **Mục tiêu:** bổ sung thiết bị lưu thông không khí cho khung nhà kính.
+- **Đã làm:** dựng quạt năm cánh có lồng, giá treo và hộp cảm biến có khe gió. Xuất Blender và GLB, bố trí hai bộ trên khung sau và khung tây.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_climate.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** dùng quạt và cảm biến dạng đạo cụ tĩnh. Giá gắn vào thanh ngang và cột, ngoài sàn đấu.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, hai góc Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-35/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-34, cầu kỹ thuật qua máng Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `270dda9`.
+- **Mục tiêu:** bổ sung cầu nhỏ có thể lắp lại cho hệ máng thoát của nhà kính.
+- **Đã làm:** dựng mặt cầu sàn song, bậc và tay vịn. Lắp một cầu trước cửa bảo trì và một cầu cạnh bể phía tây. Sửa giao mặt ở góc sàn khi kiểm Blender.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_crossing.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** giữ chân cầu ngoài thành máng, dùng sàn thoáng để thấy nước và đặt một tay vịn cho mỗi cầu.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, khoảng hở ở điểm nước rơi, hai góc Chromium, màn ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-34/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-43, bồn hoa Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `0df51fd`.
+- **Mục tiêu:** thêm cây có hoa với dáng dễ phân biệt quanh nhà kính.
+- **Đã làm:** dựng hoa ngà hai lớp cánh và cụm hoa xanh bạc dạng tháp. Dùng cùng hình bồn để trồng chín cây ở hai bồn sau và một bồn tây.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_flowers.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** giữ mặt đất trồng và toàn bộ điểm tưới, thoát nước. Dùng màu ngà và xanh bạc với vật liệu mờ.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm độ cao gốc, vị trí ngoài sàn, Chromium, Pixel 7 ngang giả lập, phông dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-43/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-42, giàn ươm treo Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `8d9790e`.
+- **Mục tiêu:** bổ sung chi tiết ươm cây ở lớp giữa của nhà kính.
+- **Đã làm:** dựng ray treo, đèn ươm và giỏ lá rủ trong Blender. Xuất ba mô-đun cùng GLB cảnh quan và lắp trên hai khung sau, một khung tây.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_grow_station.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** đặt giỏ lệch đèn dọc ray. Dùng mặt tán quang phát sáng dịu trong vật liệu.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp Blender, góc chơi Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-42/README.md).
+- **Còn lại:** bỏ đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
+
+## 2026-12-01: ST-22-41, bộ vách nhà kính Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `6cc38d3`.
+- **Mục tiêu:** bổ sung chiều sâu cho vách dưới và giữ các khoảng nhìn qua dây leo.
+- **Đã làm:** dựng ô kính hé, tấm chân vách và giằng chéo. Xuất cùng nguồn Blender và GLB cảnh quan. Lắp tám điểm ở hai khung sau và một khung tây.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_wall.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** kính cố định trên hai ray. Giữ các ô khác hở để lộ tán cây.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, góc chơi Chromium, Pixel 7 ngang giả lập, cảnh quan dự phòng và Trạm phản lực. [Ảnh và kết quả](../qa/ST-22-41/README.md).
+- **Còn lại:** bỏ lượt đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng cho Verdant theo EP-22.
 
 ## 2026-11-30: Tích hợp bốn bộ asset Verdant vào main
 

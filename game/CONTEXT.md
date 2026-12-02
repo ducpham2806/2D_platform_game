@@ -25,7 +25,7 @@ Kai đứng và di chuyển trên mặt phẳng X/Z, nhảy theo Y. Hướng cam
 
 `RoomMeasurement` ghi phản hồi G1 tùy chọn trong báo cáo v1 của Trạm phản lực: kiểu điều khiển, điểm Nhảy/Lướt/Bắn và ý muốn chơi tiếp. Form và bản sao JSON dùng chung luồng lưu cục bộ/gửi LAN. [ST-22-07a](../04-Dev-Plan/stories/ST-22-07a-g1-feedback.md).
 
-Trên nhánh QB-93, thiết bị có con trỏ chính dạng cảm ứng mở native modal khi khung nhìn dọc. Lượt đang chơi chuyển qua luồng tạm dừng hiện có và cần Tiếp tục sau khi quay ngang. Modal xếp trên Âm thanh và Kết quả đo để giữ focus và nội dung đang điền. [ST-14-02a](../04-Dev-Plan/stories/ST-14-02a-qb93-xoay-ngang.md).
+Theo QB-93, thiết bị có con trỏ chính dạng cảm ứng mở native modal khi khung nhìn dọc. Lượt đang chơi chuyển qua luồng tạm dừng hiện có và cần Tiếp tục sau khi quay ngang. Modal xếp trên Âm thanh và Kết quả đo để giữ focus và nội dung đang điền. [ST-14-02a](../04-Dev-Plan/stories/ST-14-02a-qb93-xoay-ngang.md).
 
 ## Đấu trường Verdant
 
@@ -58,6 +58,28 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 `RoofSpan`, `RoofGlazing` và `RoofVent` là mô-đun cảnh quan cho hàng khung phía sau. Gốc xà và kính trùng gốc khung trong `scenery`. Kính dùng vật liệu trong mờ của GLB. [Ảnh và kết quả ST-22-30](../04-Dev-Plan/qa/ST-22-30/README.md).
 
 `CableTray`, `JunctionCabinet` và `ServiceSupport` nối tiếp lối kỹ thuật phía đông bằng cùng GLB và `InstancedMesh`. Ba tên được parser kiểm; giá đỡ kê máng ở cao độ 0,72 m. Tủ và tuyến cáp nằm ngoài sàn đấu, không thêm mô phỏng hoặc vòng cập nhật. [Kiểm ST-22-32](../04-Dev-Plan/qa/ST-22-32/README.md).
+
+`WallGlazing`, `WallKickplate` và `WallBrace` lắp sau mặt khung ở hai ô phía sau và một ô phía tây. Ô kính dùng chung vật liệu với mái. Ba mô-đun tĩnh dùng danh sách `scenery` và nằm ngoài sàn đấu. [Ảnh và kết quả ST-22-41](../04-Dev-Plan/qa/ST-22-41/README.md).
+
+`GrowRail`, `GrowLamp` và `HangingPlanter` ghép thành ba giàn trên thanh ngang nhà kính, hai ở phía sau và một ở phía tây. Đèn phát sáng qua vật liệu GLB. Các giàn dùng cùng danh sách `scenery` bên ngoài sàn đấu. [Ảnh và kết quả ST-22-42](../04-Dev-Plan/qa/ST-22-42/README.md).
+
+`SeedlingTrough` dùng hình bồn của `SeedlingBed` để trồng riêng `IvoryRosette` và `VerdantSpire`. Ba bồn hoa nằm đúng vị trí của bồn cũ và dùng lại các cặp tọa độ phun, thoát nước đã đặt. [Ảnh và kết quả ST-22-43](../04-Dev-Plan/qa/ST-22-43/README.md).
+
+`CrossingDeck`, `CrossingStep` và `CrossingRail` ghép thành hai cầu qua máng thuộc lớp `scenery`. Một cầu đặt trước cửa bảo trì và một cầu cạnh cụm bể phía tây. Dòng nước và vùng va chạm vẫn đọc từ các cấu hình hiện có. [Ảnh và kết quả ST-22-34](../04-Dev-Plan/qa/ST-22-34/README.md).
+
+`CirculationFan` gắn thanh ngang, `ClimateSensor` kẹp vào cột. Hai bộ gắn trên khung sau và khung tây. [Ảnh và kết quả ST-22-35](../04-Dev-Plan/qa/ST-22-35/README.md).
+
+`verdant-climate.ts` tính góc quay của `CirculationRotor` từ `arena.elapsed`, với tốc độ và thời gian khởi động trong `climateAnimation`. Tạm dừng giữ góc quay, chơi lại đưa góc về tư thế đầu. GLB thiếu trục quay vẫn vẽ quạt tĩnh qua lớp `scenery`. [Video và kết quả ST-22-36](../04-Dev-Plan/qa/ST-22-36/README.md).
+
+`climateAnimation.roofVent` mở năm lá sách của `RoofVent` từ tư thế đóng theo cùng đồng hồ trận. Mỗi lá xoay quanh trục X cục bộ đã đặt theo dốc mái trong GLB. GLB cũ vẫn hiển thị ô mái tĩnh. [Video và kết quả ST-22-37](../04-Dev-Plan/qa/ST-22-37/README.md).
+
+`InspectionDesk`, `InspectionScope` và `SpecimenTray` ghép thành trạm soi mẫu trên tấm `ServiceSlab` cuối lối kỹ thuật phía đông. Cụm dùng hình học tĩnh trong `scenery` ngoài sàn đấu. [Ảnh và kết quả ST-22-38](../04-Dev-Plan/qa/ST-22-38/README.md).
+
+`TrellisPlanter`, `TrellisScreen` và `TrellisVine` ghép thành hai bồn dây leo quay mặt về lối kỹ thuật phía đông. Các mô-đun dùng hình học tĩnh trong `scenery`. [Ảnh và kết quả ST-22-39](../04-Dev-Plan/qa/ST-22-39/README.md).
+
+`WashStation`, `HoseReel` và `WashTray` ghép thành trạm rửa dụng cụ trên nền phía đông, giữa bàn sang chậu và xe đẩy. Bộ là đạo cụ tĩnh trong `scenery`. [Ảnh và kết quả ST-22-40](../04-Dev-Plan/qa/ST-22-40/README.md).
+
+`ServiceCanopy` và `ServiceMarker` là hai mô-đun tĩnh ở lối vào kỹ thuật. Blender, GLB và hợp đồng module/pivot được cập nhật cùng nhau khi gộp PR #16. [Kiểm tích hợp](../04-Dev-Plan/qa/2026-12-03-gop-verdant/README.md).
 
 `attacks.*.warningAudio` định nghĩa âm tạm cho bốn đòn. Vòng lặp gọi `verdant-audio.ts` đúng lúc mô phỏng vào pha báo. Âm báo phát đều hai bên qua cùng Web Audio với âm nền, kể cả khi cảnh quan GLB lỗi. Tạm dừng ngắt âm báo đang phát. [Kiểm âm báo ST-22-21](../04-Dev-Plan/qa/ST-22-21/README.md).
 

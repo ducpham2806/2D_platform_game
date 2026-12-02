@@ -83,6 +83,37 @@ describe('Đấu trường Thorna 3D', () => {
     ).toThrow(/khe né/);
   });
 
+  it('đọc tốc độ và thời gian khởi động quạt, giữ tùy chọn bỏ hoạt ảnh cho dữ liệu cũ', () => {
+    expect(arena.climateAnimation).toEqual(arenaData.climateAnimation);
+    expect(
+      parseThornaArena({ ...arenaData, climateAnimation: undefined }, base).climateAnimation,
+    ).toBeUndefined();
+    for (const key of ['fanRevolutionsPerSec', 'fanStartupSec']) {
+      expect(() =>
+        parseThornaArena(
+          { ...arenaData, climateAnimation: { ...arenaData.climateAnimation, [key]: 0 } },
+          base,
+        ),
+      ).toThrow(key);
+    }
+  });
+
+  it('giới hạn góc ô thông gió và đọc cấu hình khí hậu chỉ có quạt', () => {
+    const { fanRevolutionsPerSec, fanStartupSec, roofVent } = arenaData.climateAnimation;
+    const fans = { fanRevolutionsPerSec, fanStartupSec };
+    expect(
+      parseThornaArena({ ...arenaData, climateAnimation: fans }, base).climateAnimation,
+    ).toEqual(fans);
+    for (const patch of [{ openDeg: 61 }, { openSec: 0 }]) {
+      expect(() =>
+        parseThornaArena(
+          { ...arenaData, climateAnimation: { ...fans, roofVent: { ...roofVent, ...patch } } },
+          base,
+        ),
+      ).toThrow(/roofVent/);
+    }
+  });
+
   it('cấu hình cả bốn âm báo và chừa khoảng lặng trước khi ra đòn', () => {
     for (const { warningAudio, warningSec } of Object.values(arena.attacks)) {
       expect(warningAudio?.gain).toBeGreaterThan(0);

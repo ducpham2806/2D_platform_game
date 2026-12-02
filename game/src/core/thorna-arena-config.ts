@@ -32,6 +32,31 @@ export const VERDANT_MODULES = [
   'CableTray',
   'JunctionCabinet',
   'ServiceSupport',
+  'WallGlazing',
+  'WallKickplate',
+  'WallBrace',
+  'GrowRail',
+  'GrowLamp',
+  'HangingPlanter',
+  'SeedlingTrough',
+  'IvoryRosette',
+  'VerdantSpire',
+  'CrossingDeck',
+  'CrossingStep',
+  'CrossingRail',
+  'CirculationFan',
+  'ClimateSensor',
+  'InspectionDesk',
+  'InspectionScope',
+  'SpecimenTray',
+  'TrellisPlanter',
+  'TrellisScreen',
+  'TrellisVine',
+  'WashStation',
+  'HoseReel',
+  'WashTray',
+  'ServiceCanopy',
+  'ServiceMarker',
 ] as const;
 export type VerdantModule = (typeof VERDANT_MODULES)[number];
 
@@ -44,6 +69,12 @@ export interface VerdantPlacement extends Position3 {
 export interface VerdantServiceAnimation {
   travelMeters: number;
   closeSec: number;
+}
+
+export interface VerdantClimateAnimation {
+  fanRevolutionsPerSec: number;
+  fanStartupSec: number;
+  roofVent?: { openDeg: number; openSec: number };
 }
 
 export interface VerdantWaterAnimation {
@@ -112,6 +143,7 @@ export interface ThornaArenaConfig {
   room: Prototype3dConfig;
   scenery: readonly VerdantPlacement[];
   serviceAnimation: VerdantServiceAnimation | undefined;
+  climateAnimation: VerdantClimateAnimation | undefined;
   waterAnimation: VerdantWaterAnimation | undefined;
   combatAudio: ThornaCombatAudio | undefined;
   statusAudio: Record<ThornaStatus, VerdantTone> | undefined;
@@ -207,6 +239,24 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
   const serviceAnimation = service && {
     travelMeters: positiveNum(service.travelMeters, `${servicePath}.travelMeters`),
     closeSec: positiveNum(service.closeSec, `${servicePath}.closeSec`),
+  };
+  const climatePath = `${path}.climateAnimation`;
+  const climate =
+    o.climateAnimation === undefined ? undefined : obj(o.climateAnimation, climatePath);
+  const ventPath = `${climatePath}.roofVent`;
+  const vent = climate?.roofVent === undefined ? undefined : obj(climate.roofVent, ventPath);
+  const roofVent = vent && {
+    openDeg: positiveNum(vent.openDeg, `${ventPath}.openDeg`),
+    openSec: positiveNum(vent.openSec, `${ventPath}.openSec`),
+  };
+  if (roofVent && roofVent.openDeg > 60) throw new ConfigError(`${ventPath}.openDeg: tối đa 60°`);
+  const climateAnimation = climate && {
+    fanRevolutionsPerSec: positiveNum(
+      climate.fanRevolutionsPerSec,
+      `${climatePath}.fanRevolutionsPerSec`,
+    ),
+    fanStartupSec: positiveNum(climate.fanStartupSec, `${climatePath}.fanStartupSec`),
+    ...(roofVent && { roofVent }),
   };
   const waterPath = `${path}.waterAnimation`;
   const water = o.waterAnimation === undefined ? undefined : obj(o.waterAnimation, waterPath);
@@ -370,6 +420,7 @@ export function parseThornaArena(raw: unknown, base: Prototype3dConfig): ThornaA
     room: { ...room, checkpoints: [] },
     scenery,
     serviceAnimation,
+    climateAnimation,
     waterAnimation,
     combatAudio,
     statusAudio,

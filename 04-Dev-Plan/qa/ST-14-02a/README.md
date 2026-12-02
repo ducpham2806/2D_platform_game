@@ -10,6 +10,6 @@ Reviewer kiểm độc lập bằng Chromium 156 trên bản build ứng viên t
 
 Để kiểm lại, build nhánh này và mở `/?measure=1` hoặc `/?arena=thorna&measure=1` trong Chromium. Dùng giả lập Pixel 7, lần lượt đặt khung nhìn dọc, ngang rồi dọc trong khi đang chơi. Kiểm các nút và Esc/P, sau đó trở lại ngang. Mở Kết quả đo, điền ghi chú, xoay dọc rồi ngang và kiểm ghi chú còn trong form.
 
-Giai đoạn hiện tại kiểm chức năng bằng giả lập. Xoay máy thật và G1 vẫn chờ lượt chơi. Mã QB-93 chờ tích hợp sau lượt G1 theo EP-14.
+Giai đoạn hiện tại kiểm chức năng bằng giả lập. Xoay máy thật và G1 vẫn chờ lượt chơi. Commit QB-93 `68540f8` đã có trên main khi rà nhánh ngày 03/12/2026.
 
 Smoke PC/cảm ứng cho cả hai phòng và chế độ khối xám đạt 8/8 trên cùng bản build. [Báo cáo smoke](smoke-report.json).

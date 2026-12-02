@@ -1,0 +1,77 @@
+{
+  "main": {
+    "bytes": 554968,
+    "triangles": 8396,
+    "primitives": 131,
+    "nodes": 31,
+    "sha256": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+    "generator": "Khronos glTF Blender I/O v4.3.47"
+  },
+  "pr16": {
+    "bytes": 909432,
+    "triangles": 13680,
+    "primitives": 251,
+    "nodes": 59,
+    "sha256": "74b7ce9c7d389660c2251fa879ea8a19f055003b6851edf3faffd9d83fc8e555",
+    "generator": "Khronos glTF Blender I/O v4.5.51"
+  },
+  "merged": {
+    "bytes": 973632,
+    "triangles": 14812,
+    "primitives": 262,
+    "nodes": 62,
+    "sha256": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+    "generator": "Khronos glTF Blender I/O v4.3.47"
+  },
+  "vs_main": {
+    "missing": [],
+    "added": [
+      "CirculationFan",
+      "CirculationRotor",
+      "ClimateSensor",
+      "CrossingDeck",
+      "CrossingRail",
+      "CrossingStep",
+      "GrowLamp",
+      "GrowRail",
+      "HangingPlanter",
+      "HoseReel",
+      "InspectionDesk",
+      "InspectionScope",
+      "IvoryRosette",
+      "RoofLouver1",
+      "RoofLouver2",
+      "RoofLouver3",
+      "RoofLouver4",
+      "RoofLouver5",
+      "SeedlingTrough",
+      "ServiceCanopy",
+      "ServiceMarker",
+      "SpecimenTray",
+      "TrellisPlanter",
+      "TrellisScreen",
+      "TrellisVine",
+      "VerdantSpire",
+      "WallBrace",
+      "WallGlazing",
+      "WallKickplate",
+      "WashStation",
+      "WashTray"
+    ],
+    "changed": {
+      "RoofVent": [
+        "children",
+        "primitives"
+      ]
+    }
+  },
+  "vs_pr16": {
+    "missing": [],
+    "added": [
+      "CableTray",
+      "JunctionCabinet",
+      "ServiceSupport"
+    ],
+    "changed": {}
+  }
+}

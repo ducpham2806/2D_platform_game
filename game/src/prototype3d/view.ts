@@ -230,6 +230,14 @@ export class PrototypeView {
     return this.verdantEffects?.service?.snapshot;
   }
 
+  get fanAngles() {
+    return this.verdantEffects?.climate?.snapshot;
+  }
+
+  get roofVentAngles() {
+    return this.verdantEffects?.climate?.roofVentAngles;
+  }
+
   render(world: PrototypeRoom, dt: number, time: number, preview: boolean) {
     const arena = world instanceof ThornaRoom ? world : undefined;
     const snap = this.lastReset || (this.lastFalls !== world.falls && world.respawnLeft <= 0);
@@ -247,6 +255,7 @@ export class PrototypeView {
     if (arena && this.thorna) {
       this.verdantEffects?.water?.update(arena.elapsed);
       this.verdantEffects?.service?.update(arena, preview);
+      this.verdantEffects?.climate?.update(arena.elapsed);
       const { actor, signals, shadow } = this.thorna;
       const { x, y, z } = arena.boss.position;
       actor.update(arena.boss, arena.elapsed, dt, snap, preview);

@@ -1,0 +1,228 @@
+{
+  "status": "PASS",
+  "build": {
+    "indexSha256": "2e5438ee96303baf6c857c63642f5cc7266ab1812013d5cc35ea5e65c8bca493",
+    "scenerySha256": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+    "sceneryModules": 52,
+    "arenaArtifact": "a86051f2be7587be3f3ff9901b37014af41b07910460b87d4d9bad495768633e"
+  },
+  "scope": "Browser functionality only; Pixel 7 emulated. No human playtest or device-performance claim.",
+  "cases": [
+    {
+      "name": "pc-thorna",
+      "status": "PASS",
+      "checks": [
+        "Both fans and all five vent louvers bound; initial rest pose; runtime GLB bytes match manifest",
+        "Telegraph zone produced and warning HUD visible",
+        "Measurement draft and keyboard isolation; pause freezes climate and simulation",
+        "Explicit Continue resumes climate and input; retry resets run and climate near rest"
+      ],
+      "errors": [],
+      "screenshots": [
+        "pc-thorna-ready.png",
+        "pc-thorna-telegraph.png"
+      ],
+      "climate": {
+        "ready": {
+          "phase": "ready",
+          "elapsed": 0,
+          "shots": 0,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 3.7
+          },
+          "fanAngles": [
+            0,
+            0
+          ],
+          "roofVentAngles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "paused": {
+          "phase": "paused",
+          "elapsed": 1.266666666666667,
+          "shots": 0,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 3.7
+          },
+          "fanAngles": [
+            4.207639760707932,
+            4.207639760707932
+          ],
+          "roofVentAngles": [
+            0.35242452594408635,
+            0.35242452594408635,
+            0.35242452594408635,
+            0.35242452594408635,
+            0.35242452594408635
+          ]
+        },
+        "resumed": {
+          "phase": "playing",
+          "elapsed": 1.5833333333333326,
+          "shots": 0,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 3.7
+          },
+          "fanAngles": [
+            5.8391735454722244,
+            5.8391735454722244
+          ],
+          "roofVentAngles": [
+            0.48444484851106984,
+            0.48444484851106984,
+            0.48444484851106984,
+            0.48444484851106984,
+            0.48444484851106984
+          ]
+        },
+        "retry": {
+          "phase": "playing",
+          "elapsed": 0.06666666666666667,
+          "shots": 0,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 3.7
+          },
+          "fanAngles": [
+            0.012721510992314194,
+            0.012721510992314194
+          ],
+          "roofVentAngles": [
+            0.0011992562993212803,
+            0.0011992562993212803,
+            0.0011992562993212803,
+            0.0011992562993212803,
+            0.0011992562993212803
+          ]
+        }
+      }
+    },
+    {
+      "name": "touch-thorna",
+      "status": "PASS",
+      "checks": [
+        "Both fans and all five vent louvers bound; initial rest pose; runtime GLB bytes match manifest",
+        "Telegraph zone produced and warning HUD visible",
+        "QB-93 touch portrait freezes held shot and fan/roof; returning landscape requires Continue",
+        "Measurement draft and keyboard isolation; pause freezes climate and simulation",
+        "Explicit Continue resumes climate and input; retry resets run and climate near rest"
+      ],
+      "errors": [],
+      "screenshots": [
+        "touch-thorna-ready.png",
+        "touch-thorna-telegraph.png",
+        "touch-thorna-portrait.png"
+      ],
+      "climate": {
+        "ready": {
+          "phase": "ready",
+          "elapsed": 0,
+          "shots": 0,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 3.7
+          },
+          "fanAngles": [
+            0,
+            0
+          ],
+          "roofVentAngles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "paused": {
+          "phase": "paused",
+          "elapsed": 1.7833333333333319,
+          "shots": 1,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 3.7
+          },
+          "fanAngles": [
+            0.5864306286700873,
+            0.5864306286700873
+          ],
+          "roofVentAngles": [
+            0.5615051515799525,
+            0.5615051515799525,
+            0.5615051515799525,
+            0.5615051515799525,
+            0.5615051515799525
+          ]
+        },
+        "resumed": {
+          "phase": "playing",
+          "elapsed": 1.949999999999998,
+          "shots": 1,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 3.7
+          },
+          "fanAngles": [
+            1.4451326206512936,
+            1.4451326206512936
+          ],
+          "roofVentAngles": [
+            0.6185005987744017,
+            0.6185005987744017,
+            0.6185005987744017,
+            0.6185005987744017,
+            0.6185005987744017
+          ]
+        },
+        "retry": {
+          "phase": "playing",
+          "elapsed": 0.06666666666666667,
+          "shots": 0,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 3.7
+          },
+          "fanAngles": [
+            0.012721510992314194,
+            0.012721510992314194
+          ],
+          "roofVentAngles": [
+            0.0011992562993212803,
+            0.0011992562993212803,
+            0.0011992562993212803,
+            0.0011992562993212803,
+            0.0011992562993212803
+          ]
+        }
+      }
+    },
+    {
+      "name": "thorna-missing-scenery",
+      "status": "PASS",
+      "checks": [
+        "Scenery 404 triggers expected fallback; Thorna still plays with telegraph zones"
+      ],
+      "errors": [],
+      "screenshots": [
+        "thorna-missing-scenery-telegraph.png"
+      ],
+      "expectedFallback": true
+    }
+  ]
+}

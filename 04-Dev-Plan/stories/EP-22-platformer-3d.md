@@ -33,6 +33,17 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-31 | [Tìm đúng Kai thân gọn, giáp xanh](ST-22-31-kai-silhouette.md) | BLOCKED — chờ nguồn đúng; bản chỉnh giáp sáng đã loại |
 | ST-22-32 | [Bộ máng cáp, tủ nối và giá đỡ Verdant](ST-22-32-verdant-maintenance.md) | Có bản thử trong game — Reviewer PASS 02/12/2026 |
 | ST-22-33 | [Cổng kiểm hợp đồng GLB từ manifest](ST-22-33-asset-contract.md) | DONE hợp đồng kỹ thuật; Reviewer PASS 02/12/2026 |
+| ST-22-34 | Cầu kỹ thuật qua máng Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-35 | Quạt và cảm biến khí hậu Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-36 | Hoạt ảnh quạt tuần hoàn Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-37 | Hoạt ảnh lá sách trên mái Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-38 | Trạm soi mẫu cây Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-39 | Giàn dây leo Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-40 | Trạm rửa dụng cụ Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-41 | Bộ vách nhà kính Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-42 | Giàn ươm treo Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-43 | Bồn hoa Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-44 | Mái che và biển lối kỹ thuật Verdant | Có trong bản thử tích hợp PR #16 |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -229,3 +240,86 @@ Chủ dự án xác nhận mẫu Kai giáp sáng không đúng. Đã loại bả
 ## ST-22-32 · Bộ bảo trì Verdant
 
 Ba module `CableTray`, `JunctionCabinet`, `ServiceSupport` dùng lại vật liệu và pipeline đặt cảnh theo dữ liệu, nằm ngoài vách đông. Thêm 1.132 tam giác/64.200 byte, giữ hình học và pivot cũ. [Story](ST-22-32-verdant-maintenance.md), [bằng chứng](../qa/ST-22-32/README.md).
+
+## ST-22-34 · Cầu kỹ thuật qua máng Verdant
+
+- [x] Có nguồn Blender và GLB cho mặt cầu sàn song, bậc lên xuống và tay vịn.
+- [x] Ghép hai cầu ngoài sàn đấu. Chân cầu nằm ngoài lòng máng và chừa khoảng trống ở các điểm nước rơi.
+- [x] Kiểm điểm lắp Blender, hai góc chơi máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-34/README.md).
+
+## ST-22-35 · Quạt và cảm biến khí hậu Verdant
+
+- [x] Có nguồn Blender và GLB cho quạt tuần hoàn năm cánh có lồng bảo vệ và hộp cảm biến có khe gió.
+- [x] Lắp hai bộ tĩnh trên thanh ngang và cột của khung sau, khung tây, ngoài sàn đấu.
+- [x] Kiểm điểm lắp trong Blender, hai góc máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-35/README.md).
+
+## ST-22-36 · Hoạt ảnh quạt tuần hoàn Verdant
+
+- [x] Cánh có trục riêng trong Blender và GLB. Lồng, vỏ và giá treo giữ nguyên vị trí.
+- [x] Hai quạt tăng tốc theo thời gian trận. Tạm dừng giữ đúng góc quay, tiếp tục quay từ góc đó, chơi lại khởi động lại.
+- [x] Kiểm quạt trong trình duyệt máy tính và màn ngang giả lập. GLB thiếu trục quay vẫn hiển thị quạt tĩnh.
+
+[Video và kết quả kiểm](../qa/ST-22-36/README.md).
+
+## ST-22-37 · Hoạt ảnh lá sách trên mái Verdant
+
+- [x] Năm lá sách có bản lề theo dốc mái trong Blender và GLB. Khung ô giữ cố định, lá mở qua xà với khoảng hở.
+- [x] Ô mái mở từ từ tới 42° trong 2,6 giây và giữ ở góc mở. Tạm dừng giữ góc hiện tại, chơi lại đưa về tư thế đóng.
+- [x] Kiểm tư thế đóng và mở trong Blender, các bước điều khiển trong Chromium và màn ngang giả lập. GLB cũ vẫn hiển thị ô mái tĩnh.
+
+[Video và kết quả kiểm](../qa/ST-22-37/README.md).
+
+## ST-22-38 · Trạm soi mẫu cây Verdant
+
+- [x] Nguồn Blender và GLB có bàn thao tác, kính soi với lam mẫu lá và khay bốn ngăn chứa hạt.
+- [x] Nối thêm một tấm nền ở lối phía đông. Chân bàn kê trên nền, kính và khay kê trên mặt bàn.
+- [x] Kiểm vị trí lắp trong Blender và bố cục đấu trường khi Kai tiến về mép đông nam.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-38/README.md).
+
+## ST-22-39 · Giàn dây leo Verdant
+
+- [x] Có nguồn Blender và GLB cho bồn, khung ô vuông và dây leo mang quả non.
+- [x] Lắp hai bồn theo hai tỉ lệ ở ngoài mép lối phía đông. Gốc dây và chân khung ghép đúng mặt đất trong bồn.
+- [x] Kiểm bộ lắp trong Blender, góc chơi phía đông và màn ngang giả lập.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-39/README.md).
+
+## ST-22-40 · Trạm rửa dụng cụ Verdant
+
+- [x] Có nguồn Blender và GLB cho bồn rửa có vòi, cuộn vòi treo và khay hong có cọ.
+- [x] Kê chân bồn trên lối phía đông, ghép cuộn vòi và khay đúng cao độ. Chừa khoảng hở với bàn sang chậu, lan can và xe đẩy.
+- [x] Kiểm bộ lắp trong Blender, góc chơi phía đông và màn ngang giả lập.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-40/README.md).
+## ST-22-41 · Bộ vách nhà kính Verdant
+
+- [x] Có nguồn Blender và GLB cho ô kính hé, tấm chân vách có gân và giằng chéo. Ray kính và gối giằng ăn vào hai thanh ngang của khung.
+- [x] Lắp tám mô-đun quanh hai khung sau và một khung tây. Chừa khoảng trống giữa các ô kính để nhìn thấy cây và dây leo.
+- [x] Kiểm điểm lắp Blender và góc chơi trên máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-41/README.md).
+
+## ST-22-42 · Giàn ươm treo Verdant
+
+- [x] Có nguồn Blender và GLB cho ray treo, đèn ươm và giỏ lá rủ. Đèn và giỏ lắp ở các vị trí khác nhau dọc ray.
+- [x] Ba giàn treo gắn vào thanh ngang của hai khung sau và một khung tây, phía trên các bồn hiện có.
+- [x] Kiểm điểm lắp Blender và góc chơi trên máy tính và màn ngang giả lập lúc Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-42/README.md).
+
+## ST-22-43 · Bồn hoa Verdant
+
+- [x] Có nguồn Blender và GLB cho hoa cánh màu ngà, cụm hoa xanh bạc dạng tháp và bồn để phối cây riêng.
+- [x] Trồng chín cụm vào ba bồn bên ngoài sàn đấu. Giữ chân bồn, cao độ mặt đất trồng và các điểm của hệ tưới.
+- [x] Kiểm mẫu Blender và góc chơi trên máy tính và màn ngang giả lập khi Thorna báo Gai Quạt.
+
+[Ảnh và kết quả kiểm](../qa/ST-22-43/README.md).
+
+## ST-22-44 · Mái che và biển lối kỹ thuật Verdant
+
+Mô-đun `ServiceCanopy` che cửa trượt và `ServiceMarker` chỉ lối vào bằng ký hiệu nổi. Cả hai lấy vị trí từ `scenery` ngoài sàn đấu. Nguồn từ commit `d63e18f`. [Kiểm tích hợp](../qa/2026-12-03-gop-verdant/README.md).

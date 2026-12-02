@@ -181,26 +181,32 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cảnh quan, mái nhà kính, cây, hệ tưới và lối kỹ thuật với bộ máng cáp/tủ nối/giá đỡ",
+      "role": "Cảnh quan nhà kính Verdant, bộ bảo trì, hệ tưới, khu ươm, thiết bị khí hậu, trạm soi, trạm rửa và lối vào kỹ thuật",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
         "format": "GLB 2.0",
-        "anchor": "gốc chân, điểm treo dây leo hoặc điểm lắp mái",
+        "anchor": "gốc chân hoặc mặt lắp, điểm treo hoặc điểm lắp vào khung",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 8396,
-        "bytes": 554968,
+        "triangles": 14812,
+        "bytes": 973632,
         "textures": 0,
-        "mesh_primitives": 131,
+        "mesh_primitives": 262,
         "clips": [],
         "runtime_pivots": [
           "PumpRotor",
           "ValveHandwheel",
           "ServiceLeafLeft",
-          "ServiceLeafRight"
+          "ServiceLeafRight",
+          "CirculationRotor",
+          "RoofLouver1",
+          "RoofLouver2",
+          "RoofLouver3",
+          "RoofLouver4",
+          "RoofLouver5"
         ],
-        "sha256": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+        "sha256": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
         "maintenance_modules": {
           "CableTray": {
             "triangles": 468,
@@ -242,7 +248,32 @@
           "RoofVent",
           "CableTray",
           "JunctionCabinet",
-          "ServiceSupport"
+          "ServiceSupport",
+          "WallGlazing",
+          "WallKickplate",
+          "WallBrace",
+          "GrowRail",
+          "GrowLamp",
+          "HangingPlanter",
+          "SeedlingTrough",
+          "IvoryRosette",
+          "VerdantSpire",
+          "CrossingDeck",
+          "CrossingStep",
+          "CrossingRail",
+          "CirculationFan",
+          "ClimateSensor",
+          "InspectionDesk",
+          "InspectionScope",
+          "SpecimenTray",
+          "TrellisPlanter",
+          "TrellisScreen",
+          "TrellisVine",
+          "WashStation",
+          "HoseReel",
+          "WashTray",
+          "ServiceCanopy",
+          "ServiceMarker"
         ],
         "state_materials": [
           "Service lens",
@@ -253,7 +284,13 @@
           "PumpRotor": "WaterPump",
           "ValveHandwheel": "WaterValve",
           "ServiceLeafLeft": "ServiceGate",
-          "ServiceLeafRight": "ServiceGate"
+          "ServiceLeafRight": "ServiceGate",
+          "CirculationRotor": "CirculationFan",
+          "RoofLouver1": "RoofVent",
+          "RoofLouver2": "RoofVent",
+          "RoofLouver3": "RoofVent",
+          "RoofLouver4": "RoofVent",
+          "RoofLouver5": "RoofVent"
         },
         "module_materials": {
           "WaterTank": [
@@ -277,17 +314,17 @@
         "created_at": "2026-11-30",
         "editable": "05-Assets/prototype-3d/verdant-scenery.blend",
         "recipe": "05-Assets/prototype-3d/build_verdant_scenery.py",
-        "provenance": "Dựng riêng bằng script của dự án; ST-22-32 thêm ba module bảo trì dùng lại vật liệu, giữ hình học và pivot cũ. Không dùng asset bên thứ ba.",
+        "provenance": "Dựng bằng script nội bộ. Kết hợp ba mô-đun bảo trì trên main với họ cảnh quan/thiết bị trong PR #16. Xuất lại từ cùng recipe và giữ các pivot hoạt ảnh. Không dùng asset bên thứ ba.",
         "license": "Tài nguyên nội bộ. Chưa ghi nhận giấy phép phân phối riêng.",
-        "updated_at": "2026-12-02"
+        "updated_at": "2026-12-03"
       },
       "verification": {
         "technical_checks_passed": true,
-        "native_scale_reviewed": true,
+        "native_scale_reviewed": false,
         "in_engine_reviewed": true,
-        "reviewed_by": "studio_reviewer (OWR)",
-        "evidence": "04-Dev-Plan/qa/ST-22-32/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-32/pc-maintenance-warning.png"
+        "reviewed_by": "Cổng hợp đồng GLB, đối chiếu hai nhánh và Reviewer Chromium PC/cảm ứng",
+        "evidence": "04-Dev-Plan/qa/2026-12-03-gop-verdant/README.md",
+        "preview": "04-Dev-Plan/qa/2026-12-03-gop-verdant/pc-thorna-telegraph.png"
       }
     }
   ]
