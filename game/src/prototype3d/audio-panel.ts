@@ -26,13 +26,17 @@ export function bindAudioPanel(
   const dialog = document.querySelector<HTMLDialogElement>('#audio-dialog')!;
   const open = document.querySelector<HTMLButtonElement>('#audio-open')!;
   const quick = document.querySelector<HTMLButtonElement>('#audio-quick')!;
+  const quickState = document.querySelector<HTMLElement>('#audio-quick-state')!;
   const mute = document.querySelector<HTMLInputElement>('#audio-muted')!;
   const storageStatus = document.querySelector<HTMLElement>('#audio-storage-status')!;
   const levelFeedback = document.querySelector<HTMLElement>('#audio-level-feedback')!;
   const sampleCues = { ...samples, ui: config.uiConfirm };
   let settings = initialSettings;
+  let lastSaveAttempt = settings;
 
   function save() {
+    // Do not retry a blocked write on another close unless a value was edited again.
+    lastSaveAttempt = settings;
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(settings));
       storageStatus.hidden = true;
@@ -44,7 +48,7 @@ export function bindAudioPanel(
   function showMuteState() {
     mute.checked = settings.muted;
     quick.setAttribute('aria-pressed', String(settings.muted));
-    quick.textContent = settings.muted ? 'Âm thanh: Tắt' : 'Âm thanh: Bật';
+    quickState.textContent = settings.muted ? ' · Có' : ' · Không';
   }
 
   function setMuted(muted: boolean) {
@@ -108,5 +112,14 @@ export function bindAudioPanel(
     dialog.showModal();
     audio.playPreview('ui');
   });
-  dialog.addEventListener('close', () => audio.stopPreview());
+  dialog.addEventListener('close', () => {
+    // Dismissing mid-gesture may leave only the already applied input, without change.
+    if (
+      Object.entries(settings).some(
+        ([key, value]) => value !== lastSaveAttempt[key as keyof AudioSettings],
+      )
+    )
+      save();
+    audio.stopPreview();
+  });
 }

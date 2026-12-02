@@ -8,7 +8,7 @@ import {
 import { FixedStep } from '../logic/fixed-step';
 import { stationFeedback, stationFeedbackState } from '../logic/audio/station-feedback';
 import { PrototypeRoom, type Objective3, type RoomInput } from '../logic/prototype3d/room';
-import { ThornaRoom } from '../logic/prototype3d/thorna-room';
+import { ThornaRoom, type ThornaOutcome } from '../logic/prototype3d/thorna-room';
 import { bindAudioPanel, loadAudioSettings } from './audio-panel';
 import { PrototypeInput } from './input';
 import { RoomMeasurement } from './measurement';
@@ -29,6 +29,11 @@ const OBJECTIVES: Record<Objective3, readonly [string, string]> = {
 };
 
 const RELAY_AIMED_DETAIL = 'Đã ngắm đúng lõi. Bấm Bắn để mở cổng.';
+
+const THORNA_RESULTS: Record<ThornaOutcome, readonly [string, string]> = {
+  victory: ['Đã hạ Thorna', 'Kai đã vượt qua trận đấu ở Verdant.'],
+  defeat: ['Kai gục ngã', 'Thử lại và né ra ngoài vùng báo đòn.'],
+};
 
 const THORNA_CUES = {
   thorns: ['Gai Quạt', 'Ra khỏi các đường báo hoặc nhảy qua gai.'],
@@ -119,6 +124,7 @@ function configureRoomLink() {
   if (!arenaMode) return;
   document.body.classList.add('arena');
   document.title = 'Cyber Vanguard · Đấu trường Verdant';
+  canvas.setAttribute('aria-label', 'Đấu trường Verdant');
   element('room-label').textContent = 'VERDANT';
   element('checkpoint-stat').hidden = true;
   element('kai-health').hidden = false;
@@ -126,8 +132,9 @@ function configureRoomLink() {
   roomSwitch.textContent = 'Về Trạm phản lực';
 }
 
-function phaseTo(value: Phase, error?: string) {
-  if (value === 'playing' && phase === 'paused') lastFrame = performance.now();
+function phaseTo(value: Phase, error?: string, preserveFocus = false) {
+  const focused = preserveFocus || value === phase ? null : document.activeElement;
+  const focusWasPlaying = focused === canvas || focused === pause || touch.contains(focused);
   phase = value;
   document.body.dataset.phase = value;
   input.enabled = value === 'playing';
@@ -135,6 +142,8 @@ function phaseTo(value: Phase, error?: string) {
   clock?.reset();
   measurement?.breakFrames();
   const live = value === 'playing';
+  // A new playing interval does not inherit elapsed time from the previous phase.
+  if (live) lastFrame = performance.now();
   verdantAudio?.setRoomState(live ? 'playing' : value === 'paused' ? 'paused' : 'idle');
   if (live && world) verdantAudio?.listenAt(world.position);
   liveStats.hidden = !(live || value === 'paused' || value === 'finished');
@@ -153,12 +162,14 @@ function phaseTo(value: Phase, error?: string) {
     !!measurement ||
     !(value === 'ready' || value === 'finished' || (arenaMode && value === 'error'));
   toast.hidden = true;
-  if (live) return;
+  if (live) {
+    // Move off the now-hidden menu without making Space activate Pause.
+    if (briefing.contains(focused)) canvas.focus({ preventScroll: true });
+    return;
+  }
   const finished: readonly [string, string, string] =
     world instanceof ThornaRoom
-      ? world.outcome === 'victory'
-        ? ['Đã hạ Thorna', 'Kai đã vượt qua trận đấu ở Verdant.', 'Chơi lại']
-        : ['Kai gục ngã', 'Thử lại và né ra ngoài vùng báo đòn.', 'Chơi lại']
+      ? [...THORNA_RESULTS[world.outcome ?? 'defeat'], 'Chơi lại']
       : ['Đã tới đích', 'Hoàn thành tuyến vượt chướng ngại của Kai.', 'Chơi lại'];
   const headings = {
     loading: ['Trạm phản lực', 'Đang nạp phòng thử…', ''],
@@ -177,6 +188,7 @@ function phaseTo(value: Phase, error?: string) {
   title.textContent = header;
   description.textContent = copy;
   proceed.textContent = button;
+  if (focusWasPlaying && !proceed.hidden) proceed.focus({ preventScroll: true });
   if (value === 'finished' && world) {
     element('result-time').textContent = labelTime(world.elapsed);
     element('result-falls').textContent = String(world.falls);
@@ -190,7 +202,7 @@ function start() {
   world = arenaConfig ? new ThornaRoom(arenaConfig) : new PrototypeRoom(world.config);
   view?.reset();
   measurement?.restart();
-  if (!(world instanceof ThornaRoom)) updateJetMission(world);
+  updateHud(world);
   phaseTo('playing');
 }
 
@@ -211,6 +223,15 @@ function updateArenaHud(arena: ThornaRoom) {
   const { boss } = arena;
   setText(kaiHp, `${arena.playerHp}/${arena.playerMaxHp}`);
   setText(thornaHp, `${boss.hp}/${boss.maxHp}`);
+  if (arena.outcome) {
+    // Keep the mission HUD truthful while the existing end-of-fight animation plays.
+    mission.classList.remove('warning');
+    setText(objectiveLabel, 'KẾT QUẢ');
+    const [goal, description] = THORNA_RESULTS[arena.outcome];
+    setText(objective, goal);
+    setText(detail, description);
+    return;
+  }
   const cue =
     boss.attack && (boss.state === 'telegraph' || boss.state === 'active')
       ? THORNA_CUES[boss.attack]
@@ -242,12 +263,22 @@ function updateJetMission(room: PrototypeRoom) {
     );
     return;
   }
-  const target = room.objective;
-  const [goal, description] = OBJECTIVES[target];
+  const goal = room.objective;
   setText(objectiveLabel, 'MỤC TIÊU');
-  setText(objective, goal);
-  // Use the same check that highlights the relay in the 3D scene.
-  setText(detail, target === 'relay' && room.aimingAtRelay ? RELAY_AIMED_DETAIL : description);
+  setText(objective, OBJECTIVES[goal][0]);
+
+  // Match the same aim check as the relay's 3D highlight, without a live alert.
+  setText(
+    detail,
+    goal === 'relay' && room.aimingAtRelay ? RELAY_AIMED_DETAIL : OBJECTIVES[goal][1],
+  );
+}
+
+function updateHud(room: PrototypeRoom) {
+  setText(time, labelTime(room.elapsed));
+  setText(checkpoints, `${room.checkpoint + 1}/${room.config.checkpoints.length}`);
+  if (room instanceof ThornaRoom) updateArenaHud(room);
+  else updateJetMission(room);
 }
 
 function stepArena(arena: ThornaRoom, controls: RoomInput) {
@@ -281,7 +312,7 @@ function stepArena(arena: ThornaRoom, controls: RoomInput) {
 
 function frame(now: number) {
   const dt = Math.max(0, Math.min(0.08, (now - (lastFrame || now)) / 1000));
-  // A RAF queued before Resume must not move the playing-interval anchor back.
+  // A shared RAF timestamp can be earlier than the event that entered gameplay.
   lastFrame = Math.max(lastFrame, now);
   if (!world || !view || !clock) return;
   if (phase === 'playing') {
@@ -291,12 +322,15 @@ function frame(now: number) {
       oldRelay = world.relayPowered;
     const steps = clock.advance(dt * 1000);
     const arena = world instanceof ThornaRoom ? world : undefined;
+    let returned = false;
     for (let i = 0; i < steps; i++) {
       const controls = input.read((world.config.camera.yawDeg * Math.PI) / 180);
       if (arena) stepArena(arena, controls);
       else {
         const before = stationFeedbackState(world);
+        const wasReturning = world.respawnLeft > 0;
         world.step(controls);
+        returned ||= wasReturning && world.respawnLeft === 0;
         if (stationAudio) {
           for (const cue of stationFeedback(
             before,
@@ -310,15 +344,11 @@ function frame(now: number) {
 
     verdantAudio?.listenAt(world.position);
 
-    setText(time, labelTime(world.elapsed));
-    setText(checkpoints, `${world.checkpoint + 1}/${world.config.checkpoints.length}`);
-    if (arena) {
-      verdantAudio?.setBossMusic(arena.boss.phase, arena.boss.state === 'stunned');
-      updateArenaHud(arena);
-    } else updateJetMission(world);
-    if (world.falls > oldFalls) {
-      if (!(world instanceof ThornaRoom))
-        measurement?.fall(world.objective, world.falls - oldFalls);
+    if (arena) verdantAudio?.setBossMusic(arena.boss.phase, arena.boss.state === 'stunned');
+    updateHud(world);
+    const falls = world.falls - oldFalls;
+    if (!arena && falls > 0) measurement?.fall(world.objective, falls);
+    if (returned || (arena && falls > 0)) {
       announce(world.checkpoint < 0 ? 'Quay lại điểm xuất phát' : 'Quay lại checkpoint', now);
     } else if (world.relayPowered !== oldRelay) announce('Cổng đã mở', now);
     else if (world.checkpoint > oldCheckpoint) announce('Đã lưu checkpoint', now);
@@ -326,7 +356,8 @@ function frame(now: number) {
     if (world.finished) phaseTo('finished');
   }
   view.render(world, dt, now / 1000, phase === 'ready', phase === 'paused');
-  if (phase === 'ready') measurement?.ready();
+  // Count the first completed render even if Start preceded the first RAF.
+  measurement?.ready();
   requestAnimationFrame(frame);
 }
 
@@ -341,7 +372,16 @@ proceed.addEventListener('click', proceedWithPhase);
 openMeasurement.addEventListener('click', () => {
   if (world) measurement?.open(world);
 });
-savedMeasurement.addEventListener('click', () => measurement?.openSaved());
+savedMeasurement.addEventListener('click', () => {
+  if (measurement?.openSaved()) return;
+  const focused = document.activeElement === savedMeasurement;
+  savedMeasurement.hidden = true;
+  if (focused && !proceed.hidden) proceed.focus({ preventScroll: true });
+});
+// Space belongs to the focused native Pause button, not the global jump control.
+pause.addEventListener('keydown', (event) => {
+  if (event.code === 'Space') event.stopPropagation();
+});
 pause.addEventListener('click', () => {
   if (phase === 'playing') phaseTo('paused');
 });
@@ -349,6 +389,7 @@ restart.addEventListener('click', () => {
   if (phase === 'paused') start();
 });
 window.addEventListener('keydown', (event) => {
+  if (event.defaultPrevented || event.isComposing) return;
   if (
     portrait.matches ||
     audioDialog.open ||
@@ -398,23 +439,61 @@ if (location.protocol !== 'file:') {
 }
 
 function pauseOnBlur() {
-  if (phase === 'playing') phaseTo('paused');
+  if (phase === 'playing') phaseTo('paused', undefined, true);
   verdantAudio?.suspendInBackground();
 }
 window.addEventListener('blur', pauseOnBlur);
+window.addEventListener('pagehide', pauseOnBlur);
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) pauseOnBlur();
 });
 window.addEventListener('resize', resize);
+let retryAfterDialog = false;
+function focusRetryAfterDialog() {
+  if (!retryAfterDialog || audioDialog.open || measureDialog.open) return;
+  retryAfterDialog = false;
+  if (phase !== 'error') return;
+  const focused = document.activeElement;
+  if (
+    !focused ||
+    focused === document.body ||
+    focused === document.documentElement ||
+    focused.closest('[hidden], dialog:not([open])')
+  )
+    proceed.focus({ preventScroll: true });
+}
+audioDialog.addEventListener('close', focusRetryAfterDialog);
+measureDialog.addEventListener('close', focusRetryAfterDialog);
 canvas.addEventListener('webglcontextlost', (event) => {
   event.preventDefault();
+  const focused = document.activeElement;
+  const wasVisibleMenuControl =
+    focused && briefing.contains(focused) && !focused.closest('[hidden]');
+  retryAfterDialog ||= audioDialog.open || measureDialog.open;
   view = undefined;
   phaseTo('error', 'Trình duyệt đã ngắt đồ họa. Tải lại để vào phòng thử.');
+  if (
+    wasVisibleMenuControl &&
+    focused.closest('[hidden]') &&
+    !document.querySelector('dialog[open]')
+  ) {
+    // The previously focused menu control cannot be reached after the error.
+    proceed.focus({ preventScroll: true });
+  }
 });
 
 function resize() {
   const bounds = canvas.getBoundingClientRect();
-  view?.size(bounds.width, bounds.height);
+  if (!view) return;
+  view.size(bounds.width, bounds.height);
+  // Ignore a collapsed canvas when attributing a counted frame to a layout.
+  if (
+    Number.isFinite(bounds.width) &&
+    Number.isFinite(bounds.height) &&
+    bounds.width >= 1 &&
+    bounds.height >= 1
+  )
+    measurement?.recordViewport();
 }
 
 async function boot() {

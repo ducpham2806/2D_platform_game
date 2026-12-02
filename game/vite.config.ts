@@ -4,10 +4,12 @@ import { join } from 'node:path';
 import { fileURLToPath, URL } from 'node:url';
 import type { Plugin } from 'vite';
 import { defineConfig } from 'vitest/config';
+import { parseAudioConfig } from './src/core/audio-config';
 
 const sha256 = (bytes: string | Uint8Array) => createHash('sha256').update(bytes).digest('hex');
-const roomFiles = [
+const sharedRoomFiles = [
   'data/prototype3d.json',
+  'data/audio.json',
   'assets/prototype3d/kai.glb',
   'assets/prototype3d/terrain-kit.glb',
 ];
@@ -50,34 +52,45 @@ function prototypeRoomArtifact(): Plugin {
         };
         if (!visit(chunk.fileName)) return;
         try {
-          for (const name of roomFiles) {
-            files.set(name, sha256(await readFile(join(publicDir, name))));
+          const audio = await readFile(join(publicDir, 'data/audio.json'));
+          const music = parseAudioConfig(JSON.parse(audio.toString('utf8')) as unknown).music;
+          files.set('index.html', sha256(html));
+          for (const name of sharedRoomFiles) {
+            files.set(
+              name,
+              sha256(name === 'data/audio.json' ? audio : await readFile(join(publicDir, name))),
+            );
           }
+          async function fingerprint(extraFiles: string[]) {
+            try {
+              const room = new Map(files);
+              for (const name of extraFiles)
+                room.set(name, sha256(await readFile(join(publicDir, name))));
+              return sha256(
+                JSON.stringify([...room].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))),
+              );
+            } catch {
+              return undefined;
+            }
+          }
+          const musicFiles = (room: 'prologue' | 'boss') =>
+            music?.[room].stems.map(({ file }) => `assets/audio/${file}`) ?? [];
+          const stamps = [
+            ['cv-prototype3d-artifact-sha256', await fingerprint(musicFiles('prologue'))],
+            [
+              'cv-thorna-arena-artifact-sha256',
+              await fingerprint([...arenaFiles, ...musicFiles('boss')]),
+            ],
+          ];
+          // Một phòng thiếu asset không che dấu của phòng còn lại.
+          return stamps.flatMap(([name, content]) =>
+            name && content
+              ? [{ tag: 'meta', attrs: { name, content }, injectTo: 'head' as const }]
+              : [],
+          );
         } catch {
-          return; // Bản thiếu dữ liệu không được gán nhãn như một gói đã hoàn chỉnh.
+          return; // Thiếu dữ liệu chung hoặc cấu hình âm lỗi: cả hai phòng chưa đủ gói.
         }
-        const fingerprint = () =>
-          sha256(JSON.stringify([...files].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))));
-        const tags = [
-          {
-            tag: 'meta',
-            attrs: { name: 'cv-prototype3d-artifact-sha256', content: fingerprint() },
-            injectTo: 'head' as const,
-          },
-        ];
-        try {
-          for (const name of arenaFiles)
-            files.set(name, sha256(await readFile(join(publicDir, name))));
-        } catch {
-          return tags;
-        }
-        files.set('index.html', sha256(html));
-        tags.push({
-          tag: 'meta',
-          attrs: { name: 'cv-thorna-arena-artifact-sha256', content: fingerprint() },
-          injectTo: 'head',
-        });
-        return tags;
       },
     },
   };
