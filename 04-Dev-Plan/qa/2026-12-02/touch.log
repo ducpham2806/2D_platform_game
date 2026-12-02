@@ -1,0 +1,13 @@
+touch xuất phát 2.6 { x: -2.8150604372419467e-8, y: 0, z: -6.1949999999998075 }
+touch sàn lấy đà 5.7 { x: 3.479569938124856e-8, y: 0, z: -19.534166666666007 }
+touch bục A 7.7 { x: 1.7228327287827787, y: 0.52, z: -23.47370984756607 }
+touch mép A 8.6 { x: 0.773669937057784, y: 0.52, z: -24.507489011774442 }
+file:///workspace/work/browser-check/run-route.mjs:134
+        throw new Error(`${label}: rơi tại ${JSON.stringify(state.position)}`);
+              ^
+
+Error: bục B: rơi tại {"x":-0.25049222333835774,"y":-4.3100000000000005,"z":-26.991240948549947}
+    at go (file:///workspace/work/browser-check/run-route.mjs:134:15)
+    at async file:///workspace/work/browser-check/run-route.mjs:167:3
+
+Node.js v24.22.3

@@ -1,6 +1,6 @@
 # Kế hoạch làm việc
 
-*Cập nhật 30/11/2026 theo hướng action-platformer 3D.*
+*Rà soát 02/12/2026 theo hướng action-platformer 3D; mốc gameplay giữ nguyên. [Báo cáo kiểm và gộp lịch sử nhánh](qa/2026-12-02-ra-soat-main.md).*
 
 ## Quy tắc
 

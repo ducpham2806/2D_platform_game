@@ -2,7 +2,7 @@
 
 - **Phạm vi:** Các phần dùng lại được của PR #9 cho hướng dẫn, âm thanh, hiệu ứng và bản địa hóa.
 - **Đích triển khai:** Story độc lập theo đặc tả hiện hành của game 3D.
-- **Nguồn:** commit trong PR #9 ghi ở từng Story; xem bằng `git show <commit>` (nhánh còn trên GitHub tới khi đóng PR).
+- **Nguồn:** commit trong PR #9 ghi ở từng Story; xem bằng `git show <commit>` (lịch sử đã gộp ngày 02/12/2026; nguyên cây mã 2D lưu trong [gói tham khảo](../../qa/legacy-2d-pr9/README.md)).
 
 | Mã | Tên | Nguồn PR #9 | Đích | Chờ | Cỡ | Trạng thái |
 | --- | --- | --- | --- | --- | --- | --- |

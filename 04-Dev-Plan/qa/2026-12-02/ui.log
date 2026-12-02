@@ -1,0 +1,15 @@
+CONSOLE Failed to load resource: the server responded with a status of 404 (Not Found) {"url":"http://127.0.0.1:4188/favicon.ico","line":0,"column":0,"lineNumber":0,"columnNumber":0}
+CONSOLE Failed to load resource: the server responded with a status of 404 (Not Found) {"url":"http://127.0.0.1:4188/favicon.ico","line":0,"column":0,"lineNumber":0,"columnNumber":0}
+UI_OK pc ?debug=1
+CONSOLE Failed to load resource: the server responded with a status of 404 (Not Found) {"url":"http://127.0.0.1:4188/favicon.ico","line":0,"column":0,"lineNumber":0,"columnNumber":0}
+UI_OK pc ?arena=thorna&debug=1
+CONSOLE Failed to load resource: the server responded with a status of 404 (Not Found) {"url":"http://127.0.0.1:4188/favicon.ico","line":0,"column":0,"lineNumber":0,"columnNumber":0}
+UI_OK pc ?arena=thorna&gray=1&debug=1
+HTTP pc []
+CONSOLE Failed to load resource: the server responded with a status of 404 (Not Found) {"url":"http://127.0.0.1:4188/favicon.ico","line":0,"column":0,"lineNumber":0,"columnNumber":0}
+UI_OK touch ?debug=1
+CONSOLE Failed to load resource: the server responded with a status of 404 (Not Found) {"url":"http://127.0.0.1:4188/favicon.ico","line":0,"column":0,"lineNumber":0,"columnNumber":0}
+UI_OK touch ?arena=thorna&debug=1
+CONSOLE Failed to load resource: the server responded with a status of 404 (Not Found) {"url":"http://127.0.0.1:4188/favicon.ico","line":0,"column":0,"lineNumber":0,"columnNumber":0}
+UI_OK touch ?arena=thorna&gray=1&debug=1
+HTTP touch []

@@ -1,0 +1,50 @@
+pc xuất phát 2.5 { x: -0.03750426001150281, y: 0, z: -5.943263972855528 }
+pc sàn lấy đà 5.7 { x: 0.02753848714369867, y: 0, z: -19.65362197864077 }
+pc bục A 6.6 { x: 1.674862577282282, y: 0.52, z: -23.35857686543291 }
+pc mép A 7.0 { x: 0.8256167279105164, y: 0.52, z: -24.674136264504973 }
+pc bục B 8.0 { x: -1.1821230750585774, y: 1, z: -28.682644079408835 }
+pc mép B 8.4 { x: -1.3927454181420842, y: 1, z: -30.59826784954405 }
+pc checkpoint 1 9.4 { x: -2.4424787270905792, y: 1, z: -34.255927313329096 }
+pc hướng Arc Cannon 10.1 { x: -2.6976860521522052, y: 1, z: -36.83941188048896 }
+pc khúc cua đông 18.1 { x: -2.4946863538360238, y: 1, z: -69.86864646490324 }
+pc qua khúc cua 21.5 { x: 11.582618895823657, y: 1, z: -69.86302990645368 }
+pc mép dãy trên 24.4 { x: 11.62294906712339, y: 1, z: -82.35367727976997 }
+pc bục C 25.3 { x: 13.192504185389655, y: 1.65, z: -85.9438191946582 }
+pc mép C 26.1 { x: 12.15372198971688, y: 1.65, z: -88.7205011555271 }
+pc bục D 27.0 { x: 10.418201705610526, y: 2.1, z: -92.55890881508702 }
+pc mép D 27.7 { x: 9.521433867846037, y: 2.1, z: -95.15184811166245 }
+pc sàn trên 28.7 { x: 8.134054360244859, y: 2.1, z: -98.69856970032838 }
+pc checkpoint 2 29.8 { x: 8.237589192495944, y: 2.1, z: -102.89170211009332 }
+pc khúc cua tây 34.3 { x: 8.212154240412596, y: 2.1, z: -124.2301449904289 }
+pc cầu cuối 38.3 { x: -8.588840573205584, y: 2.1, z: -124.09149239076284 }
+pc bến quay 43.4 { x: -8.4521895578752, y: 2.1, z: -145.68724347381362 }
+pc rẽ vòng quanh lõi 47.2 { x: -25.05424420860836, y: 2.1, z: -146.1318455322826 }
+pc cầu ngang 52.8 { x: -24.923407043661488, y: 2.1, z: -169.9099922910004 }
+pc cận đích 57.9 { x: -3.038369793337446, y: 2.1, z: -169.95851553146454 }
+pc đích 64.4 { x: -2.685243207964463, y: 2.1, z: -198.07777992072835 }
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)'
++ ]
+- []
+
+    at file:///workspace/work/browser-check/run-route.mjs:242:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'Failed to load resource: the server responded with a status of 404 (Not Found)',
+    'Failed to load resource: the server responded with a status of 404 (Not Found)'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

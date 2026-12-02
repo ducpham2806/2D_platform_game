@@ -67,6 +67,10 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
 - **Verdant:** [bản tập 3D riêng](../qa/cyber-verdant-3d-rehearsal/README.md) có V-B, V-C, Bramble và bài tập V-D. Trận Thorna trong bản build `game/` là phòng tập ST-22-08. Chiến dịch còn chờ tích hợp.
 
+## Tích hợp lịch sử 02/12/2026
+
+Mười nhánh đã có trên main; hai nhánh 2D còn lại được nối lịch sử và giữ nguyên nguồn trong [gói PR #9](../qa/legacy-2d-pr9/README.md). Runtime 3D và các Story EP-21 giữ trạng thái hiện hành. [Rà soát tiến độ và kiểm tra](../04-Dev-Plan/qa/2026-12-02-ra-soat-main.md).
+
 ## Nguồn đặc tả hệ thống
 
 Dùng [bản đồ hệ thống](../04-Dev-Plan/07-Ban-do-he-thong.md) cho GDD và Story của vũ khí, boss, nhiệm vụ, RPG, lưu dữ liệu và giao diện. Dùng [quy tắc biên](../01-GDD/17-Quy-tac-bien.md) làm đầu vào cho ca hồi quy khi nối các hệ thống ấy vào chiến đấu 3D. Mốc hoàn tất của quy tắc logic và mốc nghiệm thu trong 3D theo dõi riêng.

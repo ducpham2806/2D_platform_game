@@ -27,6 +27,8 @@
 - Dương xỉ, bụi lá bản rộng và thảm lá phủ các dải đất cạnh lối kỹ thuật và chân cây. [ST-22-29](stories/EP-22-platformer-3d.md), [ảnh mẫu và trong trận](qa/ST-22-29/README.md).
 - Ba khung sau nhà kính có xà nối mái, hai bộ kính mờ và một ô thông gió lá sách. [ST-22-30](stories/EP-22-platformer-3d.md), [ảnh Blender và góc chơi](qa/ST-22-30/README.md).
 
+- Rà soát 02/12/2026 và kiểm kê nhánh: [báo cáo](qa/2026-12-02-ra-soat-main.md). PR #9 được gộp lịch sử, mã 2D giữ trong [gói tham khảo](../qa/legacy-2d-pr9/README.md); chuyển tính năng vẫn theo EP-21.
+
 ## Việc đang chờ
 
 1. Tiếp tục asset tái sử dụng cho Verdant 3D theo [EP-22](stories/EP-22-platformer-3d.md) và âm tạm theo [EP-12](../01-GDD/12-Am-thanh.md).
