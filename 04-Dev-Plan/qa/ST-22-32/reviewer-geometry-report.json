@@ -1,0 +1,221 @@
+{
+  "report": {
+    "path": "game/public/assets/prototype3d/verdant-scenery.glb",
+    "sha256": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+    "bytes": 554968,
+    "triangles": 8396,
+    "nodes": 31,
+    "meshes": [
+      {
+        "name": "CanopyTree",
+        "triangles": 534
+      },
+      {
+        "name": "ClimbingVine",
+        "triangles": 220
+      },
+      {
+        "name": "GreenhouseBay",
+        "triangles": 206
+      },
+      {
+        "name": "SeedlingBed",
+        "triangles": 420
+      },
+      {
+        "name": "IrrigationPipe",
+        "triangles": 212
+      },
+      {
+        "name": "ValveHandwheel",
+        "triangles": 152
+      },
+      {
+        "name": "WaterValve",
+        "triangles": 148
+      },
+      {
+        "name": "PumpRotor",
+        "triangles": 108
+      },
+      {
+        "name": "WaterPump",
+        "triangles": 444
+      },
+      {
+        "name": "WaterTank",
+        "triangles": 474
+      },
+      {
+        "name": "DrainChannel",
+        "triangles": 90
+      },
+      {
+        "name": "ServiceLeafLeft",
+        "triangles": 58
+      },
+      {
+        "name": "ServiceLeafRight",
+        "triangles": 58
+      },
+      {
+        "name": "ServiceGate",
+        "triangles": 204
+      },
+      {
+        "name": "ServiceCabinet",
+        "triangles": 158
+      },
+      {
+        "name": "ServiceLamp",
+        "triangles": 86
+      },
+      {
+        "name": "PottingBench",
+        "triangles": 344
+      },
+      {
+        "name": "NurseryRack",
+        "triangles": 516
+      },
+      {
+        "name": "NurseryCart",
+        "triangles": 572
+      },
+      {
+        "name": "ServiceSlab",
+        "triangles": 96
+      },
+      {
+        "name": "ServiceGuardrail",
+        "triangles": 96
+      },
+      {
+        "name": "SupplyCase",
+        "triangles": 176
+      },
+      {
+        "name": "FernCluster",
+        "triangles": 956
+      },
+      {
+        "name": "BroadleafCluster",
+        "triangles": 252
+      },
+      {
+        "name": "GroundcoverPatch",
+        "triangles": 260
+      },
+      {
+        "name": "RoofSpan",
+        "triangles": 156
+      },
+      {
+        "name": "RoofGlazing",
+        "triangles": 150
+      },
+      {
+        "name": "RoofVent",
+        "triangles": 118
+      },
+      {
+        "name": "CableTray",
+        "triangles": 468
+      },
+      {
+        "name": "JunctionCabinet",
+        "triangles": 440
+      },
+      {
+        "name": "ServiceSupport",
+        "triangles": 224
+      }
+    ],
+    "material_names": [
+      "Bark",
+      "Canopy shadow",
+      "Canopy leaf",
+      "Young leaves",
+      "Vine stem",
+      "Frame enamel",
+      "Frame mount",
+      "Weathered glazing",
+      "Nursery enamel",
+      "Nursery rim",
+      "Potting soil",
+      "Irrigation steel",
+      "Irrigation fittings",
+      "Valve handwheel",
+      "Sight glass",
+      "Rotor blade",
+      "Pump enamel",
+      "Reservoir steel",
+      "Tank water",
+      "Drain concrete",
+      "Drain water",
+      "Service enamel",
+      "Service chassis",
+      "Service trim",
+      "Service recess",
+      "Service lens",
+      "Nursery worktop",
+      "Nursery label",
+      "Service paving",
+      "Service paving seam",
+      "Supply enamel",
+      "Moss base",
+      "Fern shaded",
+      "Fern tips",
+      "Broadleaf face",
+      "Broadleaf shade",
+      "Roof glazing",
+      "Vent louver"
+    ],
+    "roots": [
+      "CanopyTree",
+      "ClimbingVine",
+      "GreenhouseBay",
+      "SeedlingBed",
+      "IrrigationPipe",
+      "WaterValve",
+      "WaterPump",
+      "WaterTank",
+      "DrainChannel",
+      "ServiceGate",
+      "ServiceCabinet",
+      "ServiceLamp",
+      "PottingBench",
+      "NurseryRack",
+      "NurseryCart",
+      "ServiceSlab",
+      "ServiceGuardrail",
+      "SupplyCase",
+      "FernCluster",
+      "BroadleafCluster",
+      "GroundcoverPatch",
+      "RoofSpan",
+      "RoofGlazing",
+      "RoofVent",
+      "CableTray",
+      "JunctionCabinet",
+      "ServiceSupport"
+    ],
+    "animations": {},
+    "joint_names": [],
+    "degenerate_triangles": 0,
+    "problems": []
+  },
+  "comparison": {
+    "old": "/workspace/work/reviewer/baseline/verdant-scenery.glb",
+    "new": "game/public/assets/prototype3d/verdant-scenery.glb",
+    "added_nodes": [
+      "CableTray",
+      "JunctionCabinet",
+      "ServiceSupport"
+    ],
+    "node_differences": {},
+    "geometry_changed_nodes": [],
+    "material_differences": {},
+    "animation_differences": []
+  }
+}

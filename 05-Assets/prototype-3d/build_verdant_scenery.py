@@ -11,6 +11,9 @@ SOURCE = Path(__file__).resolve().parent
 OUTPUT = SOURCE.parents[1] / "game/public/assets/prototype3d"
 sys.path.insert(0, str(SOURCE))
 from build_thorna import ModelPart, material
+from build_verdant_maintenance import (
+    make_cable_tray, make_junction_cabinet, make_service_support,
+)
 from build_verdant_nursery import (
     NURSERY_PALETTE, make_nursery_cart, make_nursery_rack, make_potting_bench,
 )
@@ -355,6 +358,9 @@ def build():
         (make_roof_span(), (6.2, 2.2, 0)),
         (make_roof_glazing(), (6.2, 5.4, 0)),
         (make_roof_vent(), (7.9, -10.3, 0.4)),
+        (make_cable_tray(), (-4.7, -16.0, 0.72)),
+        (make_junction_cabinet(), (-1.4, -15.5, 0)),
+        (make_service_support(), (-6.4, -16.0, 0)),
     ):
         root = part.create(materials)
         root.location = location

@@ -1,0 +1,29 @@
+{
+  "CableTray": {
+    "triangles": 468,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "signed_volume": 0.2658216274813356,
+    "uvs": "not used: solid PBR material colors, no image textures",
+    "collision": "none: scenery placement outside gameplay bounds",
+    "lod": "single low-poly mesh; instancing is handled by runtime"
+  },
+  "JunctionCabinet": {
+    "triangles": 440,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "signed_volume": 0.8203420096673101,
+    "uvs": "not used: solid PBR material colors, no image textures",
+    "collision": "none: scenery placement outside gameplay bounds",
+    "lod": "single low-poly mesh; instancing is handled by runtime"
+  },
+  "ServiceSupport": {
+    "triangles": 224,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "signed_volume": 0.11446351281989783,
+    "uvs": "not used: solid PBR material colors, no image textures",
+    "collision": "none: scenery placement outside gameplay bounds",
+    "lod": "single low-poly mesh; instancing is handled by runtime"
+  }
+}

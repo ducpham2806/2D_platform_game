@@ -1,0 +1,5 @@
+REVIEW_SOURCE {"version": "4.3.2", "objects": {"CableTray": {"type": "MESH", "location": [-4.699999809265137, -16.0, 0.7200000286102295]}, "JunctionCabinet": {"type": "MESH", "location": [-1.399999976158142, -15.5, 0.0]}, "ServiceSupport": {"type": "MESH", "location": [-6.400000095367432, -16.0, 0.0]}, "PumpRotor": {"type": "MESH", "location": [0.0, -0.4449999928474426, 0.9100000262260437]}, "ValveHandwheel": {"type": "MESH", "location": [0.0, -0.28999999165534973, 1.5199999809265137]}, "ServiceLeafLeft": {"type": "MESH", "location": [-0.6399999856948853, 0.0, 0.0]}, "ServiceLeafRight": {"type": "MESH", "location": [0.6399999856948853, 0.0, 0.0]}}}
+Blender 4.3.2
+Read blend: "/workspace/work/2D_platform_game/05-Assets/prototype-3d/verdant-scenery.blend"
+
+Blender quit

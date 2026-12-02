@@ -1,0 +1,68 @@
+{
+  "scope": "Environment visual/runtime review with restored old Kai; requested slender blue-armored Kai remains unavailable/unaccepted.",
+  "kai": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+  "scenery": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+  "cases": [
+    {
+      "mode": "pc",
+      "status": "PASS",
+      "position": {
+        "x": 6.233880871454813,
+        "y": 0,
+        "z": 5.431637126279527
+      },
+      "warning": "lash",
+      "zoneCount": 1,
+      "errors": [],
+      "resources": []
+    },
+    {
+      "mode": "touch",
+      "status": "PASS",
+      "position": {
+        "x": 6.92137318477075,
+        "y": 0,
+        "z": 5.560714817364875
+      },
+      "warning": "lash",
+      "zoneCount": 1,
+      "errors": [],
+      "resources": []
+    },
+    {
+      "asset": "verdant-scenery.glb",
+      "status": "PASS",
+      "inducedHttpStatus": 404,
+      "blocked": 1,
+      "warnings": [
+        "Đấu trường Verdant: dùng phông nền dự phòng. Dd: fetch for \"http://127.0.0.1:33983/assets/prototype3d/verdant-scenery.glb\" responded with 404: Not Found\n    at http://127.0.0.1:33983/assets/index-4WGQgdX6.js:3824:122080"
+      ],
+      "jsErrors": [],
+      "checks": [
+        "boot ready",
+        "begin playing",
+        "capture fallback",
+        "pause",
+        "retry"
+      ]
+    },
+    {
+      "asset": "verdant-kit.glb",
+      "status": "PASS",
+      "inducedHttpStatus": 404,
+      "blocked": 1,
+      "warnings": [
+        "Đấu trường Verdant: dùng địa hình mẫu dự phòng. Dd: fetch for \"http://127.0.0.1:33983/assets/prototype3d/verdant-kit.glb\" responded with 404: Not Found\n    at http://127.0.0.1:33983/assets/index-4WGQgdX6.js:3824:122080"
+      ],
+      "jsErrors": [],
+      "checks": [
+        "boot ready",
+        "begin playing",
+        "capture fallback",
+        "pause",
+        "retry"
+      ]
+    }
+  ],
+  "status": "PASS"
+}

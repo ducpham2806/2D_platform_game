@@ -1,0 +1,14 @@
+Reviewed working tree based on 4f16cfc; 2026-12-02; OWR studio_reviewer.
+Kai is original prototype, requested replacement BLOCKED. Hashes below identify rendered/runtime inputs.
+
+79fce012f654057839e968977ccd6ae3b060a50135f3d3395a9114c9ed59f647  game/index.html
+ae0d3aa3e813408f96084f14e547fb9e0930320f8db8a28e0339b7a7820c32a8  game/public/favicon.svg
+ad9b14ab7566cd32794731cee919ed3e9f624d7844901abeae4b5fca459e336e  game/src/core/thorna-arena-config.ts
+9f8974659d2371c28c27a195147401b0cdec4b2d3a6f7fd6782175f7733def32  03-Data/thorna-arena.json
+8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12  game/public/assets/prototype3d/kai.glb
+b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e  game/public/assets/prototype3d/verdant-scenery.glb
+d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370  game/public/assets/prototype3d/verdant-kit.glb
+ab52f34a6bf6224b3964d4b9d07e9cc135a080397f4f5b32df5b6931c31a287c  game/src/prototype3d/terrain.ts
+d8c74b75784925fc526473e60254a7a574bcee1c8fe18497ef1f6a57cd15ce6e  game/src/prototype3d/models.ts
+d3129dc3e4e95f8f39b17d0cd798e86ac220d8b0dd98d0d30166463991215f1d  game/src/prototype3d/main.ts
+ff55b31958c46ffd2c0a3ce5760211306bab6ce190a4005932ccd55b9a996220  game/scripts/smoke-check.mjs

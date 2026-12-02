@@ -132,7 +132,14 @@
     { "module": "RoofSpan", "x": 6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
     { "module": "RoofGlazing", "x": -6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
     { "module": "RoofGlazing", "x": 6.5, "y": -1.15, "z": -12.35, "yawDeg": 0, "scale": 1 },
-    { "module": "RoofVent", "x": 1.55, "y": 3.942, "z": -13.49, "yawDeg": 0, "scale": 1 }
+    { "module": "RoofVent", "x": 1.55, "y": 3.942, "z": -13.49, "yawDeg": 0, "scale": 1 },
+    { "module": "ServiceSlab", "x": 10.20, "y": -1.15, "z": 6.0, "yawDeg": 0, "scale": 1 },
+    { "module": "JunctionCabinet", "x": 9.90, "y": -1.05, "z": 6.95, "yawDeg": 25, "scale": 1 },
+    { "module": "CableTray", "x": 11.05, "y": -0.33, "z": 3.60, "yawDeg": 90, "scale": 1 },
+    { "module": "CableTray", "x": 11.05, "y": -0.33, "z": 6.40, "yawDeg": 90, "scale": 1 },
+    { "module": "ServiceSupport", "x": 11.05, "y": -1.05, "z": 2.60, "yawDeg": 90, "scale": 1 },
+    { "module": "ServiceSupport", "x": 11.05, "y": -1.05, "z": 4.60, "yawDeg": 90, "scale": 1 },
+    { "module": "ServiceSupport", "x": 11.05, "y": -1.05, "z": 6.60, "yawDeg": 90, "scale": 1 }
   ],
   "serviceAnimation": { "travelMeters": 1.18, "closeSec": 0.6 },
   "waterAnimation": {

@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-32/maintenance-modules.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1169089,
+      "color_count": 6494,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "problems": []
+    }
+  ]
+}

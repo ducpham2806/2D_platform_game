@@ -1,0 +1,76 @@
+{
+  "baseline": "4f16cfc",
+  "blender": "4.3.2",
+  "exporter": "Khronos glTF Blender I/O v4.3.47",
+  "old_bytes": 490768,
+  "new_bytes": 554968,
+  "added_bytes": 64200,
+  "old_triangles": 7264,
+  "new_triangles": 8396,
+  "added_triangles": 1132,
+  "sha256": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+  "old_nodes_checked": 28,
+  "old_geometry_accessor_payloads_and_materials_unchanged": true,
+  "preservation_issues": [],
+  "new_modules": {
+    "CableTray": {
+      "triangles": 468,
+      "mesh_primitives": 4,
+      "local_min_glb_xyz": [
+        -1.4012267589569092,
+        0,
+        -0.2800000011920929
+      ],
+      "local_max_glb_xyz": [
+        1.4008398056030273,
+        0.3384999930858612,
+        0.2800000011920929
+      ],
+      "materials": [
+        "Service chassis",
+        "Service enamel",
+        "Service trim",
+        "Service recess"
+      ]
+    },
+    "JunctionCabinet": {
+      "triangles": 440,
+      "mesh_primitives": 4,
+      "local_min_glb_xyz": [
+        -0.5149999856948853,
+        0,
+        -0.35499998927116394
+      ],
+      "local_max_glb_xyz": [
+        0.5149999856948853,
+        1.434999942779541,
+        0.4339999854564667
+      ],
+      "materials": [
+        "Service chassis",
+        "Service enamel",
+        "Service trim",
+        "Service recess"
+      ]
+    },
+    "ServiceSupport": {
+      "triangles": 224,
+      "mesh_primitives": 3,
+      "local_min_glb_xyz": [
+        -0.4399999976158142,
+        0,
+        -0.3100000023841858
+      ],
+      "local_max_glb_xyz": [
+        0.4399999976158142,
+        0.8149999976158142,
+        0.3100000023841858
+      ],
+      "materials": [
+        "Service chassis",
+        "Service enamel",
+        "Service trim"
+      ]
+    }
+  }
+}
