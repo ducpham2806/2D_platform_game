@@ -30,3 +30,29 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+
+  smoke:
+    name: Smoke 3D PC and touch (non-blocking)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: game
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: game/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run smoke -- all --out .prototype3d-playtests/smoke
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-3d-evidence
+          path: game/.prototype3d-playtests/smoke
+          if-no-files-found: ignore

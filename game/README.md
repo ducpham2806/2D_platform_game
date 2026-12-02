@@ -41,6 +41,8 @@ npm run build
 npm run docs-check
 ```
 
+Sau khi build, chạy `npm run smoke` để kiểm nhanh cả hai phòng với bàn phím và Pixel 7 ngang giả lập. Cần Chromium có sẵn (`CHROMIUM_PATH=/usr/bin/chromium npm run smoke`) hoặc trình duyệt được Playwright chuẩn bị riêng. Script không tự cài trình duyệt. Chọn `pc`, `touch` hoặc `all`, ví dụ `npm run smoke -- touch --out .prototype3d-playtests/touch`. [Phạm vi, cách chạy và giới hạn](../04-Dev-Plan/qa/ST-21-02/README.md). Job smoke trong CI chạy riêng, không chặn job kiểm chính, và giữ ảnh/báo cáo làm artifact.
+
 Sau khi build, dùng [kịch bản Trạm phản lực](../04-Dev-Plan/qa/ST-22-06/README.md) để kiểm bàn phím và cảm ứng giả lập.
 
 `dist/index.html` là trang chơi duy nhất. GitHub Pages và các site đặt dưới thư mục con mở trực tiếp từ gốc site.

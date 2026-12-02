@@ -1,0 +1,469 @@
+{
+  "status": "DIAGNOSTIC ONLY",
+  "method": "Original ST-22-06 touch runner, event listeners on pointerdown/up/cancel/lostpointercapture; stopped after platform B before full route. No gameplay changes.",
+  "result": "Platform A/B reached on this diagnostic run; old full-route reliability remains NOT VERIFIED.",
+  "events": [
+    {
+      "type": "pointerdown",
+      "id": 2,
+      "target": "proceed",
+      "time": 1395.5,
+      "elapsed": 0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "grounded": true,
+      "clip": "Idle"
+    },
+    {
+      "type": "pointerup",
+      "id": 2,
+      "target": "proceed",
+      "time": 1396.3000000000466,
+      "elapsed": 0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "grounded": true,
+      "clip": "Idle"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 2,
+      "target": "proceed",
+      "time": 1396.4000000000233,
+      "elapsed": 0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "grounded": true,
+      "clip": "Idle"
+    },
+    {
+      "type": "pointerdown",
+      "id": 3,
+      "target": "steer",
+      "time": 1594.2000000000698,
+      "elapsed": 0.15,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 4.2
+      },
+      "grounded": true,
+      "clip": "Idle"
+    },
+    {
+      "type": "pointerup",
+      "id": 3,
+      "target": "steer",
+      "time": 4124.900000000023,
+      "elapsed": 2.5166666666666626,
+      "position": {
+        "x": 3.3783186539362695e-07,
+        "y": 0,
+        "z": -6.504999999999701
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 3,
+      "target": "steer",
+      "time": 4125.20000000007,
+      "elapsed": 2.5166666666666626,
+      "position": {
+        "x": 3.3783186539362695e-07,
+        "y": 0,
+        "z": -6.504999999999701
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerdown",
+      "id": 4,
+      "target": "steer",
+      "time": 4255,
+      "elapsed": 2.6499999999999955,
+      "position": {
+        "x": 3.3783186539362695e-07,
+        "y": 0,
+        "z": -6.736666666666281
+      },
+      "grounded": true,
+      "clip": "Idle"
+    },
+    {
+      "type": "pointerup",
+      "id": 4,
+      "target": "steer",
+      "time": 7925,
+      "elapsed": 6.16666666666665,
+      "position": {
+        "x": 1.0013225153190606e-07,
+        "y": 0,
+        "z": -19.311438998761517
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 4,
+      "target": "steer",
+      "time": 7925,
+      "elapsed": 6.16666666666665,
+      "position": {
+        "x": 1.0013225153190606e-07,
+        "y": 0,
+        "z": -19.311438998761517
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerdown",
+      "id": 5,
+      "target": "steer",
+      "time": 8024.800000000047,
+      "elapsed": 6.26666666666665,
+      "position": {
+        "x": 1.0013225153190606e-07,
+        "y": 0,
+        "z": -19.204496336079288
+      },
+      "grounded": true,
+      "clip": "Idle"
+    },
+    {
+      "type": "pointerdown",
+      "id": 6,
+      "target": "jump",
+      "time": 8121.400000000023,
+      "elapsed": 6.366666666666649,
+      "position": {
+        "x": 0.1454709005362619,
+        "y": 0,
+        "z": -19.391163002745955
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerup",
+      "id": 5,
+      "target": "steer",
+      "time": 8227,
+      "elapsed": 6.483333333333316,
+      "position": {
+        "x": 0.360458323701175,
+        "y": 0.8318333333333332,
+        "z": -19.880269895312463
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 5,
+      "target": "steer",
+      "time": 8227,
+      "elapsed": 6.483333333333316,
+      "position": {
+        "x": 0.360458323701175,
+        "y": 0.8318333333333332,
+        "z": -19.880269895312463
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "pointerup",
+      "id": 6,
+      "target": "jump",
+      "time": 8227.20000000007,
+      "elapsed": 6.483333333333316,
+      "position": {
+        "x": 0.360458323701175,
+        "y": 0.8318333333333332,
+        "z": -19.880269895312463
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 6,
+      "target": "jump",
+      "time": 8227.20000000007,
+      "elapsed": 6.483333333333316,
+      "position": {
+        "x": 0.360458323701175,
+        "y": 0.8318333333333332,
+        "z": -19.880269895312463
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "pointerdown",
+      "id": 7,
+      "target": "steer",
+      "time": 8368.900000000023,
+      "elapsed": 6.6166666666666485,
+      "position": {
+        "x": 0.3885499684149597,
+        "y": 1.5024999999999995,
+        "z": -20.073864833058945
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "pointerup",
+      "id": 7,
+      "target": "steer",
+      "time": 9654.600000000093,
+      "elapsed": 7.483333333333312,
+      "position": {
+        "x": 1.840673372410027,
+        "y": 0.52,
+        "z": -23.566417404358933
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 7,
+      "target": "steer",
+      "time": 9654.70000000007,
+      "elapsed": 7.483333333333312,
+      "position": {
+        "x": 1.840673372410027,
+        "y": 0.52,
+        "z": -23.566417404358933
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerdown",
+      "id": 8,
+      "target": "steer",
+      "time": 9756.600000000093,
+      "elapsed": 7.583333333333312,
+      "position": {
+        "x": 1.8571072182068042,
+        "y": 0.52,
+        "z": -23.771818210883144
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerup",
+      "id": 8,
+      "target": "steer",
+      "time": 10195,
+      "elapsed": 8.033333333333312,
+      "position": {
+        "x": 0.36801286769972785,
+        "y": 0.52,
+        "z": -24.96528861291667
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 8,
+      "target": "steer",
+      "time": 10195.100000000093,
+      "elapsed": 8.033333333333312,
+      "position": {
+        "x": 0.36801286769972785,
+        "y": 0.52,
+        "z": -24.96528861291667
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerdown",
+      "id": 9,
+      "target": "steer",
+      "time": 10279.800000000047,
+      "elapsed": 8.11666666666665,
+      "position": {
+        "x": 0.21397680118510007,
+        "y": 0.52,
+        "z": -25.029121610980674
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerdown",
+      "id": 10,
+      "target": "jump",
+      "time": 10389.100000000093,
+      "elapsed": 8.216666666666654,
+      "position": {
+        "x": 0.05513544596273534,
+        "y": 0.52,
+        "z": -25.21578827764734
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerup",
+      "id": 9,
+      "target": "steer",
+      "time": 10481.20000000007,
+      "elapsed": 8.31666666666666,
+      "position": {
+        "x": -0.11737161362870176,
+        "y": 1.2469999999999997,
+        "z": -25.636999914274213
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 9,
+      "target": "steer",
+      "time": 10481.300000000047,
+      "elapsed": 8.31666666666666,
+      "position": {
+        "x": -0.11737161362870176,
+        "y": 1.2469999999999997,
+        "z": -25.636999914274213
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "pointerup",
+      "id": 10,
+      "target": "jump",
+      "time": 10481.400000000023,
+      "elapsed": 8.31666666666666,
+      "position": {
+        "x": -0.11737161362870176,
+        "y": 1.2469999999999997,
+        "z": -25.636999914274213
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 10,
+      "target": "jump",
+      "time": 10481.400000000023,
+      "elapsed": 8.31666666666666,
+      "position": {
+        "x": -0.11737161362870176,
+        "y": 1.2469999999999997,
+        "z": -25.636999914274213
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "pointerdown",
+      "id": 11,
+      "target": "steer",
+      "time": 10528.20000000007,
+      "elapsed": 8.366666666666662,
+      "position": {
+        "x": -0.1415406334925141,
+        "y": 1.5474999999999994,
+        "z": -25.786241975077697
+      },
+      "grounded": false,
+      "clip": "Jump"
+    },
+    {
+      "type": "pointerup",
+      "id": 11,
+      "target": "steer",
+      "time": 11783.20000000007,
+      "elapsed": 9.616666666666724,
+      "position": {
+        "x": -1.0195392461173365,
+        "y": 1,
+        "z": -28.368783302364974
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 11,
+      "target": "steer",
+      "time": 11783.300000000047,
+      "elapsed": 9.616666666666724,
+      "position": {
+        "x": -1.0195392461173365,
+        "y": 1,
+        "z": -28.368783302364974
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerdown",
+      "id": 12,
+      "target": "steer",
+      "time": 11826,
+      "elapsed": 9.666666666666726,
+      "position": {
+        "x": -1.0195392461173365,
+        "y": 1,
+        "z": -28.252594582920167
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "pointerup",
+      "id": 12,
+      "target": "steer",
+      "time": 12688.400000000023,
+      "elapsed": 10.466666666666766,
+      "position": {
+        "x": -1.4571273347812257,
+        "y": 1,
+        "z": -31.185522351405254
+      },
+      "grounded": true,
+      "clip": "Run"
+    },
+    {
+      "type": "lostpointercapture",
+      "id": 12,
+      "target": "steer",
+      "time": 12688.5,
+      "elapsed": 10.466666666666766,
+      "position": {
+        "x": -1.4571273347812257,
+        "y": 1,
+        "z": -31.185522351405254
+      },
+      "grounded": true,
+      "clip": "Run"
+    }
+  ]
+}

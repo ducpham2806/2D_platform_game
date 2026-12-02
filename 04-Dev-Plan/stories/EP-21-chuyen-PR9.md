@@ -7,7 +7,7 @@
 | Mã | Tên | Nguồn PR #9 | Đích | Chờ | Cỡ | Trạng thái |
 | --- | --- | --- | --- | --- | --- | --- |
 | ST-21-01 | Chuỗi hướng dẫn khi chơi lại (QB-88) | `bc49696` | `tutorial-manager.ts` | — | 0,5 phiên | DONE (14/11/2026) |
-| ST-21-02 | Smoke check luồng chính (`npm run smoke`), job CI không chặn | `040901c`, `4cc3468` | `game/scripts/`, CI | tuyến 3D phù hợp | 1 phiên | Chưa |
+| ST-21-02 | [Smoke ngắn hai phòng 3D, job CI không chặn](ST-21-02-smoke-3d.md) | `040901c`, `4cc3468` (ý tưởng) | `game/scripts/`, CI | — | 1 phiên | DONE (02/12/2026, smoke ngắn hai phòng) |
 | ST-21-03 | Âm thanh tổng hợp làm bộ âm tạm cho EP-12 | `038bf62` (`sfx-player.ts`, `feedback.json`) | EP-12 ST-12-01…03 | tuyến 3D phù hợp | gộp vào EP-12 | Chưa |
 | ST-21-04 | Hiệu ứng phản hồi: hạt, co giãn hình Kai | `038bf62` (`logic/feel/*`) | lớp scene | quyết định G1 (đụng cảm giác) | 1 phiên | Chưa |
 | ST-21-06 | Bảng chuỗi vi/en cho HUD, tạm dừng, hội thoại, Kết quả | `af4daff` (`strings.json`, `logic/i18n.ts`) | EP-14 (i18n nền) | tuyến 3D phù hợp | gộp vào EP-14 | Chưa |
@@ -32,6 +32,6 @@ Không chuyển: `07-Danh-gia-ke-hoach.md`, `08-Viec-cho-nguoi-dung.md` của PR
 
 ## Ghi chú cho các Story còn lại (viết đủ khi mở)
 
-- **ST-21-02:** dùng kịch bản Trạm phản lực và thêm kiểm luồng chiến dịch khi có điểm vào 3D.
+- **ST-21-02:** đã chuyển sang smoke ngắn Trạm phản lực/Thorna với PC/cảm ứng và khối xám. Kiểm độc lập, giới hạn trọn tuyến và bằng chứng ở [QA](../qa/ST-21-02/README.md). Khi có chiến dịch 3D tích hợp mới mở rộng kiểm luồng chiến dịch.
 - **ST-21-03:** PR #9 dùng `feedback.json` và `sfx-player.ts`; GDD `12-Am-thanh.md` dùng `audio.json`, AudioService có bus `alert`, dừng khi ẩn tab (QB-140…146). Lấy cách tổng hợp âm của PR #9 làm âm tạm cho từng id âm trong `12`, không giữ cấu trúc cũ.
 - **ST-21-06:** `docs-check` đang để `strings.vi/en.json` trong danh sách file dự kiến; PR #9 dùng một file `strings.json`. Chốt tên file khi mở EP-14.
