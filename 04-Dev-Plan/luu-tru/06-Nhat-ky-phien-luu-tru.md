@@ -4,6 +4,20 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-02: Rà soát tiến độ và gộp toàn bộ lịch sử nhánh
+
+- **Nhánh / nền:** `codex/review-and-merge-all-20261202`, main `6cc38d3`; đích `main` theo yêu cầu chủ dự án.
+- **Mục tiêu:** kiểm tiến độ thực tế, kiểm mã và gộp tất cả nhánh còn lại.
+- **Đã làm:** kiểm 12 nhánh remote; 10 đã có trên main, hai nhánh 2D dùng chung 12 commit và thêm một bản sửa hướng dẫn (tổng 13 commit thiếu).
+- **Quyết định:** PR #9 xung đột 36 file với hướng 3D. Nối lịch sử bằng `ours`, giữ runtime hiện tại và lưu nguyên cây nguồn PR trong `qa/legacy-2d-pr9/source.tar.gz`, đối chiếu byte và SHA-256.
+- **File chính:** [báo cáo](qa/2026-12-02-ra-soat-main.md), gói tham khảo, điểm bắt đầu, kế hoạch, CONTEXT, EP-21 và nhật ký.
+- **Kiểm:** 858 test game, lint, format, build, docs-check và kiểm LAN cục bộ đạt. Bản tập riêng đạt 219 test, kiểu strict, build và 23 checksum.
+- **Trình duyệt:** bàn phím về đích 64,4 giây; giao diện hai phòng, âm thanh, tạm dừng, chơi lại và khối xám đạt trên PC/Pixel 7 ngang giả lập. Có 404 favicon; runner đi tuyến cảm ứng chưa đạt, rơi ở bục A/B.
+- **Tiến độ:** prototype 3D có phòng Trạm phản lực và Thorna cùng asset tới ST-22-30. Tuyến chiến dịch và G1/G2/G3 còn chưa hoàn tất.
+- **Còn dở:** không coi gộp lịch sử là đã chuyển tính năng EP-21. Giữ nguyên trạng thái hoãn đo máy thật và lựa chọn kênh đo ADR-002.
+- **Đối chiếu Kai:** bản GLB mới nhất trong toàn bộ nhánh repo là `f10bba9` (23/11/2026), đã có trên main và được cả hai phòng 3D nạp. Bản tập riêng trùng byte; 2.020 tam giác, 11 xương, bảy clip; manifest vẫn ghi prototype.
+- **Tiếp theo:** rà runner cảm ứng, hoàn thành lượt G1 rồi nối tuyến chiến dịch 3D theo EP-16.
+
 ## 2026-11-30: Tích hợp bốn bộ asset Verdant vào main
 
 - **Nhánh:** `main`, fast-forward từ `09a3b02` qua `a7e720f` của `codex/verdant-nursery-assets`.

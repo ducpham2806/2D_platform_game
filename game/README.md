@@ -25,7 +25,7 @@ Chọn **Đấu với Thorna** ở màn đầu hoặc mở [Đấu trường Ver
 
 Thông số của trận tập nằm trong [thorna-arena.json](../03-Data/thorna-arena.json).
 
-Chọn **Âm thanh** ở màn đầu hoặc khi tạm dừng để chỉnh âm lượng. Nút **Âm thanh: Bật/Tắt** trong màn tạm dừng đổi nhanh trạng thái tắt tiếng và giữ các mức đã đặt. Hai phòng dùng cùng cài đặt trên trình duyệt.
+Chọn **Âm thanh** ở màn đầu hoặc khi tạm dừng để chỉnh âm lượng. Nút **Âm thanh: Bật/Tắt** trong màn tạm dừng đổi nhanh trạng thái tắt tiếng và giữ các mức đã đặt. Hai phòng dùng cùng cài đặt trên trình duyệt. Mỗi thanh có nút **−/+** hoặc dùng phím **←/→** khi được chọn; **Esc/Đóng** quay lại màn trước. Bảng tự cuộn trên màn ngang thấp, giữ nút Đóng trong tầm nhìn. [Kiểm truy cập ST-12-07a](../04-Dev-Plan/qa/ST-12-07a/README.md).
 
 Trạm phản lực có âm tạm cho nhảy, đáp đủ mạnh, lướt, bắn, rơi/hồi sinh, mở relay, checkpoint và về đích. Thanh Hiệu ứng điều khiển âm hành động; Giao diện điều khiển relay/checkpoint/kết quả. Tạm dừng, thử lại và tắt tiếng dừng đúng các âm đang phát; âm về đích có thể kết thúc tự nhiên trên màn kết quả.
 
@@ -46,6 +46,8 @@ npm run docs-check
 Sau khi build, chạy `npm run smoke` để kiểm nhanh cả hai phòng với bàn phím và Pixel 7 ngang giả lập. Cần Chromium có sẵn (`CHROMIUM_PATH=/usr/bin/chromium npm run smoke`) hoặc trình duyệt được Playwright chuẩn bị riêng. Script không tự cài trình duyệt. Chọn `pc`, `touch` hoặc `all`, ví dụ `npm run smoke -- touch --out .prototype3d-playtests/touch`. [Phạm vi, cách chạy và giới hạn](../04-Dev-Plan/qa/ST-21-02/README.md). Job smoke trong CI chạy riêng, không chặn job kiểm chính, và giữ ảnh/báo cáo làm artifact.
 
 Kiểm trọn tuyến bằng lệnh riêng `npm run route -- all`: bàn phím và cảm ứng đi qua bục, relay, checkpoint, lướt, một lượt rơi/hồi sinh, về đích và thử lại. Có thể chọn `pc` hoặc `touch`, dùng `--out` đổi nơi lưu báo cáo/ảnh. Runner dùng chất lượng thấp có sẵn; PC dùng RAF tự nhiên, cảm ứng dùng đồng hồ ảo điều khiển RAF, giữ nguyên mô phỏng/input; kết quả là hồi quy chức năng, không phải FPS/độ trễ hoặc G1. [Chi tiết ST-21-02b](../04-Dev-Plan/qa/ST-21-02b/README.md). Kịch bản ST-22-06 cũ giữ làm bằng chứng lịch sử.
+
+Kiểm hợp đồng năm model prototype bằng `npm run assets-check` (thêm `-- --out <report.json>` để lưu JSON); `npm run assets-test` kiểm các fixture lỗi. Cổng đọc manifest/GLB trực tiếp, không cần build hoặc Blender; CI chạy trước build. Đây là kiểm kỹ thuật theo hợp đồng nội bộ, không duyệt tạo hình, topology hay thay glTF Validator. [ST-22-33](../04-Dev-Plan/stories/ST-22-33-asset-contract.md).
 
 `dist/index.html` là trang chơi duy nhất. GitHub Pages và các site đặt dưới thư mục con mở trực tiếp từ gốc site.
 

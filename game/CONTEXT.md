@@ -65,7 +65,13 @@ Ba mô-đun cửa kỹ thuật, tủ điều khiển và đèn bảo trì nạp 
 
 `audio-panel.ts` lưu thiết lập hai phòng ở `cv.audio` và áp dụng mặc định từ [audio.json](../03-Data/audio.json). Nhóm Hiệu ứng điều khiển âm trận và tiếng môi trường, còn Cảnh báo điều khiển âm báo trước và âm đổi pha. Nút tắt tiếng đặt mức tổng về im lặng và giữ các thanh. Âm mẫu đi qua một đường riêng để nghe khi trận tạm dừng. [Kiểm bảng Âm thanh ST-22-25](../04-Dev-Plan/qa/ST-22-25/README.md).
 
+Bảng âm có nút −/+ theo `config.sliderSteps`, chặn ở 0/max và giữ focus ở biên; range vẫn dùng bàn phím/native dialog. Giá trị có số/min/max và văn bản hỗ trợ; thay bằng nút có live feedback. Mẹo iOS/Bluetooth và cuộn trong dialog thuộc UI, không thay vòng đời âm hoặc mô phỏng. [ST-12-07a](../04-Dev-Plan/stories/ST-12-07a-audio-access.md).
+
 `room-music.ts` giải mã nhạc khi vào phòng và phát các lớp cùng mốc thời gian Web Audio. Nhạc Trạm phản lực có một lớp, nhạc Thorna đổi mức ba lớp theo pha và trạng thái choáng. Nhóm Nhạc đứng riêng để chỉnh được khi tạm dừng. Khi mất tiêu điểm, Web Audio ngưng từ vị trí hiện tại. [Nguồn nhạc](../05-Assets/prototype-3d/README.md) · [Kiểm ST-22-26](../04-Dev-Plan/qa/ST-22-26/README.md).
+
+## Hợp đồng model trước build
+
+`npm run assets-check` đối chiếu năm GLB/manifest bằng Node, kiểm cấu trúc embedded/indexed, số liệu/hash, clip/socket, module reachable, pivot đúng cha và material thực sự được dùng. `npm run assets-test` có fixture lỗi và đối chiếu hợp đồng với consumer TypeScript; CI chạy cả hai trước build. Không thay cho DCC/GLTFLoader/Khronos Validator hoặc duyệt tạo hình. [ST-22-33](../04-Dev-Plan/qa/ST-22-33/README.md).
 
 ## Phạm vi đã kiểm
 

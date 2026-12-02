@@ -25,6 +25,22 @@ Mẫu:
 
 ---
 
+## 2026-12-02: Cổng asset GLB và bảng Âm thanh tiếp cận
+
+- **Nhánh / nền:** `codex/owr-asset-gate-audio-access-20261202`, main `77c681a`; asset `8a82ec4`, UI `6dc8ca2`.
+- **Mục tiêu:** tiếp tục theo yêu cầu “tiếp tục đi e”, ưu tiên chất lượng pipeline model và một lát cắt giao diện độc lập G1/Kai.
+- **OWR:** Director chọn phạm vi; Worker 3D và Engineering chạy song song; Reviewer độc lập; Orchestrator giữ manifest/CI/kế hoạch. [Bàn giao](owr/2026-12-02-asset-gate-audio-access.md).
+- **ST-22-33 DONE kỹ thuật:** cổng Node kiểm đủ năm GLB từ manifest, không cần Blender; clip/socket/module reachable/material binding/pivot đúng cha, số liệu và checksum. Nối test/gate vào CI trước build và giữ JSON artifact.
+- **ST-12-07a DONE:** thêm mười nút −/+ theo config, chặn biên giữ focus, giá trị hỗ trợ đọc và live feedback; núm28px, vùng chạm48px/chữ16px, cuộn và header Đóng cố định, mẹo iOS/Bluetooth.
+- **Giữ phần đã đúng:** native dialog/Tab/Esc/focus restore, toggle tên ổn định cùng aria-pressed; thông báo lỗi lưu vẫn áp dụng cài đặt trong phiên. Không gọi các phần native có sẵn là lỗi.
+- **Kiểm logic/tooling:** 872 test/74 file, lint, format, TypeScript/build và docs-check đạt; 17 Node test và năm GLB đạt; Reviewer thêm12 fixture lỗi độc lập trên bản sao GLB thực.
+- **Kiểm UI:** Worker5/5 (PC, Pixel7 ngang visible/fullscreen, lỗi lưu và config `sliderSteps=5`); Reviewer PASS PC/Pixel7 ngang, fixture20 bước và lỗi lưu; xác minh source.stop khi Esc đóng bảng; smoke cuối8/8 đạt trên cùng source/build.
+- **AX:** Chromium CDP đọc numeric value/min/max nhưng không phản ánh nguyên chuỗi aria-valuetext; lưu cả AX và DOM, không suy ra câu đọc của screen reader thực.
+- **File chính:** asset-check/helper/test, manifest/package/CI; index/audio-panel/CSS, QA/Story/Epic/README/CONTEXT và kế hoạch.
+- **Giữ nguyên:** mọi GLB/Blender/Kai, logic/physics/input/map/runtime âm và bản tập Verdant. Gate đạt không duyệt tạo hình Kai giáp sáng.
+- **Chưa nghiệm thu:** Kai thân gọn/giáp xanh vẫn chờ nguồn; G1/G2/G3, thiết bị thật, gamepad/screen reader thực, iOS/Bluetooth và âm MVP đầy đủ.
+- **Tiếp theo:** nhận đúng nguồn Kai để tích hợp/review; gameplay/chiến dịch theo G1, các lát cắt âm/UI độc lập theo Epic hiện trạng.
+
 ## 2026-12-02: Rà kế hoạch, âm Trạm phản lực và hồi quy trọn tuyến
 
 - **Nhánh / nền:** `codex/owr-station-audio-route-20261202`, main `e46b92b`; âm `36019b7`, route `b1ce8c5`.
@@ -55,17 +71,3 @@ Mẫu:
 - **Quyết định:** ST-22-32 và ST-21-02 DONE phạm vi prototype/smoke. ST-22-31 BLOCKED chờ worktree/nhánh/file đúng; worktree chưa đồng bộ trên máy chủ dự án không truy cập được từ Cloud.
 - **Còn dở:** tạo hình Kai đúng, trọn tuyến cảm ứng tự động, thiết bị thật và G1/G2/G3 chưa nghiệm thu. Giữ bản tập Verdant khóa checksum.
 - **Tiếp theo:** nhận đường dẫn/nguồn chứa Kai thân gọn giáp xanh, xác minh ứng viên rồi tích hợp và review; không dựng tiếp từ mẫu giáp sáng bị từ chối.
-
-## 2026-12-02: Rà soát tiến độ và gộp toàn bộ lịch sử nhánh
-
-- **Nhánh / nền:** `codex/review-and-merge-all-20261202`, main `6cc38d3`; đích `main` theo yêu cầu chủ dự án.
-- **Mục tiêu:** kiểm tiến độ thực tế, kiểm mã và gộp tất cả nhánh còn lại.
-- **Đã làm:** kiểm 12 nhánh remote; 10 đã có trên main, hai nhánh 2D dùng chung 12 commit và thêm một bản sửa hướng dẫn (tổng 13 commit thiếu).
-- **Quyết định:** PR #9 xung đột 36 file với hướng 3D. Nối lịch sử bằng `ours`, giữ runtime hiện tại và lưu nguyên cây nguồn PR trong `qa/legacy-2d-pr9/source.tar.gz`, đối chiếu byte và SHA-256.
-- **File chính:** [báo cáo](qa/2026-12-02-ra-soat-main.md), gói tham khảo, điểm bắt đầu, kế hoạch, CONTEXT, EP-21 và nhật ký.
-- **Kiểm:** 858 test game, lint, format, build, docs-check và kiểm LAN cục bộ đạt. Bản tập riêng đạt 219 test, kiểu strict, build và 23 checksum.
-- **Trình duyệt:** bàn phím về đích 64,4 giây; giao diện hai phòng, âm thanh, tạm dừng, chơi lại và khối xám đạt trên PC/Pixel 7 ngang giả lập. Có 404 favicon; runner đi tuyến cảm ứng chưa đạt, rơi ở bục A/B.
-- **Tiến độ:** prototype 3D có phòng Trạm phản lực và Thorna cùng asset tới ST-22-30. Tuyến chiến dịch và G1/G2/G3 còn chưa hoàn tất.
-- **Còn dở:** không coi gộp lịch sử là đã chuyển tính năng EP-21. Giữ nguyên trạng thái hoãn đo máy thật và lựa chọn kênh đo ADR-002.
-- **Đối chiếu Kai:** bản GLB mới nhất trong toàn bộ nhánh repo là `f10bba9` (23/11/2026), đã có trên main và được cả hai phòng 3D nạp. Bản tập riêng trùng byte; 2.020 tam giác, 11 xương, bảy clip; manifest vẫn ghi prototype.
-- **Tiếp theo:** rà runner cảm ứng, hoàn thành lượt G1 rồi nối tuyến chiến dịch 3D theo EP-16.
