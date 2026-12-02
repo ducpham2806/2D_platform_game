@@ -273,8 +273,13 @@
         <h2 id="measure-title">Kết quả chơi thử</h2>
         <p id="measure-stats"></p>
         <label>
-          Điện thoại
-          <input name="device" type="text" maxlength="80" placeholder="VD: iPhone 14" />
+          Thiết bị
+          <input
+            name="device"
+            type="text"
+            maxlength="80"
+            placeholder="VD: iPhone 14 hoặc máy tính"
+          />
         </label>
         <label data-measure-page="prototype-3d">
           Anh có dễ nhìn ra điểm đáp không?
@@ -301,6 +306,58 @@
             <option value="">Chọn nếu đã để ý</option>
             <option value="smooth">Kai bước đều khi giữ cần</option>
             <option value="freezes">Kai giữ nguyên một tư thế</option>
+          </select>
+        </label>
+        <label data-measure-page="prototype-3d">
+          Cách điều khiển đã dùng
+          <select name="inputMethod">
+            <option value="">Chọn nếu muốn ghi nhận</option>
+            <option value="keyboard">Bàn phím</option>
+            <option value="touch">Cảm ứng</option>
+            <option value="mixed">Cả bàn phím và cảm ứng</option>
+            <option value="other">Khác</option>
+          </select>
+        </label>
+        <label data-measure-page="prototype-3d">
+          Mức dễ điều khiển khi nhảy (1–5)
+          <select name="jumpRating">
+            <option value="">Chưa đánh giá</option>
+            <option value="1">1 — Rất khó</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5 — Rất dễ</option>
+          </select>
+        </label>
+        <label data-measure-page="prototype-3d">
+          Mức dễ điều khiển khi lướt (1–5)
+          <select name="dashRating">
+            <option value="">Chưa đánh giá</option>
+            <option value="1">1 — Rất khó</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5 — Rất dễ</option>
+          </select>
+        </label>
+        <label data-measure-page="prototype-3d">
+          Mức dễ điều khiển khi bắn (1–5)
+          <select name="shootRating">
+            <option value="">Chưa đánh giá</option>
+            <option value="1">1 — Rất khó</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5 — Rất dễ</option>
+          </select>
+        </label>
+        <label data-measure-page="prototype-3d">
+          Bạn có muốn chơi tiếp không?
+          <select name="wouldContinue">
+            <option value="">Chưa trả lời</option>
+            <option value="yes">Có</option>
+            <option value="no">Không</option>
+            <option value="unsure">Chưa chắc</option>
           </select>
         </label>
         <label data-measure-page="thorna-arena" hidden>

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { FrameStats } from '../src/logic/telemetry/frame-stats';
-import { roomCapture, roomFrameMetrics } from '../src/prototype3d/measurement';
+import { roomCapture, roomFeedback, roomFrameMetrics } from '../src/prototype3d/measurement';
 
 function metrics(...frames: number[]) {
   const stats = new FrameStats(1000 / 30, Infinity);
@@ -62,5 +62,63 @@ describe('ST-22-07 exported capture metadata', () => {
 
   it('does not invent provenance when both inputs are unavailable', () => {
     expect(roomCapture(new Date(NaN), undefined)).toBeUndefined();
+  });
+});
+
+describe('G1 feedback in the Trạm phản lực report', () => {
+  it('preserves the v1 base feedback body when the new optional fields are unanswered', () => {
+    const legacy = {
+      device: 'Máy tính thử',
+      landing: 'clear',
+      section: 'cross',
+      animation: '',
+      notes: 'Thấy được mép bục',
+    };
+    const form = new FormData();
+    for (const [key, value] of Object.entries(legacy)) form.set(key, value);
+    form.set('inputMethod', '');
+    form.set('jumpRating', '');
+    form.set('dashRating', '');
+    form.set('shootRating', '');
+    form.set('wouldContinue', '');
+    expect(JSON.stringify(roomFeedback('prototype-3d', form))).toBe(JSON.stringify(legacy));
+  });
+
+  it('keeps valid answers, separates mixed input and drops invalid optional values', () => {
+    const form = new FormData();
+    form.set('inputMethod', 'mixed');
+    form.set('jumpRating', '1');
+    form.set('dashRating', '5');
+    form.set('shootRating', '6');
+    form.set('wouldContinue', 'unsure');
+    const feedback = roomFeedback('prototype-3d', form);
+    expect(feedback).toMatchObject({
+      inputMethod: 'mixed',
+      jumpRating: '1',
+      dashRating: '5',
+      wouldContinue: 'unsure',
+    });
+    expect(feedback).not.toHaveProperty('shootRating');
+    form.set('inputMethod', 'tablet');
+    form.set('wouldContinue', 'maybe');
+    expect(roomFeedback('prototype-3d', form)).not.toHaveProperty('inputMethod');
+    expect(roomFeedback('prototype-3d', form)).not.toHaveProperty('wouldContinue');
+  });
+
+  it('does not export station answers with a Thorna report', () => {
+    const form = new FormData();
+    form.set('device', ' Điện thoại thử ');
+    form.set('telegraph', 'clear');
+    form.set('attack', 'roots');
+    form.set('notes', '');
+    form.set('inputMethod', 'touch');
+    form.set('jumpRating', '4');
+    form.set('wouldContinue', 'yes');
+    expect(roomFeedback('thorna-arena', form)).toEqual({
+      device: 'Điện thoại thử',
+      telegraph: 'clear',
+      attack: 'roots',
+      notes: '',
+    });
   });
 });

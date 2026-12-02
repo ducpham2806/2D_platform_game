@@ -4,12 +4,42 @@ import { ThornaRoom, type ThornaOutcome, type ThornaPhase } from '../logic/proto
 import { FrameStats } from '../logic/telemetry/frame-stats';
 
 const rounded = (value: number) => Math.round(value * 10) / 10;
+const ratingOptions = ['1', '2', '3', '4', '5'];
+const optionalG1Options = {
+  inputMethod: ['keyboard', 'touch', 'mixed', 'other'],
+  jumpRating: ratingOptions,
+  dashRating: ratingOptions,
+  shootRating: ratingOptions,
+  wouldContinue: ['yes', 'no', 'unsure'],
+} as const;
+type G1Field = keyof typeof optionalG1Options;
 const feedbackByPage = {
   'prototype-3d': ['device', 'landing', 'section', 'animation', 'notes'],
   'thorna-arena': ['device', 'telegraph', 'attack', 'notes'],
 } as const;
 type MeasuredPage = keyof typeof feedbackByPage;
-type FeedbackField = (typeof feedbackByPage)[MeasuredPage][number];
+type FeedbackField = (typeof feedbackByPage)[MeasuredPage][number] | G1Field;
+type RoomFeedback = Partial<Record<FeedbackField, string>>;
+
+const g1Fields = Object.keys(optionalG1Options) as G1Field[];
+
+function roomFeedbackFields(page: MeasuredPage): readonly FeedbackField[] {
+  return page === 'prototype-3d' ? [...feedbackByPage[page], ...g1Fields] : feedbackByPage[page];
+}
+
+export function roomFeedback(page: MeasuredPage, data: FormData): RoomFeedback {
+  const feedback: RoomFeedback = {};
+  for (const name of feedbackByPage[page]) feedback[name] = String(data.get(name) ?? '').trim();
+  if (page === 'prototype-3d') {
+    for (const name of g1Fields) {
+      const value = data.get(name);
+      const options: readonly string[] = optionalG1Options[name];
+      // Missing answers stay absent, including on resubmission of a saved v1 report.
+      if (typeof value === 'string' && options.includes(value)) feedback[name] = value;
+    }
+  }
+  return feedback;
+}
 
 interface RoomFrameMetrics {
   fpsAverage: number | null;
@@ -58,7 +88,7 @@ interface RoomReport {
       warningCues: ThornaAttack[];
     };
   };
-  feedback?: Partial<Record<FeedbackField, string>>;
+  feedback?: RoomFeedback;
 }
 
 interface RoomCapture {
@@ -210,7 +240,7 @@ export class RoomMeasurement {
   }
 
   private showReport(report: RoomReport) {
-    const feedbackFields = feedbackByPage[report.page];
+    const feedbackFields = roomFeedbackFields(report.page);
     const dialog = document.querySelector<HTMLDialogElement>('#measure-dialog')!;
     const form = document.querySelector<HTMLFormElement>('#measure-form')!;
     const button = document.querySelector<HTMLButtonElement>('#measure-save')!;
@@ -246,14 +276,11 @@ export class RoomMeasurement {
     form.onsubmit = async (event) => {
       event.preventDefault();
       if (button.disabled) return;
-      const data = new FormData(form);
-      const feedback = Object.fromEntries(
-        feedbackFields.map((name) => [name, String(data.get(name) ?? '').trim()]),
-      );
+      const feedback = roomFeedback(report.page, new FormData(form));
       if (
         !submissionId ||
         !/^[\da-f]{32}$/.test(submissionId) ||
-        feedbackFields.some((name) => feedback[name] !== (latestFeedback?.[name] ?? ''))
+        feedbackFields.some((name) => (feedback[name] ?? '') !== (latestFeedback?.[name] ?? ''))
       ) {
         // getRandomValues cũng dùng được trên đường HTTP của máy thử.
         submissionId = Array.from(crypto.getRandomValues(new Uint8Array(16)), (n) =>

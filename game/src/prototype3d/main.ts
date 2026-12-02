@@ -60,6 +60,7 @@ const results = element('results');
 const audioOpen = element<HTMLButtonElement>('audio-open');
 const audioQuick = element<HTMLButtonElement>('audio-quick');
 const audioDialog = element<HTMLDialogElement>('audio-dialog');
+const measureDialog = element<HTMLDialogElement>('measure-dialog');
 const touch = element('touch');
 const roomSwitch = element<HTMLAnchorElement>('room-switch');
 const kaiHp = element('kai-hp');
@@ -316,7 +317,15 @@ restart.addEventListener('click', () => {
   if (phase === 'paused') start();
 });
 window.addEventListener('keydown', (event) => {
-  if (audioDialog.open || event.repeat || event.altKey || event.metaKey || event.ctrlKey) return;
+  if (
+    audioDialog.open ||
+    measureDialog.open ||
+    event.repeat ||
+    event.altKey ||
+    event.metaKey ||
+    event.ctrlKey
+  )
+    return;
   if (
     event.code === 'Enter' &&
     phase !== 'playing' &&
