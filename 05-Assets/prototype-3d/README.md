@@ -8,7 +8,9 @@
 | [terrain-kit.blend](terrain-kit.blend) | [terrain-kit.glb](../../game/public/assets/prototype3d/terrain-kit.glb) | Bốn mô-đun `Floor`, `Platform`, `Edge`, `Wall`, tổng 704 tam giác |
 | [thorna.blend](thorna.blend) | [thorna.glb](../../game/public/assets/prototype3d/thorna.glb) | Warden thực vật–cơ khí, 1.668 tam giác. Tán lá, hai dây leo và tâm lõi có điểm xoay riêng. Dùng trong đấu trường Verdant 3D. |
 | [verdant-kit.blend](verdant-kit.blend) | [verdant-kit.glb](../../game/public/assets/prototype3d/verdant-kit.glb) | Sàn nhà kính, bục đáp viền sáng, gờ và vách phủ rêu. 360 tam giác, khoảng 26 KiB. |
-| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan, mái nhà kính, cây tầng thấp, hệ nước và lối kỹ thuật Verdant. 7.264 tam giác, khoảng 479 KiB. |
+| [verdant-scenery.blend](verdant-scenery.blend) | [verdant-scenery.glb](../../game/public/assets/prototype3d/verdant-scenery.glb) | Cảnh quan, mái nhà kính, cây, hệ nước và lối kỹ thuật với máng cáp/tủ nối/giá đỡ. 8.396 tam giác, khoảng 542 KiB. |
+
+**Kai đang chờ tìm nguồn đúng:** chủ dự án yêu cầu bản thân gọn, giáp xanh. GLB giáp sáng ở bảng vẫn là prototype cũ, không phải mẫu tạo hình được duyệt. [Báo cáo rà nguồn/worktree](../../04-Dev-Plan/qa/kai-provenance-2026-12-02.md).
 
 Kai dùng gốc ở chân, chiều cao gần 1,8 m và hướng mặt về −Y trong Blender. Sau khi xuất GLB, trục Y hướng lên và mặt hướng +Z trong three.js. Nòng pháo gắn vào xương tay phải. Hai clip lặp là `Idle` và `Run`. Các clip giữ Kai tại gốc, còn chuyển động và sát thương chạy theo dữ liệu phòng.
 
@@ -79,3 +81,7 @@ python3 05-Assets/prototype-3d/build_music.py
 ```
 
 [Video nhạc Verdant qua ba pha](../../04-Dev-Plan/qa/ST-22-26/README.md).
+
+`CableTray`, `JunctionCabinet` và `ServiceSupport` dùng lại vật liệu của cụm kỹ thuật. Máng dài 2,8 m dọc X, đáy tại Y=0; tủ và chân giá đỡ đặt trên nền tại Y=0. Yên giá đỡ cao 0,72 m, trùng đáy máng khi ghép. Đặt tuyến ngoài vách đông từ cấu hình `scenery`; hình học không thêm va chạm. [Nguồn dựng](build_verdant_maintenance.py), [ảnh và kiểm ST-22-32](../../04-Dev-Plan/qa/ST-22-32/README.md).
+
+Đợt ST-22-32 dựng lại scenery bằng Blender 4.3.2, giữ nguyên hình học/vật liệu/pivot cũ. Lệnh tái tạo từ gốc repo: `blender --background --python 05-Assets/prototype-3d/build_verdant_scenery.py`. Các nguồn asset khác vẫn giữ phiên bản và quy trình riêng ghi trong manifest.

@@ -40,7 +40,9 @@
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-06/README.md"
+        "evidence": "04-Dev-Plan/qa/ST-22-06/README.md",
+        "art_direction_accepted": false,
+        "replacement_note": "Chủ dự án yêu cầu thân gọn/giáp xanh; đang tìm model đúng theo ST-22-31. GLB hiện tại chỉ là prototype cũ."
       }
     },
     {
@@ -159,7 +161,7 @@
     },
     {
       "id": "verdant-scenery",
-      "role": "Cảnh quan, mái nhà kính, cây tầng thấp, hệ tưới và lối kỹ thuật Verdant",
+      "role": "Cảnh quan, mái nhà kính, cây, hệ tưới và lối kỹ thuật với bộ máng cáp/tủ nối/giá đỡ",
       "path": "game/public/assets/prototype3d/verdant-scenery.glb",
       "status": "prototype",
       "technical": {
@@ -167,29 +169,51 @@
         "anchor": "gốc chân, điểm treo dây leo hoặc điểm lắp mái",
         "up": "+Y",
         "forward": "+Z",
-        "triangles": 7264,
-        "bytes": 490768,
+        "triangles": 8396,
+        "bytes": 554968,
         "textures": 0,
-        "mesh_primitives": 120,
+        "mesh_primitives": 131,
         "clips": [],
-        "runtime_pivots": ["PumpRotor", "ValveHandwheel", "ServiceLeafLeft", "ServiceLeafRight"]
+        "runtime_pivots": [
+          "PumpRotor",
+          "ValveHandwheel",
+          "ServiceLeafLeft",
+          "ServiceLeafRight"
+        ],
+        "sha256": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+        "maintenance_modules": {
+          "CableTray": {
+            "triangles": 468,
+            "anchor": "đáy máng tại Y=0; nối dọc X tại ±1,4 m"
+          },
+          "JunctionCabinet": {
+            "triangles": 440,
+            "anchor": "gốc chân tại Y=0"
+          },
+          "ServiceSupport": {
+            "triangles": 224,
+            "anchor": "gốc chân tại Y=0"
+          }
+        }
       },
       "source": {
         "kind": "authored",
-        "tool": "Blender 4.5 LTS",
+        "tool": "Blender 4.3.2",
         "creator": "Cyber Vanguard",
         "created_at": "2026-11-30",
         "editable": "05-Assets/prototype-3d/verdant-scenery.blend",
         "recipe": "05-Assets/prototype-3d/build_verdant_scenery.py",
-        "provenance": "Dựng riêng cho dự án từ hình học và vật liệu trong script.",
-        "license": "Tài nguyên nội bộ. Chưa ghi nhận giấy phép phân phối riêng."
+        "provenance": "Dựng riêng bằng script của dự án; ST-22-32 thêm ba module bảo trì dùng lại vật liệu, giữ hình học và pivot cũ. Không dùng asset bên thứ ba.",
+        "license": "Tài nguyên nội bộ. Chưa ghi nhận giấy phép phân phối riêng.",
+        "updated_at": "2026-12-02"
       },
       "verification": {
         "technical_checks_passed": true,
         "native_scale_reviewed": true,
         "in_engine_reviewed": true,
-        "evidence": "04-Dev-Plan/qa/ST-22-30/README.md",
-        "preview": "04-Dev-Plan/qa/ST-22-30/mai-nha-kinh-man-cho.png"
+        "reviewed_by": "studio_reviewer (OWR)",
+        "evidence": "04-Dev-Plan/qa/ST-22-32/README.md",
+        "preview": "04-Dev-Plan/qa/ST-22-32/pc-maintenance-warning.png"
       }
     }
   ]

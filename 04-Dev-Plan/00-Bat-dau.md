@@ -29,9 +29,11 @@
 
 - Rà soát 02/12/2026 và kiểm kê nhánh: [báo cáo](qa/2026-12-02-ra-soat-main.md). PR #9 được gộp lịch sử, mã 2D giữ trong [gói tham khảo](../qa/legacy-2d-pr9/README.md); chuyển tính năng vẫn theo EP-21.
 
+- Đợt [OWR 02/12](owr/2026-12-02-assets-3d.md): bộ bảo trì Verdant ST-22-32 và smoke 3D ST-21-02 đã qua kiểm độc lập. Kai phải thân gọn/giáp xanh; [đang tìm model đúng](qa/kai-provenance-2026-12-02.md), bản chỉnh giáp sáng đã loại.
+
 ## Việc đang chờ
 
-1. Tiếp tục asset tái sử dụng cho Verdant 3D theo [EP-22](stories/EP-22-platformer-3d.md) và âm tạm theo [EP-12](../01-GDD/12-Am-thanh.md).
+1. Tìm worktree/nhánh/file nguồn chứa đúng Kai thân gọn, giáp xanh theo [ST-22-31](stories/ST-22-31-kai-silhouette.md). Các worktree chưa đồng bộ trên máy chủ dự án hiện chưa truy cập được.
 2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).

@@ -4,6 +4,17 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-11-30: ST-22-30, bộ mái sau Verdant
+
+- **Nhánh:** `codex/verdant-nursery-assets`, nền `c935bdb`.
+- **Mục tiêu:** bổ sung chiều sâu cho hàng khung phía sau nhà kính.
+- **Đã làm:** dựng xà nối, kính mờ và ô lá sách. Xuất cùng nguồn Blender và GLB cảnh quan rồi lắp ở ba khung sau.
+- **File chính:** `05-Assets/prototype-3d/build_verdant_roof.py`, `verdant-scenery.blend`, `game/public/assets/prototype3d/verdant-scenery.glb` và `03-Data/thorna-arena.json`.
+- **Quyết định:** dùng kính thưa ở hai khung ngoài, ô lá sách ở khung giữa.
+- **Kiểm:** 858 test, lint, format, build và docs-check đạt. Kiểm điểm lắp, kính GLB, ảnh Blender, Chromium, Pixel 7 ngang giả lập và phông dự phòng. [Ảnh và kết quả](qa/ST-22-30/README.md).
+- **Còn lại:** bỏ lượt đo tải và FPS theo yêu cầu.
+- **Tiếp theo:** tiếp tục asset tái sử dụng ở các khu nhà kính Verdant.
+
 ## 2026-11-30: ST-22-29, cây tầng thấp Verdant
 
 - **Nhánh:** `codex/verdant-nursery-assets`, nền `eaa01de`.

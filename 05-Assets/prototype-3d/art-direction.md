@@ -11,7 +11,7 @@
 
 ## Ngôn ngữ hình khối
 
-- **Kai:** giáp sáng `#C9DED9`, mặt cắt gọn, khe nối `#142833`. Kính và năng lượng `#56ECE4`, điểm vàng `#F9AD51` ở nòng và khớp. Giữ khoảng trống giữa tay pháo và thân để nhìn được từ xa.
+- **Kai — mục tiêu cần khôi phục:** chủ dự án nhắc lại ngày 02/12/2026: thân gọn, giáp xanh. Tài liệu hình cũ ghi xanh navy `#1F2A44`/`#2E3B5E`, viền cyan, kính/lõi cyan, tay phải có pháo gọn. Chưa tìm được model 3D đúng để thay; GLB giáp sáng trong runtime chỉ là bản prototype cũ, không được coi là tạo hình đã duyệt.
 - **Địa hình:** mặt bước xanh xám `#2B5B5F`, kết cấu chịu lực `#2B434C`, mép `#84E7D3`. Đặt chi tiết sát mép để người chơi ước lượng chiều sâu và điểm đáp.
 - **Thorna:** khối thân tỏa từ cụm rễ nặng ở chân. Tán lá mở thành quạt, hai dây leo có khoảng hở với thân. Vỏ cây `#414936` và lá `#4D9068` làm nền cho lõi máy `#E8FB8B`. Khi báo đòn, dành cam `#FFA94D` hoặc tím `#C084FC` cho phản hồi của game. Lớp vùng nguy hiểm giữ độ tương phản trên sàn.
 - **Verdant:** sàn men xám lục mờ `#344944`, vân ôxy hóa `#405649`, gờ thấp và khung tối `#23352F`. Bục đáp có đai sứ xanh nhạt `#8CC4AA` gắn vào mặt trên. Giữ dải cam và tím trên nền cho đòn của Thorna.
@@ -23,6 +23,8 @@
 - **Lối kỹ thuật Verdant:** ghép tấm nền bê tông xanh xám `#4B5C53` có khe nối. Lan can hai thanh và thùng vật tư thấp hơn mặt sàn đấu. Chừa khoảng mở cạnh xe đẩy.
 - **Cây tầng thấp Verdant:** dương xỉ xòe lá kép theo cung, bụi lá bản rộng có cuống vươn lên, thảm lá mọc thành cụm sát đất. Phối xanh lá trầm `#416551` và xanh ngọc xỉn `#568879` quanh chân cây và cạnh ngoài lối kỹ thuật.
 - **Mái sau Verdant:** xà thép theo dốc khung cũ, kính mờ xanh xám `#76948B` và lá sách nghiêng trên dốc phải. Phân bố kính thưa để thấy tán cây qua mái.
+
+- **Bộ bảo trì Verdant (ST-22-32):** máng cáp hở để thấy ba tuyến dây, tủ nối thấp có chốt rộng và giá đỡ yên ngang. Dùng lại vật liệu Service chassis/enamel/trim/recess, không thêm màu phát sáng. Máng nối theo đoạn 2,8 m, chân giá đỡ đặt trên lối kỹ thuật ngoài sàn đấu.
 
 ## Quy cách bàn giao
 

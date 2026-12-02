@@ -29,6 +29,8 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-28 | Nền ghép, lan can và thùng vật tư cho lối kỹ thuật Verdant | Có bản thử trong game |
 | ST-22-29 | Bộ cây tầng thấp của nhà kính Verdant | Có bản thử trong game |
 | ST-22-30 | Xà nối mái, kính mờ và ô thông gió Verdant | Có bản thử trong game |
+| ST-22-31 | [Tìm đúng Kai thân gọn, giáp xanh](ST-22-31-kai-silhouette.md) | BLOCKED — chờ nguồn đúng; bản chỉnh giáp sáng đã loại |
+| ST-22-32 | [Bộ máng cáp, tủ nối và giá đỡ Verdant](ST-22-32-verdant-maintenance.md) | Có bản thử trong game — Reviewer PASS 02/12/2026 |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -217,3 +219,11 @@ Tạm hoãn lượt đo để ưu tiên asset 3D.
 - [x] Kiểm bộ mái trên ảnh Blender và góc chơi của đấu trường.
 
 [Ảnh và kết quả kiểm](../qa/ST-22-30/README.md).
+
+## ST-22-31 · Nguồn model Kai
+
+Chủ dự án xác nhận mẫu Kai giáp sáng không đúng. Đã loại bản chỉnh của Worker khỏi cây sản phẩm và trả các file Kai về main; tiếp tục tìm model thân gọn/giáp xanh từ worktree hoặc nhánh nguồn. [Story và phạm vi đã rà](ST-22-31-kai-silhouette.md). Không nghiệm thu tạo hình bằng kết quả kiểm rig/clip của mẫu bị từ chối.
+
+## ST-22-32 · Bộ bảo trì Verdant
+
+Ba module `CableTray`, `JunctionCabinet`, `ServiceSupport` dùng lại vật liệu và pipeline đặt cảnh theo dữ liệu, nằm ngoài vách đông. Thêm 1.132 tam giác/64.200 byte, giữ hình học và pivot cũ. [Story](ST-22-32-verdant-maintenance.md), [bằng chứng](../qa/ST-22-32/README.md).

@@ -1,0 +1,87 @@
+{
+  "role": "OWR independent Reviewer / studio_qa",
+  "baseline": "4f16cfcd0de0c7526bcb80783b4b56c5ed84601c",
+  "reviewed_at": "2026-12-02T04:32:44.665794+00:00",
+  "status": "PASS for unaffected ST-21-02 and ST-22-32; BLOCKED for correct Kai model",
+  "tested_assets": {
+    "kai_sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "scenery_sha256": "b6896d78209dd16a5c29108c1ebc7f2590c2262460709f97caa03b3fd7ec7a4e",
+    "source_equals_dist": true
+  },
+  "environment": {
+    "status": "PASS",
+    "bytes": 554968,
+    "triangles": 8396,
+    "added_bytes": 64200,
+    "added_triangles": 1132,
+    "new_roots": [
+      "CableTray",
+      "JunctionCabinet",
+      "ServiceSupport"
+    ],
+    "old_nodes_preserved": 28,
+    "old_geometry_materials_transforms_hierarchy": "unchanged",
+    "degenerate_triangles": 0,
+    "nonfinite_or_index_errors": 0,
+    "editable_blend_opens": "PASS, Blender 4.3.2",
+    "runtime_visual": "PASS: native960x576 PC and Pixel7landscape-emulated, actual input moved player toward east/south; props outside combat floor, warning lane remains readable. Images personally inspected.",
+    "placement_check": "Tray sections join atz5.0; support saddle atworldY-0.33 equals tray lower anchor; continuous slabs under all support/cabinet feet (~7mm seating overlap).",
+    "whole_cabinet_view": {
+      "status": "PASS",
+      "actual_player_position": {
+        "x": 7.330397491790347,
+        "y": 0,
+        "z": 6.900414988093248
+      },
+      "image": "../qa/ST-22-32/pc-maintenance-cabinet.png",
+      "method": "Real keyboard input, native camera/FOV, no game-state or camera mutation"
+    },
+    "evidence": [
+      "../qa/ST-22-32/reviewer-geometry-report.json",
+      "../qa/ST-22-32/reviewer-source-open.log",
+      "../qa/ST-22-32/reviewer-runtime-report.json",
+      "../qa/ST-22-32/pc-maintenance-warning.png",
+      "../qa/ST-22-32/touch-maintenance-warning.png",
+      "../qa/ST-22-32/pc-maintenance-cabinet.png"
+    ]
+  },
+  "smoke": {
+    "status": "PASS",
+    "cases": 8,
+    "path": "../qa/ST-21-02/reviewer-report.json",
+    "log": "../qa/ST-21-02/reviewer-smoke.log",
+    "scope": "Short PC/Pixel7-emulated control check, two rooms, gray, pause/resume/retry, favicon. No full-route or human playtest claim.",
+    "code_review": "PASS for stated short-smoke scope; nonblocking CI is explicit and uploads evidence.",
+    "physics_changes": "None in logic or prototype3d data; scenery config additions only."
+  },
+  "actual_glb_failure_fallback": {
+    "status": "PASS",
+    "cases": [
+      "verdant-scenery.glb inducedHTTP404",
+      "verdant-kit.glb inducedHTTP404"
+    ],
+    "checks": [
+      "bootready",
+      "beginplaying",
+      "pause",
+      "retry",
+      "expected fallback warning",
+      "zeroJavaScripterrors"
+    ],
+    "evidence": "../qa/ST-22-32/reviewer-runtime-report.json"
+  },
+  "kai": {
+    "status": "BLOCKED — correct existing slender blue-armored model not found in available Cloud files/fetched history; root awaiting user source pointer.",
+    "restored_state": "Original pre-batch file with SHA8696927f…768ec12. Restoration is not approval of this prototype as the requested correct model.",
+    "rejected_refinement": "Not accepted; do not include it in this delivery."
+  },
+  "not_verified": [
+    "correct requested Kai",
+    "full-route touch A/B",
+    "real phones",
+    "human game feel",
+    "device performance",
+    "G1/G2/G3"
+  ],
+  "product_files_edited_by_reviewer": []
+}
