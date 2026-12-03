@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-03: Chuẩn bị bốn góc Unit-K và VFX thử
+
+- **Mẫu:** ảnh Kai / Unit-K trắng sứ pha xanh dầu do chủ dự án chọn cho đợt này.
+- **Ảnh đầu vào:** tạo trước, sau và hai bên, cùng tư thế A nhẹ. Đã tách bốn PNG 512 × 855 để nạp Multi-View.
+- **VFX thử:** hai GLB có clip chớp nòng cyan và vệt lướt. Kiểm cấu trúc và xem ảnh Blender. Chờ thử với rig đã xuất.
+- **Tripo:** tab Studio chờ chủ dự án đăng nhập. Chưa nạp ảnh hay gửi lệnh tạo mesh/rig/clip.
+- **Bàn giao:** nguồn và checksum ở `/workspace/work/kai-unit-k-tripo/` trong Cloud.
+
 ## 2026-12-03: Tìm thấy tờ concept Kai / Unit-K trong gói bàn giao
 
 - **Nguồn:** GitHub main `953ec98`, gói review nhập từ `24592fa`.

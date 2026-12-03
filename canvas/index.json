@@ -9,6 +9,10 @@
     {
       "id": "kai-vfx-fit",
       "name": "Unit-K · kiểm gắn VFX · bản nháp"
+    },
+    {
+      "id": "kai-motion-library",
+      "name": "Unit-K · clip phục hồi · NHÁP CHỜ REVIEW"
     }
   ],
   "documents": [
@@ -19,6 +23,10 @@
     {
       "id": "unit-k-vfx-fit",
       "title": "Unit-K · kiểm socket và vệt lướt trên rig phục hồi"
+    },
+    {
+      "id": "unit-k-motion-library",
+      "title": "Thư viện chuyển động phục hồi · chờ review"
     }
   ]
 }

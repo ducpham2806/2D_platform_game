@@ -45,6 +45,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-43 | Bồn hoa Verdant | Có trong bản thử tích hợp PR #16 |
 | ST-22-44 | Mái che và biển lối kỹ thuật Verdant | Có trong bản thử tích hợp PR #16 |
 | ST-22-45 | [Kiểm lắp VFX trên rig Unit-K phục hồi](ST-22-45-unit-k-vfx-fit.md) | DONE study kỹ thuật; chưa nghiệm thu gameplay |
+| ST-22-46 | [Thư viện clip Unit-K phục hồi](ST-22-46-unit-k-motion-library.md) | DRAFT: tự kiểm đạt, chờ review độc lập |
 
 ## ST-22-06 · Trạm phản lực
 

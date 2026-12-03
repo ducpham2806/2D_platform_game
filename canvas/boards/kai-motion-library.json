@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "id": "kai-motion-library",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "motion-document",
+      "type": "document",
+      "title": "Phạm vi và review còn thiếu",
+      "data": {
+        "documentId": "unit-k-motion-library"
+      }
+    },
+    {
+      "id": "unit-k-motion-library",
+      "type": "asset",
+      "title": "8 clip nguồn phục hồi · NHÁP CHỜ REVIEW",
+      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "data": {
+        "assetId": "unit-k-motion-library",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-motion-run",
+      "type": "asset",
+      "title": "Run · nguồn phục hồi",
+      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "data": {
+        "assetId": "unit-k-motion-run",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-motion-dash",
+      "type": "asset",
+      "title": "Dash · nguồn phục hồi",
+      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "data": {
+        "assetId": "unit-k-motion-dash",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-motion-airland",
+      "type": "asset",
+      "title": "AirLand · tên clip gốc",
+      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "data": {
+        "assetId": "unit-k-motion-airland",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "motion-builder",
+      "type": "file",
+      "title": "Assembler tương thích có điều kiện",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/assemble-motion.mjs"
+      }
+    },
+    {
+      "id": "motion-verifier",
+      "type": "file",
+      "title": "Tự kiểm bằng loader game",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/verify-motion.mjs"
+      }
+    },
+    {
+      "id": "motion-audit",
+      "type": "file",
+      "title": "Đối chiếu 454 mẫu",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/loader-audit.json"
+      }
+    }
+  ],
+  "edges": []
+}

@@ -25,6 +25,22 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Tiếp tục lượt giờ · thư viện clip Unit-K nháp
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `5e8430d`, tiếp tục phần bị ngắt của lượt trước.
+- **Mục tiêu:** đóng gói nguồn chuyển động tương thích để tiếp tục duyệt/biên tập, không tạo motion mới.
+- **OWR:** Worker báo tương thích sơ bộ rồi cả Worker/Reviewer không hoàn tất; Orchestrator dựng và tự kiểm, review độc lập còn chờ.
+- **Đã làm:** thư viện GLB 514.152 byte, 3.626 tam giác/13 joints, tám clip nguồn giữ nguyên tên.
+- **Tương thích:** cùng named hierarchy, inverse-bind bằng nhau; TRS chỉ sai khác làm tròn, đủ 39 channel mỗi clip; raw sampler được sao chép.
+- **Tự kiểm:** 312 track giữ nguyên times/values/interpolation; 454 mẫu matrix xương/socket khớp nguồn. Ba fixture sai bind/TRS/tên xương đều bị từ chối.
+- **Hình:** 16 mẫu WebGL active/end không lỗi; đã xem Run, Dash, AirLand. Gắn nhãn thư viện phục hồi, chờ review.
+- **Canvas:** thêm board thư viện nháp; native validator/MCP xác nhận tham chiếu hợp lệ, đã lưu biên nhận.
+- **File chính:** `motion-library-draft/`, [QA/ST-22-46](qa/ST-22-46/README.md), canvas và kế hoạch.
+- **Kiểm game:** 890 test/77 file, lint, format, build, docs-check đạt; không đổi mã gameplay hoặc model runtime.
+- **Điểm chặn:** catalog local không có model 3D; chưa gửi generation. Review độc lập chưa thực hiện được.
+- **Còn thiếu:** đúng ba clip Fall/Land/Shoot của loader; loop/blend/feet, rig Tripo và G1 chưa nghiệm thu.
+- **Tiếp theo:** reviewer kiểm assembler/nguồn và chuyển động trước khi nâng trạng thái; khi có provider tạo một mesh theo bộ góc đã chọn.
+
 ## 2026-12-03: Lượt giờ · kiểm lắp VFX Unit-K phục hồi
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `93ffdc3`, bổ sung PR #18.
@@ -55,11 +71,3 @@ Mẫu:
 - **Lịch:** chủ dự án yêu cầu chạy tiếp mỗi giờ trong phiên này, lượt đầu 21:54 ngày 03/12 giờ Việt Nam; lịch đang bật.
 - **Còn dở:** cấu hình Tripo provider/API key, tạo và duyệt mesh/rig/clip; xác minh Electron game_use; G1/người chơi và máy thật.
 - **Tiếp theo:** nối Tripo provider, chạy một mesh từ bộ góc đã chọn rồi duyệt trước rig/animation; phần độc lập tiếp tục theo kế hoạch và lịch đã bật.
-
-## 2026-12-03: Chuẩn bị bốn góc Unit-K và VFX thử
-
-- **Mẫu:** ảnh Kai / Unit-K trắng sứ pha xanh dầu do chủ dự án chọn cho đợt này.
-- **Ảnh đầu vào:** tạo trước, sau và hai bên, cùng tư thế A nhẹ. Đã tách bốn PNG 512 × 855 để nạp Multi-View.
-- **VFX thử:** hai GLB có clip chớp nòng cyan và vệt lướt. Kiểm cấu trúc và xem ảnh Blender. Chờ thử với rig đã xuất.
-- **Tripo:** tab Studio chờ chủ dự án đăng nhập. Chưa nạp ảnh hay gửi lệnh tạo mesh/rig/clip.
-- **Bàn giao:** nguồn và checksum ở `/workspace/work/kai-unit-k-tripo/` trong Cloud.

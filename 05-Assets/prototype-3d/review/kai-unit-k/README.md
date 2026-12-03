@@ -23,3 +23,5 @@ Bộ này giữ lại concept ngày 27/11, model dựng từ concept, rig, anima
 GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu nhúng; kiểm này không thay cho nghiệm thu hình hoặc thay Kai mặc định. [SHA-256](SHA256SUMS.txt).
 
 [Study gắn VFX](vfx-fit-study/README.md) dùng rig phục hồi và hai VFX Blender, có nguồn, GLB, ảnh/video và kiểm Three.js độc lập. Socket Muzzle của rig này hướng +Y cục bộ, cần wrapper đổi trục khi lắp VFX +Z. Không có model Tripo hoặc clip gameplay mới trong study.
+
+[Thư viện chuyển động NHÁP](motion-library-draft/README.md) đóng gói tám clip gốc sau khi đối chiếu cùng skin/hierarchy/bind, có assembler và tự kiểm dữ liệu/454 mẫu loader. Review độc lập còn chờ; không thay runtime và không đổi tên clip để giả định đủ Fall/Land/Shoot.

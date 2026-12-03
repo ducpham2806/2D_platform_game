@@ -1,0 +1,211 @@
+{
+  "status": "DRAFT_PACKED_SELF_CHECKED",
+  "scope": "Recovered animation library, not Tripo output or runtime-ready Kai. Independent OWR review pending.",
+  "sources": [
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+      "sha256": "ac1de09baa32cb07c7dc94ad4f6ca03213be8b963f78e0cfcb26fb71071143d8",
+      "bytes": 405796,
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "bindError": 0,
+      "maxDefaultTrsError": 0
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/run-v1/Unit-K-Run.glb",
+      "sha256": "9ea93e33609f00867ca4be78d0e88f220ac32440687afa684be35db549732283",
+      "bytes": 406780,
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "bindError": 0,
+      "maxDefaultTrsError": 2.384185791015625e-7
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/jump-v1/Unit-K-Jump.glb",
+      "sha256": "e8284dc200fd43089a17a1a9ff7c1a096195097a6c92a0605807ebdfe1587612",
+      "bytes": 401724,
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "bindError": 0,
+      "maxDefaultTrsError": 2.384185791015625e-7
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "sha256": "2e770ef4929e6868532d526e7a3cb29da106acd6ebf5ea9ecc540e2c8e5f1473",
+      "bytes": 428080,
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "bindError": 0,
+      "maxDefaultTrsError": 0
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "sha256": "06f0164be17619489c9c042c835af36caaf450d6d47869dc5f3de037d4eca658",
+      "bytes": 415252,
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "bindError": 0,
+      "maxDefaultTrsError": 2.384185791015625e-7
+    }
+  ],
+  "clips": [
+    {
+      "name": "Pose_Check",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+      "start": 0,
+      "end": 1.5,
+      "channels": 39,
+      "rawSamplerBytesPreserved": true
+    },
+    {
+      "name": "Run",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/run-v1/Unit-K-Run.glb",
+      "start": 0,
+      "end": 0.6000000238418579,
+      "channels": 39,
+      "rawSamplerBytesPreserved": true
+    },
+    {
+      "name": "Jump",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/jump-v1/Unit-K-Jump.glb",
+      "start": 0,
+      "end": 0.23333333432674408,
+      "channels": 39,
+      "rawSamplerBytesPreserved": true
+    },
+    {
+      "name": "Dash",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "start": 0,
+      "end": 0.20000000298023224,
+      "channels": 39,
+      "rawSamplerBytesPreserved": true
+    },
+    {
+      "name": "DashToIdle",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "start": 0,
+      "end": 0.2666666805744171,
+      "channels": 39,
+      "rawSamplerBytesPreserved": true
+    },
+    {
+      "name": "Idle",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "start": 0,
+      "end": 1.2000000476837158,
+      "channels": 39,
+      "rawSamplerBytesPreserved": true
+    },
+    {
+      "name": "DashToFall",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "start": 0,
+      "end": 0.21666666865348816,
+      "channels": 39,
+      "rawSamplerBytesPreserved": true
+    },
+    {
+      "name": "AirLand",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "start": 0,
+      "end": 0.30000001192092896,
+      "channels": 39,
+      "rawSamplerBytesPreserved": true
+    }
+  ],
+  "missingRuntimeClips": [
+    "Fall",
+    "Land",
+    "Shoot"
+  ],
+  "epsilon": 0.000005,
+  "output": {
+    "file": "Unit-K-Motion-Library-draft.glb",
+    "stats": {
+      "bytes": 514152,
+      "triangles": 3626,
+      "mesh_primitives": 6,
+      "textures": 0,
+      "clips": [
+        "Pose_Check",
+        "Run",
+        "Jump",
+        "Dash",
+        "DashToIdle",
+        "Idle",
+        "DashToFall",
+        "AirLand"
+      ],
+      "rig_joints": 13
+    },
+    "sha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+    "reachable_nodes": 17,
+    "module_triangles": {}
+  }
+}

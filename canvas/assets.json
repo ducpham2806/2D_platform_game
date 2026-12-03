@@ -104,6 +104,42 @@
       "name": "Video kiểm 2 giây · Pose_Check và nhịp VFX xem thử",
       "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/draft-fit-preview.mp4",
       "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game."
+    },
+    "unit-k-motion-library": {
+      "name": "8 clip nguồn phục hồi · NHÁP CHỜ REVIEW",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/Unit-K-Motion-Library-draft.glb",
+      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "model3d": {
+        "triangles": 3626,
+        "textured": false,
+        "rigged": true,
+        "animations": [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-motion-run": {
+      "name": "Run · nguồn phục hồi",
+      "path": "04-Dev-Plan/qa/ST-22-46/webgl/Run-active.png",
+      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
+    },
+    "unit-k-motion-dash": {
+      "name": "Dash · nguồn phục hồi",
+      "path": "04-Dev-Plan/qa/ST-22-46/webgl/Dash-active.png",
+      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
+    },
+    "unit-k-motion-airland": {
+      "name": "AirLand · tên clip gốc",
+      "path": "04-Dev-Plan/qa/ST-22-46/webgl/AirLand-active.png",
+      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
     }
   }
 }

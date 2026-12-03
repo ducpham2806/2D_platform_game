@@ -1,0 +1,89 @@
+{
+  "status": "SELF_CHECK_PASS_INDEPENDENT_REVIEW_PENDING",
+  "scope": "Original sampler tracks, bone world matrices and socket comparison; no retarget, new motion or runtime swap.",
+  "threeRevision": "170",
+  "librarySha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "results": [
+    {
+      "clip": "Pose_Check",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+      "duration": 1.5,
+      "samples": 79,
+      "trackArraysExact": true,
+      "maxMatrixError": 0,
+      "maxSocketError": 0
+    },
+    {
+      "clip": "Run",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/run-v1/Unit-K-Run.glb",
+      "duration": 0.6000000238418579,
+      "samples": 54,
+      "trackArraysExact": true,
+      "maxMatrixError": 0,
+      "maxSocketError": 3.331999832887593e-8
+    },
+    {
+      "clip": "Jump",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/jump-v1/Unit-K-Jump.glb",
+      "duration": 0.23333333432674408,
+      "samples": 22,
+      "trackArraysExact": true,
+      "maxMatrixError": 0,
+      "maxSocketError": 3.332000010087755e-8
+    },
+    {
+      "clip": "Dash",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "duration": 0.20000000298023224,
+      "samples": 19,
+      "trackArraysExact": true,
+      "maxMatrixError": 0,
+      "maxSocketError": 0
+    },
+    {
+      "clip": "DashToIdle",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "duration": 0.2666666805744171,
+      "samples": 25,
+      "trackArraysExact": true,
+      "maxMatrixError": 0,
+      "maxSocketError": 0
+    },
+    {
+      "clip": "Idle",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "duration": 1.2000000476837158,
+      "samples": 107,
+      "trackArraysExact": true,
+      "maxMatrixError": 0,
+      "maxSocketError": 0
+    },
+    {
+      "clip": "DashToFall",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "duration": 0.21666666865348816,
+      "samples": 20,
+      "trackArraysExact": true,
+      "maxMatrixError": 0,
+      "maxSocketError": 3.331999523678936e-8
+    },
+    {
+      "clip": "AirLand",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "duration": 0.30000001192092896,
+      "samples": 28,
+      "trackArraysExact": true,
+      "maxMatrixError": 0,
+      "maxSocketError": 3.332000010087755e-8
+    }
+  ],
+  "missingRuntimeClips": [
+    "Fall",
+    "Land",
+    "Shoot"
+  ],
+  "limitations": [
+    "Worker and reviewer agents were unavailable for completion. Root assembled and self-verified this draft; independent OWR review remains pending.",
+    "No animation loop/seam/gameplay acceptance or real-device check."
+  ]
+}

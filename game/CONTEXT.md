@@ -103,6 +103,8 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
+[ST-22-46](../04-Dev-Plan/qa/ST-22-46/README.md) đóng gói tám clip nguồn Unit-K trên cùng rig phục hồi. Đã tự kiểm track/454 mẫu loader/WebGL; review độc lập còn chờ. Không thay model runtime, còn thiếu Fall/Land/Shoot.
+
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
 - **Verdant:** [bản tập 3D riêng](../qa/cyber-verdant-3d-rehearsal/README.md) có V-B, V-C, Bramble và bài tập V-D. Trận Thorna trong bản build `game/` là phòng tập ST-22-08. Chiến dịch còn chờ tích hợp.
