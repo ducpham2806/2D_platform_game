@@ -157,6 +157,11 @@ for (const source of sources) {
     const keys = new Set(
       animation.channels.map((c) => names[c.target.node] + ":" + c.target.path),
     );
+    assert.equal(
+      animation.channels.length,
+      keys.size,
+      "Duplicate animation target",
+    );
     assert.equal(keys.size, baseJoints.length * 3);
     for (const joint of baseJoints)
       for (const path of ["translation", "rotation", "scale"])

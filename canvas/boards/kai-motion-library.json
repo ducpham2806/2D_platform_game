@@ -17,8 +17,8 @@
     {
       "id": "unit-k-motion-library",
       "type": "asset",
-      "title": "8 clip nguồn phục hồi · NHÁP CHỜ REVIEW",
-      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "title": "8 clip nguồn phục hồi · NHÁP ĐÃ REVIEW NGUỒN",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
       "data": {
         "assetId": "unit-k-motion-library",
         "mediaType": "model"
@@ -28,7 +28,7 @@
       "id": "unit-k-motion-run",
       "type": "asset",
       "title": "Run · nguồn phục hồi",
-      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
       "data": {
         "assetId": "unit-k-motion-run",
         "mediaType": "image"
@@ -38,7 +38,7 @@
       "id": "unit-k-motion-dash",
       "type": "asset",
       "title": "Dash · nguồn phục hồi",
-      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
       "data": {
         "assetId": "unit-k-motion-dash",
         "mediaType": "image"
@@ -48,7 +48,7 @@
       "id": "unit-k-motion-airland",
       "type": "asset",
       "title": "AirLand · tên clip gốc",
-      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
       "data": {
         "assetId": "unit-k-motion-airland",
         "mediaType": "image"
@@ -76,6 +76,23 @@
       "title": "Đối chiếu 454 mẫu",
       "data": {
         "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/loader-audit.json"
+      }
+    },
+    {
+      "id": "motion-contact",
+      "type": "asset",
+      "title": "Đo đế chân trong nguồn",
+      "data": {
+        "assetId": "unit-k-motion-contact",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "motion-review",
+      "type": "file",
+      "title": "Review độc lập: topology, weights và hơn 3 triệu đỉnh",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-46/independent/review-report.json"
       }
     }
   ],

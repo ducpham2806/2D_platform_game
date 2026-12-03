@@ -1,9 +1,9 @@
-# Unit-K · thư viện chuyển động phục hồi · chờ review
+# Unit-K · thư viện chuyển động phục hồi · đã review nguồn
 
 Model trên board là bản nháp ghép **tám clip nguồn đã có**, dùng mesh rig-v1. Không có model hoặc motion Tripo mới. Mở model để chọn Pose_Check, Run, Jump, Dash, DashToIdle, Idle, DashToFall hoặc AirLand.
 
-Rig 13 joints/inverse-bind được đối chiếu trước khi ghép; sampler/keyframe giữ nguyên. Tự kiểm bằng GLTFLoader qua 454 mẫu và 16 mẫu WebGL đã đạt. **Reviewer độc lập chưa hoàn tất**, nên gói vẫn mang nhãn DRAFT.
+Rig 13 joints/inverse-bind được đối chiếu trước khi ghép; sampler/keyframe giữ nguyên. Tự kiểm bằng GLTFLoader qua 454 mẫu và 16 mẫu WebGL đã đạt. **Review độc lập tính nguyên vẹn nguồn đã đạt**: 442 mẫu, hơn 3 triệu đỉnh sau skinning khớp. Đã sửa guard channel trùng đích; gói vẫn là DRAFT cho đến khi duyệt chất lượng chuyển động/gameplay.
 
-Chưa có đúng ba clip Fall, Land, Shoot mà game yêu cầu. Không đổi tên DashToFall/AirLand để coi là đã đáp ứng. Loop, feet, blend và điều khiển gameplay còn chờ duyệt. Muzzle giữ +Y cục bộ của rig nguồn; khi có rig Tripo cần đo lại.
+Chưa có đúng ba clip Fall, Land, Shoot mà game yêu cầu. Không đổi tên DashToFall/AirLand để coi là đã đáp ứng. Endpoint loop/transition đã đo; đế chân của Pose_Check và Jump có mẫu thấp hơn mặt phẳng tham chiếu Y=0 khoảng 14 mm và 5 mm trong chính nguồn gốc. Feet, blend và điều khiển gameplay còn chờ duyệt. Muzzle giữ +Y cục bộ của rig nguồn; khi có rig Tripo cần đo lại.
 
 [Nguồn, checksum và lệnh tái lập](../../05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/README.md) · [Kết quả tự kiểm và bước tiếp](../../04-Dev-Plan/qa/ST-22-46/README.md).

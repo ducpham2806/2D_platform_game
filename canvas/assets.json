@@ -106,9 +106,9 @@
       "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game."
     },
     "unit-k-motion-library": {
-      "name": "8 clip nguồn phục hồi · NHÁP CHỜ REVIEW",
+      "name": "8 clip nguồn phục hồi · NHÁP ĐÃ REVIEW NGUỒN",
       "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/Unit-K-Motion-Library-draft.glb",
-      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
       "model3d": {
         "triangles": 3626,
         "textured": false,
@@ -129,17 +129,22 @@
     "unit-k-motion-run": {
       "name": "Run · nguồn phục hồi",
       "path": "04-Dev-Plan/qa/ST-22-46/webgl/Run-active.png",
-      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
     },
     "unit-k-motion-dash": {
       "name": "Dash · nguồn phục hồi",
       "path": "04-Dev-Plan/qa/ST-22-46/webgl/Dash-active.png",
-      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
     },
     "unit-k-motion-airland": {
       "name": "AirLand · tên clip gốc",
       "path": "04-Dev-Plan/qa/ST-22-46/webgl/AirLand-active.png",
-      "description": "Đã tự kiểm giữ nguyên clip nguồn. Review độc lập còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime."
+    },
+    "unit-k-motion-contact": {
+      "name": "Đế chân theo thời gian · asset-space Y=0",
+      "path": "04-Dev-Plan/qa/ST-22-46/sole-contact.png",
+      "description": "Số đo trên nguồn phục hồi; có Pose_Check/Jump thấp hơn mặt phẳng tham chiếu, chưa phải lỗi collision gameplay."
     }
   }
 }
