@@ -1,10 +1,10 @@
 {
   "status": "PASS",
-  "commit": "dea40cb3990e52605fb660d463b0d1161f7768d8",
-  "indexSha256": "dc5722041a129ffed51cfa49ec06558a3c83277ec349e16b7d94054a125e75a8",
-  "stationArtifact": "dd2c38d026d70e73a8a2338f438937507199d56f7494cdd89518a903ada56546",
-  "arenaArtifact": "5da93437890e55e502210f71a24b3dd720ef226d3f1afb052262d47a48dc5edb",
-  "startedAt": "2026-12-03T13:54:20.572Z",
+  "commit": "928f61eb2f80b7cec9aa16e169d9475f04146f08",
+  "indexSha256": "10fe239df1a79b93648dc3a8f6de5201fbed80968fa6b583958ea36cfb05d278",
+  "stationArtifact": "c7586cea7b2428b15caa31f78b9c494d86edfce972cf5cd6a490b3247eaf5a9b",
+  "arenaArtifact": "0f63945cc376da0b61a4e9dd180f6e28fd9678495cfd631e1eec86efb1cec414",
+  "startedAt": "2026-12-03T14:00:52.321Z",
   "scope": "Short browser smoke: real controls, two rooms, pause/retry, gray fallback. No full-route, human-play or device-performance claim.",
   "cases": [
     {
@@ -29,7 +29,8 @@
       "checks": [
         "boot, room, camera, quality, favicon",
         "pause freezes time, resume, retry resets state",
-        "OhMyGame snapshot matches ready/playing/pause/retry simulation"
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation",
+        "OhMyGame bridge survives real room links in both directions"
       ],
       "errors": []
     },
@@ -112,5 +113,5 @@
       "errors": []
     }
   ],
-  "finishedAt": "2026-12-03T13:55:08.447Z"
+  "finishedAt": "2026-12-03T14:01:43.310Z"
 }

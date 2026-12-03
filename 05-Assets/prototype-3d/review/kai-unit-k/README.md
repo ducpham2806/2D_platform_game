@@ -1,0 +1,23 @@
+# Kai / Unit-K — nguồn mỹ thuật thử
+
+Bộ này giữ lại concept ngày 27/11, model dựng từ concept, rig, animation và bản chỉnh bàn tay trái đã bàn giao để nhóm tiếp tục làm. Các file Blender, GLB, ảnh và video ở đây là bản gốc, không phải file runtime.
+
+- Concept Unit-K là bản concept giáp trắng sứ/xanh dầu từng duyệt để thử, không phải bằng chứng đã tìm thấy mẫu thân gọn/giáp xanh navy được nhắc ngày 02/12.
+- Bản bàn tay là chỉnh sửa riêng trên bản sao. Các file chuyển động là nguồn từng clip, không phải một bộ GLB thay thế sẵn cho game. Không gộp các rig/clip có hợp đồng khác nhau.
+- Không đổi `game/public/assets/prototype3d/kai.glb`, bảng asset runtime hay hành vi game. Không có mẫu Tripo hoặc demo web build trong bộ nguồn.
+- Đọc [biên bản tìm nguồn Kai](../../../../04-Dev-Plan/qa/kai-provenance-2026-12-02.md) để phân biệt nguyên mẫu mặc định với đích tạo hình. Vị trí hướng dẫn: [mỹ thuật 3D](../../art-direction.md).
+
+[Góc concept](concept/Kai-Unit-K-concept-review.png) · [đối chiếu v1](concept/Kai-Unit-K-v1-doi-chieu.jpg) · [tay trái trước/sau](left-hand-v2/Kai-Ban-Tay-Truoc-Sau.jpg) · [chạy](run-v1/Unit-K-Run-preview.mp4) · [lướt](dash-v1/Unit-K-Dash-preview.mp4) · [trên không/tiếp đất](air-v1/Unit-K-Air-preview.mp4) · [nhảy](jump-v1/Unit-K-Jump-preview.mp4)
+
+| GLB thử | Xương trong skin | Clip đi kèm | Nút Muzzle |
+| --- | ---: | --- | --- |
+| [Unit-K-Air.glb](air-v1/Unit-K-Air.glb) | 13 | DashToFall, AirLand | Có |
+| [Unit-K-Dash.glb](dash-v1/Unit-K-Dash.glb) | 13 | Dash, DashToIdle, Idle | Có |
+| [Unit-K-DashTrail.glb](dash-v1/Unit-K-DashTrail.glb) | 0 | DashTrail | Không |
+| [Unit-K-Jump.glb](jump-v1/Unit-K-Jump.glb) | 13 | Jump | Có |
+| [Kai-Tay-Trai-v2.glb](left-hand-v2/Kai-Tay-Trai-v2.glb) | 13 | Pose_Check | Có |
+| [Unit-K.glb](model-v1/Unit-K.glb) | 0 | — | Có |
+| [Unit-K-Rig.glb](rig-v1/Unit-K-Rig.glb) | 13 | Pose_Check | Có |
+| [Unit-K-Run.glb](run-v1/Unit-K-Run.glb) | 13 | Run | Có |
+
+GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu nhúng; kiểm này không thay cho nghiệm thu hình hoặc thay Kai mặc định. [SHA-256](SHA256SUMS.txt).

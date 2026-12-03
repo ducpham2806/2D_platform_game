@@ -4,12 +4,16 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
-## 2026-12-03: Rà ảnh tham chiếu Kai
+## 2026-12-03: Gom nguồn thử Cyber và sửa lỗi định dạng CI
 
-- **Nền:** main `49c4385`. Đối chiếu checkout Cloud, hai worktree, lịch sử Git và đầu PR.
-- **Tìm được:** [sprite đứng nhìn ngang](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/game/public/assets/sprites/kai/kai_idle.png) và [chân dung](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/game/public/assets/ui/portrait_kai.png) là ảnh pixel 2D vẽ bằng mã, thể hiện giáp navy và điểm cyan.
-- **Tờ thiết kế:** [prompt lịch sử](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/05-Assets/02-Prompt-asset.md#L30-L44) mô tả thân gọn và góc trước/ngang/sau. Chưa thấy ảnh tờ thiết kế hoàn chỉnh trong nguồn đã rà.
-- **Tiếp theo:** giữ sprite và prompt làm nguồn đối chiếu khi tìm đúng model ST-22-31.
+- **Nhánh / nền:** `codex/cyber-handoff-20261203`, main `49c4385`.
+- **Mục tiêu:** đưa nguồn đã bàn giao vào repo để tiếp tục làm, giữ thay đổi Verdant mới.
+- **Mỹ thuật:** khôi phục bản gốc Kai, asset 3D rời và Bramble vào thư mục review. Không thay model Kai mặc định, không dùng mẫu Tripo hay nhánh 2D/2.5D.
+- **Runtime:** chặn Enter lặp, báo đúng điểm hồi sinh, báo khóa ngắm lõi, đứng yên hiệu ứng cổng khi tạm dừng và nhắc né lúc Thorna đổi pha. Đối chiếu thêm các bản vá giờ trước cho input, HUD, báo cáo và âm thanh; giữ G1, khóa xoay màn hình QB-93 và khí hậu Verdant mới.
+- **CI:** Prettier chỉ bỏ qua đúng JSON báo cáo asset do CI sinh. Kiểm nguồn khác và upload artifact giữ nguyên.
+- **Kiểm tra:** Blender 35 nguồn mở được; 33 GLB qua kiểm cấu trúc. Runtime mô phỏng 84/84 Enter, 30/30 hồi sinh, 32/32 khóa ngắm, 26/26 hiệu ứng cổng và 46/46 chỉ dẫn đổi pha; test 886/886, asset 17/17, typecheck, build và lint đạt. Prettier đỏ→xanh đúng một JSON.
+- **Còn dở:** chưa có model Kai giáp xanh navy đúng đích. Xung đột gói cũ được tích hợp theo hành vi, không thay các tài liệu kế hoạch mới. Không coi kiểm cục bộ là nghiệm thu thiết bị.
+- **Tiếp theo:** mở nguồn trong thư mục review; đối chiếu từng thay đổi cũ có xung đột với thiết kế hiện tại trước khi tích hợp.
 
 ## 2026-12-03: Rà toàn bộ nhánh và gộp Verdant
 
@@ -32,6 +36,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 - **Kiểm:** 875 test, lint, format, build và docs-check. Kiểm LAN loopback hai phòng. Reviewer đạt ba ca gồm lưu/mở lại/gửi, bản v1 và lọc trường Thorna. [QA](qa/ST-22-07a/README.md).
 - **Nhánh QB-93:** ST-14-02a tự tạm dừng khi xoay dọc trên cảm ứng, giữ bản nháp và đợi bấm Tiếp tục sau khi xoay ngang. Reviewer đạt hai phòng và PC cửa sổ hẹp. [QA](qa/ST-14-02a/README.md). Nhánh chờ tích hợp sau lượt G1 theo EP-14.
 - **Tiếp theo:** thu đủ lượt G1 trên cùng build. Kai thân gọn giáp xanh chờ đúng nguồn.
+
+## 2026-12-03: Rà ảnh tham chiếu Kai
+
+- **Nền:** main `49c4385`. Đối chiếu checkout Cloud, hai worktree, lịch sử Git và đầu PR.
+- **Tìm được:** [sprite đứng nhìn ngang](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/game/public/assets/sprites/kai/kai_idle.png) và [chân dung](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/game/public/assets/ui/portrait_kai.png) là ảnh pixel 2D vẽ bằng mã, thể hiện giáp navy và điểm cyan.
+- **Tờ thiết kế:** [prompt lịch sử](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/05-Assets/02-Prompt-asset.md#L30-L44) mô tả thân gọn và góc trước/ngang/sau. Chưa thấy ảnh tờ thiết kế hoàn chỉnh trong nguồn đã rà.
+- **Tiếp theo:** giữ sprite và prompt làm nguồn đối chiếu khi tìm đúng model ST-22-31.
 
 ## 2026-12-02: Cổng asset GLB và bảng Âm thanh tiếp cận
 

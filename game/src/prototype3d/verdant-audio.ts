@@ -287,8 +287,7 @@ export class VerdantAudio {
   resetMusic() {
     for (const id of this.stationSources.keys()) this.stopStation(id);
     this.stationVariants.clear();
-    this.music?.stop();
-    this.music?.setPhase(1, false);
+    this.music?.reset();
     this.musicEnded = false;
   }
 

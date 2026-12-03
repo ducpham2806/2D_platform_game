@@ -11,6 +11,7 @@ function fade(gain: AudioParam, value: number, now: number, duration: number) {
 
 export class RoomMusic {
   private decoded: Promise<AudioBuffer[] | undefined> | undefined;
+  private decodeFailed = false;
   private pending: symbol | undefined;
   private voices: Voice[] = [];
   private phase = 1;
@@ -54,7 +55,10 @@ export class RoomMusic {
   play(context: AudioContext, destination: GainNode, canStart: () => boolean) {
     if (this.active || this.pending) return;
     const pending = (this.pending = Symbol());
-    this.decoded ??= this.load(context);
+    this.decoded ??= this.load(context).then((buffers) => {
+      this.decodeFailed = buffers === undefined;
+      return buffers;
+    });
     void this.decoded.then((buffers) => {
       if (this.pending !== pending) return;
       this.pending = undefined;
@@ -88,6 +92,14 @@ export class RoomMusic {
     this.voices.forEach(({ source, gain }, i) => {
       fade(gain.gain, this.volume(i), source.context.currentTime, this.settings.layerFadeSec);
     });
+  }
+
+  reset() {
+    this.stop();
+    this.setPhase(1, false);
+    // Only an explicit new run retries an unavailable track. Keep completed or pending loads.
+    if (this.decodeFailed) this.decoded = undefined;
+    this.decodeFailed = false;
   }
 
   stop(duration = 0) {

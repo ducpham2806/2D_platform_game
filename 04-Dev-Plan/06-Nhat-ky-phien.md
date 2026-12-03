@@ -27,7 +27,7 @@ Mẫu:
 
 ## 2026-12-03: Tích hợp OhMyGame và lập lịch tiếp tục
 
-- **Nhánh:** `feat/ohmygame-studio-integration`, tiếp tục từ `dea40cb`.
+- **Nhánh:** `feat/ohmygame-studio-integration`, `928f61e` và đồng bộ main `953ec98`.
 - **Mục tiêu:** dùng OhMyGame cho công cụ QA và pipeline asset Kai.
 - **Đã làm:** đọc/cài upstream beta.5.12 `ae465347`; đăng ký đúng repo qua daemon và public MCP launcher.
 - **Canvas:** 16 node, 10 media; lưu concept, bốn góc và VFX Blender nháp, 13 checksum đúng. Hai node Tripo chưa chạy.
@@ -35,10 +35,10 @@ Mẫu:
 - **File chính:** cấu hình `.ohmygame/`, canvas, `ohmygame-playtest.ts`, runner và [bàn giao ST-21-02c](qa/ST-21-02c/README.md).
 - **Quyết định:** giữ thứ tự Tripo front/left/back/right, chuẩn hóa +X → +Z khi nhập; Land/Dash cần dựng riêng.
 - **Review:** asset và adapter đã kiểm độc lập; phát hiện mất opt-in khi chuyển phòng, đã bổ sung giữ query và ca chuyển qua lại.
-- **Kiểm trước đồng bộ main:** 881 test, lint/format/build/docs-check và 8/8 smoke đạt. Native canvas/project/preview validator đạt.
+- **Kiểm:** sau đồng bộ main đạt 890 test/77 file, 17 test asset, năm GLB, lint/format/build/docs-check/studio:check. MCP xác nhận đúng project/canvas; smoke cuối 8/8 đạt, gồm chuyển phòng hai chiều.
 - **Lịch:** chủ dự án yêu cầu chạy tiếp mỗi giờ trong phiên này, lượt đầu 21:54 ngày 03/12 giờ Việt Nam; lịch đang bật.
 - **Còn dở:** cấu hình Tripo provider/API key, tạo và duyệt mesh/rig/clip; xác minh Electron game_use; G1/người chơi và máy thật.
-- **Tiếp theo:** đồng bộ sửa runtime từ main, kiểm lại tích hợp và commit bàn giao; sau đó xử lý việc độc lập theo kế hoạch.
+- **Tiếp theo:** nối Tripo provider, chạy một mesh từ bộ góc đã chọn rồi duyệt trước rig/animation; phần độc lập tiếp tục theo kế hoạch và lịch đã bật.
 
 ## 2026-12-03: Chuẩn bị bốn góc Unit-K và VFX thử
 

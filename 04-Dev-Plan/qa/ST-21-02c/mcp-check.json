@@ -30,5 +30,5 @@
       ]
     }
   },
-  "scope": "Public stdio launcher to local development daemon; no provider submission or desktop game_use."
+  "scope": "Public stdio launcher to local development daemon after main sync; no provider submission or desktop game_use."
 }
