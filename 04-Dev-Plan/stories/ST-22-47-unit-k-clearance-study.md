@@ -7,7 +7,8 @@
 - [x] Kiểm đế chân ở 1.920 Hz cộng key; hai cặp đạt ngưỡng lấy mẫu ≥ −0,1 mm.
 - [x] Reviewer độc lập kiểm dữ liệu và sáu ảnh trước/sau; chấp nhận lưu study nháp.
 - [x] Đăng ký bản sao và ảnh trên canvas OhMyGame; kiểm game, native và MCP.
-- [ ] Duyệt phát liên tục, vận tốc/độ mượt ở takeoff và contact/blend trong bối cảnh sử dụng.
+- [x] Tạo preview đầy đủ clip và audit vận tốc ở [ST-22-48](ST-22-48-unit-k-temporal-review.md); có advisory về góc gãy/đầu-cuối clip.
+- [ ] Chỉnh profile và duyệt nhịp/contact/blend trong bối cảnh sử dụng.
 - [ ] Xử lý riêng các dip nội suy còn có trong Run/Dash/DashToIdle/AirLand; chưa được sửa trong lát cắt này.
 
 [Bằng chứng, cách tái lập và giới hạn](../qa/ST-22-47/README.md). Không có generation Tripo mới; chưa bổ sung Fall/Land/Shoot hoặc nghiệm thu model theo concept.

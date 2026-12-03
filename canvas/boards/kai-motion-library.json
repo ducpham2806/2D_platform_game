@@ -140,6 +140,72 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-47/independent/visual-review.md"
       }
+    },
+    {
+      "id": "unit-k-temporal-pose",
+      "type": "asset",
+      "title": "Pose_Check · video so sánh nhịp · NHÁP",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-pose",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-temporal-jump",
+      "type": "asset",
+      "title": "Jump · video so sánh nhịp · NHÁP",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-jump",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-temporal-takeoff",
+      "type": "asset",
+      "title": "Jump · chuỗi ảnh takeoff có thời điểm",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-takeoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-temporal-terminal",
+      "type": "asset",
+      "title": "Pose_Check · chuỗi ảnh kết thúc contact",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-terminal",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-temporal-velocity",
+      "type": "asset",
+      "title": "Vận tốc nguồn/IK · có advisory",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-velocity",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "temporal-review-ui",
+      "type": "file",
+      "title": "Trang chọn góc/tốc độ video · HTTP local",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-48/review.html"
+      }
+    },
+    {
+      "id": "temporal-independent-review",
+      "type": "file",
+      "title": "Review nhịp: cần chỉnh profile trước runtime",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-48/independent/review.md"
+      }
     }
   ],
   "edges": []

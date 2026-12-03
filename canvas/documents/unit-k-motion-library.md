@@ -13,3 +13,9 @@ Chưa có đúng ba clip Fall, Land, Shoot mà game yêu cầu. Không đổi t�
 Model “IK hai cặp chân/clip” là derivative local riêng: chỉ chỉnh Pose_Check trái và Jump phải. Hai cặp đạt min lấy mẫu ≥ −0,1 mm tại 1.920 Hz cộng key; 101 kiểm độc lập và sáu ảnh so sánh đã qua review để lưu bản nháp. Mesh/rig, thân trên, endpoint và sáu clip khác giữ nguyên. Nguồn đóng gói ban đầu vẫn riêng, không bị ghi đè.
 
 Lấy mẫu dày hơn thấy Run/Dash/DashToIdle/AirLand gốc còn dip nội suy khoảng 1–6 mm; toàn thư viện chưa đạt contact. Chưa duyệt phát liên tục, vận tốc, blend/gameplay hoặc G1. [ST-22-47: bằng chứng và giới hạn](../../04-Dev-Plan/qa/ST-22-47/README.md).
+
+## Review nhịp · cần chỉnh profile
+
+[ST-22-48](../../04-Dev-Plan/qa/ST-22-48/README.md) bổ sung hai video 60 fps, 1×/0,25× ở ba góc; bốn chuỗi ảnh và trang chọn đoạn local. Media/timeline và 16 kiểm hiệu chuẩn/số đo đạt. Reviewer đã xem chuỗi ảnh và frame giải mã; không có nghiệm thu từ người xem video liên tục.
+
+Bản sao tạo góc gãy vận tốc mới ở Jump ~29,167 ms và Pose_Check ~0,825 s; vận tốc shin đầu Jump/cuối Pose cao hơn nguồn nhiều dù endpoint trùng. Giữ DRAFT, ưu tiên chỉnh profile kích hoạt/nhả/kết thúc, rồi đo lại clearance và review nhịp trước blend hoặc sửa clip khác. Không sửa GLB trong lượt review này.

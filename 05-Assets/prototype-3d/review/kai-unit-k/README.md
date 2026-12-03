@@ -27,3 +27,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Thư viện chuyển động NHÁP](motion-library-draft/README.md) đóng gói tám clip gốc sau khi đối chiếu cùng skin/hierarchy/bind, có assembler và tự kiểm dữ liệu/454 mẫu loader. Review độc lập giữ nguyên nguồn đã đạt; đế chân/chất lượng chuyển động còn chờ; không thay runtime và không đổi tên clip để giả định đủ Fall/Land/Shoot.
 
 [Study bản sao IK](clearance-study/README.md) chỉnh riêng Pose_Check trái/Jump phải; đã kiểm số liệu và ảnh nháp, chưa duyệt toàn thư viện, độ mượt hoặc runtime.
+
+[Review nhịp chuyển động](../../../../04-Dev-Plan/qa/ST-22-48/README.md) có video nhiều góc và trang xem local. Số đo cho thấy bản sao IK có góc gãy vận tốc mới; cần chỉnh profile trước khi nâng trạng thái animation.

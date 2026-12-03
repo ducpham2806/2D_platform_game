@@ -1,0 +1,893 @@
+{
+  "status": "PASS_RENDER_AND_ENCODE_ONLY",
+  "scope": "Deterministic asset-space review movies and sampled temporal sequences. Not human continuous-playback, gameplay, G1, production or whole-library contact approval.",
+  "threeRevision": "170",
+  "sourceSha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "candidateSha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f",
+  "width": 960,
+  "height": 540,
+  "fps": 60,
+  "referencePlaneY": 0,
+  "rootMotionApplied": false,
+  "errors": [],
+  "videos": [
+    {
+      "path": "pose-temporal-comparison.mp4",
+      "sha256": "f0099016f598f10ae1f78e702f22896663fdc69d44893425f7d4d677f514c0de",
+      "timeline": "Pose_Check-timeline.json",
+      "frameCount": 1446,
+      "segments": [
+        {
+          "view": "three-quarter",
+          "rate": 1,
+          "startFrame": 0,
+          "endFrameExclusive": 106,
+          "frameCount": 106,
+          "startVideoTime": 0,
+          "endVideoTime": 1.7666666666666666,
+          "sourceTimeRange": [
+            0,
+            1.5
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "three-quarter",
+          "rate": 0.25,
+          "startFrame": 106,
+          "endFrameExclusive": 482,
+          "frameCount": 376,
+          "startVideoTime": 1.7666666666666666,
+          "endVideoTime": 8.033333333333333,
+          "sourceTimeRange": [
+            0,
+            1.5
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "side",
+          "rate": 1,
+          "startFrame": 482,
+          "endFrameExclusive": 588,
+          "frameCount": 106,
+          "startVideoTime": 8.033333333333333,
+          "endVideoTime": 9.8,
+          "sourceTimeRange": [
+            0,
+            1.5
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "side",
+          "rate": 0.25,
+          "startFrame": 588,
+          "endFrameExclusive": 964,
+          "frameCount": 376,
+          "startVideoTime": 9.8,
+          "endVideoTime": 16.066666666666666,
+          "sourceTimeRange": [
+            0,
+            1.5
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "rear",
+          "rate": 1,
+          "startFrame": 964,
+          "endFrameExclusive": 1070,
+          "frameCount": 106,
+          "startVideoTime": 16.066666666666666,
+          "endVideoTime": 17.833333333333332,
+          "sourceTimeRange": [
+            0,
+            1.5
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "rear",
+          "rate": 0.25,
+          "startFrame": 1070,
+          "endFrameExclusive": 1446,
+          "frameCount": 376,
+          "startVideoTime": 17.833333333333332,
+          "endVideoTime": 24.1,
+          "sourceTimeRange": [
+            0,
+            1.5
+          ],
+          "endHoldFrames": 15
+        }
+      ],
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 960,
+            "height": 540,
+            "r_frame_rate": "60/1",
+            "duration": "24.100000",
+            "nb_read_frames": "1446"
+          }
+        ]
+      }
+    },
+    {
+      "path": "jump-temporal-comparison.mp4",
+      "sha256": "64510e0682184a85257235631471ae428aa5c30ec9e51aa053a2ae84ca411f2e",
+      "timeline": "Jump-timeline.json",
+      "frameCount": 312,
+      "segments": [
+        {
+          "view": "three-quarter",
+          "rate": 1,
+          "startFrame": 0,
+          "endFrameExclusive": 31,
+          "frameCount": 31,
+          "startVideoTime": 0,
+          "endVideoTime": 0.5166666666666667,
+          "sourceTimeRange": [
+            0,
+            0.23333333432674408
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "three-quarter",
+          "rate": 0.25,
+          "startFrame": 31,
+          "endFrameExclusive": 104,
+          "frameCount": 73,
+          "startVideoTime": 0.5166666666666667,
+          "endVideoTime": 1.7333333333333334,
+          "sourceTimeRange": [
+            0,
+            0.23333333432674408
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "side",
+          "rate": 1,
+          "startFrame": 104,
+          "endFrameExclusive": 135,
+          "frameCount": 31,
+          "startVideoTime": 1.7333333333333334,
+          "endVideoTime": 2.25,
+          "sourceTimeRange": [
+            0,
+            0.23333333432674408
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "side",
+          "rate": 0.25,
+          "startFrame": 135,
+          "endFrameExclusive": 208,
+          "frameCount": 73,
+          "startVideoTime": 2.25,
+          "endVideoTime": 3.466666666666667,
+          "sourceTimeRange": [
+            0,
+            0.23333333432674408
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "rear",
+          "rate": 1,
+          "startFrame": 208,
+          "endFrameExclusive": 239,
+          "frameCount": 31,
+          "startVideoTime": 3.466666666666667,
+          "endVideoTime": 3.9833333333333334,
+          "sourceTimeRange": [
+            0,
+            0.23333333432674408
+          ],
+          "endHoldFrames": 15
+        },
+        {
+          "view": "rear",
+          "rate": 0.25,
+          "startFrame": 239,
+          "endFrameExclusive": 312,
+          "frameCount": 73,
+          "startVideoTime": 3.9833333333333334,
+          "endVideoTime": 5.2,
+          "sourceTimeRange": [
+            0,
+            0.23333333432674408
+          ],
+          "endHoldFrames": 15
+        }
+      ],
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 960,
+            "height": 540,
+            "r_frame_rate": "60/1",
+            "duration": "5.200000",
+            "nb_read_frames": "312"
+          }
+        ]
+      }
+    }
+  ],
+  "sequences": [
+    {
+      "id": "jump-takeoff",
+      "name": "Jump",
+      "view": "side",
+      "detail": true,
+      "frames": [
+        {
+          "path": "sequence/jump-takeoff-00.png",
+          "time": 0,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -1.7251166519794255e-7,
+              -1.7251166519794255e-7
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-01.png",
+          "time": 0.0005208333333333333,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.0002873596938804821,
+              -0.00006199350267263836
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-02.png",
+          "time": 0.0020833333333333333,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.0010988757979345746,
+              0.00013767275696228943
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-03.png",
+          "time": 0.004166666666666667,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.0020636138279109236,
+              0.00016124142344230543
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-04.png",
+          "time": 0.008333333333333333,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.0035911034296283954,
+              0.0001757412124484747
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-05.png",
+          "time": 0.0125,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.004583108272741419,
+              0.00018062732703879106
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-06.png",
+          "time": 0.016666666666666666,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.0050406175764120455,
+              0.000182105642801713
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-07.png",
+          "time": 0.020833333333333332,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.005780195643763059,
+              0.0001842839799721975
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-08.png",
+          "time": 0.025,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.004244591917798503,
+              0.00017901059771651545
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-09.png",
+          "time": 0.0270833333,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.002595518557382763,
+              0.00016775621366162813
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-10.png",
+          "time": 0.0286458333,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.0009767050702142385,
+              0.000026359165211188584
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-11.png",
+          "time": 0.029166667,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              -0.0003647447677298937,
+              0.00008446767966831248
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-12.png",
+          "time": 0.03125,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              0.0024426533315611842,
+              0.002679666946895254
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-13.png",
+          "time": 0.03333333333333333,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              0.005821038935376353,
+              0.005821237873742474
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-14.png",
+          "time": 0.0416666667,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              0.014591751859687918,
+              0.014591768579455072
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/jump-takeoff-15.png",
+          "time": 0.05,
+          "metrics": {
+            "duration": 0.23333333432674408,
+            "minY": [
+              0.03128289248591255,
+              0.031282892485911484
+            ],
+            "footVertices": 300
+          }
+        }
+      ],
+      "contactSheet": "jump-takeoff-sequence.png",
+      "contactSheetSha256": "b2b50b290ca9d8f0732ae754c8d4f245847ce2c416eed6bfa83a0f85bde5b9bb"
+    },
+    {
+      "id": "pose-activation",
+      "name": "Pose_Check",
+      "view": "side",
+      "detail": true,
+      "frames": [
+        {
+          "path": "sequence/pose-activation-00.png",
+          "time": 0.475,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -1.7251166519794255e-7,
+              2.5994539867710078e-8
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-01.png",
+          "time": 0.4833333333,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -1.7251166519794255e-7,
+              2.5994539867710078e-8
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-02.png",
+          "time": 0.4916666667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -1.7251166519794255e-7,
+              2.5994539867710078e-8
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-03.png",
+          "time": 0.5,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -1.7251166519794255e-7,
+              2.5994539867710078e-8
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-04.png",
+          "time": 0.5041666667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.00015346353366217462,
+              0.000020731065243940664
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-05.png",
+          "time": 0.5083333333,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0003059427653412241,
+              0.00007601414887175098
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-06.png",
+          "time": 0.5125,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0004575803008829841,
+              0.00008455048550324424
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-07.png",
+          "time": 0.5166666667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0006083760814629387,
+              0.00010988165617902338
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-08.png",
+          "time": 0.525,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.000907442160005846,
+              0.0001289572238158661
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-09.png",
+          "time": 0.5333333333,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0012031405892010977,
+              0.00014138668121235222
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-10.png",
+          "time": 0.5416666667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0014954709777780517,
+              0.00015016513108721927
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-activation-11.png",
+          "time": 0.55,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0022868564586410347,
+              0.0001643320300222452
+            ],
+            "footVertices": 300
+          }
+        }
+      ],
+      "contactSheet": "pose-activation-sequence.png",
+      "contactSheetSha256": "a4b6c3919dc8cf6603d4e43e9abc448dbf06f99b34f91604e23543d810ecd4ac"
+    },
+    {
+      "id": "pose-release",
+      "name": "Pose_Check",
+      "view": "side",
+      "detail": true,
+      "frames": [
+        {
+          "path": "sequence/pose-release-00.png",
+          "time": 0.79,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.006541295468493344,
+              0.00017524276590333288
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-01.png",
+          "time": 0.795,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.005713910487976592,
+              0.00016907885370292391
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-02.png",
+          "time": 0.8,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.004861222457797847,
+              0.00018131556936361315
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-03.png",
+          "time": 0.8083333333,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0033490204336736537,
+              0.00017408883494175048
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-04.png",
+          "time": 0.8166666667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0017235451590015063,
+              0.00015507743852260364
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-05.png",
+          "time": 0.8208333333,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0008685327258501976,
+              0.00006537294810214644
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-06.png",
+          "time": 0.8244791667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.00009736598497215448,
+              0.000018844465029935198
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-07.png",
+          "time": 0.825,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              0.000014551883193519854,
+              0.000014633336826212762
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-08.png",
+          "time": 0.8255208333,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              0.00012690705027623012,
+              0.00012697719877410168
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-09.png",
+          "time": 0.8291666667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              0.0009256235061468263,
+              0.0009256377645676245
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-10.png",
+          "time": 0.8375,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              0.002713877028327684,
+              0.0027138673968072277
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-release-11.png",
+          "time": 0.85,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              0.00539026185439212,
+              0.005390246906196952
+            ],
+            "footVertices": 300
+          }
+        }
+      ],
+      "contactSheet": "pose-release-sequence.png",
+      "contactSheetSha256": "de25e733ee5cc30738258a6fbf5c6e9579b2844e33e3d48115135c5aa7bc99cc"
+    },
+    {
+      "id": "pose-terminal",
+      "name": "Pose_Check",
+      "view": "side",
+      "detail": true,
+      "frames": [
+        {
+          "path": "sequence/pose-terminal-00.png",
+          "time": 1.45,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0022868612444837374,
+              0.00016433549361682736
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-01.png",
+          "time": 1.4583333333,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0014954804018854858,
+              0.00015013880843235965
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-02.png",
+          "time": 1.4666666667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.001203146199687631,
+              0.00014136592025611205
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-03.png",
+          "time": 1.47,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0010852704230301052,
+              0.00013222979124177608
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-04.png",
+          "time": 1.475,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0009074463922745505,
+              0.00012916172983570688
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-05.png",
+          "time": 1.48,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0007284100014949701,
+              0.00011207631940531959
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-06.png",
+          "time": 1.4833333333,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0006083789192557429,
+              0.00010989093830160684
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-07.png",
+          "time": 1.485,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0005481613395237057,
+              0.0000977441165512801
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-08.png",
+          "time": 1.49,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.00036670049787522783,
+              0.00007742667637031583
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-09.png",
+          "time": 1.4916666667,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.0003059441923824155,
+              0.00007602973163175174
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-10.png",
+          "time": 1.495,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -0.00018402757073649435,
+              0.0000289953852131164
+            ],
+            "footVertices": 300
+          }
+        },
+        {
+          "path": "sequence/pose-terminal-11.png",
+          "time": 1.5,
+          "metrics": {
+            "duration": 1.5,
+            "minY": [
+              -1.7251166519794255e-7,
+              -1.7251166519794255e-7
+            ],
+            "footVertices": 300
+          }
+        }
+      ],
+      "contactSheet": "pose-terminal-sequence.png",
+      "contactSheetSha256": "9b976e691dbee45752b75111b5b9ec37d06049fb117e928d533d7d4d6c331d65"
+    }
+  ]
+}

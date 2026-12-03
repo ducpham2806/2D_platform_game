@@ -42,3 +42,5 @@ node 04-Dev-Plan/qa/ST-22-47/render-compare.mjs /path/to/repo/game /path/to/sour
 Nguồn là `motion-library-draft/Unit-K-Motion-Library-draft.glb`; candidate là `clearance-study/Unit-K-Motion-Clearance-draft.glb`. GLB gốc/runtime giữ nguyên SHA. 890 test/77 file, lint, format, build và docs-check đạt; build vẫn có cảnh báo bundle/config-loader Vite đã tồn tại. Không sửa mã gameplay. [Guard và reproduction](reproduction-check.json), [catalog chỉ đọc](provider-status.json), [native canvas](studio-check.txt) và [MCP](mcp-check.json) lưu cùng đợt. Không gọi generation, balance hoặc mua gói.
 
 OWR: Worker dựng/sampling; Reviewer chạy script riêng và xem sáu ảnh; Orchestrator dựng lại, kiểm WebGL/game/canvas và bàn giao. Tiếp theo ưu tiên preview thời gian/contact cho bản sao, rồi xử lý các dip nguồn còn lại theo phạm vi riêng. Khi có Tripo provider, tiếp tục mesh/rig theo concept đã chọn.
+
+Bước kế tiếp đã thực hiện ở [ST-22-48](../ST-22-48/README.md): video nhiều góc, chuỗi ảnh và audit vận tốc. Phát hiện góc gãy vận tốc mới nên bản sao vẫn DRAFT, cần chỉnh profile/quỹ đạo trước blend.

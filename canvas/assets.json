@@ -176,6 +176,31 @@
       "name": "Jump 1/60 s · so sánh nguồn/IK",
       "path": "04-Dev-Plan/qa/ST-22-47/webgl/jump-right-detail.png",
       "description": "Trái nguồn, phải bản sao; cùng camera/root/mặt phẳng Y=0. Ảnh tĩnh để review, chưa chứng minh độ mượt hoặc collision game."
+    },
+    "unit-k-temporal-pose": {
+      "name": "Pose_Check · video so sánh nhịp · NHÁP",
+      "path": "04-Dev-Plan/qa/ST-22-48/media/pose-temporal-comparison.mp4",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1."
+    },
+    "unit-k-temporal-jump": {
+      "name": "Jump · video so sánh nhịp · NHÁP",
+      "path": "04-Dev-Plan/qa/ST-22-48/media/jump-temporal-comparison.mp4",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1."
+    },
+    "unit-k-temporal-takeoff": {
+      "name": "Jump · chuỗi ảnh takeoff có thời điểm",
+      "path": "04-Dev-Plan/qa/ST-22-48/media/jump-takeoff-sequence.png",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1."
+    },
+    "unit-k-temporal-terminal": {
+      "name": "Pose_Check · chuỗi ảnh kết thúc contact",
+      "path": "04-Dev-Plan/qa/ST-22-48/media/pose-terminal-sequence.png",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1."
+    },
+    "unit-k-temporal-velocity": {
+      "name": "Vận tốc nguồn/IK · có advisory",
+      "path": "04-Dev-Plan/qa/ST-22-48/velocity-diagnostic.png",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1."
     }
   }
 }
