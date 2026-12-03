@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-03: Tìm thấy tờ concept Kai / Unit-K trong gói bàn giao
+
+- **Nguồn:** GitHub main `953ec98`, gói review nhập từ `24592fa`.
+- **Tìm được:** concept trước/sau và ảnh đối chiếu mesh v1. Đã mở ảnh và đối chiếu hai SHA-256.
+- **Phân biệt:** đây là mẫu trắng sứ/xanh dầu. Mục tiêu giáp xanh navy của ST-22-31 vẫn dùng sprite/prompt lịch sử để đối chiếu.
+- **Bổ sung:** đã xem nguồn lưu, đầu nhánh mới và 72 blob Git không còn gắn ref. [Báo cáo truy nguồn](qa/kai-provenance-2026-12-02.md).
+
 ## 2026-12-03: Rà ảnh tham chiếu Kai
 
 - **Nền:** main `49c4385`. Đối chiếu checkout Cloud, hai worktree, lịch sử Git và đầu PR.
@@ -41,15 +48,3 @@ Mẫu:
 - **Tài liệu:** giữ mã 31–33 của main, cấp 41–43 cho vách/giàn ươm/bồn hoa từ PR và 44 cho mái che/biển cửa kỹ thuật.
 - **Kiểm:** 877 Vitest, 17 Node, 5 GLB, lint, format, build, docs-check, LAN loopback hai phòng, Reviewer 3/3 và smoke 8/8. [Báo cáo tích hợp](qa/2026-12-03-gop-verdant/README.md).
 - **Tiếp theo:** lượt G1 vẫn cần người chơi thật. Kai thân gọn, giáp xanh vẫn chờ đúng nguồn.
-
-## 2026-12-03: Bổ sung biểu mẫu phản hồi G1
-
-- **Nền:** main `c26db74`. Commit biểu mẫu `7b9f1e5`.
-- **Mục tiêu:** thu câu trả lời G1 ngay trong Trạm phản lực theo EP-11.
-- **OWR:** Director đối chiếu G1/QB-93. Worker đo lường và giao diện thực hiện song song. Reviewer kiểm bản build từng phạm vi.
-- **ST-22-07a:** ghi cách điều khiển, điểm Nhảy/Lướt/Bắn 1–5 và ý muốn chơi tiếp. Câu bỏ qua không sinh điểm.
-- **Báo cáo:** giữ định dạng v1, mã gửi của bản cũ chưa đổi và biểu mẫu riêng của Thorna.
-- **Sửa lỗi:** gõ P hoặc đóng bằng Esc trong bảng Kết quả đo giữ trận tạm dừng.
-- **Kiểm:** 875 test, lint, format, build và docs-check. Kiểm LAN loopback hai phòng. Reviewer đạt ba ca gồm lưu/mở lại/gửi, bản v1 và lọc trường Thorna. [QA](qa/ST-22-07a/README.md).
-- **Nhánh QB-93:** ST-14-02a tự tạm dừng khi xoay dọc trên cảm ứng, giữ bản nháp và đợi bấm Tiếp tục sau khi xoay ngang. Reviewer đạt hai phòng và PC cửa sổ hẹp. [QA](qa/ST-14-02a/README.md). Nhánh chờ tích hợp sau lượt G1 theo EP-14.
-- **Tiếp theo:** thu đủ lượt G1 trên cùng build. Kai thân gọn giáp xanh chờ đúng nguồn.
