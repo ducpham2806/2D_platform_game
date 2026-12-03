@@ -4,6 +4,22 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-03: Lượt giờ · kiểm lắp VFX Unit-K phục hồi
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `93ffdc3`, bổ sung PR #18.
+- **Mục tiêu:** hoàn tất lát cắt asset độc lập trong lúc Tripo chưa được kết nối.
+- **OWR:** Worker dựng Blender; Reviewer đo độc lập GLTFLoader; Orchestrator kiểm WebGL/canvas và bàn giao.
+- **Đã làm:** study ghép chớp nòng và vệt lướt lên rig Unit-K phục hồi, 3.898 tam giác/13 joints, ba clip gốc riêng.
+- **Lỗi tìm thấy / sửa:** Muzzle nguồn dùng +Y cục bộ, VFX dùng +Z; thêm wrapper đổi trục/roll/tỉ lệ, cách mặt nòng 2 mm.
+- **Hình:** ba PNG và video 2 s/30 fps; đã xem ảnh Blender/WebGL và khung hình MP4 giải mã.
+- **Review:** 46 mẫu pose bám socket, 26 mẫu scale giữ nguyên; sáu mẫu WebGL không lỗi. 11 checksum đầu ra đúng, nguồn/runtime bất biến.
+- **Canvas:** board kiểm mới, 5 media thêm; native/MCP xác nhận project và toàn bộ tham chiếu hợp lệ.
+- **File chính:** `vfx-fit-study/`, [QA/ST-22-45](qa/ST-22-45/README.md), canvas và kế hoạch.
+- **Kiểm:** 890 test/77 file, lint, format, build, docs-check; năm GLB runtime và cấu trúc GLB study đạt.
+- **Quyết định:** study phục vụ kiểm lắp, không xem là model Tripo hay hoạt ảnh Shoot/Dash mới; chưa duyệt VFX gameplay/G1.
+- **Còn dở:** kết nối provider, tạo một mesh từ bộ góc đã chọn, duyệt rồi rig/animation; Land/Dash và kiểm nhập vẫn chờ.
+- **Tiếp theo:** khi có rig mới đo lại socket và feet trước khi áp study; phần độc lập tiếp theo theo Epic, giữ lịch giờ hiện có.
+
 ## 2026-12-03: Tích hợp OhMyGame và lập lịch tiếp tục
 
 - **Nhánh:** `feat/ohmygame-studio-integration`, `928f61e` và đồng bộ main `953ec98`.

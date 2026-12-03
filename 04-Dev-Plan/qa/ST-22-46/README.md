@@ -53,3 +53,5 @@ python3 04-Dev-Plan/qa/ST-22-46/plot-contact.py /path/to/unit-k-motion-quality.c
 Tiếp theo: duyệt hoặc chỉnh đế chân trên bản sao và kiểm loop/blend trong bối cảnh sử dụng trước khi đưa vào gameplay. Vẫn thiếu Fall/Land/Shoot; giữ bước rig Tripo/G1 riêng.
 
 Plot dùng Matplotlib nếu cần dựng lại ảnh. [Biên nhận MCP sau review](mcp-review-check.json) và [catalog đọc lại](provider-status-latest.json) được lưu riêng; vẫn chưa có model 3D khả dụng.
+
+Bước tiếp đã có [study bản sao ST-22-47](../ST-22-47/README.md): sửa hai cặp clip/chân, review kỹ thuật/ảnh nháp đạt; nội suy các clip khác và chất lượng thời gian còn chờ.

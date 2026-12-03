@@ -12,3 +12,5 @@
 [Bằng chứng và giới hạn](../qa/ST-22-46/README.md). Gói vẫn thiếu Fall/Land/Shoot theo hợp đồng runtime; không xem là model/animation Tripo đã tạo.
 
 Đã đo endpoint loop/transition và đế chân trong asset-space. Hai điểm đế chân đi dưới Y=0 trong nguồn Pose_Check/Jump cần duyệt hoặc sửa trên bản sao; không đánh dấu chất lượng gameplay đạt chỉ từ số đo này.
+
+Bản sao thử chỉnh hai cặp chân/clip được theo dõi riêng ở [ST-22-47](ST-22-47-unit-k-clearance-study.md); không thay gói nguồn này.

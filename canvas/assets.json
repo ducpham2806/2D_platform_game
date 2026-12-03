@@ -145,6 +145,37 @@
       "name": "Đế chân theo thời gian · asset-space Y=0",
       "path": "04-Dev-Plan/qa/ST-22-46/sole-contact.png",
       "description": "Số đo trên nguồn phục hồi; có Pose_Check/Jump thấp hơn mặt phẳng tham chiếu, chưa phải lỗi collision gameplay."
+    },
+    "unit-k-clearance-model": {
+      "name": "IK hai cặp chân/clip · BẢN SAO NHÁP",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/clearance-study/Unit-K-Motion-Clearance-draft.glb",
+      "description": "Chỉ chỉnh Pose_Check trái/Jump phải; đã kiểm hữu hạn 1920 Hz và review ảnh. Sáu clip khác giữ nguyên; toàn thư viện/contact/gameplay chưa duyệt. Không phải Tripo mới.",
+      "model3d": {
+        "triangles": 3626,
+        "textured": false,
+        "rigged": true,
+        "animations": [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-clearance-pose": {
+      "name": "Pose_Check 1,3 s · so sánh nguồn/IK",
+      "path": "04-Dev-Plan/qa/ST-22-47/webgl/pose-left-detail.png",
+      "description": "Trái nguồn, phải bản sao; cùng camera/root/mặt phẳng Y=0. Ảnh tĩnh để review, chưa chứng minh độ mượt hoặc collision game."
+    },
+    "unit-k-clearance-jump": {
+      "name": "Jump 1/60 s · so sánh nguồn/IK",
+      "path": "04-Dev-Plan/qa/ST-22-47/webgl/jump-right-detail.png",
+      "description": "Trái nguồn, phải bản sao; cùng camera/root/mặt phẳng Y=0. Ảnh tĩnh để review, chưa chứng minh độ mượt hoặc collision game."
     }
   }
 }

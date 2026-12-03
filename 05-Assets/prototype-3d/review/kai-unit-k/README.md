@@ -25,3 +25,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Study gắn VFX](vfx-fit-study/README.md) dùng rig phục hồi và hai VFX Blender, có nguồn, GLB, ảnh/video và kiểm Three.js độc lập. Socket Muzzle của rig này hướng +Y cục bộ, cần wrapper đổi trục khi lắp VFX +Z. Không có model Tripo hoặc clip gameplay mới trong study.
 
 [Thư viện chuyển động NHÁP](motion-library-draft/README.md) đóng gói tám clip gốc sau khi đối chiếu cùng skin/hierarchy/bind, có assembler và tự kiểm dữ liệu/454 mẫu loader. Review độc lập giữ nguyên nguồn đã đạt; đế chân/chất lượng chuyển động còn chờ; không thay runtime và không đổi tên clip để giả định đủ Fall/Land/Shoot.
+
+[Study bản sao IK](clearance-study/README.md) chỉnh riêng Pose_Check trái/Jump phải; đã kiểm số liệu và ảnh nháp, chưa duyệt toàn thư viện, độ mượt hoặc runtime.

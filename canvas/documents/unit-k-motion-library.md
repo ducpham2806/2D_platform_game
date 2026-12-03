@@ -7,3 +7,9 @@ Rig 13 joints/inverse-bind được đối chiếu trước khi ghép; sampler/k
 Chưa có đúng ba clip Fall, Land, Shoot mà game yêu cầu. Không đổi tên DashToFall/AirLand để coi là đã đáp ứng. Endpoint loop/transition đã đo; đế chân của Pose_Check và Jump có mẫu thấp hơn mặt phẳng tham chiếu Y=0 khoảng 14 mm và 5 mm trong chính nguồn gốc. Feet, blend và điều khiển gameplay còn chờ duyệt. Muzzle giữ +Y cục bộ của rig nguồn; khi có rig Tripo cần đo lại.
 
 [Nguồn, checksum và lệnh tái lập](../../05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/README.md) · [Kết quả tự kiểm và bước tiếp](../../04-Dev-Plan/qa/ST-22-46/README.md).
+
+## Bản sao IK thử nghiệm · hai cặp clip/chân
+
+Model “IK hai cặp chân/clip” là derivative local riêng: chỉ chỉnh Pose_Check trái và Jump phải. Hai cặp đạt min lấy mẫu ≥ −0,1 mm tại 1.920 Hz cộng key; 101 kiểm độc lập và sáu ảnh so sánh đã qua review để lưu bản nháp. Mesh/rig, thân trên, endpoint và sáu clip khác giữ nguyên. Nguồn đóng gói ban đầu vẫn riêng, không bị ghi đè.
+
+Lấy mẫu dày hơn thấy Run/Dash/DashToIdle/AirLand gốc còn dip nội suy khoảng 1–6 mm; toàn thư viện chưa đạt contact. Chưa duyệt phát liên tục, vận tốc, blend/gameplay hoặc G1. [ST-22-47: bằng chứng và giới hạn](../../04-Dev-Plan/qa/ST-22-47/README.md).
