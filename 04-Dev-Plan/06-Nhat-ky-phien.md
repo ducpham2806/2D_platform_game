@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-03: Chuẩn bị bốn góc Unit-K và VFX thử
+
+- **Mẫu:** ảnh Kai / Unit-K trắng sứ pha xanh dầu do chủ dự án chọn cho đợt này.
+- **Ảnh đầu vào:** tạo trước, sau và hai bên, cùng tư thế A nhẹ. Đã tách bốn PNG 512 × 855 để nạp Multi-View.
+- **VFX thử:** hai GLB có clip chớp nòng cyan và vệt lướt. Kiểm cấu trúc và xem ảnh Blender. Chờ thử với rig đã xuất.
+- **Tripo:** tab Studio chờ chủ dự án đăng nhập. Chưa nạp ảnh hay gửi lệnh tạo mesh/rig/clip.
+- **Bàn giao:** nguồn và checksum ở `/workspace/work/kai-unit-k-tripo/` trong Cloud.
+
 ## 2026-12-03: Tìm thấy tờ concept Kai / Unit-K trong gói bàn giao
 
 - **Nguồn:** GitHub main `953ec98`, gói review nhập từ `24592fa`.
@@ -38,13 +46,3 @@ Mẫu:
 - **Tìm được:** [sprite đứng nhìn ngang](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/game/public/assets/sprites/kai/kai_idle.png) và [chân dung](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/game/public/assets/ui/portrait_kai.png) là ảnh pixel 2D vẽ bằng mã, thể hiện giáp navy và điểm cyan.
 - **Tờ thiết kế:** [prompt lịch sử](https://github.com/ducpham2806/2D_platform_game/blob/7254af45e45d56b149e1a27d2b5826fedbea124c/05-Assets/02-Prompt-asset.md#L30-L44) mô tả thân gọn và góc trước/ngang/sau. Chưa thấy ảnh tờ thiết kế hoàn chỉnh trong nguồn đã rà.
 - **Tiếp theo:** giữ sprite và prompt làm nguồn đối chiếu khi tìm đúng model ST-22-31.
-
-## 2026-12-03: Rà toàn bộ nhánh và gộp Verdant
-
-- **Nền:** GitHub main `68540f8`, nhánh Verdant `d63e18f` (PR #16).
-- **Kiểm kê:** 15 nhánh GitHub, 6 nhánh local, 16 đầu PR và 2 worktree. Nhánh Verdant có 11 commit chưa vào main. QB-93 đã có khi fetch.
-- **Tích hợp:** gộp bằng hai cha, tái xuất Blender/GLB với đủ 52 module, 10 pivot và 14.812 tam giác. So hình học với cả hai đầu nhánh.
-- **Bố trí:** bỏ một bản nền trùng và dịch cụm soi mẫu sang tấm nền kế bên để tránh máng cáp. Giữ cấu hình va chạm và đòn boss của hai nhánh.
-- **Tài liệu:** giữ mã 31–33 của main, cấp 41–43 cho vách/giàn ươm/bồn hoa từ PR và 44 cho mái che/biển cửa kỹ thuật.
-- **Kiểm:** 877 Vitest, 17 Node, 5 GLB, lint, format, build, docs-check, LAN loopback hai phòng, Reviewer 3/3 và smoke 8/8. [Báo cáo tích hợp](qa/2026-12-03-gop-verdant/README.md).
-- **Tiếp theo:** lượt G1 vẫn cần người chơi thật. Kai thân gọn, giáp xanh vẫn chờ đúng nguồn.
