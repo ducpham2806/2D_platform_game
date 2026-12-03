@@ -1,0 +1,1468 @@
+{
+  "status": "PASS_DRAFT_FIT_CHECKS",
+  "purpose": "Recovered model fit study; not a Tripo result or runtime-ready character",
+  "tool": "4.3.2",
+  "fps": 30,
+  "sources": {
+    "rig": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+      "sha256": "ac1de09baa32cb07c7dc94ad4f6ca03213be8b963f78e0cfcb26fb71071143d8",
+      "bytes": 405796,
+      "clips": [
+        {
+          "name": "Pose_Check",
+          "start": 0,
+          "end": 1.5,
+          "channels": 39
+        }
+      ],
+      "triangles": 3626,
+      "skins": 1,
+      "nodes": 17
+    },
+    "muzzle": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/Unit-K-MuzzleBurst.glb",
+      "sha256": "01f740b5a4f4788fe64dbb2faa38edf9f9c802f85ff6025e09b4330f9c50e371",
+      "bytes": 13040,
+      "clips": [
+        {
+          "name": "MuzzleBurst",
+          "start": 0,
+          "end": 0.2,
+          "channels": 1
+        }
+      ],
+      "triangles": 112,
+      "skins": 0,
+      "nodes": 10
+    },
+    "dash": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/Unit-K-DashWake.glb",
+      "sha256": "b06ad4173c30d351f4d5ed5be68e1fb7c0e8101385e8ad617c8d14c1569e04b8",
+      "bytes": 14228,
+      "clips": [
+        {
+          "name": "DashWake",
+          "start": 0,
+          "end": 0.3,
+          "channels": 1
+        }
+      ],
+      "triangles": 160,
+      "skins": 0,
+      "nodes": 9
+    }
+  },
+  "coordinate_system": {
+    "blender": "Z up, -Y character forward",
+    "glTF": "Y up, +Z character forward"
+  },
+  "body_bounds_blender": {
+    "min": [
+      -0.5115385055541992,
+      -0.2962287664413452,
+      -1.9866024558723439e-07
+    ],
+    "max": [
+      0.4149998426437378,
+      0.1469999998807907,
+      1.8000000715255737
+    ]
+  },
+  "height_m": 1.8000002701858193,
+  "feet_bounds_blender": {
+    "min": [
+      -0.30866461992263794,
+      -0.22400012612342834,
+      -1.9866024558723439e-07
+    ],
+    "max": [
+      0.3086646497249603,
+      0.11399983614683151,
+      0.21099990606307983
+    ]
+  },
+  "socket": {
+    "name": "Muzzle",
+    "parent_object": "Unit-K Rig",
+    "parent_type": "BONE",
+    "parent_bone": "Forearm.R",
+    "chain": [
+      "Unit-K",
+      "Unit-K Rig",
+      "Pelvis",
+      "Spine",
+      "Arm.R",
+      "Forearm.R",
+      "Muzzle"
+    ],
+    "aperture_plane_local_blender": "z=0; local +Z is cannon direction. Equivalent glTF local +Y.",
+    "rim_vertices_local_blender": [
+      [
+        -0.083524302,
+        -0.0130256,
+        1e-07
+      ],
+      [
+        -0.065924197,
+        -0.0484972,
+        1e-07
+      ],
+      [
+        -0.058631901,
+        0.0608957,
+        -0.0
+      ],
+      [
+        -0.0231604,
+        0.0784958,
+        0.0
+      ],
+      [
+        0.0231604,
+        -0.078495704,
+        0.0
+      ],
+      [
+        0.058632098,
+        -0.060895599,
+        1e-07
+      ],
+      [
+        0.065924399,
+        0.048497401,
+        -0.0
+      ],
+      [
+        0.083524503,
+        0.0130257,
+        0.0
+      ]
+    ],
+    "half_width_m": 0.07500011660158634,
+    "half_height_m": 0.06700006267055869
+  },
+  "muzzle_fit": {
+    "wrapper": "Fit_MuzzleMount",
+    "rotation_blender_radians": [
+      -1.570796371,
+      -0.0,
+      -0.324813128
+    ],
+    "roll_radians": -0.3248132521622432,
+    "uniform_scale": 0.7661302233495378,
+    "forward_offset_m": 0.002,
+    "axis_mapping": "VFX glTF +Z -> socket glTF +Y; Blender VFX -Y -> socket +Z, plus aperture roll",
+    "effect_projection_from_rim_at_peak_m": {
+      "min": 0.009661265648901463,
+      "max": 0.28546825516968966
+    },
+    "source_scale_animation_preserved": true
+  },
+  "dash_fit": {
+    "wrapper": "Fit_DashFeet",
+    "location_blender": [
+      1.5e-08,
+      0.0,
+      0.001999801
+    ],
+    "scale": [
+      0.867035508,
+      1.000000119,
+      1.000000119
+    ],
+    "peak_bounds_blender": {
+      "min": [
+        -0.31386685371398926,
+        -0.04000000283122063,
+        0.05999980866909027
+      ],
+      "max": [
+        0.3086646795272827,
+        1.5500001907348633,
+        0.3799998462200165
+      ]
+    },
+    "trails": "Blender +Y / glTF -Z",
+    "anchored_at": "center foot width at original rig origin depth"
+  },
+  "pose_check_samples": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "socket_blender": [
+        -0.412588269,
+        -0.207970977,
+        0.749528646
+      ],
+      "effect_anchor_blender": [
+        -0.41298914,
+        -0.208973184,
+        0.747844934
+      ],
+      "forward_alignment": 1.0000000447034836,
+      "socket_clearance_m": 0.0020000009244540706,
+      "lateral_error_m": 1.2238013629740587e-08,
+      "flash_scale": [
+        0.660000026,
+        0.430000007,
+        0.660000026
+      ],
+      "dash_scale": [
+        0.649999976,
+        0.280000001,
+        0.649999976
+      ]
+    },
+    {
+      "frame": 1,
+      "time": 0.03333333333333333,
+      "socket_blender": [
+        -0.412593126,
+        -0.21605584,
+        0.752993107
+      ],
+      "effect_anchor_blender": [
+        -0.412993073,
+        -0.217084751,
+        0.751325369
+      ],
+      "forward_alignment": 1.0000000782310963,
+      "socket_clearance_m": 0.001999991050979588,
+      "lateral_error_m": 9.64632839237647e-09,
+      "flash_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dash_scale": [
+        0.824999988,
+        0.639999986,
+        0.824999988
+      ]
+    },
+    {
+      "frame": 2,
+      "time": 0.06666666666666667,
+      "socket_blender": [
+        -0.412615716,
+        -0.234699458,
+        0.761523426
+      ],
+      "effect_anchor_blender": [
+        -0.413013518,
+        -0.235789746,
+        0.759894609
+      ],
+      "forward_alignment": 0.9999999739229679,
+      "socket_clearance_m": 0.00200000391487265,
+      "lateral_error_m": 1.2973683287630532e-08,
+      "flash_scale": [
+        0.839999974,
+        0.970000029,
+        0.839999974
+      ],
+      "dash_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "frame": 3,
+      "time": 0.1,
+      "socket_blender": [
+        -0.412662923,
+        -0.262067199,
+        0.775472522
+      ],
+      "effect_anchor_blender": [
+        -0.413057566,
+        -0.263246864,
+        0.77390641
+      ],
+      "forward_alignment": 1.0000000447034836,
+      "socket_clearance_m": 0.002000014967052266,
+      "lateral_error_m": 2.0943456936215525e-08,
+      "flash_scale": [
+        0.679999948,
+        0.939999998,
+        0.679999948
+      ],
+      "dash_scale": [
+        0.953333318,
+        1.033333302,
+        0.873333335
+      ]
+    },
+    {
+      "frame": 4,
+      "time": 0.13333333333333333,
+      "socket_blender": [
+        -0.412733436,
+        -0.296087116,
+        0.795379162
+      ],
+      "effect_anchor_blender": [
+        -0.413124025,
+        -0.297376513,
+        0.793901026
+      ],
+      "forward_alignment": 0.9999999888241291,
+      "socket_clearance_m": 0.00199999754113378,
+      "lateral_error_m": 1.5967184720322915e-08,
+      "flash_scale": [
+        0.519999981,
+        0.910000026,
+        0.519999981
+      ],
+      "dash_scale": [
+        0.906666696,
+        1.066666722,
+        0.74666667
+      ]
+    },
+    {
+      "frame": 5,
+      "time": 0.16666666666666666,
+      "socket_blender": [
+        -0.412817687,
+        -0.334504604,
+        0.821720243
+      ],
+      "effect_anchor_blender": [
+        -0.413203448,
+        -0.335915744,
+        0.820356429
+      ],
+      "forward_alignment": 1.000000037252903,
+      "socket_clearance_m": 0.002000029089685995,
+      "lateral_error_m": 3.2002688957033674e-08,
+      "flash_scale": [
+        0.25999999,
+        0.455000013,
+        0.25999999
+      ],
+      "dash_scale": [
+        0.860000014,
+        1.100000024,
+        0.620000005
+      ]
+    },
+    {
+      "frame": 6,
+      "time": 0.2,
+      "socket_blender": [
+        -0.412919283,
+        -0.375593901,
+        0.855303407
+      ],
+      "effect_anchor_blender": [
+        -0.413299471,
+        -0.377132028,
+        0.854082882
+      ],
+      "forward_alignment": 1.000000037252903,
+      "socket_clearance_m": 0.002000014872464817,
+      "lateral_error_m": 2.3568281185072364e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.644999981,
+        1.110000014,
+        0.465000004
+      ]
+    },
+    {
+      "frame": 7,
+      "time": 0.23333333333333334,
+      "socket_blender": [
+        -0.412984282,
+        -0.415114462,
+        0.89422071
+      ],
+      "effect_anchor_blender": [
+        -0.41335839,
+        -0.416770518,
+        0.893163621
+      ],
+      "forward_alignment": 0.9999999590218067,
+      "socket_clearance_m": 0.0019999779906356707,
+      "lateral_error_m": 2.7055231365235674e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.430000007,
+        1.120000005,
+        0.310000002
+      ]
+    },
+    {
+      "frame": 8,
+      "time": 0.26666666666666666,
+      "socket_blender": [
+        -0.412984461,
+        -0.451191992,
+        0.937354863
+      ],
+      "effect_anchor_blender": [
+        -0.413352042,
+        -0.452950656,
+        0.936476231
+      ],
+      "forward_alignment": 0.9999999850988388,
+      "socket_clearance_m": 0.0020000032309326343,
+      "lateral_error_m": 2.3178218218040244e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.215000033,
+        1.129999995,
+        0.155000001
+      ]
+    },
+    {
+      "frame": 9,
+      "time": 0.3,
+      "socket_blender": [
+        -0.412905425,
+        -0.482404798,
+        0.983138561
+      ],
+      "effect_anchor_blender": [
+        -0.413266122,
+        -0.484246373,
+        0.982446849
+      ],
+      "forward_alignment": 0.9999999441206455,
+      "socket_clearance_m": 0.001999991567572579,
+      "lateral_error_m": 2.8110759936106835e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 10,
+      "time": 0.3333333333333333,
+      "socket_blender": [
+        -0.4127509,
+        -0.507877648,
+        1.029668212
+      ],
+      "effect_anchor_blender": [
+        -0.413104594,
+        -0.509780467,
+        1.029164076
+      ],
+      "forward_alignment": 0.9999999068677425,
+      "socket_clearance_m": 0.0019999927972094156,
+      "lateral_error_m": 3.716352887011142e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 11,
+      "time": 0.36666666666666664,
+      "socket_blender": [
+        -0.412598699,
+        -0.526435316,
+        1.072906017
+      ],
+      "effect_anchor_blender": [
+        -0.412946165,
+        -0.528376758,
+        1.072574377
+      ],
+      "forward_alignment": 1.0000000279396772,
+      "socket_clearance_m": 0.0019999791693408042,
+      "lateral_error_m": 4.7890173936133355e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 12,
+      "time": 0.4,
+      "socket_blender": [
+        -0.412500918,
+        -0.539075017,
+        1.111328483
+      ],
+      "effect_anchor_blender": [
+        -0.412843198,
+        -0.541037321,
+        1.111148715
+      ],
+      "forward_alignment": 0.9999999674037099,
+      "socket_clearance_m": 0.0020000272652396234,
+      "lateral_error_m": 5.65974869615839e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 13,
+      "time": 0.43333333333333335,
+      "socket_blender": [
+        -0.412549168,
+        -0.546679378,
+        1.143036366
+      ],
+      "effect_anchor_blender": [
+        -0.412887931,
+        -0.548649728,
+        1.142981052
+      ],
+      "forward_alignment": 1.0000000685686246,
+      "socket_clearance_m": 0.0020000255661898336,
+      "lateral_error_m": 5.4678524719149954e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 14,
+      "time": 0.4666666666666667,
+      "socket_blender": [
+        -0.412839681,
+        -0.550223947,
+        1.16631937
+      ],
+      "effect_anchor_blender": [
+        -0.413177252,
+        -0.552194953,
+        1.166355133
+      ],
+      "forward_alignment": 0.9999999854771886,
+      "socket_clearance_m": 0.002000024686310553,
+      "lateral_error_m": 2.484345042215269e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 15,
+      "time": 0.5,
+      "socket_blender": [
+        -0.413463652,
+        -0.550554514,
+        1.179643393
+      ],
+      "effect_anchor_blender": [
+        -0.413802922,
+        -0.552523553,
+        1.179731488
+      ],
+      "forward_alignment": 1.000000098370947,
+      "socket_clearance_m": 0.00199999531469075,
+      "lateral_error_m": 5.9097698069626314e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 16,
+      "time": 0.5333333333333333,
+      "socket_blender": [
+        -0.416181564,
+        -0.545410037,
+        1.177864313
+      ],
+      "effect_anchor_blender": [
+        -0.416532815,
+        -0.54737711,
+        1.177949071
+      ],
+      "forward_alignment": 1.0000000005820766,
+      "socket_clearance_m": 0.0019999835981252545,
+      "lateral_error_m": 5.964566095328663e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 17,
+      "time": 0.5666666666666667,
+      "socket_blender": [
+        -0.421200782,
+        -0.535299361,
+        1.166000009
+      ],
+      "effect_anchor_blender": [
+        -0.421574444,
+        -0.537263632,
+        1.166046143
+      ],
+      "forward_alignment": 0.9999999988940544,
+      "socket_clearance_m": 0.0020000279181431324,
+      "lateral_error_m": 5.030552053604653e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 18,
+      "time": 0.6,
+      "socket_blender": [
+        -0.427968591,
+        -0.520198584,
+        1.145335317
+      ],
+      "effect_anchor_blender": [
+        -0.428373456,
+        -0.522157013,
+        1.145311236
+      ],
+      "forward_alignment": 0.9999998969869921,
+      "socket_clearance_m": 0.0019999854184220567,
+      "lateral_error_m": 2.948425774190347e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 19,
+      "time": 0.6333333333333333,
+      "socket_blender": [
+        -0.435837269,
+        -0.499803007,
+        1.117311597
+      ],
+      "effect_anchor_blender": [
+        -0.436280221,
+        -0.501749516,
+        1.117189527
+      ],
+      "forward_alignment": 0.999999949708581,
+      "socket_clearance_m": 0.002000001029955456,
+      "lateral_error_m": 4.396200304324996e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 20,
+      "time": 0.6666666666666666,
+      "socket_blender": [
+        -0.444078743,
+        -0.473736286,
+        1.083518505
+      ],
+      "effect_anchor_blender": [
+        -0.444564551,
+        -0.475661069,
+        1.083275199
+      ],
+      "forward_alignment": 1.0000000754371285,
+      "socket_clearance_m": 0.001999999200052116,
+      "lateral_error_m": 5.815431279195904e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 21,
+      "time": 0.7,
+      "socket_blender": [
+        -0.451981366,
+        -0.44120872,
+        1.044899344
+      ],
+      "effect_anchor_blender": [
+        -0.452512771,
+        -0.4430978,
+        1.044513464
+      ],
+      "forward_alignment": 0.9999999701976776,
+      "socket_clearance_m": 0.0019999793730676174,
+      "lateral_error_m": 5.99152804128008e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 22,
+      "time": 0.7333333333333333,
+      "socket_blender": [
+        -0.458552092,
+        -0.403944016,
+        1.005590558
+      ],
+      "effect_anchor_blender": [
+        -0.459127545,
+        -0.405782968,
+        1.005054712
+      ],
+      "forward_alignment": 0.9999999403953552,
+      "socket_clearance_m": 0.002000005420995876,
+      "lateral_error_m": 4.9984555765419484e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 23,
+      "time": 0.7666666666666667,
+      "socket_blender": [
+        -0.463322282,
+        -0.362904966,
+        0.967437267
+      ],
+      "effect_anchor_blender": [
+        -0.463938028,
+        -0.364679754,
+        0.96675092
+      ],
+      "forward_alignment": 1.000000074505806,
+      "socket_clearance_m": 0.002000022039283067,
+      "lateral_error_m": 2.8834949580125838e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 24,
+      "time": 0.8,
+      "socket_blender": [
+        -0.466040641,
+        -0.319523782,
+        0.932026029
+      ],
+      "effect_anchor_blender": [
+        -0.466691166,
+        -0.321222514,
+        0.931194723
+      ],
+      "forward_alignment": 1.0000000223517418,
+      "socket_clearance_m": 0.0019999860523967072,
+      "lateral_error_m": 2.8254768463375647e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 25,
+      "time": 0.8333333333333334,
+      "socket_blender": [
+        -0.466724098,
+        -0.275634348,
+        0.900598109
+      ],
+      "effect_anchor_blender": [
+        -0.467402846,
+        -0.277249128,
+        0.899632812
+      ],
+      "forward_alignment": 0.9999999180436134,
+      "socket_clearance_m": 0.002000002161366865,
+      "lateral_error_m": 2.496504794414167e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 26,
+      "time": 0.8666666666666667,
+      "socket_blender": [
+        -0.465776354,
+        -0.235508502,
+        0.875271559
+      ],
+      "effect_anchor_blender": [
+        -0.466475606,
+        -0.237041295,
+        0.874193788
+      ],
+      "forward_alignment": 1.0000000819563866,
+      "socket_clearance_m": 0.001999999600229785,
+      "lateral_error_m": 1.2933239280705752e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 27,
+      "time": 0.9,
+      "socket_blender": [
+        -0.463835597,
+        -0.200614378,
+        0.855635583
+      ],
+      "effect_anchor_blender": [
+        -0.464548975,
+        -0.202072382,
+        0.854467094
+      ],
+      "forward_alignment": 1.0000000149011612,
+      "socket_clearance_m": 0.0020000131335109472,
+      "lateral_error_m": 1.6338839613639745e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 28,
+      "time": 0.9333333333333333,
+      "socket_blender": [
+        -0.461602509,
+        -0.17295748,
+        0.841526508
+      ],
+      "effect_anchor_blender": [
+        -0.462324739,
+        -0.174354106,
+        0.840290427
+      ],
+      "forward_alignment": 1.0000000149011612,
+      "socket_clearance_m": 0.0020000192162115127,
+      "lateral_error_m": 2.8626158362998857e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 29,
+      "time": 0.9666666666666667,
+      "socket_blender": [
+        -0.459773123,
+        -0.154380724,
+        0.832736552
+      ],
+      "effect_anchor_blender": [
+        -0.460500211,
+        -0.15573518,
+        0.831457198
+      ],
+      "forward_alignment": 0.9999999850988388,
+      "socket_clearance_m": 0.0019999884243588895,
+      "lateral_error_m": 1.863999803733694e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 30,
+      "time": 1.0,
+      "socket_blender": [
+        -0.458921522,
+        -0.14653191,
+        0.829191387
+      ],
+      "effect_anchor_blender": [
+        -0.459650427,
+        -0.147868365,
+        0.82789427
+      ],
+      "forward_alignment": 1.0000000894069672,
+      "socket_clearance_m": 0.001999981701374054,
+      "lateral_error_m": 2.7094525110987554e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 31,
+      "time": 1.0333333333333334,
+      "socket_blender": [
+        -0.45826751,
+        -0.148042202,
+        0.827937484
+      ],
+      "effect_anchor_blender": [
+        -0.458990157,
+        -0.149375826,
+        0.82663393
+      ],
+      "forward_alignment": 0.9999999850988388,
+      "socket_clearance_m": 0.0020000058284495026,
+      "lateral_error_m": 9.46120720975048e-09,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 32,
+      "time": 1.0666666666666667,
+      "socket_blender": [
+        -0.456700563,
+        -0.151129365,
+        0.824837327
+      ],
+      "effect_anchor_blender": [
+        -0.457408816,
+        -0.152455136,
+        0.823517978
+      ],
+      "forward_alignment": 1.0000001192092896,
+      "socket_clearance_m": 0.0019999930227641016,
+      "lateral_error_m": 1.2367039139908368e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 33,
+      "time": 1.1,
+      "socket_blender": [
+        -0.454313487,
+        -0.155486733,
+        0.820153654
+      ],
+      "effect_anchor_blender": [
+        -0.45500055,
+        -0.156799734,
+        0.818810523
+      ],
+      "forward_alignment": 0.9999999776482582,
+      "socket_clearance_m": 0.00200000693439506,
+      "lateral_error_m": 7.447851613035106e-09,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 34,
+      "time": 1.1333333333333333,
+      "socket_blender": [
+        -0.451199383,
+        -0.160790071,
+        0.814162612
+      ],
+      "effect_anchor_blender": [
+        -0.451859802,
+        -0.162085339,
+        0.812789261
+      ],
+      "forward_alignment": 0.9999999850988388,
+      "socket_clearance_m": 0.0019999915530206636,
+      "lateral_error_m": 8.73056704100713e-09,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 35,
+      "time": 1.1666666666666667,
+      "socket_blender": [
+        -0.44745937,
+        -0.166717947,
+        0.807147443
+      ],
+      "effect_anchor_blender": [
+        -0.448089153,
+        -0.167990565,
+        0.805738986
+      ],
+      "forward_alignment": 0.9999998807907104,
+      "socket_clearance_m": 0.0019999843498226255,
+      "lateral_error_m": 2.9072672679806653e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 36,
+      "time": 1.2,
+      "socket_blender": [
+        -0.443141729,
+        -0.17305696,
+        0.799276412
+      ],
+      "effect_anchor_blender": [
+        -0.443737775,
+        -0.174301699,
+        0.797828853
+      ],
+      "forward_alignment": 1.0000000223517418,
+      "socket_clearance_m": 0.00200001776101999,
+      "lateral_error_m": 2.3868264108068444e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 37,
+      "time": 1.2333333333333334,
+      "socket_blender": [
+        -0.438572437,
+        -0.179286942,
+        0.791201174
+      ],
+      "effect_anchor_blender": [
+        -0.439134568,
+        -0.180500329,
+        0.789713979
+      ],
+      "forward_alignment": 0.9999999925494194,
+      "socket_clearance_m": 0.002000012304051779,
+      "lateral_error_m": 1.776773951783025e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 38,
+      "time": 1.2666666666666666,
+      "socket_blender": [
+        -0.433896273,
+        -0.185219228,
+        0.783187747
+      ],
+      "effect_anchor_blender": [
+        -0.434425473,
+        -0.186398655,
+        0.781661689
+      ],
+      "forward_alignment": 0.9999999850988388,
+      "socket_clearance_m": 0.001999988133320585,
+      "lateral_error_m": 2.0550272184135397e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 39,
+      "time": 1.3,
+      "socket_blender": [
+        -0.429262877,
+        -0.190708712,
+        0.775479913
+      ],
+      "effect_anchor_blender": [
+        -0.429761171,
+        -0.191852644,
+        0.7739169
+      ],
+      "forward_alignment": 1.0000000298023224,
+      "socket_clearance_m": 0.001999971776967868,
+      "lateral_error_m": 3.098774910703796e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 40,
+      "time": 1.3333333333333333,
+      "socket_blender": [
+        -0.424821526,
+        -0.195651278,
+        0.768297374
+      ],
+      "effect_anchor_blender": [
+        -0.425291777,
+        -0.196759552,
+        0.766700327
+      ],
+      "forward_alignment": 1.0000000223517418,
+      "socket_clearance_m": 0.0019999913856736384,
+      "lateral_error_m": 1.2498019793960093e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 41,
+      "time": 1.3666666666666667,
+      "socket_blender": [
+        -0.420915008,
+        -0.199780554,
+        0.76214695
+      ],
+      "effect_anchor_blender": [
+        -0.421361834,
+        -0.200856194,
+        0.760521114
+      ],
+      "forward_alignment": 1.0000000558793545,
+      "socket_clearance_m": 0.001999999483814463,
+      "lateral_error_m": 1.3300195778165649e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 42,
+      "time": 1.4,
+      "socket_blender": [
+        -0.417611897,
+        -0.203122258,
+        0.757062018
+      ],
+      "effect_anchor_blender": [
+        -0.418039858,
+        -0.204169393,
+        0.755412638
+      ],
+      "forward_alignment": 1.0000000186264515,
+      "socket_clearance_m": 0.0020000236472696997,
+      "lateral_error_m": 2.7963192938641716e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 43,
+      "time": 1.4333333333333333,
+      "socket_blender": [
+        -0.415040553,
+        -0.205636427,
+        0.753175437
+      ],
+      "effect_anchor_blender": [
+        -0.415454417,
+        -0.206660792,
+        0.751508296
+      ],
+      "forward_alignment": 0.9999999143183231,
+      "socket_clearance_m": 0.001999992673518136,
+      "lateral_error_m": 1.6322656994532376e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 44,
+      "time": 1.4666666666666666,
+      "socket_blender": [
+        -0.413324982,
+        -0.207275376,
+        0.750617683
+      ],
+      "effect_anchor_blender": [
+        -0.413729697,
+        -0.208284289,
+        0.748938918
+      ],
+      "forward_alignment": 0.9999999329447746,
+      "socket_clearance_m": 0.0019999878059024923,
+      "lateral_error_m": 2.122984293945702e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    },
+    {
+      "frame": 45,
+      "time": 1.5,
+      "socket_blender": [
+        -0.412588269,
+        -0.207970977,
+        0.749528646
+      ],
+      "effect_anchor_blender": [
+        -0.41298914,
+        -0.208973184,
+        0.747844934
+      ],
+      "forward_alignment": 1.0000000447034836,
+      "socket_clearance_m": 0.0020000009244540706,
+      "lateral_error_m": 1.2238013629740587e-08,
+      "flash_scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dash_scale": [
+        0.0,
+        1.139999986,
+        0.0
+      ]
+    }
+  ],
+  "combined_glb": {
+    "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "bytes": 441936,
+    "clips": [
+      {
+        "name": "DashWake",
+        "start": 0,
+        "end": 0.3,
+        "channels": 1
+      },
+      {
+        "name": "Pose_Check",
+        "start": 0,
+        "end": 1.5,
+        "channels": 39
+      },
+      {
+        "name": "MuzzleBurst",
+        "start": 0,
+        "end": 0.2,
+        "channels": 1
+      }
+    ],
+    "triangles": 3898,
+    "skins": 1,
+    "nodes": 38
+  },
+  "limitations": [
+    "Existing recovered rig and local Blender VFX only",
+    "No new character Shoot or Dash pose",
+    "No in-game integration or new runtime approval",
+    "GLB independent clips require explicit mixer selection; not a combined gameplay state machine",
+    "Blender fit previews use scheduled copies of source VFX only; original exported clip extents retained"
+  ],
+  "source_hashes_unchanged": true
+}

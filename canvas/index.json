@@ -5,12 +5,20 @@
     {
       "id": "kai-unit-k",
       "name": "Kai / Unit-K · concept → model → animation → VFX"
+    },
+    {
+      "id": "kai-vfx-fit",
+      "name": "Unit-K · kiểm gắn VFX · bản nháp"
     }
   ],
   "documents": [
     {
       "id": "unit-k-production",
       "title": "Kai / Unit-K · hợp đồng sản xuất và kiểm nhập"
+    },
+    {
+      "id": "unit-k-vfx-fit",
+      "title": "Unit-K · kiểm socket và vệt lướt trên rig phục hồi"
     }
   ]
 }

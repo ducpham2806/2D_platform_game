@@ -44,6 +44,7 @@ Hướng sản phẩm theo [ADR-003](../adr/ADR-003-platformer-3d-threejs.md). C
 | ST-22-42 | Giàn ươm treo Verdant | Có trong bản thử tích hợp PR #16 |
 | ST-22-43 | Bồn hoa Verdant | Có trong bản thử tích hợp PR #16 |
 | ST-22-44 | Mái che và biển lối kỹ thuật Verdant | Có trong bản thử tích hợp PR #16 |
+| ST-22-45 | [Kiểm lắp VFX trên rig Unit-K phục hồi](ST-22-45-unit-k-vfx-fit.md) | DONE study kỹ thuật; chưa nghiệm thu gameplay |
 
 ## ST-22-06 · Trạm phản lực
 
@@ -323,3 +324,7 @@ Ba module `CableTray`, `JunctionCabinet`, `ServiceSupport` dùng lại vật li�
 ## ST-22-44 · Mái che và biển lối kỹ thuật Verdant
 
 Mô-đun `ServiceCanopy` che cửa trượt và `ServiceMarker` chỉ lối vào bằng ký hiệu nổi. Cả hai lấy vị trí từ `scenery` ngoài sàn đấu. Nguồn từ commit `d63e18f`. [Kiểm tích hợp](../qa/2026-12-03-gop-verdant/README.md).
+
+## ST-22-45 · Kiểm lắp VFX Unit-K
+
+Study ghép hai VFX Blender lên rig phục hồi, đo đúng Muzzle +Y, kiểm trục/tỉ lệ và vị trí chân. Có nguồn, GLB, ba ảnh, video, lấy mẫu hoạt ảnh và dựng hình Three.js riêng. [Tiêu chí và giới hạn](ST-22-45-unit-k-vfx-fit.md), [bằng chứng](../qa/ST-22-45/README.md). Chưa có model/rig Tripo hoặc clip gameplay mới.

@@ -43,7 +43,7 @@ Runtime yêu cầu đúng bảy tên `Idle`, `Run`, `Jump`, `Fall`, `Land`, `Das
 | `Unit-K-MuzzleBurst.glb` | Blender 4.3.2 | `MuzzleBurst` | 0,20 s | Gắn `Muzzle`, hướng nòng +Z |
 | `Unit-K-DashWake.glb` | Blender 4.3.2 | `DashWake` | 0,30 s | Theo gốc chân, vệt kéo về −Z |
 
-Kiểm trước đây chỉ gồm cấu trúc GLB và ảnh Blender, chưa phải kiểm in-engine. Khi tích hợp, kiểm nhịp bắn/lướt, pause/retry, hiệu suất, và độ rõ của vùng cảnh báo đòn Thorna. VFX không dùng Tripo, không mang rig humanoid và không được đưa vào node rig.
+Đã có [study gắn VFX lên rig phục hồi](unit-k-vfx-fit.md), với nguồn Blender, ảnh/video, kiểm socket/scale độc lập và sáu mẫu dựng hình Three.js. Socket Muzzle của rig phục hồi dùng +Y cục bộ; phải đo lại khi nhận rig Tripo. Đây chưa phải kiểm VFX trong gameplay. Khi tích hợp, kiểm nhịp bắn/lướt, pause/retry, hiệu suất, và độ rõ của vùng cảnh báo đòn Thorna. VFX không dùng Tripo, không mang rig humanoid và không được đưa vào node rig.
 
 ## Cổng nhận asset
 

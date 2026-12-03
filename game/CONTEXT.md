@@ -97,7 +97,7 @@ Bảng âm có nút −/+ theo `config.sliderSteps`, chặn ở 0/max và giữ 
 
 ## Hợp đồng model trước build
 
-OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, chạy npm trong `game/`. `ohmygame-playtest.ts` cài snapshot khi URL có `ohmygamePlaytest=1`; đọc world hiện hành qua getter, sao chép dữ liệu và không cung cấp mutation. Smoke tám ca kiểm bridge gray và sự vắng mặt ở URL thường. `studio:check` dùng validator từ upstream đã ghim để kiểm project, preview và canvas. Canvas Kai lưu tham chiếu và VFX nháp, hai node Tripo chưa tạo mesh/rig/clip. [Bàn giao ST-21-02c](../04-Dev-Plan/qa/ST-21-02c/README.md).
+OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, chạy npm trong `game/`. `ohmygame-playtest.ts` cài snapshot khi URL có `ohmygamePlaytest=1`; đọc world hiện hành qua getter, sao chép dữ liệu và không cung cấp mutation. Smoke tám ca kiểm bridge gray và sự vắng mặt ở URL thường. `studio:check` dùng validator từ upstream đã ghim để kiểm project, preview và canvas. Canvas Kai lưu tham chiếu và VFX nháp, hai node Tripo chưa tạo mesh/rig/clip. [ST-22-45](../04-Dev-Plan/qa/ST-22-45/README.md) kiểm lắp VFX trên rig phục hồi trong cảnh riêng; Muzzle +Y cần wrapper đổi trục, không thay runtime. [Bàn giao ST-21-02c](../04-Dev-Plan/qa/ST-21-02c/README.md).
 
 `npm run assets-check` đối chiếu năm GLB/manifest bằng Node, kiểm cấu trúc embedded/indexed, số liệu/hash, clip/socket, module reachable, pivot đúng cha và material thực sự được dùng. `npm run assets-test` có fixture lỗi và đối chiếu hợp đồng với consumer TypeScript; CI chạy cả hai trước build. Không thay cho DCC/GLTFLoader/Khronos Validator hoặc duyệt tạo hình. [ST-22-33](../04-Dev-Plan/qa/ST-22-33/README.md).
 

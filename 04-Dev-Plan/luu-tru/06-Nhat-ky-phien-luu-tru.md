@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-03: Tìm thấy tờ concept Kai / Unit-K trong gói bàn giao
+
+- **Nguồn:** GitHub main `953ec98`, gói review nhập từ `24592fa`.
+- **Tìm được:** concept trước/sau và ảnh đối chiếu mesh v1. Đã mở ảnh và đối chiếu hai SHA-256.
+- **Phân biệt:** đây là mẫu trắng sứ/xanh dầu. Mục tiêu giáp xanh navy của ST-22-31 vẫn dùng sprite/prompt lịch sử để đối chiếu.
+- **Bổ sung:** đã xem nguồn lưu, đầu nhánh mới và 72 blob Git không còn gắn ref. [Báo cáo truy nguồn](qa/kai-provenance-2026-12-02.md).
+
 ## 2026-12-03: Gom nguồn thử Cyber và sửa lỗi định dạng CI
 
 - **Nhánh / nền:** `codex/cyber-handoff-20261203`, main `49c4385`.

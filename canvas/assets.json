@@ -68,6 +68,42 @@
       "name": "Ảnh xem vệt lướt · Blender",
       "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/dash-preview.png",
       "description": "Ảnh xem bản nháp được render trong phiên trước. Chưa có bằng chứng hiệu ứng trong game."
+    },
+    "unit-k-fit-model": {
+      "name": "GLB lắp thử · rig phục hồi và VFX",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game.",
+      "model3d": {
+        "triangles": 3898,
+        "textured": false,
+        "rigged": true,
+        "animations": [
+          "DashWake",
+          "Pose_Check",
+          "MuzzleBurst"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-fit-fullbody": {
+      "name": "Toàn thân · bản thử lắp VFX",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/draft-fit-fullbody.png",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game."
+    },
+    "unit-k-fit-muzzle": {
+      "name": "Cận nòng · bản thử lắp VFX",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/draft-fit-muzzle-closeup.png",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game."
+    },
+    "unit-k-fit-dash": {
+      "name": "Hướng vệt lướt · bản thử lắp VFX",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/draft-fit-dash-side.png",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game."
+    },
+    "unit-k-fit-video": {
+      "name": "Video kiểm 2 giây · Pose_Check và nhịp VFX xem thử",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/draft-fit-preview.mp4",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game."
     }
   }
 }
