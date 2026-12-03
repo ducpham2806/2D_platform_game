@@ -35,6 +35,8 @@ Nhạc bắt đầu khi vào chơi. Trận Verdant thêm lớp nhạc khi Thorna
 
 ## Kiểm tra
 
+Repo đã có cấu hình [OhMyGame Studio](../04-Dev-Plan/qa/ST-21-02c/README.md) và canvas Kai. Mở folder repo trong app để dùng cùng bản game. `npm run studio:check -- /path/to/ohmygame` kiểm hợp đồng với upstream đã ghim; `?ohmygamePlaytest=1` mở snapshot chỉ đọc cho công cụ chơi thử.
+
 ```sh
 npm test
 npm run lint

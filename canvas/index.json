@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "mainDocumentId": "unit-k-production",
+  "boards": [
+    {
+      "id": "kai-unit-k",
+      "name": "Kai / Unit-K · concept → model → animation → VFX"
+    }
+  ],
+  "documents": [
+    {
+      "id": "unit-k-production",
+      "title": "Kai / Unit-K · hợp đồng sản xuất và kiểm nhập"
+    }
+  ]
+}

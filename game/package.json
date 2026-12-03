@@ -25,7 +25,8 @@
     "smoke": "node scripts/smoke-check.mjs",
     "route": "node scripts/route-check.mjs",
     "assets-check": "node scripts/asset-check.mjs",
-    "assets-test": "node --test scripts/asset-check.test.mjs"
+    "assets-test": "node --test scripts/asset-check.test.mjs",
+    "studio:check": "node scripts/ohmygame-check.mjs"
   },
   "dependencies": {
     "three": "^0.170.0"

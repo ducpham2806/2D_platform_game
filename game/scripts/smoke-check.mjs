@@ -87,13 +87,50 @@ try {
         page.on('requestfailed', (request) =>
           result.errors.push(`Request: ${request.url()} ${request.failure()?.errorText}`),
         );
-        const snap = () => page.evaluate(() => window.cv3d());
+        const bridgePhases = new Set();
+        const snap = async () => {
+          // Read both synchronously in one browser task so a frame cannot run between them.
+          const observed = await page.evaluate(() => ({
+            debug: window.cv3d(),
+            hasBridge: '__OHMYGAME_PLAYTEST__' in window,
+            methods: Object.keys(window.__OHMYGAME_PLAYTEST__ ?? {}),
+            bridge: window.__OHMYGAME_PLAYTEST__?.snapshot() ?? null,
+          }));
+          assert.equal(observed.hasBridge, gray, 'OhMyGame bridge must require opt-in');
+          if (gray) {
+            assert.deepEqual(observed.methods, ['snapshot'], 'Only read-only snapshot is exposed');
+            const { bridge, debug } = observed;
+            assert.equal(bridge.phase, debug.phase);
+            assert.equal(bridge.room, room === 'thorna' ? 'thorna-arena' : 'prototype-3d');
+            assert.equal(bridge.gray, debug.gray);
+            assert.equal(bridge.low, debug.low);
+            for (const key of [
+              'position',
+              'facing',
+              'grounded',
+              'clip',
+              'elapsed',
+              'falls',
+              'shots',
+            ])
+              assert.deepEqual(bridge.world[key], debug[key], `Snapshot mismatch: ${key}`);
+            if (room === 'thorna') {
+              assert.equal(bridge.world.arena.playerHp, debug.playerHp);
+              assert.equal(bridge.world.arena.boss.hp, debug.boss.hp);
+            } else assert.equal(bridge.world.route.checkpoint, debug.checkpoint);
+            bridgePhases.add(bridge.phase);
+          } else assert.equal(observed.bridge, null);
+          return observed.debug;
+        };
         const until = (fn, arg) => page.waitForFunction(fn, arg);
         try {
           const query = new URLSearchParams({ debug: '1' });
           if (input === 'touch') query.set('q', 'low');
           if (room === 'thorna') query.set('arena', 'thorna');
-          if (gray) query.set('gray', '1');
+          if (gray) {
+            query.set('gray', '1');
+            query.set('ohmygamePlaytest', '1');
+          }
           await page.goto(`${base}?${query}`);
           await until(() => window.cv3d?.().phase === 'ready');
           const initial = await snap();
@@ -114,6 +151,7 @@ try {
           await page.keyboard.press('Escape');
           await activate(page.locator('#proceed'));
           await until(() => window.cv3d().phase === 'playing');
+          assert.equal((await snap()).phase, 'playing');
           const cdp = input === 'touch' ? await context.newCDPSession(page) : undefined;
           const stickBox =
             input === 'touch' ? await page.locator('#steer').boundingBox() : undefined;
@@ -204,7 +242,23 @@ try {
           assert.deepEqual(retry.position, initial.position);
           if (room === 'thorna') assert.equal(retry.playerHp, initial.playerHp);
           result.checks.push('pause freezes time, resume, retry resets state');
+          if (gray) {
+            assert.deepEqual([...bridgePhases].sort(), ['paused', 'playing', 'ready']);
+            result.checks.push('OhMyGame snapshot matches ready/playing/pause/retry simulation');
+          } else result.checks.push('OhMyGame bridge absent without opt-in');
           await page.screenshot({ path: join(out, `${input}-${room}${gray ? '-gray' : ''}.png`) });
+          if (gray && input === 'pc' && room === 'station') {
+            await page.goto(`${base}?debug=1&gray=1&ohmygamePlaytest=1`);
+            await until(() => window.cv3d?.().phase === 'ready');
+            for (const targetRoom of ['thorna-arena', 'prototype-3d']) {
+              await page.locator('#room-switch').click();
+              await until(() => window.__OHMYGAME_PLAYTEST__?.snapshot().phase === 'ready');
+              const switched = await page.evaluate(() => window.__OHMYGAME_PLAYTEST__.snapshot());
+              assert.equal(switched.room, targetRoom);
+              assert.equal(switched.gray, true);
+            }
+            result.checks.push('OhMyGame bridge survives real room links in both directions');
+          }
           assert.deepEqual(result.errors, [], 'Browser errors');
           result.status = 'PASS';
           console.log(`PASS ${input} ${room}${gray ? ' gray' : ''}`);

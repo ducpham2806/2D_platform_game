@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "assets": {
+    "unit-k-concept": {
+      "name": "Concept anh chọn · tham chiếu",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/Kai-Unit-K-concept-review.png",
+      "description": "Mẫu người dùng chọn cho đợt Unit-K. Thân gọn, giáp sứ/xanh dầu, visor cyan, pháo tay phải và găng tay trái. Không phải mesh sản xuất."
+    },
+    "unit-k-turnaround": {
+      "name": "Bốn góc sinh từ concept · tham chiếu",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/Unit-K-turnaround.png",
+      "description": "Ảnh sinh trong phiên trước, có provenance và checksum. Tư thế A nhẹ. Không nạp nguyên tờ vào model node."
+    },
+    "unit-k-front": {
+      "name": "Trước · đầu vào Tripo",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png",
+      "description": "Ảnh PNG 512 × 855 đã tách. Nhãn theo phía cơ thể nhân vật (front), không theo vị trí người xem. Thứ tự adapter: front, left, back, right."
+    },
+    "unit-k-left": {
+      "name": "Bên trái · đầu vào Tripo",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-left.png",
+      "description": "Ảnh PNG 512 × 855 đã tách. Nhãn theo phía cơ thể nhân vật (left), không theo vị trí người xem. Thứ tự adapter: front, left, back, right."
+    },
+    "unit-k-back": {
+      "name": "Sau · đầu vào Tripo",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-back.png",
+      "description": "Ảnh PNG 512 × 855 đã tách. Nhãn theo phía cơ thể nhân vật (back), không theo vị trí người xem. Thứ tự adapter: front, left, back, right."
+    },
+    "unit-k-right": {
+      "name": "Bên phải · đầu vào Tripo",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-right.png",
+      "description": "Ảnh PNG 512 × 855 đã tách. Nhãn theo phía cơ thể nhân vật (right), không theo vị trí người xem. Thứ tự adapter: front, left, back, right."
+    },
+    "unit-k-muzzleburst": {
+      "name": "Chớp nòng cyan · Blender nháp",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/Unit-K-MuzzleBurst.glb",
+      "description": "Nguồn Blender 4.3.2 ở cùng thư mục. Chưa lắp lên rig Tripo hoặc thử trong game. Không phải kết quả Tripo.",
+      "model3d": {
+        "triangles": 112,
+        "textured": false,
+        "rigged": false,
+        "animations": [
+          "MuzzleBurst"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-dashwake": {
+      "name": "Vệt lướt cyan · Blender nháp",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/Unit-K-DashWake.glb",
+      "description": "Nguồn Blender 4.3.2 ở cùng thư mục. Chưa lắp lên rig Tripo hoặc thử trong game. Không phải kết quả Tripo.",
+      "model3d": {
+        "triangles": 160,
+        "textured": false,
+        "rigged": false,
+        "animations": [
+          "DashWake"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-muzzle-preview": {
+      "name": "Ảnh xem chớp nòng · Blender",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/muzzle-preview.png",
+      "description": "Ảnh xem bản nháp được render trong phiên trước. Chưa có bằng chứng hiệu ứng trong game."
+    },
+    "unit-k-dash-preview": {
+      "name": "Ảnh xem vệt lướt · Blender",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/dash-preview.png",
+      "description": "Ảnh xem bản nháp được render trong phiên trước. Chưa có bằng chứng hiệu ứng trong game."
+    }
+  }
+}

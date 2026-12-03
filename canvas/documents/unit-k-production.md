@@ -1,0 +1,55 @@
+# Kai / Unit-K · hợp đồng sản xuất và kiểm nhập
+
+Board `kai-unit-k` dùng concept anh chọn ngày 03/12/2026: thân gọn, giáp sứ trắng và xanh dầu, visor cyan, vai trái lớn, pháo tay phải và bàn tay trái. Ảnh concept và bốn góc đã được mở để đối chiếu. Bốn góc là ảnh sinh từ concept, chưa phải chứng cứ một mesh có cấu trúc đúng.
+
+## Trạng thái bàn giao
+
+- Concept, tờ quay và bốn PNG tách góc đã lưu trong repo, có SHA-256.
+- Hai node Tripo mới chỉ lưu cấu hình. Chưa có yêu cầu tạo model, rig hoặc animation nào được gửi trong đợt tích hợp này. Không có job hay đầu ra giả trên board.
+- Hai VFX có nguồn `.blend`, script, GLB và ảnh xem Blender. Đây là bản nháp cục bộ từ phiên trước, chưa kiểm trên rig Tripo hoặc trong game.
+- Kai đang chạy trong `game/public/assets/prototype3d/kai.glb` được giữ nguyên. Board chuẩn bị một ứng viên để duyệt sau.
+
+## Nạp bốn góc đúng thứ tự
+
+OhMyGame tại commit `ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b` ánh xạ ảnh theo `VIEW_NAMES` trong `src/daemon/tripo-provider.ts`:
+
+| Vị trí trong `images` | Góc của nhân vật | Node |
+| --- | --- | --- |
+| 1 | Trước | `unit-k-front` |
+| 2 | Bên trái | `unit-k-left` |
+| 3 | Sau | `unit-k-back` |
+| 4 | Bên phải | `unit-k-right` |
+
+Thứ tự này khác cách sắp các ô trong tờ quay và hướng dẫn Studio cũ. Giữ nguyên thứ tự tham chiếu trong node `unit-k-tripo-model`; không nạp toàn tờ nhiều nhân vật vào một ô.
+
+Node model chọn rõ Tripo P1 (`P1-20260311`), 4.000 mặt, texture và PBR, theo catalog trong bản OhMyGame đã ghim. Đây là cấu hình khởi đầu cho một lượt thử, không phải cam kết chất lượng hoặc xác nhận tài khoản có quyền dùng model. Kiểm khả dụng và số dư trên kết nối Tripo trước khi gửi.
+
+Nhánh tạo model từ ảnh của adapter Tripo không gửi prompt hay tùy chọn pose. Tạo hình và tư thế phải thể hiện ngay trong ảnh đầu vào. Đăng nhập Tripo Studio trong Chrome không tự cấu hình Tripo API key cho OhMyGame. Không lưu khóa vào board, repo, provenance hoặc nhật ký.
+
+## Mesh → rig → animation
+
+Chạy riêng node mesh trước. Đối chiếu mũ, vai trái, bàn tay trái, nòng pháo phải và độ gọn của thân ở các góc trước khi chạy node animation.
+
+Node `unit-k-tripo-animate` chọn kết nối `tripo/connection`, rig `v3.0-20260909`, loại `biped`, `animateInPlace: true`. Năm preset được lưu là `preset:idle`, `preset:run`, `preset:jump`, `preset:fall` và `preset:shoot`. Adapter thực hiện rig-check, rig rồi retarget. Tên và chất lượng clip GLB thực tế phải được kiểm sau khi tải xuống.
+
+`heightMeters: 1.7` là giá trị khởi đầu cho biểu mẫu, chưa phải chiều cao mesh đã đo. Adapter Tripo ở bản này không chuyển giá trị đó tới API, vì vậy cần đo và chuẩn hóa scale trong bước nhập. Tripo xuất hướng trước `+X`; game cần `+Z`, `+Y` hướng lên và gốc tại chân. Đổi trục trên bản sao bằng DCC hoặc scene parent phù hợp và kiểm lại skin, clip, mặt đất và socket; không sửa riêng từng bone rồi giả định hoạt ảnh còn đúng.
+
+Runtime yêu cầu đúng bảy tên `Idle`, `Run`, `Jump`, `Fall`, `Land`, `Dash`, `Shoot` và socket `Muzzle`. Hai clip **Land và Dash chưa có preset tương ứng trong catalog Tripo v3 của bản này**, cần dựng hoặc retarget riêng. Socket phải ở tâm nòng pháo, theo `Forearm.R`. Các clip phải cùng rig, bắt đầu từ 0 và không làm trôi root.
+
+## VFX nháp
+
+| Asset | Nguồn | Clip | Thời lượng | Vai trò dự kiến |
+| --- | --- | --- | --- | --- |
+| `Unit-K-MuzzleBurst.glb` | Blender 4.3.2 | `MuzzleBurst` | 0,20 s | Gắn `Muzzle`, hướng nòng +Z |
+| `Unit-K-DashWake.glb` | Blender 4.3.2 | `DashWake` | 0,30 s | Theo gốc chân, vệt kéo về −Z |
+
+Kiểm trước đây chỉ gồm cấu trúc GLB và ảnh Blender, chưa phải kiểm in-engine. Khi tích hợp, kiểm nhịp bắn/lướt, pause/retry, hiệu suất, và độ rõ của vùng cảnh báo đòn Thorna. VFX không dùng Tripo, không mang rig humanoid và không được đưa vào node rig.
+
+## Cổng nhận asset
+
+1. Lưu kết quả Tripo mới vào thư mục ứng viên, kèm task ID, model/rig version, checksum, số liệu GLB và ảnh kiểm. Giữ bản nguồn trước xử lý.
+2. Kiểm tạo hình, hướng trục, kích thước, gốc chân, weights và các khớp. Kiểm đủ bảy clip và `Muzzle`; bổ sung Land/Dash còn thiếu.
+3. Dùng cổng asset hiện có và chạy trong cả Trạm phản lực lẫn trận Thorna. Ảnh concept hoặc schema hợp lệ không thay cho kiểm tạo hình/hoạt ảnh trong game.
+4. Chỉ thay runtime sau khi ứng viên qua các bước trên. G1 chơi thử vẫn giữ quy trình hiện hành.
+
+Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/provenance.json) · [checksum](../../05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/SHA256SUMS.txt). Tệp tham chiếu nhà cung cấp: `docs/3d-providers.md`, `src/daemon/tripo-provider.ts`, `src/shared/model3d-operations.ts` trong repo OhMyGame tại commit đã ghim. Chưa có xác nhận API trực tiếp hoặc chi phí từ tài khoản.

@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "commit": "dea40cb3990e52605fb660d463b0d1161f7768d8",
+  "indexSha256": "dc5722041a129ffed51cfa49ec06558a3c83277ec349e16b7d94054a125e75a8",
+  "stationArtifact": "dd2c38d026d70e73a8a2338f438937507199d56f7494cdd89518a903ada56546",
+  "arenaArtifact": "5da93437890e55e502210f71a24b3dd720ef226d3f1afb052262d47a48dc5edb",
+  "startedAt": "2026-12-03T13:54:20.572Z",
+  "scope": "Short browser smoke: real controls, two rooms, pause/retry, gray fallback. No full-route, human-play or device-performance claim.",
+  "cases": [
+    {
+      "input": "pc",
+      "room": "station",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes time, resume, retry resets state",
+        "OhMyGame bridge absent without opt-in"
+      ],
+      "errors": []
+    },
+    {
+      "input": "pc",
+      "room": "station",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "pause freezes time, resume, retry resets state",
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation"
+      ],
+      "errors": []
+    },
+    {
+      "input": "pc",
+      "room": "thorna",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes time, resume, retry resets state",
+        "OhMyGame bridge absent without opt-in"
+      ],
+      "errors": []
+    },
+    {
+      "input": "pc",
+      "room": "thorna",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "pause freezes time, resume, retry resets state",
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation"
+      ],
+      "errors": []
+    },
+    {
+      "input": "touch",
+      "room": "station",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes time, resume, retry resets state",
+        "OhMyGame bridge absent without opt-in"
+      ],
+      "errors": []
+    },
+    {
+      "input": "touch",
+      "room": "station",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "pause freezes time, resume, retry resets state",
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation"
+      ],
+      "errors": []
+    },
+    {
+      "input": "touch",
+      "room": "thorna",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes time, resume, retry resets state",
+        "OhMyGame bridge absent without opt-in"
+      ],
+      "errors": []
+    },
+    {
+      "input": "touch",
+      "room": "thorna",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "pause freezes time, resume, retry resets state",
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation"
+      ],
+      "errors": []
+    }
+  ],
+  "finishedAt": "2026-12-03T13:55:08.447Z"
+}

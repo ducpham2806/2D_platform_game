@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "id": "kai-unit-k",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "unit-k-handoff",
+      "type": "document",
+      "title": "Kai / Unit-K · hướng dẫn và cổng nghiệm thu",
+      "data": {
+        "documentId": "unit-k-production"
+      }
+    },
+    {
+      "id": "unit-k-concept",
+      "type": "asset",
+      "title": "Concept anh chọn · tham chiếu",
+      "description": "Mẫu người dùng chọn cho đợt Unit-K. Thân gọn, giáp sứ/xanh dầu, visor cyan, pháo tay phải và găng tay trái. Không phải mesh sản xuất.",
+      "data": {
+        "assetId": "unit-k-concept",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-turnaround",
+      "type": "asset",
+      "title": "Bốn góc sinh từ concept · tham chiếu",
+      "description": "Ảnh sinh trong phiên trước, có provenance và checksum. Tư thế A nhẹ. Không nạp nguyên tờ vào model node.",
+      "data": {
+        "assetId": "unit-k-turnaround",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-front",
+      "type": "asset",
+      "title": "Trước · đầu vào Tripo",
+      "description": "Ảnh PNG 512 × 855 đã tách. Nhãn theo phía cơ thể nhân vật (front), không theo vị trí người xem. Thứ tự adapter: front, left, back, right.",
+      "data": {
+        "assetId": "unit-k-front",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-left",
+      "type": "asset",
+      "title": "Bên trái · đầu vào Tripo",
+      "description": "Ảnh PNG 512 × 855 đã tách. Nhãn theo phía cơ thể nhân vật (left), không theo vị trí người xem. Thứ tự adapter: front, left, back, right.",
+      "data": {
+        "assetId": "unit-k-left",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-back",
+      "type": "asset",
+      "title": "Sau · đầu vào Tripo",
+      "description": "Ảnh PNG 512 × 855 đã tách. Nhãn theo phía cơ thể nhân vật (back), không theo vị trí người xem. Thứ tự adapter: front, left, back, right.",
+      "data": {
+        "assetId": "unit-k-back",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-right",
+      "type": "asset",
+      "title": "Bên phải · đầu vào Tripo",
+      "description": "Ảnh PNG 512 × 855 đã tách. Nhãn theo phía cơ thể nhân vật (right), không theo vị trí người xem. Thứ tự adapter: front, left, back, right.",
+      "data": {
+        "assetId": "unit-k-right",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-tripo-model",
+      "type": "model-3d",
+      "title": "Tripo · tạo mesh đa góc · CHƯA CHẠY",
+      "description": "Cấu hình bản thử 4.000 mặt, texture/PBR. Cần Tripo API key và số dư trong OhMyGame. Không có đầu ra hay job đã tạo. Provider xuất +X trước; runtime cần +Z. Prompt/pose không được adapter Tripo image chuyển tiếp.",
+      "data": {
+        "model": {
+          "provider": "tripo",
+          "id": "P1-20260311"
+        },
+        "operation": "image",
+        "targetPolycount": 4000,
+        "texture": true,
+        "pbr": true,
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "unit-k-front"
+          },
+          {
+            "type": "node",
+            "nodeId": "unit-k-left"
+          },
+          {
+            "type": "node",
+            "nodeId": "unit-k-back"
+          },
+          {
+            "type": "node",
+            "nodeId": "unit-k-right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unit-k-tripo-animate",
+      "type": "animate-3d",
+      "title": "Tripo · rig và 5 clip nền · CHƯA CHẠY",
+      "description": "Chạy sau khi mesh được duyệt. V3 biped, tại chỗ. Idle/Run/Jump/Fall/Shoot là yêu cầu preset, chưa phải clip đã kiểm. Land/Dash cần dựng riêng. Tripo adapter không gửi heightMeters; phải kiểm và chuẩn hóa kích thước khi nhập.",
+      "data": {
+        "model": {
+          "provider": "tripo",
+          "id": "connection"
+        },
+        "source": {
+          "type": "node",
+          "nodeId": "unit-k-tripo-model"
+        },
+        "options": {
+          "rigModel": "v3.0-20260909",
+          "rigType": "biped",
+          "animateInPlace": true
+        },
+        "heightMeters": 1.7,
+        "actionIds": [
+          "preset:idle",
+          "preset:run",
+          "preset:jump",
+          "preset:fall",
+          "preset:shoot"
+        ]
+      }
+    },
+    {
+      "id": "unit-k-runtime-gate",
+      "type": "text",
+      "title": "Cổng trước khi thay Kai trong game",
+      "data": {
+        "text": "Chưa có model Tripo. Khi có kết quả: duyệt giáp/vai/pháo; đổi +X sang +Z và kiểm +Y lên, gốc chân, scale; kiểm skin/weights. Dựng Land và Dash, kiểm đủ Idle/Run/Jump/Fall/Land/Dash/Shoot; đặt Muzzle trên Forearm.R. Chạy asset gate và kiểm game trước khi thay runtime. VFX dưới đây chỉ là bản Blender nháp.",
+        "instruction": ""
+      }
+    },
+    {
+      "id": "unit-k-muzzleburst",
+      "type": "asset",
+      "title": "Chớp nòng cyan · Blender nháp",
+      "description": "Nguồn Blender 4.3.2 ở cùng thư mục. Chưa lắp lên rig Tripo hoặc thử trong game. Không phải kết quả Tripo.",
+      "data": {
+        "assetId": "unit-k-muzzleburst",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-dashwake",
+      "type": "asset",
+      "title": "Vệt lướt cyan · Blender nháp",
+      "description": "Nguồn Blender 4.3.2 ở cùng thư mục. Chưa lắp lên rig Tripo hoặc thử trong game. Không phải kết quả Tripo.",
+      "data": {
+        "assetId": "unit-k-dashwake",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-muzzle-preview",
+      "type": "asset",
+      "title": "Ảnh xem chớp nòng · Blender",
+      "description": "Ảnh xem bản nháp được render trong phiên trước. Chưa có bằng chứng hiệu ứng trong game.",
+      "data": {
+        "assetId": "unit-k-muzzle-preview",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-dash-preview",
+      "type": "asset",
+      "title": "Ảnh xem vệt lướt · Blender",
+      "description": "Ảnh xem bản nháp được render trong phiên trước. Chưa có bằng chứng hiệu ứng trong game.",
+      "data": {
+        "assetId": "unit-k-dash-preview",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-blender-source",
+      "type": "file",
+      "title": "Nguồn Blender của VFX nháp",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/Unit-K-VFX-draft.blend"
+      }
+    },
+    {
+      "id": "unit-k-provenance",
+      "type": "file",
+      "title": "Nguồn và SHA-256 các đầu vào",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/provenance.json"
+      }
+    }
+  ],
+  "edges": []
+}
