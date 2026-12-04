@@ -11,3 +11,5 @@
 - [ ] Duyệt nhịp, tự giao, contact và blend ở bối cảnh sử dụng; chưa dùng kết quả kỹ thuật làm nghiệm thu mỹ thuật.
 
 [QA, đánh đổi và cách tái lập](../qa/ST-22-49/README.md). Giới hạn góc/XZ là phạm vi thử nghiệm được ghi rõ, không phải ngưỡng nghiệm thu tạo hình. Gói vẫn thiếu đúng Fall/Land/Shoot; chưa có model/rig Tripo mới.
+
+[ST-22-50](ST-22-50-unit-k-shoot-vfx.md) bổ sung Shoot trên một variant riêng, kiểm mixer Idle↔Shoot và preview chớp nòng. Gói smooth này giữ nguyên; còn duyệt mỹ thuật/gameplay và clip Fall/Land ở variant mới.

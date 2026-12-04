@@ -1,0 +1,265 @@
+{
+  "status": "PASS_MEDIA_METADATA_TIMELINE_AND_SAMPLED_DECODE",
+  "movie": {
+    "path": "shoot-vfx-preview.mp4",
+    "sha256": "345faee93b6c07e210016d0973eb90b29db2c8f4aa5a81a3c7e377652fc12bcd",
+    "decodedFrames": 428,
+    "durationS": 7.133333,
+    "fps": "60/1",
+    "width": 960,
+    "height": 540,
+    "codec": "h264"
+  },
+  "frameTimeAndVisibilityCount": 428,
+  "visibleFrames": 120,
+  "segments": [
+    {
+      "index": 0,
+      "view": "three-quarter",
+      "rate": 1,
+      "firstFrame": 0,
+      "endFrameExclusive": 53,
+      "frameCount": 53,
+      "endHoldFrames": 15,
+      "visibleFrames": 12,
+      "firstVisibleFrame": 11,
+      "firstVisibleSourceTime": 0.18333333333333332,
+      "lastVisibleFrame": 22,
+      "lastVisibleSourceTime": 0.36666666666666664
+    },
+    {
+      "index": 1,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "firstFrame": 53,
+      "endFrameExclusive": 214,
+      "frameCount": 161,
+      "endHoldFrames": 15,
+      "visibleFrames": 48,
+      "firstVisibleFrame": 97,
+      "firstVisibleSourceTime": 0.18333333333333332,
+      "lastVisibleFrame": 144,
+      "lastVisibleSourceTime": 0.37916666666666665
+    },
+    {
+      "index": 2,
+      "view": "side",
+      "rate": 1,
+      "firstFrame": 214,
+      "endFrameExclusive": 267,
+      "frameCount": 53,
+      "endHoldFrames": 15,
+      "visibleFrames": 12,
+      "firstVisibleFrame": 225,
+      "firstVisibleSourceTime": 0.18333333333333332,
+      "lastVisibleFrame": 236,
+      "lastVisibleSourceTime": 0.36666666666666664
+    },
+    {
+      "index": 3,
+      "view": "side",
+      "rate": 0.25,
+      "firstFrame": 267,
+      "endFrameExclusive": 428,
+      "frameCount": 161,
+      "endHoldFrames": 15,
+      "visibleFrames": 48,
+      "firstVisibleFrame": 311,
+      "firstVisibleSourceTime": 0.18333333333333332,
+      "lastVisibleFrame": 358,
+      "lastVisibleSourceTime": 0.37916666666666665
+    }
+  ],
+  "stills": [
+    {
+      "id": "idle",
+      "path": "frames/idle.png",
+      "sourceTimeS": 0,
+      "fxVisible": false,
+      "sha256": "d8377e895531c79f836b3d417186783895cc045f54f94019f9533584d729267b"
+    },
+    {
+      "id": "aim",
+      "path": "frames/aim.png",
+      "sourceTimeS": 0.13,
+      "fxVisible": false,
+      "sha256": "d68144e5f60e2a00d7a66689e981a3f97832d606b5117885f4bd2bf0ac14300c"
+    },
+    {
+      "id": "fire",
+      "path": "frames/fire.png",
+      "sourceTimeS": 0.18,
+      "fxVisible": true,
+      "sha256": "b7bfabf334ae2b754cca955ad35ac2e866f21b40da330cff1d45b43ead0103fe"
+    },
+    {
+      "id": "burst-peak",
+      "path": "frames/burst-peak.png",
+      "sourceTimeS": 0.21333333333333332,
+      "fxVisible": true,
+      "sha256": "3c7973831a587eff43f75d86ecd0d7cdeb98aace742b062b5c279a0cf62d2fc0"
+    },
+    {
+      "id": "recoil",
+      "path": "frames/recoil.png",
+      "sourceTimeS": 0.25,
+      "fxVisible": true,
+      "sha256": "f16ffbdf18f903cc6ea314f5da0ccc3aa08a555358f044fbc7cf00b91a96cc75"
+    },
+    {
+      "id": "flash-end",
+      "path": "frames/flash-end.png",
+      "sourceTimeS": 0.38,
+      "fxVisible": false,
+      "sha256": "a681c938c857ff5d45679e6f05836fb7ce03b31c255d7d6322be6986f080f76e"
+    },
+    {
+      "id": "recover",
+      "path": "frames/recover.png",
+      "sourceTimeS": 0.48,
+      "fxVisible": false,
+      "sha256": "01f477917915851098470bf365009ce5ce2cbaf4eed634a8a5048a1afcbee554"
+    },
+    {
+      "id": "end",
+      "path": "frames/end.png",
+      "sourceTimeS": 0.6000000238418579,
+      "fxVisible": false,
+      "sha256": "7c6b3bd66d77c9a88773356839e4eeead6b687a43b8e893ccccd1c2f9a00e430"
+    }
+  ],
+  "decodedCrosschecks": [
+    {
+      "decodedFrame": 229,
+      "view": "side",
+      "rate": 1,
+      "sourceTimeS": 0.25,
+      "path": "decoded-side-recoil-1x.png",
+      "reference": "frames/recoil.png",
+      "correctTimeSsim": 0.993639,
+      "alternateEventTimeScores": [
+        {
+          "reference": "fire",
+          "ssim": 0.97558
+        },
+        {
+          "reference": "flash-end",
+          "ssim": 0.976233
+        }
+      ],
+      "comparison": "Rendered scene luma crop960x360 at0,75 excludes caption/rate text; exact declared recoil time matches better than different fire/window-end poses. Lossy video is not pixel-exact."
+    },
+    {
+      "decodedFrame": 327,
+      "view": "side",
+      "rate": 0.25,
+      "sourceTimeS": 0.25,
+      "path": "decoded-side-recoil-025x.png",
+      "reference": "frames/recoil.png",
+      "correctTimeSsim": 0.995472,
+      "alternateEventTimeScores": [
+        {
+          "reference": "fire",
+          "ssim": 0.976911
+        },
+        {
+          "reference": "flash-end",
+          "ssim": 0.97757
+        }
+      ],
+      "comparison": "Rendered scene luma crop960x360 at0,75 excludes caption/rate text; exact declared recoil time matches better than different fire/window-end poses. Lossy video is not pixel-exact."
+    }
+  ],
+  "decodedSequence": [
+    {
+      "frame": 53,
+      "sourceTimeS": 0,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 0
+    },
+    {
+      "frame": 65,
+      "sourceTimeS": 0.05,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 1
+    },
+    {
+      "frame": 77,
+      "sourceTimeS": 0.1,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 2
+    },
+    {
+      "frame": 84,
+      "sourceTimeS": 0.12916666666666668,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 3
+    },
+    {
+      "frame": 96,
+      "sourceTimeS": 0.17916666666666667,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 4
+    },
+    {
+      "frame": 104,
+      "sourceTimeS": 0.2125,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 5
+    },
+    {
+      "frame": 113,
+      "sourceTimeS": 0.25,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 6
+    },
+    {
+      "frame": 127,
+      "sourceTimeS": 0.30833333333333335,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 7
+    },
+    {
+      "frame": 144,
+      "sourceTimeS": 0.37916666666666665,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 8
+    },
+    {
+      "frame": 168,
+      "sourceTimeS": 0.4791666666666667,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 9
+    },
+    {
+      "frame": 185,
+      "sourceTimeS": 0.55,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 10
+    },
+    {
+      "frame": 197,
+      "sourceTimeS": 0.6,
+      "view": "three-quarter",
+      "rate": 0.25,
+      "contactSheetCellIndex": 11
+    }
+  ],
+  "contactSheet": "decoded-threequarter-sequence.png",
+  "limits": [
+    "All metadata/event mappings are checked; two decoded frames are compared to independent exact-time stills. Not every encoded pixel is proved.",
+    "60fps output quantizes event onset/end; exact-time .18/.38 stills are separate samples.",
+    "Eight stills, two decoded recoil frames and a decoded12-frame sequence are sampled visual evidence, not human continuous-video or art acceptance."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS_TECHNICAL_DRAFT_REVIEW_ONLY",
+  "candidateSha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+  "sourceSha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9",
+  "runtimeKaiSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+  "recipeSha256": "9223ceb3ffe8ebf1d14bcf2313605ba702a59186351c20d33b0b6da4277c9b10",
+  "frozenControlsSha256": "c804e672260a2a5c5014e2571948d608ce5baf3dd7d6c92172c1a2cd9b5aa598",
+  "rendererSha256": "1d36f4456e97a271eb51a0d6041efb01849e96f3677186a29e548f5b863a38ce",
+  "numericChecks": 625,
+  "socketChecks": 9,
+  "renderFramesAndStills": 436,
+  "sourceMathMaxError": 0,
+  "requiredNames": [
+    "Idle",
+    "Run",
+    "Jump",
+    "Fall",
+    "Land",
+    "Dash",
+    "Shoot"
+  ],
+  "missingRequiredNames": [
+    "Fall",
+    "Land"
+  ],
+  "limits": [
+    "39channels protect binding coverage; no game integration",
+    "Idle0 and .38s/.12s fade diagnostics only",
+    "Frozen event timing for art preview, not gameplay cadence",
+    "No continuous collision, art, pacing or G1 acceptance"
+  ]
+}

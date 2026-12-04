@@ -1,0 +1,112 @@
+{
+  "status": "PASS_INDEPENDENT_SOCKET_MATH_DRAFT",
+  "threeRevision": "170",
+  "assets": {
+    "candidate": {
+      "path": "/workspace/work/unit-k-shoot-study/candidate/Unit-K-Shoot-draft.glb",
+      "sha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a"
+    },
+    "fit": {
+      "path": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+      "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f"
+    }
+  },
+  "checks": [
+    {
+      "ok": true,
+      "name": "Muzzle remains parented to actual Three ForearmR"
+    },
+    {
+      "ok": true,
+      "name": "MuzzleBurst only animates cloned effect scale"
+    },
+    {
+      "ok": true,
+      "name": "Every effect track binds within cloned mount subtree",
+      "details": [
+        "UnitK_MuzzleVFX"
+      ]
+    },
+    {
+      "ok": true,
+      "name": "Source fit quaternion/scale retained exactly"
+    },
+    {
+      "ok": true,
+      "name": "Mount maps effect +Z to Muzzle +Y",
+      "details": {
+        "mapForward": [
+          0,
+          0.9999999999999976,
+          6.955554083549582e-8
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "name": "Wrapper local transform invariant under effect playback",
+      "details": {
+        "maxWrapperTransformDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Full visible flash sampled muzzle aim >=.995",
+      "details": {
+        "minVisibleAimDot": 0.9975640628785436,
+        "visibleCount": 392
+      }
+    },
+    {
+      "ok": true,
+      "name": "World VFX +Z follows moving Muzzle +Y",
+      "details": {
+        "minAxisDot": 0.9999999999999971
+      }
+    },
+    {
+      "ok": true,
+      "name": "All sampled visible effect vertices remain at least1.999mm outward in socket frame",
+      "details": {
+        "minLocalY": 0.0020000004162399336
+      }
+    }
+  ],
+  "count": 1167,
+  "visibleCount": 392,
+  "fireTime": 0.18,
+  "flashDuration": 0.20000000298023224,
+  "visibilityInterval": [
+    0.18,
+    0.38
+  ],
+  "wrapper": {
+    "position": [
+      0,
+      0.002,
+      0
+    ],
+    "quaternion": [
+      -0.697801947593689,
+      -0.11433462798595428,
+      -0.11433462798595428,
+      0.697801947593689
+    ],
+    "scale": [
+      0.766130268573761,
+      0.766130268573761,
+      0.7661303281784058
+    ]
+  },
+  "minVisibleAimDot": 0.9975640628785436,
+  "minAxisDot": 0.9999999999999971,
+  "minLocalEffectVertexY": 0.0020000004162399336,
+  "minWorldMountScale": 0.7661301114587109,
+  "maxWorldMountScale": 0.766130384788674,
+  "scaleExplanation": "Original fit mount scale is retained (three Float32 components differ by ~6e-8). It is effectively uniform to exporter precision; inherited skeleton/socket scales include small source float noise. Effect root retains intended authored nonuniform scale animation.",
+  "limits": [
+    "Independent attachment simulation; renderer must separately show same source clone, mapping, times and per-frame transforms",
+    "Finite sampling of VFX vertices is not a continuous proof",
+    "Mount is visibility-gated on [fire,fire+.2), effect time is clamped t-fire; no Shoot event track or gameplay event integration is claimed"
+  ]
+}

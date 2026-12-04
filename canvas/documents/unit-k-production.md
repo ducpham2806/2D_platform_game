@@ -53,3 +53,7 @@ Runtime yêu cầu đúng bảy tên `Idle`, `Run`, `Jump`, `Fall`, `Land`, `Das
 4. Chỉ thay runtime sau khi ứng viên qua các bước trên. G1 chơi thử vẫn giữ quy trình hiện hành.
 
 Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/provenance.json) · [checksum](../../05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/SHA256SUMS.txt). Tệp tham chiếu nhà cung cấp: `docs/3d-providers.md`, `src/daemon/tripo-provider.ts`, `src/shared/model3d-operations.ts` trong repo OhMyGame tại commit đã ghim. Chưa có xác nhận API trực tiếp hoặc chi phí từ tài khoản.
+
+## Variant local bổ sung Shoot
+
+[ST-22-50](../../04-Dev-Plan/qa/ST-22-50/README.md) có variant nháp từ rig phục hồi với Shoot author local và preview MuzzleBurst, giữ nguồn/clip cũ. Variant này có 5/7 tên clip runtime, còn Fall/Land; các bước/preset Tripo ở trên vẫn chưa chạy. Không xem kiểm kỹ thuật của variant là nghiệm thu Tripo, tạo hình, gameplay hoặc G1.

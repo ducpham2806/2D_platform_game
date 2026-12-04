@@ -272,6 +272,70 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-49/README.md"
       }
+    },
+    {
+      "id": "unit-k-shoot-model",
+      "type": "asset",
+      "title": "Unit-K · Shoot nháp · 9 clip",
+      "description": "Thêm Shoot author local, giữ nguyên tám clip cũ và mesh/rig. Model không có VFX geometry. Còn thiếu Fall/Land; chưa duyệt mỹ thuật/gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-shoot-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-shoot-preview",
+      "type": "asset",
+      "title": "Shoot + MuzzleBurst · preview nháp",
+      "description": "Preview hai góc ở 1×/0,25×; fire 0,18 s, flash trong [0,18;0,38). Đã kiểm event/socket/timeline, timing chưa là nhịp game.",
+      "data": {
+        "assetId": "unit-k-shoot-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-shoot-flash-frame",
+      "type": "asset",
+      "title": "Shoot · gần đỉnh chớp nòng",
+      "description": "Khung WebGL đã xem: pháo nâng về trước, chớp nguồn gắn theo Muzzle. Bằng chứng review asset, không phải gameplay.",
+      "data": {
+        "assetId": "unit-k-shoot-flash-frame",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-shoot-side-frame",
+      "type": "asset",
+      "title": "Shoot · góc ngang lúc recoil",
+      "description": "Khung WebGL đã xem: recoil nhẹ, chớp bám nòng; chân/thân giữ Idle0. Chưa nghiệm thu mỹ thuật hoặc nhịp thời gian thực.",
+      "data": {
+        "assetId": "unit-k-shoot-side-frame",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "shoot-authoring-recipe",
+      "type": "file",
+      "title": "Builder + controls Shoot nháp",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/build-shoot.mjs"
+      }
+    },
+    {
+      "id": "shoot-art-events",
+      "type": "file",
+      "title": "Lịch fire/flash chỉ cho art preview",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json"
+      }
+    },
+    {
+      "id": "shoot-review",
+      "type": "file",
+      "title": "625 kiểm asset + socket/media + giới hạn",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-50/README.md"
+      }
     }
   ],
   "edges": []

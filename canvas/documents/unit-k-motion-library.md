@@ -27,3 +27,9 @@ Bản sao tạo góc gãy vận tốc mới ở Jump ~29,167 ms và Pose_Check ~
 Đánh đổi so với nguồn: foot world lệch tối đa 4,198°, ankle XZ 4,745 mm, trong phạm vi thử nghiệm 5°/5 mm. Sáu curve được làm mượt toàn clip; không giữ mọi interior LINEAR/airborne. Raw endpoint giữ nguyên, gap skin do normalization tối đa 0,124 µm. Các mesh/rig/306 sampler khác và sáu clip còn lại bất biến.
 
 Recipe có controls đóng băng và dựng lại đúng SHA; solver refit dừng ở 180 evaluations, không có chứng chỉ tối ưu. Hai video và bốn sheet đã kiểm cho review nháp. Cần duyệt mỹ thuật/nhịp/blend và bổ sung đúng Fall/Land/Shoot trước runtime; G1 và Tripo vẫn riêng.
+
+## Shoot mới · model nháp chín clip
+
+[ST-22-50](../../04-Dev-Plan/qa/ST-22-50/README.md) thêm Shoot thật, giữ nguyên tám clip của bản smooth. Chỉ hai rotation tay phải chuyển động; thân/chân cố định Idle0, đủ 39 TRS channels. Preview raise/aim/fire/recoil/recover 0,6 s, fire 0,18 s; MuzzleBurst nguồn chỉ hiện [0,18;0,38), bám socket 2 mm theo +Y Muzzle.
+
+625 kiểm asset, chín kiểm socket và đối chiếu 428 frame/8 still đạt; có mixer crossfade chẩn đoán cụ thể. Còn thiếu đúng Fall/Land trong variant mới, các variant cũ không bị sửa. C1/aim/độ bám socket chưa duyệt nhịp mỹ thuật/gameplay; timing chưa là cadence game. Giữ DRAFT, chưa thay Kai runtime hoặc chấp nhận tạo hình/G1.

@@ -1,0 +1,49 @@
+{
+  "status": "PASS_ALL_REPORTED_FRAME_SOURCE_MATH",
+  "threeRevision": "170",
+  "characterSha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+  "fitSha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+  "eventsSha256": "14b41ccbe2ec8b5e575cb6fcfba4c7974d4298216403369f6072c5685bba38c4",
+  "frameCount": 428,
+  "sampleCount": 8,
+  "visibleFrameAndSampleCount": 123,
+  "maximumErrors": {
+    "muzzle": 0,
+    "anchor": 0,
+    "muzzleForward": 0,
+    "mountForward": 0,
+    "fxScale": 0,
+    "forwardOffsetM": 0,
+    "lateralOffsetM": 0,
+    "mountAxisDot": 0,
+    "aimDotZ": 0,
+    "fxTime": 0
+  },
+  "minVisibleAimDot": 0.9975640628785436,
+  "minAxisDot": 0.9999999999999973,
+  "maxMountLocalScaleChange": 0,
+  "mountLocal": {
+    "position": [
+      0,
+      0.002,
+      0
+    ],
+    "quaternion": [
+      -0.697801947593689,
+      -0.11433462798595428,
+      -0.11433462798595428,
+      0.697801947593689
+    ],
+    "scale": [
+      0.766130268573761,
+      0.766130268573761,
+      0.7661303281784058
+    ]
+  },
+  "method": "Independent GLTFLoader source evaluation/FK and direct original MuzzleBurst track interpolation for every reported movie frame plus eight stills. Actor source pose is restored independently for each time, source wrapper quaternion/scale retained and position set to exact2mm. Each reported muzzle/anchor/forward/axis/scale/timing quantity must agree to1e-12; this is a numeric consistency bound, not an art threshold.",
+  "limits": [
+    "Frame report numbers are crosschecked independently, not a proof of encoded pixel content",
+    "Separate decoded-frame checks provide sampled image/time evidence",
+    "Visibility and FX time are preview metadata; no gameplay event integration"
+  ]
+}

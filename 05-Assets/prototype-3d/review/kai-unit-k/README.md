@@ -31,3 +31,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Review nhịp chuyển động](../../../../04-Dev-Plan/qa/ST-22-48/README.md) có video nhiều góc và trang xem local. Số đo cho thấy bản sao IK có góc gãy vận tốc mới; cần chỉnh profile trước khi nâng trạng thái animation.
 
 [Bản sao curve C1](smooth-motion-study/README.md) giảm đỉnh vận tốc của sáu rotation chân, có 138 kiểm độc lập và đánh đổi góc/XZ được ghi rõ. Giữ nháp; không thay Kai runtime.
+
+[Variant có Shoot mới](shoot-motion-study/README.md) bổ sung nhịp nâng/nhắm/bắn/giật/trả về Idle trên bản sao, giữ tám clip cũ. Preview chớp nòng và kiểm mixer/socket đi kèm; còn Fall/Land và nghiệm thu mỹ thuật/gameplay.

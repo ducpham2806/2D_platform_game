@@ -242,6 +242,43 @@
       "name": "Jump takeoff · chuỗi ảnh bản sao mới",
       "path": "04-Dev-Plan/qa/ST-22-49/media/jump-takeoff-sequence.png",
       "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới."
+    },
+    "unit-k-shoot-model": {
+      "name": "Unit-K · Shoot nháp · 9 clip",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/Unit-K-Shoot-draft.glb",
+      "description": "Thêm Shoot author local, giữ nguyên tám clip cũ và mesh/rig. Model không có VFX geometry. Còn thiếu Fall/Land; chưa duyệt mỹ thuật/gameplay/G1.",
+      "model3d": {
+        "triangles": 3626,
+        "textured": false,
+        "rigged": true,
+        "animations": [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand",
+          "Shoot"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-shoot-preview": {
+      "name": "Shoot + MuzzleBurst · preview nháp",
+      "path": "04-Dev-Plan/qa/ST-22-50/media/shoot-vfx-preview.mp4",
+      "description": "Preview hai góc ở 1×/0,25×; fire 0,18 s, flash trong [0,18;0,38). Đã kiểm event/socket/timeline, timing chưa là nhịp game."
+    },
+    "unit-k-shoot-flash-frame": {
+      "name": "Shoot · gần đỉnh chớp nòng",
+      "path": "04-Dev-Plan/qa/ST-22-50/media/frames/burst-peak.png",
+      "description": "Khung WebGL đã xem: pháo nâng về trước, chớp nguồn gắn theo Muzzle. Bằng chứng review asset, không phải gameplay."
+    },
+    "unit-k-shoot-side-frame": {
+      "name": "Shoot · góc ngang lúc recoil",
+      "path": "04-Dev-Plan/qa/ST-22-50/media/frames/recoil.png",
+      "description": "Khung WebGL đã xem: recoil nhẹ, chớp bám nòng; chân/thân giữ Idle0. Chưa nghiệm thu mỹ thuật hoặc nhịp thời gian thực."
     }
   }
 }
