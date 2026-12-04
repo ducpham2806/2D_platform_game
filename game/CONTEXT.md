@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ source/clip/study riêng. [ST-22-55](../04-Dev-Plan/qa/ST-22-55/README.md) retime Land, plant/end trễ0,21s. [ST-22-58](../04-Dev-Plan/qa/ST-22-58/README.md) nối hai quaternion tay giữ C0 trong mẫu, xong trước aim/fire. [ST-22-59](../04-Dev-Plan/qa/ST-22-59/README.md) audit91kiểm/34profile: Muzzle velocity gap default0,307/rapid8,290m/s dù jump0; chưa giữ vận tốc. Marker body/feet theo base; không đo toàn skin velocity. Chỉ diagnostic/plot, motion/GLB/runtime giữ nguyên. Vận tốc/C1, contact/mỹ thuật/nhịp/fullstate/G1 còn chờ.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ source/clip/study riêng. [ST-22-59](../04-Dev-Plan/qa/ST-22-59/README.md) đo pose-only velocity gap default0,307/rapid8,290m/s. [ST-22-60](../04-Dev-Plan/qa/ST-22-60/README.md) candidate dự đoán từ outgoing angular velocity:288kiểm/55profile; default gap2,736e−5m/s, rapid≤1,932e−5m/s, cut/body/selectedskin/feet/nativeaimfire giữ trong mẫu. Rapid arc khác control345mm; hai video mới có raw/encoded/sampled review. Chỉ adapter review nhiều rig, GLB/runtime giữ nguyên. Arc/mỹ thuật/contact/C1/fullstate/G1 chưa duyệt.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

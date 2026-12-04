@@ -902,6 +902,80 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-59/README.md"
       }
+    },
+    {
+      "id": "unit-k-velocity-carry-default",
+      "type": "asset",
+      "title": "Shoot velocity carry · default candidate",
+      "description": "Preview mới pose-only trái/velocity candidate phải, default A0,24/B0,44; outgoing angular prediction giữ finite velocity tốt hơn trong mẫu. Không nghiệm thu C1/art/runtime/G1.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-default",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-rapid",
+      "type": "asset",
+      "title": "Shoot velocity carry · rapid candidate",
+      "description": "Preview mới A0,24/B0,28/C0,32; candidate lấy pose/velocity đã sửa recursively, source clocks/aim/fire/VFX giữ nguyên. Arc thay đổi đáng kể, chưa chọn policy.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-rapid",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-default-mid",
+      "type": "asset",
+      "title": "Shoot · giữa bridge default",
+      "description": "Mẫu WebGL đã xem tại0,5s: cùng body/base và flashOFF, candidate prediction có captured omega riêng; native beta và carry alpha tách trường.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-default-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-rapid-arc",
+      "type": "asset",
+      "title": "Shoot · rapid trajectory witness345mm",
+      "description": "Exact WebGL đã xem tại0,35s: Muzzle hai mode cách345,121mm do lịch sử/arc khác; đây không là C0 gap của candidate. Body/feet theo base, flashOFF.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-rapid-arc",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-rapid-burst",
+      "type": "asset",
+      "title": "Shoot · native burst sau velocity carry",
+      "description": "Mẫu WebGL đã xem: bridge đã hết trước aim/fire, cả hai panel cùng native shot/MuzzleBurst hiện tại. Không thêm damage/projectile/audio hoặc thay runtime.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-rapid-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "velocity-carry-player",
+      "type": "file",
+      "title": "Adapter velocity-aware · finite candidate",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs"
+      }
+    },
+    {
+      "id": "velocity-carry-recipe",
+      "type": "file",
+      "title": "Recipe · capture step, controls và preview cases",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-scenarios.json"
+      }
+    },
+    {
+      "id": "velocity-carry-review",
+      "type": "file",
+      "title": "Raw/integrity/media evidence và arc tradeoff",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-60/README.md"
+      }
     }
   ],
   "edges": []

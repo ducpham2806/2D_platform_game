@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Lượt giờ · Candidate giữ pose và vận tốc góc Shoot
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `7fdb1e3`, PR #18; Git sạch, không agent chạy lúc đầu; fetch origin không lệch.
+- **Mục tiêu:** giảm finite velocity mismatch tại cut, giữ body/base/native aim/fire; không đưa vào runtime/G1.
+- **OWR:** Worker adapter/CLI/guard, Reviewer raw/core/all rows/integrity, Reviewer media, Orchestrator reproduction/render/canvas/integration; scratch tách.
+- **Đã làm:** reuse frozen58 topology/controls và57/56/55/math59; recursive raw pose+omega từ left stencil, adaptive h≤outgoingAge/4, prediction Exp(omega*age) rồi quintic sang native.
+- **Core:**288kiểm/55profile/90seam;7.560pose+7.560metric (actual/base),116ledger đối chiếu; cutskin/Muzzle/protected6216/11joint/selected600feet/nativeaimfire0 trong mẫu.
+- **Velocity:** default2,735612e−5m/s vsold0,3073; rapidB6,634054e−6/C1,931988e−5 vsold8,2899/1,7352 ở h1/15360; không general C1.
+- **Precision:** raw dense joint/socket81,205nm/matrix1,185e−7; finite velocity residual3,874e−11m/s/angular3,617e−11rad/s, khác remaining gap.
+- **Đánh đổi:** raw integrity18.809mẫu xác nhận rapid arc lệch oldcontrol345,121mm tạiC/t0,35s; hypotheticalprediction1,73658rad/minunitdot0,912767, chưa art/contact acceptance.
+- **VFX/preview:** hai movie mới1.054frame+39still,2.186panelposes/7.610actorstates; raw quaternion/socket/FX/encodedPTS/sampledvisual đạt, flash cũ vẫn tắt.
+- **Bảo toàn/tái lập:** source/tracks/defaultTRS/helper cũ/năm GLB giữ hash; parent JSON/hai gzip/ledger byte-exact,12repro/guardchecks.
+- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
+- **Bàn giao:**[QA ST-22-60](qa/ST-22-60/README.md), Story/kế hoạch/CONTEXT/canvas ba board/77media; cóstamp/checksum, PR DRAFT.
+- **Chặn:** catalog3D0/cloud cần đăng nhập; chưa model/rig Tripo mới, không generation/balance/credit/mua gói.
+- **Tiếp theo:** review/giảm rapid arc deviation trong context trước chọn window/policy; fullstate/contact/mỹ thuật/runtime/perf/G1 còn chờ.
+
 ## 2026-12-04: Lượt giờ · Đo vận tốc qua Shoot retrigger
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `d03ac1b`, PR #18; Git sạch, không agent chạy lúc đầu, fetch origin không lệch.
@@ -58,20 +75,3 @@ Mẫu:
 - **Bàn giao:**[QA ST-22-58](qa/ST-22-58/README.md), Story/kế hoạch/CONTEXT/canvas ba board/69media; PR còn DRAFT.
 - **Chặn:** catalog3D0/cloud cần đăng nhập; không generation/balance/credit/mua gói, chưa model/rig Tripo mới đúng concept.
 - **Tiếp theo:** đo vận tốc tay tại seam và thử trong context; C0 không bảo đảm vận tốc/C1, mỹ thuật/contact/full-state cancellation/runtime/G1 còn chờ.
-
-## 2026-12-04: Lượt giờ · Shoot retrigger và VFX theo active rig
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `8391027`, PR #18; Git sạch/không có tác vụ chạy lúc đầu, fetch origin không lệch.
-- **Mục tiêu:** so restart/queue cho hai request Shoot trong Fall→Land; art review riêng, không mở gameplay phụ thuộc G1.
-- **OWR:** Worker planner/adapter, Reviewer core/raw CSV, Reviewer media, Orchestrator reproduction/render/canvas/tích hợp; write set tách scratch.
-- **Đã làm:** reuse frozen overlay/clock, clone một base+mỗi request từ defaults nguyên; global clocks, chỉ active rig/mount hiện.
-- **Biên/event:** ID/time idempotence/conflict/tie, replacement-before-fire; ledger giữ suppressed, intervals(a,b], seek không dispatch/đổi advance cursor.
-- **Core:**88kiểm/16profile;6.648pose riêng và7.064Workerrows+32eventrows kiểm raw độc lập;11joint/600feet theo base,6.216protectedskin tại16cut drift0.
-- **Đánh đổi:** restart worst skinjump590,110mm/Muzzle559,159mm tại same-time cut; queuegap0 nhưng B default trễ0,400000024s. Chưa chọn weapon policy.
-- **Precision:** raw core maxbone≈29,760nm/matrix≈1,185e−7, không nhầm với actualprotected-base0; CSV maxMuzzle≈0,441nm/foot≈1,624e−15m.
-- **Preview:**692frame/11,533333s+19still×2;1.422panelpose/4.266actorstate/socket/FX và encodedPTS/sampledvisual kiểm độc lập; chưa continuous mỹ thuật/contact.
-- **Bảo toàn/tái lập:** helper77a7265…24ef/recipe0a3e211…779a; sourceGLB/five runtime giữ hash; parent audit/gzip/events byte-exact,12repro/guardchecks.
-- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
-- **Bàn giao:**[QA ST-22-57](qa/ST-22-57/README.md), Story/kế hoạch/CONTEXT/canvas ba board/65media; có stamp/checksum. PR vẫn DRAFT.
-- **Chặn:** catalog3D0/cloudsign-in-required; không generation/balance/mua gói, chưa model/rig Tripo mới đúng concept.
-- **Tiếp theo:** thử nối pose tay hiện tại vào shot mới để giảm restartjump, giữ body/clock/event/VFX; full-state cancellation/contact/nhịp/G1 còn chờ.

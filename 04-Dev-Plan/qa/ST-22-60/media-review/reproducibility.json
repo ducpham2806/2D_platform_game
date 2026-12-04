@@ -1,0 +1,26 @@
+{
+  "status": "PASS_BOTH_CASE_MATH_JSON_CSV_BYTE_REPRODUCTION",
+  "checks": [
+    {
+      "path": "default/render-math-verification.json",
+      "sha256": "4816e1035e73cd9ff089b68b932b6e6cf22e477919ba663d5540ee9963109f09",
+      "byteIdenticalOnIndependentRerun": true
+    },
+    {
+      "path": "default/render-math-verification.csv",
+      "sha256": "f9f71e69398e265947ad24d588f3c5414d4defbbd01171dfd54ac2c2bd51f90e",
+      "byteIdenticalOnIndependentRerun": true
+    },
+    {
+      "path": "rapid/render-math-verification.json",
+      "sha256": "85f931304593874057690f019a0a2b45328120e5bb744f7ded8145b5adcffed6",
+      "byteIdenticalOnIndependentRerun": true
+    },
+    {
+      "path": "rapid/render-math-verification.csv",
+      "sha256": "47ab5fb448289abba7c0fbdc45bae975d7076f3a7ee09b996deddd39ab6c2cb5",
+      "byteIdenticalOnIndependentRerun": true
+    }
+  ],
+  "scope": "Fresh verifier processes over frozen raw GLBs and render reports; no media rerender or encoded verification repetition."
+}

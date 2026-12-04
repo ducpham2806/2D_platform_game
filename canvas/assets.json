@@ -510,6 +510,31 @@
       "name": "Diagnostic ·24grid ở h nhỏ nhất",
       "path": "04-Dev-Plan/qa/ST-22-59/plots/grid-finest-velocity.png",
       "description": "Biểu đồ đã mở: cut/bridge-end và local angular gap tách đơn vị m/s/rad/s. Chỉ finite diagnostic; raw source/boundary flags giữ riêng, chưa C1/contact/gameplay."
+    },
+    "unit-k-velocity-carry-default": {
+      "name": "Shoot velocity carry · default candidate",
+      "path": "04-Dev-Plan/qa/ST-22-60/media/default/shoot-velocity-carry-vfx.mp4",
+      "description": "Preview mới pose-only trái/velocity candidate phải, default A0,24/B0,44; outgoing angular prediction giữ finite velocity tốt hơn trong mẫu. Không nghiệm thu C1/art/runtime/G1."
+    },
+    "unit-k-velocity-carry-rapid": {
+      "name": "Shoot velocity carry · rapid candidate",
+      "path": "04-Dev-Plan/qa/ST-22-60/media/rapid/shoot-velocity-carry-vfx.mp4",
+      "description": "Preview mới A0,24/B0,28/C0,32; candidate lấy pose/velocity đã sửa recursively, source clocks/aim/fire/VFX giữ nguyên. Arc thay đổi đáng kể, chưa chọn policy."
+    },
+    "unit-k-velocity-carry-default-mid": {
+      "name": "Shoot · giữa bridge default",
+      "path": "04-Dev-Plan/qa/ST-22-60/media/default/frames/last-bridge-mid.png",
+      "description": "Mẫu WebGL đã xem tại0,5s: cùng body/base và flashOFF, candidate prediction có captured omega riêng; native beta và carry alpha tách trường."
+    },
+    "unit-k-velocity-carry-rapid-arc": {
+      "name": "Shoot · rapid trajectory witness345mm",
+      "path": "04-Dev-Plan/qa/ST-22-60/media/rapid/frames/last-bridge-quarter.png",
+      "description": "Exact WebGL đã xem tại0,35s: Muzzle hai mode cách345,121mm do lịch sử/arc khác; đây không là C0 gap của candidate. Body/feet theo base, flashOFF."
+    },
+    "unit-k-velocity-carry-rapid-burst": {
+      "name": "Shoot · native burst sau velocity carry",
+      "path": "04-Dev-Plan/qa/ST-22-60/media/rapid/frames/last-burst.png",
+      "description": "Mẫu WebGL đã xem: bridge đã hết trước aim/fire, cả hai panel cùng native shot/MuzzleBurst hiện tại. Không thêm damage/projectile/audio hoặc thay runtime."
     }
   }
 }

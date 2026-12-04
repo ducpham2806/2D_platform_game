@@ -18,3 +18,5 @@
 - [ ] Candidate mang vận tốc outgoing, native source knots/độ mượt/contact/aim trong context; art/runtime/G1.
 
 [Bằng chứng và giới hạn](../qa/ST-22-59/README.md). Reviewed by independent core/plot Reviewer, Orchestrator integration. Quyết định riêng của AI: diagnostic second-order stencil với7h, không chọn threshold tự nghiệm thu mỹ thuật/C1 hoặc thay weapon cadence. Tripo mới chờ provider.
+
+Tiếp nối: [ST-22-60](ST-22-60-unit-k-velocity-carry.md) candidate giữ pose/ước lượng vận tốc góc, giảm finite mismatch nhưng đổi rapid arc đáng kể; chưa universal C1/art acceptance.

@@ -81,3 +81,7 @@ Preview476frame/14still×2 có MuzzleBurst nguồn dưới Muzzle đang chuyển
 ## Velocity audit · pose liền chưa là vận tốc liền
 
 [ST-22-59](../../04-Dev-Plan/qa/ST-22-59/README.md) đo trên nguyên ST58:91kiểm/34profile/51seam/7h,4.284pose+4.284metric rows và72ledger đối chiếu raw độc lập. Muzzle jump0 nhưng velocity gap default0,307m/s, rapid B8,290/C1,735m/s. Ba biểu đồ có PNG/SVG/hash; × đen là potential boundary crossing, không phải nghiệm thu C1. Marker body/feet theo base; không kiểm toàn skin velocity. Motion/video/GLB/runtime cũ giữ nguyên, provider Tripo còn chờ; tiếp theo thử nối mang cả pose và vận tốc outgoing, trước art/contact/G1.
+
+## Velocity carry · candidate giữ outgoing pose và vận tốc góc
+
+[ST-22-60](../../04-Dev-Plan/qa/ST-22-60/README.md) thêm constant angular prediction/quintic blend, tái dùng frozen factories và native aim/fire. 288kiểm/55profile; finite Muzzle gap default2,736e−5m/s, rapid6,634e−6/1,932e−5m/s. Selected body/skin/feet/cut/aimfire bảo toàn trong mẫu; raw integrity18.809mẫu giữ tradeoff rapid arc khác oldcontrol345,121mm tại0,35s. Hai video default/rapid mới có1.054frame/39still, raw/encoded/sampled review; chưa natural motion/C1/contact/runtime/G1. Model/GLB cũ nguyên hash, Tripo mới chờ provider.

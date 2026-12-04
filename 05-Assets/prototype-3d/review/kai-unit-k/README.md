@@ -51,3 +51,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Pose carry study](pose-carry-study/README.md) giữ pose tay tại cut rồi chuyển dần sang live shot mới; [QA ST-22-58](../../../../04-Dev-Plan/qa/ST-22-58/README.md) kiểm C0, giữ global base và fire/VFX nguồn. Không bảo đảm vận tốc/C1, không chọn policy/runtime hoặc tạo/sửa GLB.
 
 [Velocity audit](velocity-audit/README.md) đo nguyên pose carry ST58 bằng finite branch derivatives; [QA ST-22-59](../../../../04-Dev-Plan/qa/ST-22-59/README.md) có raw trace/ba biểu đồ. Default Muzzle mismatch0,307m/s, rapid8,290m/s dù cut jump0: chưa giữ vận tốc/C1. Không đổi motion/model/runtime.
+
+[Velocity carry candidate](velocity-carry-study/README.md) thêm angular prediction từ outgoing pose/velocity; [QA ST-22-60](../../../../04-Dev-Plan/qa/ST-22-60/README.md) có default/rapid preview mới. Finite gap giảm rõ nhưng rapid arc lệch control345mm, chưa art/C1/runtime/G1; source GLB giữ nguyên.
