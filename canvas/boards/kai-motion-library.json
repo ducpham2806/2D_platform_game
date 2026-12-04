@@ -592,6 +592,70 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-54/README.md"
       }
+    },
+    {
+      "id": "unit-k-retimed-preview",
+      "type": "asset",
+      "title": "Land retiming · cùng fade dài, clock target khác",
+      "description": "Trái unretimed/phải retimed; cùng phase0,6/fade0,36/linear và GLB. Custom target-clock; plant/end muộn0,21s. Không đổi runtime hoặc nghiệm thu contact/G1.",
+      "data": {
+        "assetId": "unit-k-retimed-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-retime-floor-witness",
+      "type": "asset",
+      "title": "Blend · mẫu dip sàn cũ và retimed",
+      "description": "Mẫu WebGL đã xem tại elapsed0,266667s: baseline chân phải−7,594mm, retimed+25,477mm. Dip xảy ra trước plant cũ; đây là witness hữu hạn trong video.",
+      "data": {
+        "assetId": "unit-k-retime-floor-witness",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-retime-plant",
+      "type": "asset",
+      "title": "Land · mốc plant retimed đến muộn",
+      "description": "Mẫu WebGL đã xem: assetplant0,3s tại elapsed0,51s bên retimed; source đã hết weight. Không chứng minh world support/contact hoặc nhịp mỹ thuật.",
+      "data": {
+        "assetId": "unit-k-retime-plant",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-retime-catchup",
+      "type": "asset",
+      "title": "Land · hết pha hồi tốc độ target",
+      "description": "Exact-time still ở cuối catch-up tốc độ target. Xem cùng clocks/timescale và đánh đổi hồi tư thế lâu hơn; chưa là gameplay policy.",
+      "data": {
+        "assetId": "unit-k-retime-catchup",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "retime-player",
+      "type": "file",
+      "title": "Helper review: clock target trước/sau fade",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs"
+      }
+    },
+    {
+      "id": "retime-scenarios",
+      "type": "file",
+      "title": "Recipe retiming và baseline giữ nguyên",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retime-scenarios.json"
+      }
+    },
+    {
+      "id": "retime-review",
+      "type": "file",
+      "title": "Review độc lập retiming/floor/event",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-55/README.md"
+      }
     }
   ],
   "edges": []

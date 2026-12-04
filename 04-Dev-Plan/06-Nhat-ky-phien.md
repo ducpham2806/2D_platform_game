@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Lượt giờ · Retiming Land sau fade dài
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `f3eabd0`, PR #18; môi trường khởi động lại đã sẵn sàng, Git sạch/không có agent chạy lúc bắt đầu.
+- **Mục tiêu:** xử lý tám ca dip/overlap plant bằng target clock riêng; không sửa source GLB/runtime/state machine/G1.
+- **OWR:** Worker clock/diagnostics; Reviewer core/raw data; Reviewer media; Orchestrator reproduction/render/canvas/tích hợp.
+- **Đã làm:** giữ fade/envelope/source Fall đang chạy; Land giới hạn clock tại fade end0,18s, rồi quintic catch-up0,12s về1×.
+- **Đánh đổi:** fade0,36s giữ nguyên; plantasset0,3→elapsed0,51s, LandEND0,6→0,81s, trễ0,21s. Preset ngắn giữ pose chính xác.
+- **Review:** 97 kiểm độc lập đạt;32 retimed qua bound sàn/giữ chân hữu hạn, tám baseline dài lỗi vẫn lưu. Đã đối chiếu mọi29.024 dòng CSV Worker.
+- **Số đo:** postplant drift1,370681µm, minfoot~−0,218451µm, rootdrift0/segmentdelta0,323032µm; không nghiệm thu world contact/continuous extrema.
+- **Causal nuance:** dip cũ có trước plant; coredenserworst−7,595254mm@.267188s, sampledvideowitness−7,593749mm@.266667s. Retiming trì hoãn tiếp cận, không chỉ dời nhãn event.
+- **Clock/mixer:**448pose rawcalibration,13.152mẫu incremental gap~1,876e−15m,792shortposes skin gap0, clamp486mẫu/một event. Custom retiming không là nativewarpfalse tương đương.
+- **Lỗi đã sửa:** metadata intervalscale baseline thiếu nay ghi1 khi t≥0/N-A pre-roll; tách interval/requested/effectiveTS/clamp getters. TraceWorker/core nénlossless với raw/gzipSHA.
+- **Preview:**466frame/7,766667s/60fps+12still×2=956mixedpose khớp math/clock/event; PTS/encoded/sampled visual đạt, hai panel cùng source/fade/weights, offset0.
+- **Tái lập / kiểm:** parent audit/gzip/events byte-exact, chín guard/repro đạt;890test/77file, lint/format/build/docs-check/assets-check/native/publicMCP đạt; source/năm runtimeGLB giữ nguyên.
+- **Bàn giao / chặn:**[QA ST-22-55](qa/ST-22-55/README.md), Story/kế hoạch/CONTEXT/canvas ba board/57media. Catalog3D vẫn0; không generation/balance/mua gói, chưa có Tripo model mới đúng concept.
+- **Tiếp theo:** duyệt latency/nhịp và interrupted transitions trong context trước runtime; contact/mỹ thuật/gameplay/G1 còn chờ.
+
 ## 2026-12-04: Lượt giờ · Blend Fall đang chạy sang Land
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `3deba57`, PR #18; repo sạch, không có agent đang chạy khi bắt đầu.
@@ -58,20 +75,3 @@ Mẫu:
 - **Bàn giao / kiểm:** [QA ST-22-53](qa/ST-22-53/README.md), Story/kế hoạch/CONTEXT/canvas; ba board/49media. 890test/77file, lint/format/build/docs-check/assets-check, native/MCP đạt.
 - **Điểm chặn:** catalog3D rỗng; không generation/balance/mua gói. Target-lock hữu hạn chưa là world contact/mỹ thuật/gameplay/G1; model mới đúng concept vẫn chờ Tripo.
 - **Tiếp theo:** review nhịp trước/sau event và moving-source blend trong bối cảnh dùng; chưa thay Kai runtime hoặc chốt G1.
-
-## 2026-12-04: Lượt giờ · Land Kai recovery nháp
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `c7f76ca`, PR #18; repo sạch/không có agent đang chạy lúc bắt đầu; lượt lịch kế tiếp tiếp tục cùng task, không mở việc chồng.
-- **Mục tiêu:** author Land riêng từ Fall0 về Idle0, giữ source/runtime và phạm vi G1.
-- **OWR:** Worker author/verify/DCC; Reviewer core/mixer; Reviewer media; Orchestrator dựng lại/render/canvas và tích hợp.
-- **Đã làm:** GLB 11 clip, Land0,45s/39TRS/13joints/65knots; root identity, pelvis nhún25mm, foot target và two-bone IK đóng băng.
-- **Bảo toàn:** mười raw animation JSON/data, 496 accessor, BIN prefix467.936byte và mesh/skin/bind/hierarchy nguồn nguyên vẹn; runtime giữ nguyên.
-- **Quyết định:** Arm.L endpoint đảo dấu quaternion tương đương Idle0; không ép dấu raw gây spin. Đủ bảy tên clip chưa nghiệm thu chất lượng.
-- **Lỗi đã sửa:** nội suy thẳng gây dip17mm, thay bằng foot trajectories; dùng normalized atan2 tránh acos/tiny-delta nhiễu tốc độ.
-- **Review core:** 996 kiểm độc lập đạt; 986 pose dense +8.582 tinh chỉnh; min foot−0,172512µm, max segment delta0,331336µm, root drift0.
-- **Điểm nối:** gap Fall0→Land0 0,031248µm / LandEND→Idle0 0; clamp313mẫu. Fade0,12s từ bốn pha Fall paused được kiểm chẩn đoán, mismatch thô tới31,488mm không gọi duyệt blend.
-- **Preview:** 622frame/10,366667s/60fps +11still, source math/encoded timestamp và sampled visual được review; fixed offset0, không gravity/contact controller. Có bốn view Blender tại0,225s.
-- **Tái lập:** builder solverless dựng cùng SHA `c2906f…874`, controls/provenance tái lập và tám case build/reject đạt; source/five runtime SHA bất biến.
-- **Bàn giao / kiểm:** [QA ST-22-52](qa/ST-22-52/README.md), Story/kế hoạch/CONTEXT/canvas; ba board/45media. 890test/77file, lint/format/build/docs-check, native/MCP đạt.
-- **Điểm chặn:** catalog3D rỗng; không generation/balance/mua gói. Foot XZ recenter94,671/212,881mm chưa duyệt planted/contact; concept mesh, mỹ thuật/gameplay/G1 còn chờ.
-- **Tiếp theo:** review contact/slide và blend trong bối cảnh dùng, chờ Tripo provider/model đúng concept; chưa thay Kai runtime.

@@ -65,3 +65,5 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 [Pha giữ chân Land ST-22-53](../../04-Dev-Plan/qa/ST-22-53/README.md) có finite target-lock ở nửa sau trên variant riêng, còn đánh đổi nhịp thu chân. Không đổi model đúng concept, source, runtime hoặc nghiệm thu world contact/G1.
 
 [Moving-source blend ST-22-54](../../04-Dev-Plan/qa/ST-22-54/README.md) kiểm helper linear/quintic trên rig có sẵn. Tách 24 preset ngắn hữu hạn và tám ca overlap plant NEEDS WORK; chưa chọn thời gian state hoặc thay model đúng concept/runtime/G1.
+
+[Retiming ST-22-55](../../04-Dev-Plan/qa/ST-22-55/README.md) xử lý tám ca fade dài trên variant helper riêng bằng clock target chậm hơn; giữ requested fade, plant/recovery trễ0,21s. Chỉ nghiệm thu dữ liệu hữu hạn, chưa chọn policy runtime/contact/G1 hoặc có model đúng concept mới.

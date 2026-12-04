@@ -10,3 +10,5 @@
 - [ ] Xử lý/loại các ca overlap plant khỏi phương án dùng; duyệt nhịp, interrupted transitions và context gameplay trước runtime/G1.
 
 [Bằng chứng và giới hạn](../qa/ST-22-54/README.md). Hai panel dùng cùng source, clocks và camera; trái linear, phải quintic. Source GLB và năm GLB runtime giữ nguyên.
+
+Tiếp nối: [ST-22-55](ST-22-55-unit-k-retimed-blend.md) thêm clock target riêng để xử lý tám ca dài trong dải thử; baseline/helper ST-22-54 này giữ nguyên, không xóa kết quả NEEDS WORK.

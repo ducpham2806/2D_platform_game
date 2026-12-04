@@ -57,3 +57,9 @@ Net ankle XZ toàn clip vẫn 94,671 / 212,881 mm, đã chuyển về trước m
 [ST-22-54](../../04-Dev-Plan/qa/ST-22-54/README.md) thêm helper/recipe trên GLB cũ, không tạo model mới. Actual mixer so linear/quintic weights, source Fall tiếp tục chạy cả ở weight0. 108 kiểm implementation và 13.088 dòng dữ liệu đã đối chiếu độc lập; 24 preset ngắn đạt bound hữu hạn. **Tám fade 0,36 s NEEDS WORK** vì source còn weight qua plant và xuyên sàn (worst khoảng −7,594 mm).
 
 Preview hai panel dùng phase0,4/fade0,12; 392 frame +12 still×2 được kiểm math/encoded/sampled visual. Quintic giảm seam secant diagnostic trong preset, có peak envelope rate giữa fade1,875× linear; chưa duyệt nhịp hoặc world C1. Tám ca dài không nằm trong video. Giữ DRAFT, không thay GLB/runtime hoặc policy gameplay/G1.
+
+## Retiming Land · giữ fade dài, trì hoãn tiếp cận/plant
+
+[ST-22-55](../../04-Dev-Plan/qa/ST-22-55/README.md) thêm helper riêng, cùng requested fade/envelope và GLB. Với fade0,36s, Land clock chạy0,5× rồi catch-up trong0,12s; plant/end muộn0,21s. 32 preset retimed đạt floor/giữ chân hữu hạn; tám baseline lỗi của ST-22-54 vẫn được lưu, không đổi lịch sử.
+
+97 kiểm core và toàn bộ29.024 dòng Worker được đối chiếu độc lập. Dip baseline nặng nhất có cả trước plant cũ; preview witness cho phải−7,594mm cũ /+25,477mm retimed. Video466frame +12still×2panel được kiểm math/encoded/sampled visual. Đây là custom clock, không native warp=false tương đương; latency/nhịp/contact/gameplay/G1 chưa duyệt, runtime/model giữ nguyên.

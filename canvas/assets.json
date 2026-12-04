@@ -415,6 +415,26 @@
       "name": "Blend · Land target-lock sau fade ngắn",
       "path": "04-Dev-Plan/qa/ST-22-54/media/frames/plant.png",
       "description": "Mẫu WebGL đã xem tại mốc plant: source weight0, Land weight1. Đây là constraint asset, không phải tiếp đất trong gameplay."
+    },
+    "unit-k-retimed-preview": {
+      "name": "Land retiming · cùng fade dài, clock target khác",
+      "path": "04-Dev-Plan/qa/ST-22-55/media/retimed-fall-land.mp4",
+      "description": "Trái unretimed/phải retimed; cùng phase0,6/fade0,36/linear và GLB. Custom target-clock; plant/end muộn0,21s. Không đổi runtime hoặc nghiệm thu contact/G1."
+    },
+    "unit-k-retime-floor-witness": {
+      "name": "Blend · mẫu dip sàn cũ và retimed",
+      "path": "04-Dev-Plan/qa/ST-22-55/media/frames/sampled-floor-witness.png",
+      "description": "Mẫu WebGL đã xem tại elapsed0,266667s: baseline chân phải−7,594mm, retimed+25,477mm. Dip xảy ra trước plant cũ; đây là witness hữu hạn trong video."
+    },
+    "unit-k-retime-plant": {
+      "name": "Land · mốc plant retimed đến muộn",
+      "path": "04-Dev-Plan/qa/ST-22-55/media/frames/retimed-plant.png",
+      "description": "Mẫu WebGL đã xem: assetplant0,3s tại elapsed0,51s bên retimed; source đã hết weight. Không chứng minh world support/contact hoặc nhịp mỹ thuật."
+    },
+    "unit-k-retime-catchup": {
+      "name": "Land · hết pha hồi tốc độ target",
+      "path": "04-Dev-Plan/qa/ST-22-55/media/frames/catchup-end.png",
+      "description": "Exact-time still ở cuối catch-up tốc độ target. Xem cùng clocks/timescale và đánh đổi hồi tư thế lâu hơn; chưa là gameplay policy."
     }
   }
 }

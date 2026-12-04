@@ -1,0 +1,49 @@
+{
+  "status": "PASS_REPRODUCIBILITY_AND_PREWRITE_GUARDS",
+  "checks": [
+    {
+      "name": "Two byte-exact audit and CSV reproductions",
+      "passed": true,
+      "sha256": {
+        "retime-audit.json": "ec557f42c1a2529c9347c1722a16ecde28659bc70a11c8e89c298b5775aecc04",
+        "retime-metrics.csv.gz": "de3732fd97727ef53b671544b643b2ef07837145a88b2d9b94fbb448e28f3705",
+        "retime-events.csv": "05526f78cf58fefe61d6b93c24448ec4d8fb5a87e143aa7d25f0cb0ef7b4a5a0"
+      }
+    },
+    {
+      "name": "Repository root rejected",
+      "passed": true
+    },
+    {
+      "name": "Repository nested output rejected",
+      "passed": true
+    },
+    {
+      "name": "Filesystem root rejected",
+      "passed": true
+    },
+    {
+      "name": "Directory symlink into repository rejected",
+      "passed": true
+    },
+    {
+      "name": "Output-file symlink into source rejected",
+      "passed": true
+    },
+    {
+      "name": "Dangling output-file symlink rejected",
+      "passed": true
+    },
+    {
+      "name": "Changed frozen recipe rejected",
+      "passed": true
+    },
+    {
+      "name": "Changed frozen helper rejected",
+      "passed": true
+    }
+  ],
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceAfterSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "limits": "Verifies implementation reproducibility and protected paths; finite retimed preset passes are not art/contact/gameplay/G1 acceptance."
+}
