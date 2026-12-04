@@ -1,0 +1,32 @@
+{
+  "status": "TECHNICAL_PASS_DRAFT_REVIEW_ONLY",
+  "candidateSha256": "c2906fdf62c0cb1959ba88edaaba4c10dc10f5aeb542803ee093ef87208a4874",
+  "sourceSha256": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+  "runtimeKaiSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+  "builderSha256": "44fdab28d56feeba2c9d987fed1ae350a07486cefc028db552ad049b693a1692",
+  "frozenControlsSha256": "39eefa4e6a12e4b2eb51bf0b6ef767ee3ca885af810cea4538bd9bd03308aac6",
+  "coreReviewerSha256": "9ced335d297f74342f0172fb1ed31e815a3751d9cad97a287539c395b5e651d3",
+  "mediaMathReviewerSha256": "af8f8fe05addac08824afde908f43fba17c421325d9ac6920af2a978fec5eb96",
+  "rendererSha256": "3d66b25aa201fc2cf98eb8e3745b015c2dfa48a10bff36cd45155dc11164304a",
+  "technicalCoreChecks": 996,
+  "frames": 622,
+  "stills": 11,
+  "requiredClipNamesPresent": 7,
+  "sceneObjectRootFixed": true,
+  "localPelvisCushionM": 0.025,
+  "displayOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "ankleXZDisplacementM": [
+    0.09467093092528969,
+    0.21288083045161754
+  ],
+  "limits": [
+    "Required names are not asset art/contact/gameplay approval",
+    "Feet deliberately recover horizontally; no planted/contact acceptance",
+    "Paused-source phase fades are diagnostics, not runtime transition policy",
+    "No gravity/controller, new Tripo model or G1 acceptance"
+  ]
+}

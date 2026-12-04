@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[ST-22-46](../04-Dev-Plan/qa/ST-22-46/README.md) review tám clip nguồn, guard channel trùng có regression. [ST-22-49](../04-Dev-Plan/qa/ST-22-49/README.md) có sáu curve chân C1 local/đánh đổi góc-XZ; [ST-22-50](../04-Dev-Plan/qa/ST-22-50/README.md) thêm Shoot và preview MuzzleBurst. [ST-22-51](../04-Dev-Plan/qa/ST-22-51/README.md) thêm Fall loop root-fixed từ Jump END, 940 kiểm đạt; display offset không bake vào model. Variant nháp còn Land; mỹ thuật/contact/blend/gameplay/G1 chưa duyệt, runtime giữ nguyên.
+[ST-22-46](../04-Dev-Plan/qa/ST-22-46/README.md) review nguồn; [ST-22-49](../04-Dev-Plan/qa/ST-22-49/README.md) có curve chân C1 local. [ST-22-50](../04-Dev-Plan/qa/ST-22-50/README.md) thêm Shoot/MuzzleBurst, [ST-22-51](../04-Dev-Plan/qa/ST-22-51/README.md) thêm Fall loop. [ST-22-52](../04-Dev-Plan/qa/ST-22-52/README.md) thêm Land recovery: 996 kiểm core, root cố định, pelvis nhún 25 mm, còn slide chân. Đủ bảy tên clip chỉ trên variant nháp; contact/mỹ thuật/blend/gameplay/G1 chưa duyệt, runtime giữ nguyên.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

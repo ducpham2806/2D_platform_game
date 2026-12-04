@@ -35,3 +35,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Variant có Shoot mới](shoot-motion-study/README.md) bổ sung nhịp nâng/nhắm/bắn/giật/trả về Idle trên bản sao, giữ tám clip cũ. Preview chớp nòng và kiểm mixer/socket đi kèm; còn Fall/Land và nghiệm thu mỹ thuật/gameplay.
 
 [Variant Fall in-place](fall-motion-study/README.md) thêm loop mới nối từ Jump END, giữ chín clip cũ; có 940 kiểm độc lập và preview đặt root hiển thị cố định. Còn Land, art/contact/gameplay/G1.
+
+[Land recovery study](land-motion-study/README.md) thêm clip thứ mười một, giữ mười clip cũ; đủ bảy tên bắt buộc nhưng còn slide/contact/mỹ thuật/blend/G1. [QA ST-22-52](../../../../04-Dev-Plan/qa/ST-22-52/README.md).

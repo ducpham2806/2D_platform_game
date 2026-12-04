@@ -39,3 +39,9 @@ Recipe có controls đóng băng và dựng lại đúng SHA; solver refit dừn
 [ST-22-51](../../04-Dev-Plan/qa/ST-22-51/README.md) thêm Fall in-place thật từ Jump END, giữ chín clip cũ. Loop 0,8 s có tám rotation flex/brace nhỏ, 39 TRS/13 joints; mọi translation/scale và root/torso/forearm giữ reference. 940 kiểm độc lập đạt, endpoint gap tối đa 0,113425 µm, không trôi asset root.
 
 Preview Jump→hai vòng Fall có 728 frame/10 still khớp FK/skinning độc lập. Display group cố định +0,35 m để xem tư thế; không có gravity, world controller hoặc root descent. Variant mới có 6/7 tên clip bắt buộc, còn đúng Land. Giữ DRAFT, chưa duyệt nhịp mỹ thuật/contact/gameplay/G1.
+
+## Land mới · variant mười một clip
+
+[ST-22-52](../../04-Dev-Plan/qa/ST-22-52/README.md) thêm Land recovery 0,45 s từ Fall0 về Idle0, giữ nguyên mười clip cũ. Root identity, pelvis nhún 25 mm và đường đi bàn chân riêng; 996 kiểm core độc lập đạt. Endpoint skin gap so Fall0 0,031248 µm / so Idle0 0; còn recenter ankle XZ L94,671 / R212,881 mm, không nghiệm thu planted feet hoặc contact.
+
+Preview Fall→Land→Idle0 dùng offset0, không gravity/contact controller. Variant mới đủ bảy tên bắt buộc, nhưng vẫn DRAFT / REVIEW ONLY. Cần duyệt nhịp, slide, blend trong bối cảnh dùng và mỹ thuật/G1; không thay Kai runtime.

@@ -59,3 +59,5 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 [ST-22-50](../../04-Dev-Plan/qa/ST-22-50/README.md) có variant nháp từ rig phục hồi với Shoot author local và preview MuzzleBurst, giữ nguồn/clip cũ. Variant này có 5/7 tên clip runtime, còn Fall/Land; các bước/preset Tripo ở trên vẫn chưa chạy. Không xem kiểm kỹ thuật của variant là nghiệm thu Tripo, tạo hình, gameplay hoặc G1.
 
 [Variant Fall ST-22-51](../../04-Dev-Plan/qa/ST-22-51/README.md) tiếp tục trên bản sao Shoot: mười clip, 6/7 tên bắt buộc, còn Land. Đây là loop root-fixed local, không phải animation Tripo hoặc falling physics mới. Các variant/source trước giữ nguyên; nghiệm thu tạo hình, gameplay và G1 còn chờ.
+
+[Land recovery nháp ST-22-52](../../04-Dev-Plan/qa/ST-22-52/README.md) đã thêm đúng tên còn thiếu trên bản sao riêng; đủ bảy tên không thay duyệt mỹ thuật, contact/slide, blend hoặc model đúng concept. Gốc asset/runtime giữ phạm vi đã ghi.

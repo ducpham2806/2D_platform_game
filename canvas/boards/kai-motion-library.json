@@ -400,6 +400,70 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-51/README.md"
       }
+    },
+    {
+      "id": "unit-k-land-model",
+      "type": "asset",
+      "title": "Unit-K · Land recovery nháp · 11 clip",
+      "description": "Thêm Land recovery 0,45s từ Fall0 về Idle0, giữ mười clip cũ. Gốc asset cố định, pelvis nhún25mm, quỹ đạo bàn chân được author; chưa nghiệm thu contact/mỹ thuật/gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-land-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-land-preview",
+      "type": "asset",
+      "title": "Fall → Land → Idle0 · preview recovery nháp",
+      "description": "Góc3/4/ngang,1×/0,5×. Offset hiển thị0, không gravity hoặc contact controller; review pose và đường đi chân.",
+      "data": {
+        "assetId": "unit-k-land-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-land-mid",
+      "type": "asset",
+      "title": "Land · giữa động tác recovery nhìn ngang",
+      "description": "Mẫu WebGL giữa động tác; xem cùng footY, quỹ đạo và giới hạn QA. Chưa là duyệt anatomy hoặc va chạm.",
+      "data": {
+        "assetId": "unit-k-land-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-land-idle",
+      "type": "asset",
+      "title": "Land · biên sang Idle0",
+      "description": "Mẫu WebGL tại biên Idle0 sau Land. Điểm nối pose không chứng minh velocity/contact trong gameplay.",
+      "data": {
+        "assetId": "unit-k-land-idle",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "land-authoring-recipe",
+      "type": "file",
+      "title": "Recipe Land + controls đóng băng",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/land-motion-study/build-land.mjs"
+      }
+    },
+    {
+      "id": "land-preview-settings",
+      "type": "file",
+      "title": "Phạm vi pose recovery và thời gian giữ Idle0",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/land-motion-study/preview-settings.json"
+      }
+    },
+    {
+      "id": "land-independent-review",
+      "type": "file",
+      "title": "Review Land và bằng chứng Fall→Land→Idle0",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-52/README.md"
+      }
     }
   ],
   "edges": []

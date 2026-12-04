@@ -317,6 +317,45 @@
       "name": "Fall · seam một vòng",
       "path": "04-Dev-Plan/qa/ST-22-51/media/frames/loop-boundary.png",
       "description": "Khung WebGL đã xem ở loop boundary. Offset hiển thị +0,35 m không nằm trong animation; cần xem cùng audit seam/limits."
+    },
+    "unit-k-land-model": {
+      "name": "Unit-K · Land recovery nháp · 11 clip",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/land-motion-study/Unit-K-Land-draft.glb",
+      "description": "Thêm Land recovery 0,45s từ Fall0 về Idle0, giữ mười clip cũ. Gốc asset cố định, pelvis nhún25mm, quỹ đạo bàn chân được author; chưa nghiệm thu contact/mỹ thuật/gameplay/G1.",
+      "model3d": {
+        "triangles": 3626,
+        "textured": false,
+        "rigged": true,
+        "animations": [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand",
+          "Shoot",
+          "Fall",
+          "Land"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-land-preview": {
+      "name": "Fall → Land → Idle0 · preview recovery nháp",
+      "path": "04-Dev-Plan/qa/ST-22-52/media/fall-land-idle-preview.mp4",
+      "description": "Góc3/4/ngang,1×/0,5×. Offset hiển thị0, không gravity hoặc contact controller; review pose và đường đi chân."
+    },
+    "unit-k-land-mid": {
+      "name": "Land · giữa động tác recovery nhìn ngang",
+      "path": "04-Dev-Plan/qa/ST-22-52/media/frames/land-mid.png",
+      "description": "Mẫu WebGL giữa động tác; xem cùng footY, quỹ đạo và giới hạn QA. Chưa là duyệt anatomy hoặc va chạm."
+    },
+    "unit-k-land-idle": {
+      "name": "Land · biên sang Idle0",
+      "path": "04-Dev-Plan/qa/ST-22-52/media/frames/idle-boundary.png",
+      "description": "Mẫu WebGL tại biên Idle0 sau Land. Điểm nối pose không chứng minh velocity/contact trong gameplay."
     }
   }
 }

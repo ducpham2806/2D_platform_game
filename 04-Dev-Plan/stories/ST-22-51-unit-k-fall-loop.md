@@ -10,3 +10,5 @@
 - [ ] Duyệt nhịp, silhouette và handoff ở bối cảnh dùng; thêm Land trên variant riêng.
 
 [Bằng chứng và giới hạn](../qa/ST-22-51/README.md). Preview đặt display group cố định +0,35 m để xem tư thế, không bake root descent hoặc giả lập trọng lực. Variant mới có 6/7 tên clip bắt buộc, còn đúng Land.
+
+Tiếp nối: [ST-22-52](ST-22-52-unit-k-land-recovery.md) thêm Land recovery trên bản sao riêng; variant Fall mười clip này giữ nguyên.

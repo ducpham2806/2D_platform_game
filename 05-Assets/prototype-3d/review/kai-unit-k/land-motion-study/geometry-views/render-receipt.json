@@ -1,0 +1,48 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "candidateSha256": "c2906fdf62c0cb1959ba88edaaba4c10dc10f5aeb542803ee093ef87208a4874",
+  "tool": "Blender 4.3.2",
+  "clip": "Land",
+  "timeSeconds": 0.225,
+  "fps": 60,
+  "frame": 13.5,
+  "actionRange": [
+    0.0,
+    27.0
+  ],
+  "views": [
+    {
+      "file": "peak-front.png",
+      "camera": [
+        0,
+        -4,
+        1.0
+      ]
+    },
+    {
+      "file": "peak-right.png",
+      "camera": [
+        -4,
+        0,
+        1.0
+      ]
+    },
+    {
+      "file": "peak-rear.png",
+      "camera": [
+        0,
+        4,
+        1.0
+      ]
+    },
+    {
+      "file": "peak-threequarter.png",
+      "camera": [
+        -3,
+        -4,
+        2.1
+      ]
+    }
+  ],
+  "purpose": "Supplemental finite geometry/silhouette stills, no floor or physics; authoritative animation audit uses Three r170 and original GLB bytes"
+}
