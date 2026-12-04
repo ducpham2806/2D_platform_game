@@ -1,0 +1,39 @@
+{
+  "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "server": {
+    "name": "ohmygame-studio",
+    "version": "1"
+  },
+  "tools": [
+    "open_project",
+    "get_project",
+    "canvas_check",
+    "game_use"
+  ],
+  "results": {
+    "open_project": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"id\": \"eb779d3f-bf13-46fc-a5a4-13db082e2318\",\n  \"name\": \"Cyber Vanguard\",\n  \"type\": \"web-game\",\n  \"workspacePath\": \"/workspace/work/2D_platform_game\"\n}"
+        }
+      ]
+    },
+    "get_project": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"id\": \"eb779d3f-bf13-46fc-a5a4-13db082e2318\",\n  \"name\": \"Cyber Vanguard\",\n  \"type\": \"web-game\",\n  \"workspacePath\": \"/workspace/work/2D_platform_game\"\n}"
+        }
+      ]
+    },
+    "canvas_check": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Canvas files and references are valid."
+        }
+      ]
+    }
+  }
+}

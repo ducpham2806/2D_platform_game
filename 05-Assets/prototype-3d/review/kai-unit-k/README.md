@@ -47,3 +47,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Shoot overlay study](shoot-overlay-study/README.md) có helper mask hai rotation tay phải và [QA ST-22-56](../../../../04-Dev-Plan/qa/ST-22-56/README.md), so với full-body control và kiểm VFX trên Muzzle chuyển động. Không tạo/sửa GLB/runtime.
 
 [Repeated Shoot study](retrigger-study/README.md) so restart/queue và VFX trên active Muzzle; [QA ST-22-57](../../../../04-Dev-Plan/qa/ST-22-57/README.md) giữ rõ restart pose jump và queue latency0,4s. Reuse helpers đóng băng, cloned-rig review hữu hạn, không thay GLB/runtime hoặc chọn weapon policy.
+
+[Pose carry study](pose-carry-study/README.md) giữ pose tay tại cut rồi chuyển dần sang live shot mới; [QA ST-22-58](../../../../04-Dev-Plan/qa/ST-22-58/README.md) kiểm C0, giữ global base và fire/VFX nguồn. Không bảo đảm vận tốc/C1, không chọn policy/runtime hoặc tạo/sửa GLB.

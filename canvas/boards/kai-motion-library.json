@@ -784,6 +784,70 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-57/README.md"
       }
+    },
+    {
+      "id": "unit-k-pose-carry-preview",
+      "type": "asset",
+      "title": "Shoot · hard restart /pose carry",
+      "description": "Hai panel cùng global base và restart schedule; candidate chỉ giữ C0 pose tại cut rồi chuyển sang live shot trong0,12s. Chưa nghiệm thu vận tốc/C1, art hoặc gameplay.",
+      "data": {
+        "assetId": "unit-k-pose-carry-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-cut",
+      "type": "asset",
+      "title": "Shoot · pose được giữ tại cut",
+      "description": "Exact-time WebGL đã xem tại0,44s: candidate giữ outgoing pose, hard control về beta0; flash cũ tắt ở cả hai dù pose carry còn hoạt động.",
+      "data": {
+        "assetId": "unit-k-pose-carry-cut",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-mid",
+      "type": "asset",
+      "title": "Shoot · giữa pha nối pose",
+      "description": "Mẫu WebGL đã xem giữa bridge0,12s; local quaternion chuyển dần sang native incoming. Body/chân theo base; không suy ra vận tốc hoặc contact liên tục.",
+      "data": {
+        "assetId": "unit-k-pose-carry-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-burst",
+      "type": "asset",
+      "title": "Shoot · fire/VFX sau bridge",
+      "description": "Mẫu WebGL đã xem khi fire B: bridge đã kết thúc trước aim/fire, hai panel cùng native shot và fitted MuzzleBurst hiện tại. Không thêm damage/audio/projectile.",
+      "data": {
+        "assetId": "unit-k-pose-carry-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "pose-carry-player",
+      "type": "file",
+      "title": "Adapter captured local pose · C0 study",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs"
+      }
+    },
+    {
+      "id": "pose-carry-recipe",
+      "type": "file",
+      "title": "Recipe bridge durations và aim/fire guard",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-scenarios.json"
+      }
+    },
+    {
+      "id": "pose-carry-review",
+      "type": "file",
+      "title": "Core/raw/media review và giới hạn C0",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-58/README.md"
+      }
     }
   ],
   "edges": []

@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) lưu source/clip/study riêng. [ST-22-55](../04-Dev-Plan/qa/ST-22-55/README.md) retime Land, plant/end trễ0,21s. [ST-22-56](../04-Dev-Plan/qa/ST-22-56/README.md) mask2rotationShoot/37basetracks, giữ body/feet; fullbody15/18floorfail. [ST-22-57](../04-Dev-Plan/qa/ST-22-57/README.md) repeated restart/queue:88kiểm/7.064rawrows, VFX bám activeMuzzle; restartworstMuzzlejump559mm, queuedelay0,4s. Adapterclone hữu hạn chỉ review, không runtime. GLB giữ nguyên; pose/contact/nhịp/fullstate/G1 chưa duyệt.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ source/clip/study riêng. [ST-22-55](../04-Dev-Plan/qa/ST-22-55/README.md) retime Land, plant/end trễ0,21s. [ST-22-57](../04-Dev-Plan/qa/ST-22-57/README.md) so restart/queue: Muzzle jump559mm hoặc delay0,4s. [ST-22-58](../04-Dev-Plan/qa/ST-22-58/README.md) nối pose hai quaternion tay: 126 kiểm/24profile; C0 cut trong mẫu, kết thúc trước aim/fire, body/feet theo base và VFX theo active Muzzle. Adapter nhiều rig chỉ review; GLB/runtime giữ nguyên. Vận tốc/C1, mỹ thuật/contact/nhịp/fullstate/G1 chưa duyệt.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

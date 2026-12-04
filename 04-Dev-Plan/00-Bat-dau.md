@@ -31,7 +31,7 @@
 
 - Đợt [OWR 02/12](owr/2026-12-02-assets-3d.md): bộ bảo trì Verdant ST-22-32 và smoke 3D ST-21-02 đã qua kiểm độc lập. Kai phải thân gọn/giáp xanh; [đang tìm model đúng](qa/kai-provenance-2026-12-02.md), bản chỉnh giáp sáng đã loại.
 
-## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Shoot retrigger/VFX](qa/ST-22-57/README.md)
+## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Shoot pose carry](qa/ST-22-58/README.md)
 
 - [ST-12-03a](stories/ST-12-03a-station-audio.md): chín âm hành động/mục tiêu Trạm phản lực; [ST-21-02b](stories/ST-21-02b-route-3d.md): hồi quy trọn tuyến PC/cảm ứng và retry đã đạt. [Bàn giao OWR](owr/2026-12-02-station-audio-route.md); chưa thay nghiệm thu G1/máy thật.
 
@@ -43,7 +43,7 @@
 
 ## Việc đang chờ
 
-1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) có concept/bốn góc; [study VFX](qa/ST-22-45/README.md) đã kiểm lắp trên rig phục hồi. [Curve chân](qa/ST-22-49/README.md) và [Shoot mới](qa/ST-22-50/README.md) đã kiểm kỹ thuật; preview/mixer đạt phạm vi nháp. [Fall](qa/ST-22-51/README.md) và [Land recovery](qa/ST-22-52/README.md) đã kiểm kỹ thuật nháp, đủ bảy tên clip; [ST-22-53](qa/ST-22-53/README.md) thêm pha giữ target chân trên bản sao. [ST-22-54](qa/ST-22-54/README.md) kiểm moving-source blend: 24 preset ngắn đạt hữu hạn, tám baseline fade dài cần xử lý; [ST-22-55](qa/ST-22-55/README.md) có retiming riêng cho32 preset đạt hữu hạn, đổi lại plant/end trễ0,21s. [ST-22-56](qa/ST-22-56/README.md) có Shoot tay phải giữ body/feet và Muzzle VFX trong dải thử. [ST-22-57](qa/ST-22-57/README.md) so restart/queue: body theo base; restart nhảy pose tay, queue trễ0,4s. Còn nối pose/retrigger policy, full-state cancellation, world contact và mỹ thuật. Model/rig mới chờ Tripo provider trong OhMyGame. Theo dõi mục tiêu cũ ở [ST-22-31](stories/ST-22-31-kai-silhouette.md).
+1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) có concept/bốn góc; [study VFX](qa/ST-22-45/README.md) đã kiểm lắp trên rig phục hồi. [Curve chân](qa/ST-22-49/README.md) và [Shoot mới](qa/ST-22-50/README.md) đã kiểm kỹ thuật; preview/mixer đạt phạm vi nháp. [Fall](qa/ST-22-51/README.md) và [Land recovery](qa/ST-22-52/README.md) đã kiểm kỹ thuật nháp, đủ bảy tên clip; [ST-22-53](qa/ST-22-53/README.md) thêm pha giữ target chân trên bản sao. [ST-22-54](qa/ST-22-54/README.md) kiểm moving-source blend: 24 preset ngắn đạt hữu hạn, tám baseline fade dài cần xử lý; [ST-22-55](qa/ST-22-55/README.md) có retiming riêng cho32 preset đạt hữu hạn, đổi lại plant/end trễ0,21s. [ST-22-56](qa/ST-22-56/README.md) có Shoot tay phải giữ body/feet và Muzzle VFX trong dải thử. [ST-22-57](qa/ST-22-57/README.md) so restart/queue: body theo base; restart nhảy pose tay, queue trễ0,4s. [ST-22-58](qa/ST-22-58/README.md) có pose carry giữ C0 tại cut và lịch fire nguồn trong mẫu. Còn vận tốc/C1, retrigger policy, full-state cancellation, world contact và mỹ thuật. Model/rig mới chờ Tripo provider trong OhMyGame. Theo dõi mục tiêu cũ ở [ST-22-31](stories/ST-22-31-kai-silhouette.md).
 2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).

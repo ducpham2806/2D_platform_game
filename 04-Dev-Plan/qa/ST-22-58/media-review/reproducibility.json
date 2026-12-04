@@ -1,0 +1,8 @@
+{
+  "status": "PASS_BYTE_EXACT_MATH_JSON_AND_CSV",
+  "files": {
+    "render-math-verification.json": "a55fa92852598d8caac26b6c9b26864749b0ad52893b6f7d092ed1e3385b57b5",
+    "render-math-verification.csv": "f0e26562488a1a5a83778583f15ef1fb678e7eba419af2683a8780058cf6af3c"
+  },
+  "limits": "Two independent verifier invocations with the same immutable media and raw-library inputs; not a pixel/movie-generation determinism claim."
+}

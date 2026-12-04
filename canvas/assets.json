@@ -475,6 +475,26 @@
       "name": "Shoot · handoff ở cuối clip A",
       "path": "04-Dev-Plan/qa/ST-22-57/media/frames/queue-handoff.png",
       "description": "Exact-time still tại0,840000024s: queue chuyển từ A beta0 sang B beta0; xem cùng report và pose gap diagnostic hữu hạn."
+    },
+    "unit-k-pose-carry-preview": {
+      "name": "Shoot · hard restart /pose carry",
+      "path": "04-Dev-Plan/qa/ST-22-58/media/shoot-pose-carry-vfx.mp4",
+      "description": "Hai panel cùng global base và restart schedule; candidate chỉ giữ C0 pose tại cut rồi chuyển sang live shot trong0,12s. Chưa nghiệm thu vận tốc/C1, art hoặc gameplay."
+    },
+    "unit-k-pose-carry-cut": {
+      "name": "Shoot · pose được giữ tại cut",
+      "path": "04-Dev-Plan/qa/ST-22-58/media/frames/replacement.png",
+      "description": "Exact-time WebGL đã xem tại0,44s: candidate giữ outgoing pose, hard control về beta0; flash cũ tắt ở cả hai dù pose carry còn hoạt động."
+    },
+    "unit-k-pose-carry-mid": {
+      "name": "Shoot · giữa pha nối pose",
+      "path": "04-Dev-Plan/qa/ST-22-58/media/frames/bridge-mid.png",
+      "description": "Mẫu WebGL đã xem giữa bridge0,12s; local quaternion chuyển dần sang native incoming. Body/chân theo base; không suy ra vận tốc hoặc contact liên tục."
+    },
+    "unit-k-pose-carry-burst": {
+      "name": "Shoot · fire/VFX sau bridge",
+      "path": "04-Dev-Plan/qa/ST-22-58/media/frames/second-burst.png",
+      "description": "Mẫu WebGL đã xem khi fire B: bridge đã kết thúc trước aim/fire, hai panel cùng native shot và fitted MuzzleBurst hiện tại. Không thêm damage/audio/projectile."
     }
   }
 }

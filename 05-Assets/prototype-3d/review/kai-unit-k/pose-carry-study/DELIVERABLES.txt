@@ -1,0 +1,11 @@
+DELIVERABLES.txt
+README.md
+SHA256SUMS
+pose-carry-audit.json
+pose-carry-events.csv
+pose-carry-metrics.csv.gz
+pose-carry-review-player.mjs
+pose-carry-scenarios.json
+run-pose-carry-study.mjs
+verification.json
+verify-study.mjs

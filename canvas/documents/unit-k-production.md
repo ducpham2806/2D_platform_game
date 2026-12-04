@@ -73,3 +73,7 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 ## Shoot liên tiếp · restart và queue
 
 [ST-22-57](../../04-Dev-Plan/qa/ST-22-57/README.md) có16profile/88kiểm độc lập và7.064Workerrows đối chiếu raw. Hai policy giữ thân/chân theo base trong mẫu; restart có worstMuzzlejump559mm tại cut, queue giữ toàn clip nhưng default B trễ0,4s. Preview692frame+19still dùng MuzzleBurst nguồn, chỉ active rig/mount hiện. Đây là cloned-rig review adapter hữu hạn, không runtime architecture/weapon cadence hoặc full-state cancellation. Model/GLB cũ nguyên vẹn, Tripo mới vẫn chờ provider; contact/mỹ thuật/G1 chưa duyệt.
+
+## Shoot pose carry · C0 tại điểm thay shot
+
+[ST-22-58](../../04-Dev-Plan/qa/ST-22-58/README.md) dùng captured local pose của hai quaternion tay, easing sang incoming live pose0,06/0,12s. 126 kiểm/24profile và9532Workerrows có review raw độc lập; candidate giữ C0 cut trong mẫu, body/feet theo base. Fire/VFX lịch nguồn, bridge kết thúc trước aim/fire. Preview hard restart/carry có548frame+19still/currentMuzzle. Chỉ adapter nhiều rig để review; không bảo đảm vận tốc/C1, mỹ thuật/contact/weapon policy/fullstate/runtime/G1. GLB nguồn giữ hash, model Tripo mới chờ provider.

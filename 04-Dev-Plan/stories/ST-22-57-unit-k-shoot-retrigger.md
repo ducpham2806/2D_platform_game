@@ -19,3 +19,5 @@
 - [ ] Duyệt mỹ thuật/aim/contact, giảm restart arm jump và chọn weapon cadence; full-state cancellation/runtime/G1.
 
 [Bằng chứng, OWR và giới hạn](../qa/ST-22-57/README.md). Quyết định riêng của AI: dùng cloned-rig adapter hữu hạn để tái dùng helper đóng băng, không chọn hai policy cho game. Chưa nghiệm thu hiệu năng/điện thoại/Electron hoặc continuous contact; model Tripo mới chờ provider.
+
+Tiếp nối: [ST-22-58](ST-22-58-unit-k-shoot-pose-carry.md) kiểm local pose carry để giữ C0 tại cut, vẫn dùng restart event schedule cũ; vận tốc/full-state cancellation còn chờ.
