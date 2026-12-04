@@ -69,3 +69,7 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 [Retiming ST-22-55](../../04-Dev-Plan/qa/ST-22-55/README.md) xử lý tám ca fade dài trên variant helper riêng bằng clock target chậm hơn; giữ requested fade, plant/recovery trễ0,21s. Chỉ nghiệm thu dữ liệu hữu hạn, chưa chọn policy runtime/contact/G1 hoặc có model đúng concept mới.
 
 [Shoot overlay ST-22-56](../../04-Dev-Plan/qa/ST-22-56/README.md) giữ base thân/chân khi chỉ tay phải bắn và gắn MuzzleBurst nguồn vào socket chuyển động. Đây là partial-body interruption review; repeated/full-state cancellation, aim/contact/mỹ thuật và policy runtime/G1 còn chờ.
+
+## Shoot liên tiếp · restart và queue
+
+[ST-22-57](../../04-Dev-Plan/qa/ST-22-57/README.md) có16profile/88kiểm độc lập và7.064Workerrows đối chiếu raw. Hai policy giữ thân/chân theo base trong mẫu; restart có worstMuzzlejump559mm tại cut, queue giữ toàn clip nhưng default B trễ0,4s. Preview692frame+19still dùng MuzzleBurst nguồn, chỉ active rig/mount hiện. Đây là cloned-rig review adapter hữu hạn, không runtime architecture/weapon cadence hoặc full-state cancellation. Model/GLB cũ nguyên vẹn, Tripo mới vẫn chờ provider; contact/mỹ thuật/G1 chưa duyệt.

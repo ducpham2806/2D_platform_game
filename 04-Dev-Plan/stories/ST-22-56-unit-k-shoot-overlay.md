@@ -10,3 +10,5 @@
 - [ ] Duyệt nhịp, aim/contact, repeated/retrigger và full-state cancellation trước runtime/G1.
 
 [Bằng chứng và giới hạn](../qa/ST-22-56/README.md). Tái dùng Shoot/MuzzleBurst nguồn, offset socket2mm; chưa thêm projectile/damage/audio/weapon cadence.
+
+Tiếp nối: [ST-22-57](ST-22-57-unit-k-shoot-retrigger.md) kiểm repeated Shoot restart/queue, giữ các policy tradeoff; full-state cancellation vẫn chưa giải quyết.

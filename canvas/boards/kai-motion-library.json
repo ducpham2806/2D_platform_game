@@ -720,6 +720,70 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-56/README.md"
       }
+    },
+    {
+      "id": "unit-k-retrigger-preview",
+      "type": "asset",
+      "title": "Shoot liên tiếp · restart /queue",
+      "description": "Hai panel art review cùng global retimed base, restart trái/queue phải. Queue B trễ0,4s; restart cắt flash và nhảy pose tay. Không chọn weapon cadence/runtime/G1.",
+      "data": {
+        "assetId": "unit-k-retrigger-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-retrigger-cut",
+      "type": "asset",
+      "title": "Shoot · exact replacement",
+      "description": "Mẫu WebGL đã xem tại0,44s: restart sang B beta0/flashOFF, queue giữ A beta1/flashON và B pending; thân/chân theo cùng base.",
+      "data": {
+        "assetId": "unit-k-retrigger-cut",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-retrigger-queued-burst",
+      "type": "asset",
+      "title": "Shoot · burst của B sau queue",
+      "description": "Mẫu WebGL đã xem tại1,053333s: queue B flashON trên currentMuzzle; restart đã về base. Không nghiệm thu aim/contact hoặc latency gameplay.",
+      "data": {
+        "assetId": "unit-k-retrigger-queued-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-retrigger-handoff",
+      "type": "asset",
+      "title": "Shoot · handoff ở cuối clip A",
+      "description": "Exact-time still tại0,840000024s: queue chuyển từ A beta0 sang B beta0; xem cùng report và pose gap diagnostic hữu hạn.",
+      "data": {
+        "assetId": "unit-k-retrigger-handoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "retrigger-player",
+      "type": "file",
+      "title": "Planner và cloned-rig adapter hữu hạn",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs"
+      }
+    },
+    {
+      "id": "retrigger-scenarios",
+      "type": "file",
+      "title": "Recipe request, tie và policy nháp",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-scenarios.json"
+      }
+    },
+    {
+      "id": "retrigger-review",
+      "type": "file",
+      "title": "Bằng chứng cut jump, latency và currentMuzzle VFX",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-57/README.md"
+      }
     }
   ],
   "edges": []

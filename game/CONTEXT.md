@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) lưu source/clip/study riêng (ST-22-46…54). [ST-22-55](../04-Dev-Plan/qa/ST-22-55/README.md) retime Land, plant/end trễ0,21s. [ST-22-56](../04-Dev-Plan/qa/ST-22-56/README.md) thêm Shoot mask ArmR/ForearmR, giữ protected body/feet theo base trong mẫu;108 kiểm core, MuzzleBurst nguồn bám socket chuyển động. Full-body control có15/18floorfail. Không sửa GLB/runtime hoặc hủy fullstate; contact/mỹ thuật/retrigger/policy/gameplay/G1 chưa duyệt.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) lưu source/clip/study riêng. [ST-22-55](../04-Dev-Plan/qa/ST-22-55/README.md) retime Land, plant/end trễ0,21s. [ST-22-56](../04-Dev-Plan/qa/ST-22-56/README.md) mask2rotationShoot/37basetracks, giữ body/feet; fullbody15/18floorfail. [ST-22-57](../04-Dev-Plan/qa/ST-22-57/README.md) repeated restart/queue:88kiểm/7.064rawrows, VFX bám activeMuzzle; restartworstMuzzlejump559mm, queuedelay0,4s. Adapterclone hữu hạn chỉ review, không runtime. GLB giữ nguyên; pose/contact/nhịp/fullstate/G1 chưa duyệt.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

@@ -455,6 +455,26 @@
       "name": "Shoot · exact global fire boundary",
       "path": "04-Dev-Plan/qa/ST-22-56/media/frames/fire.png",
       "description": "Exact-time still theo elapsed=trigger+fire; kiểm bằng globaltime để tránh trừ số float làm miss event. Nhịp là art review, chưa weapon cadence."
+    },
+    "unit-k-retrigger-preview": {
+      "name": "Shoot liên tiếp · restart /queue",
+      "path": "04-Dev-Plan/qa/ST-22-57/media/shoot-retrigger-vfx.mp4",
+      "description": "Hai panel art review cùng global retimed base, restart trái/queue phải. Queue B trễ0,4s; restart cắt flash và nhảy pose tay. Không chọn weapon cadence/runtime/G1."
+    },
+    "unit-k-retrigger-cut": {
+      "name": "Shoot · exact replacement",
+      "path": "04-Dev-Plan/qa/ST-22-57/media/frames/replacement.png",
+      "description": "Mẫu WebGL đã xem tại0,44s: restart sang B beta0/flashOFF, queue giữ A beta1/flashON và B pending; thân/chân theo cùng base."
+    },
+    "unit-k-retrigger-queued-burst": {
+      "name": "Shoot · burst của B sau queue",
+      "path": "04-Dev-Plan/qa/ST-22-57/media/frames/queue-second-burst.png",
+      "description": "Mẫu WebGL đã xem tại1,053333s: queue B flashON trên currentMuzzle; restart đã về base. Không nghiệm thu aim/contact hoặc latency gameplay."
+    },
+    "unit-k-retrigger-handoff": {
+      "name": "Shoot · handoff ở cuối clip A",
+      "path": "04-Dev-Plan/qa/ST-22-57/media/frames/queue-handoff.png",
+      "description": "Exact-time still tại0,840000024s: queue chuyển từ A beta0 sang B beta0; xem cùng report và pose gap diagnostic hữu hạn."
     }
   }
 }

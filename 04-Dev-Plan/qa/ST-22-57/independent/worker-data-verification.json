@@ -1,0 +1,40 @@
+{
+  "status": "PASS_ALL_WORKER_ROWS_INDEPENDENT_RAW_POLICY_MATH",
+  "rows": 7064,
+  "eventRows": 32,
+  "profiles": {
+    "0/0.12/0.24/0.44/restart": 357,
+    "0/0.12/0.24/0.44/queue": 457,
+    "0/0.12/0.54/0.72/restart": 425,
+    "0/0.12/0.54/0.72/queue": 527,
+    "0/0.36/0.24/0.44/restart": 357,
+    "0/0.36/0.24/0.44/queue": 457,
+    "0/0.36/0.54/0.72/restart": 425,
+    "0/0.36/0.54/0.72/queue": 527,
+    "0.6/0.12/0.24/0.44/restart": 357,
+    "0.6/0.12/0.24/0.44/queue": 457,
+    "0.6/0.12/0.54/0.72/restart": 425,
+    "0.6/0.12/0.54/0.72/queue": 527,
+    "0.6/0.36/0.24/0.44/restart": 357,
+    "0.6/0.36/0.24/0.44/queue": 457,
+    "0.6/0.36/0.54/0.72/restart": 425,
+    "0.6/0.36/0.54/0.72/queue": 527
+  },
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "inputSha256": "e2cee343901e08834a5d65f03e24fbe2c9e8fb76e6df4bbc3e83c99501ebde71",
+  "rawSha256": "2bb694ca121087f1f1e0941b9fa5aac4c52999cbc7dae38b8d7c531c665968e1",
+  "maxWeightError": 2.55351295663786e-15,
+  "maxClockErrorSeconds": 2.220446049250313e-16,
+  "maxBonePositionErrorM": 4.410846965452464e-10,
+  "maxFootYErrorM": 1.6237011735142914e-15,
+  "maxReportedProtectedMatrixGap": 0,
+  "maxReportedProtectedFootGapM": 0,
+  "globalFireBoundaryRows": 32,
+  "cutBoundaryRows": 32,
+  "eventsFileSha256": "852298d37c9c353c05c19f4a0204cb7835114b497db375b559cd41431729a5fa",
+  "limits": [
+    "No Worker helper/planner import; raw originalGLB pose/skin and independently derived finite policy",
+    "CSV protected-gap fields are crosschecked against independent actual-adapter core report, not proof from self-reported metadata alone",
+    "1µm source-float distance allowance is technical precision, not continuous art/contact/runtime acceptance"
+  ]
+}

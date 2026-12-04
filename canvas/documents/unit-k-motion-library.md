@@ -69,3 +69,7 @@ Preview hai panel dùng phase0,4/fade0,12; 392 frame +12 still×2 được kiể
 [ST-22-56](../../04-Dev-Plan/qa/ST-22-56/README.md) thêm partial-body helper trên cùng GLB/clock retimed. Chỉ ArmR/ForearmR quaternion nhận Shoot; 37 track khác giữ base. 108 kiểm core, 18 masked profile giữ protected body/skin/feet đúng base trong mẫu; full-body negative control có15/18 ca floor fail, worst khoảng−16,458mm.
 
 Preview476frame/14still×2 có MuzzleBurst nguồn dưới Muzzle đang chuyển động, eventwindowglobal sửa lỗi float tại exactfire. Witnessvideo−6,012mm full-body/+32,450mm masked là mẫu riêng. Không hủy fullstate, không thêm weapon/damage/audio, không tạo/sửa GLB/runtime hoặc chốt G1.
+
+## Shoot liên tiếp · restart và queue
+
+[ST-22-57](../../04-Dev-Plan/qa/ST-22-57/README.md) có16profile/88kiểm độc lập và7.064Workerrows đối chiếu raw. Hai policy giữ thân/chân theo base trong mẫu; restart có worstMuzzlejump559mm tại cut, queue giữ toàn clip nhưng default B trễ0,4s. Preview692frame+19still dùng MuzzleBurst nguồn, chỉ active rig/mount hiện. Đây là cloned-rig review adapter hữu hạn, không runtime architecture/weapon cadence hoặc full-state cancellation. Model/GLB cũ nguyên vẹn, Tripo mới vẫn chờ provider; contact/mỹ thuật/G1 chưa duyệt.
