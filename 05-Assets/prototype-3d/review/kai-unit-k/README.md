@@ -43,3 +43,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Moving-source blend study](moving-blend-study/README.md) có helper/recipe/CSV và [QA ST-22-54](../../../../04-Dev-Plan/qa/ST-22-54/README.md), so linear/quintic khi Fall vẫn chạy. Không tạo/sửa GLB; tám fade dài còn NEEDS WORK.
 
 [Retimed blend study](retimed-blend-study/README.md) giữ fade dài và trì hoãn clock Land để xử lý dip trước/sau plant trên dải thử. [QA ST-22-55](../../../../04-Dev-Plan/qa/ST-22-55/README.md) lưu cả baseline lỗi, latency0,21s và dữ liệu gzip lossless; không tạo/sửa GLB/runtime.
+
+[Shoot overlay study](shoot-overlay-study/README.md) có helper mask hai rotation tay phải và [QA ST-22-56](../../../../04-Dev-Plan/qa/ST-22-56/README.md), so với full-body control và kiểm VFX trên Muzzle chuyển động. Không tạo/sửa GLB/runtime.

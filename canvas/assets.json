@@ -435,6 +435,26 @@
       "name": "Land · hết pha hồi tốc độ target",
       "path": "04-Dev-Plan/qa/ST-22-55/media/frames/catchup-end.png",
       "description": "Exact-time still ở cuối catch-up tốc độ target. Xem cùng clocks/timescale và đánh đổi hồi tư thế lâu hơn; chưa là gameplay policy."
+    },
+    "unit-k-shoot-overlay-preview": {
+      "name": "Shoot trong Fall→Land · toàn thân / tay phải",
+      "path": "04-Dev-Plan/qa/ST-22-56/media/shoot-overlay-vfx.mp4",
+      "description": "Hai panel cùng base retimed/quintic/shotclock. Trái full-body diagnostic, phải chỉ hai rotation tay phải; VFX nguồn bám Muzzle hiện tại. Chỉ partial-body study, không hủy fullstate/gameplay/G1."
+    },
+    "unit-k-shoot-overlay-witness": {
+      "name": "Shoot · đối chiếu thay đổi chân ngoài ý muốn",
+      "path": "04-Dev-Plan/qa/ST-22-56/media/frames/sampled-floor-witness.png",
+      "description": "Mẫu WebGL đã xem tại elapsed0,275s: full-body chân phải−6,012mm, mask+32,450mm theo base. Witness của video, không phải cực trị liên tục/dải thử."
+    },
+    "unit-k-shoot-overlay-burst": {
+      "name": "Shoot · MuzzleBurst trên body đang chuyển động",
+      "path": "04-Dev-Plan/qa/ST-22-56/media/frames/burst-peak.png",
+      "description": "Mẫu WebGL đã xem khi flash ON, overlay1. Fitted MuzzleBurst nguồn dùng socket +Y/offset2mm, không có projectile/damage/audio hoặc target-aim acceptance."
+    },
+    "unit-k-shoot-overlay-fire": {
+      "name": "Shoot · exact global fire boundary",
+      "path": "04-Dev-Plan/qa/ST-22-56/media/frames/fire.png",
+      "description": "Exact-time still theo elapsed=trigger+fire; kiểm bằng globaltime để tránh trừ số float làm miss event. Nhịp là art review, chưa weapon cadence."
     }
   }
 }

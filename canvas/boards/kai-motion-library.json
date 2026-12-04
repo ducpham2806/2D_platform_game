@@ -656,6 +656,70 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-55/README.md"
       }
+    },
+    {
+      "id": "unit-k-shoot-overlay-preview",
+      "type": "asset",
+      "title": "Shoot trong Fall→Land · toàn thân / tay phải",
+      "description": "Hai panel cùng base retimed/quintic/shotclock. Trái full-body diagnostic, phải chỉ hai rotation tay phải; VFX nguồn bám Muzzle hiện tại. Chỉ partial-body study, không hủy fullstate/gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-shoot-overlay-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-shoot-overlay-witness",
+      "type": "asset",
+      "title": "Shoot · đối chiếu thay đổi chân ngoài ý muốn",
+      "description": "Mẫu WebGL đã xem tại elapsed0,275s: full-body chân phải−6,012mm, mask+32,450mm theo base. Witness của video, không phải cực trị liên tục/dải thử.",
+      "data": {
+        "assetId": "unit-k-shoot-overlay-witness",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-shoot-overlay-burst",
+      "type": "asset",
+      "title": "Shoot · MuzzleBurst trên body đang chuyển động",
+      "description": "Mẫu WebGL đã xem khi flash ON, overlay1. Fitted MuzzleBurst nguồn dùng socket +Y/offset2mm, không có projectile/damage/audio hoặc target-aim acceptance.",
+      "data": {
+        "assetId": "unit-k-shoot-overlay-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-shoot-overlay-fire",
+      "type": "asset",
+      "title": "Shoot · exact global fire boundary",
+      "description": "Exact-time still theo elapsed=trigger+fire; kiểm bằng globaltime để tránh trừ số float làm miss event. Nhịp là art review, chưa weapon cadence.",
+      "data": {
+        "assetId": "unit-k-shoot-overlay-fire",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "shoot-overlay-player",
+      "type": "file",
+      "title": "Helper partial-body mask + injectedclock",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs"
+      }
+    },
+    {
+      "id": "shoot-overlay-scenarios",
+      "type": "file",
+      "title": "Recipe, mask và event half-open",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/overlay-scenarios.json"
+      }
+    },
+    {
+      "id": "shoot-overlay-review",
+      "type": "file",
+      "title": "Bằng chứng body protection và Muzzle VFX",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-56/README.md"
+      }
     }
   ],
   "edges": []

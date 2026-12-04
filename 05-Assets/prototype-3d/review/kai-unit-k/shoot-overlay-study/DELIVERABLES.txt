@@ -1,0 +1,11 @@
+README.md
+shoot-overlay-player.mjs
+overlay-scenarios.json
+run-overlay-study.mjs
+verify-study.mjs
+overlay-audit.json
+overlay-metrics.csv.gz
+overlay-events.csv
+verification.json
+DELIVERABLES.txt
+SHA256SUMS

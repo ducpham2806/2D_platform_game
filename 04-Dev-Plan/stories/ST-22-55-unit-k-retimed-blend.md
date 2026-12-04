@@ -10,3 +10,5 @@
 - [ ] Duyệt nhịp chậm hơn, contact/support và interrupted transitions trước khi chọn policy runtime/G1.
 
 [Bằng chứng và giới hạn](../qa/ST-22-55/README.md). Witness dip cũ xảy ra trước plant cũ; retiming trì hoãn đoạn tiếp cận, không chỉ dời nhãn event. Không ép floor, đổi vị trí root hoặc sửa model để đạt.
+
+Tiếp nối: [ST-22-56](ST-22-56-unit-k-shoot-overlay.md) thử Shoot chen vào tay phải trong khi base retimed tiếp tục; clock/helper ST-22-55 và GLB giữ nguyên.

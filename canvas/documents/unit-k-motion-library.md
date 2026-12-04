@@ -63,3 +63,9 @@ Preview hai panel dùng phase0,4/fade0,12; 392 frame +12 still×2 được kiể
 [ST-22-55](../../04-Dev-Plan/qa/ST-22-55/README.md) thêm helper riêng, cùng requested fade/envelope và GLB. Với fade0,36s, Land clock chạy0,5× rồi catch-up trong0,12s; plant/end muộn0,21s. 32 preset retimed đạt floor/giữ chân hữu hạn; tám baseline lỗi của ST-22-54 vẫn được lưu, không đổi lịch sử.
 
 97 kiểm core và toàn bộ29.024 dòng Worker được đối chiếu độc lập. Dip baseline nặng nhất có cả trước plant cũ; preview witness cho phải−7,594mm cũ /+25,477mm retimed. Video466frame +12still×2panel được kiểm math/encoded/sampled visual. Đây là custom clock, không native warp=false tương đương; latency/nhịp/contact/gameplay/G1 chưa duyệt, runtime/model giữ nguyên.
+
+## Shoot overlay · chỉ thay rotation tay phải
+
+[ST-22-56](../../04-Dev-Plan/qa/ST-22-56/README.md) thêm partial-body helper trên cùng GLB/clock retimed. Chỉ ArmR/ForearmR quaternion nhận Shoot; 37 track khác giữ base. 108 kiểm core, 18 masked profile giữ protected body/skin/feet đúng base trong mẫu; full-body negative control có15/18 ca floor fail, worst khoảng−16,458mm.
+
+Preview476frame/14still×2 có MuzzleBurst nguồn dưới Muzzle đang chuyển động, eventwindowglobal sửa lỗi float tại exactfire. Witnessvideo−6,012mm full-body/+32,450mm masked là mẫu riêng. Không hủy fullstate, không thêm weapon/damage/audio, không tạo/sửa GLB/runtime hoặc chốt G1.

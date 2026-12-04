@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) lưu nguồn/clip riêng (ST-22-46…53). [ST-22-54](../04-Dev-Plan/qa/ST-22-54/README.md) có moving-source blend: tám baseline fade dài xuyên sàn. [ST-22-55](../04-Dev-Plan/qa/ST-22-55/README.md) thêm target-clock retiming, giữ fade nhưng plant/end trễ0,21s; 97 kiểm và32 preset đạt hữu hạn, baseline lỗi vẫn lưu. Không sửa GLB/runtime/state timing; đủ bảy tên chỉ trên variant nháp. Contact/mỹ thuật/latency/policy/gameplay/G1 chưa duyệt.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) lưu source/clip/study riêng (ST-22-46…54). [ST-22-55](../04-Dev-Plan/qa/ST-22-55/README.md) retime Land, plant/end trễ0,21s. [ST-22-56](../04-Dev-Plan/qa/ST-22-56/README.md) thêm Shoot mask ArmR/ForearmR, giữ protected body/feet theo base trong mẫu;108 kiểm core, MuzzleBurst nguồn bám socket chuyển động. Full-body control có15/18floorfail. Không sửa GLB/runtime hoặc hủy fullstate; contact/mỹ thuật/retrigger/policy/gameplay/G1 chưa duyệt.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
