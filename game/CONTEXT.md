@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ source/clip/study riêng. [ST-22-59](../04-Dev-Plan/qa/ST-22-59/README.md) đo pose-only velocity gap default0,307/rapid8,290m/s. [ST-22-60](../04-Dev-Plan/qa/ST-22-60/README.md) candidate dự đoán từ outgoing angular velocity:288kiểm/55profile; default gap2,736e−5m/s, rapid≤1,932e−5m/s, cut/body/selectedskin/feet/nativeaimfire giữ trong mẫu. Rapid arc khác control345mm; hai video mới có raw/encoded/sampled review. Chỉ adapter review nhiều rig, GLB/runtime giữ nguyên. Arc/mỹ thuật/contact/C1/fullstate/G1 chưa duyệt.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ source/study riêng. [ST-22-61](../04-Dev-Plan/qa/ST-22-61/README.md) integrated taper3:327corechecks/52profiles/92seams; finite Muzzle cut gap default/rapid≤2,719e−5m/s tại h1/15360, protected/cut/nativeaimfire giữ trong mẫu. Raw dense17.836samples: max deviation vs oldC0 giảm345,121→170,308mm (~50,65%); còn192,716mm vs constant. Hai preview mới raw/encoded/sampled review; nhiều rig chỉ review, GLB/runtime giữ nguyên. Remaining arc/acceleration/C1/C2/contact/fullstate/art/G1 chưa duyệt.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

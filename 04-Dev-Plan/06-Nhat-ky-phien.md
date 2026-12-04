@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Lượt giờ · Giảm rapid Shoot arc bằng prediction taper
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `fc3cea0`, PR #18; Git sạch/fetch0:0; tiếp đúng task đang chạy, không chạy chồng automation.
+- **Mục tiêu:** giảm arc rapid ST60, giữ owncut/body/nativeaimfire; source/GLB/runtime/G1 giữ nguyên.
+- **OWR:** Worker adapter/CLI; Reviewer core/raw/allrows/integrity; Reviewer media; Orchestrator repro/render/canvas/integration; scratch tách.
+- **Đã làm:** tích phân predictionrate(1-u)^p cho p1/p3, bridge0,12s; p3 timecap0,03s, recursive rawq/omega riêng, frozen controls delegate60.
+- **Core:**327checks/52profiles/92seams; toàn7.728pose+7.728metric(actual/base)+112ledger đối chiếu; protected/cut/selectedskin/feet/nativegap0 trong mẫu.
+- **Kết quả:** raw dense17.836samples, max deviation vsoldC0 345,121→170,308mm (~50,65%); còn192,716mm vsconstant, chưa art/arc acceptance.
+- **Velocity:** p3 default2,719e−5m/s, rapidB1,713e−5/C1,352e−5 tại h1/15360; không tốt hơn constant mọi cut/h, chưa universalC1/C2.
+- **Precision:** raw joint/socket81,205nm/matrix1,185e−7; aggregatearc residual≤1,209e−13m; actualselectedskin proof tách riêng. **Lỗi/sửa:** giới hạn2,719e−5 chỉ default/rapid hnhỏnhất, đã ghi rõ scope.
+- **Preview/VFX:** hai movie mới1.054frames/41stills,2.190panelposes/7.626actorstates; raw/socket/encoded/sampled review; currentactorFX và suppression giữ nguyên.
+- **Bảo toàn:** source/defaultTRS/tracks/frozenhelpers/năm runtimeGLB giữ hash; parent byte-exact/12reproguards đạt. Taper thay acceleration, không actualpostblendrate claim.
+- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
+- **Bàn giao:**[QA ST-22-61](qa/ST-22-61/README.md), Story/kế hoạch/CONTEXT/canvas ba board/82media; stamp/checksum, PR DRAFT.
+- **Chặn:** catalog3D0/cloudsign_in_required; chưa Tripo model/rig mới, không generation/balance/credit/mua gói.
+- **Tiếp theo:** kiểm remaining arc/aim trong context trước chọn motion/window/policy; contact/fullstate/perf/mỹ thuật/runtime/G1 còn chờ.
+
 ## 2026-12-04: Lượt giờ · Candidate giữ pose và vận tốc góc Shoot
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `7fdb1e3`, PR #18; Git sạch, không agent chạy lúc đầu; fetch origin không lệch.
@@ -58,20 +75,3 @@ Mẫu:
 - **Bàn giao:**[QA ST-22-59](qa/ST-22-59/README.md), Story/kế hoạch/CONTEXT/canvas ba board/72media; PR vẫn DRAFT.
 - **Chặn:** catalog3D0/cloud cần đăng nhập; chưa model/rig Tripo mới, không generation/balance/credit/mua gói.
 - **Tiếp theo:** thử nối mang pose và vận tốc outgoing, giữ body/base/aim/fire; full-state cancellation/contact/mỹ thuật/runtime/G1 còn chờ.
-
-## 2026-12-04: Lượt giờ · Nối pose tay khi Shoot retrigger
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `09d8784`, PR #18; Git sạch, không có tác vụ chạy lúc đầu, fetch origin không lệch.
-- **Mục tiêu:** giữ pose tại cut rồi sang live incoming, không thêm delay kiểu queue hoặc đổi game/G1.
-- **OWR:** Worker adapter/CLI/guard, Reviewer core/raw trace, Reviewer media, Orchestrator reproduction/render/canvas/integration; write set scratch riêng.
-- **Đã làm:** reuse frozen coordinator57/overlay56/clock55; chỉ hai local quaternion tay, snapshot outgoing đã carry cho bắn dồn, first/gap/end tie không carry.
-- **Biên:** same-time bỏ zero interval, last stable ID; replacement-before-fire/ledger/seek/advance giữ nguyên. Bridge0,06/0,12s xong trước aim0,13/fire0,18s.
-- **Review:** 126 kiểm/24profile, toàn9532Workerrows+48eventrows kiểm raw độc lập. C0 cut và native identity ở bridge end/aim/fire được đo riêng.
-- **Số đo / precision:** candidate cut skin/Muzzle0; hard skin590,110mm/Muzzle559,159mm; protected body/feet0. Raw core joint/socket position81,205nm, CSV Muzzle vector0,496nm; sai số không là C1.
-- **VFX:** flash cũ vẫn tắt tại request mới, dù snapshot pose còn đóng góp; chỉ active rig/currentMuzzle và mount mới được hiện.
-- **Preview:** 548frame+19still×2, 1134panelpose/3402actorstate được kiểm math/encodedPTS/sampledvisual; có stamp/checksum.
-- **Bảo toàn/tái lập:** parent audit/gzip/events byte-exact, verifier reproduction/guards đạt; source/helper cũ/năm GLB runtime giữ hash.
-- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
-- **Bàn giao:**[QA ST-22-58](qa/ST-22-58/README.md), Story/kế hoạch/CONTEXT/canvas ba board/69media; PR còn DRAFT.
-- **Chặn:** catalog3D0/cloud cần đăng nhập; không generation/balance/credit/mua gói, chưa model/rig Tripo mới đúng concept.
-- **Tiếp theo:** đo vận tốc tay tại seam và thử trong context; C0 không bảo đảm vận tốc/C1, mỹ thuật/contact/full-state cancellation/runtime/G1 còn chờ.

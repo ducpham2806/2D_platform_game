@@ -976,6 +976,80 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-60/README.md"
       }
+    },
+    {
+      "id": "unit-k-tapered-velocity-default",
+      "type": "asset",
+      "title": "Shoot taper · default constant/taper3",
+      "description": "Preview mới A0,24/B0,44, bridge0,12s; constant trái/taper3 phải, fixed root; draft không C1/C2/art/G1.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-default",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-rapid",
+      "type": "asset",
+      "title": "Shoot taper · rapid constant/taper3",
+      "description": "Preview mới A0,24/B0,28/C0,32; same clocks/current-actor VFX; remaining arc còn cần duyệt.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-rapid",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-default-mid",
+      "type": "asset",
+      "title": "Shoot taper · default giữa bridge",
+      "description": "Ảnh đã mở tại0,5s: body/feet tương ứng, flashOFF; predictionage/rate/cap khác giữa constant và taper3.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-default-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-rapid-arc",
+      "type": "asset",
+      "title": "Shoot taper · rapid witness192,716mm",
+      "description": "Ảnh side đã mở tại0,36s: cung tay constant trái/taper3 phải khác; Muzzle cách192,716mm, không là own cut gap.170,308mm là max so oldC0 không được vẽ.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-rapid-arc",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-rapid-burst",
+      "type": "asset",
+      "title": "Shoot taper · native MuzzleBurst",
+      "description": "Ảnh đã mở tại0,533333s: bridgeOFF, cả hai cùng native pose và active C MuzzleBurst cyan; old A/B bị suppression.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-rapid-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "tapered-velocity-player",
+      "type": "file",
+      "title": "Adapter · bounded integrated taper",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs"
+      }
+    },
+    {
+      "id": "tapered-velocity-recipe",
+      "type": "file",
+      "title": "Recipe · frozen controls/p1/p3",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json"
+      }
+    },
+    {
+      "id": "tapered-velocity-review",
+      "type": "file",
+      "title": "Raw/media review · remaining arc",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-61/README.md"
+      }
     }
   ],
   "edges": []

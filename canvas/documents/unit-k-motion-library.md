@@ -85,3 +85,7 @@ Preview476frame/14still×2 có MuzzleBurst nguồn dưới Muzzle đang chuyển
 ## Velocity carry · candidate giữ outgoing pose và vận tốc góc
 
 [ST-22-60](../../04-Dev-Plan/qa/ST-22-60/README.md) thêm constant angular prediction/quintic blend, tái dùng frozen factories và native aim/fire. 288kiểm/55profile; finite Muzzle gap default2,736e−5m/s, rapid6,634e−6/1,932e−5m/s. Selected body/skin/feet/cut/aimfire bảo toàn trong mẫu; raw integrity18.809mẫu giữ tradeoff rapid arc khác oldcontrol345,121mm tại0,35s. Hai video default/rapid mới có1.054frame/39still, raw/encoded/sampled review; chưa natural motion/C1/contact/runtime/G1. Model/GLB cũ nguyên hash, Tripo mới chờ provider.
+
+## Integrated prediction taper · ST-22-61
+
+[ST-22-61](../../04-Dev-Plan/qa/ST-22-61/README.md) giữ bridge0,12s, nativeaim/fire và frozen controls; tích phân rate(1-u)^p, p1/p3, cap predictiontime0,03s cho p3.327corechecks/52profiles/92seams; all7.728pose+7.728metric+112ledger raw đối chiếu. Max rapid deviation vs oldC0 giảm345,121→170,308mm (~50,65%); vẫn khác constant192,716mm tại0,36s. Own C0/body/selectedskin/feet/native giữ trong mẫu, finite gap default/rapid≤2,719e−5m/s tại h1/15360; raw dense17.836samples là matrix/arc proof riêng. Hai movie mới1.054frames/41stills constanttrái/taper3phải có raw/encoded/sampled visual review, không hiển thị oldC0. Chưa naturalmotion/C1/C2/contact/fullstate/runtime/G1; predictionrate không là postblend velocity. Tripo model/rig mới còn chờ provider.

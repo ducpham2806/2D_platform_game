@@ -19,3 +19,5 @@
 - [ ] Review/giảm rapid arc deviation, contact/aim/natural motion trong context; fullstate/runtime/performance/weapon policy/G1.
 
 [Bằng chứng và giới hạn](../qa/ST-22-60/README.md). Reviewed by independent core/integrity Reviewer và media Reviewer; Orchestrator integration. Quyết định AI: constant angular prediction/quintic blend và capture step1/15360s chỉ là candidate review, chưa chọn gameplay cadence hoặc C1/art threshold. Tripo mới chờ provider.
+
+[Tiếp ST-22-61](ST-22-61-unit-k-tapered-velocity.md): integrated taper3 giảm max deviation vs oldC0 còn170,308mm trong mẫu; remaining arc và acceleration vẫn cần review.

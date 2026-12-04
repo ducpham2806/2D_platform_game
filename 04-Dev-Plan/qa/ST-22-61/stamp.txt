@@ -1,0 +1,6 @@
+ST-22-61 · DRAFT / REVIEW ONLY
+UTC 2026-12-04T18:25:06.735381+00:00
+Base fc3cea07eedba8d3dc5c6c69c271f5974e5e64bb
+OhMyGame ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b · beta.5.12
+OWR Worker / independent core Reviewer / independent media Reviewer / Orchestrator
+No source GLB/runtime/provider/G1 promotion.

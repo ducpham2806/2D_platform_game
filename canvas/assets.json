@@ -535,6 +535,31 @@
       "name": "Shoot · native burst sau velocity carry",
       "path": "04-Dev-Plan/qa/ST-22-60/media/rapid/frames/last-burst.png",
       "description": "Mẫu WebGL đã xem: bridge đã hết trước aim/fire, cả hai panel cùng native shot/MuzzleBurst hiện tại. Không thêm damage/projectile/audio hoặc thay runtime."
+    },
+    "unit-k-tapered-velocity-default": {
+      "name": "Shoot taper · default constant/taper3",
+      "path": "04-Dev-Plan/qa/ST-22-61/media/default/shoot-tapered-velocity-vfx.mp4",
+      "description": "Preview mới A0,24/B0,44, bridge0,12s; constant trái/taper3 phải, fixed root; draft không C1/C2/art/G1."
+    },
+    "unit-k-tapered-velocity-rapid": {
+      "name": "Shoot taper · rapid constant/taper3",
+      "path": "04-Dev-Plan/qa/ST-22-61/media/rapid/shoot-tapered-velocity-vfx.mp4",
+      "description": "Preview mới A0,24/B0,28/C0,32; same clocks/current-actor VFX; remaining arc còn cần duyệt."
+    },
+    "unit-k-tapered-velocity-default-mid": {
+      "name": "Shoot taper · default giữa bridge",
+      "path": "04-Dev-Plan/qa/ST-22-61/media/default/frames/last-bridge-mid.png",
+      "description": "Ảnh đã mở tại0,5s: body/feet tương ứng, flashOFF; predictionage/rate/cap khác giữa constant và taper3."
+    },
+    "unit-k-tapered-velocity-rapid-arc": {
+      "name": "Shoot taper · rapid witness192,716mm",
+      "path": "04-Dev-Plan/qa/ST-22-61/media/rapid/frames/taper3-vs-constant-witness.png",
+      "description": "Ảnh side đã mở tại0,36s: cung tay constant trái/taper3 phải khác; Muzzle cách192,716mm, không là own cut gap.170,308mm là max so oldC0 không được vẽ."
+    },
+    "unit-k-tapered-velocity-rapid-burst": {
+      "name": "Shoot taper · native MuzzleBurst",
+      "path": "04-Dev-Plan/qa/ST-22-61/media/rapid/frames/last-burst.png",
+      "description": "Ảnh đã mở tại0,533333s: bridgeOFF, cả hai cùng native pose và active C MuzzleBurst cyan; old A/B bị suppression."
     }
   }
 }
