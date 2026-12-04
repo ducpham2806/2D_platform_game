@@ -495,6 +495,21 @@
       "name": "Shoot · fire/VFX sau bridge",
       "path": "04-Dev-Plan/qa/ST-22-58/media/frames/second-burst.png",
       "description": "Mẫu WebGL đã xem khi fire B: bridge đã kết thúc trước aim/fire, hai panel cùng native shot và fitted MuzzleBurst hiện tại. Không thêm damage/audio/projectile."
+    },
+    "unit-k-velocity-default": {
+      "name": "Diagnostic · default pose và vận tốc",
+      "path": "04-Dev-Plan/qa/ST-22-59/plots/default-seam-velocity.png",
+      "description": "Biểu đồ đã mở: vị trí cut0 không bảo đảm vận tốc; default Muzzle gap hữu hạn0,307m/s, raw source/h có provenance. Không đổi animation hoặc nghiệm thu art/C1."
+    },
+    "unit-k-velocity-rapid": {
+      "name": "Diagnostic · vận tốc khi bắn dồn",
+      "path": "04-Dev-Plan/qa/ST-22-59/plots/rapid-seam-velocity.png",
+      "description": "Biểu đồ đã mở: rapid carry giữ jump0 nhưng Muzzle finite velocity gap B8,290/C1,735m/s. Không gọi hard jump/h là vận tốc vật lý."
+    },
+    "unit-k-velocity-grid": {
+      "name": "Diagnostic ·24grid ở h nhỏ nhất",
+      "path": "04-Dev-Plan/qa/ST-22-59/plots/grid-finest-velocity.png",
+      "description": "Biểu đồ đã mở: cut/bridge-end và local angular gap tách đơn vị m/s/rad/s. Chỉ finite diagnostic; raw source/boundary flags giữ riêng, chưa C1/contact/gameplay."
     }
   }
 }

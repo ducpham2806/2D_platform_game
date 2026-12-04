@@ -77,3 +77,7 @@ Preview476frame/14still×2 có MuzzleBurst nguồn dưới Muzzle đang chuyển
 ## Shoot pose carry · C0 tại điểm thay shot
 
 [ST-22-58](../../04-Dev-Plan/qa/ST-22-58/README.md) dùng captured local pose của hai quaternion tay, easing sang incoming live pose0,06/0,12s. 126 kiểm/24profile và9532Workerrows có review raw độc lập; candidate giữ C0 cut trong mẫu, body/feet theo base. Fire/VFX lịch nguồn, bridge kết thúc trước aim/fire. Preview hard restart/carry có548frame+19still/currentMuzzle. Chỉ adapter nhiều rig để review; không bảo đảm vận tốc/C1, mỹ thuật/contact/weapon policy/fullstate/runtime/G1. GLB nguồn giữ hash, model Tripo mới chờ provider.
+
+## Velocity audit · pose liền chưa là vận tốc liền
+
+[ST-22-59](../../04-Dev-Plan/qa/ST-22-59/README.md) đo trên nguyên ST58:91kiểm/34profile/51seam/7h,4.284pose+4.284metric rows và72ledger đối chiếu raw độc lập. Muzzle jump0 nhưng velocity gap default0,307m/s, rapid B8,290/C1,735m/s. Ba biểu đồ có PNG/SVG/hash; × đen là potential boundary crossing, không phải nghiệm thu C1. Marker body/feet theo base; không kiểm toàn skin velocity. Motion/video/GLB/runtime cũ giữ nguyên, provider Tripo còn chờ; tiếp theo thử nối mang cả pose và vận tốc outgoing, trước art/contact/G1.

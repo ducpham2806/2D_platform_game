@@ -19,3 +19,5 @@
 - [ ] Vận tốc/C1, mỹ thuật/aim/contact trong context; full-state cancellation, runtime/performance/weapon cadence/G1.
 
 [Bằng chứng và giới hạn](../qa/ST-22-58/README.md). Reviewed by OWR core Reviewer +media Reviewer; Orchestrator integration. Quyết định riêng của AI: captured local pose easing0,06/0,12s chỉ là candidate review; không coi C0 là C1 hoặc tự chọn nhịp bắn của game. Tripo mới chờ provider.
+
+Tiếp nối: [ST-22-59](ST-22-59-unit-k-velocity-audit.md) đo finite velocity: default và rapid còn mismatch dù C0; cần candidate giữ vận tốc, không đánh dấu art/C1 đã đạt.

@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Lượt giờ · Đo vận tốc qua Shoot retrigger
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `d03ac1b`, PR #18; Git sạch, không agent chạy lúc đầu, fetch origin không lệch.
+- **Mục tiêu:** phân biệt cut pose C0 và vận tốc trên nguyên ST58, không sửa motion/runtime/G1.
+- **OWR:** Worker diagnostic/CLI/guard, Reviewer analytic/raw/all rows/plot, Orchestrator reproduction/plots/canvas/integration; scratch riêng.
+- **Đã làm:** second-order stencil old/new anchor tách biệt, quaternion log trên bản sao normalize;7h từ1/240 đến1/15360s, marker m/s và local angular rad/s.
+- **Dữ liệu:**34profile(24grid+10edge),51seam(32cut/19end);4.284pose+4.284metric rows gồm actual/base,72ledger; skip/boundary/key distance/hiddennominalflash minh bạch.
+- **Review:**91kiểm độc lập đạt; toàn trace đối chiếu; raw position1,761e−15m, velocity3,628e−11m/s/angular2,657e−11rad/s, recorded recomputation0.
+- **NEEDS WORK:** pose jump0 nhưng Muzzle velocity gap default0,307300m/s, rapidB8,289872/C1,735171m/s ở h nhỏ nhất; chưa giữ vận tốc/C1.
+- **Phạm vi:** protected Pelvis/Foot marker position/velocity theo base0; không kiểm toàn skin velocity. Hard jump không chia h để gọi physical velocity.
+- **Hình:**3biểu đồ PNG/SVG có input SHA/plot receipt/review ảnh thực; ST58 movie chỉ tham chiếu giữ hash, không fresh3D/rapidmovie.
+- **Tái lập:** Worker42kiểm, parent JSON/hai gzip/ledger byte-exact,12repro/guard; source/default TRS/tracks/helper cũ/năm GLB giữ nguyên.
+- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
+- **Bàn giao:**[QA ST-22-59](qa/ST-22-59/README.md), Story/kế hoạch/CONTEXT/canvas ba board/72media; PR vẫn DRAFT.
+- **Chặn:** catalog3D0/cloud cần đăng nhập; chưa model/rig Tripo mới, không generation/balance/credit/mua gói.
+- **Tiếp theo:** thử nối mang pose và vận tốc outgoing, giữ body/base/aim/fire; full-state cancellation/contact/mỹ thuật/runtime/G1 còn chờ.
+
 ## 2026-12-04: Lượt giờ · Nối pose tay khi Shoot retrigger
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `09d8784`, PR #18; Git sạch, không có tác vụ chạy lúc đầu, fetch origin không lệch.
@@ -58,20 +75,3 @@ Mẫu:
 - **Bàn giao:**[QA ST-22-57](qa/ST-22-57/README.md), Story/kế hoạch/CONTEXT/canvas ba board/65media; có stamp/checksum. PR vẫn DRAFT.
 - **Chặn:** catalog3D0/cloudsign-in-required; không generation/balance/mua gói, chưa model/rig Tripo mới đúng concept.
 - **Tiếp theo:** thử nối pose tay hiện tại vào shot mới để giảm restartjump, giữ body/clock/event/VFX; full-state cancellation/contact/nhịp/G1 còn chờ.
-
-## 2026-12-04: Lượt giờ · Shoot tay phải và VFX trên base đang chạy
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `25c1516`, PR #18; Git sạch/không có agent chạy lúc đầu. Lịch lặp đến trong review được gộp cùng task, không mở việc chồng.
-- **Mục tiêu:** thử partial-body Shoot interrupt, giữ Fall→Land thân/chân và Muzzle socket; không hủy fullstate/runtime/G1.
-- **OWR:** Worker helper/diagnostics; Reviewer core/raw data; Reviewer media; Orchestrator reproduction/render/canvas/tích hợp. Các gói review được đóng lại từ report thực khi lượt lịch ngắt agent.
-- **Đã làm:** inject clock ST-22-55, split37trackbase và2rotationArmR/ForearmR; betaquinticin0,06/out0,08s, nguồn tiếp tục chạy sauoverlay.
-- **Core:**108 kiểm đạt;36 profile gồm18masked, 11protectedjoint/6.216protectedskin/600footvertices giữ base drift0 trong mẫu seek.
-- **Negative control:**fullbody15/18floorfail/worst−16,458405mm, protectedskin lệch tới382,865mm. Đây là diagnostic, không sửa lịch sử thành đạt.
-- **Đối chiếu:**21.840 dòng Worker được rawweightedFK/skin kiểm độc lập; maxfootYerror1,256nm. Independentincremental9.564mẫu protectedskingap~1,60e−15m; Workercoveragekhác có nm endpointresidue.
-- **Lỗi sửa:** exactglobalfire tại trigger0,54/age0,18 trước bị trừfloat thành0,17999999999999994; nay so globalwindowhalf-open, beta0 tại globalstart/end.
-- **VFX:**dùng fit19fe…974f, cloneFit_MuzzleMount sauhelper, offset2mm/+YMuzzle; MuzzleBurst theo fireage, không projectile/damage/audio/controller.
-- **Preview:**476frame/7,933333s/60fps+14still×2panel; cùng base/shotclocks. WitnessvideoR−6,012mm fullbody/+32,450mm masked khác globalgridworst. 980pose/event/socket, encoded/PTS và sampled visual đã review; rawformulafooterror18,542nm có ghi precision. Đã xem witness vàburstpeak.
-- **Tái lập / kiểm:**parent audit/gzip/events byte-exact, guard/repro đạt;890test/77file/lint/format/build/docs-check/assets-check/native/publicMCP đạt; source/năm runtimeGLB nguyên vẹn.
-- **Bàn giao:**[QA ST-22-56](qa/ST-22-56/README.md), Story/kế hoạch/CONTEXT/canvas ba board/61media. Helper/recipe/clock/events/VFX hashes và tracegzip giữ provenance.
-- **Điểm chặn:**catalog3D refresh vẫn0; không generation/balance/mua gói, model Tripo mới đúng concept vẫn chờ provider. Đây chưa là nghiệm thu aim/contact/mỹ thuật/G1.
-- **Tiếp theo:**duyệt pose/nhịp và repeated/retrigger/full-state cancellation trong context, trước khi chọn policy runtime.

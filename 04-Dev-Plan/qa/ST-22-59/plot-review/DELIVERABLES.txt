@@ -1,0 +1,5 @@
+verify-plots.py
+plot-verification.json
+README.md
+DELIVERABLES.txt
+SHA256SUMS
