@@ -1,0 +1,570 @@
+{
+  "status": "PASS_ENCODED_ALL_PTS_TIMELINE_STILLS_AND_SAMPLED_RIGHT_SCENE",
+  "reportSha256": "e36c3e56fdf8b587abd9dddbb3d06ed94ac19c75a6a6cd7135f2e55dc72ddfa4",
+  "movie": {
+    "path": "shoot-lifecycle-vfx.mp4",
+    "sha256": "62148c075716e10d7d5392ab895d7c1d604aad0a769872161afb8dc2f32bf322",
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": "60/1",
+    "frames": 676,
+    "durationS": 11.266667,
+    "allPtsMaxErrorS": 3.333333342681044e-07
+  },
+  "maxClockMappingErrorS": 0,
+  "segments": [
+    {
+      "view": "three-quarter",
+      "rate": 1,
+      "startFrame": 0,
+      "endFrameExclusive": 118,
+      "frameCount": 118,
+      "endHoldFrames": 15
+    },
+    {
+      "view": "three-quarter",
+      "rate": 0.5,
+      "startFrame": 118,
+      "endFrameExclusive": 338,
+      "frameCount": 220,
+      "endHoldFrames": 15
+    },
+    {
+      "view": "side",
+      "rate": 1,
+      "startFrame": 338,
+      "endFrameExclusive": 456,
+      "frameCount": 118,
+      "endHoldFrames": 15
+    },
+    {
+      "view": "side",
+      "rate": 0.5,
+      "startFrame": 456,
+      "endFrameExclusive": 676,
+      "frameCount": 220,
+      "endHoldFrames": 15
+    }
+  ],
+  "stills": [
+    {
+      "id": "start",
+      "wallTimeS": 0,
+      "rightLocalS": 0,
+      "rightState": "active",
+      "rightFlash": false,
+      "path": "frames/start.png",
+      "sha256": "6ab4ffbc7165755619b7662a68122eb6bf514603b80769df977bb6578675e0ac"
+    },
+    {
+      "id": "carry",
+      "wallTimeS": 0.36,
+      "rightLocalS": 0.36,
+      "rightState": "active",
+      "rightFlash": false,
+      "path": "frames/carry.png",
+      "sha256": "9e12db7ef48faa184baec5c97ff5e0621dd4d157aa0d5cd30b9bc0463d1dc0a4"
+    },
+    {
+      "id": "fire",
+      "wallTimeS": 0.5,
+      "rightLocalS": 0.5,
+      "rightState": "active",
+      "rightFlash": true,
+      "path": "frames/fire.png",
+      "sha256": "9210caebfc3618d6d1d4c95bf348d8d7ae53d39e566efe46c45da7365d48b6b9"
+    },
+    {
+      "id": "burst-before-cancel",
+      "wallTimeS": 0.5333333333333333,
+      "rightLocalS": 0.5333333333333333,
+      "rightState": "active",
+      "rightFlash": true,
+      "path": "frames/burst-before-cancel.png",
+      "sha256": "5039f904da15bd5b808e2102cf09c36a74c27ab34bdc4723e34d2519c5e35e23"
+    },
+    {
+      "id": "cancel-before",
+      "wallTimeS": 0.5344791666666667,
+      "rightLocalS": 0.5344791666666667,
+      "rightState": "active",
+      "rightFlash": true,
+      "path": "frames/cancel-before.png",
+      "sha256": "b10a01e74948fbd40e7b995fbb36de1019d991a04dce7b6e6eec9f37988347f8"
+    },
+    {
+      "id": "cancel",
+      "wallTimeS": 0.535,
+      "rightLocalS": 0.535,
+      "rightState": "cancelled",
+      "rightFlash": false,
+      "path": "frames/cancel.png",
+      "sha256": "628b9558186d8b77cb5737a7b64f562c9374b720717964f601cd0f78ee8a6602"
+    },
+    {
+      "id": "cancel-after",
+      "wallTimeS": 0.5355208333333333,
+      "rightLocalS": 0.5355208333333333,
+      "rightState": "cancelled",
+      "rightFlash": false,
+      "path": "frames/cancel-after.png",
+      "sha256": "8e000b2856878ff34c6694ece0dc62b17b05825949ab8c2a7a6fc394d9827244"
+    },
+    {
+      "id": "cancelled-live-base",
+      "wallTimeS": 0.62,
+      "rightLocalS": 0.62,
+      "rightState": "cancelled",
+      "rightFlash": false,
+      "path": "frames/cancelled-live-base.png",
+      "sha256": "c1d7e32f47c51743b2468bf9c138427c287fb3dcce884416d57609593a2ffd75"
+    },
+    {
+      "id": "reset-before",
+      "wallTimeS": 0.8194791666666666,
+      "rightLocalS": 0.8194791666666666,
+      "rightState": "cancelled",
+      "rightFlash": false,
+      "path": "frames/reset-before.png",
+      "sha256": "d3893376130e217850b1269284b05a7ec66d067e62509d931023c43ab6678dbe"
+    },
+    {
+      "id": "reset",
+      "wallTimeS": 0.82,
+      "rightLocalS": 0,
+      "rightState": "active",
+      "rightFlash": false,
+      "path": "frames/reset.png",
+      "sha256": "0d164cc1ff129ac80c5e8d446b75302989d18adff5b4b107bda30daec9919350"
+    },
+    {
+      "id": "reset-after",
+      "wallTimeS": 0.8205208333333333,
+      "rightLocalS": 0.0005208333333333037,
+      "rightState": "active",
+      "rightFlash": false,
+      "path": "frames/reset-after.png",
+      "sha256": "223d2d2315b165deb001899e998396b4569a5b85c8a8e94fae556c76efdb975f"
+    },
+    {
+      "id": "replay-fire-before",
+      "wallTimeS": 1.3194791666666665,
+      "rightLocalS": 0.4994791666666666,
+      "rightState": "active",
+      "rightFlash": false,
+      "path": "frames/replay-fire-before.png",
+      "sha256": "da72fd9a43411687e6b0ba57ec2cde29862c100566ba7112fe14a9948117fdb9"
+    },
+    {
+      "id": "replay-fire",
+      "wallTimeS": 1.32,
+      "rightLocalS": 0.5000000000000001,
+      "rightState": "active",
+      "rightFlash": true,
+      "path": "frames/replay-fire.png",
+      "sha256": "e7701af27eac10966586345b59120e0bb022e6eeffb130af1dea788ee88f8811"
+    },
+    {
+      "id": "replay-burst",
+      "wallTimeS": 1.3533333333333333,
+      "rightLocalS": 0.5333333333333333,
+      "rightState": "active",
+      "rightFlash": true,
+      "path": "frames/replay-burst.png",
+      "sha256": "c27575af38ccc714e0a6f9016bd4d72cf37ead97a75b1c932236b11106fbcb75"
+    },
+    {
+      "id": "dispose-before",
+      "wallTimeS": 1.3994791666666666,
+      "rightLocalS": 0.5794791666666667,
+      "rightState": "active",
+      "rightFlash": true,
+      "path": "frames/dispose-before.png",
+      "sha256": "a3324394c53688eb841f14fece849247d3b8ca3ab5e903384882fc37b5ab9b2b"
+    },
+    {
+      "id": "dispose",
+      "wallTimeS": 1.4,
+      "rightLocalS": 0.58,
+      "rightState": "disposed",
+      "rightFlash": false,
+      "path": "frames/dispose.png",
+      "sha256": "1f44a61039ab7b9093fe452c8aeb4d864746b74a7c38208c0392cb1d80a7a047"
+    },
+    {
+      "id": "dispose-after",
+      "wallTimeS": 1.4005208333333332,
+      "rightLocalS": 0.58,
+      "rightState": "disposed",
+      "rightFlash": false,
+      "path": "frames/dispose-after.png",
+      "sha256": "f31396bae70568780534190738b83dcc6c81e17629e39f6b8c391a6e13adfb85"
+    },
+    {
+      "id": "end",
+      "wallTimeS": 1.7,
+      "rightLocalS": 0.58,
+      "rightState": "disposed",
+      "rightFlash": false,
+      "path": "frames/end.png",
+      "sha256": "2df4d41cdc782af4c3b27eab68bd1c910eada412f85298bed9f44ee09872fd65"
+    }
+  ],
+  "decodedCrosschecks": [
+    {
+      "stillId": "cancel",
+      "view": "side",
+      "rate": 1,
+      "decodedFrame": 371,
+      "decodedWallTimeS": 0.55,
+      "stillWallTimeS": 0.535,
+      "deltaTimeS": 0.015000000000000013,
+      "rightState": "cancelled",
+      "ssimToStill": 0.984825,
+      "controlFrame": 370,
+      "controlWallTimeS": 0.5333333333333333,
+      "controlSsimToStill": 0.936006,
+      "files": [
+        "decoded-cancel-1x.png",
+        "control-cancel-cancel-before-1x.png"
+      ],
+      "method": "Right viewport scene luma640\u00d7470 at640,105, excluding HUD and left control. Boundary sample first at/after; replay burst nearest. Finite correspondence only, not image quality or continuous motion."
+    },
+    {
+      "stillId": "reset",
+      "view": "three-quarter",
+      "rate": 1,
+      "decodedFrame": 50,
+      "decodedWallTimeS": 0.8333333333333334,
+      "stillWallTimeS": 0.82,
+      "deltaTimeS": 0.01333333333333342,
+      "rightState": "active",
+      "ssimToStill": 0.987161,
+      "controlFrame": 49,
+      "controlWallTimeS": 0.8166666666666667,
+      "controlSsimToStill": 0.881856,
+      "files": [
+        "decoded-reset-1x.png",
+        "control-reset-reset-before-1x.png"
+      ],
+      "method": "Right viewport scene luma640\u00d7470 at640,105, excluding HUD and left control. Boundary sample first at/after; replay burst nearest. Finite correspondence only, not image quality or continuous motion."
+    },
+    {
+      "stillId": "replay-burst",
+      "view": "three-quarter",
+      "rate": 1,
+      "decodedFrame": 81,
+      "decodedWallTimeS": 1.35,
+      "stillWallTimeS": 1.3533333333333333,
+      "deltaTimeS": -0.0033333333333331883,
+      "rightState": "active",
+      "ssimToStill": 0.982607,
+      "controlFrame": 84,
+      "controlWallTimeS": 1.4,
+      "controlSsimToStill": 0.900638,
+      "files": [
+        "decoded-replay-burst-1x.png",
+        "control-replay-burst-dispose-1x.png"
+      ],
+      "method": "Right viewport scene luma640\u00d7470 at640,105, excluding HUD and left control. Boundary sample first at/after; replay burst nearest. Finite correspondence only, not image quality or continuous motion."
+    },
+    {
+      "stillId": "dispose",
+      "view": "three-quarter",
+      "rate": 1,
+      "decodedFrame": 84,
+      "decodedWallTimeS": 1.4,
+      "stillWallTimeS": 1.4,
+      "deltaTimeS": 0.0,
+      "rightState": "disposed",
+      "ssimToStill": 0.991502,
+      "controlFrame": 83,
+      "controlWallTimeS": 1.3833333333333333,
+      "controlSsimToStill": 0.901704,
+      "files": [
+        "decoded-dispose-1x.png",
+        "control-dispose-dispose-before-1x.png"
+      ],
+      "method": "Right viewport scene luma640\u00d7470 at640,105, excluding HUD and left control. Boundary sample first at/after; replay burst nearest. Finite correspondence only, not image quality or continuous motion."
+    },
+    {
+      "stillId": "cancel",
+      "view": "side",
+      "rate": 0.5,
+      "decodedFrame": 521,
+      "decodedWallTimeS": 0.5416666666666666,
+      "stillWallTimeS": 0.535,
+      "deltaTimeS": 0.006666666666666599,
+      "rightState": "cancelled",
+      "ssimToStill": 0.990549,
+      "controlFrame": 520,
+      "controlWallTimeS": 0.5333333333333333,
+      "controlSsimToStill": 0.937651,
+      "files": [
+        "decoded-cancel-05x.png",
+        "control-cancel-cancel-before-05x.png"
+      ],
+      "method": "Right viewport scene luma640\u00d7470 at640,105, excluding HUD and left control. Boundary sample first at/after; replay burst nearest. Finite correspondence only, not image quality or continuous motion."
+    },
+    {
+      "stillId": "reset",
+      "view": "three-quarter",
+      "rate": 0.5,
+      "decodedFrame": 217,
+      "decodedWallTimeS": 0.825,
+      "stillWallTimeS": 0.82,
+      "deltaTimeS": 0.0050000000000000044,
+      "rightState": "active",
+      "ssimToStill": 0.988397,
+      "controlFrame": 216,
+      "controlWallTimeS": 0.8166666666666667,
+      "controlSsimToStill": 0.881904,
+      "files": [
+        "decoded-reset-05x.png",
+        "control-reset-reset-before-05x.png"
+      ],
+      "method": "Right viewport scene luma640\u00d7470 at640,105, excluding HUD and left control. Boundary sample first at/after; replay burst nearest. Finite correspondence only, not image quality or continuous motion."
+    },
+    {
+      "stillId": "replay-burst",
+      "view": "three-quarter",
+      "rate": 0.5,
+      "decodedFrame": 280,
+      "decodedWallTimeS": 1.35,
+      "stillWallTimeS": 1.3533333333333333,
+      "deltaTimeS": -0.0033333333333331883,
+      "rightState": "active",
+      "ssimToStill": 0.985882,
+      "controlFrame": 286,
+      "controlWallTimeS": 1.4,
+      "controlSsimToStill": 0.903014,
+      "files": [
+        "decoded-replay-burst-05x.png",
+        "control-replay-burst-dispose-05x.png"
+      ],
+      "method": "Right viewport scene luma640\u00d7470 at640,105, excluding HUD and left control. Boundary sample first at/after; replay burst nearest. Finite correspondence only, not image quality or continuous motion."
+    },
+    {
+      "stillId": "dispose",
+      "view": "three-quarter",
+      "rate": 0.5,
+      "decodedFrame": 286,
+      "decodedWallTimeS": 1.4,
+      "stillWallTimeS": 1.4,
+      "deltaTimeS": 0.0,
+      "rightState": "disposed",
+      "ssimToStill": 0.993726,
+      "controlFrame": 285,
+      "controlWallTimeS": 1.3916666666666666,
+      "controlSsimToStill": 0.905301,
+      "files": [
+        "decoded-dispose-05x.png",
+        "control-dispose-dispose-before-05x.png"
+      ],
+      "method": "Right viewport scene luma640\u00d7470 at640,105, excluding HUD and left control. Boundary sample first at/after; replay burst nearest. Finite correspondence only, not image quality or continuous motion."
+    }
+  ],
+  "decodedSequence": [
+    {
+      "cell": 0,
+      "frame": 118,
+      "wallTimeS": 0,
+      "rightLocalS": 0,
+      "rightGeneration": 1,
+      "rightState": "active",
+      "flash": [
+        false,
+        false
+      ]
+    },
+    {
+      "cell": 1,
+      "frame": 147,
+      "wallTimeS": 0.24166666666666667,
+      "rightLocalS": 0.24166666666666667,
+      "rightGeneration": 1,
+      "rightState": "active",
+      "flash": [
+        false,
+        false
+      ]
+    },
+    {
+      "cell": 2,
+      "frame": 156,
+      "wallTimeS": 0.31666666666666665,
+      "rightLocalS": 0.31666666666666665,
+      "rightGeneration": 1,
+      "rightState": "active",
+      "flash": [
+        false,
+        false
+      ]
+    },
+    {
+      "cell": 3,
+      "frame": 161,
+      "wallTimeS": 0.35833333333333334,
+      "rightLocalS": 0.35833333333333334,
+      "rightGeneration": 1,
+      "rightState": "active",
+      "flash": [
+        false,
+        false
+      ]
+    },
+    {
+      "cell": 4,
+      "frame": 178,
+      "wallTimeS": 0.5,
+      "rightLocalS": 0.5,
+      "rightGeneration": 1,
+      "rightState": "active",
+      "flash": [
+        true,
+        true
+      ]
+    },
+    {
+      "cell": 5,
+      "frame": 182,
+      "wallTimeS": 0.5333333333333333,
+      "rightLocalS": 0.5333333333333333,
+      "rightGeneration": 1,
+      "rightState": "active",
+      "flash": [
+        true,
+        true
+      ]
+    },
+    {
+      "cell": 6,
+      "frame": 183,
+      "wallTimeS": 0.5416666666666666,
+      "rightLocalS": 0.5416666666666666,
+      "rightGeneration": 1,
+      "rightState": "cancelled",
+      "flash": [
+        true,
+        false
+      ]
+    },
+    {
+      "cell": 7,
+      "frame": 192,
+      "wallTimeS": 0.6166666666666667,
+      "rightLocalS": 0.6166666666666667,
+      "rightGeneration": 1,
+      "rightState": "cancelled",
+      "flash": [
+        true,
+        false
+      ]
+    },
+    {
+      "cell": 8,
+      "frame": 216,
+      "wallTimeS": 0.8166666666666667,
+      "rightLocalS": 0.8166666666666667,
+      "rightGeneration": 1,
+      "rightState": "cancelled",
+      "flash": [
+        false,
+        false
+      ]
+    },
+    {
+      "cell": 9,
+      "frame": 217,
+      "wallTimeS": 0.825,
+      "rightLocalS": 0.0050000000000000044,
+      "rightGeneration": 2,
+      "rightState": "active",
+      "flash": [
+        false,
+        false
+      ]
+    },
+    {
+      "cell": 10,
+      "frame": 217,
+      "wallTimeS": 0.825,
+      "rightLocalS": 0.0050000000000000044,
+      "rightGeneration": 2,
+      "rightState": "active",
+      "flash": [
+        false,
+        false
+      ]
+    },
+    {
+      "cell": 11,
+      "frame": 277,
+      "wallTimeS": 1.325,
+      "rightLocalS": 0.505,
+      "rightGeneration": 2,
+      "rightState": "active",
+      "flash": [
+        false,
+        true
+      ]
+    },
+    {
+      "cell": 12,
+      "frame": 280,
+      "wallTimeS": 1.35,
+      "rightLocalS": 0.5300000000000001,
+      "rightGeneration": 2,
+      "rightState": "active",
+      "flash": [
+        false,
+        true
+      ]
+    },
+    {
+      "cell": 13,
+      "frame": 285,
+      "wallTimeS": 1.3916666666666666,
+      "rightLocalS": 0.5716666666666667,
+      "rightGeneration": 2,
+      "rightState": "active",
+      "flash": [
+        false,
+        true
+      ]
+    },
+    {
+      "cell": 14,
+      "frame": 286,
+      "wallTimeS": 1.4,
+      "rightLocalS": 0.58,
+      "rightGeneration": 2,
+      "rightState": "disposed",
+      "flash": [
+        false,
+        false
+      ]
+    },
+    {
+      "cell": 15,
+      "frame": 322,
+      "wallTimeS": 1.7,
+      "rightLocalS": 0.58,
+      "rightGeneration": 2,
+      "rightState": "disposed",
+      "flash": [
+        false,
+        false
+      ]
+    }
+  ],
+  "visualReviewStatus": "Actual opened-image review required separately.",
+  "limits": [
+    "Fixed-root frozen rapid review-session lifecycle only, not a gameplay controller cancellation or resource/performance/art/G1 approval.",
+    "All PTS and report frame mapping checked; only specified decoded images are pixel evidence.",
+    "Cancel is an explicit hard cut to the same-time live base. Dispose leaves background; reset starts a fresh epoch.",
+    "Replay-fire wall1.32 maps to local0.5000000000000001s, at/after sourcefire by one floating-point step; it is not an exact-source-clock claim. Flash follows actual local clock without epsilon activation.",
+    "Scene comparison excludes HUD and the independent continuous control; no claim every pixel or continuous playback was inspected."
+  ]
+}

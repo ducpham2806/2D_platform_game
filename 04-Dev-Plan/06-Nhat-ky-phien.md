@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Lượt giờ · Vòng đời cảnh review Kai
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `b44744a`, PR #18; Git sạch/fetch0:0, automation trùng gộp cùngST63; envrestart đã chờready và kiểm lại.
+- **Mục tiêu:** cancel/reset/dispose owned review state, giữ source/model/runtime/G1.
+- **OWR:** Worker session/CLI; Reviewer lifecycle/resource/raw/allrows; Reviewer media; Orchestrator repro/render/canvas/integration, scratch tách.
+- **Đã làm:** frozen62/p3 episode +livebase55, FX saucaptures; monotonicclock, generationguard, strictcancel/firetie và terminaldispose rõ.
+- **Core:**33Worker/36Reviewergroups,25fixtures/632trace+64fires;19protectedfiles/defaultTRS/tracks giữ hash.
+- **Cleanup:** refthật733mixers/224mounts/509roots đã nghỉ cache0/detach/defaults; rapid13→cancel1→dispose0,20resetepochs cùng13active.
+- **Failures:** stale/invalidatomic, hai firetiecallorders, Worker5faultpaths/Reviewer4postconstructionfaultfixtures; sharedgeometry/material không dispose, không GPU/GCclaim.
+- **Hardcut:** maxfixtureMuzzlejump0,5646178998m defaultflash; rapidmovie0,5616348747m tại0,535s; chưa C0/naturaltransition/gamepolicy.
+- **Preview:** một movie676frames/18stills,1.388panelreceipts/1.213livecharacterposes; cancel/reset/replay/dispose có raw/encoded/sampled review.
+- **Lỗi/sửa:** renderer đầuFAIL dohaiThreeinstances; staticimport vàrecapture toàn bộ. Replayfirestillwall1,32 localfire+1ULP, không epsilon-bậtflash/exactclaim.
+- **Tái lập/kiểm tra:** parent JSON/gzip/ledger/operations byte-exact,12guards;890test/77file, lint/format/build/docs/assets/native/publicMCP đạt, cảnh báoVitecũ.
+- **Bàn giao:**[QA ST-22-63](qa/ST-22-63/README.md), Story/kế hoạch/CONTEXT/canvas ba board/92media;stamp/checksum, PR DRAFT.
+- **Chặn:** catalog3D0/cloudsign_in_required; chưaTripo model/rig mới, khônggeneration/balance/credit/mua gói.
+- **Tiếp theo:** đối chiếu pause/retry/chuyển phòng với lifecycle trước đườngtíchhợpmộtrig; fullcontroller/art/aim/contact/runtime/perf/G1 còn chờ.
+
 ## 2026-12-04: Lượt giờ · Đối chiếu Muzzle với native cùng thời điểm
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `57852e6`, PR #18; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
@@ -59,20 +76,3 @@ Mẫu:
 - **Bàn giao:**[QA ST-22-61](qa/ST-22-61/README.md), Story/kế hoạch/CONTEXT/canvas ba board/82media; stamp/checksum, PR DRAFT.
 - **Chặn:** catalog3D0/cloudsign_in_required; chưa Tripo model/rig mới, không generation/balance/credit/mua gói.
 - **Tiếp theo:** kiểm remaining arc/aim trong context trước chọn motion/window/policy; contact/fullstate/perf/mỹ thuật/runtime/G1 còn chờ.
-
-## 2026-12-04: Lượt giờ · Candidate giữ pose và vận tốc góc Shoot
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `7fdb1e3`, PR #18; Git sạch, không agent chạy lúc đầu; fetch origin không lệch.
-- **Mục tiêu:** giảm finite velocity mismatch tại cut, giữ body/base/native aim/fire; không đưa vào runtime/G1.
-- **OWR:** Worker adapter/CLI/guard, Reviewer raw/core/all rows/integrity, Reviewer media, Orchestrator reproduction/render/canvas/integration; scratch tách.
-- **Đã làm:** reuse frozen58 topology/controls và57/56/55/math59; recursive raw pose+omega từ left stencil, adaptive h≤outgoingAge/4, prediction Exp(omega*age) rồi quintic sang native.
-- **Core:**288kiểm/55profile/90seam;7.560pose+7.560metric (actual/base),116ledger đối chiếu; cutskin/Muzzle/protected6216/11joint/selected600feet/nativeaimfire0 trong mẫu.
-- **Velocity:** default2,735612e−5m/s vsold0,3073; rapidB6,634054e−6/C1,931988e−5 vsold8,2899/1,7352 ở h1/15360; không general C1.
-- **Precision:** raw dense joint/socket81,205nm/matrix1,185e−7; finite velocity residual3,874e−11m/s/angular3,617e−11rad/s, khác remaining gap.
-- **Đánh đổi:** raw integrity18.809mẫu xác nhận rapid arc lệch oldcontrol345,121mm tạiC/t0,35s; hypotheticalprediction1,73658rad/minunitdot0,912767, chưa art/contact acceptance.
-- **VFX/preview:** hai movie mới1.054frame+39still,2.186panelposes/7.610actorstates; raw quaternion/socket/FX/encodedPTS/sampledvisual đạt, flash cũ vẫn tắt.
-- **Bảo toàn/tái lập:** source/tracks/defaultTRS/helper cũ/năm GLB giữ hash; parent JSON/hai gzip/ledger byte-exact,12repro/guardchecks.
-- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
-- **Bàn giao:**[QA ST-22-60](qa/ST-22-60/README.md), Story/kế hoạch/CONTEXT/canvas ba board/77media; cóstamp/checksum, PR DRAFT.
-- **Chặn:** catalog3D0/cloud cần đăng nhập; chưa model/rig Tripo mới, không generation/balance/credit/mua gói.
-- **Tiếp theo:** review/giảm rapid arc deviation trong context trước chọn window/policy; fullstate/contact/mỹ thuật/runtime/perf/G1 còn chờ.

@@ -1,0 +1,53 @@
+{
+  "status": "PASS_FINITE_RAW_POSES_FX_LIFECYCLE_MEDIA_RECEIPTS",
+  "reportSha256": "e36c3e56fdf8b587abd9dddbb3d06ed94ac19c75a6a6cd7135f2e55dc72ddfa4",
+  "frozenInputs": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "04-Dev-Plan/qa/ST-22-61/media-review/taper-carry-math.mjs": "abb3e2008f815328b7b7eb2eb848d6891dd1f0c9c4112cb6efe6d9fad3841114",
+    "04-Dev-Plan/qa/ST-22-56/media-review/gltf-audit-lib.mjs": "f51e37ab33ade516cfb88c3e079d3473cde9b8dc2a169883bcb377fa09615fb9",
+    "04-Dev-Plan/qa/ST-22-56/media-review/overlay-math.mjs": "bb029b0c94c8aae41efdcde9d798e2304a486787db9f77a9aadcb08843e05d21",
+    "04-Dev-Plan/qa/ST-22-56/media-review/blend-math.mjs": "be9d300063b822bb8b93a25da445ff445fe18ed2d400f19dc7991ee78ab43b61",
+    "04-Dev-Plan/qa/ST-22-56/media-review/retime-math.mjs": "380e108dfe3f6850f2d5fcd046ecc1f88bb0d78412cc07d0efff5dbd6fa20375"
+  },
+  "wallSchedule": {
+    "cancel": 0.535,
+    "reset": 0.82,
+    "dispose": 1.4,
+    "end": 1.7
+  },
+  "frames": 676,
+  "stills": 18,
+  "panelPoses": 1388,
+  "activePoses": 1107,
+  "cancelledBasePoses": 106,
+  "disposedPoses": 175,
+  "visibleFlashes": 126,
+  "actorStates": 5641,
+  "maxClockMappingErrorS": 0,
+  "maxRawMarkerComponentErrorM": 1.0297318553398327e-13,
+  "maxRawMaskedQuaternionComponentError": 7.999156892424253e-14,
+  "maxRawFootYErrorM": 1.915134717478395e-15,
+  "maxRawFxVectorComponentErrorM": 1.6016354908998665e-13,
+  "maxFxScaleError": 1.1102230246251565e-16,
+  "cleanupParts": 668,
+  "commandChecks": 15,
+  "cutDiagnostics": {
+    "wallTimeSeconds": 0.535,
+    "transition": "explicit-hard-cut-to-same-time-live-base",
+    "markerJumpM": {
+      "Muzzle": 0.5616348746987775,
+      "Pelvis": 0,
+      "FootL": 0,
+      "FootR": 0
+    },
+    "continuity": "No C0/natural transition acceptance"
+  },
+  "limits": [
+    "Finite fixed-root rapid control/lifecycle preview; cancellation is an explicit hard cut, not C0/natural-motion/gameplay-policy acceptance.",
+    "Wall-to-local clock mapping is checked independently first, then raw pose/flash use that verified recorded double clock to retain exact boundary semantics.",
+    "Source raw quaternion norms remain unchanged; source/raw precision residuals are not art/contact tolerances.",
+    "Media checks reported cache/visibility state; actual retained mixer-reference cleanup belongs to independent core QA.",
+    "No new model/rig/animation, whole-game cancellation, GPU release/performance, continuous collision/contact/aim or G1 acceptance."
+  ]
+}

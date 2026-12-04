@@ -1,0 +1,1712 @@
+{
+  "status": "PASS_INDEPENDENT_LIFECYCLE_FIXTURES",
+  "node": "v24.22.3",
+  "three": "170",
+  "checks": [
+    {
+      "ok": true,
+      "name": "default cancel before/carry/fire±epsilon/flash/after-end, repeated cancel, live base, reset and terminal disposal",
+      "details": {
+        "cancelTimes": [
+          0,
+          0.1,
+          0.46,
+          0.6194791666666667,
+          0.62,
+          0.6205208333333333,
+          0.65,
+          1.5
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "name": "rapid cancel before/carry/fire±epsilon/flash/after-end, repeated cancel, live base, reset and terminal disposal",
+      "details": {
+        "cancelTimes": [
+          0,
+          0.1,
+          0.3,
+          0.49947916666666664,
+          0.5,
+          0.5005208333333333,
+          0.535,
+          0.7,
+          1.5
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "name": "default fire-at-equal-time depends on explicit operation order; delivered fire not undone"
+    },
+    {
+      "ok": true,
+      "name": "rapid fire-at-equal-time depends on explicit operation order; delivered fire not undone"
+    },
+    {
+      "ok": true,
+      "name": "Reset from active flash clears captures/native/FX/event cursor and emits fire once in fresh generation"
+    },
+    {
+      "ok": true,
+      "name": "Stale generations and invalid times reject atomically; terminal session rejects advance/cancel/reset"
+    },
+    {
+      "ok": true,
+      "name": "Twenty epochs keep live mixer ownership bounded and fully clear retired caches, roots and mounts",
+      "details": {
+        "initialLiveMixers": 13,
+        "epochs": 20
+      }
+    },
+    {
+      "ok": true,
+      "name": "Partial base/native/overlay/FX construction failures clean already created owned mixers and nodes"
+    },
+    {
+      "ok": true,
+      "name": "Source/default TRS/tracks and protected hashes unchanged; shared geometry/material/texture disposal count zero",
+      "details": {
+        "geometry": 29,
+        "material": 18,
+        "texture": 0
+      }
+    }
+  ],
+  "stats": {
+    "snapshots": 154,
+    "rawSnapshots": 137,
+    "maxFrozenMatrixGap": 0,
+    "maxRawMatrixResidual": 1.5543122344752192e-15,
+    "maxRawPositionResidualM": 1.2474579732659878e-15,
+    "maxHardCancelMarkerJumpM": 0.562444134081965,
+    "retiredMixersVerified": 701,
+    "staleRejected": 5,
+    "invalidRejected": 6,
+    "constructorFailuresVerified": 4,
+    "maxLiveMixers": 13,
+    "resetEpochs": 20
+  },
+  "helperSha256": "3c8b16b47dbf09f726fa9308a8fdc0b3f0ae99ed390b74575612d71caee3c4b7",
+  "recipeSha256": "7300e3672d41852860b619d2eedd3e51d6ffceb441718dcf932c8f95028bb1db",
+  "rawOracleHashes": {
+    "candidate-math.mjs": "ab72b6ab97ddcd9dcf3ddb4a4da912179247780222e63940001b50f6e50b9dc9",
+    "overlay-math.mjs": "958b13b98d7b4ab4c25ce196ba6be9a6e11d09b8cc4d8d4f5996caff5e572c8b",
+    "blend-math.mjs": "be9d300063b822bb8b93a25da445ff445fe18ed2d400f19dc7991ee78ab43b61",
+    "retime-math.mjs": "380e108dfe3f6850f2d5fcd046ecc1f88bb0d78412cc07d0efff5dbd6fa20375",
+    "gltf-audit-lib.mjs": "f51e37ab33ade516cfb88c3e079d3473cde9b8dc2a169883bcb377fa09615fb9",
+    "velocity-math.mjs": "3d8cecfa354f58c4cca5a236674bbc3336e087f2383106d265505fed5ba4455c"
+  },
+  "protectedBefore": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-audit.json": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+    "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-scenarios.json": "bc874c5794115dfeee250170c3a86351668eef0fde587f991c6cad57a256431a",
+    "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-player.mjs": "0b4863d27f9d180470a1da1cc3b5a6454b98501e6ae6a04e1ec92969948f6805"
+  },
+  "protectedAfter": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-audit.json": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+    "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-scenarios.json": "bc874c5794115dfeee250170c3a86351668eef0fde587f991c6cad57a256431a",
+    "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-player.mjs": "0b4863d27f9d180470a1da1cc3b5a6454b98501e6ae6a04e1ec92969948f6805"
+  },
+  "sharedResourceWatch": {
+    "geometry": 29,
+    "material": 18,
+    "texture": 0
+  },
+  "sharedResourceDisposalEvents": 0,
+  "sourceImmutability": {
+    "before": {
+      "characterPose": "128853042c317e0d8cf45e7619ba04f5a5320a91c64c85af62f89d9be19c1c8d",
+      "characterTracks": "5904ed6c144635d51b85ee3367a51b71c48d72f315ac49a93152a2c6b2aca3a6",
+      "fitPose": "06c1272ede4049cf997006602911ba7bb9b5a004e8775eb5c20a8792c2b66c2e",
+      "fitTracks": "25c8787a5b0538fdaac6ae26e3d5d218fc0f157e73cb2b27300780ce9e3b6529"
+    },
+    "after": {
+      "characterPose": "128853042c317e0d8cf45e7619ba04f5a5320a91c64c85af62f89d9be19c1c8d",
+      "characterTracks": "5904ed6c144635d51b85ee3367a51b71c48d72f315ac49a93152a2c6b2aca3a6",
+      "fitPose": "06c1272ede4049cf997006602911ba7bb9b5a004e8775eb5c20a8792c2b66c2e",
+      "fitTracks": "25c8787a5b0538fdaac6ae26e3d5d218fc0f157e73cb2b27300780ce9e3b6529"
+    }
+  },
+  "rows": [
+    {
+      "label": "default initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default cancel@0",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.1,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.7999999999999999,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default cancel@0.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.1,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.1,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.2,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.8999999999999999,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default cancel@0.46",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.46,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.46,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.56,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.26,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default cancel@0.6194791666666667",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.6194791666666667,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.6194791666666667,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.7194791666666667,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.4194791666666666,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default cancel@0.62",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.62,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.62,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.72,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.42,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default cancel@0.6205208333333333",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.6205208333333333,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.6205208333333333,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.7205208333333333,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.4205208333333332,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default cancel@0.65",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.65,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.65,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.75,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.45,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default cancel@1.5",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.5,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.5,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.6,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 2.3,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 10,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@0",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.1,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.7999999999999999,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@0.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.1,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.1,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.2,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.8999999999999999,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@0.3",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.3,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.3,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.4,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.1,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@0.49947916666666664",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.49947916666666664,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.49947916666666664,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.5994791666666667,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.2994791666666665,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@0.5",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.5,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.5,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.6,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.2999999999999998,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@0.5005208333333333",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.5005208333333333,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.5005208333333333,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.6005208333333333,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.3005208333333331,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@0.535",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.635,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.335,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@0.7",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.7,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.7,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.7999999999999999,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.5,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid initial",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid cancel@1.5",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.5,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid repeated cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.5,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.1",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 1.6,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid base+.8",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 2.3,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid reset",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid disposed",
+      "state": "disposed",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 0,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "default already-fired-before-cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.62,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "rapid already-fired-before-cancel",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.5,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "flash before active reset",
+      "state": "active",
+      "generation": 1,
+      "timeSeconds": 0.535,
+      "actorId": "C",
+      "ownedMixers": 13,
+      "visibleMounts": 1,
+      "flash": true
+    },
+    {
+      "label": "fresh reset generation",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "fresh generation fire replay once",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0.535,
+      "actorId": "C",
+      "ownedMixers": 13,
+      "visibleMounts": 1,
+      "flash": true
+    },
+    {
+      "label": "epoch cancelled 0",
+      "state": "cancelled",
+      "generation": 1,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 0",
+      "state": "active",
+      "generation": 2,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 1",
+      "state": "active",
+      "generation": 3,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 2",
+      "state": "cancelled",
+      "generation": 3,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 2",
+      "state": "active",
+      "generation": 4,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 3",
+      "state": "active",
+      "generation": 5,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 4",
+      "state": "cancelled",
+      "generation": 5,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 4",
+      "state": "active",
+      "generation": 6,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 5",
+      "state": "active",
+      "generation": 7,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 6",
+      "state": "cancelled",
+      "generation": 7,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 6",
+      "state": "active",
+      "generation": 8,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 7",
+      "state": "active",
+      "generation": 9,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 8",
+      "state": "cancelled",
+      "generation": 9,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 8",
+      "state": "active",
+      "generation": 10,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 9",
+      "state": "active",
+      "generation": 11,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 10",
+      "state": "cancelled",
+      "generation": 11,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 10",
+      "state": "active",
+      "generation": 12,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 11",
+      "state": "active",
+      "generation": 13,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 12",
+      "state": "cancelled",
+      "generation": 13,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 12",
+      "state": "active",
+      "generation": 14,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 13",
+      "state": "active",
+      "generation": 15,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 14",
+      "state": "cancelled",
+      "generation": 15,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 14",
+      "state": "active",
+      "generation": 16,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 15",
+      "state": "active",
+      "generation": 17,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 16",
+      "state": "cancelled",
+      "generation": 17,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 16",
+      "state": "active",
+      "generation": 18,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 17",
+      "state": "active",
+      "generation": 19,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch cancelled 18",
+      "state": "cancelled",
+      "generation": 19,
+      "timeSeconds": 0.535,
+      "actorId": null,
+      "ownedMixers": 1,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 18",
+      "state": "active",
+      "generation": 20,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    },
+    {
+      "label": "epoch reset 19",
+      "state": "active",
+      "generation": 21,
+      "timeSeconds": 0,
+      "actorId": null,
+      "ownedMixers": 13,
+      "visibleMounts": 0,
+      "flash": false
+    }
+  ],
+  "limits": [
+    "Finite monotonic review-session lifecycle, not runtime controller/game policy",
+    "Cancellation is a measured hard cut to live same-time base; not C0 or art acceptance",
+    "Six selected joint/socket matrices plus immutable frozen receipt identity; no new full-skin/contact/velocity proof",
+    "Resource refs/stats are not GC heap, GPU memory or performance measurement",
+    "No new model/GLB/provider/G1 or natural aim/C1/C2 acceptance"
+  ]
+}

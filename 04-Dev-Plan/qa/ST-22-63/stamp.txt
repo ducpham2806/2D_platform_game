@@ -1,0 +1,6 @@
+ST-22-63 · DRAFT / REVIEW ONLY
+UTC 2026-12-04T22:35:04.181563+00:00
+Base b44744a635945e4d2d5dbe6f6629567e4044f202
+OhMyGame ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b · beta.5.12
+OWR Worker / independent lifecycle-resource-raw Reviewer / independent media Reviewer / Orchestrator
+Evidence SHA256SUMS lists every retained file except itself. Cancel hardcut is not C0/controller/gameplay/G1 acceptance.

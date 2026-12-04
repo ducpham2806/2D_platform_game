@@ -93,3 +93,7 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 ## Muzzle aim reference · ST-22-62
 
 [ST-22-62](../../04-Dev-Plan/qa/ST-22-62/README.md) giữ motion61, thêm native coordinator riêng và current/native +Y guides2m.52profiles/19.276trace/112ledger kiểm raw; rapid taper3 max22,880° vs native, constant35,962°; toànprofile cùng59,927° tại commoncut, không nhận cải thiện mọiaim. Ngoài ownbridge/activeaimfire/flash gap0 trong mẫu. Hai video mới constanttrái/p3phải có cyan-current/amber-native guides; geometry Float32/encoded/sampled review, không là projectile/range/target/hit. Motion/FX receipts đồng nhất61; art/targetaim/contact/fullstate/runtime/G1 còn chờ, model/rig Tripo mới bị provider chặn.
+
+## Review session lifecycle · ST-22-63
+
+[ST-22-63](../../04-Dev-Plan/qa/ST-22-63/README.md) sở hữu frozen62/p3 episode/native/FX và livebase55, hủy/reset/dispose với generation/eventclock rõ.33Workerchecks/36Reviewergroups,25fixtures/632trace/64fires; reference thật733retiredmixers/224mounts/509roots caches0/detach. Rapid13mixers→cancel1→dispose0,20resetepochs ổn định; sharedsource không dispose. Hardcancel có Muzzlejump0,564618m trong fixture, không C0/naturaltransition/gamepolicy. Một movie676frames/18stills minh họa cancel/reset/replay/dispose, raw/encoded/sampled review; fullcontroller/GC/GPU/perf/art/G1 và model Tripo mới còn chờ.

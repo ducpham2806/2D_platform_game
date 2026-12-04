@@ -1124,6 +1124,80 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-62/README.md"
       }
+    },
+    {
+      "id": "unit-k-review-lifecycle-movie",
+      "type": "asset",
+      "title": "Unit-K lifecycle · cancel/reset/dispose",
+      "description": "Control trái liên tục, lifecycle phải hủy giữa flash/reset generation2/dispose; hardcut chỉreview, không gamepolicy/G1.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-movie",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-cancel",
+      "type": "asset",
+      "title": "Lifecycle · hủy giữa flash",
+      "description": "Ảnh cuối đã mở tạiwall0,535s: controlflashON, bên phải livebase/FXOFF còn1mixer; rapidMuzzlejump561,635mm, không C0.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-cancel",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-reset",
+      "type": "asset",
+      "title": "Lifecycle · fresh generation2",
+      "description": "Ảnh đã mở tạiwall0,82s: bên phải localclock0/generation2,13mixers, không giữ oldflash; hai panel khác localclock.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-reset",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-replay",
+      "type": "asset",
+      "title": "Lifecycle · burst lượt mới",
+      "description": "Ảnh đã mở: generation2 activeC burst gắn currentMuzzle; control lượt cũ không flash.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-replay",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-dispose",
+      "type": "asset",
+      "title": "Lifecycle · disposed root rỗng",
+      "description": "Ảnh đã mở tạiwall1,4s: bên phải0actor/mount/mixer, nền cảnh còn; không là phépđoGPU/GC hoặc game-controller teardown.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-dispose",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "review-lifecycle-session",
+      "type": "file",
+      "title": "Session · owned review lifecycle",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/lifecycle-study/lifecycle-review-session.mjs"
+      }
+    },
+    {
+      "id": "review-lifecycle-recipe",
+      "type": "file",
+      "title": "Recipe · lifecycle/preview fixtures",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/lifecycle-study/lifecycle-scenarios.json"
+      }
+    },
+    {
+      "id": "review-lifecycle-review",
+      "type": "file",
+      "title": "Lifecycle raw/resource/media evidence",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-63/README.md"
+      }
     }
   ],
   "edges": []

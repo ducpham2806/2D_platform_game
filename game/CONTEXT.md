@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ source/study riêng. [ST-22-62](../04-Dev-Plan/qa/ST-22-62/README.md) giữ frozen61 motion, thêm native reference Muzzle+Y/guide2m:52profiles/19.276rows kiểm raw. Rapid p3 max22,880° vs constant35,962°; commoncut mọivariant59,927°, ngoài ownbridge/activeaimfire/flash gap0 trong mẫu. Guide không là range/target/hit. Hai preview mới có geometry/encoded/sampled review; motion/feet/FX receipts đồng nhất61. GLB/runtime giữ nguyên; art/targetaim/contact/fullstate/perf/G1 chưa duyệt.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ source/study riêng. [ST-22-63](../04-Dev-Plan/qa/ST-22-63/README.md) thêm monotonic review lifecycle trên frozen62/p3: cancel/reset/dispose dọn epoch/native/FX, generation guard, eventtie rõ.25fixtures/632trace kiểm độc lập,733retiredmixers caches0/detach; rapid13→1→0,20resetepochs ổn định. Hardcut có Muzzlejump tới0,564618m, không C0/gamepolicy. Preview676frames/18stills có raw/encoded/sampled review. GLB/runtime giữ nguyên; fullcontroller/art/contact/perf/G1 chưa duyệt.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

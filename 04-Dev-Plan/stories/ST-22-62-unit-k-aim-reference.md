@@ -20,3 +20,5 @@
 - [ ] Natural motion/target aim/contact/full-state cancellation/runtime/performance/G1; model/rig Tripo mới chờ provider.
 
 **Reviewed by:** independent raw/data Reviewer và media Reviewer; Orchestrator integration. [Bằng chứng](../qa/ST-22-62/README.md). Quyết định AI: chỉ thêm tham chiếu hình học; chưa chọn weapon cadence/window hoặc hướng ngắm gameplay. Source native không tự là mục tiêu đúng; oldC0 là baseline khác.
+
+[Tiếp ST-22-63](ST-22-63-unit-k-review-lifecycle.md): dọn owned review state khi cancel/reset/dispose; hardcut còn jump, chưa là full-controller cancellation/G1.

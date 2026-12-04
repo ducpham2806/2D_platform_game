@@ -57,3 +57,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Integrated prediction taper](tapered-velocity-study/README.md), [QA ST-22-61](../../../../04-Dev-Plan/qa/ST-22-61/README.md): p3 giảm max rapid deviation vs oldC0 từ345,121 còn170,308mm (~50,65%); finite cut velocity vẫn nhỏ. Constant/taper3 preview mới, chưa C1/C2/mỹ thuật/contact/runtime/G1; source/model cũ giữ nguyên.
 
 [Aim reference](aim-reference-study/README.md), [QA ST-22-62](../../../../04-Dev-Plan/qa/ST-22-62/README.md): giữ motion ST61, so current Muzzle+Y với native cùng thời điểm bằng guide2m. Rapid taper3 max22,880° vs constant35,962°, nhưng toànprofile cùng59,927° tại commoncut; outsidebridge/activeaimfire/flash gap0 trong mẫu. Không là target/range/hit hoặc art/G1 acceptance.
+
+[Review session lifecycle](lifecycle-study/README.md), [QA ST-22-63](../../../../04-Dev-Plan/qa/ST-22-63/README.md): hủy/reset/dispose dọn owned episode/native/FX; rapid13→1→0mixers,20resetepochs ổn định. Cancelhardcut có thể nhảy Muzzle0,564618m trong fixture, không C0/art/gameplay/G1; source/GLB/runtime giữ nguyên.

@@ -585,6 +585,31 @@
       "name": "Muzzle aim · native burst",
       "path": "04-Dev-Plan/qa/ST-22-62/media/rapid/frames/last-burst.png",
       "description": "Ảnh đã mở: active C burst cyan, native guides trùng (amber đè cyan); actual/native delta0 trong mẫu, không nghiệm thu targetaim."
+    },
+    "unit-k-review-lifecycle-movie": {
+      "name": "Unit-K lifecycle · cancel/reset/dispose",
+      "path": "04-Dev-Plan/qa/ST-22-63/media/shoot-lifecycle-vfx.mp4",
+      "description": "Control trái liên tục, lifecycle phải hủy giữa flash/reset generation2/dispose; hardcut chỉreview, không gamepolicy/G1."
+    },
+    "unit-k-review-lifecycle-cancel": {
+      "name": "Lifecycle · hủy giữa flash",
+      "path": "04-Dev-Plan/qa/ST-22-63/media/frames/cancel.png",
+      "description": "Ảnh cuối đã mở tạiwall0,535s: controlflashON, bên phải livebase/FXOFF còn1mixer; rapidMuzzlejump561,635mm, không C0."
+    },
+    "unit-k-review-lifecycle-reset": {
+      "name": "Lifecycle · fresh generation2",
+      "path": "04-Dev-Plan/qa/ST-22-63/media/frames/reset.png",
+      "description": "Ảnh đã mở tạiwall0,82s: bên phải localclock0/generation2,13mixers, không giữ oldflash; hai panel khác localclock."
+    },
+    "unit-k-review-lifecycle-replay": {
+      "name": "Lifecycle · burst lượt mới",
+      "path": "04-Dev-Plan/qa/ST-22-63/media/frames/replay-burst.png",
+      "description": "Ảnh đã mở: generation2 activeC burst gắn currentMuzzle; control lượt cũ không flash."
+    },
+    "unit-k-review-lifecycle-dispose": {
+      "name": "Lifecycle · disposed root rỗng",
+      "path": "04-Dev-Plan/qa/ST-22-63/media/frames/dispose.png",
+      "description": "Ảnh đã mở tạiwall1,4s: bên phải0actor/mount/mixer, nền cảnh còn; không là phépđoGPU/GC hoặc game-controller teardown."
     }
   }
 }
