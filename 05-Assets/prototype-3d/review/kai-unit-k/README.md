@@ -37,3 +37,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Variant Fall in-place](fall-motion-study/README.md) thêm loop mới nối từ Jump END, giữ chín clip cũ; có 940 kiểm độc lập và preview đặt root hiển thị cố định. Còn Land, art/contact/gameplay/G1.
 
 [Land recovery study](land-motion-study/README.md) thêm clip thứ mười một, giữ mười clip cũ; đủ bảy tên bắt buộc nhưng còn slide/contact/mỹ thuật/blend/G1. [QA ST-22-52](../../../../04-Dev-Plan/qa/ST-22-52/README.md).
+
+[Land target-lock study](land-plant-study/README.md) thay riêng Land trên bản sao để thu chân trước mốc rồi giữ target trong recovery. [QA ST-22-53](../../../../04-Dev-Plan/qa/ST-22-53/README.md) ghi drift, đánh đổi tốc độ, giới hạn contact/blend; source/runtime giữ nguyên.

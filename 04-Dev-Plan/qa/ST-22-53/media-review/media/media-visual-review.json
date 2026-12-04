@@ -1,0 +1,26 @@
+{
+  "status": "SAMPLED_VISUAL_REVIEW_COMPLETE_DRAFT_ONLY",
+  "reviewer": "independent plant_media_reviewer",
+  "reportSha256": "252f078d8845f7b4c6d5a778e03c78c49d536ccb096fd22788612af3bb141de3",
+  "movieSha256": "32a1058229569f17e114a88cf20a0a4395659df1cf07113a36e85923edbc8082",
+  "opened": [
+    "media/exact-time-stills.png",
+    "media/decoded-threequarter-sequence.png",
+    "media/decoded-side-recovery-05x.png"
+  ],
+  "coverage": {
+    "exactTimeStillCells": 12,
+    "decodedHalfSpeedSequenceCells": 16,
+    "fullResolutionDecodedRecoveryImages": 1
+  },
+  "observations": [
+    "Airborne foot recenter followed by consistent stance and recovery toward Idle is readable at samples.",
+    "Limbs/cannon remain assembled; no obvious collapsed joint or cannon-through-torso seen at samples.",
+    "Target-lock stage label describes authored asset constraint; no physical contact or impact approval."
+  ],
+  "limits": [
+    "Finite still/decode samples, no continuous real-time movie review.",
+    "No full collision/self-intersection/anatomy/natural pacing/contact/gameplay/G1 acceptance.",
+    "Full-clip plant drift and old/new motion comparison belong to separate core review."
+  ]
+}

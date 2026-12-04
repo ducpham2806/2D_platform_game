@@ -10,3 +10,5 @@
 - [ ] Duyệt nhịp, silhouette, slide chân, contact và blend trong bối cảnh dùng trước runtime.
 
 [Bằng chứng và giới hạn](../qa/ST-22-52/README.md). End Arm.L đổi dấu quaternion tương đương Idle0 để tránh spin; không sửa source Idle. Foot XZ recenter khoảng 94,671 / 212,881 mm, không gọi là planted feet.
+
+Tiếp nối: [ST-22-53](ST-22-53-unit-k-land-plant.md) thay Land trên bản sao khác để thêm pha giữ target; source Land recovery này giữ nguyên.

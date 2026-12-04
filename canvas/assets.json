@@ -356,6 +356,45 @@
       "name": "Land · biên sang Idle0",
       "path": "04-Dev-Plan/qa/ST-22-52/media/frames/idle-boundary.png",
       "description": "Mẫu WebGL tại biên Idle0 sau Land. Điểm nối pose không chứng minh velocity/contact trong gameplay."
+    },
+    "unit-k-land-plant-model": {
+      "name": "Unit-K · pha giữ chân Land nháp · 11 clip",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+      "description": "Thay riêng Land trên bản sao, giữ mười clip khác. Land 0,6 s có pha giữ target chân từ 0,3 s; không phải nghiệm thu gravity/contact/gameplay/G1.",
+      "model3d": {
+        "triangles": 3626,
+        "textured": false,
+        "rigged": true,
+        "animations": [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand",
+          "Shoot",
+          "Fall",
+          "Land"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-land-plant-preview": {
+      "name": "Fall → Land giữ chân → Idle0 · preview nháp",
+      "path": "04-Dev-Plan/qa/ST-22-53/media/fall-land-plant-preview.mp4",
+      "description": "Góc 3/4/ngang, 1×/0,5×; có nhãn air-recenter/target-lock, offset0. Đường đi chân trên asset, chưa có contact controller."
+    },
+    "unit-k-land-plant-at": {
+      "name": "Land · mốc bắt đầu giữ target chân",
+      "path": "04-Dev-Plan/qa/ST-22-53/media/frames/plant-at.png",
+      "description": "Mẫu WebGL đã xem ở mốc 0,3 s. Xem cùng drift/floor/phase trong QA; không tự nghiệm thu planted feet trong game."
+    },
+    "unit-k-land-plant-recovery": {
+      "name": "Land · đứng dậy trong pha giữ chân",
+      "path": "04-Dev-Plan/qa/ST-22-53/media/frames/plant-recovery.png",
+      "description": "Mẫu WebGL đã xem ở 0,45 s: recovery trong pha target-lock. Chưa duyệt nhịp mỹ thuật, anatomy hoặc contact toàn clip."
     }
   }
 }

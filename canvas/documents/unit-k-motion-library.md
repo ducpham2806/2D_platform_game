@@ -45,3 +45,9 @@ Preview Jump→hai vòng Fall có 728 frame/10 still khớp FK/skinning độc l
 [ST-22-52](../../04-Dev-Plan/qa/ST-22-52/README.md) thêm Land recovery 0,45 s từ Fall0 về Idle0, giữ nguyên mười clip cũ. Root identity, pelvis nhún 25 mm và đường đi bàn chân riêng; 996 kiểm core độc lập đạt. Endpoint skin gap so Fall0 0,031248 µm / so Idle0 0; còn recenter ankle XZ L94,671 / R212,881 mm, không nghiệm thu planted feet hoặc contact.
 
 Preview Fall→Land→Idle0 dùng offset0, không gravity/contact controller. Variant mới đủ bảy tên bắt buộc, nhưng vẫn DRAFT / REVIEW ONLY. Cần duyệt nhịp, slide, blend trong bối cảnh dùng và mỹ thuật/G1; không thay Kai runtime.
+
+## Land: pha giữ target chân · bản sao riêng
+
+[ST-22-53](../../04-Dev-Plan/qa/ST-22-53/README.md) thay riêng Land trên bản sao, giữ mười clip khác và source GLB. Land 0,6 s có mốc 0,3 s: thu chân trên không rồi giữ ankle/world-foot target trong recovery. 1.047 kiểm core độc lập đạt; 641 pose / 600 đỉnh chân sau mốc có drift tối đa 1,371 µm, root không trôi.
+
+Net ankle XZ toàn clip vẫn 94,671 / 212,881 mm, đã chuyển về trước mốc. Thu chân nhanh hơn (Shin.L khoảng 403,906°/s so 329,696°/s cũ); không nhận là tốt hơn mọi mặt. Preview 680 frame / 12 still được kiểm math/timestamp và sampled visual. DRAFT; target-lock không là world contact, mỹ thuật, gameplay/G1 hoặc thay Kai runtime.

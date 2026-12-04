@@ -1,0 +1,39 @@
+{
+  "node": "v24.22.3",
+  "checks": [
+    {
+      "name": "Byte-exact portable build twice",
+      "passed": true,
+      "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+    },
+    {
+      "name": "repo root rejected before writes",
+      "passed": true
+    },
+    {
+      "name": "repo nested rejected before writes",
+      "passed": true
+    },
+    {
+      "name": "filesystem root rejected before writes",
+      "passed": true
+    },
+    {
+      "name": "Directory symlink into repo rejected before writes",
+      "passed": true
+    },
+    {
+      "name": "Output file symlink into source rejected before writes; target hash retained",
+      "passed": true
+    },
+    {
+      "name": "Dangling output-file symlink rejected before writes",
+      "passed": true
+    },
+    {
+      "name": "Changed controls rejected before writes",
+      "passed": true
+    }
+  ],
+  "sourceAfter": "c2906fdf62c0cb1959ba88edaaba4c10dc10f5aeb542803ee093ef87208a4874"
+}

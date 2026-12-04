@@ -61,3 +61,5 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 [Variant Fall ST-22-51](../../04-Dev-Plan/qa/ST-22-51/README.md) tiếp tục trên bản sao Shoot: mười clip, 6/7 tên bắt buộc, còn Land. Đây là loop root-fixed local, không phải animation Tripo hoặc falling physics mới. Các variant/source trước giữ nguyên; nghiệm thu tạo hình, gameplay và G1 còn chờ.
 
 [Land recovery nháp ST-22-52](../../04-Dev-Plan/qa/ST-22-52/README.md) đã thêm đúng tên còn thiếu trên bản sao riêng; đủ bảy tên không thay duyệt mỹ thuật, contact/slide, blend hoặc model đúng concept. Gốc asset/runtime giữ phạm vi đã ghi.
+
+[Pha giữ chân Land ST-22-53](../../04-Dev-Plan/qa/ST-22-53/README.md) có finite target-lock ở nửa sau trên variant riêng, còn đánh đổi nhịp thu chân. Không đổi model đúng concept, source, runtime hoặc nghiệm thu world contact/G1.

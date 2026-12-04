@@ -1,0 +1,21 @@
+{
+  "reviewer": "OWR asset worker",
+  "status": "SAMPLED_GEOMETRY_REVIEW_DRAFT_ONLY",
+  "tool": "Blender4.3.2",
+  "nominalLandTimeS": 0.3,
+  "files": [
+    "plant-front.png",
+    "plant-right.png",
+    "plant-rear.png",
+    "plant-threequarter.png"
+  ],
+  "observations": [
+    "Readable knee flex at declared plant/cushion pose.",
+    "No obvious collapsed joint or cannon-through-torso at these four sampled views."
+  ],
+  "limits": [
+    "No floor/contact/world/controller simulation in DCC stills.",
+    "No continuous animation, self-intersection, anatomy or art/G1 acceptance.",
+    "Existing recovered mesh is not a newly approved concept-correct Tripo model."
+  ]
+}

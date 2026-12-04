@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[ST-22-46](../04-Dev-Plan/qa/ST-22-46/README.md) review nguồn; [ST-22-49](../04-Dev-Plan/qa/ST-22-49/README.md) có curve chân C1 local. [ST-22-50](../04-Dev-Plan/qa/ST-22-50/README.md) thêm Shoot/MuzzleBurst, [ST-22-51](../04-Dev-Plan/qa/ST-22-51/README.md) thêm Fall loop. [ST-22-52](../04-Dev-Plan/qa/ST-22-52/README.md) thêm Land recovery: 996 kiểm core, root cố định, pelvis nhún 25 mm, còn slide chân. Đủ bảy tên clip chỉ trên variant nháp; contact/mỹ thuật/blend/gameplay/G1 chưa duyệt, runtime giữ nguyên.
+[ST-22-46](../04-Dev-Plan/qa/ST-22-46/README.md) review nguồn; [ST-22-49](../04-Dev-Plan/qa/ST-22-49/README.md) có curve chân C1. [Shoot](../04-Dev-Plan/qa/ST-22-50/README.md), [Fall](../04-Dev-Plan/qa/ST-22-51/README.md), [Land recovery](../04-Dev-Plan/qa/ST-22-52/README.md) có variant riêng. [ST-22-53](../04-Dev-Plan/qa/ST-22-53/README.md) thay Land trên bản sao: 1.047 kiểm đạt, post-plant drift ≤1,371 µm; net recenter giữ, thu chân nhanh hơn. Đủ bảy tên chỉ trên variant nháp; contact/mỹ thuật/moving-source blend/gameplay/G1 chưa duyệt, runtime giữ nguyên.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

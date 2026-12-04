@@ -1,0 +1,26 @@
+{
+  "totalAnkleXZNetDisplacementM": {
+    "L": 0.09467093107099879,
+    "R": 0.21288082990814186
+  },
+  "claimLimit": "Total source-to-Idle recenter is retained; improvement concerns only declared postplant window.",
+  "baselineOldLandWindowSeconds": [
+    0.22499999403953552,
+    0.44999998807907104
+  ],
+  "candidateWindowSeconds": [
+    0.30000001192092896,
+    0.6000000238418579
+  ],
+  "alignment": "Last50%normalizedphase; oldLand hasNOdeclaredplant event. This is descriptive motion comparison, not matchedphysics/contact acceptance.",
+  "sourceOldLand": {
+    "samples": 577,
+    "maxRigidFootVertexMotionM": 0.13874768180239974,
+    "maxAnkleXYZMotionM": 0.1123876271864281
+  },
+  "candidatePostPlant": {
+    "samples": 628,
+    "maxRigidFootVertexMotionM": 0.0000013706806526694012,
+    "maxAnkleXYZMotionM": 7.077263791965887e-7
+  }
+}
