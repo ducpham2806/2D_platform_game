@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[ST-22-46](../04-Dev-Plan/qa/ST-22-46/README.md) review nguồn; [ST-22-49](../04-Dev-Plan/qa/ST-22-49/README.md) có curve chân C1. [Shoot](../04-Dev-Plan/qa/ST-22-50/README.md), [Fall](../04-Dev-Plan/qa/ST-22-51/README.md), [Land recovery](../04-Dev-Plan/qa/ST-22-52/README.md) có variant riêng. [ST-22-53](../04-Dev-Plan/qa/ST-22-53/README.md) thay Land trên bản sao: 1.047 kiểm đạt, post-plant drift ≤1,371 µm; net recenter giữ, thu chân nhanh hơn. Đủ bảy tên chỉ trên variant nháp; contact/mỹ thuật/moving-source blend/gameplay/G1 chưa duyệt, runtime giữ nguyên.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) lưu nguồn/C1 chân/Shoot/Fall/Land riêng (ST-22-46…52). [ST-22-53](../04-Dev-Plan/qa/ST-22-53/README.md) có Land target-lock, net recenter giữ/thu chân nhanh hơn. [ST-22-54](../04-Dev-Plan/qa/ST-22-54/README.md) thêm helper moving-source linear/quintic: 108 kiểm, 24 preset ngắn đạt hữu hạn; tám fade0,36s xuyên sàn NEEDS WORK. Không sửa GLB hoặc runtime/state timing. Đủ bảy tên chỉ trên variant nháp; contact/mỹ thuật/policy/gameplay/G1 chưa duyệt.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

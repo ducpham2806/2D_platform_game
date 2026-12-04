@@ -10,3 +10,5 @@
 - [ ] Duyệt nhịp thu chân nhanh hơn, mỹ thuật, moving-source blend, contact/support và dùng trong gameplay.
 
 [Bằng chứng và giới hạn](../qa/ST-22-53/README.md). Net XZ toàn clip vẫn khoảng 94,671 / 212,881 mm; thay đổi nằm ở thời điểm recenter và pha giữ chân. Không có world gravity hoặc contact controller mới; Kai runtime giữ nguyên.
+
+Tiếp nối: [ST-22-54](ST-22-54-unit-k-moving-blend.md) kiểm source vẫn chạy bằng helper riêng; source Land plant này giữ nguyên.

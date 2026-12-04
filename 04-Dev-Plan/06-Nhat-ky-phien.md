@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Lượt giờ · Blend Fall đang chạy sang Land
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `3deba57`, PR #18; repo sạch, không có agent đang chạy khi bắt đầu.
+- **Mục tiêu:** kiểm moving-source transition và seam; không đổi GLB/runtime/state machine/G1.
+- **OWR:** Worker helper/diagnostics; Reviewer core/raw weighted FK/CSV; Reviewer media; Orchestrator dựng lại/render/canvas/tích hợp.
+- **Đã làm:** helper browser pure ESM, recipe đóng băng; Fall unpaused/Repeat và Land chạy/clamp, manual linear/quintic weights, không warp.
+- **Dữ liệu:** 32 cấu hình/13.088 mẫu; reviewer đối chiếu mọi dòng CSV, 108 kiểm implementation đạt. Không diễn giải thành 32 transition được nghiệm thu.
+- **Đạt hữu hạn:** 24 ca fade0,06/0,12/0,18s qua floor/giữ chân; postplant drift tối đa1,371µm.
+- **NEEDS WORK:** tám fade0,36s còn source qua plant, dip sàn tới−7,594mm; loại khỏi nhóm preset ngắn, không ép floor/physics để đạt.
+- **Seam:** defaultphase0,4/fade0,12/h1/1920 foot-marker secant gap start0,205123→0,000438m/s, end0,679109→0,007595m/s; không chứng minh world C1.
+- **Đánh đổi:** peak envelope rate quintic1,875× linear, giữa fade có thể nhanh hơn; nativeFloat32/originalpose và source enable/clock saufade được phân biệt.
+- **Đối chiếu:** native400mẫu/manualvisiblefootgap~11,2nm; seek/incremental12.352mẫu gap~1,876e−15m. Clamp getter nuance được ghi rõ.
+- **Preview:** 392frame/6,533333s/60fps +12still×2panel =808mixedpose khớp math; PTS/encoded/sampled visual đạt cho preset mặc định, không có tám ca dài trong video.
+- **Tái lập / kiểm:** parent audit/hai CSV byte-exact; chín case guard/repro đạt. 890test/77file, lint/format/build/docs-check/assets-check, native/publicMCP đạt; source/năm runtime GLB nguyên vẹn.
+- **Bàn giao / chặn:** [QA ST-22-54](qa/ST-22-54/README.md), Story/kế hoạch/CONTEXT/canvas ba board/53media. Catalog3D rỗng, không generation/balance/mua gói; chưa có Tripo model mới đúng concept.
+- **Tiếp theo:** duyệt nhịp preset ngắn, xử lý overlap plant và interrupted transitions trước runtime; contact/mỹ thuật/gameplay/G1 còn chờ.
+
 ## 2026-12-04: Lượt giờ · Pha giữ chân Land Kai nháp
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `66a1fe2`, PR #18; repo sạch, không có agent đang chạy khi bắt đầu.
@@ -58,20 +75,3 @@ Mẫu:
 - **Bàn giao / kiểm:** [QA ST-22-52](qa/ST-22-52/README.md), Story/kế hoạch/CONTEXT/canvas; ba board/45media. 890test/77file, lint/format/build/docs-check, native/MCP đạt.
 - **Điểm chặn:** catalog3D rỗng; không generation/balance/mua gói. Foot XZ recenter94,671/212,881mm chưa duyệt planted/contact; concept mesh, mỹ thuật/gameplay/G1 còn chờ.
 - **Tiếp theo:** review contact/slide và blend trong bối cảnh dùng, chờ Tripo provider/model đúng concept; chưa thay Kai runtime.
-
-## 2026-12-04: Lượt giờ · Fall Kai in-place nháp
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `e1d81fc`, PR #18; repo sạch, không có agent đang chạy khi bắt đầu.
-- **Mục tiêu:** author Fall riêng từ Jump END, kiểm loop/handoff và giữ source/runtime/G1 nguyên phạm vi.
-- **OWR:** Worker author/verify/DCC; Reviewer kiểm raw/sampler/FK/loop/fade/media; Orchestrator dựng lại, render/canvas và bàn giao.
-- **Đã làm:** GLB mười clip, Fall 0,8 s, 39 TRS/13 joints; tám rotation flex/brace nhỏ, mọi translation/scale và torso/forearm/root giữ reference.
-- **Bảo toàn:** chín clip, mesh/material/skin/hierarchy, 455 accessor và BIN prefix 460.548 byte nguồn giữ nguyên; không đổi tên DashToFall/AirLand.
-- **Reference:** Jump END 0,2333333343 s, pelvis T như Idle0 nhưng pose khác; foot min nguồn L112,635405/R4,042964 mm là asset pose, không gravity.
-- **Review:** 940 kiểm độc lập đạt; endpoint gap tối đa 0,113425 µm, static/root drift0; min foot mới L112,635296/R4,042939 mm.
-- **Loop/fade:** Repeat2,25 chu kỳ/866 mẫu khớp directphase, hai event; seam probes và fade JumpEnd→Fall0,12s đạt phạm vi nháp, còn residue double đã ghi.
-- **Preview:** 728 frame/12,133333s/60fps +10 still khớp FK/skinning độc lập; root display cố định +0,35m, không gravity/world controller. Đã xem DCC/sequence/decoded samples.
-- **Tái lập:** builder đóng băng dựng đúng SHA `55e8b3…ceb9`, bảy case build/reject bảo vệ root/nested/symlink/output-file/controls; không cài thêm hoặc gọi provider.
-- **Bàn giao:** `fall-motion-study/`, [QA/ST-22-51](qa/ST-22-51/README.md), Story/kế hoạch/canvas; thêm bốn media, tổng41.
-- **Kiểm:** 890 test/77 file, lint/format/build/docs-check, native/MCP canvas đạt; game/runtime/Shoot source bất biến.
-- **Điểm chặn:** catalog3D vẫn rỗng, không generation/balance/mua gói. Bản nháp mới chỉ thiếu Land; nhịp/mỹ thuật/contact/gameplay/G1 chưa nghiệm thu.
-- **Tiếp theo:** author Land từ Fall và kiểm các entry phase, duyệt mỹ thuật/blend trong bối cảnh dùng; chưa thay Kai runtime.

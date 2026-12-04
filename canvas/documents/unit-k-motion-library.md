@@ -51,3 +51,9 @@ Preview Fall→Land→Idle0 dùng offset0, không gravity/contact controller. Va
 [ST-22-53](../../04-Dev-Plan/qa/ST-22-53/README.md) thay riêng Land trên bản sao, giữ mười clip khác và source GLB. Land 0,6 s có mốc 0,3 s: thu chân trên không rồi giữ ankle/world-foot target trong recovery. 1.047 kiểm core độc lập đạt; 641 pose / 600 đỉnh chân sau mốc có drift tối đa 1,371 µm, root không trôi.
 
 Net ankle XZ toàn clip vẫn 94,671 / 212,881 mm, đã chuyển về trước mốc. Thu chân nhanh hơn (Shin.L khoảng 403,906°/s so 329,696°/s cũ); không nhận là tốt hơn mọi mặt. Preview 680 frame / 12 still được kiểm math/timestamp và sampled visual. DRAFT; target-lock không là world contact, mỹ thuật, gameplay/G1 hoặc thay Kai runtime.
+
+## Blend khi Fall vẫn chạy · helper review
+
+[ST-22-54](../../04-Dev-Plan/qa/ST-22-54/README.md) thêm helper/recipe trên GLB cũ, không tạo model mới. Actual mixer so linear/quintic weights, source Fall tiếp tục chạy cả ở weight0. 108 kiểm implementation và 13.088 dòng dữ liệu đã đối chiếu độc lập; 24 preset ngắn đạt bound hữu hạn. **Tám fade 0,36 s NEEDS WORK** vì source còn weight qua plant và xuyên sàn (worst khoảng −7,594 mm).
+
+Preview hai panel dùng phase0,4/fade0,12; 392 frame +12 still×2 được kiểm math/encoded/sampled visual. Quintic giảm seam secant diagnostic trong preset, có peak envelope rate giữa fade1,875× linear; chưa duyệt nhịp hoặc world C1. Tám ca dài không nằm trong video. Giữ DRAFT, không thay GLB/runtime hoặc policy gameplay/G1.

@@ -63,3 +63,5 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 [Land recovery nháp ST-22-52](../../04-Dev-Plan/qa/ST-22-52/README.md) đã thêm đúng tên còn thiếu trên bản sao riêng; đủ bảy tên không thay duyệt mỹ thuật, contact/slide, blend hoặc model đúng concept. Gốc asset/runtime giữ phạm vi đã ghi.
 
 [Pha giữ chân Land ST-22-53](../../04-Dev-Plan/qa/ST-22-53/README.md) có finite target-lock ở nửa sau trên variant riêng, còn đánh đổi nhịp thu chân. Không đổi model đúng concept, source, runtime hoặc nghiệm thu world contact/G1.
+
+[Moving-source blend ST-22-54](../../04-Dev-Plan/qa/ST-22-54/README.md) kiểm helper linear/quintic trên rig có sẵn. Tách 24 preset ngắn hữu hạn và tám ca overlap plant NEEDS WORK; chưa chọn thời gian state hoặc thay model đúng concept/runtime/G1.

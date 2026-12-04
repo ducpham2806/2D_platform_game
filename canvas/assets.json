@@ -395,6 +395,26 @@
       "name": "Land · đứng dậy trong pha giữ chân",
       "path": "04-Dev-Plan/qa/ST-22-53/media/frames/plant-recovery.png",
       "description": "Mẫu WebGL đã xem ở 0,45 s: recovery trong pha target-lock. Chưa duyệt nhịp mỹ thuật, anatomy hoặc contact toàn clip."
+    },
+    "unit-k-moving-blend-preview": {
+      "name": "Fall đang chạy → Land · so fade tuyến tính/quintic",
+      "path": "04-Dev-Plan/qa/ST-22-54/media/moving-fall-land-blend.mp4",
+      "description": "Hai mixer cùng nguồn; panel trái linear, phải quintic. Preview phase0,4/fade0,12; source vẫn chạy, root0. Chỉ review asset, không đổi GLB/runtime hoặc duyệt world contact."
+    },
+    "unit-k-moving-blend-quarter": {
+      "name": "Blend · một phần tư fade nhìn ngang",
+      "path": "04-Dev-Plan/qa/ST-22-54/media/frames/fade-quarter.png",
+      "description": "Mẫu WebGL đã xem: cùng clocks, weights khác. Xem cùng số đo seam/peak và giới hạn; không chứng minh nhịp tự nhiên toàn clip."
+    },
+    "unit-k-moving-blend-end": {
+      "name": "Blend · hết fade tuyến tính/quintic",
+      "path": "04-Dev-Plan/qa/ST-22-54/media/frames/fade-end.png",
+      "description": "Exact-time still ở cuối fade0,12s của preset preview. Không đại diện cho ca fade0,36s đang cần xử lý vì overlap plant và dip sàn."
+    },
+    "unit-k-moving-blend-plant": {
+      "name": "Blend · Land target-lock sau fade ngắn",
+      "path": "04-Dev-Plan/qa/ST-22-54/media/frames/plant.png",
+      "description": "Mẫu WebGL đã xem tại mốc plant: source weight0, Land weight1. Đây là constraint asset, không phải tiếp đất trong gameplay."
     }
   }
 }

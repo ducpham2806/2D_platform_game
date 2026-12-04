@@ -528,6 +528,70 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-53/README.md"
       }
+    },
+    {
+      "id": "unit-k-moving-blend-preview",
+      "type": "asset",
+      "title": "Fall đang chạy → Land · so fade tuyến tính/quintic",
+      "description": "Hai mixer cùng nguồn; panel trái linear, phải quintic. Preview phase0,4/fade0,12; source vẫn chạy, root0. Chỉ review asset, không đổi GLB/runtime hoặc duyệt world contact.",
+      "data": {
+        "assetId": "unit-k-moving-blend-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-moving-blend-quarter",
+      "type": "asset",
+      "title": "Blend · một phần tư fade nhìn ngang",
+      "description": "Mẫu WebGL đã xem: cùng clocks, weights khác. Xem cùng số đo seam/peak và giới hạn; không chứng minh nhịp tự nhiên toàn clip.",
+      "data": {
+        "assetId": "unit-k-moving-blend-quarter",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-moving-blend-end",
+      "type": "asset",
+      "title": "Blend · hết fade tuyến tính/quintic",
+      "description": "Exact-time still ở cuối fade0,12s của preset preview. Không đại diện cho ca fade0,36s đang cần xử lý vì overlap plant và dip sàn.",
+      "data": {
+        "assetId": "unit-k-moving-blend-end",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-moving-blend-plant",
+      "type": "asset",
+      "title": "Blend · Land target-lock sau fade ngắn",
+      "description": "Mẫu WebGL đã xem tại mốc plant: source weight0, Land weight1. Đây là constraint asset, không phải tiếp đất trong gameplay.",
+      "data": {
+        "assetId": "unit-k-moving-blend-plant",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "moving-blend-player",
+      "type": "file",
+      "title": "Helper review: source chuyển động, weights linear/quintic",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/moving-blend-study/transition-player.mjs"
+      }
+    },
+    {
+      "id": "moving-blend-scenarios",
+      "type": "file",
+      "title": "Preset và ca fade dài cần xử lý",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/moving-blend-study/transition-scenarios.json"
+      }
+    },
+    {
+      "id": "moving-blend-review",
+      "type": "file",
+      "title": "Review độc lập moving-source blend",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-54/README.md"
+      }
     }
   ],
   "edges": []

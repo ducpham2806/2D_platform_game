@@ -39,3 +39,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Land recovery study](land-motion-study/README.md) thêm clip thứ mười một, giữ mười clip cũ; đủ bảy tên bắt buộc nhưng còn slide/contact/mỹ thuật/blend/G1. [QA ST-22-52](../../../../04-Dev-Plan/qa/ST-22-52/README.md).
 
 [Land target-lock study](land-plant-study/README.md) thay riêng Land trên bản sao để thu chân trước mốc rồi giữ target trong recovery. [QA ST-22-53](../../../../04-Dev-Plan/qa/ST-22-53/README.md) ghi drift, đánh đổi tốc độ, giới hạn contact/blend; source/runtime giữ nguyên.
+
+[Moving-source blend study](moving-blend-study/README.md) có helper/recipe/CSV và [QA ST-22-54](../../../../04-Dev-Plan/qa/ST-22-54/README.md), so linear/quintic khi Fall vẫn chạy. Không tạo/sửa GLB; tám fade dài còn NEEDS WORK.
