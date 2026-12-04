@@ -1,0 +1,6 @@
+ST-22-62 · DRAFT / REVIEW ONLY
+UTC 2026-12-04T19:22:30.804109+00:00
+Base 57852e6d832a25a05e7c66636a88a072bb8c9e0c
+OhMyGame ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b · beta.5.12
+OWR Worker / independent raw-data Reviewer / independent media Reviewer / Orchestrator
+Evidence SHA256SUMS lists every retained file except itself. No source GLB/runtime/provider/G1 promotion.

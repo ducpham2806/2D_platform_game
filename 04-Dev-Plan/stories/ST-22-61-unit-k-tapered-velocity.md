@@ -17,3 +17,5 @@
 - [ ] Duyệt remaining arc/natural motion trong context; aim/contact/full-state cancellation, runtime/performance và G1.
 
 [QA và giới hạn](../qa/ST-22-61/README.md). OWR: Worker adapter/CLI; Reviewer core/raw/allrows/integrity; Reviewer media; Orchestrator reproduction/render/integration. Prediction-rate là metadata nhánh dự đoán, không phải actual postblend angular velocity. Taper thay acceleration; chưa chọn window/cadence/policy. Tripo mới còn chờ provider.
+
+[Tiếp ST-22-62](ST-22-62-unit-k-aim-reference.md): guide/current-native audit giữ motion nguyên; preaim commoncut còn59,927°, nativeaim/fire/flash gap0 trong mẫu.

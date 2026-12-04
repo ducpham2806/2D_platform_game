@@ -560,6 +560,31 @@
       "name": "Shoot taper · native MuzzleBurst",
       "path": "04-Dev-Plan/qa/ST-22-61/media/rapid/frames/last-burst.png",
       "description": "Ảnh đã mở tại0,533333s: bridgeOFF, cả hai cùng native pose và active C MuzzleBurst cyan; old A/B bị suppression."
+    },
+    "unit-k-aim-reference-default": {
+      "name": "Muzzle aim · default guides",
+      "path": "04-Dev-Plan/qa/ST-22-62/media/default/shoot-aim-reference-vfx.mp4",
+      "description": "Frozen61 default, cyan current+Y/amber same-time native,2m diagnostic; fixedroot, không range/target/hit."
+    },
+    "unit-k-aim-reference-rapid": {
+      "name": "Muzzle aim · rapid guides",
+      "path": "04-Dev-Plan/qa/ST-22-62/media/rapid/shoot-aim-reference-vfx.mp4",
+      "description": "Frozen61 rapid current/native guides, trướcaim tách rồi nativefire chồng; không đổi weaponpolicy/runtime."
+    },
+    "unit-k-aim-reference-default-mid": {
+      "name": "Muzzle aim · default giữa bridge",
+      "path": "04-Dev-Plan/qa/ST-22-62/media/default/frames/last-bridge-mid.png",
+      "description": "Ảnh đã mở0,5s: guides tách trướcaim, HUD đo native delta; depthtestdisabled, tip có thể sauHUD."
+    },
+    "unit-k-aim-reference-rapid-guides": {
+      "name": "Muzzle aim · rapid0,36s",
+      "path": "04-Dev-Plan/qa/ST-22-62/media/rapid/frames/taper3-vs-constant-witness.png",
+      "description": "Ảnh đã mở: constant28,592°/p3 12,472° so native cùng thời điểm; không là khoảng cách hai panel hoặc oldC0."
+    },
+    "unit-k-aim-reference-rapid-burst": {
+      "name": "Muzzle aim · native burst",
+      "path": "04-Dev-Plan/qa/ST-22-62/media/rapid/frames/last-burst.png",
+      "description": "Ảnh đã mở: active C burst cyan, native guides trùng (amber đè cyan); actual/native delta0 trong mẫu, không nghiệm thu targetaim."
     }
   }
 }

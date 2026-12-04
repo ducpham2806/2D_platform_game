@@ -1,0 +1,37 @@
+{
+  "status": "DRAFT_REVIEW_ONLY",
+  "task": "ST-22-62",
+  "frozenSourceHead": "57852e6d832a25a05e7c66636a88a072bb8c9e0c",
+  "files": [
+    "README.md",
+    "aim-reference-player.mjs",
+    "aim-reference-scenarios.json",
+    "run-aim-reference-study.mjs",
+    "verify-study.mjs",
+    "aim-reference-audit.json",
+    "aim-reference-trace.csv.gz",
+    "aim-reference-events.csv",
+    "trace-schema.json",
+    "verification.json",
+    "DELIVERABLES.json",
+    "SHA256SUMS"
+  ],
+  "excluded": [
+    ".scratch",
+    ".scratch-run.log",
+    ".scratch-verification.log"
+  ],
+  "scope": "Frozen motion +same-time native Muzzle +Y/2m guide diagnostic; no new motion/model/rig/aim target/art/G1 acceptance",
+  "artifactHashes": {
+    "README.md": "6075c516bfa7c2faae3e3256db8a3859d620fb1436ccd3aae63d056ab09e17ae",
+    "aim-reference-player.mjs": "0b4863d27f9d180470a1da1cc3b5a6454b98501e6ae6a04e1ec92969948f6805",
+    "aim-reference-scenarios.json": "bc874c5794115dfeee250170c3a86351668eef0fde587f991c6cad57a256431a",
+    "run-aim-reference-study.mjs": "7ab48e61f54784b65b96a721e3cc692cb1c48fedae0b1cc52f424040f503807e",
+    "verify-study.mjs": "b588f0e2811be757413b6d563e54f71d54548effb42aa5057a2245249c22338e",
+    "aim-reference-audit.json": "ece824ad19c09c7e88715e9d3e8826cbd726a9c64a7d70a0b7767a2a391e1e1c",
+    "aim-reference-trace.csv.gz": "aebda42053e73e7d9d25396fdb3ace67ea00bf4e109f416753c2f3414501338d",
+    "aim-reference-events.csv": "b952d8c5850ebc1d9a0e5aef32d4709f8b926957324aeab72cbb72d0b885c70a",
+    "trace-schema.json": "a6f8eac8f50be1bcaf969c431972887019b7a51d5772bcd65f4ea51128cf0713",
+    "verification.json": "5413753e7df7ec2337c2bd6ae5c8470c2a5eb4a26d6f12f4dd90b565d27da33d"
+  }
+}

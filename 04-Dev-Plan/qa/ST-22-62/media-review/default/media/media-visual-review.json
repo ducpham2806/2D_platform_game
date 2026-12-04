@@ -1,0 +1,44 @@
+{
+  "status": "OPENED_SAMPLED_IMAGES_ONLY",
+  "case": "default",
+  "reportSha256": "3770a3d9e69908ff85180bef8a7c03a537996f99a943ce1824a4e1320069f093",
+  "exactSheetCells": 19,
+  "decodedSheetCells": 16,
+  "opened": [
+    {
+      "source": "package",
+      "path": "media/exact-time-stills.png",
+      "sha256": "722fdaa387854e50cc13bb58920a6733d1d6faa06de5be4f0c75c74404c0bee7"
+    },
+    {
+      "source": "package",
+      "path": "media/decoded-threequarter-sequence.png",
+      "sha256": "934f7b6d09fcee646c479aa7cdfcd8c205b4eed3472b8efc564b582f2d9c71e6"
+    },
+    {
+      "source": "render",
+      "path": "frames/last-bridge-mid.png",
+      "sha256": "0deb1034010b060721a0fa2517198b844e31e392a13f8b69c7777683cfb0dc3c"
+    },
+    {
+      "source": "package",
+      "path": "media/decoded-cut-B-05x.png",
+      "sha256": "8f2d570ab75e9974c50c36defa8b53feae1acd85e0600ace6a345fa9c369884a"
+    },
+    {
+      "source": "package",
+      "path": "media/decoded-last-burst-1x.png",
+      "sha256": "f3d113615fb20bb25f4db3c41d5a6d99c5df876cb56839476f7392150e188a95"
+    }
+  ],
+  "observations": [
+    "Exact side mid-bridge image shows current cyan ray above amber incoming-native ray in both panels. The p3 difference from native is still visible.",
+    "Native amber ray tips at some transient times fall behind the translucent HUD; this is an overlay presentation limit, not missing metric data.",
+    "Inspected decoded burst has a single visible rig per panel and a cyan source MuzzleBurst attached to the current cannon. Native/current guides coincide and amber draws over cyan."
+  ],
+  "limits": [
+    "Actual tool-opened sheets and full-resolution images listed only; not continuous playback.",
+    "Diagnostic2m cyan current/amber same-time incoming-native guides, not target/range/projectile/hit/miss.",
+    "No natural-motion/art/C1/C2/contact/aim acceptance, runtime/performance or G1 approval."
+  ]
+}

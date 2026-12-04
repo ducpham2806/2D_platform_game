@@ -89,3 +89,7 @@ Preview476frame/14still×2 có MuzzleBurst nguồn dưới Muzzle đang chuyển
 ## Integrated prediction taper · ST-22-61
 
 [ST-22-61](../../04-Dev-Plan/qa/ST-22-61/README.md) giữ bridge0,12s, nativeaim/fire và frozen controls; tích phân rate(1-u)^p, p1/p3, cap predictiontime0,03s cho p3.327corechecks/52profiles/92seams; all7.728pose+7.728metric+112ledger raw đối chiếu. Max rapid deviation vs oldC0 giảm345,121→170,308mm (~50,65%); vẫn khác constant192,716mm tại0,36s. Own C0/body/selectedskin/feet/native giữ trong mẫu, finite gap default/rapid≤2,719e−5m/s tại h1/15360; raw dense17.836samples là matrix/arc proof riêng. Hai movie mới1.054frames/41stills constanttrái/taper3phải có raw/encoded/sampled visual review, không hiển thị oldC0. Chưa naturalmotion/C1/C2/contact/fullstate/runtime/G1; predictionrate không là postblend velocity. Tripo model/rig mới còn chờ provider.
+
+## Muzzle aim reference · ST-22-62
+
+[ST-22-62](../../04-Dev-Plan/qa/ST-22-62/README.md) giữ motion61, thêm native coordinator riêng và current/native +Y guides2m.52profiles/19.276trace/112ledger kiểm raw; rapid taper3 max22,880° vs native, constant35,962°; toànprofile cùng59,927° tại commoncut, không nhận cải thiện mọiaim. Ngoài ownbridge/activeaimfire/flash gap0 trong mẫu. Hai video mới constanttrái/p3phải có cyan-current/amber-native guides; geometry Float32/encoded/sampled review, không là projectile/range/target/hit. Motion/FX receipts đồng nhất61; art/targetaim/contact/fullstate/runtime/G1 còn chờ, model/rig Tripo mới bị provider chặn.

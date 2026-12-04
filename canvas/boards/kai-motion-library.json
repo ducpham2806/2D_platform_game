@@ -1050,6 +1050,80 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-61/README.md"
       }
+    },
+    {
+      "id": "unit-k-aim-reference-default",
+      "type": "asset",
+      "title": "Muzzle aim · default guides",
+      "description": "Frozen61 default, cyan current+Y/amber same-time native,2m diagnostic; fixedroot, không range/target/hit.",
+      "data": {
+        "assetId": "unit-k-aim-reference-default",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-rapid",
+      "type": "asset",
+      "title": "Muzzle aim · rapid guides",
+      "description": "Frozen61 rapid current/native guides, trướcaim tách rồi nativefire chồng; không đổi weaponpolicy/runtime.",
+      "data": {
+        "assetId": "unit-k-aim-reference-rapid",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-default-mid",
+      "type": "asset",
+      "title": "Muzzle aim · default giữa bridge",
+      "description": "Ảnh đã mở0,5s: guides tách trướcaim, HUD đo native delta; depthtestdisabled, tip có thể sauHUD.",
+      "data": {
+        "assetId": "unit-k-aim-reference-default-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-rapid-guides",
+      "type": "asset",
+      "title": "Muzzle aim · rapid0,36s",
+      "description": "Ảnh đã mở: constant28,592°/p3 12,472° so native cùng thời điểm; không là khoảng cách hai panel hoặc oldC0.",
+      "data": {
+        "assetId": "unit-k-aim-reference-rapid-guides",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-rapid-burst",
+      "type": "asset",
+      "title": "Muzzle aim · native burst",
+      "description": "Ảnh đã mở: active C burst cyan, native guides trùng (amber đè cyan); actual/native delta0 trong mẫu, không nghiệm thu targetaim.",
+      "data": {
+        "assetId": "unit-k-aim-reference-rapid-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "aim-reference-player",
+      "type": "file",
+      "title": "Wrapper · frozen motion/native reference",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-player.mjs"
+      }
+    },
+    {
+      "id": "aim-reference-recipe",
+      "type": "file",
+      "title": "Recipe · nativeguide2m/52profiles",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-scenarios.json"
+      }
+    },
+    {
+      "id": "aim-reference-review",
+      "type": "file",
+      "title": "Aim raw/guide/media review · draft",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-62/README.md"
+      }
     }
   ],
   "edges": []
