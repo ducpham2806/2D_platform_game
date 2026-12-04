@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Lượt giờ · Fall Kai in-place nháp
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `e1d81fc`, PR #18; repo sạch, không có agent đang chạy khi bắt đầu.
+- **Mục tiêu:** author Fall riêng từ Jump END, kiểm loop/handoff và giữ source/runtime/G1 nguyên phạm vi.
+- **OWR:** Worker author/verify/DCC; Reviewer kiểm raw/sampler/FK/loop/fade/media; Orchestrator dựng lại, render/canvas và bàn giao.
+- **Đã làm:** GLB mười clip, Fall 0,8 s, 39 TRS/13 joints; tám rotation flex/brace nhỏ, mọi translation/scale và torso/forearm/root giữ reference.
+- **Bảo toàn:** chín clip, mesh/material/skin/hierarchy, 455 accessor và BIN prefix 460.548 byte nguồn giữ nguyên; không đổi tên DashToFall/AirLand.
+- **Reference:** Jump END 0,2333333343 s, pelvis T như Idle0 nhưng pose khác; foot min nguồn L112,635405/R4,042964 mm là asset pose, không gravity.
+- **Review:** 940 kiểm độc lập đạt; endpoint gap tối đa 0,113425 µm, static/root drift0; min foot mới L112,635296/R4,042939 mm.
+- **Loop/fade:** Repeat2,25 chu kỳ/866 mẫu khớp directphase, hai event; seam probes và fade JumpEnd→Fall0,12s đạt phạm vi nháp, còn residue double đã ghi.
+- **Preview:** 728 frame/12,133333s/60fps +10 still khớp FK/skinning độc lập; root display cố định +0,35m, không gravity/world controller. Đã xem DCC/sequence/decoded samples.
+- **Tái lập:** builder đóng băng dựng đúng SHA `55e8b3…ceb9`, bảy case build/reject bảo vệ root/nested/symlink/output-file/controls; không cài thêm hoặc gọi provider.
+- **Bàn giao:** `fall-motion-study/`, [QA/ST-22-51](qa/ST-22-51/README.md), Story/kế hoạch/canvas; thêm bốn media, tổng41.
+- **Kiểm:** 890 test/77 file, lint/format/build/docs-check, native/MCP canvas đạt; game/runtime/Shoot source bất biến.
+- **Điểm chặn:** catalog3D vẫn rỗng, không generation/balance/mua gói. Bản nháp mới chỉ thiếu Land; nhịp/mỹ thuật/contact/gameplay/G1 chưa nghiệm thu.
+- **Tiếp theo:** author Land từ Fall và kiểm các entry phase, duyệt mỹ thuật/blend trong bối cảnh dùng; chưa thay Kai runtime.
+
 ## 2026-12-04: Lượt giờ · Shoot Kai mới và preview chớp nòng
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `0d52fc0`, PR #18; repo sạch, không có tác vụ agent dở khi bắt đầu.
@@ -58,19 +75,3 @@ Mẫu:
 - **Quyết định:** DRAFT/REVIEW ONLY; kỹ thuật đạt chưa duyệt mỹ thuật, tự giao, contact/blend/gameplay hoặc G1.
 - **Điểm chặn:** Tripo chưa có model 3D khả dụng; không generation/balance/mua gói. Còn thiếu đúng Fall/Land/Shoot; clip nguồn khác còn dip nội suy.
 - **Tiếp theo:** kiểm nhịp/contact và blend của bản sao trong bối cảnh dùng, chuẩn bị coverage clip còn thiếu; giữ nghiệm thu mỹ thuật/Tripo/G1 riêng.
-
-## 2026-12-04: Lượt giờ · review nhịp chuyển động Kai
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `8b11ba0`, PR #18.
-- **Mục tiêu:** xem đầy đủ clip và đo nhịp của bản sao IK trước bước blend; không sửa GLB/gameplay.
-- **OWR:** Worker dựng media; Reviewer đo số liệu riêng và xác minh video/chuỗi ảnh; Orchestrator đóng gói trang review, biểu đồ và kiểm dự án.
-- **Đã làm:** hai video 60 fps/960×540, góc 3/4-ngang-sau, 1×/0,25×; tổng 1.758 frame, giữ endpoint và ghi timeline từng frame.
-- **Review số liệu:** 16 kiểm hiệu chuẩn/SLERP/Three đạt; audit 1.920 Hz xác định góc gãy vận tốc mới ở Jump ~29,167 ms và Pose_Check ~0,825 s.
-- **Phát hiện:** shin đầu Jump 1.950,83 so với 157,46°/s của nguồn; cuối Pose_Check 189,59 so với 10,79°/s, dù endpoint tư thế trùng.
-- **Media:** reviewer kiểm frame/duration/tốc độ, một frame giải mã khớp thời điểm; đã xem bốn chuỗi ảnh và frame side/rear, chưa có nghiệm thu từ người xem liên tục.
-- **Bàn giao:** [QA/ST-22-48](qa/ST-22-48/README.md) có video, JSON/CSV, biểu đồ, trang HTTP local và mã tái lập; canvas thêm năm media, tổng 28.
-- **UI:** hai video tải/seek/phát được, 12 nút đoạn đúng; sửa chọn đoạn theo frame để tránh sai số timestamp, không tràn ngang ở 390 px.
-- **Kiểm:** 890 test/77 file, lint/format/build/docs-check; native/MCP canvas hợp lệ. Nguồn, bản sao IK và Kai runtime giữ nguyên SHA.
-- **Quyết định:** review kỹ thuật hoàn tất có advisory; DRAFT tiếp tục. Vận tốc lớn hơn không tự tạo ngưỡng fail mỹ thuật; cần chỉnh profile/quỹ đạo rồi kiểm lại.
-- **Điểm chặn:** catalog local vẫn 0 model 3D; không gọi generation/mua gói. Chưa có rig Tripo, đúng Fall/Land/Shoot hoặc G1.
-- **Tiếp theo:** chỉnh nhịp kích hoạt/nhả/kết thúc của hai cặp chân trên bản sao mới, kiểm lại clearance và chuyển động trước blend hoặc mở rộng sang clip khác.

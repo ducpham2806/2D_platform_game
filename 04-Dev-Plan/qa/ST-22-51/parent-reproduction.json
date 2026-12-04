@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "candidateSha256": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+  "freshBuildSha256": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+  "byteExact": true,
+  "providerCalls": 0
+}

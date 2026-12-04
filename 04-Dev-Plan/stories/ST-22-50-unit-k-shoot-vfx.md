@@ -11,3 +11,5 @@
 - [ ] Duyệt nhịp, silhouette, blend ở tình huống sử dụng; không nhận timing preview là nhịp bắn game.
 
 [Bằng chứng và giới hạn](../qa/ST-22-50/README.md). Bản nháp có 5/7 tên clip runtime bắt buộc; còn thiếu Fall/Land. Chưa có model/rig/animation Tripo mới hoặc nghiệm thu tạo hình theo concept.
+
+[ST-22-51](ST-22-51-unit-k-fall-loop.md) thêm Fall trên variant riêng, giữ gói Shoot này bất biến; variant mới còn đúng Land.

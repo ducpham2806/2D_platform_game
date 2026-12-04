@@ -279,6 +279,44 @@
       "name": "Shoot · góc ngang lúc recoil",
       "path": "04-Dev-Plan/qa/ST-22-50/media/frames/recoil.png",
       "description": "Khung WebGL đã xem: recoil nhẹ, chớp bám nòng; chân/thân giữ Idle0. Chưa nghiệm thu mỹ thuật hoặc nhịp thời gian thực."
+    },
+    "unit-k-fall-model": {
+      "name": "Unit-K · Fall in-place nháp · 10 clip",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/fall-motion-study/Unit-K-Fall-draft.glb",
+      "description": "Thêm Fall author local, giữ chín clip cũ. Root cố định, 39 TRS; còn đúng Land và nghiệm thu mỹ thuật/gameplay/G1.",
+      "model3d": {
+        "triangles": 3626,
+        "textured": false,
+        "rigged": true,
+        "animations": [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand",
+          "Shoot",
+          "Fall"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-fall-preview": {
+      "name": "Jump pose → hai vòng Fall · preview nháp",
+      "path": "04-Dev-Plan/qa/ST-22-51/media/jump-fall-loop-preview.mp4",
+      "description": "Preview 3/4/ngang ở 1×/0,5×, display group cố định +0,35 m. Không gravity/root descent; đã kiểm source math và timeline."
+    },
+    "unit-k-fall-peak": {
+      "name": "Fall · đỉnh flex nhìn ngang",
+      "path": "04-Dev-Plan/qa/ST-22-51/media/frames/fall-peak.png",
+      "description": "Khung WebGL đã xem: flex/brace nhẹ, chân trên không, cannon/thân không có sập khớp nhìn thấy. Chưa là duyệt anatomy/contact."
+    },
+    "unit-k-fall-loop-frame": {
+      "name": "Fall · seam một vòng",
+      "path": "04-Dev-Plan/qa/ST-22-51/media/frames/loop-boundary.png",
+      "description": "Khung WebGL đã xem ở loop boundary. Offset hiển thị +0,35 m không nằm trong animation; cần xem cùng audit seam/limits."
     }
   }
 }

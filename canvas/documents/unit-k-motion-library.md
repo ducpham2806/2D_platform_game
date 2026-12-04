@@ -1,6 +1,6 @@
 # Unit-K · thư viện chuyển động phục hồi · đã review nguồn
 
-Model trên board là bản nháp ghép **tám clip nguồn đã có**, dùng mesh rig-v1. Không có model hoặc motion Tripo mới. Mở model để chọn Pose_Check, Run, Jump, Dash, DashToIdle, Idle, DashToFall hoặc AirLand.
+Model nguồn phục hồi trên board là bản nháp ghép **tám clip nguồn đã có**, dùng mesh rig-v1. Không có model hoặc motion Tripo mới. Mở model để chọn Pose_Check, Run, Jump, Dash, DashToIdle, Idle, DashToFall hoặc AirLand.
 
 Rig 13 joints/inverse-bind được đối chiếu trước khi ghép; sampler/keyframe giữ nguyên. Tự kiểm bằng GLTFLoader qua 454 mẫu và 16 mẫu WebGL đã đạt. **Review độc lập tính nguyên vẹn nguồn đã đạt**: 442 mẫu, hơn 3 triệu đỉnh sau skinning khớp. Đã sửa guard channel trùng đích; gói vẫn là DRAFT cho đến khi duyệt chất lượng chuyển động/gameplay.
 
@@ -33,3 +33,9 @@ Recipe có controls đóng băng và dựng lại đúng SHA; solver refit dừn
 [ST-22-50](../../04-Dev-Plan/qa/ST-22-50/README.md) thêm Shoot thật, giữ nguyên tám clip của bản smooth. Chỉ hai rotation tay phải chuyển động; thân/chân cố định Idle0, đủ 39 TRS channels. Preview raise/aim/fire/recoil/recover 0,6 s, fire 0,18 s; MuzzleBurst nguồn chỉ hiện [0,18;0,38), bám socket 2 mm theo +Y Muzzle.
 
 625 kiểm asset, chín kiểm socket và đối chiếu 428 frame/8 still đạt; có mixer crossfade chẩn đoán cụ thể. Còn thiếu đúng Fall/Land trong variant mới, các variant cũ không bị sửa. C1/aim/độ bám socket chưa duyệt nhịp mỹ thuật/gameplay; timing chưa là cadence game. Giữ DRAFT, chưa thay Kai runtime hoặc chấp nhận tạo hình/G1.
+
+## Fall mới · variant mười clip
+
+[ST-22-51](../../04-Dev-Plan/qa/ST-22-51/README.md) thêm Fall in-place thật từ Jump END, giữ chín clip cũ. Loop 0,8 s có tám rotation flex/brace nhỏ, 39 TRS/13 joints; mọi translation/scale và root/torso/forearm giữ reference. 940 kiểm độc lập đạt, endpoint gap tối đa 0,113425 µm, không trôi asset root.
+
+Preview Jump→hai vòng Fall có 728 frame/10 still khớp FK/skinning độc lập. Display group cố định +0,35 m để xem tư thế; không có gravity, world controller hoặc root descent. Variant mới có 6/7 tên clip bắt buộc, còn đúng Land. Giữ DRAFT, chưa duyệt nhịp mỹ thuật/contact/gameplay/G1.

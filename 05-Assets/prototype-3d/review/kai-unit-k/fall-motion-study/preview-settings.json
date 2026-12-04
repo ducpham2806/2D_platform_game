@@ -1,0 +1,15 @@
+{
+  "clip": "Fall",
+  "referenceClip": "Jump",
+  "referenceTime": 0.23333333432674408,
+  "duration": 0.8,
+  "loopCount": 2,
+  "rootMode": "fixed",
+  "status": "DRAFT",
+  "displayGroupOffset": [
+    0,
+    0.35,
+    0
+  ],
+  "displayOffsetPurpose": "Parent review render only; constant offset, not asset root motion or gravity"
+}
