@@ -29,3 +29,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [Study bản sao IK](clearance-study/README.md) chỉnh riêng Pose_Check trái/Jump phải; đã kiểm số liệu và ảnh nháp, chưa duyệt toàn thư viện, độ mượt hoặc runtime.
 
 [Review nhịp chuyển động](../../../../04-Dev-Plan/qa/ST-22-48/README.md) có video nhiều góc và trang xem local. Số đo cho thấy bản sao IK có góc gãy vận tốc mới; cần chỉnh profile trước khi nâng trạng thái animation.
+
+[Bản sao curve C1](smooth-motion-study/README.md) giảm đỉnh vận tốc của sáu rotation chân, có 138 kiểm độc lập và đánh đổi góc/XZ được ghi rõ. Giữ nháp; không thay Kai runtime.

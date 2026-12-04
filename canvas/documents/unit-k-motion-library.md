@@ -19,3 +19,11 @@ Lấy mẫu dày hơn thấy Run/Dash/DashToIdle/AirLand gốc còn dip nội su
 [ST-22-48](../../04-Dev-Plan/qa/ST-22-48/README.md) bổ sung hai video 60 fps, 1×/0,25× ở ba góc; bốn chuỗi ảnh và trang chọn đoạn local. Media/timeline và 16 kiểm hiệu chuẩn/số đo đạt. Reviewer đã xem chuỗi ảnh và frame giải mã; không có nghiệm thu từ người xem video liên tục.
 
 Bản sao tạo góc gãy vận tốc mới ở Jump ~29,167 ms và Pose_Check ~0,825 s; vận tốc shin đầu Jump/cuối Pose cao hơn nguồn nhiều dù endpoint trùng. Giữ DRAFT, ưu tiên chỉnh profile kích hoạt/nhả/kết thúc, rồi đo lại clearance và review nhịp trước blend hoặc sửa clip khác. Không sửa GLB trong lượt review này.
+
+## Bản sao curve C1 · tiếp tục giữ NHÁP
+
+[ST-22-49](../../04-Dev-Plan/qa/ST-22-49/README.md) author sáu rotation local bằng CUBICSPLINE, giảm đỉnh shin Pose_Check 198,17→115,95°/s và Jump 1.950,83→769,19°/s. 138 kiểm độc lập đạt, clearance tinh chỉnh số trong ≥−0,1 mm; shared tangent và norm cubic dương chứng minh C1 cho sáu rotation local, chưa phải toàn world motion.
+
+Đánh đổi so với nguồn: foot world lệch tối đa 4,198°, ankle XZ 4,745 mm, trong phạm vi thử nghiệm 5°/5 mm. Sáu curve được làm mượt toàn clip; không giữ mọi interior LINEAR/airborne. Raw endpoint giữ nguyên, gap skin do normalization tối đa 0,124 µm. Các mesh/rig/306 sampler khác và sáu clip còn lại bất biến.
+
+Recipe có controls đóng băng và dựng lại đúng SHA; solver refit dừng ở 180 evaluations, không có chứng chỉ tối ưu. Hai video và bốn sheet đã kiểm cho review nháp. Cần duyệt mỹ thuật/nhịp/blend và bổ sung đúng Fall/Land/Shoot trước runtime; G1 và Tripo vẫn riêng.

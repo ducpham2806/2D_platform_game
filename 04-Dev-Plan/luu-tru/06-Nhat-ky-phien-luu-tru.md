@@ -4,6 +4,21 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-04: Lượt giờ · review clip và chặn channel trùng
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `dbb53bd`, PR #18.
+- **Mục tiêu:** hoàn tất review độc lập còn chờ và đo loop/đế chân của nguồn phục hồi.
+- **OWR:** Reviewer chạy script riêng kiểm raw hierarchy/bind/topology/weights và toàn bộ đỉnh đã skin; Orchestrator sửa guard, kiểm regression và số đo chất lượng.
+- **Review nguồn đạt:** 442 mẫu, 3.019.744 đỉnh so sánh, sai số vị trí 0; 312 channel giữ nguyên dữ liệu/nội suy, socket lệch tối đa 3,332e-8 m.
+- **Lỗi đã sửa:** assembler chấp nhận channel trùng node/path; thêm guard, năm fixture sai bị chặn trước output. Dựng lại sạch giữ nguyên SHA GLB.
+- **Đo endpoint:** Idle/Run và năm cặp chuyển nguồn có gap đỉnh 0 hoặc ở mức làm tròn; chưa duyệt vận tốc/blending/gameplay.
+- **Đế chân:** mẫu nguồn Pose_Check trái thấp hơn Y=0 khoảng 13,974 mm, Jump phải 5,041 mm; reviewer xác nhận trên nguồn gốc. Ghi advisory, không gọi lỗi physics game.
+- **Bàn giao:** script review/regression, JSON/CSV, biểu đồ và hướng dẫn ở [QA/ST-22-46](qa/ST-22-46/README.md); canvas cập nhật review nguồn đã đạt.
+- **Kiểm:** 890 test/77 file, lint/format/build/docs-check; regression5/5; native/MCP canvas hợp lệ. Nguồn GLB và runtime bất biến.
+- **Quyết định:** thư viện vẫn DRAFT cho gameplay; audit tự kiểm ban đầu giữ nguyên, review mới là biên nhận riêng.
+- **Điểm chặn:** catalog 3D vẫn rỗng, chưa gửi generation. Còn thiếu Fall/Land/Shoot; G1 và thiết bị thật chưa nghiệm thu.
+- **Tiếp theo:** duyệt/chỉnh đế chân trên bản sao trước kiểm blend/feet trong bối cảnh chơi; tạo rig mới khi Tripo provider khả dụng.
+
 ## 2026-12-04: Tiếp tục lượt giờ · thư viện clip Unit-K nháp
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `5e8430d`, tiếp tục phần bị ngắt của lượt trước.

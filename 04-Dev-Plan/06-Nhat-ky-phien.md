@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-04: Lượt giờ · author curve chân Kai C1 nháp
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `cbffd92`, PR #18; hoàn tất lượt đang dở trước các lần hourly mới, không chạy chồng.
+- **Mục tiêu:** giảm góc gãy/đỉnh vận tốc ở Pose_Check trái và Jump phải trên bản sao; giữ nguồn và runtime bất biến.
+- **OWR:** Worker fit/freeze controls; Reviewer kiểm cubic, clearance, temporal và media; Orchestrator dựng lại, render/plot và bàn giao canvas.
+- **Đã làm:** sáu quaternion CUBICSPLINE; mesh/13 joints/bind, translation/scale, thân trên/Muzzle, 306 sampler khác và sáu clip còn lại giữ nguyên.
+- **Kết quả:** shin peak Pose 198,17→115,95°/s, Jump 1.950,83→769,19°/s; giữ tangent chung/norm dương, C1 chỉ cho sáu rotation local.
+- **Độ cao:** kiểm 480/1.920/3.840 Hz cộng key và tinh chỉnh vùng min: Pose −0,023454 mm, Jump −0,091135 mm; đạt ngưỡng hữu hạn ≥−0,1 mm.
+- **Đánh đổi:** foot world tối đa 4,198°, ankle XZ 4,745 mm trong phạm vi thử 5°/5 mm. Curve thay interior toàn clip; raw endpoint giữ, gap skin normalization 0,124 µm.
+- **Recipe:** controls đóng băng, dựng lại byte-exact SHA `35ec673…70bf9`; solver refit dừng ở 180 evaluations, không nhận là hội tụ/tối ưu toàn cục.
+- **Review:** 138 kiểm độc lập; hai video/358 frame và timeline hợp lệ, bốn sheet/ba frame giải mã đã xem, chưa có nghiệm thu xem liên tục của người làm mỹ thuật.
+- **Bàn giao:** `smooth-motion-study/`, [QA/ST-22-49](qa/ST-22-49/README.md), Story/kế hoạch/canvas; thêm năm media, tổng 33.
+- **Kiểm:** 890 test/77 file, lint/format/build/docs-check; native/MCP canvas hợp lệ. Không đổi mã game hoặc GLB runtime/nguồn/v1.
+- **Quyết định:** DRAFT/REVIEW ONLY; kỹ thuật đạt chưa duyệt mỹ thuật, tự giao, contact/blend/gameplay hoặc G1.
+- **Điểm chặn:** Tripo chưa có model 3D khả dụng; không generation/balance/mua gói. Còn thiếu đúng Fall/Land/Shoot; clip nguồn khác còn dip nội suy.
+- **Tiếp theo:** kiểm nhịp/contact và blend của bản sao trong bối cảnh dùng, chuẩn bị coverage clip còn thiếu; giữ nghiệm thu mỹ thuật/Tripo/G1 riêng.
+
 ## 2026-12-04: Lượt giờ · review nhịp chuyển động Kai
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `8b11ba0`, PR #18.
@@ -56,18 +73,3 @@ Mẫu:
 - **Quyết định:** DRAFT/REVIEW ONLY; ảnh tĩnh và sampling chưa duyệt vận tốc/độ mượt, contact/blend hoặc gameplay/G1.
 - **Điểm chặn:** catalog local vẫn 0 model 3D; không gửi generation/mua gói. Chưa có đúng Fall/Land/Shoot hoặc rig Tripo mới.
 - **Tiếp theo:** preview phát liên tục và contact trên bản sao, rồi xử lý dip clip nguồn khác theo phạm vi riêng; nối Tripo khi provider khả dụng.
-
-## 2026-12-04: Lượt giờ · review clip và chặn channel trùng
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `dbb53bd`, PR #18.
-- **Mục tiêu:** hoàn tất review độc lập còn chờ và đo loop/đế chân của nguồn phục hồi.
-- **OWR:** Reviewer chạy script riêng kiểm raw hierarchy/bind/topology/weights và toàn bộ đỉnh đã skin; Orchestrator sửa guard, kiểm regression và số đo chất lượng.
-- **Review nguồn đạt:** 442 mẫu, 3.019.744 đỉnh so sánh, sai số vị trí 0; 312 channel giữ nguyên dữ liệu/nội suy, socket lệch tối đa 3,332e-8 m.
-- **Lỗi đã sửa:** assembler chấp nhận channel trùng node/path; thêm guard, năm fixture sai bị chặn trước output. Dựng lại sạch giữ nguyên SHA GLB.
-- **Đo endpoint:** Idle/Run và năm cặp chuyển nguồn có gap đỉnh 0 hoặc ở mức làm tròn; chưa duyệt vận tốc/blending/gameplay.
-- **Đế chân:** mẫu nguồn Pose_Check trái thấp hơn Y=0 khoảng 13,974 mm, Jump phải 5,041 mm; reviewer xác nhận trên nguồn gốc. Ghi advisory, không gọi lỗi physics game.
-- **Bàn giao:** script review/regression, JSON/CSV, biểu đồ và hướng dẫn ở [QA/ST-22-46](qa/ST-22-46/README.md); canvas cập nhật review nguồn đã đạt.
-- **Kiểm:** 890 test/77 file, lint/format/build/docs-check; regression5/5; native/MCP canvas hợp lệ. Nguồn GLB và runtime bất biến.
-- **Quyết định:** thư viện vẫn DRAFT cho gameplay; audit tự kiểm ban đầu giữ nguyên, review mới là biên nhận riêng.
-- **Điểm chặn:** catalog 3D vẫn rỗng, chưa gửi generation. Còn thiếu Fall/Land/Shoot; G1 và thiết bị thật chưa nghiệm thu.
-- **Tiếp theo:** duyệt/chỉnh đế chân trên bản sao trước kiểm blend/feet trong bối cảnh chơi; tạo rig mới khi Tripo provider khả dụng.

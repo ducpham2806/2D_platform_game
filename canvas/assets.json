@@ -201,6 +201,47 @@
       "name": "Vận tốc nguồn/IK · có advisory",
       "path": "04-Dev-Plan/qa/ST-22-48/velocity-diagnostic.png",
       "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1."
+    },
+    "unit-k-smooth-model": {
+      "name": "Curve chân C1 · BẢN SAO NHÁP",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/smooth-motion-study/Unit-K-Motion-Smooth-draft.glb",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới.",
+      "model3d": {
+        "triangles": 3626,
+        "textured": false,
+        "rigged": true,
+        "animations": [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand"
+        ],
+        "forwardAxis": "+Z"
+      }
+    },
+    "unit-k-smooth-pose-video": {
+      "name": "Pose_Check · IK v1 → curve mượt local",
+      "path": "04-Dev-Plan/qa/ST-22-49/media/pose-temporal-comparison.mp4",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới."
+    },
+    "unit-k-smooth-jump-video": {
+      "name": "Jump · IK v1 → curve mượt local",
+      "path": "04-Dev-Plan/qa/ST-22-49/media/jump-temporal-comparison.mp4",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới."
+    },
+    "unit-k-smooth-diagnostic": {
+      "name": "Nguồn / IK v1 / curve mới · số đo",
+      "path": "04-Dev-Plan/qa/ST-22-49/smooth-diagnostic.png",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới."
+    },
+    "unit-k-smooth-takeoff": {
+      "name": "Jump takeoff · chuỗi ảnh bản sao mới",
+      "path": "04-Dev-Plan/qa/ST-22-49/media/jump-takeoff-sequence.png",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới."
     }
   }
 }

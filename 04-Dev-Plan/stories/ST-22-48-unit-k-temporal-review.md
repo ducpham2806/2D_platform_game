@@ -10,3 +10,5 @@
 - [ ] Duyệt animation theo thời gian thực với người làm mỹ thuật, contact/blend/gameplay; các clip nguồn khác còn dip nội suy.
 
 [Bằng chứng và giới hạn](../qa/ST-22-48/README.md). Đạt kiểm kỹ thuật/media không đồng nghĩa animation đạt mỹ thuật hoặc sẵn sàng runtime. Chưa có Tripo mới hoặc đúng Fall/Land/Shoot.
+
+Đã có [bản sao làm mượt ST-22-49](ST-22-49-unit-k-smooth-contact.md), kiểm kỹ thuật đạt với đánh đổi góc/XZ đã ghi rõ; chưa nghiệm thu mỹ thuật/blend. Bản IK v1 và review này giữ nguyên để đối chiếu.

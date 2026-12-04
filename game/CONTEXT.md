@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[ST-22-46](../04-Dev-Plan/qa/ST-22-46/README.md) đóng gói tám clip nguồn Unit-K trên cùng rig phục hồi. Đã tự kiểm track/454 mẫu loader/WebGL và review độc lập hơn 3 triệu đỉnh; guard chặn channel trùng đã có regression. [ST-22-47](../04-Dev-Plan/qa/ST-22-47/README.md) thử IK hai cặp chân/clip trên bản sao, kiểm 1.920 Hz/101 mục và sáu ảnh đạt; [ST-22-48](../04-Dev-Plan/qa/ST-22-48/README.md) có video/audit vận tốc: cần chỉnh profile IK do góc gãy mới; contact/blend/gameplay chưa duyệt. Không thay model runtime, còn thiếu Fall/Land/Shoot.
+[ST-22-46](../04-Dev-Plan/qa/ST-22-46/README.md) review nguyên vẹn tám clip nguồn; guard chặn channel trùng có regression. [ST-22-47](../04-Dev-Plan/qa/ST-22-47/README.md) thử IK, [ST-22-48](../04-Dev-Plan/qa/ST-22-48/README.md) đo nhịp. [ST-22-49](../04-Dev-Plan/qa/ST-22-49/README.md) có sáu curve cubic mới, 138 kiểm độc lập đạt/C1 local; lệch foot world ≤4,198°, ankle XZ ≤4,745 mm là đánh đổi thử nghiệm. Mỹ thuật/contact/blend/gameplay chưa duyệt; model runtime giữ nguyên, thiếu Fall/Land/Shoot.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
