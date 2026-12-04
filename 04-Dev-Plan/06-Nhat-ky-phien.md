@@ -25,35 +25,54 @@ Mẫu:
 
 ---
 
-## 2026-12-03: Gom nguồn thử Cyber và sửa lỗi định dạng CI
+## 2026-12-04: Lượt giờ · Vòng đời cảnh review Kai
 
-- **Nhánh / nền:** `codex/cyber-handoff-20261203`, main `49c4385`.
-- **Mục tiêu:** đưa nguồn đã bàn giao vào repo để tiếp tục làm, giữ thay đổi Verdant mới.
-- **Mỹ thuật:** khôi phục bản gốc Kai, asset 3D rời và Bramble vào thư mục review. Không thay model Kai mặc định, không dùng mẫu Tripo hay nhánh 2D/2.5D.
-- **Runtime:** chặn Enter lặp, báo đúng điểm hồi sinh, báo khóa ngắm lõi, đứng yên hiệu ứng cổng khi tạm dừng và nhắc né lúc Thorna đổi pha. Đối chiếu thêm các bản vá giờ trước cho input, HUD, báo cáo và âm thanh; giữ G1, khóa xoay màn hình QB-93 và khí hậu Verdant mới.
-- **CI:** Prettier chỉ bỏ qua đúng JSON báo cáo asset do CI sinh. Kiểm nguồn khác và upload artifact giữ nguyên.
-- **Kiểm tra:** Blender 35 nguồn mở được; 33 GLB qua kiểm cấu trúc. Runtime mô phỏng 84/84 Enter, 30/30 hồi sinh, 32/32 khóa ngắm, 26/26 hiệu ứng cổng và 46/46 chỉ dẫn đổi pha; test 886/886, asset 17/17, typecheck, build và lint đạt. Prettier đỏ→xanh đúng một JSON.
-- **Còn dở:** chưa có model Kai giáp xanh navy đúng đích. Xung đột gói cũ được tích hợp theo hành vi, không thay các tài liệu kế hoạch mới. Không coi kiểm cục bộ là nghiệm thu thiết bị.
-- **Tiếp theo:** mở nguồn trong thư mục review; đối chiếu từng thay đổi cũ có xung đột với thiết kế hiện tại trước khi tích hợp.
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `b44744a`, PR #18; Git sạch/fetch0:0, automation trùng gộp cùngST63; envrestart đã chờready và kiểm lại.
+- **Mục tiêu:** cancel/reset/dispose owned review state, giữ source/model/runtime/G1.
+- **OWR:** Worker session/CLI; Reviewer lifecycle/resource/raw/allrows; Reviewer media; Orchestrator repro/render/canvas/integration, scratch tách.
+- **Đã làm:** frozen62/p3 episode +livebase55, FX saucaptures; monotonicclock, generationguard, strictcancel/firetie và terminaldispose rõ.
+- **Core:**33Worker/36Reviewergroups,25fixtures/632trace+64fires;19protectedfiles/defaultTRS/tracks giữ hash.
+- **Cleanup:** refthật733mixers/224mounts/509roots đã nghỉ cache0/detach/defaults; rapid13→cancel1→dispose0,20resetepochs cùng13active.
+- **Failures:** stale/invalidatomic, hai firetiecallorders, Worker5faultpaths/Reviewer4postconstructionfaultfixtures; sharedgeometry/material không dispose, không GPU/GCclaim.
+- **Hardcut:** maxfixtureMuzzlejump0,5646178998m defaultflash; rapidmovie0,5616348747m tại0,535s; chưa C0/naturaltransition/gamepolicy.
+- **Preview:** một movie676frames/18stills,1.388panelreceipts/1.213livecharacterposes; cancel/reset/replay/dispose có raw/encoded/sampled review.
+- **Lỗi/sửa:** renderer đầuFAIL dohaiThreeinstances; staticimport vàrecapture toàn bộ. Replayfirestillwall1,32 localfire+1ULP, không epsilon-bậtflash/exactclaim.
+- **Tái lập/kiểm tra:** parent JSON/gzip/ledger/operations byte-exact,12guards;890test/77file, lint/format/build/docs/assets/native/publicMCP đạt, cảnh báoVitecũ.
+- **Bàn giao:**[QA ST-22-63](qa/ST-22-63/README.md), Story/kế hoạch/CONTEXT/canvas ba board/92media;stamp/checksum, PR DRAFT.
+- **Chặn:** catalog3D0/cloudsign_in_required; chưaTripo model/rig mới, khônggeneration/balance/credit/mua gói.
+- **Tiếp theo:** đối chiếu pause/retry/chuyển phòng với lifecycle trước đườngtíchhợpmộtrig; fullcontroller/art/aim/contact/runtime/perf/G1 còn chờ.
 
-## 2026-12-03: Rà toàn bộ nhánh và gộp Verdant
+## 2026-12-04: Lượt giờ · Đối chiếu Muzzle với native cùng thời điểm
 
-- **Nền:** GitHub main `68540f8`, nhánh Verdant `d63e18f` (PR #16).
-- **Kiểm kê:** 15 nhánh GitHub, 6 nhánh local, 16 đầu PR và 2 worktree. Nhánh Verdant có 11 commit chưa vào main. QB-93 đã có khi fetch.
-- **Tích hợp:** gộp bằng hai cha, tái xuất Blender/GLB với đủ 52 module, 10 pivot và 14.812 tam giác. So hình học với cả hai đầu nhánh.
-- **Bố trí:** bỏ một bản nền trùng và dịch cụm soi mẫu sang tấm nền kế bên để tránh máng cáp. Giữ cấu hình va chạm và đòn boss của hai nhánh.
-- **Tài liệu:** giữ mã 31–33 của main, cấp 41–43 cho vách/giàn ươm/bồn hoa từ PR và 44 cho mái che/biển cửa kỹ thuật.
-- **Kiểm:** 877 Vitest, 17 Node, 5 GLB, lint, format, build, docs-check, LAN loopback hai phòng, Reviewer 3/3 và smoke 8/8. [Báo cáo tích hợp](qa/2026-12-03-gop-verdant/README.md).
-- **Tiếp theo:** lượt G1 vẫn cần người chơi thật. Kai thân gọn, giáp xanh vẫn chờ đúng nguồn.
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `57852e6`, PR #18; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
+- **Mục tiêu:** làm rõ remaining arc/aim bằng guides, giữ motion/model/runtime/G1.
+- **OWR:** Worker wrapper/CLI; Reviewer raw/allrows; Reviewer media; Orchestrator repro/render/canvas/integration, scratch tách.
+- **Đã làm:** candidate frozen61 và native57 coordinator riêng; đo Muzzle world+Y, góc atan2, socket/2mtip separation; reference không oldC0/target.
+- **Dữ liệu:**59Worker/57Reviewerchecks,52profiles/19.276trace+112ledger;80effectivefire/3.320flash/100activeaim eventrows kiểm raw.
+- **Kết quả:** rapid p3 max22,880° vs constant35,962° so native; allprofile cùng59,927°/socket0,559159m/tip2,548689m tại commoncutB0,72.
+- **Lỗi/sửa:** sửa làm tròn góc và tách actual/metric residual; arc vsoldC0 nhỏ hơn không tự là aimđạt; không claim p3 giảm mọimax. Guide2m không range/projectile/target/hit/miss.
+- **Native:** ngoài ownbridge/activeaimfire/flash actual-native gap0 trong mẫu; bridge0,12 trướcaim0,13/fire0,18, chưa nghiệm thu hướng tới enemy.
+- **Preview:** hai movie1.054frames/41stills,2.190panelposes/7.626states; mọi field motion/feet/FX cũ khớp61, guidesgeometry/encoded/sampledvisual đạt.
+- **Precision:** raw position≤9,603e−13m/direction≤3,907e−13; Float32line quantization≤0,132µm tách riêng, guideamber trùngđècyan/tipcóthểsauHUD.
+- **Bảo toàn/tái lập:**17protectedfiles/defaultTRS/tracks/năm runtimeGLB giữ hash; parent JSON/gzip/ledger byte-exact,12reproguards đạt.
+- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
+- **Bàn giao:**[QA ST-22-62](qa/ST-22-62/README.md), Story/kế hoạch/CONTEXT/canvas ba board/87media, stamp/checksum; PR DRAFT.
+- **Chặn:** catalog3D0/cloudsign_in_required; chưa Tripo model/rig mới, không generation/balance/credit/mua gói.
+- **Tiếp theo:** rà full-state cancellation/reset và chuẩn bị quyết định motion; art/targetaim/contact/runtime/perf/G1 còn chờ.
 
-## 2026-12-03: Bổ sung biểu mẫu phản hồi G1
+## 2026-12-04: Lượt giờ · Giảm rapid Shoot arc bằng prediction taper
 
-- **Nền:** main `c26db74`. Commit biểu mẫu `7b9f1e5`.
-- **Mục tiêu:** thu câu trả lời G1 ngay trong Trạm phản lực theo EP-11.
-- **OWR:** Director đối chiếu G1/QB-93. Worker đo lường và giao diện thực hiện song song. Reviewer kiểm bản build từng phạm vi.
-- **ST-22-07a:** ghi cách điều khiển, điểm Nhảy/Lướt/Bắn 1–5 và ý muốn chơi tiếp. Câu bỏ qua không sinh điểm.
-- **Báo cáo:** giữ định dạng v1, mã gửi của bản cũ chưa đổi và biểu mẫu riêng của Thorna.
-- **Sửa lỗi:** gõ P hoặc đóng bằng Esc trong bảng Kết quả đo giữ trận tạm dừng.
-- **Kiểm:** 875 test, lint, format, build và docs-check. Kiểm LAN loopback hai phòng. Reviewer đạt ba ca gồm lưu/mở lại/gửi, bản v1 và lọc trường Thorna. [QA](qa/ST-22-07a/README.md).
-- **Nhánh QB-93:** ST-14-02a tự tạm dừng khi xoay dọc trên cảm ứng, giữ bản nháp và đợi bấm Tiếp tục sau khi xoay ngang. Reviewer đạt hai phòng và PC cửa sổ hẹp. [QA](qa/ST-14-02a/README.md). Nhánh chờ tích hợp sau lượt G1 theo EP-14.
-- **Tiếp theo:** thu đủ lượt G1 trên cùng build. Kai thân gọn giáp xanh chờ đúng nguồn.
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `fc3cea0`, PR #18; Git sạch/fetch0:0; tiếp đúng task đang chạy, không chạy chồng automation.
+- **Mục tiêu:** giảm arc rapid ST60, giữ owncut/body/nativeaimfire; source/GLB/runtime/G1 giữ nguyên.
+- **OWR:** Worker adapter/CLI; Reviewer core/raw/allrows/integrity; Reviewer media; Orchestrator repro/render/canvas/integration; scratch tách.
+- **Đã làm:** tích phân predictionrate(1-u)^p cho p1/p3, bridge0,12s; p3 timecap0,03s, recursive rawq/omega riêng, frozen controls delegate60.
+- **Core:**327checks/52profiles/92seams; toàn7.728pose+7.728metric(actual/base)+112ledger đối chiếu; protected/cut/selectedskin/feet/nativegap0 trong mẫu.
+- **Kết quả:** raw dense17.836samples, max deviation vsoldC0 345,121→170,308mm (~50,65%); còn192,716mm vsconstant, chưa art/arc acceptance.
+- **Velocity:** p3 default2,719e−5m/s, rapidB1,713e−5/C1,352e−5 tại h1/15360; không tốt hơn constant mọi cut/h, chưa universalC1/C2.
+- **Precision:** raw joint/socket81,205nm/matrix1,185e−7; aggregatearc residual≤1,209e−13m; actualselectedskin proof tách riêng. **Lỗi/sửa:** giới hạn2,719e−5 chỉ default/rapid hnhỏnhất, đã ghi rõ scope.
+- **Preview/VFX:** hai movie mới1.054frames/41stills,2.190panelposes/7.626actorstates; raw/socket/encoded/sampled review; currentactorFX và suppression giữ nguyên.
+- **Bảo toàn:** source/defaultTRS/tracks/frozenhelpers/năm runtimeGLB giữ hash; parent byte-exact/12reproguards đạt. Taper thay acceleration, không actualpostblendrate claim.
+- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
+- **Bàn giao:**[QA ST-22-61](qa/ST-22-61/README.md), Story/kế hoạch/CONTEXT/canvas ba board/82media; stamp/checksum, PR DRAFT.
+- **Chặn:** catalog3D0/cloudsign_in_required; chưa Tripo model/rig mới, không generation/balance/credit/mua gói.
+- **Tiếp theo:** kiểm remaining arc/aim trong context trước chọn motion/window/policy; contact/fullstate/perf/mỹ thuật/runtime/G1 còn chờ.

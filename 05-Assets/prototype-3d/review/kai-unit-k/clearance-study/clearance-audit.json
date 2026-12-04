@@ -1,0 +1,412 @@
+{
+  "status": "DRAFT_TARGETED_CLEARANCE_PASS_WHOLE_LIBRARY_NOT_APPROVED",
+  "targetedClearancePass": true,
+  "wholeLibraryClearancePass": false,
+  "verificationSchedule": {
+    "affectedClipsHz": 1920,
+    "otherClipsHz": 480,
+    "includesSourceKeys": true
+  },
+  "sourceSha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "derivativeSha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f",
+  "sourceRelativePath": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/Unit-K-Motion-Library-draft.glb",
+  "parameters": {
+    "bakeHz": 120,
+    "verifyHz": 1920,
+    "planeY": 0,
+    "passMinY": -0.0001,
+    "activationM": 0.000001,
+    "safetyMarginM": 0.0002,
+    "marginRampM": 0.0005
+  },
+  "scope": "Only Pose_Check left and Jump right Thigh/Shin/Foot rotation samplers replaced. Review derivative only; no provider generation or runtime integration.",
+  "method": "Analytic two-bone IK: ankle lifted in world Y; source knee bend plane retained, original world foot orientation restored. Original translations/scales unchanged. Margin ramps with penetration; endpoints copied from source. 120Hz plus every source sampler key; Jump adds adaptive 480Hz keys only while source right foot penetrates, Float32 LINEAR quaternion rotation tracks with hemisphere continuity.",
+  "changedSamplers": [
+    {
+      "clip": "Pose_Check",
+      "node": "Thigh.L",
+      "path": "rotation",
+      "samples": 181
+    },
+    {
+      "clip": "Pose_Check",
+      "node": "Shin.L",
+      "path": "rotation",
+      "samples": 181
+    },
+    {
+      "clip": "Pose_Check",
+      "node": "Foot.L",
+      "path": "rotation",
+      "samples": 181
+    },
+    {
+      "clip": "Jump",
+      "node": "Thigh.R",
+      "path": "rotation",
+      "samples": 40
+    },
+    {
+      "clip": "Jump",
+      "node": "Shin.R",
+      "path": "rotation",
+      "samples": 40
+    },
+    {
+      "clip": "Jump",
+      "node": "Foot.R",
+      "path": "rotation",
+      "samples": 40
+    }
+  ],
+  "unchangedSamplerCount": 306,
+  "sourceBinaryPrefixIdentical": true,
+  "preservedSections": [
+    "nodes/hierarchy",
+    "skins/inverse binds",
+    "meshes/topology/weights",
+    "materials",
+    "scenes",
+    "all original bufferViews/accessors"
+  ],
+  "footVertexCounts": {
+    "L": 300,
+    "R": 300
+  },
+  "footWeightDefinition": "Every vertex having any positive weight for Foot.L or Foot.R (all 300 per side happen to have weight 1).",
+  "densePoseCount": 4672,
+  "dense": [
+    {
+      "clip": "Pose_Check",
+      "samples": 2881,
+      "sourceMinimum": {
+        "L": {
+          "y": -0.013975382704882851,
+          "time": 1.298437476158142
+        },
+        "R": {
+          "y": -1.7251166519794255e-7,
+          "time": 0
+        }
+      },
+      "derivativeMinimum": {
+        "L": {
+          "y": -1.7251166519794255e-7,
+          "time": 0
+        },
+        "R": {
+          "y": -1.7251166519794255e-7,
+          "time": 0
+        }
+      }
+    },
+    {
+      "clip": "Run",
+      "samples": 289,
+      "sourceMinimum": {
+        "L": {
+          "y": -0.004536364850713296,
+          "time": 0.3083333373069763
+        },
+        "R": {
+          "y": -0.00453629999271795,
+          "time": 0.008333333767950535
+        }
+      },
+      "derivativeMinimum": {
+        "L": {
+          "y": -0.004536364850713296,
+          "time": 0.3083333373069763
+        },
+        "R": {
+          "y": -0.00453629999271795,
+          "time": 0.008333333767950535
+        }
+      }
+    },
+    {
+      "clip": "Jump",
+      "samples": 449,
+      "sourceMinimum": {
+        "L": {
+          "y": -0.00005059327494075745,
+          "time": 0.0031250000465661287
+        },
+        "R": {
+          "y": -0.005805765981247109,
+          "time": 0.02031249925494194
+        }
+      },
+      "derivativeMinimum": {
+        "L": {
+          "y": -0.00005059327494075745,
+          "time": 0.0031250000465661287
+        },
+        "R": {
+          "y": -0.00006199350422520227,
+          "time": 0.0005208333604969084
+        }
+      }
+    },
+    {
+      "clip": "Dash",
+      "samples": 97,
+      "sourceMinimum": {
+        "L": {
+          "y": -0.0003148813017778997,
+          "time": 0.0020833334419876337
+        },
+        "R": {
+          "y": -0.00609655720915726,
+          "time": 0.02500000037252903
+        }
+      },
+      "derivativeMinimum": {
+        "L": {
+          "y": -0.0003148813017778997,
+          "time": 0.0020833334419876337
+        },
+        "R": {
+          "y": -0.00609655720915726,
+          "time": 0.02500000037252903
+        }
+      }
+    },
+    {
+      "clip": "DashToIdle",
+      "samples": 129,
+      "sourceMinimum": {
+        "L": {
+          "y": -0.0002613891123371091,
+          "time": 0.125
+        },
+        "R": {
+          "y": -0.002123309453418702,
+          "time": 0.0416666679084301
+        }
+      },
+      "derivativeMinimum": {
+        "L": {
+          "y": -0.0002613891123371091,
+          "time": 0.125
+        },
+        "R": {
+          "y": -0.002123309453418702,
+          "time": 0.0416666679084301
+        }
+      }
+    },
+    {
+      "clip": "Idle",
+      "samples": 577,
+      "sourceMinimum": {
+        "L": {
+          "y": -1.7251166519794255e-7,
+          "time": 0
+        },
+        "R": {
+          "y": -1.7251166519794255e-7,
+          "time": 0
+        }
+      },
+      "derivativeMinimum": {
+        "L": {
+          "y": -1.7251166519794255e-7,
+          "time": 0
+        },
+        "R": {
+          "y": -1.7251166519794255e-7,
+          "time": 0
+        }
+      }
+    },
+    {
+      "clip": "DashToFall",
+      "samples": 105,
+      "sourceMinimum": {
+        "L": {
+          "y": 0.029896863851504106,
+          "time": 0.18333333730697632
+        },
+        "R": {
+          "y": -6.578463539186341e-8,
+          "time": 0
+        }
+      },
+      "derivativeMinimum": {
+        "L": {
+          "y": 0.029896863851504106,
+          "time": 0.18333333730697632
+        },
+        "R": {
+          "y": -6.578463539186341e-8,
+          "time": 0
+        }
+      }
+    },
+    {
+      "clip": "AirLand",
+      "samples": 145,
+      "sourceMinimum": {
+        "L": {
+          "y": -0.0002084433214916779,
+          "time": 0.2083333283662796
+        },
+        "R": {
+          "y": -0.001145580897522331,
+          "time": 0.02500000037252903
+        }
+      },
+      "derivativeMinimum": {
+        "L": {
+          "y": -0.0002084433214916779,
+          "time": 0.2083333283662796
+        },
+        "R": {
+          "y": -0.001145580897522331,
+          "time": 0.02500000037252903
+        }
+      }
+    }
+  ],
+  "endpointChecks": [
+    {
+      "clip": "Pose_Check",
+      "time": 0,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "Pose_Check",
+      "time": 1.5,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "Run",
+      "time": 0,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "Run",
+      "time": 0.6000000238418579,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 5.960464477539063e-8
+    },
+    {
+      "clip": "Jump",
+      "time": 0,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "Jump",
+      "time": 0.23333333432674408,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 5.16191365590357e-8
+    },
+    {
+      "clip": "Dash",
+      "time": 0,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "Dash",
+      "time": 0.20000000298023224,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "DashToIdle",
+      "time": 0,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "DashToIdle",
+      "time": 0.2666666805744171,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "Idle",
+      "time": 0,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "Idle",
+      "time": 1.2000000476837158,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "DashToFall",
+      "time": 0,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    },
+    {
+      "clip": "DashToFall",
+      "time": 0.21666666865348816,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 5.16191365590357e-8
+    },
+    {
+      "clip": "AirLand",
+      "time": 0,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 5.16191365590357e-8
+    },
+    {
+      "clip": "AirLand",
+      "time": 0.30000001192092896,
+      "maxSkinnedVertexDeltaM": 0,
+      "maxLocalRotationAngleRad": 4.2146848510894035e-8
+    }
+  ],
+  "continuity": [
+    {
+      "clip": "Pose_Check",
+      "maxAdjacentRotationRad": 0.0018017723985581109,
+      "sourceMaxAdjacentRotationRad": 0.0006235199993529118
+    },
+    {
+      "clip": "Jump",
+      "maxAdjacentRotationRad": 0.01773355018240078,
+      "sourceMaxAdjacentRotationRad": 0.006748392306781847
+    }
+  ],
+  "maxDenseFootWorldOrientationErrorRad": 0.00003408872438234428,
+  "maxDenseSegmentLengthDeltaM": 1.1680757106002915e-7,
+  "maxBakeAnkleTargetErrorM": 1.5279773900529353e-7,
+  "minReachSlackM": 0.0007890565944812522,
+  "minAdjacentActivePoleDot": 0.9987666381273389,
+  "maxLiftM": 0.014166632632810731,
+  "stats": {
+    "bytes": 526640,
+    "triangles": 3626,
+    "mesh_primitives": 6,
+    "textures": 0,
+    "clips": [
+      "Pose_Check",
+      "Run",
+      "Jump",
+      "Dash",
+      "DashToIdle",
+      "Idle",
+      "DashToFall",
+      "AirLand"
+    ],
+    "rig_joints": 13
+  },
+  "limitations": [
+    "Whole-library floor clearance is not passed: unchanged clips can have interior sample penetration; see every clip/side minimum.",
+    "Finite sampling is not a mathematical extrema proof.",
+    "Source plane is asset Y=0, with source root at origin; no gameplay motion, collision or blends tested.",
+    "Visual review and independent audit remain required; a passed local clearance metric is not art approval.",
+    "Six other clips preserved exactly; no missing Fall/Land/Shoot runtime coverage created."
+  ]
+}

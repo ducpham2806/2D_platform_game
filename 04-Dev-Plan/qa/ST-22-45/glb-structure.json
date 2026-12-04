@@ -1,0 +1,19 @@
+{
+  "asset": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+  "scope": "Existing uncompressed GLB structural validator; not runtime approval",
+  "stats": {
+    "bytes": 441936,
+    "triangles": 3898,
+    "mesh_primitives": 23,
+    "textures": 0,
+    "clips": [
+      "DashWake",
+      "Pose_Check",
+      "MuzzleBurst"
+    ],
+    "rig_joints": 13
+  },
+  "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+  "reachable_nodes": 38,
+  "module_triangles": {}
+}

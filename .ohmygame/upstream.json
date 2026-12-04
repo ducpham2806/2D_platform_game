@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/WhiteTowerAI/ohmygame.git",
+  "commit": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "version": "0.0.0-beta.5.12",
+  "skill": "integrations/skills/ohmygame-studio/SKILL.md"
+}

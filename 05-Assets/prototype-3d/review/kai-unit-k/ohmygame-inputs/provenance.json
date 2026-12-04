@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "preparedOn": "2026-12-03",
+  "ohmygame": {
+    "repository": "https://github.com/WhiteTowerAI/ohmygame",
+    "commit": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+    "version": "0.0.0-beta.5.12"
+  },
+  "statusAtPreparation": "Inputs and local VFX draft only. No Tripo request submitted by this integration.",
+  "tripoImageOrder": [
+    "front",
+    "left",
+    "back",
+    "right"
+  ],
+  "runtimeContract": {
+    "forwardAxis": "+Z",
+    "upAxis": "+Y",
+    "origin": "feet",
+    "clips": [
+      "Idle",
+      "Run",
+      "Jump",
+      "Fall",
+      "Land",
+      "Dash",
+      "Shoot"
+    ],
+    "socket": "Muzzle",
+    "socketParent": "Forearm.R"
+  },
+  "providerForwardAxis": "+X",
+  "missingPresetClips": [
+    "Land",
+    "Dash"
+  ],
+  "files": [
+    {
+      "path": "Kai-Unit-K-concept-review.png",
+      "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+      "bytes": 1937387,
+      "origin": "User-selected concept; recovered from game repository commit 953ec98",
+      "role": "approved-reference"
+    },
+    {
+      "path": "Unit-K-turnaround.png",
+      "sha256": "910d30c3b5cfed8e82b00be6d4cca950ed87349fe207479acd67b34c152eddb0",
+      "bytes": 1628240,
+      "origin": "OpenAI image generation from user-selected concept, prior session 2026-12-03",
+      "role": "derived-reference"
+    },
+    {
+      "path": "views/Unit-K-front.png",
+      "sha256": "d26845bf57bd6428f66312f79e2cc22c2c2cf990ce60cac2ca0029da3bc75756",
+      "bytes": 414833,
+      "origin": "Crop and canvas normalization of generated turnaround, prior session 2026-12-03",
+      "role": "derived-front-reference"
+    },
+    {
+      "path": "views/Unit-K-left.png",
+      "sha256": "045470d0ef35a8fb1e989d2673223dc3ee0036d406db02c156c253f5ae54be54",
+      "bytes": 298694,
+      "origin": "Crop and canvas normalization of generated turnaround, prior session 2026-12-03",
+      "role": "derived-left-reference"
+    },
+    {
+      "path": "views/Unit-K-back.png",
+      "sha256": "c218e1992e4af823de9293fb79134de738681e9da657032af8f3fd9b610f6365",
+      "bytes": 402675,
+      "origin": "Crop and canvas normalization of generated turnaround, prior session 2026-12-03",
+      "role": "derived-back-reference"
+    },
+    {
+      "path": "views/Unit-K-right.png",
+      "sha256": "be3c1063689fd4da22a47b9bc9dd379748648f16f9fb8a2a97c7d30b4802447a",
+      "bytes": 305339,
+      "origin": "Crop and canvas normalization of generated turnaround, prior session 2026-12-03",
+      "role": "derived-right-reference"
+    },
+    {
+      "path": "vfx/Unit-K-MuzzleBurst.glb",
+      "sha256": "01f740b5a4f4788fe64dbb2faa38edf9f9c802f85ff6025e09b4330f9c50e371",
+      "bytes": 13040,
+      "origin": "Blender 4.3.2 local prototype, prior session 2026-12-03; not Tripo output",
+      "role": "local-vfx-draft"
+    },
+    {
+      "path": "vfx/Unit-K-DashWake.glb",
+      "sha256": "b06ad4173c30d351f4d5ed5be68e1fb7c0e8101385e8ad617c8d14c1569e04b8",
+      "bytes": 14228,
+      "origin": "Blender 4.3.2 local prototype, prior session 2026-12-03; not Tripo output",
+      "role": "local-vfx-draft"
+    },
+    {
+      "path": "vfx/Unit-K-VFX-draft.blend",
+      "sha256": "032f5eb8e95084d96adae22282aa7798e1c56cdacc287656dd02b6fd8e6aa3b6",
+      "bytes": 561620,
+      "origin": "Blender 4.3.2 local prototype, prior session 2026-12-03; not Tripo output",
+      "role": "local-vfx-draft"
+    },
+    {
+      "path": "vfx/build_vfx.py",
+      "sha256": "15320b4703d458e0df19d3199be74b3045aef395fb8936fbacc1a991fe3ed6b5",
+      "bytes": 6698,
+      "origin": "Blender 4.3.2 local prototype, prior session 2026-12-03; not Tripo output",
+      "role": "local-vfx-draft"
+    },
+    {
+      "path": "vfx/muzzle-preview.png",
+      "sha256": "f2fb7f3bc73241ba3174f2cfc09fee9bda35666ff376dea71cf994655e81819f",
+      "bytes": 481605,
+      "origin": "Blender 4.3.2 local prototype, prior session 2026-12-03; not Tripo output",
+      "role": "local-vfx-draft"
+    },
+    {
+      "path": "vfx/dash-preview.png",
+      "sha256": "ab8b7b7d8b4e5409dd3dae20b36050d89fac6ada9c316dcac7c2707ea59f8883",
+      "bytes": 478404,
+      "origin": "Blender 4.3.2 local prototype, prior session 2026-12-03; not Tripo output",
+      "role": "local-vfx-draft"
+    },
+    {
+      "path": "vfx/vfx-inspection.json",
+      "sha256": "5cc29f32afd9e4e509c73a8b915ab227292b45e915a2a9887b8100635e027660",
+      "bytes": 1049,
+      "origin": "Blender 4.3.2 local prototype, prior session 2026-12-03; not Tripo output",
+      "role": "local-vfx-draft"
+    }
+  ]
+}

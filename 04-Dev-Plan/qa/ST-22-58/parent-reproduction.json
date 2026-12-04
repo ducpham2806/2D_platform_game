@@ -1,0 +1,19 @@
+{
+  "status": "PASS_BYTE_EXACT",
+  "baseCommit": "09d8784fb3d9f639f617acf14ab830e625b869d3",
+  "files": {
+    "pose-carry-audit.json": {
+      "byteExact": true,
+      "sha256": "7a90e786f5e09a69c35f8535d22e3996f300b79218938905aafc1be6a7f5113b"
+    },
+    "pose-carry-metrics.csv.gz": {
+      "byteExact": true,
+      "sha256": "e155d8a7a909f8e20d3f301cf39de7814d8cb729c529bc66b636f8a8d83b49b1"
+    },
+    "pose-carry-events.csv": {
+      "byteExact": true,
+      "sha256": "7858e9478450cfbb890ec833519c1b2392d5d75277fc5ca26166f0421bbfff98"
+    }
+  },
+  "note": "Fresh parent CLI compared with frozen Worker package; separate verifier tests two reproductions and prewrite guards."
+}

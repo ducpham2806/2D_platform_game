@@ -1,0 +1,32 @@
+{
+  "status": "PASS_TECHNICAL_DRAFT_REVIEW_ONLY",
+  "checks": 625,
+  "errors": [],
+  "candidateSha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+  "sampledPoses1920HzPlusKeys": 1171,
+  "aimWindow": [
+    0.13,
+    0.38
+  ],
+  "flashWindow": [
+    0.18,
+    0.38
+  ],
+  "minimumAimDot": 0.9975640628785436,
+  "minimumVisibleFlashAimDot": 0.9975640628785436,
+  "maximumEndpointGapM": 8.557828963257252e-08,
+  "maximumProtectedBodyGapM": 0,
+  "maximumSegmentLengthDeltaM": 6.143024666727115e-08,
+  "socketStatus": "PASS_INDEPENDENT_SOCKET_MATH_DRAFT",
+  "socketChecks": 9,
+  "minimumVfxVertexSocketY": 0.0020000004162399336,
+  "minimumVfxSocketAxisDot": 0.9999999999999971,
+  "mediaStatus": "PASS_MEDIA_METADATA_TIMELINE_AND_SAMPLED_DECODE",
+  "statusScope": "DRAFT / REVIEW ONLY; no art/gameplay/runtime/G1 approval",
+  "mediaFrames": 428,
+  "mediaMovieSha256": "345faee93b6c07e210016d0973eb90b29db2c8f4aa5a81a3c7e377652fc12bcd",
+  "mediaSourceMathStatus": "PASS_ALL_REPORTED_FRAME_SOURCE_MATH",
+  "mediaFrameAndSampleSourceMathCount": 436,
+  "mediaMaximumReportedVsIndependentError": 0,
+  "sampledVisualReview": "Four Blenderfireviews, eightThreeeventstills, twoencodedrecoilframes andtwelveencodedsequenceframes inspected; no obvious collapsedjoint/axisproblem. Continuous-playback artist acceptance remains pending."
+}

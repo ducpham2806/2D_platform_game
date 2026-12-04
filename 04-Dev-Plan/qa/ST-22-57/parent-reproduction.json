@@ -1,0 +1,19 @@
+{
+  "status": "PASS_BYTE_EXACT",
+  "baseCommit": "8391027adfc479f1fbd434da8de271110746b7a2",
+  "files": {
+    "retrigger-audit.json": {
+      "byteExact": true,
+      "sha256": "aed9a15213254f5def13367772ca1880d166be318980398b7d37b95523fa151b"
+    },
+    "retrigger-metrics.csv.gz": {
+      "byteExact": true,
+      "sha256": "e2cee343901e08834a5d65f03e24fbe2c9e8fb76e6df4bbc3e83c99501ebde71"
+    },
+    "retrigger-events.csv": {
+      "byteExact": true,
+      "sha256": "852298d37c9c353c05c19f4a0204cb7835114b497db375b559cd41431729a5fa"
+    }
+  },
+  "note": "Fresh parent CLI run compared with frozen Worker files. Verification separately runs two reproductions and output/input guard controls."
+}

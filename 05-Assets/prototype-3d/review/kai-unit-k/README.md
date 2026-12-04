@@ -21,3 +21,41 @@ Bộ này giữ lại concept ngày 27/11, model dựng từ concept, rig, anima
 | [Unit-K-Run.glb](run-v1/Unit-K-Run.glb) | 13 | Run | Có |
 
 GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu nhúng; kiểm này không thay cho nghiệm thu hình hoặc thay Kai mặc định. [SHA-256](SHA256SUMS.txt).
+
+[Study gắn VFX](vfx-fit-study/README.md) dùng rig phục hồi và hai VFX Blender, có nguồn, GLB, ảnh/video và kiểm Three.js độc lập. Socket Muzzle của rig này hướng +Y cục bộ, cần wrapper đổi trục khi lắp VFX +Z. Không có model Tripo hoặc clip gameplay mới trong study.
+
+[Thư viện chuyển động NHÁP](motion-library-draft/README.md) đóng gói tám clip gốc sau khi đối chiếu cùng skin/hierarchy/bind, có assembler và tự kiểm dữ liệu/454 mẫu loader. Review độc lập giữ nguyên nguồn đã đạt; đế chân/chất lượng chuyển động còn chờ; không thay runtime và không đổi tên clip để giả định đủ Fall/Land/Shoot.
+
+[Study bản sao IK](clearance-study/README.md) chỉnh riêng Pose_Check trái/Jump phải; đã kiểm số liệu và ảnh nháp, chưa duyệt toàn thư viện, độ mượt hoặc runtime.
+
+[Review nhịp chuyển động](../../../../04-Dev-Plan/qa/ST-22-48/README.md) có video nhiều góc và trang xem local. Số đo cho thấy bản sao IK có góc gãy vận tốc mới; cần chỉnh profile trước khi nâng trạng thái animation.
+
+[Bản sao curve C1](smooth-motion-study/README.md) giảm đỉnh vận tốc của sáu rotation chân, có 138 kiểm độc lập và đánh đổi góc/XZ được ghi rõ. Giữ nháp; không thay Kai runtime.
+
+[Variant có Shoot mới](shoot-motion-study/README.md) bổ sung nhịp nâng/nhắm/bắn/giật/trả về Idle trên bản sao, giữ tám clip cũ. Preview chớp nòng và kiểm mixer/socket đi kèm; còn Fall/Land và nghiệm thu mỹ thuật/gameplay.
+
+[Variant Fall in-place](fall-motion-study/README.md) thêm loop mới nối từ Jump END, giữ chín clip cũ; có 940 kiểm độc lập và preview đặt root hiển thị cố định. Còn Land, art/contact/gameplay/G1.
+
+[Land recovery study](land-motion-study/README.md) thêm clip thứ mười một, giữ mười clip cũ; đủ bảy tên bắt buộc nhưng còn slide/contact/mỹ thuật/blend/G1. [QA ST-22-52](../../../../04-Dev-Plan/qa/ST-22-52/README.md).
+
+[Land target-lock study](land-plant-study/README.md) thay riêng Land trên bản sao để thu chân trước mốc rồi giữ target trong recovery. [QA ST-22-53](../../../../04-Dev-Plan/qa/ST-22-53/README.md) ghi drift, đánh đổi tốc độ, giới hạn contact/blend; source/runtime giữ nguyên.
+
+[Moving-source blend study](moving-blend-study/README.md) có helper/recipe/CSV và [QA ST-22-54](../../../../04-Dev-Plan/qa/ST-22-54/README.md), so linear/quintic khi Fall vẫn chạy. Không tạo/sửa GLB; tám fade dài còn NEEDS WORK.
+
+[Retimed blend study](retimed-blend-study/README.md) giữ fade dài và trì hoãn clock Land để xử lý dip trước/sau plant trên dải thử. [QA ST-22-55](../../../../04-Dev-Plan/qa/ST-22-55/README.md) lưu cả baseline lỗi, latency0,21s và dữ liệu gzip lossless; không tạo/sửa GLB/runtime.
+
+[Shoot overlay study](shoot-overlay-study/README.md) có helper mask hai rotation tay phải và [QA ST-22-56](../../../../04-Dev-Plan/qa/ST-22-56/README.md), so với full-body control và kiểm VFX trên Muzzle chuyển động. Không tạo/sửa GLB/runtime.
+
+[Repeated Shoot study](retrigger-study/README.md) so restart/queue và VFX trên active Muzzle; [QA ST-22-57](../../../../04-Dev-Plan/qa/ST-22-57/README.md) giữ rõ restart pose jump và queue latency0,4s. Reuse helpers đóng băng, cloned-rig review hữu hạn, không thay GLB/runtime hoặc chọn weapon policy.
+
+[Pose carry study](pose-carry-study/README.md) giữ pose tay tại cut rồi chuyển dần sang live shot mới; [QA ST-22-58](../../../../04-Dev-Plan/qa/ST-22-58/README.md) kiểm C0, giữ global base và fire/VFX nguồn. Không bảo đảm vận tốc/C1, không chọn policy/runtime hoặc tạo/sửa GLB.
+
+[Velocity audit](velocity-audit/README.md) đo nguyên pose carry ST58 bằng finite branch derivatives; [QA ST-22-59](../../../../04-Dev-Plan/qa/ST-22-59/README.md) có raw trace/ba biểu đồ. Default Muzzle mismatch0,307m/s, rapid8,290m/s dù cut jump0: chưa giữ vận tốc/C1. Không đổi motion/model/runtime.
+
+[Velocity carry candidate](velocity-carry-study/README.md) thêm angular prediction từ outgoing pose/velocity; [QA ST-22-60](../../../../04-Dev-Plan/qa/ST-22-60/README.md) có default/rapid preview mới. Finite gap giảm rõ nhưng rapid arc lệch control345mm, chưa art/C1/runtime/G1; source GLB giữ nguyên.
+
+[Integrated prediction taper](tapered-velocity-study/README.md), [QA ST-22-61](../../../../04-Dev-Plan/qa/ST-22-61/README.md): p3 giảm max rapid deviation vs oldC0 từ345,121 còn170,308mm (~50,65%); finite cut velocity vẫn nhỏ. Constant/taper3 preview mới, chưa C1/C2/mỹ thuật/contact/runtime/G1; source/model cũ giữ nguyên.
+
+[Aim reference](aim-reference-study/README.md), [QA ST-22-62](../../../../04-Dev-Plan/qa/ST-22-62/README.md): giữ motion ST61, so current Muzzle+Y với native cùng thời điểm bằng guide2m. Rapid taper3 max22,880° vs constant35,962°, nhưng toànprofile cùng59,927° tại commoncut; outsidebridge/activeaimfire/flash gap0 trong mẫu. Không là target/range/hit hoặc art/G1 acceptance.
+
+[Review session lifecycle](lifecycle-study/README.md), [QA ST-22-63](../../../../04-Dev-Plan/qa/ST-22-63/README.md): hủy/reset/dispose dọn owned episode/native/FX; rapid13→1→0mixers,20resetepochs ổn định. Cancelhardcut có thể nhảy Muzzle0,564618m trong fixture, không C0/art/gameplay/G1; source/GLB/runtime giữ nguyên.

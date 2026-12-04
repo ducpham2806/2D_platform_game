@@ -1,0 +1,22 @@
+{
+  "status": "TECHNICAL_PASS_FINITE_RETRIGGER_DRAFT_POLICY_TRADEOFFS_RETAINED",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "helperSha256": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+  "recipeSha256": "0a3e211eb3f4928b97686b19bc31e2b431c39777154ca777d727d28b59a3779a",
+  "rendererSha256": "48c7185993b05f17e6f17bcd80a17c06c8656324426d1383768c201601182571",
+  "coreReportSha256": "37afdb6924ef630c8e5558bcffdddb4bae358fc5ae81be6d9cee6bb080515b07",
+  "implementationReviewChecks": 88,
+  "profiles": 16,
+  "workerRowsIndependentlyVerified": 7064,
+  "frames": 692,
+  "stills": 19,
+  "panels": 2,
+  "runtimeAndSourceUnchanged": true,
+  "limits": [
+    "Finite multi-rig review adapter, not runtime performance/allocation architecture",
+    "Restart cancellation/queue delay retained as measured art tradeoffs, not chosen weapon cadence",
+    "Partial-body repeated Shoot only, not full-state cancellation",
+    "Sampled raw math/media checks, not continuous contact, aim, art, gameplay or G1 acceptance",
+    "No new Tripo model or provider generation"
+  ]
+}

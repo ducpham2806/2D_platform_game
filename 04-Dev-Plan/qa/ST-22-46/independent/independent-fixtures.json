@@ -1,0 +1,36 @@
+{
+  "scope": "Independent scratch copies only; source files never written",
+  "cases": [
+    {
+      "case": "pristine",
+      "rejected": false,
+      "outputCreated": true,
+      "sha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8"
+    },
+    {
+      "case": "missing-channel",
+      "rejected": true,
+      "outputCreated": false
+    },
+    {
+      "case": "changed-bind",
+      "rejected": true,
+      "outputCreated": false
+    },
+    {
+      "case": "changed-hierarchy",
+      "rejected": true,
+      "outputCreated": false
+    },
+    {
+      "case": "changed-default",
+      "rejected": true,
+      "outputCreated": false
+    },
+    {
+      "case": "duplicate-channel",
+      "rejected": true,
+      "outputCreated": false
+    }
+  ]
+}

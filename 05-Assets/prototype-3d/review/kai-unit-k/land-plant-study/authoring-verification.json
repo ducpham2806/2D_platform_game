@@ -1,0 +1,8 @@
+{
+  "status": "PASS_BYTE_EXACT",
+  "controlsSha256": "17ef3669c31cc2ff1ded2356e4ae3925df76b410fd879892907a218df814c047",
+  "freshAuthoringSha256": "17ef3669c31cc2ff1ded2356e4ae3925df76b410fd879892907a218df814c047",
+  "node": "v24.22.3",
+  "threeRevision": "170",
+  "scope": "One-time procedural authoring reproduces frozen controls; default builder does not run solver."
+}

@@ -1,0 +1,99 @@
+# Kai / Unit-K · hợp đồng sản xuất và kiểm nhập
+
+Board `kai-unit-k` dùng concept anh chọn ngày 03/12/2026: thân gọn, giáp sứ trắng và xanh dầu, visor cyan, vai trái lớn, pháo tay phải và bàn tay trái. Ảnh concept và bốn góc đã được mở để đối chiếu. Bốn góc là ảnh sinh từ concept, chưa phải chứng cứ một mesh có cấu trúc đúng.
+
+## Trạng thái bàn giao
+
+- Concept, tờ quay và bốn PNG tách góc đã lưu trong repo, có SHA-256.
+- Hai node Tripo mới chỉ lưu cấu hình. Chưa có yêu cầu tạo model, rig hoặc animation nào được gửi trong đợt tích hợp này. Không có job hay đầu ra giả trên board.
+- Hai VFX có nguồn `.blend`, script, GLB và ảnh xem Blender. Đây là bản nháp cục bộ từ phiên trước, chưa kiểm trên rig Tripo hoặc trong game.
+- Kai đang chạy trong `game/public/assets/prototype3d/kai.glb` được giữ nguyên. Board chuẩn bị một ứng viên để duyệt sau.
+
+## Nạp bốn góc đúng thứ tự
+
+OhMyGame tại commit `ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b` ánh xạ ảnh theo `VIEW_NAMES` trong `src/daemon/tripo-provider.ts`:
+
+| Vị trí trong `images` | Góc của nhân vật | Node |
+| --- | --- | --- |
+| 1 | Trước | `unit-k-front` |
+| 2 | Bên trái | `unit-k-left` |
+| 3 | Sau | `unit-k-back` |
+| 4 | Bên phải | `unit-k-right` |
+
+Thứ tự này khác cách sắp các ô trong tờ quay và hướng dẫn Studio cũ. Giữ nguyên thứ tự tham chiếu trong node `unit-k-tripo-model`; không nạp toàn tờ nhiều nhân vật vào một ô.
+
+Node model chọn rõ Tripo P1 (`P1-20260311`), 4.000 mặt, texture và PBR, theo catalog trong bản OhMyGame đã ghim. Đây là cấu hình khởi đầu cho một lượt thử, không phải cam kết chất lượng hoặc xác nhận tài khoản có quyền dùng model. Kiểm khả dụng và số dư trên kết nối Tripo trước khi gửi.
+
+Nhánh tạo model từ ảnh của adapter Tripo không gửi prompt hay tùy chọn pose. Tạo hình và tư thế phải thể hiện ngay trong ảnh đầu vào. Đăng nhập Tripo Studio trong Chrome không tự cấu hình Tripo API key cho OhMyGame. Không lưu khóa vào board, repo, provenance hoặc nhật ký.
+
+## Mesh → rig → animation
+
+Chạy riêng node mesh trước. Đối chiếu mũ, vai trái, bàn tay trái, nòng pháo phải và độ gọn của thân ở các góc trước khi chạy node animation.
+
+Node `unit-k-tripo-animate` chọn kết nối `tripo/connection`, rig `v3.0-20260909`, loại `biped`, `animateInPlace: true`. Năm preset được lưu là `preset:idle`, `preset:run`, `preset:jump`, `preset:fall` và `preset:shoot`. Adapter thực hiện rig-check, rig rồi retarget. Tên và chất lượng clip GLB thực tế phải được kiểm sau khi tải xuống.
+
+`heightMeters: 1.7` là giá trị khởi đầu cho biểu mẫu, chưa phải chiều cao mesh đã đo. Adapter Tripo ở bản này không chuyển giá trị đó tới API, vì vậy cần đo và chuẩn hóa scale trong bước nhập. Tripo xuất hướng trước `+X`; game cần `+Z`, `+Y` hướng lên và gốc tại chân. Đổi trục trên bản sao bằng DCC hoặc scene parent phù hợp và kiểm lại skin, clip, mặt đất và socket; không sửa riêng từng bone rồi giả định hoạt ảnh còn đúng.
+
+Runtime yêu cầu đúng bảy tên `Idle`, `Run`, `Jump`, `Fall`, `Land`, `Dash`, `Shoot` và socket `Muzzle`. Hai clip **Land và Dash chưa có preset tương ứng trong catalog Tripo v3 của bản này**, cần dựng hoặc retarget riêng. Socket phải ở tâm nòng pháo, theo `Forearm.R`. Các clip phải cùng rig, bắt đầu từ 0 và không làm trôi root.
+
+## VFX nháp
+
+| Asset | Nguồn | Clip | Thời lượng | Vai trò dự kiến |
+| --- | --- | --- | --- | --- |
+| `Unit-K-MuzzleBurst.glb` | Blender 4.3.2 | `MuzzleBurst` | 0,20 s | Gắn `Muzzle`, hướng nòng +Z |
+| `Unit-K-DashWake.glb` | Blender 4.3.2 | `DashWake` | 0,30 s | Theo gốc chân, vệt kéo về −Z |
+
+Đã có [study gắn VFX lên rig phục hồi](unit-k-vfx-fit.md), với nguồn Blender, ảnh/video, kiểm socket/scale độc lập và sáu mẫu dựng hình Three.js. Socket Muzzle của rig phục hồi dùng +Y cục bộ; phải đo lại khi nhận rig Tripo. Đây chưa phải kiểm VFX trong gameplay. Khi tích hợp, kiểm nhịp bắn/lướt, pause/retry, hiệu suất, và độ rõ của vùng cảnh báo đòn Thorna. VFX không dùng Tripo, không mang rig humanoid và không được đưa vào node rig.
+
+## Cổng nhận asset
+
+1. Lưu kết quả Tripo mới vào thư mục ứng viên, kèm task ID, model/rig version, checksum, số liệu GLB và ảnh kiểm. Giữ bản nguồn trước xử lý.
+2. Kiểm tạo hình, hướng trục, kích thước, gốc chân, weights và các khớp. Kiểm đủ bảy clip và `Muzzle`; bổ sung Land/Dash còn thiếu.
+3. Dùng cổng asset hiện có và chạy trong cả Trạm phản lực lẫn trận Thorna. Ảnh concept hoặc schema hợp lệ không thay cho kiểm tạo hình/hoạt ảnh trong game.
+4. Chỉ thay runtime sau khi ứng viên qua các bước trên. G1 chơi thử vẫn giữ quy trình hiện hành.
+
+Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/provenance.json) · [checksum](../../05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/SHA256SUMS.txt). Tệp tham chiếu nhà cung cấp: `docs/3d-providers.md`, `src/daemon/tripo-provider.ts`, `src/shared/model3d-operations.ts` trong repo OhMyGame tại commit đã ghim. Chưa có xác nhận API trực tiếp hoặc chi phí từ tài khoản.
+
+## Variant local bổ sung Shoot
+
+[ST-22-50](../../04-Dev-Plan/qa/ST-22-50/README.md) có variant nháp từ rig phục hồi với Shoot author local và preview MuzzleBurst, giữ nguồn/clip cũ. Variant này có 5/7 tên clip runtime, còn Fall/Land; các bước/preset Tripo ở trên vẫn chưa chạy. Không xem kiểm kỹ thuật của variant là nghiệm thu Tripo, tạo hình, gameplay hoặc G1.
+
+[Variant Fall ST-22-51](../../04-Dev-Plan/qa/ST-22-51/README.md) tiếp tục trên bản sao Shoot: mười clip, 6/7 tên bắt buộc, còn Land. Đây là loop root-fixed local, không phải animation Tripo hoặc falling physics mới. Các variant/source trước giữ nguyên; nghiệm thu tạo hình, gameplay và G1 còn chờ.
+
+[Land recovery nháp ST-22-52](../../04-Dev-Plan/qa/ST-22-52/README.md) đã thêm đúng tên còn thiếu trên bản sao riêng; đủ bảy tên không thay duyệt mỹ thuật, contact/slide, blend hoặc model đúng concept. Gốc asset/runtime giữ phạm vi đã ghi.
+
+[Pha giữ chân Land ST-22-53](../../04-Dev-Plan/qa/ST-22-53/README.md) có finite target-lock ở nửa sau trên variant riêng, còn đánh đổi nhịp thu chân. Không đổi model đúng concept, source, runtime hoặc nghiệm thu world contact/G1.
+
+[Moving-source blend ST-22-54](../../04-Dev-Plan/qa/ST-22-54/README.md) kiểm helper linear/quintic trên rig có sẵn. Tách 24 preset ngắn hữu hạn và tám ca overlap plant NEEDS WORK; chưa chọn thời gian state hoặc thay model đúng concept/runtime/G1.
+
+[Retiming ST-22-55](../../04-Dev-Plan/qa/ST-22-55/README.md) xử lý tám ca fade dài trên variant helper riêng bằng clock target chậm hơn; giữ requested fade, plant/recovery trễ0,21s. Chỉ nghiệm thu dữ liệu hữu hạn, chưa chọn policy runtime/contact/G1 hoặc có model đúng concept mới.
+
+[Shoot overlay ST-22-56](../../04-Dev-Plan/qa/ST-22-56/README.md) giữ base thân/chân khi chỉ tay phải bắn và gắn MuzzleBurst nguồn vào socket chuyển động. Đây là partial-body interruption review; repeated/full-state cancellation, aim/contact/mỹ thuật và policy runtime/G1 còn chờ.
+
+## Shoot liên tiếp · restart và queue
+
+[ST-22-57](../../04-Dev-Plan/qa/ST-22-57/README.md) có16profile/88kiểm độc lập và7.064Workerrows đối chiếu raw. Hai policy giữ thân/chân theo base trong mẫu; restart có worstMuzzlejump559mm tại cut, queue giữ toàn clip nhưng default B trễ0,4s. Preview692frame+19still dùng MuzzleBurst nguồn, chỉ active rig/mount hiện. Đây là cloned-rig review adapter hữu hạn, không runtime architecture/weapon cadence hoặc full-state cancellation. Model/GLB cũ nguyên vẹn, Tripo mới vẫn chờ provider; contact/mỹ thuật/G1 chưa duyệt.
+
+## Shoot pose carry · C0 tại điểm thay shot
+
+[ST-22-58](../../04-Dev-Plan/qa/ST-22-58/README.md) dùng captured local pose của hai quaternion tay, easing sang incoming live pose0,06/0,12s. 126 kiểm/24profile và9532Workerrows có review raw độc lập; candidate giữ C0 cut trong mẫu, body/feet theo base. Fire/VFX lịch nguồn, bridge kết thúc trước aim/fire. Preview hard restart/carry có548frame+19still/currentMuzzle. Chỉ adapter nhiều rig để review; không bảo đảm vận tốc/C1, mỹ thuật/contact/weapon policy/fullstate/runtime/G1. GLB nguồn giữ hash, model Tripo mới chờ provider.
+
+## Velocity audit · pose liền chưa là vận tốc liền
+
+[ST-22-59](../../04-Dev-Plan/qa/ST-22-59/README.md) đo trên nguyên ST58:91kiểm/34profile/51seam/7h,4.284pose+4.284metric rows và72ledger đối chiếu raw độc lập. Muzzle jump0 nhưng velocity gap default0,307m/s, rapid B8,290/C1,735m/s. Ba biểu đồ có PNG/SVG/hash; × đen là potential boundary crossing, không phải nghiệm thu C1. Marker body/feet theo base; không kiểm toàn skin velocity. Motion/video/GLB/runtime cũ giữ nguyên, provider Tripo còn chờ; tiếp theo thử nối mang cả pose và vận tốc outgoing, trước art/contact/G1.
+
+## Velocity carry · candidate giữ outgoing pose và vận tốc góc
+
+[ST-22-60](../../04-Dev-Plan/qa/ST-22-60/README.md) thêm constant angular prediction/quintic blend, tái dùng frozen factories và native aim/fire. 288kiểm/55profile; finite Muzzle gap default2,736e−5m/s, rapid6,634e−6/1,932e−5m/s. Selected body/skin/feet/cut/aimfire bảo toàn trong mẫu; raw integrity18.809mẫu giữ tradeoff rapid arc khác oldcontrol345,121mm tại0,35s. Hai video default/rapid mới có1.054frame/39still, raw/encoded/sampled review; chưa natural motion/C1/contact/runtime/G1. Model/GLB cũ nguyên hash, Tripo mới chờ provider.
+
+## Integrated prediction taper · ST-22-61
+
+[ST-22-61](../../04-Dev-Plan/qa/ST-22-61/README.md) giữ bridge0,12s, nativeaim/fire và frozen controls; tích phân rate(1-u)^p, p1/p3, cap predictiontime0,03s cho p3.327corechecks/52profiles/92seams; all7.728pose+7.728metric+112ledger raw đối chiếu. Max rapid deviation vs oldC0 giảm345,121→170,308mm (~50,65%); vẫn khác constant192,716mm tại0,36s. Own C0/body/selectedskin/feet/native giữ trong mẫu, finite gap default/rapid≤2,719e−5m/s tại h1/15360; raw dense17.836samples là matrix/arc proof riêng. Hai movie mới1.054frames/41stills constanttrái/taper3phải có raw/encoded/sampled visual review, không hiển thị oldC0. Chưa naturalmotion/C1/C2/contact/fullstate/runtime/G1; predictionrate không là postblend velocity. Tripo model/rig mới còn chờ provider.
+
+## Muzzle aim reference · ST-22-62
+
+[ST-22-62](../../04-Dev-Plan/qa/ST-22-62/README.md) giữ motion61, thêm native coordinator riêng và current/native +Y guides2m.52profiles/19.276trace/112ledger kiểm raw; rapid taper3 max22,880° vs native, constant35,962°; toànprofile cùng59,927° tại commoncut, không nhận cải thiện mọiaim. Ngoài ownbridge/activeaimfire/flash gap0 trong mẫu. Hai video mới constanttrái/p3phải có cyan-current/amber-native guides; geometry Float32/encoded/sampled review, không là projectile/range/target/hit. Motion/FX receipts đồng nhất61; art/targetaim/contact/fullstate/runtime/G1 còn chờ, model/rig Tripo mới bị provider chặn.
+
+## Review session lifecycle · ST-22-63
+
+[ST-22-63](../../04-Dev-Plan/qa/ST-22-63/README.md) sở hữu frozen62/p3 episode/native/FX và livebase55, hủy/reset/dispose với generation/eventclock rõ.33Workerchecks/36Reviewergroups,25fixtures/632trace/64fires; reference thật733retiredmixers/224mounts/509roots caches0/detach. Rapid13mixers→cancel1→dispose0,20resetepochs ổn định; sharedsource không dispose. Hardcancel có Muzzlejump0,564618m trong fixture, không C0/naturaltransition/gamepolicy. Một movie676frames/18stills minh họa cancel/reset/replay/dispose, raw/encoded/sampled review; fullcontroller/GC/GPU/perf/art/G1 và model Tripo mới còn chờ.

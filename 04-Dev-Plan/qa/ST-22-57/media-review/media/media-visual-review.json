@@ -1,0 +1,54 @@
+{
+  "status": "PASS_SAMPLED_VISUAL_CORRESPONDENCE_WITH_LIMITS",
+  "method": "Directly opened the19-exact-still sheet,16-decoded-frame sheet and four full-resolution images with view_image. No continuous movie playback or human art/G1 acceptance.",
+  "observed": [
+    {
+      "sample": "replacement-before at0.439479166667",
+      "finding": "Both panels show the raised right forearm and attached bright muzzle flash; lower body stance aligns."
+    },
+    {
+      "sample": "replacement at0.44 and decoded0.441666666667",
+      "finding": "Restart panel returns its right arm to base and hides its old flash. Queue panel keeps A arm/attached flash with B pending. One character silhouette per panel; no visible duplicate rig or detached ghost effect in these samples."
+    },
+    {
+      "sample": "decoded queue-second-burst at1.05",
+      "finding": "Queue panel displays raised arm and bright cyan/white flash attached to muzzle; restart panel has returned to base with no flash. Lower body stance aligns across panels in this sample."
+    },
+    {
+      "sample": "19-still/16-decoded-frame sheets",
+      "finding": "Selected before/after/fire/handoff/end poses remain in frame with coherent limb silhouettes. Queue handoff/end samples show the expected base arm return. These are discrete observations and do not establish continuous smoothness or collision/contact."
+    }
+  ],
+  "opened": [
+    {
+      "path": "media/exact-time-stills.png",
+      "sha256": "89a4b107b42df89a483236e6ee15daef40acfcfc5bb3d9a6485ed5811ca668f5"
+    },
+    {
+      "path": "media/decoded-threequarter-sequence.png",
+      "sha256": "9cc17850412d4e27d5c8308ce393984e3b77ebaec721c5ed93180dc26daee5e1"
+    },
+    {
+      "path": "../media/frames/replacement-before.png",
+      "sha256": "a056ebdf7860587d337191c43ae0aa933584971eac4b560f1f0a64238c93ecb9"
+    },
+    {
+      "path": "../media/frames/replacement.png",
+      "sha256": "c2aceec7897ee750a635c7ff8a14b6bef352276dd995ec2d519af838b8df492e"
+    },
+    {
+      "path": "media/decoded-replacement-05x.png",
+      "sha256": "24528039661d25485520e55ca5a4841f5710899bdd5331b98d42320dd57a2866"
+    },
+    {
+      "path": "media/decoded-queue-second-burst-05x.png",
+      "sha256": "04562cfc9f372b733bc8ba00d4c22bb4c0ed54b9d5f5e4a25aa8939c90fdeeb6"
+    }
+  ],
+  "limits": [
+    "Only defaultphase0.6/fade0.36/two requests0.24,0.44 is rendered.",
+    "Restart pose/flash cut is an explicit policy diagnostic; queue latency is not accepted game weapon cadence.",
+    "No continuous playback, self-intersection/support/contact/physics or art/G1 acceptance.",
+    "Math/PTS receipts independently support event/clock/socket assertions; a visually tiny event-at-fire frame alone is not sufficient evidence."
+  ]
+}

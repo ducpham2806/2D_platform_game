@@ -1,0 +1,567 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "source": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/Unit-K-Shoot-draft.glb",
+    "sha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+    "bytes": 557140,
+    "originalBinaryPrefixBytes": 460548
+  },
+  "candidate": {
+    "filename": "Unit-K-Fall-draft.glb",
+    "sha256": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+    "bytes": 573708,
+    "joints": 13,
+    "triangles": 3626,
+    "clips": [
+      "Pose_Check",
+      "Run",
+      "Jump",
+      "Dash",
+      "DashToIdle",
+      "Idle",
+      "DashToFall",
+      "AirLand",
+      "Shoot",
+      "Fall"
+    ],
+    "newClipChannels": 39
+  },
+  "authoring": {
+    "filename": "authoring-fall.json",
+    "sha256": "dc07c56d36e69092076728013bbe19f2baabea619e9845adfee90bc336b437b3",
+    "durationSeconds": 0.8,
+    "packedDurationSeconds": 0.800000011920929,
+    "referenceClip": "Jump",
+    "referenceTime": 0.23333333432674408,
+    "profile": "f(t)=(1-cos(2*pi*t/T))/2; one periodic airborne flex/brace cycle; q(t)=rawReferenceQuaternion*axisAngle(localAxis,amplitude*f(t)); analytic quaternion derivative dq/dt; shared in/out tangents; exact raw endpoints and zero seam velocity",
+    "rotationAmplitudes": [
+      {
+        "name": "Thigh.R",
+        "localAxis": [
+          1,
+          0,
+          0
+        ],
+        "amplitudeDegrees": -4
+      },
+      {
+        "name": "Shin.R",
+        "localAxis": [
+          1,
+          0,
+          0
+        ],
+        "amplitudeDegrees": 8
+      },
+      {
+        "name": "Foot.R",
+        "localAxis": [
+          1,
+          0,
+          0
+        ],
+        "amplitudeDegrees": -4
+      },
+      {
+        "name": "Thigh.L",
+        "localAxis": [
+          1,
+          0,
+          0
+        ],
+        "amplitudeDegrees": -3
+      },
+      {
+        "name": "Shin.L",
+        "localAxis": [
+          1,
+          0,
+          0
+        ],
+        "amplitudeDegrees": 6
+      },
+      {
+        "name": "Foot.L",
+        "localAxis": [
+          1,
+          0,
+          0
+        ],
+        "amplitudeDegrees": -3
+      },
+      {
+        "name": "Arm.R",
+        "localAxis": [
+          0,
+          0,
+          1
+        ],
+        "amplitudeDegrees": 2
+      },
+      {
+        "name": "Arm.L",
+        "localAxis": [
+          0,
+          0,
+          1
+        ],
+        "amplitudeDegrees": -2
+      }
+    ]
+  },
+  "preservation": {
+    "originalNineAnimationJsonAndDataByteExact": true,
+    "originalBinaryPrefixByteExact": true,
+    "originalAccessorBufferViewDefinitionsExact": true,
+    "staticMeshMaterialSkinHierarchyExact": true,
+    "rawJumpEndAll39TRSExact": true,
+    "protectedHashesBefore": {
+      "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/Unit-K-Shoot-draft.glb": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+      "05-Assets/prototype-3d/review/kai-unit-k/jump-v1/Unit-K-Jump.glb": "e8284dc200fd43089a17a1a9ff7c1a096195097a6c92a0605807ebdfe1587612",
+      "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb": "2e770ef4929e6868532d526e7a3cb29da106acd6ebf5ea9ecc540e2c8e5f1473",
+      "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+    },
+    "protectedHashesAfter": {
+      "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/Unit-K-Shoot-draft.glb": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+      "05-Assets/prototype-3d/review/kai-unit-k/jump-v1/Unit-K-Jump.glb": "e8284dc200fd43089a17a1a9ff7c1a096195097a6c92a0605807ebdfe1587612",
+      "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb": "2e770ef4929e6868532d526e7a3cb29da106acd6ebf5ea9ecc540e2c8e5f1473",
+      "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+    }
+  },
+  "sourceJumpEnd": {
+    "roots": [
+      {
+        "name": "Scene",
+        "localPosition": [
+          0,
+          0,
+          0
+        ],
+        "localQuaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldPosition": [
+          0,
+          0,
+          0
+        ],
+        "worldMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "Unit-K",
+        "localPosition": [
+          0,
+          0,
+          0
+        ],
+        "localQuaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldPosition": [
+          0,
+          0,
+          0
+        ],
+        "worldMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "Unit-K_Rig",
+        "localPosition": [
+          0,
+          0,
+          0
+        ],
+        "localQuaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldPosition": [
+          0,
+          0,
+          0
+        ],
+        "worldMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "Unit-K_Skin",
+        "localPosition": [
+          0,
+          0,
+          0
+        ],
+        "localQuaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldPosition": [
+          0,
+          0,
+          0
+        ],
+        "worldMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "pelvisLocalPosition": [
+      0,
+      0.8500000238418579,
+      0
+    ],
+    "pelvisWorldPosition": [
+      0,
+      0.8500000238418579,
+      0
+    ],
+    "footAnkleWorldPositions": {
+      "FootL": [
+        0.16480929738276412,
+        0.25790174240422564,
+        0.07548071433342482
+      ],
+      "FootR": [
+        -0.11874990152821831,
+        0.19832618989741857,
+        -0.20834966463338322
+      ]
+    },
+    "minimumFootVertexAssetY": {
+      "FootL": 0.11263540460697827,
+      "FootR": 0.004042964399551596
+    }
+  },
+  "measurements": {
+    "sampleHz": 1920,
+    "samples": 1550,
+    "skinnedVertices": 6832,
+    "footVertices": 600,
+    "maxStaticLocalTRSGap": 0,
+    "maxStaticBodyWorldGap": 0,
+    "maxRootWorldGap": 0,
+    "maxSegmentLengthGapMetres": 5.607945313679252e-8,
+    "minFootAssetYMetres": 0.004042938639284024,
+    "footMinima": {
+      "FootL": {
+        "y": 0.11263529620323368,
+        "time": 0.8
+      },
+      "FootR": {
+        "y": 0.004042938639284024,
+        "time": 0.8
+      }
+    },
+    "maxFootDisplacementMetres": 0.023764869546927875,
+    "actualMaxLocalAnglesDegrees": {
+      "ThighR": 3.9999997510447125,
+      "ShinR": 8.000001321908966,
+      "FootR": 4.0000000340656765,
+      "ThighL": 3.000001544603151,
+      "ShinL": 6.000003685773636,
+      "FootL": 2.999996722448027,
+      "ArmR": 2.0000007463512297,
+      "ArmL": 1.9999998856825496
+    },
+    "endpointGaps": [
+      {
+        "time": 0,
+        "maxSkinnedVertexGapMetres": 1.1342508846145681e-7
+      },
+      {
+        "time": 0.800000011920929,
+        "maxSkinnedVertexGapMetres": 0
+      }
+    ]
+  },
+  "analyticQuaternionProof": [
+    {
+      "node": "Arm.R",
+      "minNormLowerBound": 0.9998477318066856,
+      "minAdjacentNormalizedDot": 0.9999944237155226,
+      "maxSharedTangentGap": 0,
+      "loopTangent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzeroInteriorTangents": 14,
+      "proof": "Every cubic Bezier control projects positively on normalized reference quaternion. Convex-hull projection lower-bounds every interpolated norm. Shared packed derivatives make local C1; identical endpoint value and zero derivative make normalized repeat seam C1."
+    },
+    {
+      "node": "Arm.L",
+      "minNormLowerBound": 0.9998477171850532,
+      "minAdjacentNormalizedDot": 0.9999944237171511,
+      "maxSharedTangentGap": 0,
+      "loopTangent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzeroInteriorTangents": 14,
+      "proof": "Every cubic Bezier control projects positively on normalized reference quaternion. Convex-hull projection lower-bounds every interpolated norm. Shared packed derivatives make local C1; identical endpoint value and zero derivative make normalized repeat seam C1."
+    },
+    {
+      "node": "Thigh.R",
+      "minNormLowerBound": 0.9993908280121011,
+      "minAdjacentNormalizedDot": 0.9999776949716309,
+      "maxSharedTangentGap": 0,
+      "loopTangent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzeroInteriorTangents": 14,
+      "proof": "Every cubic Bezier control projects positively on normalized reference quaternion. Convex-hull projection lower-bounds every interpolated norm. Shared packed derivatives make local C1; identical endpoint value and zero derivative make normalized repeat seam C1."
+    },
+    {
+      "node": "Shin.R",
+      "minNormLowerBound": 0.9975640467543253,
+      "minAdjacentNormalizedDot": 0.9999107809510905,
+      "maxSharedTangentGap": 0,
+      "loopTangent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzeroInteriorTangents": 14,
+      "proof": "Every cubic Bezier control projects positively on normalized reference quaternion. Convex-hull projection lower-bounds every interpolated norm. Shared packed derivatives make local C1; identical endpoint value and zero derivative make normalized repeat seam C1."
+    },
+    {
+      "node": "Foot.R",
+      "minNormLowerBound": 0.9993908688949036,
+      "minAdjacentNormalizedDot": 0.9999776948073276,
+      "maxSharedTangentGap": 0,
+      "loopTangent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzeroInteriorTangents": 14,
+      "proof": "Every cubic Bezier control projects positively on normalized reference quaternion. Convex-hull projection lower-bounds every interpolated norm. Shared packed derivatives make local C1; identical endpoint value and zero derivative make normalized repeat seam C1."
+    },
+    {
+      "node": "Thigh.L",
+      "minNormLowerBound": 0.9996572678223079,
+      "minAdjacentNormalizedDot": 0.9999874533322729,
+      "maxSharedTangentGap": 0,
+      "loopTangent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzeroInteriorTangents": 14,
+      "proof": "Every cubic Bezier control projects positively on normalized reference quaternion. Convex-hull projection lower-bounds every interpolated norm. Shared packed derivatives make local C1; identical endpoint value and zero derivative make normalized repeat seam C1."
+    },
+    {
+      "node": "Shin.L",
+      "minNormLowerBound": 0.9986295562264884,
+      "minAdjacentNormalizedDot": 0.9999498137192375,
+      "maxSharedTangentGap": 0,
+      "loopTangent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzeroInteriorTangents": 14,
+      "proof": "Every cubic Bezier control projects positively on normalized reference quaternion. Convex-hull projection lower-bounds every interpolated norm. Shared packed derivatives make local C1; identical endpoint value and zero derivative make normalized repeat seam C1."
+    },
+    {
+      "node": "Foot.L",
+      "minNormLowerBound": 0.9996573276197294,
+      "minAdjacentNormalizedDot": 0.9999874533760889,
+      "maxSharedTangentGap": 0,
+      "loopTangent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzeroInteriorTangents": 14,
+      "proof": "Every cubic Bezier control projects positively on normalized reference quaternion. Convex-hull projection lower-bounds every interpolated norm. Shared packed derivatives make local C1; identical endpoint value and zero derivative make normalized repeat seam C1."
+    }
+  ],
+  "loopRepeat": {
+    "cycles": 4,
+    "seamNeighborhoodSeconds": 1e-7,
+    "samples": [
+      {
+        "elapsed": 0.799999911920929,
+        "actionTime": 0.799999911920929,
+        "maxGapFromJumpEndMetres": 1.1342508526405994e-7
+      },
+      {
+        "elapsed": 0.800000011920929,
+        "actionTime": 0,
+        "maxGapFromJumpEndMetres": 1.1342508846145681e-7
+      },
+      {
+        "elapsed": 0.8000001119209289,
+        "actionTime": 9.999999994736442e-8,
+        "maxGapFromJumpEndMetres": 1.1342508521334805e-7
+      },
+      {
+        "elapsed": 1.5999999238418579,
+        "actionTime": 0.7999999119209289,
+        "maxGapFromJumpEndMetres": 1.1342508526405994e-7
+      },
+      {
+        "elapsed": 1.600000023841858,
+        "actionTime": 0,
+        "maxGapFromJumpEndMetres": 1.1342508846145681e-7
+      },
+      {
+        "elapsed": 1.600000123841858,
+        "actionTime": 1.0000000005838672e-7,
+        "maxGapFromJumpEndMetres": 1.1342508521334805e-7
+      },
+      {
+        "elapsed": 2.400000035762787,
+        "actionTime": 0,
+        "maxGapFromJumpEndMetres": 1.1342508846145681e-7
+      },
+      {
+        "elapsed": 3.200000047683716,
+        "actionTime": 0,
+        "maxGapFromJumpEndMetres": 1.1342508846145681e-7
+      }
+    ],
+    "directSeamPairGaps": [
+      {
+        "cycle": 1,
+        "maxLeftRightSkinnedVertexGapMetres": 4.871083751574258e-16
+      },
+      {
+        "cycle": 2,
+        "maxLeftRightSkinnedVertexGapMetres": 4.871083751574258e-16
+      }
+    ]
+  },
+  "mixerTransition": {
+    "from": "Jump END clamped and paused",
+    "to": "Fall LoopRepeat",
+    "fadeSeconds": 0.12,
+    "sampleHz": 1920,
+    "samples": 240,
+    "setupMaxSkinnedVertexGapMetres": 0,
+    "maxProtectedBodyWorldMatrixGap": 4.0501461351372114e-9,
+    "maxBoneLengthGapMetres": 5.606908742850081e-8
+  },
+  "limitations": [
+    "New authored Fall is a DRAFT; exact Land still missing. No runtime/G1/provider/paid jobs.",
+    "No baked gravity or root motion. Controller owns world fall. Fixed-root audit is in original asset coordinates.",
+    "Minimum foot asset Y is a finite sampled pose diagnostic, not floor contact, collision, planted feet or gravity simulation.",
+    "Local C1/norm proof is analytic; world pose extrema and geometry are finite samples and still require visual review.",
+    "Jump END starts with asymmetric airborne legs and low right-foot clearance. Fall preserves this exact handoff pose.",
+    "0.8-second loop and 0.12-second audit fade are preview choices, not accepted gameplay pacing."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "status": "PASS_DOUBLE_WEIGHT_RECONSTRUCTION_AT_RAW_MATRIX_WITNESS",
+  "witness": {
+    "phase": 0,
+    "fade": 0.12,
+    "times": [
+      0.24,
+      0.44
+    ],
+    "policy": "queue",
+    "time": 0.8400000138418579,
+    "node": "Arm.R",
+    "matrixIndex": 10,
+    "error": 1.1851521608541304e-7
+  },
+  "activeId": "A",
+  "analyticBeta": 0,
+  "actualBeta": 4.440892098500626e-16,
+  "actualBodyWeights": [
+    0,
+    1,
+    0
+  ],
+  "actualArmWeights": [
+    0,
+    0.9999999999999996,
+    4.440892098500626e-16
+  ],
+  "analyticBodyWeights": [
+    0,
+    1
+  ],
+  "analyticArmWeights": [
+    0,
+    1,
+    0
+  ],
+  "maxWeightError": 4.440892098500626e-16,
+  "maxInputQuaternionNormDeviation": 4.283016941108997e-8,
+  "maxAnalyticMatrixError": 1.1851521608541304e-7,
+  "maxExactLocalError": 2.220446049250313e-16,
+  "maxExactMatrixError": 5.551115123125783e-16,
+  "interpretation": "Tiny Horner-versus-expanded quintic double differences near the zero-weight endpoint can select different slerp normalization branches on non-unit float source quaternions. Independently verified actual double weights reconstruct the actual pose within1e−12; analytic schedule remains independently checked within1e−12. This is a numerical diagnostic, not evidence of world C1/contact/art acceptance."
+}

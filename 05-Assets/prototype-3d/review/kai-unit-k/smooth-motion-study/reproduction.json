@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "candidateSha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9",
+  "byteExactFreshBuildFromFrozenControls": true,
+  "outputGuards": [
+    {
+      "output": "/workspace/work/2D_platform_game",
+      "rejectedBeforeWrite": true
+    },
+    {
+      "output": "/workspace/work/2D_platform_game/forbidden-output-smooth-study",
+      "rejectedBeforeWrite": true
+    }
+  ]
+}

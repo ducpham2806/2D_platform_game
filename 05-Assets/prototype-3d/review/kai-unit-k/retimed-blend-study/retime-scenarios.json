@@ -1,0 +1,20 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "sourceRelative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "baselineHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/moving-blend-study/transition-player.mjs",
+  "baselineHelperSha256": "8655b449045113511fd8bb3dcab0a9e826ebd2c059d4c2f39bf923fb66660745",
+  "sourceClip": "Fall",
+  "targetClip": "Land",
+  "sourcePhasesSeconds": [0, 0.2, 0.4, 0.6],
+  "fadeDurationsSeconds": [0.06, 0.12, 0.18, 0.36],
+  "envelopes": ["linear", "quintic"],
+  "maxTargetClockAtFadeEndSeconds": 0.18,
+  "catchUpSeconds": 0.12,
+  "plantTimeSeconds": 0.30000001192092896,
+  "sampleHz": 480,
+  "postPlantSampleHz": 1920,
+  "postHoldSeconds": 0.2,
+  "preview": {"sourcePhaseSeconds": 0.6, "fadeSeconds": 0.36, "envelope": "linear", "preRollSeconds": 0.1, "postHoldSeconds": 0.2, "displayOffset": [0, 0, 0], "rootMode": "fixed", "worldGravity": "none"},
+  "limits": ["Custom target-clock retiming, not native crossFadeTo warp=false equivalence", "Requested fade/envelope unchanged; long Land recovery and event are delayed", "Only finite preset grid is diagnosed; no arbitrary phase/duration or contact/art/gameplay/G1 acceptance", "No GLB/runtime/state machine/physics/provider changes"]
+}

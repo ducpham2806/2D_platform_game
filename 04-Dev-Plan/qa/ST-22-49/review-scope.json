@@ -1,0 +1,28 @@
+{
+  "status": "TECHNICAL_PASS_DRAFT_REVIEW_ONLY",
+  "candidateSha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9",
+  "sourceSha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "previousSha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f",
+  "runtimeKaiSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+  "builderSha256": "2cfee4e5684c306a687ccc9bdba0e9632047640bc2a0dbd24d331cdeb103d010",
+  "frozenControlsSha256": "a555ed2d11d2bfb3581da7238eb1ffa255440fb5745bc8cb2026c53d2665188b",
+  "independentReviewerSha256": "5601a20bc85168a9d4730c8e5579df086a3dfa11184df6ecff7cc02f5e9379e5",
+  "rendererSha256": "a34545514532d9cfa165f8fa519a8f85b1bb45440b6fbb5828edad86ab40a7c0",
+  "checksPassed": 138,
+  "allowedExperimentBounds": {
+    "footWorldAngleDeg": 5,
+    "ankleXZMm": 5,
+    "endpointMeshGapMicrometres": 1
+  },
+  "maxMeasured": {
+    "footWorldAngleDeg": 4.198430125847201,
+    "ankleXZMm": 4.745074178814574,
+    "endpointMeshGapMicrometres": 0.1241
+  },
+  "limits": [
+    "C1 for six local rotation curves, not whole world motion",
+    "Finite clearance and numerical refinement, no continuous collision proof",
+    "Whole allowed rotation interiors changed including source-foot-above1mm diagnostic samples",
+    "No art, blend, concept, runtime or G1 acceptance"
+  ]
+}

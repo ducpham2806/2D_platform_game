@@ -1,0 +1,17 @@
+README.md
+gltf-audit-lib.mjs
+media/decoded-side-approach-05x.png
+media/decoded-side-approach-1x.png
+media/decoded-side-recovery-05x.png
+media/decoded-side-recovery-1x.png
+media/decoded-threequarter-sequence.png
+media/exact-time-stills.png
+media/media-timeline.csv
+media/media-verification.json
+media/media-visual-review.json
+render-math-verification.csv
+render-math-verification.json
+verify-media.py
+verify-render-math.mjs
+DELIVERABLES.txt
+SHA256SUMS

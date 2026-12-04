@@ -1,0 +1,56 @@
+{
+  "status": "PASS_FINITE_OPENED_IMAGE_REVIEW_WITH_LIMITS",
+  "case": "default",
+  "images": [
+    {
+      "location": "review-package",
+      "path": "default/media/exact-time-stills.png",
+      "sha256": "84b628f90d50d4ec0d388db6f0a8c143c374dbc91f0b0dd95cb19320e13b2d80",
+      "openedAndInspected": true
+    },
+    {
+      "location": "review-package",
+      "path": "default/media/decoded-threequarter-sequence.png",
+      "sha256": "5938e604de767dab703bf5c02f4829e9ed3600e30014034902780598649d243c",
+      "openedAndInspected": true
+    },
+    {
+      "location": "review-package",
+      "path": "default/media/decoded-cut-B-05x.png",
+      "sha256": "43378926de14b32f4ac107165ca9fa9b39b832217ce2cf904efc0e1bf3caa104",
+      "openedAndInspected": true
+    },
+    {
+      "location": "review-package",
+      "path": "default/media/decoded-last-burst-1x.png",
+      "sha256": "19aef867890fb7a64e8b3e21700612418600e99af8edc88babd64ecf31d41179",
+      "openedAndInspected": true
+    },
+    {
+      "location": "render-media-root",
+      "path": "default/frames/cut-B.png",
+      "sha256": "ddbfe7f85413c4ef6e762f3c74fb00a6aaccb1ab511a32adfeaffa9314daa959",
+      "openedAndInspected": true
+    },
+    {
+      "location": "render-media-root",
+      "path": "default/frames/last-bridge-mid.png",
+      "sha256": "4e0e5f1e69baba528e3b19df6ad4f89c6d356d5d4ada0069c7e0974a5c5ab441",
+      "openedAndInspected": true
+    }
+  ],
+  "sheetCoverage": {
+    "exactTimeStills": 19,
+    "decodedThreeQuarterCells": 16
+  },
+  "observations": [
+    "At exact cut B (.44 s), the two arms retain the same raised outgoing pose, with the cancelled A flash off. The decoded side 0.5x sample at .441667 s is consistent with this boundary and its labels.",
+    "The .12 s candidate and control differ subtly during the mid-bridge sample; the lower body remains visually paired in the opened samples.",
+    "After bridge, aim/fire/burst show the same native arm and attached cyan/white burst on both panels. The opened decoded burst at .65 s shows no detached flash or duplicate rig silhouette."
+  ],
+  "limits": [
+    "Images were opened and inspected; no continuous movie playback claim.",
+    "Finite images support correspondence and visible attachment only; no universal C1, natural movement/art, continuous contact/collision/aim or G1 acceptance.",
+    "Pixel observations do not establish velocity continuity. Numerical outgoing-pose, schedule and socket checks are separate evidence."
+  ]
+}

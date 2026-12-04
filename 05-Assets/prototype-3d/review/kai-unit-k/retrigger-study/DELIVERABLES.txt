@@ -1,0 +1,11 @@
+README.md
+retrigger-review-player.mjs
+retrigger-scenarios.json
+run-retrigger-study.mjs
+verify-study.mjs
+retrigger-audit.json
+retrigger-metrics.csv.gz
+retrigger-events.csv
+verification.json
+DELIVERABLES.txt
+SHA256SUMS
