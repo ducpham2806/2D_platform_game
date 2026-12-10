@@ -4,6 +4,24 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-04: Lượt giờ · Đối chiếu Muzzle với native cùng thời điểm
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `57852e6`, PR #18; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
+- **Mục tiêu:** làm rõ remaining arc/aim bằng guides, giữ motion/model/runtime/G1.
+- **OWR:** Worker wrapper/CLI; Reviewer raw/allrows; Reviewer media; Orchestrator repro/render/canvas/integration, scratch tách.
+- **Đã làm:** candidate frozen61 và native57 coordinator riêng; đo Muzzle world+Y, góc atan2, socket/2mtip separation; reference không oldC0/target.
+- **Dữ liệu:**59Worker/57Reviewerchecks,52profiles/19.276trace+112ledger;80effectivefire/3.320flash/100activeaim eventrows kiểm raw.
+- **Kết quả:** rapid p3 max22,880° vs constant35,962° so native; allprofile cùng59,927°/socket0,559159m/tip2,548689m tại commoncutB0,72.
+- **Lỗi/sửa:** sửa làm tròn góc và tách actual/metric residual; arc vsoldC0 nhỏ hơn không tự là aimđạt; không claim p3 giảm mọimax. Guide2m không range/projectile/target/hit/miss.
+- **Native:** ngoài ownbridge/activeaimfire/flash actual-native gap0 trong mẫu; bridge0,12 trướcaim0,13/fire0,18, chưa nghiệm thu hướng tới enemy.
+- **Preview:** hai movie1.054frames/41stills,2.190panelposes/7.626states; mọi field motion/feet/FX cũ khớp61, guidesgeometry/encoded/sampledvisual đạt.
+- **Precision:** raw position≤9,603e−13m/direction≤3,907e−13; Float32line quantization≤0,132µm tách riêng, guideamber trùngđècyan/tipcóthểsauHUD.
+- **Bảo toàn/tái lập:**17protectedfiles/defaultTRS/tracks/năm runtimeGLB giữ hash; parent JSON/gzip/ledger byte-exact,12reproguards đạt.
+- **Kiểm tra:**890test/77file, lint/format/build/docs/assets/native/publicMCP đạt; cảnh báo Vite config-loader/bundle cũ.
+- **Bàn giao:**[QA ST-22-62](qa/ST-22-62/README.md), Story/kế hoạch/CONTEXT/canvas ba board/87media, stamp/checksum; PR DRAFT.
+- **Chặn:** catalog3D0/cloudsign_in_required; chưa Tripo model/rig mới, không generation/balance/credit/mua gói.
+- **Tiếp theo:** rà full-state cancellation/reset và chuẩn bị quyết định motion; art/targetaim/contact/runtime/perf/G1 còn chờ.
+
 ## 2026-12-04: Lượt giờ · Giảm rapid Shoot arc bằng prediction taper
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `fc3cea0`, PR #18; Git sạch/fetch0:0; tiếp đúng task đang chạy, không chạy chồng automation.

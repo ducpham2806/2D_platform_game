@@ -101,3 +101,7 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 ## Runtime diagnostics · ST-22-64
 
 [ST-22-64](../../04-Dev-Plan/qa/ST-22-64/README.md) thêm `cv3d().kaiPose` chỉ với `debug=1`: copied clip/clock/root/action/flash, không mở rộng bridge OhMyGame. Runtime dùng một mixer: pause giữ authored clock nhưng flash/yaw tiếp tục; retry reset Idle/shot counter và giữ mixer clock; roomlinks tạo document mới. Test GLB thật và built smoke PC/Pixel7 hai phòng × model/gray là bằng chứng quan sát, không BFcache/dispose/GPU/perf/G1. ST63 nhiều rig/cancel hardcut không gắn trực tiếp vào game. Catalog local hiện không kết nối được; chưa xác minh login/credit/job Tripo mới và không gửi generation. Tiếp theo adapter một rig trong cảnh thử riêng; model đúng concept/art/contact/motion vẫn chờ duyệt.
+
+## Single character rig · ST-22-65
+
+[ST-22-65](../../04-Dev-Plan/qa/ST-22-65/README.md) có cảnh thử native full-body từ Land-Plant, một character mixer và một fittedFX mixer (hai tổng). Chỉ explicit clip/burst commands; source MuzzleBurst~0,20s không đổi cue0,09s trong game. Pause giữ character clock, effect tiếp tục; retry reuse/Idle reset, dispose dọn action/binding/parent, không GPU/GC claim. Preview79frames/8stills và actualGLB review kiểm hữu hạn; chưa parity overlay/retiming/taper hoặc art/contact/controller/G1. Nguồn/GLB/runtime giữ nguyên; tiếp theo mask Shoot trên một rig trong cảnh riêng. Catalog hiện connection-refused, publicMCP không kích hoạt lại sau ST64 app could not start; chưa model/rig Tripo mới hoặc credit/generation.

@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ source/study riêng; [ST63](../04-Dev-Plan/qa/ST-22-63/README.md) chỉ dọn review epoch, hardcut còn jump0,564618m. [ST64](../04-Dev-Plan/qa/ST-22-64/README.md) thêm copied `cv3d().kaiPose` chỉ với debug=1 và giữ opt-in qua roomlinks; bridge OhMyGame không đổi. Runtime pause ngừng mixer, flash/yaw vẫn chạy; retry reset Idle/shot nhưng giữ mixer clock; roomlink reload document. 5test GLB thật và browser8ca kiểm quan sát; không BFcache/dispose/GPU/perf/art/G1 claim. GLB/logic/data giữ nguyên; tiếp theo adapter một rig trong cảnh thử riêng.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/candidate. [ST64](../04-Dev-Plan/qa/ST-22-64/README.md) có copied debug Kai snapshot; runtime pause/retry/roomlinks đã đối chiếu. [ST65](../04-Dev-Plan/qa/ST-22-65/README.md) thêm cảnh native full-body một rig:1character+1FX mixer, sourceburst0,20s khác runtimecue0,09s. Pause/retry/dispose kiểm GLB/browser; không overlay/retiming/p3 parity, không đổi runtime/GLB/gamepolicy. Tiếp theo mask Shoot một rig trong cảnh riêng; contact/art/perf/G1 còn chờ.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

@@ -610,6 +610,16 @@
       "name": "Lifecycle · disposed root rỗng",
       "path": "04-Dev-Plan/qa/ST-22-63/media/frames/dispose.png",
       "description": "Ảnh đã mở tạiwall1,4s: bên phải0actor/mount/mixer, nền cảnh còn; không là phépđoGPU/GC hoặc game-controller teardown."
+    },
+    "unit-k-single-rig-paused-burst": {
+      "name": "Single rig · pause giữ pose, burst sáng",
+      "path": "04-Dev-Plan/qa/ST-22-65/media/pc-paused-burst.png",
+      "description": "Ảnh PC đã mở, wall0,866667s: một Kai phục hồi trong cảnh thử, VFX cyan ở nòng; characterclock0,82 đứng trong khi FXclock tiếp tục. Native full-body và sourceburst0,20s, chưa gameplay/art acceptance."
+    },
+    "unit-k-single-rig-touch-retry": {
+      "name": "Single rig · touch retry Idle",
+      "path": "04-Dev-Plan/qa/ST-22-65/media/touch-retry.png",
+      "description": "Ảnh Pixel7ngang đã mở: Kai phục hồi đứng Idle, BurstOFF và hai mixer hiển thị; explicit review Retry giữ globalclocks. Không phải runtime model replacement hoặc đo máy thật/G1."
     }
   }
 }
