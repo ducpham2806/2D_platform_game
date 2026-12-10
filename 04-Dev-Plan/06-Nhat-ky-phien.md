@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-10: Lượt giờ · Review độc lập frozen pose carry
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `afa36f2`, PR #18 DRAFT; Git sạch/fetch0:0 và không có tác vụ cũ chạy chồng.
+- **Mục tiêu:** hoàn tất independent review còn thiếu của67; không tạo candidate hoặc bắt đầu velocity trước review.
+- **OWR:** fresh `/root/carry_audit_reviewer` audit độc lập; parent Orchestrator reproduce/integration; không Worker implementation mới.
+- **Core:**18groups/136poses với raw glTF quaternion/FK/skin oracle; cut0,704750986m control→0 candidate trong fixture cũ.
+- **Bảo toàn:**6.216protectedvertices/feet đối chiếu nguồn trong mẫu;616armweightedvertices tách riêng, không contact/art claim.
+- **Lifecycle:** dt0×50/recursive24/pause+FX/read/invalid/resetrefs/constructor/dispose/source audit đạt; không thấy defect helper trong phạm vi.
+- **Media:**6groups/162pairedrows/148live×14nodes; protected/outsidebridge pairgap0; moviecut0,530338364m→0, fixture khác core.
+- **Hình:** reviewer mở9PNG;3MP4×79frames/30fps,7PCstills và10hstackhalves đối chiếu encoded; không recapture/fullplayback/art review.
+- **Oracle:** sửa giả định audit tạm một primitive/fade linear thành sáu primitive/quintic theo source; không sửa helper/tăng tolerance.
+- **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native; parent reproduce18core/6media đạt. [QA ST-22-68](qa/ST-22-68/README.md).
+- **Files:** review scripts/reports/manifest/SHA, Story/kế hoạch/CONTEXT/canvas/nhật ký; QA/source67 nguyên byte,3board/98media.
+- **Quyết định:** review kỹ thuật hữu hạn PASS; model/motion DRAFT, PR vẫn draft; G1 mở, không promote runtime/model/gamepolicy.
+- **Chặn:** catalogcurl7, Tripo login/credit/jobs chưa xác minh; không activationMCP retry/generation/balance/purchase; lỗi agentcredit67 là lịch sử.
+- **Giới hạn:** chưa velocity/C1/C2/wholeC0/natural motion/aim/contact/art/runtime/deviceperformance/G1.
+- **Tiếp theo:** đo vận tốc/quỹ đạo tại retrigger trên frozen67 bằng trace riêng; không suy kết quả nhiều rig ST59–61 sang một rig.
+
 ## 2026-12-10: Lượt giờ · Outgoing pose carry · self-verified
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `abd1798`, PR #18 DRAFT; gộp hourlytrùng, Git sạch/fetch0:0 trước67.
@@ -60,21 +78,3 @@ Mẫu:
 - **Bàn giao:** helper/recipe/CLI, source/raw/encoded/sampledreview riêng; Story/CONTEXT/kếhoạch/nhậtký/canvas3boards/96media/stamp/checksum.
 - **Chặn:** catalogcurl7, provider/login/credits/jobs mới chưa xácminh; không retryactivationMCP sauST64 appfail hoặc generation/balance/purchase.
 - **Tiếp theo:** outgoingarm posecarry khiretrigger trên một rig; chưa retiming/p3/contact/aim/art/runtime/perf/G1.
-
-## 2026-12-10: Lượt giờ · Cảnh thử Kai một rig
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `b029e51`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy.
-- **Mục tiêu:** native one-character-rig adapter trong cảnh riêng; giữ runtime/G1/asset contract.
-- **OWR:** Worker helper/recipe/22checks; Reviewer native/raw/resources/media; Orchestrator repro/renderer/canvas/integration.
-- **Đã làm:** một cloned character hierarchy/mixer +một fittedFX mixer, hai tổng;7native actions, explicit clip/burst/advance/reset/dispose.
-- **Phân biệt:** full-body control, không retiming/overlay/taper ST55–63; burst nguồn0,200000003s khác runtimecue0,09s; không fire/cadence/gamepolicy.
-- **Lifecycle:** pause giữ character clock/fade, FX tiếp tục; retry reuse/globalclocks giữ và Idle/cue reset; dispose uncache/detach owned refs.
-- **Core:** Worker22/Reviewer21actualGLBchecks; nativechar+FX oracle,20reuse cycles, copied read/atomic/terminal/constructor fault proof.
-- **Lỗi/sửa:** clone dependency trả object nguồn/parented có thể bị cleanup detach; kiểm ownership trướcassign đã sửa và có faultfixtures.
-- **Bảo toàn:** runtime/data/scripts/tests/package và sourceGLB không đổi; sharedgeometry/material không dispose; không GPU/GC/perf claim.
-- **Preview:**79H264frames30fps+8stills,81rawreceipts; PC/Pixel7 click/tap/explicitStep kiểm activeburst trong pause/retry/dispose,0errors.
-- **Repro:** parent22PASS/checks+numeric samples khớp; wholeaudit khác UUIDsignature theo lượt, before/after từng lượt giữ nguyên.
-- **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native; cảnh báo Vite config-native/bundle cũ. [QA ST-22-65](qa/ST-22-65/README.md).
-- **Bàn giao:** helper/recipe/CLI, Story/kế hoạch/CONTEXT/nhật ký, canvas3boards/94media, source/hash/stamp và independent review.
-- **Chặn:** catalog curl7, provider/login/credit/job mới chưa xác minh; không retryMCP sau ST64 appfail, không generation/balance/purchase.
-- **Tiếp theo:** mask Shoot trên một rig trong cảnh thử; model Tripo đúng concept/motion/contact/art, runtime/fullcontroller/perf/G1 còn chờ.

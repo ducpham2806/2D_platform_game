@@ -1298,6 +1298,15 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-67/README.md"
       }
+    },
+    {
+      "id": "single-rig-pose-carry-independent-qa",
+      "type": "file",
+      "title": "ST68 · Independent frozen67 pose-carry audit",
+      "description": "Fresh independent code/raw/encoded/sample-image review; finite technical evidence only. Unit-K motion remains DRAFT, not velocity/C1/art/runtime/G1 approval. Historical67 evidence retained unchanged.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-68/README.md"
+      }
     }
   ],
   "edges": []

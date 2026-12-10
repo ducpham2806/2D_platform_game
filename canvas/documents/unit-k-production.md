@@ -110,6 +110,12 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 
 [ST-22-66](../../04-Dev-Plan/qa/ST-22-66/README.md) tách3action từRun/Shoot: body Run weight1, hai quaternion tay phải blend Run→Shoot, vẫn mộtcharacter mixer cộngmộtfittedFX mixer. Protectedbody/feet/6216skinvertices khớp nativeRun trong mẫu; burst riêng~0,20s không đổi gamecue0,09s. Pause/retry/dispose và previewPC/touch kiểm hữu hạn. RetriggerfixtureMuzzlejump0,704751m chưaC0/art/gamepolicy. Nguồn/runtime giữ nguyên; tiếp theo outgoingarm posecarry trên một rig trước duyệt motion. Catalog vẫn không phản hồi; không activationMCP/generation/credit hoặc modelTripo mới.
 
-## Single-rig pose carry · ST-22-67 · SELF-VERIFIED ONLY
+## Single-rig pose carry · ST-22-67 · Snapshot bàn giao
 
 [ST-22-67](../../04-Dev-Plan/qa/ST-22-67/README.md) lưu outgoing local arm pose khi ngắt Shoot, slerp sang current native pose qua0,12s; restore cachednative trước lần mixerupdate tiếp để tránh feedback từ rendered override.15selfchecks và pairedPC/touchsamples cutjump→0, body giữRun/sau bridge khớp control. **Reviewđộc lập NOT VERIFIED:** Worker hết workspaceagentcredit, sau reconnect không có reviewerartifact; parent dùng fallbacktuần tự, không coi self-review là độc lập. Nguồn/GLB/runtime giữ; chưa velocity/C1/aim/contact/art/G1. Catalog vẫn không kết nối, khônggeneration/refill/purchase hoặc modelTripo mới.
+
+## Review độc lập frozen pose carry · ST-22-68
+
+[ST-22-68](../../04-Dev-Plan/qa/ST-22-68/README.md) bổ sung fresh independent review cho frozen67 tại `afa36f2`:18coregroups/136poses bằng raw glTF quaternion/FK/skin oracle;6mediagroups/162pairedrows/148live×14nodes.9PNG đã mở,3MP4/7PCstills/10hstackhalves đối chiếu encoded. Candidate cutjump0 ở core và movie fixture riêng; protected/native outsidebridge pair gap0 trong rows. Không tìm thấy defect helper trong phạm vi này. Snapshot67 và nhãn pending lịch sử giữ nguyên; QA68 là trạng thái review hiện tại. Chỉ thêm QA file node, vẫn3board/98media, không generation/layout/job changes.
+
+Unit-K model/motion vẫn DRAFT: chưa velocity/C1/C2/wholeC0/natural motion/aim/contact/art/runtime/G1. Tiếp theo đo vận tốc tại retrigger trên frozen67; không suy kết quả velocity của study nhiều rig sang adapter này. Catalog curl7; Tripo login/credit/jobs chưa xác minh, publicMCP không kích hoạt lại sau app-start error. Không tạo asset/model mới hoặc mua credit.
