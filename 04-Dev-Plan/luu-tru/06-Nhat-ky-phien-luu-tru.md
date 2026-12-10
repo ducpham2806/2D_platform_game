@@ -4,6 +4,23 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-10: Lượt giờ · Chẩn đoán runtime Kai
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `a67243e`, PR #18 DRAFT; Git sạch/fetch0:0, không chạy chồng.
+- **Mục tiêu:** đối chiếu pause/retry/roomlinks với ST63 trước adapter một rig; giữ G1/asset contract.
+- **OWR:** Worker snapshot/test; Reviewer runtime/raw/mapping/browser; Orchestrator smoke/OhMyGame/integration.
+- **Đã làm:** plain-value `KaiActor.snapshot` → `view.kaiSnapshot` → `cv3d().kaiPose` chỉ debug=1, giữ debug qua roomlinks.
+- **Bảo toàn:**33GLB/data/logic/input/bridge byte-identical; không tick/sample/matrix update trong getter, bridge OhMyGame không mở rộng.
+- **Quan sát:** pause giữ authored clock/fade, flash/yaw tiếp tục; retry reset Idle/shot nhưng giữ mixer clock; link tạo document mới.
+- **Kiểm độc lập:**5test GLB thật +16Reviewerchecks,1.000reads/copy writes/rawpose; chưa GPU/GC/dispose/BFcache claim.
+- **Browser:**8/8 PC/Pixel7 ngang ×hai phòng×model/gray;4PC linkhops/newdocument;0JS/console/networkerrors.
+- **Phạm vi flash:** browser cue đã tắt trước pause; activeflash decay được kiểm trong actualGLB tests/Node proof.
+- **Lỗi/sửa:** harness chờ Idle sau ready để tránh đọc trước frame đầu; không đổi runtime behavior.
+- **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native đạt; cảnh báo Vite config-loader/bundle cũ.
+- **Bàn giao:**[QA ST-22-64](qa/ST-22-64/README.md), Story/CONTEXT/kế hoạch/canvas; source/hash/stamp và review riêng.
+- **Chặn:** publicMCP app could not start/canvas nativePASS; catalog không kết nối (curl7), provider/login/credit/task mới chưa xác minh; không generation/balance/purchase.
+- **Tiếp theo:** adapter một rig trong cảnh thử riêng; tạo hình đúng concept/contact/motion, fullcontroller/runtimeperf/G1 còn chờ.
+
 ## 2026-12-04: Lượt giờ · Vòng đời cảnh review Kai
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `b44744a`, PR #18; Git sạch/fetch0:0, automation trùng gộp cùngST63; envrestart đã chờready và kiểm lại.

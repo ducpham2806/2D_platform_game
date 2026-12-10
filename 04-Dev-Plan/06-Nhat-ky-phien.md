@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-10: Lượt giờ · Outgoing pose carry · self-verified
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `abd1798`, PR #18 DRAFT; gộp hourlytrùng, Git sạch/fetch0:0 trước67.
+- **Chặn OWR:** Worker báo workspaceagent outofcredits; sau reconnect không phục hồiST67/reviewerartifact, không retryagent/mua credit.
+- **Cách tiếp:** parent làm implementation/test/self-review tuần tự theo routerfallback; **independentreview NOT VERIFIED**, không OWRindependentPASS.
+- **Đã làm:** fork66 nguyênnguồn, outgoing ArmR/ForearmRpose→currentnative quaquinticbridge0,12s khi interrupt; firstshot giữ66.
+- **Cache:** restore native trước validcharupdate rồi capture native/applycarry; rejectinvalid trướcposemutation, tránh PropertyMixer skip-write feedback.
+- **Core:**15selfgroups actualGLB: samplecut0,704750986m→0, dt0/recursive/pause/reset/invalid/source/dispose, một mẫu6216skinvertices gap0.
+- **Browser:** mỗivariant79frames/81rows PC/Pixel7; moviecut0,530338364m→0 tạiwall0,9; pairedprotected/native ngoài bridge gap0 trong rows.
+- **Lifecycle:** bridge/authoredpause, FXtiếp; resetreuse/globalclocks+basephase, disposeownedcache/parent; không GPU/GCclaim.
+- **Hình:**2sourcevideo+compare1920×576, retainedstills vàrawbefore/aftercuts; parentmởkeyframes/comparecut, không continuous/artreview.
+- **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native; cảnh báoVitecũ. [QA ST-22-67](qa/ST-22-67/README.md).
+- **Bảo toàn:** GLB/source66/oldweight/runtime/data/scripts/tests/package giữ; không Tripo/model/rig/cadence/G1change.
+- **Bàn giao:** helper/recipe/CLI, selfaudit/mediareports, OWRblocker, Story/kếhoạch/CONTEXT/canvas3boards/98media vànhậtký/stamp/SHA.
+- **Chặn provider:** catalogcurl7, Tripo login/credit/jobs chưa xácminh; publicMCP khôngactivationretry sauST64appfail; khônggeneration/balance/purchase.
+- **Giới hạn:** sampledposecontinuity, không velocity/C1/C2/wholeC0/naturalmotion/aim/contact/art/runtime/perf/G1acceptance.
+- **Tiếp theo:** independent code/raw/media review khiagentkhảdụng, rồi đo velocity/đánhđổi trước quyết địnhmotion hoặc tíchhợp.
+
 ## 2026-12-10: Lượt giờ · Shoot tay phải trên một rig
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `15def95`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
@@ -60,20 +78,3 @@ Mẫu:
 - **Bàn giao:** helper/recipe/CLI, Story/kế hoạch/CONTEXT/nhật ký, canvas3boards/94media, source/hash/stamp và independent review.
 - **Chặn:** catalog curl7, provider/login/credit/job mới chưa xác minh; không retryMCP sau ST64 appfail, không generation/balance/purchase.
 - **Tiếp theo:** mask Shoot trên một rig trong cảnh thử; model Tripo đúng concept/motion/contact/art, runtime/fullcontroller/perf/G1 còn chờ.
-
-## 2026-12-10: Lượt giờ · Chẩn đoán runtime Kai
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `a67243e`, PR #18 DRAFT; Git sạch/fetch0:0, không chạy chồng.
-- **Mục tiêu:** đối chiếu pause/retry/roomlinks với ST63 trước adapter một rig; giữ G1/asset contract.
-- **OWR:** Worker snapshot/test; Reviewer runtime/raw/mapping/browser; Orchestrator smoke/OhMyGame/integration.
-- **Đã làm:** plain-value `KaiActor.snapshot` → `view.kaiSnapshot` → `cv3d().kaiPose` chỉ debug=1, giữ debug qua roomlinks.
-- **Bảo toàn:**33GLB/data/logic/input/bridge byte-identical; không tick/sample/matrix update trong getter, bridge OhMyGame không mở rộng.
-- **Quan sát:** pause giữ authored clock/fade, flash/yaw tiếp tục; retry reset Idle/shot nhưng giữ mixer clock; link tạo document mới.
-- **Kiểm độc lập:**5test GLB thật +16Reviewerchecks,1.000reads/copy writes/rawpose; chưa GPU/GC/dispose/BFcache claim.
-- **Browser:**8/8 PC/Pixel7 ngang ×hai phòng×model/gray;4PC linkhops/newdocument;0JS/console/networkerrors.
-- **Phạm vi flash:** browser cue đã tắt trước pause; activeflash decay được kiểm trong actualGLB tests/Node proof.
-- **Lỗi/sửa:** harness chờ Idle sau ready để tránh đọc trước frame đầu; không đổi runtime behavior.
-- **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native đạt; cảnh báo Vite config-loader/bundle cũ.
-- **Bàn giao:**[QA ST-22-64](qa/ST-22-64/README.md), Story/CONTEXT/kế hoạch/canvas; source/hash/stamp và review riêng.
-- **Chặn:** publicMCP app could not start/canvas nativePASS; catalog không kết nối (curl7), provider/login/credit/task mới chưa xác minh; không generation/balance/purchase.
-- **Tiếp theo:** adapter một rig trong cảnh thử riêng; tạo hình đúng concept/contact/motion, fullcontroller/runtimeperf/G1 còn chờ.

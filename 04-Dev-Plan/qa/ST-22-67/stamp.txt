@@ -1,0 +1,7 @@
+ST-22-67 DRAFT / SELF-VERIFIED ONLY
+Base: abd1798e2fe1b3bb5cade4421c9658d2f508d365
+Recorded: 2026-12-10T20:15:05.838148+00:00
+Three170, OhMyGame beta.5.12 ae465347
+PC960x576 / Pixel7 landscape / Playwright Chromium SwiftShader; no deviceperformance claim
+Two separately captured79frame30fps streams; hstackcompare1920x576/79frames
+Independentreview NOT VERIFIED after workspaceagentcrediterror

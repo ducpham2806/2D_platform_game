@@ -1270,6 +1270,34 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-66/README.md"
       }
+    },
+    {
+      "id": "unit-k-pose-carry-cut-selfverified",
+      "type": "asset",
+      "title": "Pose carry tại cut · SELF-VERIFIED / chờ review",
+      "description": "Ảnh đã mở: CARRY67 giữ cannon hướng trước tại retrigger, carryage0; body ở phaseRun. Bảnnháp self-verified, chưa independentreview/C1/art/G1.",
+      "data": {
+        "assetId": "unit-k-pose-carry-cut-selfverified",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-paused-selfverified",
+      "type": "asset",
+      "title": "Pose carry đang pause · SELF-VERIFIED",
+      "description": "Ảnh đã mở: carryage0,04/blend0,21 giữ khi rigpause, burstcyan tại nòng; hai mixer/session. Không modelproduction hoặc reviewđộc lập.",
+      "data": {
+        "assetId": "unit-k-pose-carry-paused-selfverified",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-pose-carry-qa",
+      "type": "file",
+      "title": "ST67 · self-verification và independentreview blocker",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-67/README.md"
+      }
     }
   ],
   "edges": []

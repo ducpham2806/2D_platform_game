@@ -1,0 +1,8 @@
+{
+  "status": "DRAFT_SELF_VERIFIED_INDEPENDENT_REVIEW_PENDING",
+  "workerError": "Agent errored: Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "recovery": "After environment reconnection Git was clean at abd1798; no ST67 files or reviewer artifacts were recovered. Parent implemented and self-checked serially; no agent retry or purchase.",
+  "independentReview": "NOT_VERIFIED",
+  "tripoCredits": "NOT_VERIFIED_SEPARATE_FROM_AGENT_WORKSPACE_ERROR",
+  "owrFallback": "The Game Studio router allows following the same role boundaries serially when custom agents are unavailable. This does not make same-author checks independent review."
+}
