@@ -105,3 +105,7 @@ Nguồn và SHA của bộ đầu vào: [provenance](../../05-Assets/prototype-3
 ## Single character rig · ST-22-65
 
 [ST-22-65](../../04-Dev-Plan/qa/ST-22-65/README.md) có cảnh thử native full-body từ Land-Plant, một character mixer và một fittedFX mixer (hai tổng). Chỉ explicit clip/burst commands; source MuzzleBurst~0,20s không đổi cue0,09s trong game. Pause giữ character clock, effect tiếp tục; retry reuse/Idle reset, dispose dọn action/binding/parent, không GPU/GC claim. Preview79frames/8stills và actualGLB review kiểm hữu hạn; chưa parity overlay/retiming/taper hoặc art/contact/controller/G1. Nguồn/GLB/runtime giữ nguyên; tiếp theo mask Shoot trên một rig trong cảnh riêng. Catalog hiện connection-refused, publicMCP không kích hoạt lại sau ST64 app could not start; chưa model/rig Tripo mới hoặc credit/generation.
+
+## Single-rig arm mask · ST-22-66
+
+[ST-22-66](../../04-Dev-Plan/qa/ST-22-66/README.md) tách3action từRun/Shoot: body Run weight1, hai quaternion tay phải blend Run→Shoot, vẫn mộtcharacter mixer cộngmộtfittedFX mixer. Protectedbody/feet/6216skinvertices khớp nativeRun trong mẫu; burst riêng~0,20s không đổi gamecue0,09s. Pause/retry/dispose và previewPC/touch kiểm hữu hạn. RetriggerfixtureMuzzlejump0,704751m chưaC0/art/gamepolicy. Nguồn/runtime giữ nguyên; tiếp theo outgoingarm posecarry trên một rig trước duyệt motion. Catalog vẫn không phản hồi; không activationMCP/generation/credit hoặc modelTripo mới.

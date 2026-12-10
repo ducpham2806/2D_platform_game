@@ -1,0 +1,60 @@
+{
+  "implementationStatus": "PASS_FINITE_MASKED_SINGLE_RIG_REVIEW",
+  "modelMotionStatus": "DRAFT_NOT_C0_ART_OR_GAME_POLICY",
+  "baseCommit": "15def95f475db795ae70977d33e0614f779b0ba3",
+  "characterRigCount": 1,
+  "characterMixerCount": 1,
+  "effectMixerCount": 1,
+  "characterActionTracks": [
+    37,
+    2,
+    2
+  ],
+  "rotationMask": [
+    "ArmR.quaternion",
+    "ForearmR.quaternion"
+  ],
+  "workerChecks": 21,
+  "reviewerCoreChecks": 23,
+  "parentReproductionChecks": 21,
+  "coreProtectedSkinVertices": 6216,
+  "excludedArmWeightedVertices": 616,
+  "protectedGapM": 0,
+  "workerRetriggerFixtureMuzzleJumpM": 0.7047509862732555,
+  "workerFixtureCharacterClockSeconds": 0.42,
+  "workerFixtureShotAgeSeconds": 0.25,
+  "reviewerFixtureDifferent": true,
+  "rangeFix": "New66adapter clamps pinned ST56 quintic result to[0,1]; no source/age/end/FX change. Firstcapture superseded; fullrecapture+strictbrowserguard.",
+  "movieFrames": 79,
+  "browserReceipts": 81,
+  "liveCharacterRows": 74,
+  "rawNodesPerLiveActor": 14,
+  "retainedImages": 9,
+  "browserErrors": 0,
+  "nativeOhMyGame": "PASS",
+  "canvasBoards": 3,
+  "canvasMedia": 96,
+  "publicMcp": "NOT_RETRIED_AFTER_ST64_APP_COULD_NOT_START",
+  "catalog": "UNAVAILABLE_NOT_VERIFIED",
+  "sourceRuntimeChanged": false,
+  "unverified": [
+    "C0/C1/C2/natural retrigger motion",
+    "full retiming/pose-velocity/taper parity",
+    "targetaim/contact/art",
+    "productioncontroller/fire/cadenceintegration",
+    "GPU/GC/BFcache/deviceperformance/human/G1",
+    "new Tripo model/rig/login/credits/jobs"
+  ],
+  "independentRaw": {
+    "rows": 81,
+    "characterNodes": 1036,
+    "sampledVertices": 508428,
+    "maxNodeResidual": 1.9984014443252818e-15,
+    "maxMountResidual": 8.881784197001252e-16,
+    "maxReceiptResidual": 0,
+    "maxBoundsResidual": 1.2993078835066285e-15
+  },
+  "reviewerMediaGroups": 5,
+  "reviewerRetriggerFixtureMuzzleJumpM": 0.618979008986154,
+  "minimumSelectedEncodedStillSSIMRounded": 0.997793
+}

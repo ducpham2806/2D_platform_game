@@ -620,6 +620,16 @@
       "name": "Single rig · touch retry Idle",
       "path": "04-Dev-Plan/qa/ST-22-65/media/touch-retry.png",
       "description": "Ảnh Pixel7ngang đã mở: Kai phục hồi đứng Idle, BurstOFF và hai mixer hiển thị; explicit review Retry giữ globalclocks. Không phải runtime model replacement hoặc đo máy thật/G1."
+    },
+    "unit-k-masked-rig-paused-burst": {
+      "name": "Một rig · Shoot tay phải khi Run",
+      "path": "04-Dev-Plan/qa/ST-22-66/media/pc-paused-burst.png",
+      "description": "Ảnh PC đã mở: Kai phục hồi ở poseRun, cannon phải và burstcyan; clock0,52 giữ khi pause, shotweight1. Cảnhmaskhaiquaternion, không runtime/model hoặc art/G1 acceptance."
+    },
+    "unit-k-masked-rig-touch-retry": {
+      "name": "Shoot mask · retry Run trên touch",
+      "path": "04-Dev-Plan/qa/ST-22-66/media/touch-retry.png",
+      "description": "Ảnh Pixel7ngang đã mở: Kai về phaseRun, shotweight0/BurstOFF, hai mixer hiển thị. ExplicitStep review, không humanplay hoặc realdeviceperformance/G1."
     }
   }
 }
