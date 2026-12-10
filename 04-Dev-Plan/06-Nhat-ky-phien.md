@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-10: Lượt giờ · Đo vận tốc retrigger một rig
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `e618fd4`, PR #18 DRAFT; Git sạch/fetch0:0 trước lượt, không chạy chồng.
+- **Mục tiêu:** chẩn đoán vận tốc trên frozen67 sau review68, chưa sửa motion hay tích hợp runtime.
+- **OWR:** Worker source/recipe/raw; Reviewer audit độc lập; parent reproduce/plots/canvas/integration.
+- **Đã đo:**10unpausedprofiles/23triggers/19seams/4h,76six-slotstencils,456pose+456metricrows; pause+FX fixture riêng.
+- **Toán:** hai anchor riêng, second-order one-sided derivative; Muzzle/bodymarkers m/s, localArmR/ForearmR spatial-parent rad/s; không jump/h.
+- **Kết quả:** cutjump0 trong mẫu nhưng rapid.34 finestgap6,941105953m/s, recursive.46 là5,002395276m/s; chưa C1/art/G1.
+- **Default:** gap0,0750373→0,00795399→0,000511096→0,0000321615m/s; không nhận limiting mismatch hoặc C1 counterexample.
+- **Nguồn:** nativeRun LEFT/RIGHT/DELTA vectors và key/wrap/fadeflags giữ; rapid.38 có inheritedRun cusp, không quy mọi gap cho carry.
+- **Bảo toàn:**58source/evidence files và6runtime/data/package roots nguyên; protectedmarkerpositions max9,993e−16m, không fullskin/contactvelocityclaim.
+- **Kiểm tra:** Worker12execution+8guard/repro; parent3outputs byte-identical,3plots mở/đối chiếu raw;895tests/78files, lint/format/build/docs/assets/native.
+- **Review:** 17independentgroups PASS; allraw/formula/source/flags và3plots đối chiếu;114finestslot replays residual0.
+- **Bàn giao:** diagnosticpackage10files, QA69/PNG+SVG/plotmanifest, Story/kếhoạch/CONTEXT/nhật ký/canvas3boards/101media/checksums.
+- **Chặn:** catalogcurl7/connectionrefused, Tripo login/credit/jobs chưa xác minh; không activationretry/generation/balance/purchase.
+- **Quyết định:** diagnostic execution PASS; model/motion DRAFT, PRdraft/G1mở; không chọn gameplaypolicy hoặc promote runtime.
+- **Tiếp theo:** cân nhắc velocity carry riêng một rig cho early/recur witnesses; giữ sourcebaseline, đo gap và trade-off quỹ đạo trước tích hợp.
+
 ## 2026-12-10: Lượt giờ · Review độc lập frozen pose carry
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `afa36f2`, PR #18 DRAFT; Git sạch/fetch0:0 và không có tác vụ cũ chạy chồng.
@@ -60,21 +78,3 @@ Mẫu:
 - **Chặn provider:** catalogcurl7, Tripo login/credit/jobs chưa xácminh; publicMCP khôngactivationretry sauST64appfail; khônggeneration/balance/purchase.
 - **Giới hạn:** sampledposecontinuity, không velocity/C1/C2/wholeC0/naturalmotion/aim/contact/art/runtime/perf/G1acceptance.
 - **Tiếp theo:** independent code/raw/media review khiagentkhảdụng, rồi đo velocity/đánhđổi trước quyết địnhmotion hoặc tíchhợp.
-
-## 2026-12-10: Lượt giờ · Shoot tay phải trên một rig
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `15def95`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
-- **Mục tiêu:** Run thân/chân tiếp tục khi mask Shoot trên cùng character mixer, giữ source/runtime/G1.
-- **OWR:** Worker helper/recipe/21actualGLBchecks; Reviewer nativequat/skin/resources/media; Orchestrator repro/render/canvas/integration.
-- **Đã làm:**3derivedactions37/2/2tracks, bodyRunweight1 và haiArmR/ForearmR quaternion blend Run→Shoot;1character+1FXmixer.
-- **Bảo toàn:** protectedbody/feet và6216skinvertices nativeRun gap0 trong mẫu;616armweightedvertices không thuộc claim này.
-- **Giới hạn:** explicitretriggerweight1→0 có Muzzlejump0,704750986m ở Workerfixture; Reviewerfixturekhác0,618979009m, không gộpmax/C0/gamepolicy.
-- **Lifecycle:** explicitShoot/Burst, pausegiữshot/baseclock/weight–FXtiếp; retryreuse/basephase0,12, disposeownedcache/parent; không GPU/GC claim.
-- **Core:** Worker21/Reviewer23checks, source-track/slerp oracle riêng; parent21PASS/checks+numeric samples khớp, UUIDsignatures chỉwithinrun.
-- **Preview:**79H264frames30fps/9stills,81receipts/74live×14bone/socketnodes; PC/Pixel7click/tap/Step1/30,0errors.
-- **Lỗi/sửa:** beta−1,11e−15 gầnsourceend đượcclamp[0,1] ở66; oldhelper/age/clipgiữ, recapturefull. OracleFloat32→Float64 làsửaphépđo riêng.
-- **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native; cảnh báo Viteconfig-native/bundle cũ. [QA ST-22-66](qa/ST-22-66/README.md).
-- **Nguồn:**2GLB vàweighthelperST56ghimSHA, ST65/runtime/data/scripts/tests/package nguyên; không Tripo/model/rig mới.
-- **Bàn giao:** helper/recipe/CLI, source/raw/encoded/sampledreview riêng; Story/CONTEXT/kếhoạch/nhậtký/canvas3boards/96media/stamp/checksum.
-- **Chặn:** catalogcurl7, provider/login/credits/jobs mới chưa xácminh; không retryactivationMCP sauST64 appfail hoặc generation/balance/purchase.
-- **Tiếp theo:** outgoingarm posecarry khiretrigger trên một rig; chưa retiming/p3/contact/aim/art/runtime/perf/G1.

@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ các study riêng. [ST66](../04-Dev-Plan/qa/ST-22-66/README.md) là frozen arm-mask control; [ST67](../04-Dev-Plan/qa/ST-22-67/README.md) pose carry0,12s/cache restoration, sampled cutjump→0. [ST68](../04-Dev-Plan/qa/ST-22-68/README.md) review độc lập frozen67:18coregroups/136poses đạt, 6media groups/162rows/9PNG/3MP4 đạt hữu hạn. DRAFT: chưa velocity/C1/art/runtime/G1; nguồn/GLB/bridge không đổi. Tiếp theo đo vận tốc tại retrigger.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ study riêng. [ST68](../04-Dev-Plan/qa/ST-22-68/README.md) review frozen67 pose carry0,12s/cache restoration đạt hữu hạn. [ST69](../04-Dev-Plan/qa/ST-22-69/README.md) đo10profiles/19seams/4h: defaultgap giảm; rapid.34/recursive.46 còn6,9411/5,0024m/s trong mẫu dùcutjump0. NativeRun vectors/sourcekeyflags giữ;20Workerchecks/3plots, review độc lập17groups đạt hữu hạn. Nguồn/GLB/runtime nguyên. DRAFT/chưa C1/art/G1; tiếp theo xem velocity carry riêng một rig.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

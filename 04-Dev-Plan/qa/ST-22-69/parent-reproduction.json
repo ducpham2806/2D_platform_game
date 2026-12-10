@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "method": "Run vendored unchanged CLI/recipe/math against frozen67; external outputs only",
+  "outputHashes": [
+    {
+      "file": "velocity-audit.json",
+      "sha256": "69d34ea063d188afa177408db535c3ff585d639b89e74fb347348ae0b00e89c3",
+      "parentByteIdenticalToWorker": true
+    },
+    {
+      "file": "velocity-poses.csv.gz",
+      "sha256": "67705176522670e5702b248c2655ab37d525c9c6c09a472658f8c3098cac2525",
+      "parentByteIdenticalToWorker": true
+    },
+    {
+      "file": "velocity-metrics.csv.gz",
+      "sha256": "6992446c56dbf1f666dedf3c888c2a23710ac9489e567670a4437d9da434b44d",
+      "parentByteIdenticalToWorker": true
+    }
+  ],
+  "independentReviewReproduction": {
+    "status": "PASS_DIAGNOSTIC_REVIEW",
+    "groups": 17,
+    "allGroupStatusesMatchReviewer": true,
+    "allStatsMatchReviewer": true,
+    "reviewerReportSha256": "4b1c53e19cad5d13809bd46ef46950d957a9fb66ac83bc24e8a73ff11a0fbe45",
+    "parentReportSha256": "4b1c53e19cad5d13809bd46ef46950d957a9fb66ac83bc24e8a73ff11a0fbe45",
+    "note": "Parent ran the vendored independent script including plot checks to an external report/scratch; recorded visual observations remain Reviewer/parent image inspection, not a claim that rerun auto-opens images."
+  }
+}

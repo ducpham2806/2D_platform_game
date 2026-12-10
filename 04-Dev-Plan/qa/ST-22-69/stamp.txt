@@ -1,0 +1,8 @@
+ST-22-69 finite velocity diagnostic of frozen67; DRAFT/REVIEW ONLY
+Base: e618fd45fad28d4b12114a1739991434fb410658
+Recorded: 2026-12-10T22:08:25.511655+00:00
+Three r170 / Node24 / OhMyGame beta.5.12 ae465347
+Worker: /root/single_rig_velocity_worker; Reviewer: /root/carry_audit_reviewer; Parent: Orchestrator/reproduction/plots/integration
+10profiles/19seams/4h;456pose+456metricrows; no motion/render/runtime/provider change
+Plots: plots/muzzle-convergence.(png,svg),plots/arm-rate-gaps.(png,svg),plots/raw-branch-stencil.(png,svg); plot-velocity.py and plot-manifest.json bind raw row IDs/hashes
+Parent opened3PNGs and finalfirstplot after axis/legend correction; not animation playback/art/G1 acceptance

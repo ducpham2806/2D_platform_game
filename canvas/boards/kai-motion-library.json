@@ -1307,6 +1307,45 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-68/README.md"
       }
+    },
+    {
+      "id": "unit-k-single-rig-velocity-muzzle-convergence",
+      "type": "asset",
+      "title": "Single rig · Muzzle finite velocity gaps",
+      "description": "Four h-series: default shrinks; early/late/recursive selected gaps persist. NativeRun dashed comparator, not isolated carry contribution. DRAFT/DIAGNOSTIC, no C1/art/G1.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity-muzzle-convergence",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity-arm-rate-gaps",
+      "type": "asset",
+      "title": "Single rig · local arm rate gaps",
+      "description": "Finite spatial-parent ArmR/ForearmR angular gaps at h1/15360s from six-slot raw traces. DRAFT diagnostic, no motion acceptance.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity-arm-rate-gaps",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity-raw-branch-stencil",
+      "type": "asset",
+      "title": "Single rig · raw recursive branch poses",
+      "description": "Six recorded MuzzleXYZ samples around recursivecut.46, h1/240s; two separate anchors. Lines connect samples only, no new animation or runtime/G1 approval.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity-raw-branch-stencil",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-velocity-qa",
+      "type": "file",
+      "title": "ST69 · frozen67 finite velocity diagnostic",
+      "description": "Diagnostic execution, raw/plot/source review and limits; model/motion remains DRAFT.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-69/README.md"
+      }
     }
   ],
   "edges": []

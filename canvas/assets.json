@@ -640,6 +640,21 @@
       "name": "Pose carry đang pause · SELF-VERIFIED",
       "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-paused-carry.png",
       "description": "Ảnh đã mở: carryage0,04/blend0,21 giữ khi rigpause, burstcyan tại nòng; hai mixer/session. Không modelproduction hoặc reviewđộc lập."
+    },
+    "unit-k-single-rig-velocity-muzzle-convergence": {
+      "name": "Single rig · Muzzle finite velocity gaps",
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/muzzle-convergence.png",
+      "description": "Four h-series: default shrinks; early/late/recursive selected gaps persist. NativeRun dashed comparator, not isolated carry contribution. DRAFT/DIAGNOSTIC, no C1/art/G1."
+    },
+    "unit-k-single-rig-velocity-arm-rate-gaps": {
+      "name": "Single rig · local arm rate gaps",
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/arm-rate-gaps.png",
+      "description": "Finite spatial-parent ArmR/ForearmR angular gaps at h1/15360s from six-slot raw traces. DRAFT diagnostic, no motion acceptance."
+    },
+    "unit-k-single-rig-velocity-raw-branch-stencil": {
+      "name": "Single rig · raw recursive branch poses",
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/raw-branch-stencil.png",
+      "description": "Six recorded MuzzleXYZ samples around recursivecut.46, h1/240s; two separate anchors. Lines connect samples only, no new animation or runtime/G1 approval."
     }
   }
 }
