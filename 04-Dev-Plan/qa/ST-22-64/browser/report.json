@@ -1,0 +1,2463 @@
+{
+  "status": "PASS",
+  "commit": "a67243e8af6e46e288ba68a9758550f8c564f2a5",
+  "indexSha256": "c2eab0f737c8e2f53ffa793a25b2f78906a0d074ee017f5fee1503ac16e62b9b",
+  "stationArtifact": "48785ec75af3a4ea73255628f18faf7eedcb01aedc9fdbe64c653838311df8e7",
+  "arenaArtifact": "2d50b8e13ffa3d09daf3059d084408090bcebc9966a29b51b46235cbfcfc3a1f",
+  "startedAt": "2026-12-10T15:05:32.555Z",
+  "scope": "Short built-browser smoke: real controls, two rooms, copied Kai diagnostics, pause/retry, full-document room links and gray fallback. No full-route, teardown, human-play or device-performance claim.",
+  "cases": [
+    {
+      "input": "pc",
+      "room": "station",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "same-task Kai snapshot reads do not advance or mutate actor state",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state",
+        "OhMyGame bridge absent without opt-in",
+        "real room links create fresh documents/actors in both directions; bridge opt-in preserved",
+        "ordinary URL exposes neither debug Kai snapshot nor OhMyGame bridge"
+      ],
+      "errors": [],
+      "initialKai": {
+        "currentClip": "Idle",
+        "mixerTime": 0.09669999999999992,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          4.2
+        ],
+        "yaw": 0.6912388980384689,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.09669999999999992,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          }
+        ]
+      },
+      "shot": {
+        "currentClip": "Shoot",
+        "mixerTime": 1.8301000000000016,
+        "rootVisible": true,
+        "rootPosition": [
+          -0.6551676775331492,
+          0,
+          2.9414903432016732
+        ],
+        "yaw": -2.670353755551324,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 1
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.16,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Run",
+            "time": 0.32,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0.36666667461395264,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0.4000000059604645,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0.1933000000000002,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0.1300000000000009,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          }
+        ]
+      },
+      "pause": {
+        "before": {
+          "currentClip": "Run",
+          "mixerTime": 2.1067000000000013,
+          "rootVisible": true,
+          "rootPosition": [
+            -1.936294098956647,
+            0,
+            0.32018144680178884
+          ],
+          "yaw": -2.670353755551324,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 1
+          },
+          "actions": [
+            {
+              "clip": "Idle",
+              "time": 0.16,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            },
+            {
+              "clip": "Run",
+              "time": 0.08,
+              "effectiveWeight": 0.9411758184432983,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Jump",
+              "time": 0.36666667461395264,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Fall",
+              "time": 0.4000000059604645,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Land",
+              "time": 0.1933000000000002,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            },
+            {
+              "clip": "Dash",
+              "time": 0.27659999999999946,
+              "effectiveWeight": 0.05882418528199196,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot",
+              "time": 0.2599000000000005,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            }
+          ]
+        },
+        "after": {
+          "currentClip": "Run",
+          "mixerTime": 2.1067000000000013,
+          "rootVisible": true,
+          "rootPosition": [
+            -1.936294098956647,
+            0,
+            0.32018144680178884
+          ],
+          "yaw": -2.670353755551324,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 1
+          },
+          "actions": [
+            {
+              "clip": "Idle",
+              "time": 0.16,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            },
+            {
+              "clip": "Run",
+              "time": 0.08,
+              "effectiveWeight": 0.9411758184432983,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Jump",
+              "time": 0.36666667461395264,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Fall",
+              "time": 0.4000000059604645,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Land",
+              "time": 0.1933000000000002,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            },
+            {
+              "clip": "Dash",
+              "time": 0.27659999999999946,
+              "effectiveWeight": 0.05882418528199196,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot",
+              "time": 0.2599000000000005,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            }
+          ]
+        }
+      },
+      "retry": {
+        "currentClip": "Idle",
+        "mixerTime": 2.5067000000000017,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          4.2
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.16,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0,
+            "effectiveWeight": 0.05882429704070091,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          }
+        ]
+      },
+      "navigation": [
+        {
+          "origin": 1796915142642.7,
+          "room": "thorna-arena",
+          "debug": {
+            "phase": "ready",
+            "gray": false,
+            "low": false,
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 3.7
+            },
+            "grounded": true,
+            "facing": {
+              "x": 0,
+              "z": -1
+            },
+            "camera": [
+              6.927999999999999,
+              11.00025806451613,
+              11.899647994837183
+            ],
+            "yawDeg": 27,
+            "clip": "Idle",
+            "kaiPose": {
+              "currentClip": "Idle",
+              "mixerTime": 0.08,
+              "rootVisible": true,
+              "rootPosition": [
+                0,
+                0,
+                3.7
+              ],
+              "yaw": 3.141592653589793,
+              "shotFlash": {
+                "visible": false,
+                "remainingSeconds": 0,
+                "opacity": 0,
+                "previousShots": 0
+              },
+              "actions": [
+                {
+                  "clip": "Idle",
+                  "time": 0.08,
+                  "effectiveWeight": 0.9411764740943909,
+                  "enabled": true,
+                  "paused": false,
+                  "running": true
+                },
+                {
+                  "clip": "Run",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Jump",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Fall",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Land",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Dash",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Shoot",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                }
+              ]
+            },
+            "elapsed": 0,
+            "falls": 0,
+            "shots": 0,
+            "checkpoint": -1,
+            "relayPowered": false,
+            "aimingAtRelay": true,
+            "finished": false,
+            "boss": {
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": -3.9
+              },
+              "facing": {
+                "x": 0,
+                "z": 1
+              },
+              "hp": 250,
+              "maxHp": 250,
+              "phase": 1,
+              "state": "idle",
+              "progress": 0,
+              "flash": 0
+            },
+            "zones": [],
+            "thorns": [],
+            "playerHp": 100,
+            "arenaPose": {
+              "asset": "glb",
+              "footY": 0,
+              "yaw": 0,
+              "lean": 0.010926813193728367,
+              "crown": [
+                0.010926813193728367,
+                0.015973346663492503,
+                0
+              ],
+              "spread": 1,
+              "vines": [
+                [
+                  -0.09105591903246552,
+                  0,
+                  0
+                ],
+                [
+                  0.12226063497101305,
+                  0,
+                  0
+                ]
+              ],
+              "core": 15531917,
+              "visibleZones": 0,
+              "visibleThorns": 0
+            },
+            "service": {
+              "openness": 1,
+              "leafX": [
+                -1.8199998664855956,
+                1.8199998664855956
+              ],
+              "signal": 0.46
+            },
+            "fanAngles": [
+              0,
+              0
+            ],
+            "roofVentAngles": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "hasBridge": false,
+          "bridge": null
+        },
+        {
+          "origin": 1796915144722.4,
+          "room": "prototype-3d",
+          "debug": {
+            "phase": "ready",
+            "gray": false,
+            "low": false,
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 4.2
+            },
+            "grounded": true,
+            "facing": {
+              "x": 0,
+              "z": -1
+            },
+            "camera": [
+              1.7735411535888455,
+              7.85,
+              12.258434904047203
+            ],
+            "yawDeg": 27,
+            "clip": "Idle",
+            "kaiPose": {
+              "currentClip": "Idle",
+              "mixerTime": 0.11339999999999997,
+              "rootVisible": true,
+              "rootPosition": [
+                0,
+                0,
+                4.2
+              ],
+              "yaw": 0.6912388980384689,
+              "shotFlash": {
+                "visible": false,
+                "remainingSeconds": 0,
+                "opacity": 0,
+                "previousShots": 0
+              },
+              "actions": [
+                {
+                  "clip": "Idle",
+                  "time": 0.11339999999999997,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": true
+                },
+                {
+                  "clip": "Run",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Jump",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Fall",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Land",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Dash",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                },
+                {
+                  "clip": "Shoot",
+                  "time": 0,
+                  "effectiveWeight": 1,
+                  "enabled": true,
+                  "paused": false,
+                  "running": false
+                }
+              ]
+            },
+            "elapsed": 0,
+            "falls": 0,
+            "shots": 0,
+            "checkpoint": -1,
+            "relayPowered": false,
+            "aimingAtRelay": false,
+            "finished": false
+          },
+          "hasBridge": false,
+          "bridge": null
+        }
+      ]
+    },
+    {
+      "input": "pc",
+      "room": "station",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "same-task Kai snapshot reads do not advance or mutate actor state",
+        "pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state",
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation",
+        "real room links create fresh documents/actors in both directions; bridge opt-in preserved",
+        "ordinary URL exposes neither debug Kai snapshot nor OhMyGame bridge"
+      ],
+      "errors": [],
+      "initialKai": {
+        "currentClip": "Idle",
+        "mixerTime": null,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          4.2
+        ],
+        "yaw": 0.6912388980384689,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": []
+      },
+      "pause": {
+        "before": {
+          "currentClip": "Idle",
+          "mixerTime": null,
+          "rootVisible": true,
+          "rootPosition": [
+            0,
+            0,
+            4.2
+          ],
+          "yaw": 3.141592653589793,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 0
+          },
+          "actions": []
+        },
+        "after": {
+          "currentClip": "Idle",
+          "mixerTime": null,
+          "rootVisible": true,
+          "rootPosition": [
+            0,
+            0,
+            4.2
+          ],
+          "yaw": 3.141592653589793,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 0
+          },
+          "actions": []
+        }
+      },
+      "retry": {
+        "currentClip": "Idle",
+        "mixerTime": null,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          4.2
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": []
+      },
+      "navigation": [
+        {
+          "origin": 1796915149739.5,
+          "room": "thorna-arena",
+          "debug": {
+            "phase": "ready",
+            "gray": true,
+            "low": false,
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 3.7
+            },
+            "grounded": true,
+            "facing": {
+              "x": 0,
+              "z": -1
+            },
+            "camera": [
+              6.927999999999999,
+              11.00025806451613,
+              11.899647994837183
+            ],
+            "yawDeg": 27,
+            "clip": "Idle",
+            "kaiPose": {
+              "currentClip": "Idle",
+              "mixerTime": null,
+              "rootVisible": true,
+              "rootPosition": [
+                0,
+                0,
+                3.7
+              ],
+              "yaw": 3.141592653589793,
+              "shotFlash": {
+                "visible": false,
+                "remainingSeconds": 0,
+                "opacity": 0,
+                "previousShots": 0
+              },
+              "actions": []
+            },
+            "elapsed": 0,
+            "falls": 0,
+            "shots": 0,
+            "checkpoint": -1,
+            "relayPowered": false,
+            "aimingAtRelay": true,
+            "finished": false,
+            "boss": {
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": -3.9
+              },
+              "facing": {
+                "x": 0,
+                "z": 1
+              },
+              "hp": 250,
+              "maxHp": 250,
+              "phase": 1,
+              "state": "idle",
+              "progress": 0,
+              "flash": 0
+            },
+            "zones": [],
+            "thorns": [],
+            "playerHp": 100,
+            "arenaPose": {
+              "asset": "fallback",
+              "footY": 0,
+              "yaw": 0,
+              "lean": 0.010926813193728367,
+              "crown": [
+                0.010926813193728367,
+                0.015973346663492503,
+                0
+              ],
+              "spread": 1,
+              "vines": [
+                [
+                  -0.09105591903246552,
+                  0,
+                  0
+                ],
+                [
+                  0.12226063497101305,
+                  0,
+                  0
+                ]
+              ],
+              "core": 15268747,
+              "visibleZones": 0,
+              "visibleThorns": 0
+            }
+          },
+          "hasBridge": true,
+          "bridge": {
+            "phase": "ready",
+            "room": "thorna-arena",
+            "gray": true,
+            "low": false,
+            "world": {
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 3.7
+              },
+              "velocity": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "facing": {
+                "x": 0,
+                "z": -1
+              },
+              "grounded": true,
+              "clip": "Idle",
+              "elapsed": 0,
+              "falls": 0,
+              "shots": 0,
+              "finished": false,
+              "bolts": [],
+              "route": null,
+              "arena": {
+                "playerHp": 100,
+                "playerMaxHp": 100,
+                "outcome": null,
+                "boss": {
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "z": -3.9
+                  },
+                  "facing": {
+                    "x": 0,
+                    "z": 1
+                  },
+                  "hp": 250,
+                  "maxHp": 250,
+                  "phase": 1,
+                  "state": "idle",
+                  "attack": null,
+                  "progress": 0
+                },
+                "zones": [],
+                "thorns": []
+              }
+            }
+          }
+        },
+        {
+          "origin": 1796915150574,
+          "room": "prototype-3d",
+          "debug": {
+            "phase": "ready",
+            "gray": true,
+            "low": false,
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 4.2
+            },
+            "grounded": true,
+            "facing": {
+              "x": 0,
+              "z": -1
+            },
+            "camera": [
+              1.7735411535888455,
+              7.85,
+              12.258434904047203
+            ],
+            "yawDeg": 27,
+            "clip": "Idle",
+            "kaiPose": {
+              "currentClip": "Idle",
+              "mixerTime": null,
+              "rootVisible": true,
+              "rootPosition": [
+                0,
+                0,
+                4.2
+              ],
+              "yaw": 0.6912388980384689,
+              "shotFlash": {
+                "visible": false,
+                "remainingSeconds": 0,
+                "opacity": 0,
+                "previousShots": 0
+              },
+              "actions": []
+            },
+            "elapsed": 0,
+            "falls": 0,
+            "shots": 0,
+            "checkpoint": -1,
+            "relayPowered": false,
+            "aimingAtRelay": false,
+            "finished": false
+          },
+          "hasBridge": true,
+          "bridge": {
+            "phase": "ready",
+            "room": "prototype-3d",
+            "gray": true,
+            "low": false,
+            "world": {
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 4.2
+              },
+              "velocity": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "facing": {
+                "x": 0,
+                "z": -1
+              },
+              "grounded": true,
+              "clip": "Idle",
+              "elapsed": 0,
+              "falls": 0,
+              "shots": 0,
+              "finished": false,
+              "bolts": [],
+              "route": {
+                "objective": "cross",
+                "checkpoint": -1,
+                "relayPowered": false,
+                "aimingAtRelay": false
+              },
+              "arena": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "input": "pc",
+      "room": "thorna",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "same-task Kai snapshot reads do not advance or mutate actor state",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state",
+        "OhMyGame bridge absent without opt-in"
+      ],
+      "errors": [],
+      "initialKai": {
+        "currentClip": "Idle",
+        "mixerTime": 0.11329999999999996,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          3.7
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.11329999999999996,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          }
+        ]
+      },
+      "shot": {
+        "currentClip": "Shoot",
+        "mixerTime": 1.7967000000000013,
+        "rootVisible": true,
+        "rootPosition": [
+          -0.719722222222222,
+          0,
+          2.4763390061651522
+        ],
+        "yaw": -2.6179938779914944,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 1
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.16,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Run",
+            "time": 0.32,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0.36666667461395264,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0.4000000059604645,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0.23333333432674408,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0.16,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          }
+        ]
+      },
+      "pause": {
+        "before": {
+          "currentClip": "Run",
+          "mixerTime": 2.0534000000000012,
+          "rootVisible": true,
+          "rootPosition": [
+            -2.090555555555554,
+            0,
+            0.05318263695155789
+          ],
+          "yaw": -2.6179938779914944,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 1
+          },
+          "actions": [
+            {
+              "clip": "Idle",
+              "time": 0.16,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            },
+            {
+              "clip": "Run",
+              "time": 0.08,
+              "effectiveWeight": 0.9411774277687073,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Jump",
+              "time": 0.36666667461395264,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Fall",
+              "time": 0.4000000059604645,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Land",
+              "time": 0.23333333432674408,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Dash",
+              "time": 0.24,
+              "effectiveWeight": 0.058822594583034515,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot",
+              "time": 0.2666666805744171,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            }
+          ]
+        },
+        "after": {
+          "currentClip": "Run",
+          "mixerTime": 2.0534000000000012,
+          "rootVisible": true,
+          "rootPosition": [
+            -2.090555555555554,
+            0,
+            0.05318263695155789
+          ],
+          "yaw": -2.6179938779914944,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 1
+          },
+          "actions": [
+            {
+              "clip": "Idle",
+              "time": 0.16,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            },
+            {
+              "clip": "Run",
+              "time": 0.08,
+              "effectiveWeight": 0.9411774277687073,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Jump",
+              "time": 0.36666667461395264,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Fall",
+              "time": 0.4000000059604645,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Land",
+              "time": 0.23333333432674408,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Dash",
+              "time": 0.24,
+              "effectiveWeight": 0.058822594583034515,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot",
+              "time": 0.2666666805744171,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            }
+          ]
+        }
+      },
+      "retry": {
+        "currentClip": "Idle",
+        "mixerTime": 2.4534000000000016,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          3.7
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.16,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0,
+            "effectiveWeight": 0.0588226243853569,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          }
+        ]
+      }
+    },
+    {
+      "input": "pc",
+      "room": "thorna",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "same-task Kai snapshot reads do not advance or mutate actor state",
+        "pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state",
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation"
+      ],
+      "errors": [],
+      "initialKai": {
+        "currentClip": "Idle",
+        "mixerTime": null,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          3.7
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": []
+      },
+      "pause": {
+        "before": {
+          "currentClip": "Idle",
+          "mixerTime": null,
+          "rootVisible": true,
+          "rootPosition": [
+            0,
+            0,
+            3.7
+          ],
+          "yaw": 3.141592653589793,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 0
+          },
+          "actions": []
+        },
+        "after": {
+          "currentClip": "Idle",
+          "mixerTime": null,
+          "rootVisible": true,
+          "rootPosition": [
+            0,
+            0,
+            3.7
+          ],
+          "yaw": 3.141592653589793,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 0
+          },
+          "actions": []
+        }
+      },
+      "retry": {
+        "currentClip": "Idle",
+        "mixerTime": null,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          3.7
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": []
+      }
+    },
+    {
+      "input": "touch",
+      "room": "station",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "same-task Kai snapshot reads do not advance or mutate actor state",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state",
+        "OhMyGame bridge absent without opt-in"
+      ],
+      "errors": [],
+      "initialKai": {
+        "currentClip": "Idle",
+        "mixerTime": 0.11320000000000005,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          4.2
+        ],
+        "yaw": 0.6912388980384689,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.11320000000000005,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          }
+        ]
+      },
+      "shot": {
+        "currentClip": "Shoot",
+        "mixerTime": 2.557999999999908,
+        "rootVisible": true,
+        "rootPosition": [
+          -0.8809795986319219,
+          0,
+          2.493001234219496
+        ],
+        "yaw": 3.612831551617254,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 1
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.3615999999999067,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Run",
+            "time": 0.40669999999999984,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0.36666667461395264,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0.4000000059604645,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0.23333333432674408,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0.1299000000000001,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          }
+        ]
+      },
+      "pause": {
+        "before": {
+          "currentClip": "Idle",
+          "mixerTime": 3.1546999999999077,
+          "rootVisible": true,
+          "rootPosition": [
+            -2.2231505574056594,
+            0,
+            -0.7846241951219753
+          ],
+          "yaw": 3.6128315516282616,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 1
+          },
+          "actions": [
+            {
+              "clip": "Idle",
+              "time": 0.08,
+              "effectiveWeight": 0.9411773085594177,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run",
+              "time": 0.26339999999999963,
+              "effectiveWeight": 0.058822691440582275,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Jump",
+              "time": 0.36666667461395264,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Fall",
+              "time": 0.4000000059604645,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Land",
+              "time": 0.23333333432674408,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Dash",
+              "time": 0.30000001192092896,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Shoot",
+              "time": 0.2666666805744171,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            }
+          ]
+        },
+        "after": {
+          "currentClip": "Idle",
+          "mixerTime": 3.1546999999999077,
+          "rootVisible": true,
+          "rootPosition": [
+            -2.2231505574056594,
+            0,
+            -0.7846241951219753
+          ],
+          "yaw": 3.6128315516282616,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 1
+          },
+          "actions": [
+            {
+              "clip": "Idle",
+              "time": 0.08,
+              "effectiveWeight": 0.9411773085594177,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run",
+              "time": 0.26339999999999963,
+              "effectiveWeight": 0.058822691440582275,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Jump",
+              "time": 0.36666667461395264,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Fall",
+              "time": 0.4000000059604645,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Land",
+              "time": 0.23333333432674408,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Dash",
+              "time": 0.30000001192092896,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Shoot",
+              "time": 0.2666666805744171,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            }
+          ]
+        }
+      },
+      "retry": {
+        "currentClip": "Idle",
+        "mixerTime": 3.660499999999815,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          4.2
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.22919999999990703,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          }
+        ]
+      }
+    },
+    {
+      "input": "touch",
+      "room": "station",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "same-task Kai snapshot reads do not advance or mutate actor state",
+        "pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state",
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation"
+      ],
+      "errors": [],
+      "initialKai": {
+        "currentClip": "Idle",
+        "mixerTime": null,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          4.2
+        ],
+        "yaw": 0.6912388980384689,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": []
+      },
+      "pause": {
+        "before": {
+          "currentClip": "Idle",
+          "mixerTime": null,
+          "rootVisible": true,
+          "rootPosition": [
+            0,
+            0,
+            4.2
+          ],
+          "yaw": 3.141592653589793,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 0
+          },
+          "actions": []
+        },
+        "after": {
+          "currentClip": "Idle",
+          "mixerTime": null,
+          "rootVisible": true,
+          "rootPosition": [
+            0,
+            0,
+            4.2
+          ],
+          "yaw": 3.141592653589793,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 0
+          },
+          "actions": []
+        }
+      },
+      "retry": {
+        "currentClip": "Idle",
+        "mixerTime": null,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          4.2
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": []
+      }
+    },
+    {
+      "input": "touch",
+      "room": "thorna",
+      "gray": false,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "same-task Kai snapshot reads do not advance or mutate actor state",
+        "move + jump while holding direction, land without fall",
+        "shoot, dash",
+        "pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state",
+        "OhMyGame bridge absent without opt-in"
+      ],
+      "errors": [],
+      "initialKai": {
+        "currentClip": "Idle",
+        "mixerTime": 0.08,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          3.7
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.08,
+            "effectiveWeight": 0.9411764740943909,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          }
+        ]
+      },
+      "shot": {
+        "currentClip": "Shoot",
+        "mixerTime": 2.6302000000000016,
+        "rootVisible": true,
+        "rootPosition": [
+          -1.1163398292992215,
+          0,
+          1.785879402361839
+        ],
+        "yaw": 3.6651914291851937,
+        "shotFlash": {
+          "visible": true,
+          "remainingSeconds": 0.009999999999999995,
+          "opacity": 0.11111111111111106,
+          "previousShots": 1
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.1933000000000002,
+            "effectiveWeight": 0.058823782950639725,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0.48000000000000004,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0.36666667461395264,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0.4000000059604645,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0.23333333432674408,
+            "effectiveWeight": 0,
+            "enabled": false,
+            "paused": true,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0.08,
+            "effectiveWeight": 0.9411762356758118,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          }
+        ]
+      },
+      "pause": {
+        "before": {
+          "currentClip": "Idle",
+          "mixerTime": 3.5102000000000024,
+          "rootVisible": true,
+          "rootPosition": [
+            -2.6330064959658874,
+            0,
+            -1.3631471931639472
+          ],
+          "yaw": 3.665191429188092,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 2
+          },
+          "actions": [
+            {
+              "clip": "Idle",
+              "time": 0.16,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run",
+              "time": 0.4,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            },
+            {
+              "clip": "Jump",
+              "time": 0.36666667461395264,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Fall",
+              "time": 0.4000000059604645,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Land",
+              "time": 0.23333333432674408,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Dash",
+              "time": 0.30000001192092896,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Shoot",
+              "time": 0.2666666805744171,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            }
+          ]
+        },
+        "after": {
+          "currentClip": "Idle",
+          "mixerTime": 3.5102000000000024,
+          "rootVisible": true,
+          "rootPosition": [
+            -2.6330064959658874,
+            0,
+            -1.3631471931639472
+          ],
+          "yaw": 3.665191429188092,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 2
+          },
+          "actions": [
+            {
+              "clip": "Idle",
+              "time": 0.16,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run",
+              "time": 0.4,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": false,
+              "running": false
+            },
+            {
+              "clip": "Jump",
+              "time": 0.36666667461395264,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Fall",
+              "time": 0.4000000059604645,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Land",
+              "time": 0.23333333432674408,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Dash",
+              "time": 0.30000001192092896,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            },
+            {
+              "clip": "Shoot",
+              "time": 0.2666666805744171,
+              "effectiveWeight": 0,
+              "enabled": false,
+              "paused": true,
+              "running": false
+            }
+          ]
+        }
+      },
+      "retry": {
+        "currentClip": "Idle",
+        "mixerTime": 4.213500000000003,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          3.7
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": [
+          {
+            "clip": "Idle",
+            "time": 0.3033000000000002,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Jump",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Fall",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Land",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Dash",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          },
+          {
+            "clip": "Shoot",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": false
+          }
+        ]
+      }
+    },
+    {
+      "input": "touch",
+      "room": "thorna",
+      "gray": true,
+      "status": "PASS",
+      "checks": [
+        "boot, room, camera, quality, favicon",
+        "same-task Kai snapshot reads do not advance or mutate actor state",
+        "pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state",
+        "OhMyGame snapshot matches ready/playing/pause/retry simulation"
+      ],
+      "errors": [],
+      "initialKai": {
+        "currentClip": "Idle",
+        "mixerTime": null,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          3.7
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": []
+      },
+      "pause": {
+        "before": {
+          "currentClip": "Idle",
+          "mixerTime": null,
+          "rootVisible": true,
+          "rootPosition": [
+            0,
+            0,
+            3.7
+          ],
+          "yaw": 3.141592653589793,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 0
+          },
+          "actions": []
+        },
+        "after": {
+          "currentClip": "Idle",
+          "mixerTime": null,
+          "rootVisible": true,
+          "rootPosition": [
+            0,
+            0,
+            3.7
+          ],
+          "yaw": 3.141592653589793,
+          "shotFlash": {
+            "visible": false,
+            "remainingSeconds": 0,
+            "opacity": 0,
+            "previousShots": 0
+          },
+          "actions": []
+        }
+      },
+      "retry": {
+        "currentClip": "Idle",
+        "mixerTime": null,
+        "rootVisible": true,
+        "rootPosition": [
+          0,
+          0,
+          3.7
+        ],
+        "yaw": 3.141592653589793,
+        "shotFlash": {
+          "visible": false,
+          "remainingSeconds": 0,
+          "opacity": 0,
+          "previousShots": 0
+        },
+        "actions": []
+      }
+    }
+  ],
+  "finishedAt": "2026-12-10T15:06:29.460Z"
+}

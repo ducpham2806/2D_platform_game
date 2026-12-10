@@ -42,7 +42,7 @@ const report = {
     .match(/name="cv-thorna-arena-artifact-sha256" content="([^"]+)"/)?.[1],
   startedAt: new Date().toISOString(),
   scope:
-    'Short browser smoke: real controls, two rooms, pause/retry, gray fallback. No full-route, human-play or device-performance claim.',
+    'Short built-browser smoke: real controls, two rooms, copied Kai diagnostics, pause/retry, full-document room links and gray fallback. No full-route, teardown, human-play or device-performance claim.',
   cases: [],
 };
 const server = await preview({
@@ -88,6 +88,37 @@ try {
           result.errors.push(`Request: ${request.url()} ${request.failure()?.errorText}`),
         );
         const bridgePhases = new Set();
+        const checkKai = (kai) => {
+          assert.ok(kai, 'Debug Kai pose must be available');
+          assert.equal(typeof kai.rootVisible, 'boolean');
+          assert.equal(kai.rootPosition.length, 3);
+          for (const value of [...kai.rootPosition, kai.yaw]) assert.ok(Number.isFinite(value));
+          assert.equal(typeof kai.shotFlash.visible, 'boolean');
+          assert.ok(kai.shotFlash.remainingSeconds >= 0);
+          assert.ok(kai.shotFlash.opacity >= 0 && kai.shotFlash.opacity <= 1);
+          assert.ok(Number.isInteger(kai.shotFlash.previousShots));
+          if (gray) {
+            assert.equal(kai.mixerTime, null);
+            assert.deepEqual(kai.actions, []);
+          } else {
+            assert.ok(Number.isFinite(kai.mixerTime));
+            assert.deepEqual(kai.actions.map((action) => action.clip).sort(), [
+              'Dash',
+              'Fall',
+              'Idle',
+              'Jump',
+              'Land',
+              'Run',
+              'Shoot',
+            ]);
+            for (const action of kai.actions) {
+              assert.ok(Number.isFinite(action.time));
+              assert.ok(Number.isFinite(action.effectiveWeight));
+              for (const key of ['enabled', 'paused', 'running'])
+                assert.equal(typeof action[key], 'boolean');
+            }
+          }
+        };
         const snap = async () => {
           // Read both synchronously in one browser task so a frame cannot run between them.
           const observed = await page.evaluate(() => ({
@@ -120,6 +151,7 @@ try {
             } else assert.equal(bridge.world.route.checkpoint, debug.checkpoint);
             bridgePhases.add(bridge.phase);
           } else assert.equal(observed.bridge, null);
+          checkKai(observed.debug.kaiPose);
           return observed.debug;
         };
         const until = (fn, arg) => page.waitForFunction(fn, arg);
@@ -138,10 +170,22 @@ try {
           assert.equal(initial.low, input === 'touch');
           assert.ok(initial.camera[1] > initial.position.y);
           assert.equal(Boolean(initial.boss), room === 'thorna');
+          result.initialKai = initial.kaiPose;
           const icon = await page.locator('link[rel="icon"]').getAttribute('href');
           assert.ok(icon, 'No favicon declared');
           assert.equal((await context.request.get(new URL(icon, base).href)).status(), 200);
           result.checks.push('boot, room, camera, quality, favicon');
+          const isolation = await page.evaluate(() => {
+            const first = window.cv3d().kaiPose;
+            const before = JSON.stringify(first);
+            first.rootPosition[0] = 999999;
+            first.shotFlash.remainingSeconds = 999999;
+            if (first.actions.length) first.actions[0].time = 999999;
+            first.actions.length = 0;
+            return { before, after: JSON.stringify(window.cv3d().kaiPose) };
+          });
+          assert.equal(isolation.after, isolation.before, 'Debug reads must be copied and pure');
+          result.checks.push('same-task Kai snapshot reads do not advance or mutate actor state');
           const activate = (locator) => (input === 'touch' ? locator.tap() : locator.click());
           await activate(page.locator('#audio-open'));
           assert.equal(
@@ -211,6 +255,7 @@ try {
             const shots = (await snap()).shots;
             await actionDown('shoot');
             await until((n) => window.cv3d().shots > n, shots);
+            result.shot = (await snap()).kaiPose;
             await actionUp('shoot');
             const dash = await snap();
             await actionDown('dash');
@@ -224,11 +269,20 @@ try {
           }
           await activate(page.locator('#pause'));
           await until(() => window.cv3d().phase === 'paused');
-          const paused = (await snap()).elapsed;
+          const paused = await snap();
           await page.waitForTimeout(180);
-          assert.equal((await snap()).elapsed, paused);
+          await until(() => window.cv3d().kaiPose.shotFlash.remainingSeconds === 0);
+          const held = await snap();
+          assert.equal(held.elapsed, paused.elapsed);
+          assert.equal(held.kaiPose.mixerTime, paused.kaiPose.mixerTime);
+          assert.deepEqual(held.kaiPose.actions, paused.kaiPose.actions);
+          assert.equal(held.kaiPose.shotFlash.remainingSeconds, 0);
+          assert.equal(held.kaiPose.shotFlash.visible, false);
+          result.pause = { before: paused.kaiPose, after: held.kaiPose };
           await activate(page.locator('#proceed'));
           await until(() => window.cv3d().phase === 'playing');
+          if (!gray)
+            await until((time) => window.cv3d().kaiPose.mixerTime > time, held.kaiPose.mixerTime);
           await activate(page.locator('#pause'));
           await until(() => window.cv3d().phase === 'paused');
           await activate(page.locator('#restart'));
@@ -241,23 +295,75 @@ try {
           assert.equal(retry.falls, 0);
           assert.deepEqual(retry.position, initial.position);
           if (room === 'thorna') assert.equal(retry.playerHp, initial.playerHp);
-          result.checks.push('pause freezes time, resume, retry resets state');
+          assert.equal(retry.kaiPose.currentClip, 'Idle');
+          assert.equal(retry.kaiPose.shotFlash.remainingSeconds, 0);
+          assert.equal(retry.kaiPose.shotFlash.visible, false);
+          assert.equal(retry.kaiPose.shotFlash.previousShots, 0);
+          if (!gray) {
+            assert.ok(retry.kaiPose.actions.find((action) => action.clip === 'Idle').running);
+            assert.ok(
+              retry.kaiPose.actions.every((action) => action.clip === 'Idle' || !action.running),
+            );
+          }
+          result.retry = retry.kaiPose;
+          result.checks.push(
+            'pause freezes simulation and authored clock; flash expires; retry resets Idle/shot state',
+          );
           if (gray) {
             assert.deepEqual([...bridgePhases].sort(), ['paused', 'playing', 'ready']);
             result.checks.push('OhMyGame snapshot matches ready/playing/pause/retry simulation');
           } else result.checks.push('OhMyGame bridge absent without opt-in');
           await page.screenshot({ path: join(out, `${input}-${room}${gray ? '-gray' : ''}.png`) });
-          if (gray && input === 'pc' && room === 'station') {
-            await page.goto(`${base}?debug=1&gray=1&ohmygamePlaytest=1`);
+          if (input === 'pc' && room === 'station') {
+            await page.goto(`${base}?${query}`);
             await until(() => window.cv3d?.().phase === 'ready');
+            let previousOrigin = await page.evaluate(() => performance.timeOrigin);
+            result.navigation = [];
             for (const targetRoom of ['thorna-arena', 'prototype-3d']) {
-              await page.locator('#room-switch').click();
-              await until(() => window.__OHMYGAME_PLAYTEST__?.snapshot().phase === 'ready');
-              const switched = await page.evaluate(() => window.__OHMYGAME_PLAYTEST__.snapshot());
+              await Promise.all([
+                page.waitForEvent('domcontentloaded'),
+                page.locator('#room-switch').click(),
+              ]);
+              await until(
+                () =>
+                  window.cv3d?.().phase === 'ready' && window.cv3d().kaiPose.currentClip === 'Idle',
+              );
+              const switched = await page.evaluate(() => ({
+                origin: performance.timeOrigin,
+                room:
+                  new URL(location.href).searchParams.get('arena') === 'thorna'
+                    ? 'thorna-arena'
+                    : 'prototype-3d',
+                debug: window.cv3d(),
+                hasBridge: '__OHMYGAME_PLAYTEST__' in window,
+                bridge: window.__OHMYGAME_PLAYTEST__?.snapshot() ?? null,
+              }));
+              assert.notEqual(switched.origin, previousOrigin, 'Room link creates a new document');
+              previousOrigin = switched.origin;
               assert.equal(switched.room, targetRoom);
-              assert.equal(switched.gray, true);
+              assert.equal(switched.debug.gray, gray);
+              assert.equal(switched.debug.shots, 0);
+              checkKai(switched.debug.kaiPose);
+              assert.equal(switched.debug.kaiPose.currentClip, 'Idle');
+              assert.equal(switched.debug.kaiPose.shotFlash.visible, false);
+              assert.equal(switched.debug.kaiPose.shotFlash.previousShots, 0);
+              assert.equal(switched.hasBridge, gray);
+              if (gray) {
+                assert.equal(switched.bridge.room, targetRoom);
+                assert.equal(switched.bridge.gray, true);
+              }
+              result.navigation.push(switched);
             }
-            result.checks.push('OhMyGame bridge survives real room links in both directions');
+            result.checks.push(
+              'real room links create fresh documents/actors in both directions; bridge opt-in preserved',
+            );
+            await page.goto(base);
+            await until(() => document.body.dataset.phase === 'ready');
+            assert.equal(await page.evaluate(() => 'cv3d' in window), false);
+            assert.equal(await page.evaluate(() => '__OHMYGAME_PLAYTEST__' in window), false);
+            result.checks.push(
+              'ordinary URL exposes neither debug Kai snapshot nor OhMyGame bridge',
+            );
           }
           assert.deepEqual(result.errors, [], 'Browser errors');
           result.status = 'PASS';

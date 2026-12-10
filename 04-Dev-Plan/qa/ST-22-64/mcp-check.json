@@ -1,0 +1,45 @@
+{
+  "status": "BLOCKED_APP_COULD_NOT_START",
+  "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "server": {
+    "name": "ohmygame-studio",
+    "version": "1"
+  },
+  "toolNames": [
+    "open_project",
+    "get_project",
+    "canvas_check",
+    "game_use"
+  ],
+  "results": {
+    "open_project": {
+      "content": [
+        {
+          "type": "text",
+          "text": "OhMyGame could not be started. Open the OhMyGame app and try again."
+        }
+      ],
+      "isError": true
+    },
+    "get_project": {
+      "content": [
+        {
+          "type": "text",
+          "text": "OhMyGame could not be started. Open the OhMyGame app and try again."
+        }
+      ],
+      "isError": true
+    },
+    "canvas_check": {
+      "content": [
+        {
+          "type": "text",
+          "text": "OhMyGame could not be started. Open the OhMyGame app and try again."
+        }
+      ],
+      "isError": true
+    }
+  },
+  "processExitCode": 0,
+  "note": "Process exit0 is not tool success; native project/canvas validation passed separately. No generation called."
+}

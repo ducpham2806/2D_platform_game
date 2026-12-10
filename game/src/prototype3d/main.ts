@@ -129,6 +129,7 @@ function configureRoomLink() {
   if (!arenaMode) query.set('arena', 'thorna');
   if (gray) query.set('gray', '1');
   if (low) query.set('q', 'low');
+  if (params.get('debug') === '1') query.set('debug', '1');
   if (params.get('ohmygamePlaytest') === '1') query.set('ohmygamePlaytest', '1');
   roomSwitch.href = query.size ? `?${query}` : './';
   if (!arenaMode) return;
@@ -593,6 +594,7 @@ async function boot() {
             camera: view?.camera.position.toArray(),
             yawDeg: config.camera.yawDeg,
             clip: w.clip,
+            kaiPose: view?.kaiSnapshot,
             elapsed: w.elapsed,
             falls: w.falls,
             shots: w.shots,

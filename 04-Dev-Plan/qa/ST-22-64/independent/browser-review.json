@@ -1,0 +1,187 @@
+{
+  "status": "PASS",
+  "reportFile": "browser/report.json",
+  "reportSha256": "732b406a2ad909929fcc7d3b846d1e40b8ce3ab863222e5ef31eb09874203858",
+  "indexSha256": "c2eab0f737c8e2f53ffa793a25b2f78906a0d074ee017f5fee1503ac16e62b9b",
+  "sourceHarnessSha256": "0e836fc078fc1dbb025b8b5f0fed3d3da8689e6494f6e84fcf24727a134e08ad",
+  "cases": [
+    {
+      "id": "pc-station",
+      "status": "PASS",
+      "checkCount": 8,
+      "authoredClockEqual": true,
+      "actionStateEqual": true,
+      "pauseCueBefore": 0,
+      "pauseCueAfter": 0,
+      "retryMixerTime": 2.5067000000000017,
+      "retryIdleLocalTime": 0.16,
+      "navigation": [
+        {
+          "room": "thorna-arena",
+          "timeOrigin": 1796915142642.7,
+          "mixerTime": 0.08,
+          "hasBridge": false
+        },
+        {
+          "room": "prototype-3d",
+          "timeOrigin": 1796915144722.4,
+          "mixerTime": 0.11339999999999997,
+          "hasBridge": false
+        }
+      ]
+    },
+    {
+      "id": "pc-station-gray",
+      "status": "PASS",
+      "checkCount": 6,
+      "authoredClockEqual": true,
+      "actionStateEqual": true,
+      "pauseCueBefore": 0,
+      "pauseCueAfter": 0,
+      "retryMixerTime": null,
+      "retryIdleLocalTime": null,
+      "navigation": [
+        {
+          "room": "thorna-arena",
+          "timeOrigin": 1796915149739.5,
+          "mixerTime": null,
+          "hasBridge": true
+        },
+        {
+          "room": "prototype-3d",
+          "timeOrigin": 1796915150574,
+          "mixerTime": null,
+          "hasBridge": true
+        }
+      ]
+    },
+    {
+      "id": "pc-thorna",
+      "status": "PASS",
+      "checkCount": 6,
+      "authoredClockEqual": true,
+      "actionStateEqual": true,
+      "pauseCueBefore": 0,
+      "pauseCueAfter": 0,
+      "retryMixerTime": 2.4534000000000016,
+      "retryIdleLocalTime": 0.16,
+      "navigation": []
+    },
+    {
+      "id": "pc-thorna-gray",
+      "status": "PASS",
+      "checkCount": 4,
+      "authoredClockEqual": true,
+      "actionStateEqual": true,
+      "pauseCueBefore": 0,
+      "pauseCueAfter": 0,
+      "retryMixerTime": null,
+      "retryIdleLocalTime": null,
+      "navigation": []
+    },
+    {
+      "id": "touch-station",
+      "status": "PASS",
+      "checkCount": 6,
+      "authoredClockEqual": true,
+      "actionStateEqual": true,
+      "pauseCueBefore": 0,
+      "pauseCueAfter": 0,
+      "retryMixerTime": 3.660499999999815,
+      "retryIdleLocalTime": 0.22919999999990703,
+      "navigation": []
+    },
+    {
+      "id": "touch-station-gray",
+      "status": "PASS",
+      "checkCount": 4,
+      "authoredClockEqual": true,
+      "actionStateEqual": true,
+      "pauseCueBefore": 0,
+      "pauseCueAfter": 0,
+      "retryMixerTime": null,
+      "retryIdleLocalTime": null,
+      "navigation": []
+    },
+    {
+      "id": "touch-thorna",
+      "status": "PASS",
+      "checkCount": 6,
+      "authoredClockEqual": true,
+      "actionStateEqual": true,
+      "pauseCueBefore": 0,
+      "pauseCueAfter": 0,
+      "retryMixerTime": 4.213500000000003,
+      "retryIdleLocalTime": 0.3033000000000002,
+      "navigation": []
+    },
+    {
+      "id": "touch-thorna-gray",
+      "status": "PASS",
+      "checkCount": 4,
+      "authoredClockEqual": true,
+      "actionStateEqual": true,
+      "pauseCueBefore": 0,
+      "pauseCueAfter": 0,
+      "retryMixerTime": null,
+      "retryIdleLocalTime": null,
+      "navigation": []
+    }
+  ],
+  "media": [
+    {
+      "file": "pc-station.png",
+      "sha256": "8f43b8713546c9120b4e65371689a1a9cad084040355e2653c6d3300969aa293",
+      "visuallyOpened": true,
+      "observed": "Paused after retry; initial HUD counters and correct room visible; authored Kai for model mode or capsule fallback for gray. Overlay obscures part of actor. No active flash or continuous motion/art acceptance claim."
+    },
+    {
+      "file": "pc-station-gray.png",
+      "sha256": "f33f7adb07d84b86f0fcb083e4deb208b11ee783031739bf7dcfaa729ac15d41",
+      "visuallyOpened": true,
+      "observed": "Paused after retry; initial HUD counters and correct room visible; authored Kai for model mode or capsule fallback for gray. Overlay obscures part of actor. No active flash or continuous motion/art acceptance claim."
+    },
+    {
+      "file": "pc-thorna.png",
+      "sha256": "36e03ecc2e47d728767b23d58f07cd22071bf52f0c6980f7189019cb8311288f",
+      "visuallyOpened": true,
+      "observed": "Paused after retry; initial HUD counters and correct room visible; authored Kai for model mode or capsule fallback for gray. Overlay obscures part of actor. No active flash or continuous motion/art acceptance claim."
+    },
+    {
+      "file": "pc-thorna-gray.png",
+      "sha256": "a4030aa95982fdd7da7db1d419604bdbd6e8582337808b0c781d0613bd98a717",
+      "visuallyOpened": true,
+      "observed": "Paused after retry; initial HUD counters and correct room visible; authored Kai for model mode or capsule fallback for gray. Overlay obscures part of actor. No active flash or continuous motion/art acceptance claim."
+    },
+    {
+      "file": "touch-station.png",
+      "sha256": "126282328e89f80803305b057432fb0b6826df8441871977929a5f8aad6568ce",
+      "visuallyOpened": true,
+      "observed": "Paused after retry; initial HUD counters and correct room visible; authored Kai for model mode or capsule fallback for gray. Overlay obscures part of actor. No active flash or continuous motion/art acceptance claim."
+    },
+    {
+      "file": "touch-station-gray.png",
+      "sha256": "3681ef7c8a1de7d9d9a79ebdd779a14364cb5e4b0d00f9c588199c05c26ef24f",
+      "visuallyOpened": true,
+      "observed": "Paused after retry; initial HUD counters and correct room visible; authored Kai for model mode or capsule fallback for gray. Overlay obscures part of actor. No active flash or continuous motion/art acceptance claim."
+    },
+    {
+      "file": "touch-thorna.png",
+      "sha256": "7205831159d179a17d27a692b4fc45de6ecd39e568ab9cce4485b3c44826feca",
+      "visuallyOpened": true,
+      "observed": "Paused after retry; initial HUD counters and correct room visible; authored Kai for model mode or capsule fallback for gray. Overlay obscures part of actor. No active flash or continuous motion/art acceptance claim."
+    },
+    {
+      "file": "touch-thorna-gray.png",
+      "sha256": "ae97e29f8c6c38235b7c64467adb303bf2f3eca1fadea931454ab495f7c390ee",
+      "visuallyOpened": true,
+      "observed": "Paused after retry; initial HUD counters and correct room visible; authored Kai for model mode or capsule fallback for gray. Overlay obscures part of actor. No active flash or continuous motion/art acceptance claim."
+    }
+  ],
+  "limits": [
+    "All eight pause-before flash lifetimes were already zero; active flash decay during paused authored clocks is demonstrated by Node/GLB tests, not this browser sample.",
+    "Four room-link hops across two PC modes demonstrate distinct document clocks and fresh initialization; no old document uncache/GPU/BFcache claim.",
+    "Screenshots are post-retry paused stills; no continuous motion, concept correctness or human/G1 acceptance.",
+    "Report commit records the base commit; the built working-tree artifact is pinned by index hash and reviewed runtime source hashes."
+  ]
+}

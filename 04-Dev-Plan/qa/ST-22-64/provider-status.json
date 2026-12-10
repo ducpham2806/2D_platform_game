@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-10T15:04:19.835772+00:00",
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "exitCode": 7,
+  "status": "UNAVAILABLE_NOT_VERIFIED",
+  "error": "curl: (7) Failed to connect to 127.0.0.1 port 43110 after 1 ms: Could not connect to server",
+  "generationSubmitted": false,
+  "balanceQueried": false,
+  "purchaseMade": false,
+  "note": "No current login/credit/model task state is inferred from an unreachable catalog."
+}
