@@ -1,0 +1,63 @@
+{
+  "status": "PASS_FINITE_CANDIDATE_CHECKS",
+  "modelMotionStatus": "DRAFT_NOT_C1_ART_RUNTIME_G1_ACCEPTED",
+  "baseCommit": "d61aacb970493168eec0ec3ed8025182ba052f89",
+  "files": [
+    "single-rig-velocity-carry-session.mjs",
+    "single-rig-velocity-carry-scenarios.json",
+    "run-velocity-carry-study.mjs",
+    "README.md",
+    "velocity-carry-audit.json",
+    "velocity-carry-poses.csv.gz",
+    "velocity-carry-metrics.csv.gz",
+    "velocity-carry-trajectories.csv.gz",
+    "verification.json",
+    "DELIVERABLES.json",
+    "SHA256SUMS"
+  ],
+  "sourceFiles": [
+    "single-rig-velocity-carry-session.mjs",
+    "single-rig-velocity-carry-scenarios.json",
+    "run-velocity-carry-study.mjs",
+    "README.md"
+  ],
+  "qaFiles": [
+    "velocity-carry-audit.json",
+    "velocity-carry-poses.csv.gz",
+    "velocity-carry-metrics.csv.gz",
+    "velocity-carry-trajectories.csv.gz",
+    "verification.json"
+  ],
+  "reproduce": [
+    "node",
+    "run-velocity-carry-study.mjs",
+    "REPO",
+    "EXTERNAL_OUTPUT"
+  ],
+  "factoryExport": "createSingleRigVelocityCarrySession",
+  "counts": {
+    "coreCategories": 22,
+    "verificationCategories": 3,
+    "scenarios": 10,
+    "seamsPerVariant": 19,
+    "stepsPerSeam": 4,
+    "pairedPoseRows": 912,
+    "pairedMetricRows": 912,
+    "trajectoryRows": 131
+  },
+  "limits": [
+    "Estimatorh equals finest retained diagnostic h; not an analytic or C1 proof",
+    "Default does not improve at finest retained step; no nonzero-limit claim",
+    "Finite clean witness reductions cost sampled arc deviations up to145.577mm",
+    "SourceRunkey cusp and nativeRun vector baselines retained",
+    "No source67/69/GLB/runtime changes; no provider or purchase"
+  ],
+  "completedBridgeFix": {
+    "helperSha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+    "retains": "Already held captured pose/angular rate; source shot age determines negative sample bridge age",
+    "newHistoryOrMixer": false,
+    "extraProfileOrCategory": false,
+    "fixtures": "Existing category15 extended atT andT+1e-8",
+    "limits": "Finite historical-left bookkeeping fix, no C1 proof; ten-profile metrics unchanged"
+  }
+}

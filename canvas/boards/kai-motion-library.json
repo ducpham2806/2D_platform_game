@@ -1346,6 +1346,45 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-69/README.md"
       }
+    },
+    {
+      "id": "unit-k-single-rig-velocity70-early",
+      "type": "asset",
+      "title": "Velocity70 · early carry (DRAFT)",
+      "description": "Ảnh đã mở: candidate giữ một rig/2mixers, cannon tay phải tiếp outgoingrate trong bridge. Early frame.3667, bodyRun. Không modelproduction hoặc C1/art/G1 acceptance.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity70-early",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity70-paused",
+      "type": "asset",
+      "title": "Velocity70 · pause +muzzleburst (DRAFT)",
+      "description": "Ảnh đã mở: authoredclock.42/carryage.04 giữ khi pause; burstcyan tại nòng, FX clock.4333 tiếp. Candidatep3 riêng, không runtime hoặc art/G1.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity70-paused",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity70-tradeoff",
+      "type": "asset",
+      "title": "Velocity70 · finite gap /trajectory trade-off",
+      "description": "Đồ thị đã mở từ raw: ba selected clean cut gaps giảm theo4h, đi kèm arcdeviation mẫu rapid145.577mm. Estimatorh trùng finesth, không C1 proof hoặc qualitythreshold.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity70-tradeoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-velocity70-qa",
+      "type": "file",
+      "title": "ST70 · integratedtaper3 candidate QA (DRAFT)",
+      "description": "Fresh numeric/source/lifecycle and pairedPC/touch review, with trajectory trade-off and G1 limits.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-70/README.md"
+      }
     }
   ],
   "edges": []

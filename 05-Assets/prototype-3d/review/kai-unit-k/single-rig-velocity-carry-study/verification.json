@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "23 all4outputs byte-identical repeat; control=frozen69, ten-profile numeric metrics unchanged by completed-bridge fix",
+      "status": "PASS",
+      "hashes": {
+        "velocity-carry-audit.json": "ad5163f61e230b62c87986e203d6905fcb3a57db83cd227b8614d9fda6d62f24",
+        "velocity-carry-poses.csv.gz": "660061c656e2894309c8d94b74b9d6d0db8f06b1666f95dcebdb5c4d38992190",
+        "velocity-carry-metrics.csv.gz": "7f25db3fbefc5f99aac292a5827a6cbb7ab66370c69e8077a04c62d170c486c3",
+        "velocity-carry-trajectories.csv.gz": "7676dc5aebfeff4126e89035b7bb71954b138164beaf430e01f381c4aed4e1a8"
+      }
+    },
+    {
+      "name": "24 repo/root/symlinkancestry/dangling/hardlink prewrite faults",
+      "status": "PASS",
+      "cases": [
+        {
+          "case": "SHOULD_NOT_EXIST_ST70",
+          "exitCode": 1,
+          "error": "Output must be separate"
+        },
+        {
+          "case": "",
+          "exitCode": 1,
+          "error": "Filesystem root forbidden"
+        },
+        {
+          "case": "out",
+          "exitCode": 1,
+          "error": "Symlink ancestry forbidden"
+        },
+        {
+          "case": "dangling",
+          "exitCode": 1,
+          "error": "Unsafe existing output target"
+        },
+        {
+          "case": "hard",
+          "exitCode": 1,
+          "error": "Unsafe existing output target"
+        }
+      ]
+    },
+    {
+      "name": "25 tampered candidate recipe/helper/frozen69 recipe prewrite faults",
+      "status": "PASS",
+      "cases": [
+        {
+          "case": "output",
+          "exitCode": 1,
+          "error": "Changed candidate recipe"
+        },
+        {
+          "case": "output",
+          "exitCode": 1,
+          "error": "Changed candidate helper"
+        },
+        {
+          "case": "fake-output",
+          "exitCode": 1,
+          "error": "Changed frozen69 recipe"
+        }
+      ]
+    }
+  ],
+  "groupCount": 3,
+  "aggregateCoreAndVerificationCategories": 25,
+  "completedBridgeFix": {
+    "sampledBoundaryFixtures": 2,
+    "maxStoredVsActualHistoricalLeftComponentResidualRadPerSecond": 3.411271265463256e-12,
+    "tenProfileComparisonAndTrajectorySummaryUnchanged": true,
+    "metricGzipUnchanged": true
+  },
+  "note": "12 shared categories each exercised on control/candidate plus10candidate-specific categories and3guard/repro categories. Not art/C1/G1 approval."
+}

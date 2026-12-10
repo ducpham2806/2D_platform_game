@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "outputHashes": [
+    {
+      "file": "velocity-carry-audit.json",
+      "sha256": "ad5163f61e230b62c87986e203d6905fcb3a57db83cd227b8614d9fda6d62f24",
+      "parentByteIdenticalToWorker": true
+    },
+    {
+      "file": "velocity-carry-poses.csv.gz",
+      "sha256": "660061c656e2894309c8d94b74b9d6d0db8f06b1666f95dcebdb5c4d38992190",
+      "parentByteIdenticalToWorker": true
+    },
+    {
+      "file": "velocity-carry-metrics.csv.gz",
+      "sha256": "7f25db3fbefc5f99aac292a5827a6cbb7ab66370c69e8077a04c62d170c486c3",
+      "parentByteIdenticalToWorker": true
+    },
+    {
+      "file": "velocity-carry-trajectories.csv.gz",
+      "sha256": "7676dc5aebfeff4126e89035b7bb71954b138164beaf430e01f381c4aed4e1a8",
+      "parentByteIdenticalToWorker": true
+    }
+  ],
+  "method": "Run fixedfinalhelper92c0/config/CLI unchanged againstfrozen67/69, externaloutput only",
+  "independentReviewReproduction": [
+    {
+      "audit": "core-report.json",
+      "status": "PASS_FINITE_INDEPENDENT_REVIEW",
+      "groups": 23,
+      "allStatsMatchReviewer": true,
+      "allGroupStatusesMatchReviewer": true,
+      "reviewerReportSha256": "6ba80862a97a6a1da712cc6197c910a15d0afb46055aa389bd7319d022e8f461",
+      "parentReportSha256": "6ba80862a97a6a1da712cc6197c910a15d0afb46055aa389bd7319d022e8f461"
+    },
+    {
+      "audit": "media-report.json",
+      "status": "PASS_RETAINED_MEDIA_REVIEW",
+      "groups": 6,
+      "allStatsMatchReviewer": true,
+      "allGroupStatusesMatchReviewer": true,
+      "reviewerReportSha256": "2c9f3dec9a4b5d9fbe7cb22e43c8b3fa9fb4533c887c5d2acd29bafc07e477df",
+      "parentReportSha256": "2c9f3dec9a4b5d9fbe7cb22e43c8b3fa9fb4533c887c5d2acd29bafc07e477df"
+    }
+  ],
+  "visualReproductionLimit": "Numeric/script re-run does not perform fresh visual judgement. Parent/Reviewer looked at retained PNGs/plot; finalrecapturePNG byteidentity recorded."
+}

@@ -1,0 +1,1980 @@
+{
+  "status": "PASS_FINITE_INDEPENDENT_REVIEW",
+  "modelMotionStatus": "DRAFT_NO_C1_GLOBALC0_ART_RUNTIME_G1_ACCEPTANCE",
+  "baseCommit": "d61aacb970493168eec0ec3ed8025182ba052f89",
+  "groupCount": 23,
+  "groups": [
+    {
+      "name": "01 independent taper3/SO3/branch-anchor mathematical fixtures",
+      "status": "PASS",
+      "detail": [
+        {
+          "name": "taper3 integral endpoints, clamped range and derivative samples",
+          "status": "PASS"
+        },
+        {
+          "name": "SO3 exp/log spatial multiplication and antipodal invariance",
+          "status": "PASS"
+        },
+        {
+          "name": "quintic blend endpoint poses and finite endpoint-rate convergence",
+          "status": "PASS"
+        },
+        {
+          "name": "prediction total angle bound, zero omega and input immutability",
+          "status": "PASS"
+        },
+        {
+          "name": "separate branch anchors do not convert a jump to velocity",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "02 pinned candidate/frozen67/69/source/runtime and raw artifact integrity",
+      "status": "PASS"
+    },
+    {
+      "name": "03 ten unchanged69 profiles,19 seams and control metric parity against frozen69",
+      "status": "PASS"
+    },
+    {
+      "name": "04 every row native/source pose/captured omega and branch clocks against independent raw GLB model",
+      "status": "PASS"
+    },
+    {
+      "name": "05 all912 finite metrics/vector norms/units and nativeRun vector baselines recomputed independently",
+      "status": "PASS"
+    },
+    {
+      "name": "06 all branch source key flags match frozen69 context and no neighbouring command crossings",
+      "status": "PASS"
+    },
+    {
+      "name": "07 131 measured arc rows source-FK/visible interval coverage and protected body tradeoff",
+      "status": "PASS",
+      "detail": "Deviation is relative to frozen67 sampled trajectory, not target aim/contact/art acceptance."
+    },
+    {
+      "name": "08 selected actualGLB finest pose replay independent of retained rows",
+      "status": "PASS",
+      "detail": {
+        "poses": 228
+      }
+    },
+    {
+      "name": "09 fresh/gapped native parity, actual recursive capture and sampled cutC0",
+      "status": "PASS"
+    },
+    {
+      "name": "10 instrumented allocation: one cloned rig, two total mixers, three character actions and four source interpolants",
+      "status": "PASS"
+    },
+    {
+      "name": "11 dt0 native-cache stability and pure copied velocity/carry reads",
+      "status": "PASS"
+    },
+    {
+      "name": "12 equalclock/Number.MIN/tiny-positive/adaptive regime and fresh near-start sourceRun policy",
+      "status": "PASS"
+    },
+    {
+      "name": "13 authored pause/explicit paused trigger equals unpaused latent-time estimate while FX runs",
+      "status": "PASS"
+    },
+    {
+      "name": "14 reset retains references/global clocks, clears rate and uses reset actionphase in ghosts",
+      "status": "PASS"
+    },
+    {
+      "name": "15 invalid delta/options/constructor atomicity and independent session state",
+      "status": "PASS"
+    },
+    {
+      "name": "16 terminal idempotent disposal uncaches/detaches owned roots without shared GPU disposal",
+      "status": "PASS"
+    },
+    {
+      "name": "17 independent full inverse-bind skin oracle at selected velocity-bridge poses",
+      "status": "PASS",
+      "detail": {
+        "poses": 6,
+        "verticesPerPose": 6832,
+        "protected": 6216,
+        "armWeightedExcluded": 616
+      }
+    },
+    {
+      "name": "18 three finer holdout cut stencils separate from estimator/69 grid",
+      "status": "PASS",
+      "detail": {
+        "cases": 3,
+        "poses": 18,
+        "h": 0.000016276041666666666,
+        "note": "Finite holdout estimates, not proof of zero limiting mismatch. Analytic incoming local endpoint rate equals storedomega only when source target is locally regular."
+      }
+    },
+    {
+      "name": "19 all reported comparisons/h-series and measured finite reduction/arc caveats",
+      "status": "PASS",
+      "detail": "Default is not improved; estimatorh=finest traceh, inherited Run cusps and sampled arc deviation remain explicit."
+    },
+    {
+      "name": "20 pure output guard and owned external symlink/hardlink fault checks",
+      "status": "PASS",
+      "detail": "Protected repo paths tested through pure guard, not through mutating CLI."
+    },
+    {
+      "name": "21 independent complete CLI reproduction byte-identical in all four outputs",
+      "status": "PASS",
+      "detail": {
+        "files": 4,
+        "hashes": {
+          "velocity-carry-audit.json": "ad5163f61e230b62c87986e203d6905fcb3a57db83cd227b8614d9fda6d62f24",
+          "velocity-carry-poses.csv.gz": "660061c656e2894309c8d94b74b9d6d0db8f06b1666f95dcebdb5c4d38992190",
+          "velocity-carry-metrics.csv.gz": "7f25db3fbefc5f99aac292a5827a6cbb7ab66370c69e8077a04c62d170c486c3",
+          "velocity-carry-trajectories.csv.gz": "7676dc5aebfeff4126e89035b7bb71954b138164beaf430e01f381c4aed4e1a8"
+        }
+      }
+    },
+    {
+      "name": "22 frozen package/loaded source/root-parent/geometry/animation/runtime immutable",
+      "status": "PASS",
+      "detail": {
+        "sourceFiles": 14,
+        "packageFiles": 11
+      }
+    },
+    {
+      "name": "23 corrected exact/just-after completed bridge retrigger matches actual historical finite stencil",
+      "status": "PASS",
+      "detail": "Negative ghost offsets that land inside the completed bridge now evaluate retainedcapturedQ/Omega with authoredshotAge. ExactT/T+1e-8 storedrate matches actual historical finiteleft stencil; no new history/rig/mixer. Pre-fix nativecontinuation mismatch preserved as superseded evidence, not an open limitation/C1 claim."
+    }
+  ],
+  "stats": {
+    "poses": 912,
+    "metrics": 912,
+    "maxSourceMarkerResidualM": 1.7140287350558836e-7,
+    "maxSourceQuaternionResidual": 7.208775465450401e-9,
+    "maxNativeQuaternionResidual": 2.9180542537865506e-8,
+    "maxCapturedQuaternionResidual": 3.462027997613859e-9,
+    "maxEstimatedOmegaSourceResidualRadps": 1.3232039819399688e-7,
+    "maxStoredOmegaFormulaQuaternionResidual": 3.5630318695467622e-9,
+    "maxMetricResidual": 0,
+    "maxTrajectorySourceResidualM": 1.7140287350558836e-7,
+    "maxDirectReplayResidual": 0,
+    "maxSkinResidualM": 1.4909357853865046e-7,
+    "skinCount": 6832,
+    "protectedSkinCount": 6216,
+    "maxProtectedSkinResidualM": 1.4909357853865046e-7,
+    "maxFootSkinResidualM": 1.4312892759882345e-7
+  },
+  "results": {
+    "arcSummary": [
+      {
+        "scenario": "default",
+        "maxMuzzleDeviationM": 6.622393078113981e-8,
+        "samples": 13
+      },
+      {
+        "scenario": "early",
+        "maxMuzzleDeviationM": 0.1086954599664573,
+        "samples": 13
+      },
+      {
+        "scenario": "mid",
+        "maxMuzzleDeviationM": 6.43449917946604e-8,
+        "samples": 13
+      },
+      {
+        "scenario": "late",
+        "maxMuzzleDeviationM": 0.05446642931367154,
+        "samples": 13
+      },
+      {
+        "scenario": "shifted",
+        "maxMuzzleDeviationM": 6.6197009395845e-8,
+        "samples": 13
+      },
+      {
+        "scenario": "run-loop",
+        "maxMuzzleDeviationM": 6.6163343213832e-8,
+        "samples": 13
+      },
+      {
+        "scenario": "rapid",
+        "maxMuzzleDeviationM": 0.1455766084053868,
+        "samples": 18
+      },
+      {
+        "scenario": "recursive",
+        "maxMuzzleDeviationM": 0.12014802311279638,
+        "samples": 22
+      },
+      {
+        "scenario": "equal-time",
+        "maxMuzzleDeviationM": 6.620634510240219e-8,
+        "samples": 13
+      },
+      {
+        "scenario": "gap",
+        "maxMuzzleDeviationM": 0,
+        "samples": 0
+      }
+    ],
+    "holdout": [
+      {
+        "seam": "early-cut-1",
+        "h": 0.000016276041666666666,
+        "estimatorRequestedSeconds": 0.00006510416666666667,
+        "muzzleLeft": [
+          1.24234316181969,
+          -4.093849586881788,
+          -4.235266658158707
+        ],
+        "muzzleRight": [
+          1.2423470215674115,
+          -4.093882476847739,
+          -4.235311402576372
+        ],
+        "muzzleGapMps": 0.0000556660616968231,
+        "arms": [
+          {
+            "name": "ArmR",
+            "left": [
+              3.8365283182547456,
+              2.7043537257190753,
+              6.311554154608963
+            ],
+            "right": [
+              3.8365758593099133,
+              2.7043567042028283,
+              6.311592922157246
+            ],
+            "gapRadps": 0.00006141617125623121,
+            "storedOmega": [
+              3.8365757124494055,
+              2.7043567267008424,
+              6.311592838000474
+            ],
+            "finiteOutgoingVsStoredRadps": 0.00006125047230717,
+            "finiteIncomingVsAnalyticEndpointRadps": 1.7075283756900445e-7
+          },
+          {
+            "name": "ForearmR",
+            "left": [
+              7.464614180721413,
+              0.7843230263961126,
+              -0.11432687066991816
+            ],
+            "right": [
+              7.464670904419586,
+              0.7843221651664656,
+              -0.11433701531288053
+            ],
+            "gapRadps": 0.00005763014343020212,
+            "storedOmega": [
+              7.464670758349222,
+              0.7843221786912764,
+              -0.11433697232857862
+            ],
+            "finiteOutgoingVsStoredRadps": 0.00005747860540777096,
+            "finiteIncomingVsAnalyticEndpointRadps": 1.528630830515151e-7
+          }
+        ],
+        "slots": [
+          {
+            "slot": "minus2",
+            "time": 0.19996744791666668,
+            "Muzzle": [
+              -0.4126177326841677,
+              0.6874606908868508,
+              0.370234343784021
+            ],
+            "ArmR": [
+              0.9467363852909971,
+              -0.26381216734318275,
+              -0.18241504023652905,
+              0.02860275845977347
+            ],
+            "ForearmR": [
+              -0.3626625791598893,
+              0.10382016914982986,
+              0.018081541118902672,
+              0.9259429200792335
+            ]
+          },
+          {
+            "slot": "minus1",
+            "time": 0.19998372395833333,
+            "Muzzle": [
+              -0.4125975563823101,
+              0.6873939775959776,
+              0.370165285273763
+            ],
+            "ArmR": [
+              0.9467468223933106,
+              -0.26375719626686717,
+              -0.1824426296967456,
+              0.02858828633919256
+            ],
+            "ForearmR": [
+              -0.3626060796085817,
+              0.10382531122523876,
+              0.01808927394467859,
+              0.9259643195838851
+            ]
+          },
+          {
+            "slot": "old-anchor",
+            "time": 0.2,
+            "Muzzle": [
+              -0.41257735066231355,
+              0.6873273187213845,
+              0.3700963101859453
+            ],
+            "ArmR": [
+              0.946757248745373,
+              -0.26370223609367194,
+              -0.18247022745144825,
+              0.028573873289649578
+            ],
+            "ForearmR": [
+              -0.36254960432859895,
+              0.10383045750725084,
+              0.018097024867239762,
+              0.9259857047252988
+            ]
+          },
+          {
+            "slot": "new-anchor",
+            "time": 0.2,
+            "Muzzle": [
+              -0.41257735066231355,
+              0.6873273187213845,
+              0.3700963101859453
+            ],
+            "ArmR": [
+              0.946757248745373,
+              -0.26370223609367194,
+              -0.18247022745144825,
+              0.028573873289649578
+            ],
+            "ForearmR": [
+              -0.36254960432859895,
+              0.10383045750725084,
+              0.018097024867239762,
+              0.9259857047252988
+            ]
+          },
+          {
+            "slot": "plus1",
+            "time": 0.2000162760416667,
+            "Muzzle": [
+              -0.4125571320495167,
+              0.6872607033476215,
+              0.37002738555551307
+            ],
+            "ArmR": [
+              0.9467676657668379,
+              -0.2636472916479985,
+              -0.18249782348251012,
+              0.02855949234321065
+            ],
+            "ForearmR": [
+              -0.3624931515665404,
+              0.10383560466797033,
+              0.018104783195215284,
+              0.9260070767902859
+            ]
+          },
+          {
+            "slot": "plus2",
+            "time": 0.20003255208333334,
+            "Muzzle": [
+              -0.41253691719490126,
+              0.6871941216298756,
+              0.3699584798739357
+            ],
+            "ArmR": [
+              0.9467780746726348,
+              -0.2635923684872295,
+              -0.18252540753505825,
+              0.02854511713584773
+            ],
+            "ForearmR": [
+              -0.36243672043183894,
+              0.1038407493467608,
+              0.018112538298902574,
+              0.9260284367036088
+            ]
+          }
+        ]
+      },
+      {
+        "seam": "rapid-cut-1",
+        "h": 0.000016276041666666666,
+        "estimatorRequestedSeconds": 0.00006510416666666667,
+        "muzzleLeft": [
+          2.3952424396139804,
+          1.7706101561213927,
+          5.973113872807971
+        ],
+        "muzzleRight": [
+          2.3952569325183504,
+          1.7706199172391734,
+          5.973160632526628
+        ],
+        "muzzleGapMps": 0.000049917882430000825,
+        "arms": [
+          {
+            "name": "ArmR",
+            "left": [
+              -9.557436497643081,
+              5.000045179916101,
+              4.962711976544526
+            ],
+            "right": [
+              -9.557505246214076,
+              5.000073078966239,
+              4.962736927586636
+            ],
+            "gapRadps": 0.00007827692836841248,
+            "storedOmega": [
+              -9.55750505719367,
+              5.000072976627419,
+              4.962736613475181
+            ],
+            "finiteOutgoingVsStoredRadps": 0.00007797465927501149,
+            "finiteIncomingVsAnalyticEndpointRadps": 3.806152313711878e-7
+          },
+          {
+            "name": "ForearmR",
+            "left": [
+              1.5700558728107632,
+              2.56241847095545,
+              2.1866117916404724
+            ],
+            "right": [
+              1.5700580562050617,
+              2.562434176504187,
+              2.1866247847871665
+            ],
+            "gapRadps": 0.000020500081287900392,
+            "storedOmega": [
+              1.570057752755723,
+              2.562434102640904,
+              2.186624812891145
+            ],
+            "finiteOutgoingVsStoredRadps": 0.000020431268983350192,
+            "finiteIncomingVsAnalyticEndpointRadps": 3.135715538749725e-7
+          }
+        ],
+        "slots": [
+          {
+            "slot": "minus2",
+            "time": 0.33996744791666667,
+            "Muzzle": [
+              -0.45011666917838605,
+              0.7012376512414781,
+              0.2609011539982684
+            ],
+            "ArmR": [
+              -0.9521936014826934,
+              0.2274416409089117,
+              0.2039232603084425,
+              0.003598591175353244
+            ],
+            "ForearmR": [
+              -0.3258538036575839,
+              0.10393171120360502,
+              0.0225939415063297,
+              0.9394184441957318
+            ]
+          },
+          {
+            "slot": "minus1",
+            "time": 0.3399837239583334,
+            "Muzzle": [
+              -0.4500776650167053,
+              0.7012663776283744,
+              0.26099824804807104
+            ],
+            "ArmR": [
+              -0.9521947781717313,
+              0.2274191312328161,
+              0.20394446357996426,
+              0.00350708163560403
+            ],
+            "ForearmR": [
+              -0.3258431001528007,
+              0.10394521791935664,
+              0.022618766448449335,
+              0.9394200650379257
+            ]
+          },
+          {
+            "slot": "old-anchor",
+            "time": 0.34,
+            "Muzzle": [
+              -0.45003867358564575,
+              0.7012951654404574,
+              0.2610954251648543
+            ],
+            "ArmR": [
+              -0.9521959370598677,
+              0.22739665943411755,
+              0.2039656624349751,
+              0.0034155445546280305
+            ],
+            "ForearmR": [
+              -0.3258324487154923,
+              0.10395872173463347,
+              0.02264360116535873,
+              0.9394216669312517
+            ]
+          },
+          {
+            "slot": "new-anchor",
+            "time": 0.34,
+            "Muzzle": [
+              -0.45003867358564575,
+              0.7012951654404574,
+              0.2610954251648543
+            ],
+            "ArmR": [
+              -0.9521959370598677,
+              0.22739665943411755,
+              0.2039656624349751,
+              0.0034155445546280305
+            ],
+            "ForearmR": [
+              -0.3258324487154923,
+              0.10395872173463347,
+              0.02264360116535873,
+              0.9394216669312517
+            ]
+          },
+          {
+            "slot": "plus1",
+            "time": 0.3400162760416667,
+            "Muzzle": [
+              -0.44999969598511136,
+              0.7013239907884281,
+              0.2611926215284138
+            ],
+            "ArmR": [
+              -0.9521970823711735,
+              0.2273742100058251,
+              0.2039868539062919,
+              0.003324011691203787
+            ],
+            "ForearmR": [
+              -0.325821825320215,
+              0.10397222138957855,
+              0.02266843584814935,
+              0.9394232585872985
+            ]
+          },
+          {
+            "slot": "plus2",
+            "time": 0.3400325520833334,
+            "Muzzle": [
+              -0.44996073378678014,
+              0.7013528294652424,
+              0.26128977179641905
+            ],
+            "ArmR": [
+              -0.9521982183340263,
+              0.2273517675997354,
+              0.20400803484909555,
+              0.003232516055690551
+            ],
+            "ForearmR": [
+              -0.32581120595781443,
+              0.10398571545362024,
+              0.02269326040219918,
+              0.9394248487348477
+            ]
+          }
+        ]
+      },
+      {
+        "seam": "recursive-cut-2",
+        "h": 0.000016276041666666666,
+        "estimatorRequestedSeconds": 0.00006510416666666667,
+        "muzzleLeft": [
+          0.6616377747582192,
+          2.3333110276757907,
+          1.7321657260350776
+        ],
+        "muzzleRight": [
+          0.6616401348458112,
+          2.333318897196932,
+          1.7321730526646206
+        ],
+        "muzzleGapMps": 0.00001100812776534718,
+        "arms": [
+          {
+            "name": "ArmR",
+            "left": [
+              -2.9492491526404323,
+              1.266514106096895,
+              -0.051736241875992524
+            ],
+            "right": [
+              -2.949261623177006,
+              1.2665193660030063,
+              -0.05173576727405707
+            ],
+            "gapRadps": 0.000013542752369101341,
+            "storedOmega": [
+              -2.94925923369413,
+              1.2665184352831005,
+              -0.05173641872335992
+            ],
+            "finiteOutgoingVsStoredRadps": 0.000010972728550696022,
+            "finiteIncomingVsAnalyticEndpointRadps": 0.0000026457993408410074
+          },
+          {
+            "name": "ForearmR",
+            "left": [
+              -1.4001047720211686,
+              0.5566611754026453,
+              1.0664696946523105
+            ],
+            "right": [
+              -1.4001096854863662,
+              0.5566635576445655,
+              1.0664737065017258
+            ],
+            "gapRadps": 0.000006775850688005597,
+            "storedOmega": [
+              -1.4001094719392182,
+              0.5566630440210576,
+              1.0664732746141699
+            ],
+            "finiteOutgoingVsStoredRadps": 0.000006196538659522883,
+            "finiteIncomingVsAnalyticEndpointRadps": 7.042289068877078e-7
+          }
+        ],
+        "slots": [
+          {
+            "slot": "minus2",
+            "time": 0.45996744791666666,
+            "Muzzle": [
+              -0.39467657705492765,
+              0.814598199277609,
+              0.4977144221287952
+            ],
+            "ArmR": [
+              -0.92050611303838,
+              0.24280166406183423,
+              0.23883929278209104,
+              -0.19149840733313686
+            ],
+            "ForearmR": [
+              -0.3866140803783357,
+              0.12178878917598873,
+              0.08417543587728754,
+              0.9102810223656916
+            ]
+          },
+          {
+            "slot": "minus1",
+            "time": 0.45998372395833337,
+            "Muzzle": [
+              -0.39466582192058375,
+              0.8146361268405337,
+              0.49774257442905645
+            ],
+            "ArmR": [
+              -0.9204989631932159,
+              0.24280580406400387,
+              0.23884302789920858,
+              -0.19152286625096535
+            ],
+            "ForearmR": [
+              -0.3866251113976906,
+              0.12179051397264881,
+              0.0841836876017159,
+              0.9102753433356184
+            ]
+          },
+          {
+            "slot": "old-anchor",
+            "time": 0.46,
+            "Muzzle": [
+              -0.3946550576464757,
+              0.8146740874065137,
+              0.4977707537301639
+            ],
+            "ArmR": [
+              -0.9204918056837674,
+              0.24280994797537694,
+              0.23884676652973483,
+              -0.1915473491111861
+            ],
+            "ForearmR": [
+              -0.386636153281792,
+              0.12179224045428566,
+              0.08419194749968936,
+              0.910269658462147
+            ]
+          },
+          {
+            "slot": "new-anchor",
+            "time": 0.46,
+            "Muzzle": [
+              -0.3946550576464757,
+              0.8146740874065137,
+              0.4977707537301639
+            ],
+            "ArmR": [
+              -0.9204918056837674,
+              0.24280994797537694,
+              0.23884676652973483,
+              -0.1915473491111861
+            ],
+            "ForearmR": [
+              -0.386636153281792,
+              0.12179224045428566,
+              0.08419194749968936,
+              0.910269658462147
+            ]
+          },
+          {
+            "slot": "plus1",
+            "time": 0.46001627604166667,
+            "Muzzle": [
+              -0.39464429037509774,
+              0.8147120592156037,
+              0.4977989392174333
+            ],
+            "ArmR": [
+              -0.9204846454622174,
+              0.2428140929299002,
+              0.23885050608651634,
+              -0.19157183896684982
+            ],
+            "ForearmR": [
+              -0.38664719834323547,
+              0.1217939674177221,
+              0.08420020981904026,
+              0.9102639717029379
+            ]
+          },
+          {
+            "slot": "plus2",
+            "time": 0.4600325520833334,
+            "Muzzle": [
+              -0.3946335263257702,
+              0.8147500202516891,
+              0.4978271098376834
+            ],
+            "ArmR": [
+              -0.9204774875399477,
+              0.24281823603701147,
+              0.2388542439548127,
+              -0.19159631866190577
+            ],
+            "ForearmR": [
+              -0.3866582388173769,
+              0.12179569364307694,
+              0.08420846874296509,
+              0.9102582870573667
+            ]
+          }
+        ]
+      }
+    ],
+    "selectedComparisons": [
+      {
+        "seamId": "default-cut-1",
+        "scenario": "default",
+        "kind": "cut",
+        "timeSeconds": 0.42,
+        "candidateFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 1.0350726876372713,
+            "rightSpeed": 1.035039229091046,
+            "velocityGap": 0.00003540788426311489,
+            "nativeRunVelocityGap": 1.2294137965975345e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 1.035198258540336,
+            "rightSpeed": 1.0351982585385766,
+            "velocityGap": 1.7788641738797946e-12,
+            "nativeRunVelocityGap": 1.7239872586632754e-12,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 3.2127569279476917,
+            "rightSpeed": 3.2127569278268506,
+            "velocityGap": 1.2316564752041136e-9,
+            "nativeRunVelocityGap": 1.2314269849908889e-9,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 1.9594344687014977,
+            "rightSpeed": 1.9594344686913425,
+            "velocityGap": 1.0512191016065873e-11,
+            "nativeRunVelocityGap": 4.496674629392811e-12,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 2.7755575615628914e-17,
+            "leftSpeed": 0.000002667744425347115,
+            "rightSpeed": 0.00005339496452673024,
+            "velocityGap": 0.00005097975120935326,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 2.7755575615628907e-17,
+            "leftSpeed": 0.000004446006863491696,
+            "rightSpeed": 0.00002198706130651841,
+            "velocityGap": 0.000017781472172136986,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "controlFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 1.0350726876372713,
+            "rightSpeed": 1.0350426356645488,
+            "velocityGap": 0.00003216150985975833,
+            "nativeRunVelocityGap": 1.2294137965975345e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 1.035198258540336,
+            "rightSpeed": 1.0351982585385766,
+            "velocityGap": 1.7788641738797946e-12,
+            "nativeRunVelocityGap": 1.7239872586632754e-12,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 3.2127569279476917,
+            "rightSpeed": 3.2127569278268506,
+            "velocityGap": 1.2316564752041136e-9,
+            "nativeRunVelocityGap": 1.2314269849908889e-9,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 1.9594344687014977,
+            "rightSpeed": 1.9594344686913425,
+            "velocityGap": 1.0512191016065873e-11,
+            "nativeRunVelocityGap": 4.496674629392811e-12,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 2.7755575615628914e-17,
+            "leftSpeed": 0.000002667744425347115,
+            "rightSpeed": 0.000050979754724267,
+            "velocityGap": 0.000048590965126052835,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 2.7755575615628907e-17,
+            "leftSpeed": 0.000004446006863491696,
+            "rightSpeed": 0.00001778147128276706,
+            "velocityGap": 0.000013728240122950804,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "candidateMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 0.07503550854179503,
+            "nativeRunGap": 0.15941376648713307,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 0.007957218104434277,
+            "nativeRunGap": 2.0233637664580377e-8,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 0.0005143216870345512,
+            "nativeRunGap": 3.181116639078547e-10,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 0.00003540788426311489,
+            "nativeRunGap": 1.2294137965975345e-11,
+            "jump": 0
+          }
+        ],
+        "controlMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 0.07503730270690208,
+            "nativeRunGap": 0.15941376648713307,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 0.007953993645157285,
+            "nativeRunGap": 2.0233637664580377e-8,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 0.0005110955904259883,
+            "nativeRunGap": 3.181116639078547e-10,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 0.00003216150985975833,
+            "nativeRunGap": 1.2294137965975345e-11,
+            "jump": 0
+          }
+        ]
+      },
+      {
+        "seamId": "early-cut-1",
+        "scenario": "early",
+        "kind": "cut",
+        "timeSeconds": 0.2,
+        "candidateFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 6.020063105298955,
+            "rightSpeed": 6.020066755896708,
+            "velocityGap": 0.000009799613742636342,
+            "nativeRunVelocityGap": 1.5465693491492846e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 0.7696509432767668,
+            "rightSpeed": 0.769650943268395,
+            "velocityGap": 8.530779831705398e-12,
+            "nativeRunVelocityGap": 8.52755359968707e-13,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 5.100450731663952,
+            "rightSpeed": 5.100450731361549,
+            "velocityGap": 1.5954308130337447e-9,
+            "nativeRunVelocityGap": 1.5786726251165916e-9,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 4.1029407989449,
+            "rightSpeed": 4.102940800628839,
+            "velocityGap": 3.3570999304473196e-9,
+            "nativeRunVelocityGap": 3.3562942298441482e-9,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 5.20417042793042e-17,
+            "leftSpeed": 7.865688949814344,
+            "rightSpeed": 7.8656910948878,
+            "velocityGap": 0.0000027593044164244045,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 1.2143064331837651e-17,
+            "leftSpeed": 7.506633316852447,
+            "rightSpeed": 7.506635669634178,
+            "velocityGap": 0.000002483664731139768,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "controlFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 6.020063105298955,
+            "rightSpeed": 0.7196550710925473,
+            "velocityGap": 5.659780803453577,
+            "nativeRunVelocityGap": 1.5465693491492846e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 0.7696509432767668,
+            "rightSpeed": 0.769650943268395,
+            "velocityGap": 8.530779831705398e-12,
+            "nativeRunVelocityGap": 8.52755359968707e-13,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 5.100450731663952,
+            "rightSpeed": 5.100450731361549,
+            "velocityGap": 1.5954308130337447e-9,
+            "nativeRunVelocityGap": 1.5786726251165916e-9,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 4.1029407989449,
+            "rightSpeed": 4.102940800628839,
+            "velocityGap": 3.3570999304473196e-9,
+            "nativeRunVelocityGap": 3.3562942298441482e-9,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 5.20417042793042e-17,
+            "leftSpeed": 7.865688949814344,
+            "rightSpeed": 0.000006919746342222127,
+            "velocityGap": 7.8656822512655244,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 1.2143064331837651e-17,
+            "leftSpeed": 7.506633316852447,
+            "rightSpeed": 0.000006745472039348401,
+            "velocityGap": 7.506626618463898,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "candidateMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 0.3744621239697195,
+            "nativeRunGap": 0.10477240445363545,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 0.015307775966421366,
+            "nativeRunGap": 6.391685341191442e-10,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 0.0008679335203801712,
+            "nativeRunGap": 1.226195850415734e-11,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 0.000009799613742636342,
+            "nativeRunGap": 1.5465693491492846e-11,
+            "jump": 0
+          }
+        ],
+        "controlMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 6.010253127080303,
+            "nativeRunGap": 0.10477240445363545,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 5.674190880732735,
+            "nativeRunGap": 6.391685341191442e-10,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 5.660592080362644,
+            "nativeRunGap": 1.226195850415734e-11,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 5.659780803453577,
+            "nativeRunGap": 1.5465693491492846e-11,
+            "jump": 0
+          }
+        ]
+      },
+      {
+        "seamId": "rapid-cut-1",
+        "scenario": "rapid",
+        "kind": "cut",
+        "timeSeconds": 0.34,
+        "candidateFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 6.674655362161346,
+            "rightSpeed": 6.674656005670724,
+            "velocityGap": 0.00002043714826224765,
+            "nativeRunVelocityGap": 4.9411491290768786e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 0.9204420884227517,
+            "rightSpeed": 0.9204420884253084,
+            "velocityGap": 2.5585089000282873e-12,
+            "nativeRunVelocityGap": 2.5585089000282873e-12,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 3.269426815203281,
+            "rightSpeed": 3.269426815255087,
+            "velocityGap": 3.4508295636603904e-10,
+            "nativeRunVelocityGap": 3.4508295636603904e-10,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 5.267759902137106,
+            "rightSpeed": 5.267759900816953,
+            "velocityGap": 2.324946784928002e-9,
+            "nativeRunVelocityGap": 2.324946784928002e-9,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 1.4528309111305756e-17,
+            "leftSpeed": 11.873305663735295,
+            "rightSpeed": 11.873310974728817,
+            "velocityGap": 0.0000061562436287991314,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 3.469446951953616e-18,
+            "leftSpeed": 3.7165142203015864,
+            "rightSpeed": 3.716516840997204,
+            "velocityGap": 0.000005014394674764346,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "controlFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 6.674655362161346,
+            "rightSpeed": 1.0688362761862737,
+            "velocityGap": 6.941105952892904,
+            "nativeRunVelocityGap": 4.9411491290768786e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 0.9204420884227517,
+            "rightSpeed": 0.9204420884253084,
+            "velocityGap": 2.5585089000282873e-12,
+            "nativeRunVelocityGap": 2.5585089000282873e-12,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 3.269426815203281,
+            "rightSpeed": 3.269426815255087,
+            "velocityGap": 3.4508295636603904e-10,
+            "nativeRunVelocityGap": 3.4508295636603904e-10,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 5.267759902137106,
+            "rightSpeed": 5.267759900816953,
+            "velocityGap": 2.324946784928002e-9,
+            "nativeRunVelocityGap": 2.324946784928002e-9,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 1.4528309111305756e-17,
+            "leftSpeed": 11.873305663735295,
+            "rightSpeed": 0.000012575939751890674,
+            "velocityGap": 11.873293479215834,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 3.469446951953616e-18,
+            "leftSpeed": 3.7165142203015864,
+            "rightSpeed": 0.000006407024295156469,
+            "velocityGap": 3.7165094480872707,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "candidateMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 0.3495959632022148,
+            "nativeRunGap": 0.23328799141242948,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 0.01405638879615206,
+            "nativeRunGap": 1.84254027297383e-7,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 0.0008793972883799607,
+            "nativeRunGap": 2.881456900696336e-9,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 0.00002043714826224765,
+            "nativeRunGap": 4.9411491290768786e-11,
+            "jump": 0
+          }
+        ],
+        "controlMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 7.072348812157665,
+            "nativeRunGap": 0.23328799141242948,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 6.95353939082655,
+            "nativeRunGap": 1.84254027297383e-7,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 6.941877724100024,
+            "nativeRunGap": 2.881456900696336e-9,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 6.941105952892904,
+            "nativeRunGap": 4.9411491290768786e-11,
+            "jump": 0
+          }
+        ]
+      },
+      {
+        "seamId": "rapid-cut-2",
+        "scenario": "rapid",
+        "kind": "cut",
+        "timeSeconds": 0.38,
+        "candidateFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 2.0862864207105836,
+            "rightSpeed": 1.339965144304631,
+            "velocityGap": 2.94886029339616,
+            "nativeRunVelocityGap": 2.971449040853479,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 1.478365503787678,
+            "rightSpeed": 1.4696536905361732,
+            "velocityGap": 2.942688252580559,
+            "nativeRunVelocityGap": 2.942688252580559,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 4.225683501472319,
+            "rightSpeed": 3.7815508098926163,
+            "velocityGap": 0.7017137352828233,
+            "nativeRunVelocityGap": 0.7017137352828233,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 2.357224367999417,
+            "rightSpeed": 2.7537665647145295,
+            "velocityGap": 0.3996719566003755,
+            "nativeRunVelocityGap": 0.3996719566003755,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 1.387778780781446e-17,
+            "leftSpeed": 2.05217697319027,
+            "rightSpeed": 2.0522041957021524,
+            "velocityGap": 0.000027353590617321083,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 1.3877787807814454e-17,
+            "leftSpeed": 0.5663133789841569,
+            "rightSpeed": 0.5663208675953629,
+            "velocityGap": 0.00000847777173024658,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "controlFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 2.169996837438468,
+            "rightSpeed": 1.4909781389542813,
+            "velocityGap": 3.582537413309041,
+            "nativeRunVelocityGap": 2.971449040853479,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 1.478365503787678,
+            "rightSpeed": 1.4696536905361732,
+            "velocityGap": 2.942688252580559,
+            "nativeRunVelocityGap": 2.942688252580559,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 4.225683501472319,
+            "rightSpeed": 3.7815508098926163,
+            "velocityGap": 0.7017137352828233,
+            "nativeRunVelocityGap": 0.7017137352828233,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 2.357224367999417,
+            "rightSpeed": 2.7537665647145295,
+            "velocityGap": 0.3996719566003755,
+            "nativeRunVelocityGap": 0.3996719566003755,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 2.3852447794681104e-17,
+            "leftSpeed": 2.7991476290022277,
+            "rightSpeed": 0.000017538103698530828,
+            "velocityGap": 2.7991302106005715,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 1.2143064331837647e-17,
+            "leftSpeed": 0.7975898180743876,
+            "rightSpeed": 0.00000554368620208351,
+            "velocityGap": 0.7975852225774975,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "candidateMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 2.88564196956455,
+            "nativeRunGap": 2.971451918150351,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 2.9451554073414927,
+            "nativeRunGap": 2.971449420692698,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 2.948651867555592,
+            "nativeRunGap": 2.971449066130895,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 2.94886029339616,
+            "nativeRunGap": 2.971449040853479,
+            "jump": 0
+          }
+        ],
+        "controlMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 3.5008705907271236,
+            "nativeRunGap": 2.971451918150351,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 3.578173711172093,
+            "nativeRunGap": 2.971449420692698,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 3.582296706571899,
+            "nativeRunGap": 2.971449066130895,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 3.582537413309041,
+            "nativeRunGap": 2.971449040853479,
+            "jump": 0
+          }
+        ]
+      },
+      {
+        "seamId": "recursive-cut-2",
+        "scenario": "recursive",
+        "kind": "cut",
+        "timeSeconds": 0.46,
+        "candidateFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 2.980361918409422,
+            "rightSpeed": 2.980389846943956,
+            "velocityGap": 0.000027993541657554812,
+            "nativeRunVelocityGap": 1.8534442908837483e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 0.4356941610093466,
+            "rightSpeed": 0.4356941610036893,
+            "velocityGap": 5.984485725012648e-12,
+            "nativeRunVelocityGap": 5.975588834376673e-12,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 2.575204807957863,
+            "rightSpeed": 2.5752048079520553,
+            "velocityGap": 1.0908710182849425e-10,
+            "nativeRunVelocityGap": 1.0922010307339121e-10,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 3.0190749084320982,
+            "rightSpeed": 3.0190749084142117,
+            "velocityGap": 7.350254655406729e-11,
+            "nativeRunVelocityGap": 7.14346746458369e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 2.7755575615628907e-17,
+            "leftSpeed": 3.210120812596731,
+            "rightSpeed": 3.2101615964863885,
+            "velocityGap": 0.000042280971621323534,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 1.3877787807814457e-17,
+            "leftSpeed": 1.8459538248447804,
+            "rightSpeed": 1.8459628834892785,
+            "velocityGap": 0.000011257644560985172,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "controlFinest": [
+          {
+            "kind": "marker",
+            "name": "Muzzle",
+            "jump": 0,
+            "leftSpeed": 5.224433463419844,
+            "rightSpeed": 0.43520095417411225,
+            "velocityGap": 5.002395275965164,
+            "nativeRunVelocityGap": 1.8534442908837483e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "Pelvis",
+            "jump": 0,
+            "leftSpeed": 0.4356941610093466,
+            "rightSpeed": 0.4356941610036893,
+            "velocityGap": 5.984485725012648e-12,
+            "nativeRunVelocityGap": 5.975588834376673e-12,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootL",
+            "jump": 0,
+            "leftSpeed": 2.575204807957863,
+            "rightSpeed": 2.5752048079520553,
+            "velocityGap": 1.0908710182849425e-10,
+            "nativeRunVelocityGap": 1.0922010307339121e-10,
+            "unit": "m/s"
+          },
+          {
+            "kind": "marker",
+            "name": "FootR",
+            "jump": 0,
+            "leftSpeed": 3.0190749084320982,
+            "rightSpeed": 3.0190749084142117,
+            "velocityGap": 7.350254655406729e-11,
+            "nativeRunVelocityGap": 7.14346746458369e-11,
+            "unit": "m/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ArmR",
+            "jump": 1.3877787807814454e-17,
+            "leftSpeed": 5.869934417908406,
+            "rightSpeed": 0.000041892590582555826,
+            "velocityGap": 5.869894026530323,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          },
+          {
+            "kind": "angular",
+            "name": "ForearmR",
+            "jump": 2.0816681711721682e-17,
+            "leftSpeed": 3.375458026205578,
+            "rightSpeed": 0.000011072137536038953,
+            "velocityGap": 3.3754491969779283,
+            "nativeRunVelocityGap": null,
+            "unit": "rad/s"
+          }
+        ],
+        "candidateMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 0.02635381341109919,
+            "nativeRunGap": 0.1152482307896054,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 0.0046757068492793786,
+            "nativeRunGap": 1.026134444059918e-9,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 0.000301349485300184,
+            "nativeRunGap": 2.044504345993003e-11,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 0.000027993541657554812,
+            "nativeRunGap": 1.8534442908837483e-11,
+            "jump": 0
+          }
+        ],
+        "controlMuzzleHSeries": [
+          {
+            "h": 0.004166666666666667,
+            "gap": 5.018498739056188,
+            "nativeRunGap": 0.1152482307896054,
+            "jump": 0
+          },
+          {
+            "h": 0.0010416666666666667,
+            "gap": 4.9993076060424935,
+            "nativeRunGap": 1.026134444059918e-9,
+            "jump": 0
+          },
+          {
+            "h": 0.00026041666666666666,
+            "gap": 5.002207716137299,
+            "nativeRunGap": 2.044504345993003e-11,
+            "jump": 0
+          },
+          {
+            "h": 0.00006510416666666667,
+            "gap": 5.002395275965164,
+            "nativeRunGap": 1.8534442908837483e-11,
+            "jump": 0
+          }
+        ]
+      }
+    ],
+    "completedBridgeBoundary": {
+      "classification": "FIX_VERIFIED_FINITE_SCOPE",
+      "preFixFinding": {
+        "classification": "MINOR_DOCUMENTED_LIMITATION",
+        "rows": [
+          {
+            "deltaAfterCompletedEnd": 0,
+            "time": 0.32,
+            "h": 0.00006510416666666667,
+            "joints": [
+              {
+                "name": "ArmR",
+                "historicalFiniteLeft": [
+                  -2.000135793162243,
+                  0.8589348311863303,
+                  -0.03508332812142298
+                ],
+                "nativeContinuationFiniteLeft": [
+                  -2.0001630122445246,
+                  0.8589422386576219,
+                  -0.03508720763789279
+                ],
+                "storedOmega": [
+                  -2.000163012247507,
+                  0.8589422386601789,
+                  -0.0350872076376796
+                ],
+                "nativeVsStoredRadps": 3.934381781753934e-12,
+                "historicalVsStoredRadps": 0.00002847454859710272
+              },
+              {
+                "name": "ForearmR",
+                "historicalFiniteLeft": [
+                  -0.9645071619890495,
+                  0.383476916884468,
+                  0.7346754160032583
+                ],
+                "nativeContinuationFiniteLeft": [
+                  -0.9645236407665759,
+                  0.38348048967509457,
+                  0.734684470198367
+                ],
+                "storedOmega": [
+                  -0.9645236407639644,
+                  0.38348048967488135,
+                  0.7346844701994327
+                ],
+                "nativeVsStoredRadps": 2.828696304699381e-12,
+                "historicalVsStoredRadps": 0.00001913879103803574
+              }
+            ]
+          },
+          {
+            "deltaAfterCompletedEnd": 1e-8,
+            "time": 0.32000001,
+            "h": 0.00006510416666666667,
+            "joints": [
+              {
+                "name": "ArmR",
+                "historicalFiniteLeft": [
+                  -2.000133952545845,
+                  0.8589340407538676,
+                  -0.035083295837913926
+                ],
+                "nativeContinuationFiniteLeft": [
+                  -2.000161171601055,
+                  0.8589414482208959,
+                  -0.03508717534756254
+                ],
+                "storedOmega": [
+                  -2.0001611715993497,
+                  0.8589414482213223,
+                  -0.03508717534692306
+                ],
+                "nativeVsStoredRadps": 1.8705190958217385e-12,
+                "historicalVsStoredRadps": 0.00002847451558757887
+              },
+              {
+                "name": "ForearmR",
+                "historicalFiniteLeft": [
+                  -0.9645062766986495,
+                  0.3834765649044766,
+                  0.7346747416684312
+                ],
+                "nativeContinuationFiniteLeft": [
+                  -0.9645227554613622,
+                  0.38348013769286543,
+                  0.7346837958567196
+                ],
+                "storedOmega": [
+                  -0.9645227554638669,
+                  0.38348013769361156,
+                  0.7346837958575723
+                ],
+                "nativeVsStoredRadps": 2.7490097782895827e-12,
+                "historicalVsStoredRadps": 0.000019138779122370748
+              }
+            ]
+          }
+        ],
+        "interpretation": "Once carryActive is false, negative ghost offsets use native continuation, including offsets that historically lie before the completed bridge end. Finite storedrate is not always the actual historical left stencil. Endpoint analytic native rate still agrees as limit on regular target segments; no C1 proof.",
+        "helperSha256": "78e38882d41730afb444033c205d39fee765d3baa6c2918cb45d004f5bd2d486",
+        "status": "SUPERSEDED_MINOR_FINDING_CORRECTED"
+      },
+      "rows": [
+        {
+          "deltaAfterCompletedEnd": 0,
+          "time": 0.32,
+          "h": 0.00006510416666666667,
+          "joints": [
+            {
+              "name": "ArmR",
+              "historicalFiniteLeft": [
+                -2.000135793162243,
+                0.8589348311863303,
+                -0.03508332812142298
+              ],
+              "nativeContinuationFiniteLeft": [
+                -2.0001630122445246,
+                0.8589422386576219,
+                -0.03508720763789279
+              ],
+              "storedOmega": [
+                -2.0001357931635213,
+                0.8589348311867563,
+                -0.0350833281212098
+              ],
+              "nativeVsStoredRadps": 0.00002847454380643016,
+              "historicalVsStoredRadps": 1.3639739076979727e-12
+            },
+            {
+              "name": "ForearmR",
+              "historicalFiniteLeft": [
+                -0.9645071619890495,
+                0.383476916884468,
+                0.7346754160032583
+              ],
+              "nativeContinuationFiniteLeft": [
+                -0.9645236407665759,
+                0.38348048967509457,
+                0.734684470198367
+              ],
+              "storedOmega": [
+                -0.9645071619856915,
+                0.38347691688414787,
+                0.734675416003151
+              ],
+              "nativeVsStoredRadps": 0.000019138795824049643,
+              "historicalVsStoredRadps": 3.374910442434561e-12
+            }
+          ]
+        },
+        {
+          "deltaAfterCompletedEnd": 1e-8,
+          "time": 0.32000001,
+          "h": 0.00006510416666666667,
+          "joints": [
+            {
+              "name": "ArmR",
+              "historicalFiniteLeft": [
+                -2.000133952545845,
+                0.8589340407538676,
+                -0.035083295837913926
+              ],
+              "nativeContinuationFiniteLeft": [
+                -2.000161171601055,
+                0.8589414482208959,
+                -0.03508717534756254
+              ],
+              "storedOmega": [
+                -2.0001339525364656,
+                0.8589340407504572,
+                -0.03508329583684812
+              ],
+              "nativeVsStoredRadps": 0.000028474527191915366,
+              "historicalVsStoredRadps": 1.0036701507630432e-11
+            },
+            {
+              "name": "ForearmR",
+              "historicalFiniteLeft": [
+                -0.9645062766986495,
+                0.3834765649044766,
+                0.7346747416684312
+              ],
+              "nativeContinuationFiniteLeft": [
+                -0.9645227554613622,
+                0.38348013769286543,
+                0.7346837958567196
+              ],
+              "storedOmega": [
+                -0.9645062766954523,
+                0.3834765649035174,
+                0.7346747416662995
+              ],
+              "nativeVsStoredRadps": 0.000019138780363514336,
+              "historicalVsStoredRadps": 3.960578695754137e-12
+            }
+          ]
+        }
+      ],
+      "interpretation": "Negative ghost offsets that land inside the completed bridge now evaluate retainedcapturedQ/Omega with authoredshotAge. ExactT/T+1e-8 storedrate matches actual historical finiteleft stencil; no new history/rig/mixer. Pre-fix nativecontinuation mismatch preserved as superseded evidence, not an open limitation/C1 claim."
+    }
+  },
+  "provenance": [
+    {
+      "file": "single-rig-velocity-carry-session.mjs",
+      "sha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31"
+    },
+    {
+      "file": "single-rig-velocity-carry-scenarios.json",
+      "sha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+    },
+    {
+      "file": "run-velocity-carry-study.mjs",
+      "sha256": "c1ebb91027a31e8d339c8dd9c3d5891908b3ba5e032bcac93cdf5e5740442b77"
+    },
+    {
+      "file": "README.md",
+      "sha256": "1cb3828c99ecc6b2180b3a679ff8885ff9286facbb2696197d8277b03cb392c5"
+    },
+    {
+      "file": "velocity-carry-audit.json",
+      "sha256": "ad5163f61e230b62c87986e203d6905fcb3a57db83cd227b8614d9fda6d62f24"
+    },
+    {
+      "file": "velocity-carry-poses.csv.gz",
+      "sha256": "660061c656e2894309c8d94b74b9d6d0db8f06b1666f95dcebdb5c4d38992190"
+    },
+    {
+      "file": "velocity-carry-metrics.csv.gz",
+      "sha256": "7f25db3fbefc5f99aac292a5827a6cbb7ab66370c69e8077a04c62d170c486c3"
+    },
+    {
+      "file": "velocity-carry-trajectories.csv.gz",
+      "sha256": "7676dc5aebfeff4126e89035b7bb71954b138164beaf430e01f381c4aed4e1a8"
+    },
+    {
+      "file": "verification.json",
+      "sha256": "add490d430cd52b1c9f0dea832bff5c3b5e8adacd64ca8baa4a3c61ab233dd27"
+    },
+    {
+      "file": "DELIVERABLES.json",
+      "sha256": "5783ffb83519277ef2d205ce0a06bea1749d43614e75f32c2041ef6c89bbf1ab"
+    },
+    {
+      "file": "SHA256SUMS",
+      "sha256": "81d9e2c122c057c4888589bb2c8d42fb1e5c6b1ec90825b9910a1b5a40d50d43"
+    }
+  ],
+  "sourceHashes": {
+    "recipe": "b4df65d292e9984aaf5df665ffa8e31c6715983acf63b66a70459ca8ec4d06f6",
+    "helper": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+    "baselineHelper": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9",
+    "weightHelper": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "model": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "fit": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "three": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "loader": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "skeleton": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+    "runtime-kai": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "runtime-terrain-kit": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "runtime-thorna": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "runtime-verdant-kit": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "runtime-verdant-scenery": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "candidatePins": {
+    "helper": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+    "recipe": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+  },
+  "limits": [
+    "Finite sampled velocity reduction is distinct from C1/globalC0 proof; estimatorh equals finest69 gridh.",
+    "Holdout3cases at1/61440 is another finite diagnostic, not an exact limiting derivative; two holdout gaps exceed finest69h values.",
+    "Completed-bridge historicalleft mismatch was corrected using retainedbridge state; pre-fixfinding and bounded verification preserved. This does not establish C1.",
+    "Authored unpaused-time localparent rates persist through pause; not wall-time0 motion rate.",
+    "131 source-preserving arc samples measure deviation from frozen67, not aim/contact/art correctness.",
+    "No provider/install/generation/purchase/renderer/fullgamechecks/gitcommit/repo write by reviewer."
+  ]
+}
