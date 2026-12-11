@@ -1,0 +1,43 @@
+{
+  "status": "PASS_THREE_CORE_REPORTS_EXACT_PRESERVATION_JSON_EQUAL",
+  "exitCode": 0,
+  "subprocessExitCodes": [
+    0,
+    0
+  ],
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 REVIEW/audit.py REPO VENDORED_WORKER PARENT_RESULTS PARENT_TRANSIENT NEW_RESULTS NEW_TRANSIENT",
+  "outputs": [
+    {
+      "file": "audit.json",
+      "sourceSha256": "2a8a184419dc055fe9dfe006f126c47128b19501c22192428d52397372111a65",
+      "parentSha256": "2a8a184419dc055fe9dfe006f126c47128b19501c22192428d52397372111a65",
+      "byteIdentical": true,
+      "jsonSemanticallyEqual": true
+    },
+    {
+      "file": "own-native.json",
+      "sourceSha256": "17cc41a51da42c183d998eb40826eb6b8b8fe6c8eae03b32b72b0f22552d04e7",
+      "parentSha256": "17cc41a51da42c183d998eb40826eb6b8b8fe6c8eae03b32b72b0f22552d04e7",
+      "byteIdentical": true,
+      "jsonSemanticallyEqual": true
+    },
+    {
+      "file": "own-bpy.json",
+      "sourceSha256": "7630c3e0166e4f0183062a12e9e4ca728890fc5d73f952702ea6e22bc1d47362",
+      "parentSha256": "7630c3e0166e4f0183062a12e9e4ca728890fc5d73f952702ea6e22bc1d47362",
+      "byteIdentical": true,
+      "jsonSemanticallyEqual": true
+    },
+    {
+      "file": "preservation.json",
+      "sourceSha256": "bcbce30be0bea27fad25ea157e9e8e2d1f8b6cbee612d02e3940a62b232299b4",
+      "parentSha256": "5b797fa4e7e1c98c6e2398a482fee8fe221a7a84d2c7f484455241269a6b09eb",
+      "byteIdentical": false,
+      "jsonSemanticallyEqual": true
+    }
+  ],
+  "metadataOrderLimit": "preservation.json inventory is sorted by absolute physical paths before normalized keys. Moving Worker package from external scratch into repo changes key insertion order only. Parsed JSON and every preservation record equal; source/frozen bytes retained.",
+  "parentIsAdditionalIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

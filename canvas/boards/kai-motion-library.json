@@ -1847,6 +1847,15 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-83/README.md"
       }
+    },
+    {
+      "id": "unit-k-tangent84-qa",
+      "type": "file",
+      "title": "ST84 · zero-tangent handle counterfactual · DRAFT",
+      "description": "Một copied action trong bộ nhớ, thay handle-only của hai source-zero-tangent CUBIC channels tại Shoot5/34; baseline/intervention/rollback có controls. Không source repair/export hoặc art/full curve/runtime/G1 approval.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-84/README.md"
+      }
     }
   ],
   "edges": []

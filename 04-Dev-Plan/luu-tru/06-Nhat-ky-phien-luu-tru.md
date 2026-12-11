@@ -4,6 +4,23 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-81 diagnostic GLB/Blender hữu hạn
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `02d4b9e`; Git sạch/fetch trước triển khai, PR #18 DRAFT, không chạy chồng công việc cũ.
+- **Mục tiêu:** đo chênh lệch posed vertices GLB native/Blender import trước authoring/export; không tự duyệt full curve/art/runtime.
+- **Môi trường:** exec transport mất kết nối/timeout 45 s đã phục hồi; đọc lại Git sạch trước local writes. Trong outage chỉ đọc GitHub/làm plan, không remote API writes.
+- **Predeclare:** ba file plan/review/record commit `a488c25` trước triển khai/đo; 11 clip × 19 phase = 209 mẫu, bảy nhóm làm rõ đã tích hợp.
+- **OWR:** root điều phối; `sampling_plan_reviewer81` review plan; `import_diagnostic_worker81` triển khai; fresh `import_diagnostic_reviewer81` review sau freeze, write sets riêng.
+- **Đã làm:** packet V2 37 file với sampler, metrics/witness/coverage/heatmap; 209/209 mẫu vertex và Muzzle origin hợp lệ, không sửa model/clip/VFX/runtime.
+- **Mapping/clock:** explicit importer ordinals, all weights/triangle multisets, native LoopOnce/clamp và Bpy direct action/reset/NLA muted/depsgraph; không best fit/nearest-neighbor.
+- **Kết quả:** max vertex distance 40,157676 mm tại Shoot 5/34, primitive 1/local 1776/global 3934; max Muzzle-origin distance 38,008824 mm. Chưa cô lập nguyên nhân hoặc có quality threshold.
+- **Coverage/ảnh:** 31 exact-key rows; 282 STEP boundaries/145 adjacent vector changes ở sampler endpoint, chưa kiểm hai phía đầy đủ. Heatmap thực mở, nhãn 0.000 có thể là số dương nhỏ.
+- **Lỗi đã sửa:** LOW-01 số dòng chỉ dẫn importer; V2 tìm exact source statement, bốn core reports và PNG nguyên byte; reviewer kiểm đóng lỗi, không sửa sampling/metrics.
+- **Review/tái lập:** fresh review PASS tính đúng phép đo hữu hạn, 209 rows + 5 backend rows/49 vertex pairs/actual PNG, 0 lỗi mở; vendored audit khớp 10 JSON; root tái lập V2 khớp bốn core reports, không tính root là reviewer thứ hai hay human approval.
+- **Bảo toàn:** 756 old files/6 Git roots gồm ba predeclared files; source79/QA80 nguyên. Canvas chỉ append một plot + hai file nodes, 3 boards/128 assets/196 motion nodes.
+- **Kiểm tra:** 895 tests/78 files, lint/format/build/assets/docs 0 cảnh báo/native OhMyGame đạt; nguồn/runtime/G1 giữ, không khẳng định CI.
+- **File chính:** diagnostic packet/QA81/Story81/start/plan/CONTEXT/canvas/nhật ký; chuyển mục ST78 sang archive nguyên nội dung.
+- **Chặn/tiếp:** catalog curl7/HTTP000, Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase. Cô lập nguyên nhân tại Shoot 5/34 trước sửa curve/export; art/tay/tỉ lệ/full curve/contact/PBR/roundtrip/runtime/human/G1 còn chờ, asset candidate qua hợp đồng/hai phòng.
 ## 2026-12-11: Lượt giờ · ST-22-80 review frozen DCC79
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `66b2a9c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.

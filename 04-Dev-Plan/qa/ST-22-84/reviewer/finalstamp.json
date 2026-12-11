@@ -1,0 +1,52 @@
+{
+  "schema": "ST84_RUNTIME_REVIEWER_FINAL_STAMP_V1",
+  "status": "PASS_BOUNDED_MEASURED_COUNTERFACTUAL_DRAFT",
+  "predeclarationCommit": "9db491f4c78fcc3b88db34316be3ffac9355b7ff",
+  "initialToFinalCriticalGuard": {
+    "files": 177,
+    "unchanged": true,
+    "scope": "Source GLB/blend, every old QA81/82/83 file, immutable QA84 plan/method/static proof, all13 frozen Worker files"
+  },
+  "freshWorkerCommand": [
+    "python3",
+    "/workspace/work/unit-k-tangent84-worker/package/run.py",
+    "/workspace/work/2D_platform_game",
+    "/workspace/work/unit-k-tangent84-runtime-reviewer/worker-results",
+    "/workspace/work/unit-k-tangent84-runtime-reviewer/worker-transient"
+  ],
+  "freshWorkerExitCode": 0,
+  "finalAuditCommand": [
+    "python3",
+    "/workspace/work/unit-k-tangent84-runtime-reviewer/package/audit.py",
+    "/workspace/work/2D_platform_game",
+    "/workspace/work/unit-k-tangent84-worker/package",
+    "/workspace/work/unit-k-tangent84-runtime-reviewer/worker-results",
+    "/workspace/work/unit-k-tangent84-runtime-reviewer/worker-transient",
+    "/workspace/work/unit-k-tangent84-runtime-reviewer/final-results",
+    "/workspace/work/unit-k-tangent84-runtime-reviewer/final-transient"
+  ],
+  "auditExitCode": 0,
+  "requiredEnvironment": "PYTHONDONTWRITEBYTECODE=1; audit isolates Blender/Mesa/Matplotlib state under its external transient directory.",
+  "stableResults": [
+    "audit.json",
+    "own-native.json",
+    "own-bpy.json",
+    "preservation.json"
+  ],
+  "stableResultSha256": {
+    "audit.json": "2a8a184419dc055fe9dfe006f126c47128b19501c22192428d52397372111a65",
+    "own-native.json": "17cc41a51da42c183d998eb40826eb6b8b8fe6c8eae03b32b72b0f22552d04e7",
+    "own-bpy.json": "7630c3e0166e4f0183062a12e9e4ca728890fc5d73f952702ea6e22bc1d47362",
+    "preservation.json": "bcbce30be0bea27fad25ea157e9e8e2d1f8b6cbee612d02e3940a62b232299b4"
+  },
+  "sourceSha256": {
+    "audit.py": "70d0394192dc9d12d3012cd5c3241f85f6a9a34152e0a882ec6822f8c6a2e0b8",
+    "bpy_probe.py": "0038044079458db1a8a28694a72500fe4a636023610f2bbba3d54366bd01c20a",
+    "native_probe.mjs": "da2df5a6f2c26d0f609686b09b58b78d6a53351231c4ee6e227ce5b670b76fa7"
+  },
+  "noFullArraysOrSourceCopiesInBundle": true,
+  "sourceChanges": 0,
+  "noNewTimeGrid": true,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

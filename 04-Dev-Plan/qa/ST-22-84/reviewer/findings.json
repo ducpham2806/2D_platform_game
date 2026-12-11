@@ -1,0 +1,14 @@
+{
+  "schema": "ST84_FRESH_RUNTIME_FINDINGS_V1",
+  "status": "PASS_BOUNDED_MEASURED_COUNTERFACTUAL_DRAFT",
+  "blockingFindings": [],
+  "nonblockingFindings": [],
+  "notVerified": [
+    "Whole curve and general nonzero tangent mapping",
+    "Historical ST79 importer source identity and sole-cause attribution",
+    "Isolated per-channel effects",
+    "Aim/axis/hit/range, art, contact, PBR, neutral, roundtrip, runtime, performance and human/G1 acceptance"
+  ],
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

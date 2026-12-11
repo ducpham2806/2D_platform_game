@@ -1,0 +1,31 @@
+[
+  {
+    "name": "native",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-tangent84-runtime-reviewer/package/native_probe.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-tangent84-runtime-reviewer/final-results/own-native.json"
+    ],
+    "exitCode": 0,
+    "externalLog": "/workspace/work/unit-k-tangent84-runtime-reviewer/final-transient/native.log"
+  },
+  {
+    "name": "bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-tangent84-runtime-reviewer/package/bpy_probe.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-tangent84-runtime-reviewer/final-results/own-bpy.json"
+    ],
+    "exitCode": 0,
+    "externalLog": "/workspace/work/unit-k-tangent84-runtime-reviewer/final-transient/bpy.log"
+  }
+]
