@@ -1627,6 +1627,64 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-76/README.md"
       }
+    },
+    {
+      "id": "unit-k-art77-front",
+      "type": "asset",
+      "title": "ST77 · ghi nhận AI góc trước · DRAFT",
+      "description": "Ảnh thực đã mở, frame0/Runphase0,12/zoom1/guideẩn. Thấy mảng vai/giáp/pháo; không dùng pose Run khác concept để duyệt tỉ lệ hoặc chọn profile.",
+      "data": {
+        "assetId": "unit-k-art77-front",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-art77-helmet",
+      "type": "asset",
+      "title": "ST77 · ghi nhận AI mũ/visor · DRAFT",
+      "description": "Đã mở: các mảng mũ/đường tối và visor hiện rõ; ART77-01/02 là câu hỏi nháp, không suy topology lỗi hoặc khớp màu/độ dày.",
+      "data": {
+        "assetId": "unit-k-art77-helmet",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-art77-cannon",
+      "type": "asset",
+      "title": "ST77 · ghi nhận AI pháo · DRAFT",
+      "description": "Đã mở: vỏ sáng/khe tối/miệng nòng có viền sáng; ART77-04/05 chờ người review, không đo số khe/tỉ lệ/palette từ ảnh khác pose và ánh sáng.",
+      "data": {
+        "assetId": "unit-k-art77-cannon",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-art77-packet",
+      "type": "file",
+      "title": "ST77 · gói ghi nhận có nguồn · DRAFT",
+      "description": "6PNG nguyên bản, inventory/provenance/reproducer và8ghi nhận AI;6DRAFT+2NOTVERIFIED,0human approval. Giữ source76/model/clip/VFX/helper/runtime.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/art-review-packet",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-art77-findings",
+      "type": "file",
+      "title": "ST77 · 8 câu hỏi tạo hình · DRAFT",
+      "description": "Mũ/visor/vai/pháo/màu/lưng có nhận xét nháp; bàn tay/neutralproportions chưa đủ bằng chứng. Mỗi ID có ref/capture/hash/vùng/giới hạn/việc người review cần chốt.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/findings.md"
+      }
+    },
+    {
+      "id": "unit-k-art77-qa",
+      "type": "file",
+      "title": "ST77 · kiểm chứng gói ghi nhận · DRAFT",
+      "description": "Phân biệt evidence review và human art acceptance; source/pose/inventory/pins được kiểm, G1/profile/runtime chưa duyệt.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-77/README.md"
+      }
     }
   ],
   "edges": []

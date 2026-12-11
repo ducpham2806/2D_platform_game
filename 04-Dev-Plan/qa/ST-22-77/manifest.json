@@ -1,0 +1,207 @@
+{
+  "story": "ST-22-77",
+  "status": "VERIFIED_EVIDENCE_PACKET_DRAFT_ART",
+  "sourcePackageRelative": "../../../05-Assets/prototype-3d/review/kai-unit-k/art-review-packet",
+  "counts": {
+    "workerSelfGroups": 6,
+    "freshReviewerEvidencePASS": 9,
+    "technical": 8,
+    "visualChallenge": 1,
+    "needsWorkUnresolved": 0,
+    "closedS3": 1,
+    "outsideScopesNotVerified": 2,
+    "draftObservations": 6,
+    "notVerifiedRecords": 2,
+    "humanArtApprovals": 0,
+    "filePins": 47,
+    "gitBlobPins": 1,
+    "parentCaptureOutputs": 8,
+    "parentReviewerOutputs": 4,
+    "frozenOldFiles": 519,
+    "protectedGitRoots": 6
+  },
+  "frozenSourcesOrRuntimeChanged": false,
+  "modelArtAccepted": false,
+  "profileSelected": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "providerJobOrPurchase": false,
+  "files": {
+    "README.md": {
+      "sha256": "3c4c5f4ce7f3a791aa14d7b6d0e1684084b6223912fce180eef298eeaa77e4fe",
+      "bytes": 7365
+    },
+    "audit-integration.py": {
+      "sha256": "60769f1a25a96994c55c8f2f613f674459f9e3c8419595d3b1a7c464d8544bf8",
+      "bytes": 3113
+    },
+    "canvas-append.json": {
+      "sha256": "c58dd3758f979f98043ae0b97aff0d48f95245e103b5234d368235571f7c0e5b",
+      "bytes": 318
+    },
+    "checks/assets-check.txt": {
+      "sha256": "e84a3a1bb5241c934cbceb79c792ee8689ac16319a6bdc049208b59c666dbe42",
+      "bytes": 4766
+    },
+    "checks/build.txt": {
+      "sha256": "d99ea53103bd3b9d16f3c24c35a9e932da65c2c45d34c7a8e256500848137bd1",
+      "bytes": 1617
+    },
+    "checks/format-check.txt": {
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402",
+      "bytes": 334
+    },
+    "checks/lint.txt": {
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608",
+      "bytes": 250
+    },
+    "checks/test.txt": {
+      "sha256": "d093ad362105ab85fbc0a9020924f725b463d6826a43d54e844b271ca6485aa8",
+      "bytes": 1101
+    },
+    "docs-check.txt": {
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388",
+      "bytes": 101
+    },
+    "final-format-check.txt": {
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402",
+      "bytes": 334
+    },
+    "fix-history/README-before-link-fix.txt": {
+      "sha256": "f86635ad11cb12f8057dd72efeafc97697e62fa03b795534038d1967a2225580",
+      "bytes": 6084
+    },
+    "fix-history/doclink-revision.json": {
+      "sha256": "566834c4de0aeb9ea5c39062799ebabd8a53dbc489fdee1df66a67ea0d351bac",
+      "bytes": 1235
+    },
+    "fix-history/worker-handoff-before-link-fix.json": {
+      "sha256": "c6ac1e1b06882fa2c7bc5fa5eb35a3a7ce68dc0a427fe41f63777ad7fe9063dd",
+      "bytes": 2008
+    },
+    "game-checks.json": {
+      "sha256": "d7e0dfe2dab8958544e351eadba0a7d6bdeab72a7934c0cf664c87104288a5cf",
+      "bytes": 636
+    },
+    "handoff.json": {
+      "sha256": "0ac669f10dd33d06b4baedece79c9b4e1778b02becfc1d066b18412c7dc730ed",
+      "bytes": 1357
+    },
+    "integration-audit.json": {
+      "sha256": "7d33070c0dae399cb6593dbde40404158712f0df55e9ccb426c85ac7d57a9c33",
+      "bytes": 504
+    },
+    "parent-capture-reproduction.json": {
+      "sha256": "9ae13238bfd0d804802de806a69667f4d6da05e7b9e6836ec4271a9f135f71f4",
+      "bytes": 1564
+    },
+    "parent-reviewer-reproduction.json": {
+      "sha256": "7f536bf45d732f87c79d52f9e31472a76c7b4455396a8f0a3661d973e83e6318",
+      "bytes": 974
+    },
+    "parent-visual-review.json": {
+      "sha256": "1b5fb424fed6b8a27fe5b985d0f9f18b1a06024af7e777f4768d18ba12ea34b5",
+      "bytes": 1014
+    },
+    "protected-files.json": {
+      "sha256": "54c9cd66ec56f321d15b4a961da9a56167c3ef2b14c6fa3523eac0f625a313af",
+      "bytes": 87368
+    },
+    "provider-status.json": {
+      "sha256": "9cd0b508ffa6a8323d4f10a34b4488c9489761bd291060b1b3874fa0baf61b74",
+      "bytes": 401
+    },
+    "review-scope.json": {
+      "sha256": "42ab34602d69e380d861097d8ec6929963585aebd9ab9ba2f661179ee7e3a394",
+      "bytes": 927
+    },
+    "reviewer/README.md": {
+      "sha256": "e52e92fa4b7c52e151affadd36bcc6a5f3fb65bcc58e277428031d34d3861273",
+      "bytes": 3289
+    },
+    "reviewer/SHA256SUMS": {
+      "sha256": "a435f4d2fea1425ac9b7063ecc093f02816d3cce4a1e05a5c9a5f1df1f3a4205",
+      "bytes": 1283
+    },
+    "reviewer/build-log.txt": {
+      "sha256": "b55339acc525fc3c949c81ac14ade1dad96a160f66209654efa185cb5ed500c7",
+      "bytes": 589
+    },
+    "reviewer/finding-review.json": {
+      "sha256": "6a9f650b47689771e412513f613cfcbe072631a92a3552a67e3a86b3faf52c43",
+      "bytes": 5211
+    },
+    "reviewer/fresh-cannon-detail.png": {
+      "sha256": "d63794b2fdf593d5dea34e60c627a75242df694f638c018f16bbec9479448b31",
+      "bytes": 140326
+    },
+    "reviewer/fresh-front-z-plus.png": {
+      "sha256": "2e37e6424d7cf87793aa35097e461e672bd262599946e61826c4c723f7057dd9",
+      "bytes": 117378
+    },
+    "reviewer/fresh-helmet-detail.png": {
+      "sha256": "d467a663e8bfaa5f8ee6c1141e7b3ff53771dd24c377f27619add631090aa0d0",
+      "bytes": 123808
+    },
+    "reviewer/fresh-selected-snapshots.json": {
+      "sha256": "d64e7cba9265a9f53e1a3c58ded5f284ebdcd2e60283d4949137f97a6bceb10d",
+      "bytes": 242750
+    },
+    "reviewer/independent-inventory.json": {
+      "sha256": "522accf5734828c5cde6caede34d360c7b74529069600b726b2a3c2605b72a6e",
+      "bytes": 4148
+    },
+    "reviewer/input-pins.json": {
+      "sha256": "bdcec74cab8ca026520514c7596f1497b5d7c7429930a7eccd128ebeea34bed2",
+      "bytes": 6540
+    },
+    "reviewer/report.json": {
+      "sha256": "28575ad6130fbd39c8336fa3543e77919ff722f2e9565da478bedb95c1d6c86d",
+      "bytes": 3222
+    },
+    "reviewer/review-art-packet.mjs": {
+      "sha256": "f40ef4342017db8460ec36adc83eb5f90c741cb1b1f634d941d6b6f0ac112522",
+      "bytes": 19832
+    },
+    "reviewer/review-summary.json": {
+      "sha256": "0eec7ce3f0ce3fc9b50e2271d707b67ece982f6564d4fec15e1590535e250ecf",
+      "bytes": 1172
+    },
+    "reviewer/stamp.txt": {
+      "sha256": "1852e9b1eb74c03d484883656fdd39e0998b31b8a857058b556691e393208e93",
+      "bytes": 943
+    },
+    "reviewer/test-corrections.json": {
+      "sha256": "406d376a177c7e9e44695c2878062c08955641bfa6270ed2536cf3a54f8b2d06",
+      "bytes": 1065
+    },
+    "reviewer/visual-review.json": {
+      "sha256": "b3b2198814b44018df588150d99be0d81f377977b9ced987c929280d1e2809d1",
+      "bytes": 1853
+    },
+    "stamp.txt": {
+      "sha256": "b34c356a41e2b20abe84a835e9a029bd225a30a18b4d6cde6ac4816fdde85fff",
+      "bytes": 1577
+    },
+    "studio-check.txt": {
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3",
+      "bytes": 659
+    },
+    "validation-summary.json": {
+      "sha256": "9d0f2ed75e9814895bc1f5b6758faa9a6c94fa17ad3bdfe46e4e1c8a64ea1d73",
+      "bytes": 1075
+    },
+    "whitespace-review.json": {
+      "sha256": "312f3b57428930b3494881396b4a730db18200990bef707dc18755c73259722a",
+      "bytes": 326
+    },
+    "worker/HANDOFF.json": {
+      "sha256": "2b2fa6b5eb6101df2790e30a69dabec587cdd7a08286115b9a34ad2eb3a25b88",
+      "bytes": 2008
+    },
+    "worker/selfcheck-report.json": {
+      "sha256": "16c86827072f9310adca20c1b4437d7c9e3d17ceaceb00da3afde421c85f4d1a",
+      "bytes": 1858
+    }
+  },
+  "rawEvidenceWhitespace": "Vite trailing space at checks/build.txt:27 preserved; narrow exception only."
+}

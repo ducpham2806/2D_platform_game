@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn frozen70/GLB. [ST74](../04-Dev-Plan/qa/ST-22-74/README.md) có đánh đổi hữu hạn T=0,08 / 0,12 s, chưa chọn profile/C1. [ST75](../04-Dev-Plan/qa/ST-22-75/README.md) có room hai panel/JSON nháp đã review. [ST76](../04-Dev-Plan/qa/ST-22-76/README.md) có7camera preset/zoom đồng bộ trong bản riêng, JSON gắn góc xem;18nhóm review độc lập đạt,158pose/clock rows và30frustum cases kiểm hữu hạn. Không đổi model/clip/VFX/helper, game entry/runtime hoặc G1. Nguồn vẫn DRAFT; art/contact/target/profile/performance/human chưa nghiệm thu.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn model/motion/VFX nháp. [ST76](../04-Dev-Plan/qa/ST-22-76/README.md) có7góc/zoom camera-only đã kiểm độc lập; [ST77](../04-Dev-Plan/qa/ST-22-77/README.md) có gói16file/6capture thật, inventoryGLB và8ghi nhận AI(6DRAFT/2NOTVERIFIED);9nhóm kiểm chứng độc lập đạt,0human/art approvals. Không đổi model/helper/clip/VFX/config hoặc game entry/runtime. Ghi nhận AI DRAFT không thay art/profile/contact/target/performance/human/G1 acceptance.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

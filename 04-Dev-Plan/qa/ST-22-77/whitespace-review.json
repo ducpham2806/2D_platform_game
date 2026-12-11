@@ -1,0 +1,10 @@
+{
+  "status": "PASS_CODE_DOCS_EXCEPT_ORIGINAL_TOOL_OUTPUT",
+  "exception": {
+    "path": "checks/build.txt",
+    "line": 27,
+    "detail": "Original Vite reporter trailing space retained as evidence bytes."
+  },
+  "check": "git diff --cached --check -- . :(exclude)04-Dev-Plan/qa/ST-22-77/checks/build.txt",
+  "exitCode": 0
+}

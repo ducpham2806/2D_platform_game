@@ -1,0 +1,44 @@
+{
+  "story": "ST-22-77",
+  "status": "COMPLETE_EVIDENCE_REVIEW_ART_DRAFT",
+  "baseCommit": "ff92f5219bb42062430d76031bb73011802044d6",
+  "scope": "Draft art observation packet using frozen76 views and chosen concept; no new viewer/model/clip/FX/runtime/profile change",
+  "engine": "Three.js0.170.0/Vite8.3.5",
+  "upstreamOhMyGame": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "OWR": {
+    "orchestrator": "root",
+    "worker": "art_packet_worker77",
+    "reviewer": "art_packet_reviewer77"
+  },
+  "writeSets": {
+    "worker": [
+      "/workspace/work/unit-k-art77-worker ONLY; repo readonly"
+    ],
+    "reviewer": [
+      "separate scratch ONLY; repo/product readonly"
+    ],
+    "root": [
+      "newpacketintegration/QA77/story77/docs/appendcanvas"
+    ]
+  },
+  "g1": "OPEN_NOT_ACCEPTED",
+  "assetStatus": "DRAFT_NO_HUMAN_ART_APPROVAL",
+  "providerJobOrPurchase": false,
+  "sourcePackageFiles": 16,
+  "workerSelfGroups": 6,
+  "independentEvidencePASS": 9,
+  "technicalGroups": 8,
+  "visualChallengeGroups": 1,
+  "needsWorkUnresolved": 0,
+  "closedS3": 1,
+  "notVerifiedScopes": 2,
+  "findingRecords": 8,
+  "draftObservations": 6,
+  "notVerifiedRecords": 2,
+  "humanArtApprovals": 0,
+  "reviewerFilePins": 47,
+  "reviewerGitBlobPins": 1,
+  "reviewerBundleFiles": 16,
+  "parentCaptureByteIdenticalOutputs": 8,
+  "parentReviewerByteIdenticalOutputs": 4
+}

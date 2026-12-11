@@ -1,0 +1,26 @@
+{
+  "severity": "S3_DOCUMENT_LINK",
+  "reason": "Fresh Reviewer found QA77 link needs5 parent traversals from intended art-review-packet path; parent initialhandoff specified4.",
+  "oldLink": "../../../../04-Dev-Plan/qa/ST-22-77/README.md",
+  "newLink": "../../../../../04-Dev-Plan/qa/ST-22-77/README.md",
+  "resolvedTarget": "04-Dev-Plan/qa/ST-22-77/README.md",
+  "targetExistsAtReview": true,
+  "onlyPackageFilesChanged": [
+    "DELIVERABLES.json",
+    "README.md",
+    "SHA256SUMS"
+  ],
+  "before": {
+    "DELIVERABLES.json": "0b91a948ec5e21f0cc3c130de909546efbef15a725dbe15ef2aade35f2d9c5ec",
+    "README.md": "f86635ad11cb12f8057dd72efeafc97697e62fa03b795534038d1967a2225580",
+    "SHA256SUMS": "76e73deb4c31d280670d6cecb4aa7bc7a4deaefaa4c19c8c82fe98d89e9a6ec5"
+  },
+  "after": {
+    "DELIVERABLES.json": "2cf830e659d27d6c45593d74702b2dadf06c6ef3927b76e6ea535e094083de54",
+    "README.md": "d8b72288cf7aa2970a0667d1e4806ae2b6aff579160e4f0537777483974e713a",
+    "SHA256SUMS": "06c422a96c3a453590b8efdc731bfd4eb2fe1bbe86b4c245b2196e24a5dffdac"
+  },
+  "allOtherPackageFilesByteUnchanged": true,
+  "selfcheckReportSha256Unchanged": "16c86827072f9310adca20c1b4437d7c9e3d17ceaceb00da3afde421c85f4d1a",
+  "newCapturesRequired": false
+}

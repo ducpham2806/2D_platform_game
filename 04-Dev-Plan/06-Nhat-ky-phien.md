@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-77 gói ghi nhận tạo hình
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `ff92f52`, PR #18 DRAFT; Git sạch/fetch0:0, không công việc/agent cũ chạy chồng.
+- **Mục tiêu:** dùng góc76 để thu ghi nhận tạo hình theo concept, chưa sửa/tạo model hoặc tự duyệt art/profile.
+- **OWR:** `art_packet_worker77` capture/inventory/findings; fresh `art_packet_reviewer77` thách thức từng ID; root tích hợp/tái lập/canvas/check/nhật ký, scratch writes tách.
+- **Đã làm:** gói16file/6PNG nguyên bản,8ghi nhận AI có ref/hash/vùng/quan sát/câu hỏi/giới hạn/action;6DRAFT+2NOTVERIFIED(hand/neutralproportions),0human/art approvals.
+- **Capture:** source76 giữ nguyên,PC1280×800/frame0/Runphase0,12/zoom1/guideẩn/FXchưaphát; hai variant cùng pose, không là neutralpose hoặc so bridge motion/aim.
+- **Inventory:**1rawmesh/6primitives→6SkinnedMeshes,6.832vertices/3.626triangles,13joints;11clips chứa7runtime names,6materials/0textures-images; rawForearm.R→loadedForearmR, không assetgate/art proof.
+- **Worker:**6self-checkgroups/4guards,2freshcaptures khớp8outputs; Parent chạy vendoredcapturer khớp8report/inventory/PNG bytes,0errors/externals.
+- **Reviewer:** 9evidencePASS(8kỹ thuật+1visual/challenge8ID),0NEEDS WORK sauS3linkfix/2scope ngoàiNOTVERIFIED;47filepins+1Gitblob,3freshPNG/pose/clock/observer76 khớp; Parent tái lập4technicaloutputs byte-identical,0art approvals.
+- **Ảnh:** root mở5conceptrefs/6PNG và đọc8mục; mũ/visor/vai/pháo/màu/lưng là quan sát, bàn tay/tỉ lệ trung tính chưa đủ chứng cứ; mọi artAcceptance NOT VERIFIED.
+- **Lỗi sửa:** root handoff đếm thiếu cấp link QA77; Reviewer bắtS3, Worker sửa4→5 ../ và README/DELIV/SHA; findings/ảnh/scripts không đổi, giữ backup/fixhistory.
+- **Kiểm tra:**895test/78file,lint/format/build/assets đạt;docs0cảnhbáo/nativeproject-preview-canvas đạt;519oldfiles/6roots ghim, nguồn/model/clip/VFX/runtime nguyên.
+- **File chính:** `art-review-packet/`, QA/ST-22-77, Story77/start/plan/CONTEXT/canvas; chuyển mục ST74 sang lưu trữ nguyên byte.
+- **Chặn:**catalogcụcbộcurl7;Tripo login/credit/job mới NOTVERIFIED; không activationretry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT,G1 mở.
+- **Tiếp theo:** người review chốt câu hỏi tạo hình, bổ sung cận tay/pose trung tính khi cần; giữ assetgate/hai phòng trước runtime và chưa human/performance/G1 acceptance.
+
 ## 2026-12-11: Lượt giờ · ST-22-76 góc kiểm Unit-K
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `79582ab`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
@@ -58,21 +75,3 @@ Mẫu:
 - **File chính:** `bridge-review-room/`, QA/ST-22-75, Story75, plan/CONTEXT/start, canvas thêm 3 ảnh + source/build/QA; chuyển mục ST72 sang lưu trữ nguyên byte.
 - **Chặn / còn dở:** catalog curl7; login/credit/job Tripo mới NOT VERIFIED, không retry/generation/balance/purchase. Model/motion/VFX và PR còn DRAFT, G1 mở.
 - **Tiếp theo:** dùng room thu ghi nhận art/motion/aim của người review trước profile decision; chưa art/contact/target/C1/runtime/performance/máy thật/human/G1 acceptance.
-
-## 2026-12-11: Lượt giờ · Shorter bridge0,08 · candidate
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `20c163e`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
-- **Mục tiêu:** một candidatepredeclaredT.08 vscontrol70.12, exactconfigclone chỉđổiT; cùnghelper92/GLB/envelope/observer, khônghelperfork/profile/runtime decision.
-- **OWR:** `short_bridge_worker74` triển khai/raw; fresh `short_bridge_reviewer74` audit; root Orchestrator render/plot/reproduce/integration; scratchwrites riêng/repo-readonly.
-- **Raw:**10profiles×2/23receipts/19seams;76primary+4holdoutstencils mỗi variant,960poses/960metrics;7.784trace/322cues/3.841trajectories/5.346fixed-gridrates.
-- **Gain:** rapid samplednativeangle30,194023→23,637725°;tip2mgap1,371627→1,080564m, khôngtarget/range/miss/hit.
-- **Cost:** defaultsocket-rateproxy6,889352→10,704197m/s, shifted/recursive cũng tăng;ratefixed1/240không instantaneous/game speed/smoothnessbound.
-- **Finite:** rapid.34gap h1/15360 2,0437e−5→2,3627e−5m/s;default/recursivefinest cũng tăng,finerholdoutnonmonotonic;khôngC1/winnerclaim.
-- **Bảo toàn:** sampledcutjump0;pairedPelvis/feet/clocks exact;277oldfiles/6runtime roots nguyên,source/model/preview DRAFT.
-- **Worker:**11files/cfg088…/CLI/raw/report/schema/SHA,50selfexecutions/8guards; parent2numericoutputs byte-identical.
-- **Media:**81rows/74live mỗi variant PC/touch,11PNG/3MP4;control exactfrozen70candidate,body/native/FX/clocks pair exact,4owncuts0,12encodedchecks đạt.
-- **Plot:**4panel/10series/680raw-IDrefs từretainedraw đã mở;parentretainedgzip/media/plot rerun khớp bytes; maxpairedsocketpathdeviation165,131mm(default).
-- **Review:**28PASS(27reviewerassertions/visual+1sharedCLI),0NEEDS WORK;2scope ngoài reviewNOTVERIFIED;54pins/5portable runners, parent5reports byte-identical.
-- **Giới hạn:** nativeGLBtinyweightresidual8,667e−8 giữwitness;guide6primitivesdisposechỉẩn/giữbuffers;sourceAGE khôngdispatchFX,khôngGPU/GC/art/contact/target/G1acceptance.
-- **Kiểm tra:**895tests/78files,lint/format/build/assets;docs/native saucậpnhật;canvas113assets/163motionnodes append. [QA74](qa/ST-22-74/README.md).
-- **Chặn / tiếp:** catalogcurl7/Tripo login-credit-jobs chưa xácminh,khôngactivationretry/generation/purchase. GiữcảhaiDRAFT,đánhgiáart/motion/aim trướcprofiledecision,khôngpromoteruntime/mergePR.

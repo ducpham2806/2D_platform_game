@@ -745,6 +745,21 @@
       "name": "ST76 · góc sau cảm ứng giả lập · DRAFT",
       "path": "04-Dev-Plan/qa/ST-22-76/media/touch-back.png",
       "description": "Đã mở ảnh toàn trang Pixel7 ngang giả lập915×412 CSS, góc sau frame13/zoom1 thấy hai actor và FX; có cuộn. Không là điện thoại thật/human/performance/G1 acceptance."
+    },
+    "unit-k-art77-front": {
+      "name": "ST77 · ghi nhận AI góc trước · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/captures/front-z-plus.png",
+      "description": "Ảnh thực đã mở, frame0/Runphase0,12/zoom1/guideẩn. Thấy mảng vai/giáp/pháo; không dùng pose Run khác concept để duyệt tỉ lệ hoặc chọn profile."
+    },
+    "unit-k-art77-helmet": {
+      "name": "ST77 · ghi nhận AI mũ/visor · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/captures/helmet-detail.png",
+      "description": "Đã mở: các mảng mũ/đường tối và visor hiện rõ; ART77-01/02 là câu hỏi nháp, không suy topology lỗi hoặc khớp màu/độ dày."
+    },
+    "unit-k-art77-cannon": {
+      "name": "ST77 · ghi nhận AI pháo · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/captures/cannon-detail.png",
+      "description": "Đã mở: vỏ sáng/khe tối/miệng nòng có viền sáng; ART77-04/05 chờ người review, không đo số khe/tỉ lệ/palette từ ảnh khác pose và ánh sáng."
     }
   }
 }

@@ -1,0 +1,219 @@
+{
+  "rawMeshes": 1,
+  "rawPrimitives": 6,
+  "vertices": 6832,
+  "triangles": 3626,
+  "rawJointNames": [
+    "Pelvis",
+    "Spine",
+    "Helmet",
+    "Arm.R",
+    "Forearm.R",
+    "Arm.L",
+    "Forearm.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L"
+  ],
+  "rawMuzzleParent": "Forearm.R",
+  "clipNames": [
+    "Pose_Check",
+    "Run",
+    "Jump",
+    "Dash",
+    "DashToIdle",
+    "Idle",
+    "DashToFall",
+    "AirLand",
+    "Shoot",
+    "Fall",
+    "Land"
+  ],
+  "durations": [
+    [
+      "Pose_Check",
+      1.5
+    ],
+    [
+      "Run",
+      0.6000000238418579
+    ],
+    [
+      "Jump",
+      0.23333333432674408
+    ],
+    [
+      "Dash",
+      0.20000000298023224
+    ],
+    [
+      "DashToIdle",
+      0.2666666805744171
+    ],
+    [
+      "Idle",
+      1.2000000476837158
+    ],
+    [
+      "DashToFall",
+      0.21666666865348816
+    ],
+    [
+      "AirLand",
+      0.30000001192092896
+    ],
+    [
+      "Shoot",
+      0.6000000238418579
+    ],
+    [
+      "Fall",
+      0.800000011920929
+    ],
+    [
+      "Land",
+      0.6000000238418579
+    ]
+  ],
+  "runtimeNamesPresent": [
+    "Idle",
+    "Run",
+    "Jump",
+    "Fall",
+    "Land",
+    "Dash",
+    "Shoot"
+  ],
+  "materials": [
+    {
+      "index": 0,
+      "name": "Graphite | flexible joint",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.024000000208616257,
+          0.026000000536441803,
+          0.032999999821186066,
+          1
+        ],
+        "metallicFactor": 0.17000000178813934,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    },
+    {
+      "index": 1,
+      "name": "Petrol | enamel",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0430000014603138,
+          0.09399999678134918,
+          0.10199999809265137,
+          1
+        ],
+        "metallicFactor": 0.4399999976158142,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    },
+    {
+      "index": 2,
+      "name": "Porcelain | warm satin",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7799999713897705,
+          0.7200000286102295,
+          0.6399999856948853,
+          1
+        ],
+        "metallicFactor": 0.2800000011920929,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    },
+    {
+      "index": 3,
+      "name": "Ice | optical core",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.017999999225139618,
+          0.8199999928474426,
+          0.9800000190734863,
+          1
+        ],
+        "metallicFactor": 0.20000000298023224,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0.018367345790622755,
+        0.8367346702938728,
+        1
+      ],
+      "extensions": {
+        "KHR_materials_emissive_strength": {
+          "emissiveStrength": 1.9600000381469727
+        }
+      }
+    },
+    {
+      "index": 4,
+      "name": "Recess | carbon",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.00800000037997961,
+          0.017000000923871994,
+          0.020999999716877937,
+          1
+        ],
+        "metallicFactor": 0.2199999988079071,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    },
+    {
+      "index": 5,
+      "name": "Amber | latch",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.949999988079071,
+          0.4000000059604645,
+          0.05999999865889549,
+          1
+        ],
+        "metallicFactor": 0.5400000214576721,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    }
+  ],
+  "textures": 0,
+  "images": 0,
+  "basis": "Own GLB v2 JSON/BIN parser and actual Float32 sampler input data; no Worker inventory function imported"
+}
