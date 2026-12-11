@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-76 góc kiểm Unit-K
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `79582ab`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
+- **Mục tiêu:** camera toàn thân75 khó xem chi tiết; thêm góc kiểm mũ/pháo trong bản riêng, không chỉnh asset hoặc chọn profile.
+- **OWR:** `inspection_worker76` triển khai scratch; fresh `inspection_reviewer76` kiểm độc lập; root build/capture/integrate/canvas/check, write sets tách.
+- **Đã làm:** gói9file, staticZIP9file;7preset và zoom0,75–1,50× đồng bộ, resetview; JSON nháp gắn góc/zoom/anchor/camera với frame/scenario/source hashes.
+- **Framing:** fixed source control70 frame0/Runphase0,12,6skinnedmeshes/6.832vertices; Helmet/ForearmRweight>0,5; không auto-follow, detail crop/zoom crop khai báo.
+- **Bảo toàn:** nguồn75/helper/model/clip/VFX/cue/game/buildconfig giữ;2activeownedrigs/4mixers, source/templates/renderers/guides vẫn giữ, không GPU/GC/performance claim.
+- **Worker:**13 nhóm self-check;158manualrows exactfrozen74,21view×zoom camera-only,4góc mới×3frames×2panel fullbodyfrustum ởzoom1;3ảnh mở/0errors.
+- **Reviewer:** 18PASS(17kỹ thuật+1quan sát ảnh)/0NEEDS WORK/2scope ngoài NOTVERIFIED;39pins/21filebundle. Tái dựng GLB/projection độc lập residual≤5,56e−16m,30cases exact; Parent tái lập runner:4report/pins/measurement/projection outputs khớp nguyên byte.
+- **Ảnh:** root mở bản tích hợp PCmũ/pháo frame0 và Pixel7ngang giả lập góc sau frame13; thấy visor/vỏ/miệngnòng, có nhãn crop; không duyệt art.
+- **Kiểm tra:**895test/78file,lint/format/build/assets đạt;docs0cảnhbáo,OhMyGame native project/preview/canvas đạt;440oldfiles/6roots được ghim.
+- **Lỗi / quyết định:** không đổi defaultcamera75; giữ ánh sáng nguồn nên góc sau tối hơn. Frustum chỉ hữu hạn, không occlusion/contact/C1 proof.
+- **File chính:** `bridge-inspection-room/`, QA/ST-22-76, Story76/start/plan/CONTEXT/canvas; chuyển mục ST73 sang lưu trữ nguyên byte.
+- **Chặn:**catalogcurl7;Tripo login/credit/job mới NOT VERIFIED; khôngactivationretry/job/balance/purchase. Model/motion/VFX/công cụ/PR DRAFT,G1 mở.
+- **Tiếp theo:** dùng góc mới thu nhận xét art/motion/aim của người review trước profile decision; chưa runtime/performance/máythật/human/G1 acceptance.
+
 ## 2026-12-11: Lượt giờ · ST-22-75 phòng đối chiếu Unit-K
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `32bfe1c`, PR #18 DRAFT; đầu phiên Git sạch, không công việc cũ chạy chồng.
@@ -59,21 +76,3 @@ Mẫu:
 - **Giới hạn:** nativeGLBtinyweightresidual8,667e−8 giữwitness;guide6primitivesdisposechỉẩn/giữbuffers;sourceAGE khôngdispatchFX,khôngGPU/GC/art/contact/target/G1acceptance.
 - **Kiểm tra:**895tests/78files,lint/format/build/assets;docs/native saucậpnhật;canvas113assets/163motionnodes append. [QA74](qa/ST-22-74/README.md).
 - **Chặn / tiếp:** catalogcurl7/Tripo login-credit-jobs chưa xácminh,khôngactivationretry/generation/purchase. GiữcảhaiDRAFT,đánhgiáart/motion/aim trướcprofiledecision,khôngpromoteruntime/mergePR.
-
-## 2026-12-11: Lượt giờ · Review độc lập native aim71/72
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `6e9060f`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
-- **Mục tiêu:** đóng phần review kỹ thuật còn thiếu của frozen71/72; không tạo motion/model hoặc sửa runtime.
-- **OWR:** fresh `aim_frozen_reviewer73` studio_qa/context mới/repo-readonly; root Orchestrator reproduce/integration. Reviewer mới chạy được, không balance/refill/purchase.
-- **Kết quả:**20PASS(18kiểm/quan sát riêng+2supplementalsharedCLI),0NEEDS WORK;2scope ngoài review NOT VERIFIED.
-- **Raw71:**7.688rows/7.586live/22variant-profilegroups/322cues tính lại;188reachable/132superseded/2near-equal ties,0exactties, không dispatch.
-- **Oracle riêng:** GLBbinary STEP/LINEAR/CUBICSPLINE/FK không dùng71cache/native66; native71matrixresidual≤8,667e−8, metricretained≤8,89e−16.
-- **Witness:** mid/sample85/wall.30000000000000004/age5,55e−17/tinyweight normalization khác r170; giữ sai số, không rawGLBexactness/C1claim.
-- **Observer:**9groups purity/deepcopy/currentcache/externalnonuniform/staleTRS/sourceimmutability/pause-reset-dispose đạt trên GLB/helper thật.
-- **Preview72:**162rows/148live, renderedFloat32/marker/style/NDC/UI, exactfrozen70pose-FX-clockparity;11PNG/3H264MP4/12encodedcomparisons kiểm.
-- **Live/visual:** Chromium8selectedframes+clickUI,0errors;2plots/keyPC-touch/decodedcompare/3freshcaptures đã mở; disposeẩn6debugprimitives nhưng giữ buffers/materials.
-- **Repro:**25files/43inputpins/4portable runners copynguyênbytes; parent chạy lại4reports byte-identical, không phải reviewer thứ hai.
-- **Kiểm tra:**895tests/78files, lint/format/build/assets; docs/native saucậpnhật; canvas109assets/158motionnodes chỉ appendQAfile. [QA73](qa/ST-22-73/README.md).
-- **Bảo toàn:**227oldsource/evidencefiles/6runtime roots nguyên; captionsNOTVERIFIED/credit cũ giữ lịch sử, trạng thái review hiện tại ở73.
-- **Chặn:** catalogcurl7/Tripo login-credit-jobs chưa xác minh; không activationretry/generation/purchase. Art/contact/target/profile/runtime/performance/human/G1 chưa nghiệm thu.
-- **Tiếp theo:** đánh giá motion/aimtrade-off để chọn study độc lập tiếp theo; giữ model/motion/preview DRAFT, không promote runtime hoặc merge PR.

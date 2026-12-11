@@ -4,6 +4,24 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · Review độc lập native aim71/72
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `6e9060f`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
+- **Mục tiêu:** đóng phần review kỹ thuật còn thiếu của frozen71/72; không tạo motion/model hoặc sửa runtime.
+- **OWR:** fresh `aim_frozen_reviewer73` studio_qa/context mới/repo-readonly; root Orchestrator reproduce/integration. Reviewer mới chạy được, không balance/refill/purchase.
+- **Kết quả:**20PASS(18kiểm/quan sát riêng+2supplementalsharedCLI),0NEEDS WORK;2scope ngoài review NOT VERIFIED.
+- **Raw71:**7.688rows/7.586live/22variant-profilegroups/322cues tính lại;188reachable/132superseded/2near-equal ties,0exactties, không dispatch.
+- **Oracle riêng:** GLBbinary STEP/LINEAR/CUBICSPLINE/FK không dùng71cache/native66; native71matrixresidual≤8,667e−8, metricretained≤8,89e−16.
+- **Witness:** mid/sample85/wall.30000000000000004/age5,55e−17/tinyweight normalization khác r170; giữ sai số, không rawGLBexactness/C1claim.
+- **Observer:**9groups purity/deepcopy/currentcache/externalnonuniform/staleTRS/sourceimmutability/pause-reset-dispose đạt trên GLB/helper thật.
+- **Preview72:**162rows/148live, renderedFloat32/marker/style/NDC/UI, exactfrozen70pose-FX-clockparity;11PNG/3H264MP4/12encodedcomparisons kiểm.
+- **Live/visual:** Chromium8selectedframes+clickUI,0errors;2plots/keyPC-touch/decodedcompare/3freshcaptures đã mở; disposeẩn6debugprimitives nhưng giữ buffers/materials.
+- **Repro:**25files/43inputpins/4portable runners copynguyênbytes; parent chạy lại4reports byte-identical, không phải reviewer thứ hai.
+- **Kiểm tra:**895tests/78files, lint/format/build/assets; docs/native saucậpnhật; canvas109assets/158motionnodes chỉ appendQAfile. [QA73](qa/ST-22-73/README.md).
+- **Bảo toàn:**227oldsource/evidencefiles/6runtime roots nguyên; captionsNOTVERIFIED/credit cũ giữ lịch sử, trạng thái review hiện tại ở73.
+- **Chặn:** catalogcurl7/Tripo login-credit-jobs chưa xác minh; không activationretry/generation/purchase. Art/contact/target/profile/runtime/performance/human/G1 chưa nghiệm thu.
+- **Tiếp theo:** đánh giá motion/aimtrade-off để chọn study độc lập tiếp theo; giữ model/motion/preview DRAFT, không promote runtime hoặc merge PR.
+
 ## 2026-12-11: Lượt giờ · Preview native guide3D · self-verified
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `cb18289`, PR #18 DRAFT; Git sạch/fetch0:0, không capture/agent cũ chạy chồng.

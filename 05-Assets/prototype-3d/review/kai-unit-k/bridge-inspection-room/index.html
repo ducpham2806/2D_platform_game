@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Unit-K · Phòng kiểm góc nháp</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow">CYBER VANGUARD · UNIT-K</p>
+          <h1>Phòng đối chiếu và kiểm góc</h1>
+        </div>
+        <span class="badge">DRAFT · G1 còn mở</span>
+      </header>
+      <p class="intro">
+        Hai cấu hình cùng timeline và camera. Đây là nguồn thử model / motion /
+        VFX; chưa chọn profile, chưa nghiệm thu tạo hình hay thay bản game.
+      </p>
+      <section class="controls" aria-label="Điều khiển đối chiếu">
+        <label
+          >Kịch bản
+          <select id="scenario"></select></label
+        ><button id="play" disabled>Phát</button
+        ><button id="previous" disabled aria-label="Lùi một khung hình">
+          −1 khung</button
+        ><button id="next" disabled aria-label="Tiến một khung hình">
+          +1 khung</button
+        ><button id="restart" disabled>Về đầu</button
+        ><label class="check"
+          ><input type="checkbox" id="guides" /> Hiện guide</label
+        >
+      </section>
+      <div class="timeline">
+        <label for="frame"
+          >Khung <output id="time">0 / 78 · 0,000 s</output></label
+        ><input
+          id="frame"
+          type="range"
+          min="0"
+          max="78"
+          value="0"
+          step="1"
+          disabled
+          aria-label="Khung timeline 30 fps"
+        />
+      </div>
+      <section class="view-controls" aria-label="Góc kiểm đồng bộ">
+        <label for="view">Góc xem</label
+        ><select id="view" disabled></select>
+        <label for="zoom">Zoom <output id="zoom-value">1,00×</output></label>
+        <input
+          id="zoom"
+          type="range"
+          min="0.75"
+          max="1.5"
+          step="0.05"
+          value="1"
+          disabled
+          aria-label="Zoom hai panel"
+        />
+        <button id="reset-view" disabled>Đặt lại góc</button>
+      </section>
+      <p id="view-status" class="view-status">Góc kiểm đồng bộ đang tải…</p>
+      <div class="panels">
+        <section class="panel">
+          <h2>Control · bridge 0,12 s</h2>
+          <div class="stage" id="stage0"></div>
+          <p id="stats0" class="stats">Đang tải…</p>
+        </section>
+        <section class="panel">
+          <h2>Candidate · bridge 0,08 s</h2>
+          <div class="stage" id="stage1"></div>
+          <p id="stats1" class="stats">Đang tải…</p>
+        </section>
+      </div>
+      <p id="status" role="status">Đang tải nguồn đã ghim…</p>
+      <p class="legend">
+        Guide: cyan liền = +Y thực; hổ phách đứt = +Y native cùng thời điểm.
+        Đoạn 2 m chỉ để đối chiếu, không phải tầm bắn / mục tiêu / trúng hay
+        trượt. Pause trong kịch bản giữ nhân vật nhưng FX vẫn chạy; nút Dừng xem
+        giữ cả timeline.
+      </p>
+      <section class="notes">
+        <label for="note">Ghi nhận nháp tại khung đang xem</label
+        ><textarea
+          id="note"
+          maxlength="8000"
+          rows="2"
+          placeholder="Ví dụ: vai / cổ tay / hướng nòng cần xem kỹ…"
+        ></textarea
+        ><button id="export" disabled>Tải ghi nhận JSON</button>
+        <p>
+          Chỉ tải về máy. Không gửi dữ liệu, không lưu tự động, không ghi quyết
+          định phê duyệt.
+        </p>
+      </section>
+      <details>
+        <summary>Concept đã chọn và nguồn</summary>
+        <p>
+          Concept 03/12 là ảnh tham chiếu tạo hình; model hiện tại vẫn DRAFT.
+          Concept đã chọn: toàn thân và chi tiết. Ảnh không xác minh mesh / rig.
+        </p>
+        <img
+          src="./assets/concept.png"
+          alt="Concept Kai / Unit-K đã chọn: toàn thân và chi tiết"
+          loading="lazy"
+        />
+        <pre id="provenance"></pre>
+      </details>
+    </main>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

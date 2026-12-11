@@ -1569,6 +1569,64 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-75/README.md"
       }
+    },
+    {
+      "id": "unit-k-inspect76-helmet",
+      "type": "asset",
+      "title": "ST76 · góc mũ đồng bộ · DRAFT",
+      "description": "Ảnh đã mở: frame0/zoom1, thấy mũ/visor và một phần thân ở cả hai panel; cận cảnh có cắt thân đã ghi nhãn. Không duyệt mesh/art/profile/G1.",
+      "data": {
+        "assetId": "unit-k-inspect76-helmet",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-cannon",
+      "type": "asset",
+      "title": "ST76 · góc pháo tay đồng bộ · DRAFT",
+      "description": "Ảnh đã mở: frame0/zoom1 nhìn từ ngoài/bên dưới, thấy vỏ và miệng nòng nháp; JSON gắn preset/zoom/anchor/camera cùng frame. Không thay mesh/motion/VFX hoặc duyệt tạo hình.",
+      "data": {
+        "assetId": "unit-k-inspect76-cannon",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-touch",
+      "type": "asset",
+      "title": "ST76 · góc sau cảm ứng giả lập · DRAFT",
+      "description": "Đã mở ảnh toàn trang Pixel7 ngang giả lập915×412 CSS, góc sau frame13/zoom1 thấy hai actor và FX; có cuộn. Không là điện thoại thật/human/performance/G1 acceptance.",
+      "data": {
+        "assetId": "unit-k-inspect76-touch",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-source",
+      "type": "file",
+      "title": "ST76 · nguồn góc kiểm Unit-K · DRAFT",
+      "description": "Bản riêng mở rộng frozen75: bảy camera preset/zoom dùng chung, fixed source anchors và view metadata. Giữ model/clip/VFX/helper/runtime, không chọn profile hoặc duyệt G1.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/bridge-inspection-room",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-inspect76-build",
+      "type": "file",
+      "title": "ST76 · bản static góc kiểm · DRAFT",
+      "description": "Bản static đã build, relative assets/provenance/Three MIT. Giải nén và phục vụ qua HTTP khi cần; không tự mở/publish/gửi dữ liệu.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-76/build/unit-k-inspection-room-DRAFT.zip"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-qa",
+      "type": "file",
+      "title": "ST76 · QA góc kiểm · DRAFT",
+      "description": "Measurement/framing provenance, kiểm camera-only invariants, ảnh PC/cảm ứng giả lập và ghi nhận JSON nháp; phạm vi art/human/G1 chưa nghiệm thu.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-76/README.md"
+      }
     }
   ],
   "edges": []

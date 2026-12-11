@@ -730,6 +730,21 @@
       "name": "ST75 · phòng review cảm ứng giả lập · DRAFT",
       "path": "04-Dev-Plan/qa/ST-22-75/media/touch-guides.png",
       "description": "Đã mở ảnh toàn trang Pixel7 ngang giả lập 915×412 CSS, có cuộn; timeline/guide và hai panel. Không là kiểm điện thoại thật hoặc nghiệm thu art/human/G1."
+    },
+    "unit-k-inspect76-helmet": {
+      "name": "ST76 · góc mũ đồng bộ · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-76/media/pc-helmet.png",
+      "description": "Ảnh đã mở: frame0/zoom1, thấy mũ/visor và một phần thân ở cả hai panel; cận cảnh có cắt thân đã ghi nhãn. Không duyệt mesh/art/profile/G1."
+    },
+    "unit-k-inspect76-cannon": {
+      "name": "ST76 · góc pháo tay đồng bộ · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-76/media/pc-cannon.png",
+      "description": "Ảnh đã mở: frame0/zoom1 nhìn từ ngoài/bên dưới, thấy vỏ và miệng nòng nháp; JSON gắn preset/zoom/anchor/camera cùng frame. Không thay mesh/motion/VFX hoặc duyệt tạo hình."
+    },
+    "unit-k-inspect76-touch": {
+      "name": "ST76 · góc sau cảm ứng giả lập · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-76/media/touch-back.png",
+      "description": "Đã mở ảnh toàn trang Pixel7 ngang giả lập915×412 CSS, góc sau frame13/zoom1 thấy hai actor và FX; có cuộn. Không là điện thoại thật/human/performance/G1 acceptance."
     }
   }
 }
