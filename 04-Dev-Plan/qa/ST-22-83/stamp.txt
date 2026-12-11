@@ -1,0 +1,10 @@
+ST83: finite default-reference-normalized affine diagnostic PASS; model/art DRAFT; G1 OPEN.
+Plan d5a8477331e71d3bd2f656e50c33e99e67ab7318 was committed before posed measurement. Method review is separate from fresh runtime review.
+13 source joints at 0.08823529879252116 s / frame 2.117647171020508; G0 default and H0 edit-rest define fixed affine K, including a virtual parent. Reference closure is by construction, not parity proof.
+Local linear Frobenius max Arm.R 0.06287283377822016; Forearm.R second 0.036964437707526505. World normalized-origin max Forearm.R 0.010934640711117329 m. Local translation components are not world vertex distance.
+Raw TRS values use different bases; angles/TRS equality NOT_MEASURED. Current importer tangent-discard/BEZIER_AUTO is a static clue, not quantitative cause or historical79 proof.
+Fresh reviewer evidence/conclusion is in reviewer/. Parent reproduced five Worker reports exactly; vendored audit reproduction is separate. Parent is not another independent reviewer or human approval.
+3458 other tracked files preserved; canvas appends one QA file, 3 boards / 128 assets / 198 nodes. Source/model/animation/VFX/runtime unchanged.
+895 tests / 78 files and required checks/docs0warnings/native project-preview-canvas PASS; CI not asserted.
+No provider activation/generation/refill/purchase. Catalog curl7/HTTP000; Tripo login/credit/jobs NOT_VERIFIED.
+Full curve/C1/contact/aim/PBR/neutral/roundtrip/runtime/performance/human/G1 unverified. Next: scratch tangent counterfactual before candidate export; asset gate and two-room checks required.

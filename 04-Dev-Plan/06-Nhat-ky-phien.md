@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-83 joint affine diagnostic
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `938ae68`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
+- **Mục tiêu:** khoanh vùng sai khác theo joint tại một matched timestamp Shoot5/34 sau clock82; chưa sửa curve/export.
+- **Predeclare:** [plan83](qa/ST-22-83/plan.md) commit `d5a8477` trước posed measurement; static method review có trước chạy, không runtime approval.
+- **OWR:** root điều phối; joint_worker83 triển khai scratch; joint_method_reviewer83 plan-only; fresh runtime reviewer sau freeze, write sets riêng.
+- **Phương pháp:** default-reference-normalized AFFINE; fixedK từ native default/Bpy edit-rest, virtual parent cho Pelvis; raw TRS khác basis ghi riêng, không angle/TRS parity.
+- **Reference:** default hierarchy không exact inverse-bind; K có scale/shear/translation. Static reconstruction bằng0 do công thức, không chứng minh parity.
+- **Kết quả:** 13rows; local linear maxArm.R0,062873/kếForearm.R0,036964, world normalized-origin maxForearm.R10,934641mm; không mixedunit/angles/vertex/causeclaim.
+- **Source clue:** current importer CUBICSPLINE bỏ tangent và tạo BEZIER/AUTO handles; pin/hash/call path, chỉ static behavior, chưa chứng minh nguyên nhân hoặc original79pipeline.
+- **Reviewer:** fresh runtime PASS finite-with-limits, all13rows + own native/Bpy4joints/reference+pose exact; lower nearzero rank roundoff ghi rõ, không blocker; parent3reviewJSON exact.
+- **Parent:** hai subprocess exit0; report/native/bpy/pins/preservation nguyên byte; không tính root là reviewer độc lập thứ hai.
+- **Bảo toàn:** 3458 other tracked files gồm plan83; tám docs/canvas paths được phép cập nhật, nguồn/model/GLB/blend/animation/VFX/runtime nguyên.
+- **Canvas:** chỉ thêm một QA file, 3 boards/128 assets/198 motion nodes; old nodes/assets/edges/layout/index/jobs giữ.
+- **Kiểm tra:** 895 tests/78 files, lint/format/build/assets đạt; docs0cảnh báo/native OhMyGame đạt; không CI/human/G1 claim hoặc gameplay/UI playtest mới.
+- **File chính:** QA83/Story83/start/plan/CONTEXT/canonicaldoc/source index/canvas/nhật ký; ST80 archive nguyên nội dung.
+- **Chặn/tiếp:** catalog curl7/HTTP000, Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase hoặc gửi lại uncertain jobs. thử tangent-handling counterfactual cho hai CUBIC channels trên scratch trước source repair/export; diagnostic/art DRAFT, G1 mở, candidate qua hợp đồng/hai phòng trước runtime.
+
 ## 2026-12-11: Lượt giờ · ST-22-82 native clock substitution
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `ca801ef`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
@@ -60,20 +78,3 @@ Mẫu:
 - **Kiểm tra:** 895 tests/78 files, lint/format/build/assets/docs 0 cảnh báo/native OhMyGame đạt; nguồn/runtime/G1 giữ, không khẳng định CI.
 - **File chính:** diagnostic packet/QA81/Story81/start/plan/CONTEXT/canvas/nhật ký; chuyển mục ST78 sang archive nguyên nội dung.
 - **Chặn/tiếp:** catalog curl7/HTTP000, Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase. Cô lập nguyên nhân tại Shoot 5/34 trước sửa curve/export; art/tay/tỉ lệ/full curve/contact/PBR/roundtrip/runtime/human/G1 còn chờ, asset candidate qua hợp đồng/hai phòng.
-
-## 2026-12-11: Lượt giờ · ST-22-80 review frozen DCC79
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `66b2a9c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
-- **Mục tiêu:** hoàn tất independent review79 trước asset mới, không dùng partial18PASS/parentfallback làm OWR approval.
-- **OWR:** giữ frozen Worker79; fresh `dcc79_fresh_reviewer80` review trong scratch riêng; root tích hợp/reproduce/docs/canvas/check/nhật ký.
-- **Nguồn:**13file/2.852.698byte, SHA-list0a06…/blend92ab…/originalGLBc036…; nguyên cả source/QA79/story79 và nhãn blocked lịch sử.
-- **Đã làm:** freshReviewer80 kết luận finite technical/evidence PASS:18CLIgroups/0needs-work, owncorroboration/audit0additivegroups, finalstamp/receipt/bundle20files; model/clip/VFX/runtime không đổi hoặc export/generate mới.
-- **Phạm vi:** mesh/rig/helper/action/NLA/reference display/extras/clock/socket/sourcepins/guards/selected-action/reset và actual images, không fullcurve/neutral/art/PBR/roundtrip acceptance.
-- **Số liệu giữ:**6832vertices/3626triangles/13bones/6materials/11actions130Fcurves; helperIcosphere42/80 không tính model;1,542µm coordinate residual là diagnostic,10µm bound chọn sau đo.
-- **Ảnh:** Reviewer thực mở3PNG,1visualreceiptDRAFT; root mởfreshPNG; Workbench warnings/metadata variation được giữ, không GPU/pixel guarantee hoặc human acceptance.
-- **Parent:** vendored2commands exit0,5stableJSON byte-identical; technicalreport chỉkhácPNGhash,RGBA khớp cặp; root không được tính reviewer độc lập thứ hai.
-- **Bảo toàn:**705oldfiles/6Gitroots được ghim; canvas chỉ thêm QAfile, giữ127assets/oldnodes/layout/viewport/index/jobs; nguồn model/helper/clip/VFX/runtime nguyên.
-- **Kiểm tra:** 895tests/78files,lint/format/build/assets/docs0cảnhbáo/nativeproject-preview-canvas đạt;0human/art approvals,G1 mở, không khẳng định CI.
-- **File chính:** QA/ST-22-80, Story80/start/plan/CONTEXT/canonicaldoc/index/canvasQA; chuyển mục ST77 sang lưu trữ nguyên nội dung.
-- **Chặn:**catalog localcurl7/HTTP000;Tripo login/credit/job mới NOT VERIFIED; không activation retry/generation/balance/refill/purchase. Priorcreditblocked79 là lịch sử, fresh80 đã hoàn tất finite review.
-- **Tiếp theo:** họa sĩ chốt tay/tỉ lệ; fullcurve/event/PBR/neutral/roundtrip còn kiểm riêng; model/motion/VFX/PR DRAFT,assetgate/hai phòng trước mọi runtime candidate,art/human/G1 chưa duyệt.

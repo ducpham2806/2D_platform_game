@@ -211,3 +211,7 @@ Bản V2 sửa số dòng chỉ dẫn importer (LOW, navigation only); generator
 ## Một mẫu clock substitution · ST-22-82
 
 [QA82](../../04-Dev-Plan/qa/ST-22-82/README.md) kiểm native tại requested và actual Blender time ở Shoot 5/34. Timestamp lệch 1,169 ns; max native vertex response 7,145 nm, remaining 40,157683 mm. Baseline mới đủ 6.832 vertices/Muzzle khớp ST81. Đây là phép substitution một case, chưa general clock bound hoặc cô lập curve/import/FP/backend; xem QA cho fresh review và tái lập. Nguồn model/clip/VFX/runtime nguyên, diagnostic/art DRAFT, G1 mở. Tiếp theo đối chiếu local TRS theo joint/channel trước sửa curve/export; candidate qua hợp đồng asset/hai phòng trước runtime.
+
+## Joint affine diagnostic · ST-22-83
+
+[QA83](../../04-Dev-Plan/qa/ST-22-83/README.md) giữ 13 joint tại matched Shoot 5/34. Default-reference-normalized affine local linear Frobenius lớn nhất ở Arm.R (0,062873), kế Forearm.R (0,036964); world normalized-origin max Forearm.R 10,934641 mm. World/local/linear/translation metrics tách unit/frame; chưa là angle/TRS/bind/vertex parity hoặc causal proof. Current importer bỏ CUBIC tangents và tạo BEZIER/AUTO là static clue; historical79 code và nguyên nhân chưa chứng minh. Parent tái lập năm report nguyên byte; xem QA cho fresh review. Nguồn model/animation/VFX/runtime nguyên, diagnostic/art DRAFT, G1 mở. Tiếp theo tangent-handling counterfactual trên scratch trước source repair/export; candidate qua hợp đồng asset/hai phòng trước runtime.

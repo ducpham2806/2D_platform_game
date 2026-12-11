@@ -1,0 +1,25 @@
+{
+  "story": "ST-22-83",
+  "initialBase": "938ae68a36d8596ec9fc67b93319ba68343c0236",
+  "predeclarationCommit": "d5a8477331e71d3bd2f656e50c33e99e67ab7318",
+  "scope": "13joints atone matchedShoot5/34time; default-reference-normalizedaffine, no repair/source change",
+  "OWR": {
+    "orchestrator": "root",
+    "worker": "joint_worker83",
+    "methodReviewer": "joint_method_reviewer83",
+    "runtimeReviewer": "joint_runtime_reviewer83"
+  },
+  "sourceOrRuntimeChanged": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchase": false,
+  "methodReviewStatus": "PLAN_ONLY_READY_WITH_REQUIREMENTS",
+  "methodReviewShaList": "6699b639cfce26ac0ea866807bde335b7873c5fd6c3ab97c982c5e6f961abbf1",
+  "methodLimits": [
+    "DefaultreferenceAFFINE normalization, notpureaxis/TRS/bindconversion",
+    "Localtranslation parent-coordinate norm, notworldvertexdistance",
+    "Noangles/TRS parity/fullcurve/causeapproval"
+  ],
+  "status": "PASS_ONE_CASE_JOINT_AFFINE_DIAGNOSTIC_ART_DRAFT",
+  "next": "Test tangent-handling counterfactual for two CUBIC channels in scratch before source repair or candidate export."
+}

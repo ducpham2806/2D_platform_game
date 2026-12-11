@@ -4,6 +4,22 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-80 review frozen DCC79
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `66b2a9c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
+- **Mục tiêu:** hoàn tất independent review79 trước asset mới, không dùng partial18PASS/parentfallback làm OWR approval.
+- **OWR:** giữ frozen Worker79; fresh `dcc79_fresh_reviewer80` review trong scratch riêng; root tích hợp/reproduce/docs/canvas/check/nhật ký.
+- **Nguồn:**13file/2.852.698byte, SHA-list0a06…/blend92ab…/originalGLBc036…; nguyên cả source/QA79/story79 và nhãn blocked lịch sử.
+- **Đã làm:** freshReviewer80 kết luận finite technical/evidence PASS:18CLIgroups/0needs-work, owncorroboration/audit0additivegroups, finalstamp/receipt/bundle20files; model/clip/VFX/runtime không đổi hoặc export/generate mới.
+- **Phạm vi:** mesh/rig/helper/action/NLA/reference display/extras/clock/socket/sourcepins/guards/selected-action/reset và actual images, không fullcurve/neutral/art/PBR/roundtrip acceptance.
+- **Số liệu giữ:**6832vertices/3626triangles/13bones/6materials/11actions130Fcurves; helperIcosphere42/80 không tính model;1,542µm coordinate residual là diagnostic,10µm bound chọn sau đo.
+- **Ảnh:** Reviewer thực mở3PNG,1visualreceiptDRAFT; root mởfreshPNG; Workbench warnings/metadata variation được giữ, không GPU/pixel guarantee hoặc human acceptance.
+- **Parent:** vendored2commands exit0,5stableJSON byte-identical; technicalreport chỉkhácPNGhash,RGBA khớp cặp; root không được tính reviewer độc lập thứ hai.
+- **Bảo toàn:**705oldfiles/6Gitroots được ghim; canvas chỉ thêm QAfile, giữ127assets/oldnodes/layout/viewport/index/jobs; nguồn model/helper/clip/VFX/runtime nguyên.
+- **Kiểm tra:** 895tests/78files,lint/format/build/assets/docs0cảnhbáo/nativeproject-preview-canvas đạt;0human/art approvals,G1 mở, không khẳng định CI.
+- **File chính:** QA/ST-22-80, Story80/start/plan/CONTEXT/canonicaldoc/index/canvasQA; chuyển mục ST77 sang lưu trữ nguyên nội dung.
+- **Chặn:**catalog localcurl7/HTTP000;Tripo login/credit/job mới NOT VERIFIED; không activation retry/generation/balance/refill/purchase. Priorcreditblocked79 là lịch sử, fresh80 đã hoàn tất finite review.
+- **Tiếp theo:** họa sĩ chốt tay/tỉ lệ; fullcurve/event/PBR/neutral/roundtrip còn kiểm riêng; model/motion/VFX/PR DRAFT,assetgate/hai phòng trước mọi runtime candidate,art/human/G1 chưa duyệt.
 ## 2026-12-11: Lượt giờ · ST-22-79 bàn giao DCC Unit-K
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `56b204c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.

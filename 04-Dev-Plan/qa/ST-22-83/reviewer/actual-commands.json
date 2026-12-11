@@ -1,0 +1,70 @@
+[
+  {
+    "name": "fresh-worker-cli",
+    "argv": [
+      "python3",
+      "/workspace/work/unit-k-joint83-worker/package/run.py",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/worker-results",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/worker-transient"
+    ],
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "exitCode": 0,
+    "stdoutReceipt": "{\"status\": \"MEASURED_ONE_CASE_DEFAULT_REFERENCE_NORMALIZED_AFFINE_DRAFT\", \"joints\": 13, \"rankWitnesses\": {\"world_linearFrobenius\": \"Forearm.R\", \"world_translationComponentNorm\": \"Forearm.R\", \"local_linearFrobenius\": \"Arm.R\", \"local_translationComponentNorm\": \"Forearm.R\"}, \"guards\": 3458}"
+  },
+  {
+    "name": "independent-native",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/probe-native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/independent-native.json"
+    ],
+    "exitCode": 0
+  },
+  {
+    "name": "independent-bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/probe-bpy.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/independent-bpy.json"
+    ],
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "BLENDER_USER_CONFIG": "/workspace/work/unit-k-joint83-runtime-reviewer/independent-transient/config",
+      "BLENDER_USER_EXTENSIONS": "/workspace/work/unit-k-joint83-runtime-reviewer/independent-transient/extensions",
+      "MESA_SHADER_CACHE_DIR": "/workspace/work/unit-k-joint83-runtime-reviewer/independent-transient/mesa",
+      "MPLCONFIGDIR": "/workspace/work/unit-k-joint83-runtime-reviewer/independent-transient/matplotlib"
+    },
+    "exitCode": 0
+  },
+  {
+    "name": "independent-audit-final",
+    "argv": [
+      "python3",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/audit.py",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-joint83-worker/package",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/worker-results",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/independent-native.json",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/independent-bpy.json",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/before.json",
+      "/workspace/work/unit-k-joint83-runtime-reviewer/audit.json"
+    ],
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "exitCode": 0,
+    "priorAuditOnlyFailure": "First invocation exited1 on strict ordering of ordinal1/0 near-zero world-linear values. The auditor correction and actual values are preserved in source-method-review.md and results/audit.json. No Worker/backend changes."
+  }
+]

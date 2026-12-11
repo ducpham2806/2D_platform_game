@@ -1838,6 +1838,15 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-82/README.md"
       }
+    },
+    {
+      "id": "unit-k-joint83-qa",
+      "type": "file",
+      "title": "ST83 · joint affine diagnostic · DRAFT",
+      "description": "13 joint tại một timestamp Shoot 5/34, so world/local affine frames sau chuẩn hóa default-reference cố định. Không gọi raw TRS khác basis là lỗi rotation hoặc tự duyệt art/full curve/runtime/G1.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-83/README.md"
+      }
     }
   ],
   "edges": []
