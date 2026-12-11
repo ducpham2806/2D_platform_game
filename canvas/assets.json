@@ -670,6 +670,16 @@
       "name": "Velocity70 · finite gap /trajectory trade-off",
       "path": "04-Dev-Plan/qa/ST-22-70/plots/velocity-versus-trajectory.png",
       "description": "Đồ thị đã mở từ raw: ba selected clean cut gaps giảm theo4h, đi kèm arcdeviation mẫu rapid145.577mm. Estimatorh trùng finesth, không C1 proof hoặc qualitythreshold."
+    },
+    "unit-k-single-rig-aim71-angle-cue": {
+      "name": "ST71 · góc / cue (SELF-VERIFIED, DRAFT)",
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.png",
+      "description": "Đồ thị đã mở: rapid30,194° velocity70 vs17,622° pose67; actual manualFX và source age annotation khác nhau. Từ retained raw, không game policy hoặc independent acceptance."
+    },
+    "unit-k-single-rig-aim71-guides": {
+      "name": "ST71 · guide2m tại hai witness (DRAFT)",
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.png",
+      "description": "Đồ thị hình học đã mở, actual/native +Y cùng thời điểm;2m không là range/target/miss/hit. Không model render, independent review NOT VERIFIED do agent credit."
     }
   }
 }

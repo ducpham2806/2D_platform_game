@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · Hướng nòng native / cue · self-verified
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `a44d327`, PR #18 DRAFT; Git sạch/fetch0:0 đầu lượt, gộp hourly trùng và không chạy chồng.
+- **Mục tiêu:** diagnostic riêng trên frozen67/70; không sửa motion/GLB/runtime hoặc chọn game policy.
+- **OWR bị chặn:** Worker báo workspace hết credit; chỉ recipe và Reviewer scaffold phục hồi, không completed review. Không retry/refill/mua credit.
+- **Cách tiếp:** parent serial fallback triển khai/test/self-review; fresh independent review **NOT VERIFIED**.
+- **Đã làm:** observer copied native masked FK cùng thời điểm, world Muzzle+Y chuẩn hóa sau transform; không rig/mixer mới trong observer.
+- **Raw:**10profiles×2 +manualpause/FX riêng,7.688trace/322cue; giữ command before/after và double gần nhau, cue annotation không dispatch.
+- **Kết quả:** rapid maxangle17,621945° pose67 vs30,194023° velocity70; sampled2m tipgap0,808799/1,371627m, không range/target/miss/hit.
+- **Biên:** source aim→fire260rows/flashage777rows vàngoàicarry3.218live rows mỗi variant gap0; actualmanualFX167rows có thể trùng carry khác hướng lớn.
+- **Sửa:** r170 worldmatrix dirtyflag không đủ làm freshness proof; observer dùng numeric TRS/local/world coherence, rejectdirty/staticchain.
+- **Tự kiểm:**10coregroups/5repro-guardgroups;3outputs byte-identical qua2lượt vàretained; native66matrix comparator residual0.
+- **Hình:**2PNG+SVG từ raw/12series lineage đã mở, appendnativecanvas106assets/153motionnodes; chưa render model/animatedguide mới.
+- **Kiểm tra:**895tests/78files, lint/format/build/assets logs phục hồi trên cùng source; docs/native check sau cập nhật. [QA71](qa/ST-22-71/README.md).
+- **Bảo toàn:**142frozenfiles/6runtime roots nguyên; source/manifest/SHA, Story/plan/CONTEXT/canvas vànhật ký cập nhật.
+- **Chặn:** catalogcurl7; Tripo login/credit/jobs chưa xác minh; không publicMCPactivationretry/generation/balance/purchase. G1/PRdraft giữ.
+- **Tiếp theo:** fresh independent audit frozen71 source/raw/cue/plots khi agent khả dụng; sau đó animatednativeguide và arc/aim trade-off trước chọnprofile/runtime.
+
 ## 2026-12-10: Lượt giờ · Velocity carry một rig · candidate
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `d61aacb`, PR #18 DRAFT; Git sạch/fetch0:0 đầu lượt, không tác vụ cũ chạy chồng.
@@ -60,21 +78,3 @@ Mẫu:
 - **Chặn:** catalogcurl7/connectionrefused, Tripo login/credit/jobs chưa xác minh; không activationretry/generation/balance/purchase.
 - **Quyết định:** diagnostic execution PASS; model/motion DRAFT, PRdraft/G1mở; không chọn gameplaypolicy hoặc promote runtime.
 - **Tiếp theo:** cân nhắc velocity carry riêng một rig cho early/recur witnesses; giữ sourcebaseline, đo gap và trade-off quỹ đạo trước tích hợp.
-
-## 2026-12-10: Lượt giờ · Review độc lập frozen pose carry
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `afa36f2`, PR #18 DRAFT; Git sạch/fetch0:0 và không có tác vụ cũ chạy chồng.
-- **Mục tiêu:** hoàn tất independent review còn thiếu của67; không tạo candidate hoặc bắt đầu velocity trước review.
-- **OWR:** fresh `/root/carry_audit_reviewer` audit độc lập; parent Orchestrator reproduce/integration; không Worker implementation mới.
-- **Core:**18groups/136poses với raw glTF quaternion/FK/skin oracle; cut0,704750986m control→0 candidate trong fixture cũ.
-- **Bảo toàn:**6.216protectedvertices/feet đối chiếu nguồn trong mẫu;616armweightedvertices tách riêng, không contact/art claim.
-- **Lifecycle:** dt0×50/recursive24/pause+FX/read/invalid/resetrefs/constructor/dispose/source audit đạt; không thấy defect helper trong phạm vi.
-- **Media:**6groups/162pairedrows/148live×14nodes; protected/outsidebridge pairgap0; moviecut0,530338364m→0, fixture khác core.
-- **Hình:** reviewer mở9PNG;3MP4×79frames/30fps,7PCstills và10hstackhalves đối chiếu encoded; không recapture/fullplayback/art review.
-- **Oracle:** sửa giả định audit tạm một primitive/fade linear thành sáu primitive/quintic theo source; không sửa helper/tăng tolerance.
-- **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native; parent reproduce18core/6media đạt. [QA ST-22-68](qa/ST-22-68/README.md).
-- **Files:** review scripts/reports/manifest/SHA, Story/kế hoạch/CONTEXT/canvas/nhật ký; QA/source67 nguyên byte,3board/98media.
-- **Quyết định:** review kỹ thuật hữu hạn PASS; model/motion DRAFT, PR vẫn draft; G1 mở, không promote runtime/model/gamepolicy.
-- **Chặn:** catalogcurl7, Tripo login/credit/jobs chưa xác minh; không activationMCP retry/generation/balance/purchase; lỗi agentcredit67 là lịch sử.
-- **Giới hạn:** chưa velocity/C1/C2/wholeC0/natural motion/aim/contact/art/runtime/deviceperformance/G1.
-- **Tiếp theo:** đo vận tốc/quỹ đạo tại retrigger trên frozen67 bằng trace riêng; không suy kết quả nhiều rig ST59–61 sang một rig.

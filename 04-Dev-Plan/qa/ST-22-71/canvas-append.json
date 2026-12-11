@@ -1,0 +1,15 @@
+{
+  "baseCommit": "a44d32761d9882db6fe2ebac1f940058d30bd157",
+  "oldAssets": 104,
+  "newAssets": 106,
+  "oldMotionNodes": 150,
+  "newMotionNodes": 153,
+  "oldEntriesUnchanged": true,
+  "oldNodesEdgesAndViewportUnchanged": true,
+  "newAssetIds": [
+    "unit-k-single-rig-aim71-angle-cue",
+    "unit-k-single-rig-aim71-guides"
+  ],
+  "newFileNode": "single-rig-aim71-qa",
+  "editorOrJobsChanged": false
+}

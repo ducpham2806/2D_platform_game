@@ -1,0 +1,27 @@
+{
+  "status": "SELF_VERIFIED_INDEPENDENT_REVIEW_NOT_VERIFIED",
+  "workerRecipeRecovered": true,
+  "completedIndependentReviewRecovered": false,
+  "parentSerialFallback": true,
+  "boundedDeliverable": "Read-only native aim observer, same-time/cue diagnostic and reproducible numeric/plots; no new model/animated native guide render.",
+  "numericRows": 7688,
+  "ledgerRows": 322,
+  "selfCoreGroups": 10,
+  "parentReproductionGuardGroups": 5,
+  "plots": 2,
+  "newCanvasAssets": 2,
+  "unchangedFrozenFiles": 142,
+  "unchangedGitRoots": 6,
+  "notVerified": [
+    "fresh independent source/raw/cue/plot audit",
+    "animated native guide preview",
+    "target aim",
+    "contact",
+    "art acceptance",
+    "C1/C2/global C0",
+    "runtime integration or performance",
+    "real phone",
+    "G1 acceptance"
+  ],
+  "providerGenerationOrPurchases": false
+}

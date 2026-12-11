@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ study riêng. [ST69](../04-Dev-Plan/qa/ST-22-69/README.md) là frozen diagnostic67. [ST70](../04-Dev-Plan/qa/ST-22-70/README.md) candidate integratedtaper3 trên một rig/2mixers: rapid.34 finestgap6,941→2,044e−5m/s; max sampled arc145,577mm. Finerholdoutnonmonotonic, chưa C1/art/G1.25Worker/23independentcore, pairedmedia6groups đạt. Nguồn/GLB/runtime nguyên; tiếp theo hướng nòng current/native/cue trước quyết định profile.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md): [ST70](../04-Dev-Plan/qa/ST-22-70/README.md) candidatep3 một rig/2mixers, rapid finestgap2,044e−5m/s/arc145,577mm; finerholdoutnonmonotonic, chưa C1/art/G1. [ST71](../04-Dev-Plan/qa/ST-22-71/README.md) current/native +Y/cue diagnostic7.688rows/322ledger; rapid angle17,622° pose67 vs30,194° velocity70. Ngoài carry/sourceaim/flashage gap0 trong mẫu; manualFX tách annotation.10core selfgroups/5reproguards đạt; agentcredit chặn peerreview. Source/runtime nguyên; audit độc lập71 trước animatedguide/chọnprofile.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

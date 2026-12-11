@@ -131,3 +131,9 @@ Ba biểu đồ QA mới đã mở: Muzzlehseries/ArmR-ForearmRrate/rawbranchste
 [ST-22-70](../../04-Dev-Plan/qa/ST-22-70/README.md) fork67 thành candidate riêng: capture actualpose và authoredlocalspatialrate từ4Float64sourceinterpolants, predict bằng integratedtaper3 rồiquinticblend0,12s→currentnative. Không seekmixer/clonepertrigger/historygrow; mộtcharacter+FXmixer. Same-time/near-start/adaptive/tinyh và pausedShoot cómetadata rõ; pausegiữauthoredrate, không wall-time velocity0. Reset/dispose/invalid/readpurity/cache được kiểm.
 
 25Workercategories/23independentcore;912pairedposes/metrics +131trajectoryrows. Rapid.34 finestgap6,9411→2,0437e−5m/s nhưng sampledarcmax145,577mm; default không cải thiện, independentfinerholdoutnonmonotonic. Không C1/art/G1acceptance. NewpairedPC/Pixel7raw/movies/stills và comparisonplot đã capture, mediareview6groups đạt. Chỉ append3QAmedia+1file,3boards/104media; source67/69/GLB/runtime/layout/jobs giữ. Tiếp theo current/native hướng nòng/cue và trade-off trước chọnprofile; catalogcurl7/Tripochưaxácminh, khônggeneration/purchase.
+
+## Same-time native aim/cue diagnostic · ST-22-71
+
+[ST-22-71](../../04-Dev-Plan/qa/ST-22-71/README.md) bổ sung observer chỉ đọc, không rig/mixer mới: copied native masked FK cùng thời điểm, normalized world Muzzle +Y và guide2m. Frozen67/70/GLB/runtime giữ.10profiles×2 +manual pause/FX fixture riêng,7.688trace/322ledger;10core self-groups/5repro-guardgroups đạt,3outputs byte-identical.142frozenfiles/6roots nguyên.
+
+Rapid maxangle pose67 17,622° vsvelocity70 30,194°; source aim→fire/flash-age và ngoài carry gap0 trong mẫu, manualBurst sớm có thể còn khác hướng.2m không là range/target/miss/hit; source annotation không dispatch. Hai PNG+SVG từ raw đã mở, chưa new model/animatedguide render. Parent serial fallback vì workspace agent hết credit; fresh independent review NOT VERIFIED, không OWR PASS. Cần audit độc lập71 trước preview/chọn profile; chưa aim/contact/art/C1/runtime/G1.

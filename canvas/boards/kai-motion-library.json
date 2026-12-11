@@ -1385,6 +1385,35 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-70/README.md"
       }
+    },
+    {
+      "id": "unit-k-single-rig-aim71-angle-cue",
+      "type": "asset",
+      "title": "ST71 · góc / cue (SELF-VERIFIED, DRAFT)",
+      "description": "Đồ thị đã mở: rapid30,194° velocity70 vs17,622° pose67; actual manualFX và source age annotation khác nhau. Từ retained raw, không game policy hoặc independent acceptance.",
+      "data": {
+        "assetId": "unit-k-single-rig-aim71-angle-cue",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-aim71-guides",
+      "type": "asset",
+      "title": "ST71 · guide2m tại hai witness (DRAFT)",
+      "description": "Đồ thị hình học đã mở, actual/native +Y cùng thời điểm;2m không là range/target/miss/hit. Không model render, independent review NOT VERIFIED do agent credit.",
+      "data": {
+        "assetId": "unit-k-single-rig-aim71-guides",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-aim71-qa",
+      "type": "file",
+      "title": "ST71 · raw/observer/cue QA · peer review NOT VERIFIED",
+      "description": "Same-author diagnostic and byte reproduction. Worker agent credit failed; no completed independent report. Frozen motion/runtime and G1 retained.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-71/README.md"
+      }
     }
   ],
   "edges": []
