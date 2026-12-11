@@ -1,0 +1,316 @@
+{
+  "schema": "ST78_FRESH_REVIEWER_BROWSER_V1",
+  "status": "PASS_TECHNICAL_EVIDENCE_ONLY",
+  "driver": "Independent HTTP driver serving unchanged frozen probe, independently parsed metadata, GLTFLoader.parse interception for source invariance fingerprint; original presentation CSS retained for comparison.",
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "deviceScaleFactor": 1
+  },
+  "tools": {
+    "node": "v24.22.3",
+    "three": "0.170.0",
+    "playwright": "1.65.2",
+    "playwrightCore": "1.65.2",
+    "vite": "8.3.5 (installed, not used by this native HTTP probe)",
+    "chromium": "156.0.8078.79",
+    "chromiumExecutable": "/usr/bin/chromium"
+  },
+  "sourceFingerprintBeforeSha256": "bda60e5429bafde1a7a8a9df9d8e66b4708ef7000a84ff4a96e7371a5dd3d05c",
+  "sourceFingerprintAfterSha256": "bda60e5429bafde1a7a8a9df9d8e66b4708ef7000a84ff4a96e7371a5dd3d05c",
+  "sourceUnchanged": true,
+  "poseHeldAfter250ms": true,
+  "dtoCopiesIndependent": true,
+  "reports": [
+    {
+      "id": "front-z-plus",
+      "caption": "Toàn thân · trước +Z · Idle@0 · nguồn c036e1cf… · Cùng pose và ánh sáng; không đo tỉ lệ concept bằng pixel.",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          3.3466641774936168
+        ],
+        "target": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      },
+      "sourceFingerprintUnchanged": true
+    },
+    {
+      "id": "back-z-minus",
+      "caption": "Toàn thân · sau −Z · Idle@0 · nguồn c036e1cf… · Cùng pose và ánh sáng; không đo tỉ lệ concept bằng pixel.",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          -3.1974352939055892
+        ],
+        "target": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      },
+      "sourceFingerprintUnchanged": true
+    },
+    {
+      "id": "side-x-plus",
+      "caption": "Toàn thân · bên +X · Idle@0 · nguồn c036e1cf… · Cùng pose và ánh sáng; không đo tỉ lệ concept bằng pixel.",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          3.2237804347687216,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "target": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      },
+      "sourceFingerprintUnchanged": true
+    },
+    {
+      "id": "side-x-minus",
+      "caption": "Toàn thân · bên −X · Idle@0 · nguồn c036e1cf… · Cùng pose và ánh sáng; không đo tỉ lệ concept bằng pixel.",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          -3.3203190366304844,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "target": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      },
+      "sourceFingerprintUnchanged": true
+    },
+    {
+      "id": "left-hand-front-oblique",
+      "caption": "Cận cẳng/bàn tay trái · phía trước · Idle@0 · nguồn c036e1cf… · Cận có cắt thân; không tách mesh hoặc sửa pose.",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          0.6192612923875963,
+          0.8719827493224109,
+          0.30726139627589366
+        ],
+        "target": [
+          0.35999990352720823,
+          0.8408713826591644,
+          0.04800000741550561
+        ],
+        "quaternion": [
+          -0.039091546806883384,
+          0.3823407125634566,
+          0.016192248861553758,
+          0.9230521337180903
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      },
+      "sourceFingerprintUnchanged": true
+    },
+    {
+      "id": "left-hand-rear-oblique",
+      "caption": "Cận cẳng/bàn tay trái · phía sau · Idle@0 · nguồn c036e1cf… · Cận có cắt thân; không tách mesh hoặc sửa pose.",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          0.6192612923875963,
+          0.8719827493224109,
+          -0.21126138144488246
+        ],
+        "target": [
+          0.35999990352720823,
+          0.8408713826591644,
+          0.04800000741550561
+        ],
+        "quaternion": [
+          -0.016192248861553758,
+          0.9230521337180901,
+          0.03909154680688339,
+          0.38234071256345664
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      },
+      "sourceFingerprintUnchanged": true
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "front-z-plus",
+      "file": "captures/front-z-plus.png",
+      "sha256": "37e98ada8849952f9b5d1cbf44ea7c4b2a423e6a5c889b8ee88f3b0285cec823",
+      "bytes": 69735,
+      "byteIdenticalToFrozen": true
+    },
+    {
+      "id": "left-hand-front-oblique",
+      "file": "captures/left-hand-front-oblique.png",
+      "sha256": "afd6c6152158ff9ef455e2ba2d9d5b82d6d5228059df14f7a76d4be4da628bbc",
+      "bytes": 75340,
+      "byteIdenticalToFrozen": true
+    },
+    {
+      "id": "left-hand-rear-oblique",
+      "file": "captures/left-hand-rear-oblique.png",
+      "sha256": "319ca5290f025ca4ed906beb3fd03f04019e7f49bb332c33ed3a2a09da8eaa3a",
+      "bytes": 69273,
+      "byteIdenticalToFrozen": true
+    }
+  ],
+  "disposal": {
+    "state": "disposed",
+    "activeOwnedRenderedRigs": 0,
+    "liveMixers": 0,
+    "cachedActionsAfterUncache": 0,
+    "sourceUnchanged": true,
+    "sourceAndSceneResourcesRetainedUntilPageClose": true
+  },
+  "secondDispose": {
+    "state": "disposed"
+  },
+  "drawAfterDisposeRejected": true,
+  "consolePageErrors": [],
+  "httpFailures": [],
+  "externalRequests": [],
+  "requestPaths": [
+    "/",
+    "/model.glb",
+    "/probe.mjs",
+    "/reviewer-bootstrap.mjs",
+    "/source-data.json",
+    "/vendor/three/build/three.module.js",
+    "/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+    "/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+    "/vendor/three/examples/jsm/utils/SkeletonUtils.js"
+  ],
+  "browserClosed": true,
+  "serverClosed": true,
+  "limits": [
+    "Lifecycle DTOs/uncache and source semantic fingerprints are bounded evidence, not GPU/GC/performance proof",
+    "Source/template retained in memory until page closes; only one owned rendered actor/mixer",
+    "Three170/Playwright existing installs only; Vite installed version pinned but never built/served"
+  ]
+}

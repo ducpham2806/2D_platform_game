@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-78 Idle@0 và cận tay trái
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `bad781e`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không công việc cũ chạy chồng.
+- **Mục tiêu:** bổ sung ảnh cho ART77-06/07; Idle tại 0 s không tự là neutral/T-pose/bind pose hoặc duyệt art.
+- **OWR:** `idle_hand_worker78` triển khai scratch; fresh `idle_hand_reviewer78` kiểm sau freeze; root tích hợp/tái lập/canvas/docs/check, write sets tách.
+- **Đã làm:** gói 17 file/6 PNG gốc: 4 góc toàn thân và 2 góc cận cẳng/bàn tay trái; 2 follow-up mới chờ người review, findings77 giữ nguyên.
+- **Capture:** clone từ GLB gốc, một owned rig/mixer/action native Idle@0, weight1; không wall-time advance/overlay/FX hoặc sửa/export model/material/clip.
+- **Framing:** 6.832 vertices toàn thân; Forearm.L weight>0,5 có842 vertices, dải thấp45%Y có624 vertices; heuristic lấy khung, không phân đoạn ngón/occlusion proof.
+- **Worker / parent:**7 nhóm self/guard/manifest; parent tái chạy9 outputs byte-identical cùng môi trường,0errors/externals; đã mở cả6ảnh.
+- **Reviewer:** 9 kỹ thuật PASS/0 product defects trong phạm vi; 3 nhóm quan sát DRAFT/12ảnh mở; parent khớp6JSON+3PNG, không human approval.
+- **Quan sát:** cổ tay sáng/khối tay tối/các khối ngón rõ hơn nhưng còn bóng/che khuất; tỉ lệ, cấu tạo tay, palette và art acceptance chưa xác minh.
+- **Bảo toàn:**582 file cũ/6 roots được ghim; source77/76/model/helper/clip/VFX/runtime/build config giữ; canvas chỉ thêm3media+3file,3boards/125assets/187nodes.
+- **Kiểm tra:**895 tests/78 files,lint/format/build/assets đạt; docs0 cảnh báo/native project-preview-canvas đạt. Không có human/art approvals, G1 mở.
+- **File chính:** `idle-hand-review/`, QA/ST-22-78, Story78/start/plan/CONTEXT/canvas; chuyển mục ST75 sang lưu trữ nguyên nội dung.
+- **Chặn:**catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED; không activation retry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT.
+- **Tiếp theo:** người review dùng concept và ảnh mới chốt tạo hình; nếu cần pose trung tính phải định nghĩa/xác minh riêng, rồi assetgate và hai phòng trước runtime; chưa art/profile/performance/human/G1 acceptance.
+
 ## 2026-12-11: Lượt giờ · ST-22-77 gói ghi nhận tạo hình
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `ff92f52`, PR #18 DRAFT; Git sạch/fetch0:0, không công việc/agent cũ chạy chồng.
@@ -58,20 +75,3 @@ Mẫu:
 - **File chính:** `bridge-inspection-room/`, QA/ST-22-76, Story76/start/plan/CONTEXT/canvas; chuyển mục ST73 sang lưu trữ nguyên byte.
 - **Chặn:**catalogcurl7;Tripo login/credit/job mới NOT VERIFIED; khôngactivationretry/job/balance/purchase. Model/motion/VFX/công cụ/PR DRAFT,G1 mở.
 - **Tiếp theo:** dùng góc mới thu nhận xét art/motion/aim của người review trước profile decision; chưa runtime/performance/máythật/human/G1 acceptance.
-
-## 2026-12-11: Lượt giờ · ST-22-75 phòng đối chiếu Unit-K
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `32bfe1c`, PR #18 DRAFT; đầu phiên Git sạch, không công việc cũ chạy chồng.
-- **Mục tiêu:** công cụ review riêng để người xem so art/motion/aim của bridge 0,12 / 0,08 s, chưa chọn profile hoặc đổi game.
-- **OWR:** `review_room_worker75` triển khai scratch; fresh `review_room_reviewer75` kiểm độc lập; root build/capture/tích hợp/canvas, write sets tách.
-- **Đã làm:** gói 8 file, build static/ZIP riêng; hai panel live cùng camera/timeline 30fps, 11 kịch bản, step/seek/restart/guide và JSON nháp cục bộ gắn nguồn/frame.
-- **Nguồn:** cùng frozen helper70/observer71/model/VFX; builder kiểm 10 input pins, Three MIT; không fork helper hoặc tạo asset/job/provider.
-- **Tài nguyên:** 2 active character rigs + 2 FX mixers = 4 mixer live; template/material tách panel, source/templates/renderer/guide giữ lại, không GPU/GC/performance claim.
-- **Worker:** 19 nhóm self-check; 79 khung × 2 variant khớp frozen74; giữ phân biệt cùng tác giả và review độc lập.
-- **Reviewer:** 13 nhóm PASS (12 kỹ thuật + 1 quan sát ảnh)/0 NEEDS WORK/2 scope ngoài NOT VERIFIED; 158 dòng exact, 25 lượt đổi/seek, 5 guard rejects, PC/touch/export và source isolation đạt hữu hạn. Parent tái lập runner: 2 report/pins khớp nguyên byte.
-- **Ảnh:** root mở 3 ảnh toàn trang PC/cảm ứng giả lập; fresh Reviewer mở ảnh riêng; concept đúng là toàn thân + chi tiết, không phải bốn full-body views.
-- **Lỗi sửa:** parent tìm HTTP404 tài nguyên phụ; thêm favicon inline, build/ảnh/ZIP lại; 0 console/page errors. Worker runner cũ chỉ thu pageerror, final2 bổ sung consoleerror.
-- **Kiểm tra:** 895 test/78 file, lint/format/build/assets đạt; docs 0 cảnh báo, OhMyGame native project/preview/canvas đạt; 369 file cũ/6 runtime roots được ghim.
-- **File chính:** `bridge-review-room/`, QA/ST-22-75, Story75, plan/CONTEXT/start, canvas thêm 3 ảnh + source/build/QA; chuyển mục ST72 sang lưu trữ nguyên byte.
-- **Chặn / còn dở:** catalog curl7; login/credit/job Tripo mới NOT VERIFIED, không retry/generation/balance/purchase. Model/motion/VFX và PR còn DRAFT, G1 mở.
-- **Tiếp theo:** dùng room thu ghi nhận art/motion/aim của người review trước profile decision; chưa art/contact/target/C1/runtime/performance/máy thật/human/G1 acceptance.

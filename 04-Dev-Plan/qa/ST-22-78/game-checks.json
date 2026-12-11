@@ -1,0 +1,29 @@
+{
+  "baseCommit": "bad781e42cdb0638db3b184e72ce10e656d49937",
+  "tests": 895,
+  "files": 78,
+  "checks": {
+    "test": {
+      "exitCode": 0,
+      "log": "checks/test.txt"
+    },
+    "lint": {
+      "exitCode": 0,
+      "log": "checks/lint.txt"
+    },
+    "format-check": {
+      "exitCode": 0,
+      "log": "checks/format-check.txt"
+    },
+    "build": {
+      "exitCode": 0,
+      "log": "checks/build.txt"
+    },
+    "assets-check": {
+      "exitCode": 0,
+      "log": "checks/assets-check.txt"
+    }
+  },
+  "runtimeChanged": false,
+  "scope": "Existing game regressions, not art/neutralpose/G1 approval"
+}

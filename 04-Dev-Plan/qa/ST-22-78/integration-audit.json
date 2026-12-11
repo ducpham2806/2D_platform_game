@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "baseCommit": "bad781e42cdb0638db3b184e72ce10e656d49937",
+  "frozenOldFiles": 582,
+  "protectedGitRoots": 6,
+  "sourcePackageFiles": 17,
+  "sourcePayloadHashes": 16,
+  "canonicalDocumentAppendOnly": true,
+  "oldCanvasNodesPreserved": 181,
+  "addedCanvasNodes": 6,
+  "oldCanvasAssetsPreserved": 122,
+  "addedCanvasAssets": 3,
+  "oldEdgesViewportLayoutIndexJobsUnchanged": true,
+  "contextBytes": 20121,
+  "startLines": 60,
+  "journalEntries": 3,
+  "oldestEntryArchivedUnchanged": true,
+  "runtimeOrDataChanged": false,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

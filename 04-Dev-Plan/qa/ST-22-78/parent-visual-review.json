@@ -1,0 +1,22 @@
+{
+  "status": "AI_VISUAL_EVIDENCE_ONLY",
+  "opened": [
+    "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/back-z-minus.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/front-z-plus.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/left-hand-front-oblique.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/left-hand-rear-oblique.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/side-x-minus.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/side-x-plus.png"
+  ],
+  "observations": [
+    "Four full-body views show the same standing Idle@0 actor with no body clipping in these images.",
+    "Both left-hand close-ups show the light cuff, dark hand block and digit-like blocks; shadows and partial occlusion remain."
+  ],
+  "limits": [
+    "Not verified neutral/T-pose/bind pose.",
+    "No finger count, palm/dorsal identity, topology, articulation, ratio, palette or quality acceptance inferred.",
+    "ART77-06/07 historical NOT_VERIFIED remains unchanged."
+  ],
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

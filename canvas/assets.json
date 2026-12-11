@@ -760,6 +760,21 @@
       "name": "ST77 · ghi nhận AI pháo · DRAFT",
       "path": "05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/captures/cannon-detail.png",
       "description": "Đã mở: vỏ sáng/khe tối/miệng nòng có viền sáng; ART77-04/05 chờ người review, không đo số khe/tỉ lệ/palette từ ảnh khác pose và ánh sáng."
+    },
+    "unit-k-idle78-front": {
+      "name": "ST78 · toàn thân Idle@0 · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/front-z-plus.png",
+      "description": "Đã mở ảnh gốc: một actor từ clip Idle tại 0 s, giáp/vai/pháo và chân hiện rõ. Không xác minh neutral/T-pose/bind pose hoặc duyệt tỉ lệ."
+    },
+    "unit-k-idle78-hand-front": {
+      "name": "ST78 · cận tay trái phía trước · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/left-hand-front-oblique.png",
+      "description": "Đã mở: cổ tay sáng, bàn tay tối và các khối ngón nhìn rõ hơn. Còn bóng và che khuất; không suy số ngón, topology hay lòng/mu bàn tay."
+    },
+    "unit-k-idle78-hand-rear": {
+      "name": "ST78 · cận tay trái phía sau · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/left-hand-rear-oblique.png",
+      "description": "Đã mở góc cận sau cùng Idle@0; thấy khối cổ tay/tay và một phần ngón. Hai góc không đủ để duyệt cấu tạo tay hoặc mọi pose."
     }
   }
 }

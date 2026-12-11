@@ -177,3 +177,11 @@ Hai character rigs + hai FX mixers = 4 mixer tổng; template/material riêng m�
 Ảnh là Runphase0,12/zoom1/guideẩn/FXchưaphát, PC1280×800 CSS. Pose/ánh sáng/phối cảnh khác concept; không đo tỉ lệ pixel/IoU/palettehex hoặc suy mesh hỏng từ đường tối mũ. Bốn ảnh phụ sinh từ concept không chứng minh một mesh bất biến. Inventory tách1rawmesh/6primitives→6SkinnedMeshes,6.832vertices/3.626triangles,13joints;11clip tổng chứa7tên runtime,6material records/0textures-images. Raw Muzzle parent Forearm.R, loader ForearmR; sốjoints không chứng minh ngón, membershipclip không là nghiệm thu motion/asset gate.
 
 [QA77](../../04-Dev-Plan/qa/ST-22-77/README.md) có9evidence reviewPASS(8kỹ thuật+1visual/challenge8ID),0NEEDS WORK sau1S3linkfix;47filepins+1canonicalGitblob.6quan sát giữDRAFT/2mục giữNOTVERIFIED,0human/art approvals;3freshcapture củaReviewer khớp PNG/pose/clock/observer76; Parent đã tái lập8output(report/inventory/6PNG) nguyên byte trong cùng môi trường và mở đủ5ref/6capture. Nguồn76/helper/model/clip/VFX/runtime giữ, các nhận xét đều cần người review chốt; không tạo job/provider hoặc mua gói.
+
+## Native Idle@0 và cận tay trái · ST-22-78 · DRAFT
+
+[QA78](../../04-Dev-Plan/qa/ST-22-78/README.md) và [gói nguồn](../../05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/README.md) bổ sung 4 góc toàn thân, 2 góc cận cẳng/bàn tay trái từ clip gốc Idle tại 0 s. Một owned rig/mixer/action, không overlay/FX hoặc wall-time advance; source model/material/clip/helper/runtime và findings77 giữ nguyên. Hai follow-up cho ART77-06/07 là bằng chứng mới chờ người review, không tự đổi trạng thái cũ.
+
+Ảnh dùng cùng pose/ánh sáng; khung đo từ posed vertices. Dải thấp 45%Y của Forearm.L là heuristic lấy khung, không phân đoạn ngón. Hai ảnh cận còn bóng/che khuất; Idle@0 không được xác minh neutral/T-pose/bind pose. Không suy duyệt tỉ lệ, màu, cấu tạo tay, mọi pose, contact, profile, runtime hoặc G1. Catalog local curl7; Tripo login/credit/jobs chưa xác minh, không generation hoặc mua gói.
+
+Fresh Reviewer9 nhóm kỹ thuật PASS, 0 product defects trong phạm vi;3 nhóm quan sát ảnh vẫn DRAFT,12ảnh đã mở. Parent capture9outputs và Reviewer6JSON+3PNG khớp byte cùng môi trường. Raw endpoint/bounds/camera residual0, independent NDC≤1,34e−15; giữ raw quaternion length residual≤3,49e−8, không general exactness hay art approval.
