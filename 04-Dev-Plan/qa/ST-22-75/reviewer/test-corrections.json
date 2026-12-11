@@ -1,0 +1,18 @@
+{
+  "productFinalIndexSha256": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+  "parentReportedProductFix": "Parent clean-context console sawfavicon404; worker addedinline dataicon beforefinalreview. Finalindependent runhas0console/pageerrors; no filtering.",
+  "reviewerHarnessCorrections": [
+    {
+      "initialExpectation": "FX offatframe18 (.6s)",
+      "correction": "Actual clipduration .20000000298023224 keeps FX visibleat .19999999999999996 age; expiryassert movedtoframe19 (.6333333333s) whilecharacterremainsfixturepaused.",
+      "productDefect": false
+    },
+    {
+      "initialExpectation": "Lazyconceptimage completeimmediately afterdetailsclick",
+      "correction": "Scrollimageintoview andwaitforcomplete/naturalWidth beforeassertion.",
+      "productDefect": false
+    }
+  ],
+  "finalSuccessfulRun": "run3; runner formatted afterwards without semantic changes; parent can rerun portable runner",
+  "productEditsByReviewer": false
+}

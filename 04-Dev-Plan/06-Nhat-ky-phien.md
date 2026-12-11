@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-75 phòng đối chiếu Unit-K
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `32bfe1c`, PR #18 DRAFT; đầu phiên Git sạch, không công việc cũ chạy chồng.
+- **Mục tiêu:** công cụ review riêng để người xem so art/motion/aim của bridge 0,12 / 0,08 s, chưa chọn profile hoặc đổi game.
+- **OWR:** `review_room_worker75` triển khai scratch; fresh `review_room_reviewer75` kiểm độc lập; root build/capture/tích hợp/canvas, write sets tách.
+- **Đã làm:** gói 8 file, build static/ZIP riêng; hai panel live cùng camera/timeline 30fps, 11 kịch bản, step/seek/restart/guide và JSON nháp cục bộ gắn nguồn/frame.
+- **Nguồn:** cùng frozen helper70/observer71/model/VFX; builder kiểm 10 input pins, Three MIT; không fork helper hoặc tạo asset/job/provider.
+- **Tài nguyên:** 2 active character rigs + 2 FX mixers = 4 mixer live; template/material tách panel, source/templates/renderer/guide giữ lại, không GPU/GC/performance claim.
+- **Worker:** 19 nhóm self-check; 79 khung × 2 variant khớp frozen74; giữ phân biệt cùng tác giả và review độc lập.
+- **Reviewer:** 13 nhóm PASS (12 kỹ thuật + 1 quan sát ảnh)/0 NEEDS WORK/2 scope ngoài NOT VERIFIED; 158 dòng exact, 25 lượt đổi/seek, 5 guard rejects, PC/touch/export và source isolation đạt hữu hạn. Parent tái lập runner: 2 report/pins khớp nguyên byte.
+- **Ảnh:** root mở 3 ảnh toàn trang PC/cảm ứng giả lập; fresh Reviewer mở ảnh riêng; concept đúng là toàn thân + chi tiết, không phải bốn full-body views.
+- **Lỗi sửa:** parent tìm HTTP404 tài nguyên phụ; thêm favicon inline, build/ảnh/ZIP lại; 0 console/page errors. Worker runner cũ chỉ thu pageerror, final2 bổ sung consoleerror.
+- **Kiểm tra:** 895 test/78 file, lint/format/build/assets đạt; docs 0 cảnh báo, OhMyGame native project/preview/canvas đạt; 369 file cũ/6 runtime roots được ghim.
+- **File chính:** `bridge-review-room/`, QA/ST-22-75, Story75, plan/CONTEXT/start, canvas thêm 3 ảnh + source/build/QA; chuyển mục ST72 sang lưu trữ nguyên byte.
+- **Chặn / còn dở:** catalog curl7; login/credit/job Tripo mới NOT VERIFIED, không retry/generation/balance/purchase. Model/motion/VFX và PR còn DRAFT, G1 mở.
+- **Tiếp theo:** dùng room thu ghi nhận art/motion/aim của người review trước profile decision; chưa art/contact/target/C1/runtime/performance/máy thật/human/G1 acceptance.
+
 ## 2026-12-11: Lượt giờ · Shorter bridge0,08 · candidate
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `20c163e`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
@@ -60,21 +77,3 @@ Mẫu:
 - **Bảo toàn:**227oldsource/evidencefiles/6runtime roots nguyên; captionsNOTVERIFIED/credit cũ giữ lịch sử, trạng thái review hiện tại ở73.
 - **Chặn:** catalogcurl7/Tripo login-credit-jobs chưa xác minh; không activationretry/generation/purchase. Art/contact/target/profile/runtime/performance/human/G1 chưa nghiệm thu.
 - **Tiếp theo:** đánh giá motion/aimtrade-off để chọn study độc lập tiếp theo; giữ model/motion/preview DRAFT, không promote runtime hoặc merge PR.
-
-## 2026-12-11: Lượt giờ · Preview native guide3D · self-verified
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `cb18289`, PR #18 DRAFT; Git sạch/fetch0:0, không capture/agent cũ chạy chồng.
-- **Mục tiêu:** phần preview nháp độc lập từ frozen71/67/70 trong lúc chờ review, không mở rộng motion/chọnprofile/runtime.
-- **OWR:** chỉ parent live; lỗi credit71 chưa có bằng chứng refill, không retryagent/refill/balance. Parent serial fallback, fresh review71+72 **NOT VERIFIED**.
-- **Đã làm:** model3D +cyanactual/ambernative +Y guides2m/bốnmarker, sidebar sourceAGE vsactualmanualFX; camera riêngreview.
-- **Ngữ nghĩa:** normalizedworldforward, depthtestfalse overlay xuyên sàn;2m không range/target/miss/hit, không auto dispatch.
-- **Capture:** mỗi variant79PCframes+2touchrows,74live×14nodes;11PNG/3H264MP4, compare1920×576; hai capture riêng/2mixers mỗi lượt.
-- **Tự kiểm:**9groups/rawGLBtopology-TRS FK không gọi71oracle; matrices residual≤4,441e−16, metrics≤1,295e−15.
-- **Rendered:** Float32lineendpoint residual≤1,064e−7m; marker≤7,772e−16m, guide/bodyNDC/UItext/button bounds đạt trong mẫu.
-- **Bảo toàn:** actor/bone/FX/action/clock receipts khớp exactfrozen70;182oldfiles/6runtime roots giữ; guide không thêm rig/mixer.
-- **Lifecycle:** pause giữ guide/pose, FXtiếp/hết hạn; retryreuse/globalclocks, dispose0helpermixers/guideẩn/nullDTO, không GPU/GCclaim.
-- **Media:**8still/H264+4hstackhalfcomparisons đạt; parent mởpaused/touchcut/controlearly/postbridge/decodedcomparecut, nguyên ảnh cuối.
-- **Repro:** audit từ retainedgzip/PNG/MP4 khớp auditJSON/compareMP4/comparePNG bytes; không drop/round rawrows.
-- **Kiểm tra:**895tests/78files, lint/format/build/assets đạt; docs/native saucậpnhật; canvas109assets/157motionnodes append. [QA72](qa/ST-22-72/README.md).
-- **Chặn:** catalogcurl7/Tripo login-credit-jobs chưa xácminh; không activationretry/generation/purchase. Source/model/preview DRAFT, G1/PRdraft mở.
-- **Tiếp theo:** fresh independent audit71 source/raw/cue/plots và72 source/raw/encoded/visual; chưa chọnprofile hoặc promote runtime.

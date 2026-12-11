@@ -31,7 +31,7 @@
 
 - Đợt [OWR 02/12](owr/2026-12-02-assets-3d.md): bộ bảo trì Verdant ST-22-32 và smoke 3D ST-21-02 đã qua kiểm độc lập. Kai phải thân gọn/giáp xanh; [đang tìm model đúng](qa/kai-provenance-2026-12-02.md), bản chỉnh giáp sáng đã loại.
 
-## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Bridge0,08study](qa/ST-22-74/README.md)
+## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Phòng đối chiếu](qa/ST-22-75/README.md)
 
 - [ST-12-03a](stories/ST-12-03a-station-audio.md): chín âm hành động/mục tiêu Trạm phản lực; [ST-21-02b](stories/ST-21-02b-route-3d.md): hồi quy trọn tuyến PC/cảm ứng và retry đã đạt. [Bàn giao OWR](owr/2026-12-02-station-audio-route.md); chưa thay nghiệm thu G1/máy thật.
 
@@ -43,7 +43,7 @@
 
 ## Việc đang chờ
 
-1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ concept đã chọn/bốn góc; [chỉ mục model/motion/VFX](../05-Assets/prototype-3d/review/kai-unit-k/README.md) có nguồn và lịch sử study. [ST-22-73](qa/ST-22-73/README.md) đã review độc lập frozen71/72. [ST-22-74](qa/ST-22-74/README.md) thử một candidateT.08 vscontrol70.12 bằng cùnghelper92:rapid nativeangle30,194→23,638° nhưng defaultfixed-grid socket-rateproxy6,889→10,704m/s,selectedfinestgaps tăng; khôngwinner/C1claim.28reviewgroups đạt hữu hạn,5parentreports byte-identical; source/helper/GLB/runtime cũ giữ. Giữ hai cấu hình DRAFT, đánh giá art/motion/aim trước profiledecision/G1. Catalog chưa kết nối, model/rig Tripo mới chưa xác minh. [Mục tiêu tạo hình](stories/ST-22-31-kai-silhouette.md).
+1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ concept đã chọn và nguồn; [thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ model/motion/VFX nháp. [ST-22-74](qa/ST-22-74/README.md) có đánh đổi hữu hạn T=0,08 / 0,12 s, chưa chọn profile. [ST-22-75](qa/ST-22-75/README.md) có phòng đối chiếu tương tác riêng và xuất ghi nhận nháp; 13 nhóm kiểm/quan sát độc lập đạt, 158 dòng khớp frozen74. Tiếp theo thu nhận xét art/motion/aim; không đổi runtime/G1. Catalog chưa kết nối; model/rig Tripo mới chưa xác minh. [Mục tiêu tạo hình](stories/ST-22-31-kai-silhouette.md).
 2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).

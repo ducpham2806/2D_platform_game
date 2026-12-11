@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ frozen67/70/GLB; [ST73](../04-Dev-Plan/qa/ST-22-73/README.md) đã review71/72. [ST74](../04-Dev-Plan/qa/ST-22-74/README.md) thử duy nhấtT.08 vs70.12,cùnghelper92:rapid nativeangle30,194→23,638° nhưng defaultfixed-grid socketrateproxy6,889→10,704m/s,selectedfinestgaps tăng.28freshreviewPASS(27riêng+1sharedCLI),5parentreports byte-identical;277oldfiles/6runtime roots nguyên. NativeGLBtinyweightlimit≈8,667e−8,không C1/winnerclaim. Giữ hai cấu hình DRAFT; art/target/contact/profile/controller/runtime/performance/human/G1 chưa nghiệm thu.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn frozen67/70/GLB. [ST74](../04-Dev-Plan/qa/ST-22-74/README.md) thử T=0,08 so 0,12 s bằng cùng helper70: rapid angle giảm nhưng một số socket-rate proxy và finest finite gap tăng; chưa chọn profile/C1. [ST75](../04-Dev-Plan/qa/ST-22-75/README.md) có phòng đối chiếu tĩnh riêng, hai session đồng thời, timeline chung và JSON ghi nhận nháp; 13 nhóm kiểm/quan sát độc lập đạt, 158 dòng khớp frozen74. Không nối vào game entry/runtime. Model/motion/VFX DRAFT; art/target/contact/profile/runtime/performance/human/G1 chưa nghiệm thu.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

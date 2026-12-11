@@ -1,0 +1,6 @@
+ST-22-75 independent review / base32bfe1c
+Source version: see input-pins.json source (8 files) and review-summary.json.
+Screenshots prove final source index a963e26b, app fc0c646f, builder7805a38b.
+PC1280x800 frame13, emulatedPixel7landscape915x412 frame23, full-page captures; both opened.
+2active/renderedownedrigs,4live mixers; retainedsource/templates/renderers/guides are separately disclosed.
+No art/profile/runtime/performance/human/G1 acceptance.

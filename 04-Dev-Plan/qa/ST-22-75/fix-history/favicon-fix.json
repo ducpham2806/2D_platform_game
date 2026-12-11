@@ -1,0 +1,9 @@
+{
+  "severity": "S3_RESOURCE_REQUEST",
+  "observed": "First fresh Chromium context logged generic HTTP404 before explicit favicon link; page rendered. Request not exposed by Playwright response listener.",
+  "change": "Add inline data:, favicon link; no helper, app, configuration or motion change",
+  "indexBefore": "eaa55da6e9c812bd5f8e5c819c82ccbc661a041c5c14599f15ec2729fe00f306",
+  "indexAfter": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+  "recapture": "3 fresh contexts,0console/page errors; final media and ZIP rebuilt from final index",
+  "workerCheckCorrection": "Original worker runner captured page errors only; final2 adds console error assertion"
+}

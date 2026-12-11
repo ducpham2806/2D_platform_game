@@ -1511,6 +1511,64 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-74/README.md"
       }
+    },
+    {
+      "id": "unit-k-room75-art",
+      "type": "asset",
+      "title": "ST75 · hai panel không guide · DRAFT",
+      "description": "Ảnh chạy đã mở: control 0,12 s và candidate 0,08 s hiển thị đồng thời ở frame13, hai rig và 4 mixer tổng. Model/motion/VFX còn nháp; không duyệt art/profile/G1.",
+      "data": {
+        "assetId": "unit-k-room75-art",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-room75-guides",
+      "type": "asset",
+      "title": "ST75 · đối chiếu guide cùng timeline · DRAFT",
+      "description": "Ảnh chạy đã mở ở frame23: cyan thực, hổ phách native; hai panel dùng cùng helper70 và camera. Guide 2 m không là tầm bắn/target/miss/hit; JSON tải cục bộ chỉ là ghi nhận nháp.",
+      "data": {
+        "assetId": "unit-k-room75-guides",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-room75-touch",
+      "type": "asset",
+      "title": "ST75 · phòng review cảm ứng giả lập · DRAFT",
+      "description": "Đã mở ảnh toàn trang Pixel7 ngang giả lập 915×412 CSS, có cuộn; timeline/guide và hai panel. Không là kiểm điện thoại thật hoặc nghiệm thu art/human/G1.",
+      "data": {
+        "assetId": "unit-k-room75-touch",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-room75-source",
+      "type": "file",
+      "title": "ST75 · nguồn phòng đối chiếu · DRAFT",
+      "description": "Build tĩnh riêng dùng nguồn GLB/helper đã ghim; 11 kịch bản, timeline 30fps và ghi nhận JSON nháp. Không nối game entry hoặc quyết định profile/runtime/G1.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-room75-build",
+      "type": "file",
+      "title": "ST75 · bản tĩnh ZIP để review · DRAFT",
+      "description": "Giải nén và phục vụ qua HTTP khi cần review. Bản đã build từ nguồn ghim và giữ Three MIT; không tự mở/publish hoặc gửi dữ liệu.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-75/build/unit-k-review-room-DRAFT.zip"
+      }
+    },
+    {
+      "id": "unit-k-room75-qa",
+      "type": "file",
+      "title": "ST75 · QA phòng đối chiếu · DRAFT",
+      "description": "Nguồn/checksum, kiểm UI và lifecycle, ảnh PC/cảm ứng giả lập, ghi nhận DRAFT cùng phạm vi chưa nghiệm thu.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-75/README.md"
+      }
     }
   ],
   "edges": []

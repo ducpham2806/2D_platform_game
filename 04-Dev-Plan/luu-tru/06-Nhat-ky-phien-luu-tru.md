@@ -4,6 +4,23 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · Preview native guide3D · self-verified
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `cb18289`, PR #18 DRAFT; Git sạch/fetch0:0, không capture/agent cũ chạy chồng.
+- **Mục tiêu:** phần preview nháp độc lập từ frozen71/67/70 trong lúc chờ review, không mở rộng motion/chọnprofile/runtime.
+- **OWR:** chỉ parent live; lỗi credit71 chưa có bằng chứng refill, không retryagent/refill/balance. Parent serial fallback, fresh review71+72 **NOT VERIFIED**.
+- **Đã làm:** model3D +cyanactual/ambernative +Y guides2m/bốnmarker, sidebar sourceAGE vsactualmanualFX; camera riêngreview.
+- **Ngữ nghĩa:** normalizedworldforward, depthtestfalse overlay xuyên sàn;2m không range/target/miss/hit, không auto dispatch.
+- **Capture:** mỗi variant79PCframes+2touchrows,74live×14nodes;11PNG/3H264MP4, compare1920×576; hai capture riêng/2mixers mỗi lượt.
+- **Tự kiểm:**9groups/rawGLBtopology-TRS FK không gọi71oracle; matrices residual≤4,441e−16, metrics≤1,295e−15.
+- **Rendered:** Float32lineendpoint residual≤1,064e−7m; marker≤7,772e−16m, guide/bodyNDC/UItext/button bounds đạt trong mẫu.
+- **Bảo toàn:** actor/bone/FX/action/clock receipts khớp exactfrozen70;182oldfiles/6runtime roots giữ; guide không thêm rig/mixer.
+- **Lifecycle:** pause giữ guide/pose, FXtiếp/hết hạn; retryreuse/globalclocks, dispose0helpermixers/guideẩn/nullDTO, không GPU/GCclaim.
+- **Media:**8still/H264+4hstackhalfcomparisons đạt; parent mởpaused/touchcut/controlearly/postbridge/decodedcomparecut, nguyên ảnh cuối.
+- **Repro:** audit từ retainedgzip/PNG/MP4 khớp auditJSON/compareMP4/comparePNG bytes; không drop/round rawrows.
+- **Kiểm tra:**895tests/78files, lint/format/build/assets đạt; docs/native saucậpnhật; canvas109assets/157motionnodes append. [QA72](qa/ST-22-72/README.md).
+- **Chặn:** catalogcurl7/Tripo login-credit-jobs chưa xácminh; không activationretry/generation/purchase. Source/model/preview DRAFT, G1/PRdraft mở.
+- **Tiếp theo:** fresh independent audit71 source/raw/cue/plots và72 source/raw/encoded/visual; chưa chọnprofile hoặc promote runtime.
 ## 2026-12-11: Lượt giờ · Hướng nòng native / cue · self-verified
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `a44d327`, PR #18 DRAFT; Git sạch/fetch0:0 đầu lượt, gộp hourly trùng và không chạy chồng.

@@ -1,0 +1,53 @@
+{
+  "story": "ST-22-75",
+  "status": "PASS_FINITE_VISUAL_LAYOUT_REVIEW",
+  "reviewer": "review_room_reviewer75",
+  "sourceVersion": {
+    "app.mjs": "fc0c646f0ea46d9bc006e82ebd59d8de242a4962ac41a29a86b0293b14e1d54a",
+    "build-review-room.mjs": "7805a38b5bbfc3343f7de91f9b0cef3fd37693f7ba5cc6d778b46e33e38ed5fc",
+    "index.html": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+    "style.css": "7073ec0d834cba8d3af1b0b482f3c0a2e49f0be1bbc264e57bf4b75ea98218ba",
+    "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+    "README.md": "c9eed6e03bb7dc590e84f3248dba344d6d2f5f75dc09d05df4ffed8de28ed6e8",
+    "DELIVERABLES.json": "f28a902bff7fef5dbcc8c666852fa177ba07a83a7b1eeb4f6fb014cefd0cf02b",
+    "SHA256SUMS": "b1c1637877a9fb1730c8a39156d7b8796293a4166295df4c44fe74c345590525"
+  },
+  "opened": [
+    {
+      "path": "pc-paused-guides.png",
+      "sha256": "00dacf8e3a21bc587cecaa4b6a26f1b6f6a3b754445e8f93186eaa66b2b00786",
+      "viewportCss": [
+        1280,
+        800
+      ],
+      "frame": 13,
+      "capture": "full page",
+      "observed": "Both live characters, fitted cyan muzzle VFX and cyan solid/amber dashed guides visible inside matching panels. Labels, frame controls, note/export and DRAFT/G1 status legible; no observed overlap."
+    },
+    {
+      "path": "touch-cut-guides.png",
+      "sha256": "0c50fd40c16575e55c1e20d653561c49d8588cbfb402271e3542995e37462697",
+      "viewportCss": [
+        915,
+        412
+      ],
+      "emulation": "Pixel 7 landscape",
+      "frame": 23,
+      "capture": "full page",
+      "observed": "Both panels and guides readable; page scroll reaches explanatory text and note/export. No horizontal overflow. Controls at least44 CSSpx by measured bounds."
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+      "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+      "observed": "Selected reference has front/back whole-body views plus helmet and cannon detail images; final room caption matches this scope."
+    }
+  ],
+  "notAccepted": [
+    "Model art, naturalness, contact or target aim",
+    "Profile winner, runtime/controller policy, performance or G1",
+    "Fine-detail mesh approval from a distant fixed-camera full-body view",
+    "Physical touch device or browserplatform acceptance"
+  ],
+  "allFiguresDrawnWithoutEmoji": true,
+  "humanPlaytest": "NOT VERIFIED; scripted QA and visual inspection only"
+}

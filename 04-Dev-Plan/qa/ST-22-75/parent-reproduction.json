@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "runner": "reviewer/review-room.mjs",
+  "reproducedOutputs": [
+    {
+      "file": "report.json",
+      "sha256": "3023b63dc70440409452ec0fb0fefcadb4616ddc0b65b9a70bd386f7362264b8",
+      "byteIdentical": true
+    },
+    {
+      "file": "input-pins.json",
+      "sha256": "96a0464fc21ae14532961d0c78861866e566ce3823678f2047978f44b63c7361",
+      "byteIdentical": true
+    }
+  ],
+  "independentReviewerCount": 1,
+  "parentIsSecondReviewer": false,
+  "note": "Parent reproduced vendored fresh reviewer runner once; technical report/input pins exact. Visual observation remains fresh Reviewer plus separate Parent image inspection, not byte-reproduced subjective acceptance.",
+  "productSourceChanged": false
+}

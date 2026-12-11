@@ -715,6 +715,21 @@
       "name": "ST74 · .12 trái / .08 phải · DRAFT",
       "path": "04-Dev-Plan/qa/ST-22-74/media/compare.mp4",
       "description": "Hai capture riêng, H2641920×576/79frames/30fps; decodedcomparecut đã mở. Sameimmutablehelper70/GLB, chỉT.12→.08. Captionreviewpending đúnglúc capture; xemQA74 cho trạng thái cuối."
+    },
+    "unit-k-room75-art": {
+      "name": "ST75 · hai panel không guide · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-75/media/pc-art.png",
+      "description": "Ảnh chạy đã mở: control 0,12 s và candidate 0,08 s hiển thị đồng thời ở frame13, hai rig và 4 mixer tổng. Model/motion/VFX còn nháp; không duyệt art/profile/G1."
+    },
+    "unit-k-room75-guides": {
+      "name": "ST75 · đối chiếu guide cùng timeline · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-75/media/pc-guides.png",
+      "description": "Ảnh chạy đã mở ở frame23: cyan thực, hổ phách native; hai panel dùng cùng helper70 và camera. Guide 2 m không là tầm bắn/target/miss/hit; JSON tải cục bộ chỉ là ghi nhận nháp."
+    },
+    "unit-k-room75-touch": {
+      "name": "ST75 · phòng review cảm ứng giả lập · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-75/media/touch-guides.png",
+      "description": "Đã mở ảnh toàn trang Pixel7 ngang giả lập 915×412 CSS, có cuộn; timeline/guide và hai panel. Không là kiểm điện thoại thật hoặc nghiệm thu art/human/G1."
     }
   }
 }
