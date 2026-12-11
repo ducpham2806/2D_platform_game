@@ -1,0 +1,1185 @@
+{
+  "schema": "ST85_INDEPENDENT_METHOD_GRID_V1",
+  "posedEvaluation": false,
+  "bpyImported": false,
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceAnimationOrdinal": 8,
+  "sourceDurationSeconds": 0.6000000238418579,
+  "sourceChannelCount": 39,
+  "sourceStepChannels": 37,
+  "sourceStepTimesAll": [
+    0.0,
+    0.6000000238418579
+  ],
+  "sourceStepOutputPackedFloat32ExactConstant": true,
+  "sourceStepExactOutputChanges": 0,
+  "sourceCubicChannels": [
+    {
+      "channel": 10,
+      "node": 3,
+      "nodeName": "Arm.R",
+      "path": "rotation",
+      "interpolation": "CUBICSPLINE",
+      "input": 414,
+      "output": 426,
+      "times": [
+        0.0,
+        0.12999999523162842,
+        0.18000000715255737,
+        0.19499999284744263,
+        0.25,
+        0.3100000023841858,
+        0.3799999952316284,
+        0.6000000238418579
+      ]
+    },
+    {
+      "channel": 13,
+      "node": 2,
+      "nodeName": "Forearm.R",
+      "path": "rotation",
+      "interpolation": "CUBICSPLINE",
+      "input": 414,
+      "output": 429,
+      "times": [
+        0.0,
+        0.12999999523162842,
+        0.18000000715255737,
+        0.19499999284744263,
+        0.25,
+        0.3100000023841858,
+        0.3799999952316284,
+        0.6000000238418579
+      ]
+    }
+  ],
+  "sourceZero4DTangentCount": 32,
+  "sourceTangentPackedBits": [
+    {
+      "channel": 10,
+      "key": 0,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 0,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 1,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 1,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 2,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 2,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 3,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 3,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 4,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 4,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 5,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 5,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 6,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 6,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 7,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 10,
+      "key": 7,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 0,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 0,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 1,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 1,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 2,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 2,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 3,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 3,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 4,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 4,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 5,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 5,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 6,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 6,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 7,
+      "side": "incoming",
+      "packedFloat32": "00000000000000000000000000000000"
+    },
+    {
+      "channel": 13,
+      "key": 7,
+      "side": "outgoing",
+      "packedFloat32": "00000000000000000000000000000000"
+    }
+  ],
+  "rawAliasCount": 47,
+  "logicalSampleCount": 45,
+  "predictedUniqueActualFrameCount": 44,
+  "predictedClockCollisions": [
+    {
+      "actualFrameF64LE": "00000000f1f00040",
+      "logicalSamples": [
+        4,
+        5
+      ],
+      "aliases": [
+        [
+          "phase:5/34"
+        ],
+        [
+          "ST84:actualSeconds"
+        ]
+      ]
+    }
+  ],
+  "clockPredictionLimit": "Float32 total-frame arithmetic prediction inferred from ST82/ST84 existing clock evidence only; fresh Bpy frame_current/frame_subframe/fps/base readback and side assertions mandatory. No Bpy API or posed evaluation was run.",
+  "samples": [
+    {
+      "requestedSeconds": 0.0,
+      "requestedF64LE": "0000000000000000",
+      "aliases": [
+        "phase:0/34",
+        "cubicKey:0"
+      ],
+      "logicalSample": 0,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 0.0,
+        "frameCurrent": 0,
+        "frameSubframeFloat32": 0.0,
+        "actualFrame": 0.0,
+        "actualSeconds": 0.0,
+        "actualFrameF64LE": "0000000000000000",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.017647059524760526,
+      "requestedF64LE": "1e1e1e1e1212923f",
+      "aliases": [
+        "phase:1/34"
+      ],
+      "logicalSample": 1,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 0.42352942859425263,
+        "frameCurrent": 0,
+        "frameSubframeFloat32": 0.42352941632270813,
+        "actualFrame": 0.42352941632270813,
+        "actualSeconds": 0.01764705901344617,
+        "actualFrameF64LE": "000000201b1bdb3f",
+        "secondsOffset": -5.11314355439163e-10
+      }
+    },
+    {
+      "requestedSeconds": 0.052941178574281586,
+      "requestedF64LE": "2e2d2d2d1b1bab3f",
+      "aliases": [
+        "phase:3/34"
+      ],
+      "logicalSample": 2,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 1.270588285782758,
+        "frameCurrent": 1,
+        "frameSubframeFloat32": 0.2705882787704468,
+        "actualFrame": 1.2705882787704468,
+        "actualSeconds": 0.05294117828210195,
+        "actualFrameF64LE": "000000605454f43f",
+        "secondsOffset": -2.921796346533334e-10
+      }
+    },
+    {
+      "requestedSeconds": 0.06499999761581421,
+      "requestedF64LE": "00000000d7a3b03f",
+      "aliases": [
+        "cubicSegmentMidpoint:0"
+      ],
+      "logicalSample": 3,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 1.559999942779541,
+        "frameCurrent": 1,
+        "frameSubframeFloat32": 0.559999942779541,
+        "actualFrame": 1.559999942779541,
+        "actualSeconds": 0.06499999761581421,
+        "actualFrameF64LE": "00000080c2f5f83f",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.08823529762380264,
+      "requestedF64LE": "a6a5a5a59696b63f",
+      "aliases": [
+        "phase:5/34"
+      ],
+      "logicalSample": 4,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 2.117647142971263,
+        "frameCurrent": 2,
+        "frameSubframeFloat32": 0.11764717102050781,
+        "actualFrame": 2.117647171020508,
+        "actualSeconds": 0.08823529879252116,
+        "actualFrameF64LE": "00000000f1f00040",
+        "secondsOffset": 1.1687185247355458e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.08823529879252116,
+      "requestedF64LE": "abaaaaaa9696b63f",
+      "aliases": [
+        "ST84:actualSeconds"
+      ],
+      "logicalSample": 5,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 2.117647171020508,
+        "frameCurrent": 2,
+        "frameSubframeFloat32": 0.11764717102050781,
+        "actualFrame": 2.117647171020508,
+        "actualSeconds": 0.08823529879252116,
+        "actualFrameF64LE": "00000000f1f00040",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.12352941667332368,
+      "requestedF64LE": "b4b4b4b49f9fbf3f",
+      "aliases": [
+        "phase:7/34"
+      ],
+      "logicalSample": 6,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 2.9647060001597683,
+        "frameCurrent": 2,
+        "frameSubframeFloat32": 0.9647059440612793,
+        "actualFrame": 2.9647059440612793,
+        "actualSeconds": 0.12352941433588664,
+        "actualFrameF64LE": "000000c0b7b70740",
+        "secondsOffset": -2.337437035593304e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.12995116709498689,
+      "requestedF64LE": "000060663da2c03f",
+      "aliases": [
+        "nearCubicKey:1:-1"
+      ],
+      "logicalSample": 7,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 3.1188280102796853,
+        "frameCurrent": 3,
+        "frameSubframeFloat32": 0.11882805824279785,
+        "actualFrame": 3.118828058242798,
+        "actualSeconds": 0.12995116909344992,
+        "actualFrameF64LE": "000000205cf30840",
+        "secondsOffset": 1.998463033947573e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 1,
+        "direction": -1,
+        "epsilonSeconds": 4.882813664153218e-05,
+        "sourceKeySeconds": 0.12999999523162842,
+        "savedKeyFrame": 3.119999885559082,
+        "requestedSecondsSide": -1.0,
+        "predictedActualSecondsSide": -1.0,
+        "predictedActualSavedFrameSide": -1.0,
+        "predictedActualSourceDistanceSeconds": -4.8826138178498235e-05,
+        "predictedActualSavedDistanceFrames": -0.0011718273162841797
+      }
+    },
+    {
+      "requestedSeconds": 0.12999999523162842,
+      "requestedF64LE": "00000000d7a3c03f",
+      "aliases": [
+        "cubicKey:1"
+      ],
+      "logicalSample": 8,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 3.119999885559082,
+        "frameCurrent": 3,
+        "frameSubframeFloat32": 0.11999988555908203,
+        "actualFrame": 3.119999885559082,
+        "actualSeconds": 0.12999999523162842,
+        "actualFrameF64LE": "00000080c2f50840",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.13004882336826995,
+      "requestedF64LE": "0000a09970a5c03f",
+      "aliases": [
+        "nearCubicKey:1:+1"
+      ],
+      "logicalSample": 9,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 3.121171760838479,
+        "frameCurrent": 3,
+        "frameSubframeFloat32": 0.12117171287536621,
+        "actualFrame": 3.121171712875366,
+        "actualSeconds": 0.13004882136980692,
+        "actualFrameF64LE": "000000e028f80840",
+        "secondsOffset": -1.998463033947573e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 1,
+        "direction": 1,
+        "epsilonSeconds": 4.882813664153218e-05,
+        "sourceKeySeconds": 0.12999999523162842,
+        "savedKeyFrame": 3.119999885559082,
+        "requestedSecondsSide": 1.0,
+        "predictedActualSecondsSide": 1.0,
+        "predictedActualSavedFrameSide": 1.0,
+        "predictedActualSourceDistanceSeconds": 4.8826138178498235e-05,
+        "predictedActualSavedDistanceFrames": 0.0011718273162841797
+      }
+    },
+    {
+      "requestedSeconds": 0.1550000011920929,
+      "requestedF64LE": "000000400ad7c33f",
+      "aliases": [
+        "cubicSegmentMidpoint:1"
+      ],
+      "logicalSample": 10,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 3.7200000286102295,
+        "frameCurrent": 3,
+        "frameSubframeFloat32": 0.7200000286102295,
+        "actualFrame": 3.7200000286102295,
+        "actualSeconds": 0.1550000011920929,
+        "actualFrameF64LE": "000000608fc20d40",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.15882353572284474,
+      "requestedF64LE": "e2e1e1615454c43f",
+      "aliases": [
+        "phase:9/34"
+      ],
+      "logicalSample": 11,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 3.811764857348274,
+        "frameCurrent": 3,
+        "frameSubframeFloat32": 0.8117649555206299,
+        "actualFrame": 3.81176495552063,
+        "actualSeconds": 0.1588235398133596,
+        "actualFrameF64LE": "000000a07e7e0e40",
+        "secondsOffset": 4.090514843513304e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.1799853587290272,
+      "requestedF64LE": "0000c09ec209c73f",
+      "aliases": [
+        "nearCubicKey:2:-1"
+      ],
+      "logicalSample": 12,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 4.319648609496653,
+        "frameCurrent": 4,
+        "frameSubframeFloat32": 0.31964874267578125,
+        "actualFrame": 4.319648742675781,
+        "actualSeconds": 0.17998536427815756,
+        "actualFrameF64LE": "0000000052471140",
+        "secondsOffset": 5.549130349669085e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 2,
+        "direction": -1,
+        "epsilonSeconds": 1.464842353016138e-05,
+        "sourceKeySeconds": 0.18000000715255737,
+        "savedKeyFrame": 4.320000171661377,
+        "requestedSecondsSide": -1.0,
+        "predictedActualSecondsSide": -1.0,
+        "predictedActualSavedFrameSide": -1.0,
+        "predictedActualSourceDistanceSeconds": -1.4642874399811712e-05,
+        "predictedActualSavedDistanceFrames": -0.0003514289855957031
+      }
+    },
+    {
+      "requestedSeconds": 0.18000000715255737,
+      "requestedF64LE": "000000803d0ac73f",
+      "aliases": [
+        "cubicKey:2"
+      ],
+      "logicalSample": 13,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 4.320000171661377,
+        "frameCurrent": 4,
+        "frameSubframeFloat32": 0.32000017166137695,
+        "actualFrame": 4.320000171661377,
+        "actualSeconds": 0.18000000715255737,
+        "actualFrameF64LE": "00000020ae471140",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.18001465557608753,
+      "requestedF64LE": "00004061b80ac73f",
+      "aliases": [
+        "nearCubicKey:2:+1"
+      ],
+      "logicalSample": 14,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 4.320351733826101,
+        "frameCurrent": 4,
+        "frameSubframeFloat32": 0.32035160064697266,
+        "actualFrame": 4.320351600646973,
+        "actualSeconds": 0.18001465002695718,
+        "actualFrameF64LE": "000000400a481140",
+        "secondsOffset": -5.549130349669085e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 2,
+        "direction": 1,
+        "epsilonSeconds": 1.464842353016138e-05,
+        "sourceKeySeconds": 0.18000000715255737,
+        "savedKeyFrame": 4.320000171661377,
+        "requestedSecondsSide": 1.0,
+        "predictedActualSecondsSide": 1.0,
+        "predictedActualSavedFrameSide": 1.0,
+        "predictedActualSourceDistanceSeconds": 1.4642874399811712e-05,
+        "predictedActualSavedDistanceFrames": 0.0003514289855957031
+      }
+    },
+    {
+      "requestedSeconds": 0.1875,
+      "requestedF64LE": "000000000000c83f",
+      "aliases": [
+        "cubicSegmentMidpoint:2"
+      ],
+      "logicalSample": 15,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 4.5,
+        "frameCurrent": 4,
+        "frameSubframeFloat32": 0.5,
+        "actualFrame": 4.5,
+        "actualSeconds": 0.1875,
+        "actualFrameF64LE": "0000000000001240",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.1941176547723658,
+      "requestedF64LE": "6a6969e9d8d8c83f",
+      "aliases": [
+        "phase:11/34"
+      ],
+      "logicalSample": 16,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 4.65882371453678,
+        "frameCurrent": 4,
+        "frameSubframeFloat32": 0.6588234901428223,
+        "actualFrame": 4.658823490142822,
+        "actualSeconds": 0.19411764542261759,
+        "actualFrameF64LE": "000000a0a2a21240",
+        "secondsOffset": -9.349748225639942e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.19498534442391247,
+      "requestedF64LE": "0000c09e47f5c83f",
+      "aliases": [
+        "nearCubicKey:3:-1"
+      ],
+      "logicalSample": 17,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 4.679648266173899,
+        "frameCurrent": 4,
+        "frameSubframeFloat32": 0.6796483993530273,
+        "actualFrame": 4.679648399353027,
+        "actualSeconds": 0.19498534997304282,
+        "actualFrameF64LE": "000000c0f5b71240",
+        "secondsOffset": 5.549130349669085e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 3,
+        "direction": -1,
+        "epsilonSeconds": 1.464842353016138e-05,
+        "sourceKeySeconds": 0.19499999284744263,
+        "savedKeyFrame": 4.679999828338623,
+        "requestedSecondsSide": -1.0,
+        "predictedActualSecondsSide": -1.0,
+        "predictedActualSavedFrameSide": -1.0,
+        "predictedActualSourceDistanceSeconds": -1.4642874399811712e-05,
+        "predictedActualSavedDistanceFrames": -0.0003514289855957031
+      }
+    },
+    {
+      "requestedSeconds": 0.19499999284744263,
+      "requestedF64LE": "00000080c2f5c83f",
+      "aliases": [
+        "cubicKey:3"
+      ],
+      "logicalSample": 18,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 4.679999828338623,
+        "frameCurrent": 4,
+        "frameSubframeFloat32": 0.679999828338623,
+        "actualFrame": 4.679999828338623,
+        "actualSeconds": 0.19499999284744263,
+        "actualFrameF64LE": "000000e051b81240",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.1950146412709728,
+      "requestedF64LE": "000040613df6c83f",
+      "aliases": [
+        "nearCubicKey:3:+1"
+      ],
+      "logicalSample": 19,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 4.680351390503347,
+        "frameCurrent": 4,
+        "frameSubframeFloat32": 0.6803512573242188,
+        "actualFrame": 4.680351257324219,
+        "actualSeconds": 0.19501463572184244,
+        "actualFrameF64LE": "00000000aeb81240",
+        "secondsOffset": -5.549130349669085e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 3,
+        "direction": 1,
+        "epsilonSeconds": 1.464842353016138e-05,
+        "sourceKeySeconds": 0.19499999284744263,
+        "savedKeyFrame": 4.679999828338623,
+        "requestedSecondsSide": 1.0,
+        "predictedActualSecondsSide": 1.0,
+        "predictedActualSavedFrameSide": 1.0,
+        "predictedActualSourceDistanceSeconds": 1.4642874399811712e-05,
+        "predictedActualSavedDistanceFrames": 0.0003514289855957031
+      }
+    },
+    {
+      "requestedSeconds": 0.2224999964237213,
+      "requestedF64LE": "00000040e17acc3f",
+      "aliases": [
+        "cubicSegmentMidpoint:3"
+      ],
+      "logicalSample": 20,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 5.3399999141693115,
+        "frameCurrent": 5,
+        "frameSubframeFloat32": 0.3400001525878906,
+        "actualFrame": 5.340000152587891,
+        "actualSeconds": 0.22250000635782877,
+        "actualFrameF64LE": "00000000295c1540",
+        "secondsOffset": 9.934107453313246e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.22941177382188682,
+      "requestedF64LE": "f0f0f0705d5dcd3f",
+      "aliases": [
+        "phase:13/34"
+      ],
+      "logicalSample": 21,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 5.505882571725284,
+        "frameCurrent": 5,
+        "frameSubframeFloat32": 0.505882740020752,
+        "actualFrame": 5.505882740020752,
+        "actualSeconds": 0.229411780834198,
+        "actualFrameF64LE": "0000002006061640",
+        "secondsOffset": 7.0123111761688506e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.24994628905551508,
+      "requestedF64LE": "0000a0703dfecf3f",
+      "aliases": [
+        "nearCubicKey:4:-1"
+      ],
+      "logicalSample": 22,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 5.998710937332362,
+        "frameCurrent": 5,
+        "frameSubframeFloat32": 0.998711109161377,
+        "actualFrame": 5.998711109161377,
+        "actualSeconds": 0.24994629621505737,
+        "actualFrameF64LE": "00000020aefe1740",
+        "secondsOffset": 7.159542292356491e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 4,
+        "direction": -1,
+        "epsilonSeconds": 5.371094448491931e-05,
+        "sourceKeySeconds": 0.25,
+        "savedKeyFrame": 6.0,
+        "requestedSecondsSide": -1.0,
+        "predictedActualSecondsSide": -1.0,
+        "predictedActualSavedFrameSide": -1.0,
+        "predictedActualSourceDistanceSeconds": -5.370378494262695e-05,
+        "predictedActualSavedDistanceFrames": -0.0012888908386230469
+      }
+    },
+    {
+      "requestedSeconds": 0.25,
+      "requestedF64LE": "000000000000d03f",
+      "aliases": [
+        "cubicKey:4"
+      ],
+      "logicalSample": 23,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 6.0,
+        "frameCurrent": 6,
+        "frameSubframeFloat32": 0.0,
+        "actualFrame": 6.0,
+        "actualSeconds": 0.25,
+        "actualFrameF64LE": "0000000000001840",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.2500537109444849,
+      "requestedF64LE": "0000b047e100d03f",
+      "aliases": [
+        "nearCubicKey:4:+1"
+      ],
+      "logicalSample": 24,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 6.001289062667638,
+        "frameCurrent": 6,
+        "frameSubframeFloat32": 0.0012888908386230469,
+        "actualFrame": 6.001288890838623,
+        "actualSeconds": 0.2500537037849426,
+        "actualFrameF64LE": "000000e051011840",
+        "secondsOffset": -7.159542292356491e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 4,
+        "direction": 1,
+        "epsilonSeconds": 5.371094448491931e-05,
+        "sourceKeySeconds": 0.25,
+        "savedKeyFrame": 6.0,
+        "requestedSecondsSide": 1.0,
+        "predictedActualSecondsSide": 1.0,
+        "predictedActualSavedFrameSide": 1.0,
+        "predictedActualSourceDistanceSeconds": 5.370378494262695e-05,
+        "predictedActualSavedDistanceFrames": 0.0012888908386230469
+      }
+    },
+    {
+      "requestedSeconds": 0.2647058928714079,
+      "requestedF64LE": "3c3c3cfcf0f0d03f",
+      "aliases": [
+        "phase:15/34"
+      ],
+      "logicalSample": 25,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 6.352941428913789,
+        "frameCurrent": 6,
+        "frameSubframeFloat32": 0.35294151306152344,
+        "actualFrame": 6.352941513061523,
+        "actualSeconds": 0.2647058963775635,
+        "actualFrameF64LE": "0000008069691940",
+        "secondsOffset": 3.5061555880844253e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.2800000011920929,
+      "requestedF64LE": "0000002085ebd13f",
+      "aliases": [
+        "cubicSegmentMidpoint:4"
+      ],
+      "logicalSample": 26,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 6.7200000286102295,
+        "frameCurrent": 6,
+        "frameSubframeFloat32": 0.7200002670288086,
+        "actualFrame": 6.720000267028809,
+        "actualSeconds": 0.2800000111262004,
+        "actualFrameF64LE": "000000c047e11a40",
+        "secondsOffset": 9.934107481068821e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.30000001192092896,
+      "requestedF64LE": "000000403333d33f",
+      "aliases": [
+        "phase:17/34"
+      ],
+      "logicalSample": 27,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 7.200000286102295,
+        "frameCurrent": 7,
+        "frameSubframeFloat32": 0.20000028610229492,
+        "actualFrame": 7.200000286102295,
+        "actualSeconds": 0.30000001192092896,
+        "actualFrameF64LE": "000000e0cccc1c40",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.3099414086318575,
+      "requestedF64LE": "0000707d14d6d33f",
+      "aliases": [
+        "nearCubicKey:5:-1"
+      ],
+      "logicalSample": 28,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 7.43859380716458,
+        "frameCurrent": 7,
+        "frameSubframeFloat32": 0.43859386444091797,
+        "actualFrame": 7.438593864440918,
+        "actualSeconds": 0.3099414110183716,
+        "actualFrameF64LE": "000000c01ec11d40",
+        "secondsOffset": 2.3865140974521637e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 5,
+        "direction": -1,
+        "epsilonSeconds": 5.8593752328306437e-05,
+        "sourceKeySeconds": 0.3100000023841858,
+        "savedKeyFrame": 7.440000057220459,
+        "requestedSecondsSide": -1.0,
+        "predictedActualSecondsSide": -1.0,
+        "predictedActualSavedFrameSide": -1.0,
+        "predictedActualSourceDistanceSeconds": -5.8591365814208984e-05,
+        "predictedActualSavedDistanceFrames": -0.0014061927795410156
+      }
+    },
+    {
+      "requestedSeconds": 0.3100000023841858,
+      "requestedF64LE": "000000400ad7d33f",
+      "aliases": [
+        "cubicKey:5"
+      ],
+      "logicalSample": 29,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 7.440000057220459,
+        "frameCurrent": 7,
+        "frameSubframeFloat32": 0.440000057220459,
+        "actualFrame": 7.440000057220459,
+        "actualSeconds": 0.3100000023841858,
+        "actualFrameF64LE": "000000608fc21d40",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.3100585961365141,
+      "requestedF64LE": "0000900200d8d33f",
+      "aliases": [
+        "nearCubicKey:5:+1"
+      ],
+      "logicalSample": 30,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 7.441406307276338,
+        "frameCurrent": 7,
+        "frameSubframeFloat32": 0.44140625,
+        "actualFrame": 7.44140625,
+        "actualSeconds": 0.31005859375,
+        "actualFrameF64LE": "0000000000c41d40",
+        "secondsOffset": -2.3865140974521637e-09
+      },
+      "nearKeySideProof": {
+        "sourceKey": 5,
+        "direction": 1,
+        "epsilonSeconds": 5.8593752328306437e-05,
+        "sourceKeySeconds": 0.3100000023841858,
+        "savedKeyFrame": 7.440000057220459,
+        "requestedSecondsSide": 1.0,
+        "predictedActualSecondsSide": 1.0,
+        "predictedActualSavedFrameSide": 1.0,
+        "predictedActualSourceDistanceSeconds": 5.8591365814208984e-05,
+        "predictedActualSavedDistanceFrames": 0.0014061927795410156
+      }
+    },
+    {
+      "requestedSeconds": 0.33529413097045,
+      "requestedF64LE": "c4c3c3837575d53f",
+      "aliases": [
+        "phase:19/34"
+      ],
+      "logicalSample": 31,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 8.0470591432908,
+        "frameCurrent": 8,
+        "frameSubframeFloat32": 0.047059059143066406,
+        "actualFrame": 8.047059059143066,
+        "actualSeconds": 0.33529412746429443,
+        "actualFrameF64LE": "0000002018182040",
+        "secondsOffset": -3.5061555880844253e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.3449999988079071,
+      "requestedF64LE": "000000e07a14d63f",
+      "aliases": [
+        "cubicSegmentMidpoint:5"
+      ],
+      "logicalSample": 32,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 8.27999997138977,
+        "frameCurrent": 8,
+        "frameSubframeFloat32": 0.2799997329711914,
+        "actualFrame": 8.279999732971191,
+        "actualSeconds": 0.3449999888737996,
+        "actualFrameF64LE": "000000205c8f2040",
+        "secondsOffset": -9.934107481068821e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.3705882500199711,
+      "requestedF64LE": "888787c7b7b7d73f",
+      "aliases": [
+        "phase:21/34"
+      ],
+      "logicalSample": 33,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 8.894118000479306,
+        "frameCurrent": 8,
+        "frameSubframeFloat32": 0.8941183090209961,
+        "actualFrame": 8.894118309020996,
+        "actualSeconds": 0.3705882628758748,
+        "actualFrameF64LE": "000000e0c9c92140",
+        "secondsOffset": 1.285590373045764e-08
+      }
+    },
+    {
+      "requestedSeconds": 0.37993163586361334,
+      "requestedF64LE": "0000b0c7cc50d83f",
+      "aliases": [
+        "nearCubicKey:6:-1"
+      ],
+      "logicalSample": 34,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 9.11835926072672,
+        "frameCurrent": 9,
+        "frameSubframeFloat32": 0.11835956573486328,
+        "actualFrame": 9.118359565734863,
+        "actualSeconds": 0.37993164857228595,
+        "actualFrameF64LE": "000000a0993c2240",
+        "secondsOffset": 1.270867261427e-08
+      },
+      "nearKeySideProof": {
+        "sourceKey": 6,
+        "direction": -1,
+        "epsilonSeconds": 6.835936801508069e-05,
+        "sourceKeySeconds": 0.3799999952316284,
+        "savedKeyFrame": 9.119999885559082,
+        "requestedSecondsSide": -1.0,
+        "predictedActualSecondsSide": -1.0,
+        "predictedActualSavedFrameSide": -1.0,
+        "predictedActualSourceDistanceSeconds": -6.834665934246642e-05,
+        "predictedActualSavedDistanceFrames": -0.00164031982421875
+      }
+    },
+    {
+      "requestedSeconds": 0.3799999952316284,
+      "requestedF64LE": "00000080eb51d83f",
+      "aliases": [
+        "cubicKey:6"
+      ],
+      "logicalSample": 35,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 9.119999885559082,
+        "frameCurrent": 9,
+        "frameSubframeFloat32": 0.11999988555908203,
+        "actualFrame": 9.119999885559082,
+        "actualSeconds": 0.3799999952316284,
+        "actualFrameF64LE": "000000a0703d2240",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.3800683545996435,
+      "requestedF64LE": "000050380a53d83f",
+      "aliases": [
+        "nearCubicKey:6:+1"
+      ],
+      "logicalSample": 36,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 9.121640510391444,
+        "frameCurrent": 9,
+        "frameSubframeFloat32": 0.12164020538330078,
+        "actualFrame": 9.1216402053833,
+        "actualSeconds": 0.3800683418909709,
+        "actualFrameF64LE": "000000a0473e2240",
+        "secondsOffset": -1.270867261427e-08
+      },
+      "nearKeySideProof": {
+        "sourceKey": 6,
+        "direction": 1,
+        "epsilonSeconds": 6.835936801508069e-05,
+        "sourceKeySeconds": 0.3799999952316284,
+        "savedKeyFrame": 9.119999885559082,
+        "requestedSecondsSide": 1.0,
+        "predictedActualSecondsSide": 1.0,
+        "predictedActualSavedFrameSide": 1.0,
+        "predictedActualSourceDistanceSeconds": 6.834665934246642e-05,
+        "predictedActualSavedDistanceFrames": 0.00164031982421875
+      }
+    },
+    {
+      "requestedSeconds": 0.40588236906949215,
+      "requestedF64LE": "4c4b4b0bfaf9d93f",
+      "aliases": [
+        "phase:23/34"
+      ],
+      "logicalSample": 37,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 9.741176857667812,
+        "frameCurrent": 9,
+        "frameSubframeFloat32": 0.7411766052246094,
+        "actualFrame": 9.74117660522461,
+        "actualSeconds": 0.4058823585510254,
+        "actualFrameF64LE": "000000807b7b2340",
+        "secondsOffset": -1.0518466764253276e-08
+      }
+    },
+    {
+      "requestedSeconds": 0.4411764881190132,
+      "requestedF64LE": "100f0f4f3c3cdc3f",
+      "aliases": [
+        "phase:25/34"
+      ],
+      "logicalSample": 38,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 10.588235714856317,
+        "frameCurrent": 10,
+        "frameSubframeFloat32": 0.5882358551025391,
+        "actualFrame": 10.588235855102539,
+        "actualSeconds": 0.4411764939626058,
+        "actualFrameF64LE": "000000402d2d2540",
+        "secondsOffset": 5.84359255428879e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.4764706071685342,
+      "requestedF64LE": "d2d2d2927e7ede3f",
+      "aliases": [
+        "phase:27/34"
+      ],
+      "logicalSample": 39,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 11.435294572044821,
+        "frameCurrent": 11,
+        "frameSubframeFloat32": 0.43529415130615234,
+        "actualFrame": 11.435294151306152,
+        "actualSeconds": 0.47647058963775635,
+        "actualFrameF64LE": "000000e0dede2640",
+        "secondsOffset": -1.7530777829399824e-08
+      }
+    },
+    {
+      "requestedSeconds": 0.49000000953674316,
+      "requestedF64LE": "00000000295cdf3f",
+      "aliases": [
+        "cubicSegmentMidpoint:6"
+      ],
+      "logicalSample": 40,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 11.760000228881836,
+        "frameCurrent": 11,
+        "frameSubframeFloat32": 0.7600002288818359,
+        "actualFrame": 11.760000228881836,
+        "actualSeconds": 0.49000000953674316,
+        "actualFrameF64LE": "000000c01e852740",
+        "secondsOffset": 0.0
+      }
+    },
+    {
+      "requestedSeconds": 0.5117647262180552,
+      "requestedF64LE": "4b4b4b6b6060e03f",
+      "aliases": [
+        "phase:29/34"
+      ],
+      "logicalSample": 41,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 12.282353429233325,
+        "frameCurrent": 12,
+        "frameSubframeFloat32": 0.28235340118408203,
+        "actualFrame": 12.282353401184082,
+        "actualSeconds": 0.5117647250493368,
+        "actualFrameF64LE": "000000a090902840",
+        "secondsOffset": -1.1687184553466068e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.5470588452675763,
+      "requestedF64LE": "2d2d2d8d8181e13f",
+      "aliases": [
+        "phase:31/34"
+      ],
+      "logicalSample": 42,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 13.129412286421832,
+        "frameCurrent": 13,
+        "frameSubframeFloat32": 0.12941265106201172,
+        "actualFrame": 13.129412651062012,
+        "actualSeconds": 0.5470588604609171,
+        "actualFrameF64LE": "0000006042422a40",
+        "secondsOffset": 1.5193340807684308e-08
+      }
+    },
+    {
+      "requestedSeconds": 0.5823529643170974,
+      "requestedF64LE": "0f0f0fafa2a2e23f",
+      "aliases": [
+        "phase:33/34"
+      ],
+      "logicalSample": 43,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 13.976471143610336,
+        "frameCurrent": 13,
+        "frameSubframeFloat32": 0.976470947265625,
+        "actualFrame": 13.976470947265625,
+        "actualSeconds": 0.5823529561360677,
+        "actualFrameF64LE": "00000000f4f32b40",
+        "secondsOffset": -8.181029631515457e-09
+      }
+    },
+    {
+      "requestedSeconds": 0.6000000238418579,
+      "requestedF64LE": "000000403333e33f",
+      "aliases": [
+        "phase:34/34",
+        "cubicKey:7"
+      ],
+      "logicalSample": 44,
+      "predictedClockArithmeticOnly": {
+        "requestedFrame": 14.40000057220459,
+        "frameCurrent": 14,
+        "frameSubframeFloat32": 0.40000057220458984,
+        "actualFrame": 14.40000057220459,
+        "actualSeconds": 0.6000000238418579,
+        "actualFrameF64LE": "000000e0cccc2c40",
+        "secondsOffset": 0.0
+      }
+    }
+  ]
+}

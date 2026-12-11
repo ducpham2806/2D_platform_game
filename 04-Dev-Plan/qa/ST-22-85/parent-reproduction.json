@@ -1,0 +1,39 @@
+{
+  "status": "PASS_SAME_ENVIRONMENT_FIVE_REPORT_REPRODUCTION",
+  "exitCode": 0,
+  "subprocessExitCodes": [
+    0,
+    0
+  ],
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 PACKAGE/run.py REPO NEW_RESULTS NEW_TRANSIENT",
+  "stableReports": [
+    {
+      "file": "report.json",
+      "sha256": "858ffb4dd023c6499a119442de6b88cd4d87613ba7d2853545fd5e62b91c14b3",
+      "byteIdentical": true
+    },
+    {
+      "file": "native.json",
+      "sha256": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583",
+      "byteIdentical": true
+    },
+    {
+      "file": "bpy.json",
+      "sha256": "fc0bc9f045aca80bd8bc7f5665d98bcbc6052278b67deb16107c9158f4b8d505",
+      "byteIdentical": true
+    },
+    {
+      "file": "pins.json",
+      "sha256": "efe6b4514985dfd81eb2bb8010a790234220496eb2e8920c4c7c6fd1e4d136a1",
+      "byteIdentical": true
+    },
+    {
+      "file": "preservation.json",
+      "sha256": "bc1cddeff6bb59e768e30b94c5605729329cdc066f3cdf360f4c2347d319ef07",
+      "byteIdentical": true
+    }
+  ],
+  "parentIsAdditionalIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

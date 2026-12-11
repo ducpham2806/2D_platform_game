@@ -1,0 +1,38 @@
+[
+  {
+    "name": "bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-shoot85-worker/package/bpy_probe.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-shoot85-worker/run1-results/bpy.json",
+      "/workspace/work/unit-k-shoot85-worker/run1-transient"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutBoundSeconds": 180,
+    "externalLog": "/workspace/work/unit-k-shoot85-worker/run1-transient/bpy.log"
+  },
+  {
+    "name": "native",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-shoot85-worker/package/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-shoot85-worker/run1-results/native.json",
+      "/workspace/work/unit-k-shoot85-worker/run1-transient",
+      "/workspace/work/unit-k-shoot85-worker/run1-results/bpy.json"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutBoundSeconds": 180,
+    "externalLog": "/workspace/work/unit-k-shoot85-worker/run1-transient/native.log"
+  }
+]

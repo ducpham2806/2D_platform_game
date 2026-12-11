@@ -1,0 +1,8 @@
+{
+  "criticalGuardedFiles": 246,
+  "changedFiles": [],
+  "beforeDigest": "6930e20c29933ba806ef4aba7258fce7cd462debd43b26d74c0efced6bea401f",
+  "afterDigest": "6930e20c29933ba806ef4aba7258fce7cd462debd43b26d74c0efced6bea401f",
+  "protected": "Source GLB/blend, all QA81-84, immutable QA85 plan/grid/method, frozen Worker packet; parent owns 3577-file root guard.",
+  "unchanged": true
+}

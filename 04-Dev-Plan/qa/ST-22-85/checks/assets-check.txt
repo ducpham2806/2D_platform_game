@@ -1,0 +1,175 @@
+
+> cyber-vanguard@0.1.0 assets-check
+> node scripts/asset-check.mjs
+
+{
+  "schema_version": 1,
+  "scope": "Uncompressed embedded GLB 2, indexed TRIANGLES, buffer/accessor bounds and declared runtime contracts. Not a full Khronos validator, topology/rig deformation test, visual acceptance or G1 approval.",
+  "manifest": "05-Assets/prototype-3d/manifest.json",
+  "status": "PASS",
+  "ok": true,
+  "assets": [
+    {
+      "id": "kai",
+      "path": "game/public/assets/prototype3d/kai.glb",
+      "status": "PASS",
+      "errors": [],
+      "stats": {
+        "bytes": 327412,
+        "triangles": 2020,
+        "mesh_primitives": 47,
+        "textures": 0,
+        "clips": [
+          "Idle",
+          "Run",
+          "Jump",
+          "Fall",
+          "Land",
+          "Dash",
+          "Shoot"
+        ],
+        "rig_joints": 11
+      },
+      "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "reachable_nodes": 60,
+      "module_triangles": {}
+    },
+    {
+      "id": "terrain-kit",
+      "path": "game/public/assets/prototype3d/terrain-kit.glb",
+      "status": "PASS",
+      "errors": [],
+      "stats": {
+        "bytes": 62584,
+        "triangles": 704,
+        "mesh_primitives": 16,
+        "textures": 0,
+        "clips": [],
+        "rig_joints": 0
+      },
+      "sha256": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "reachable_nodes": 20,
+      "module_triangles": {
+        "Floor": 132,
+        "Platform": 308,
+        "Edge": 88,
+        "Wall": 176
+      }
+    },
+    {
+      "id": "thorna",
+      "path": "game/public/assets/prototype3d/thorna.glb",
+      "status": "PASS",
+      "errors": [],
+      "stats": {
+        "bytes": 109636,
+        "triangles": 1668,
+        "mesh_primitives": 17,
+        "textures": 0,
+        "clips": [],
+        "rig_joints": 0
+      },
+      "sha256": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "reachable_nodes": 9,
+      "module_triangles": {}
+    },
+    {
+      "id": "verdant-kit",
+      "path": "game/public/assets/prototype3d/verdant-kit.glb",
+      "status": "PASS",
+      "errors": [],
+      "stats": {
+        "bytes": 26560,
+        "triangles": 360,
+        "mesh_primitives": 14,
+        "textures": 0,
+        "clips": [],
+        "rig_joints": 0
+      },
+      "sha256": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "reachable_nodes": 4,
+      "module_triangles": {
+        "Floor": 60,
+        "Platform": 108,
+        "Edge": 44,
+        "Wall": 148
+      }
+    },
+    {
+      "id": "verdant-scenery",
+      "path": "game/public/assets/prototype3d/verdant-scenery.glb",
+      "status": "PASS",
+      "errors": [],
+      "stats": {
+        "bytes": 973632,
+        "triangles": 14812,
+        "mesh_primitives": 262,
+        "textures": 0,
+        "clips": [],
+        "rig_joints": 0
+      },
+      "sha256": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+      "reachable_nodes": 62,
+      "module_triangles": {
+        "CanopyTree": 534,
+        "ClimbingVine": 220,
+        "GreenhouseBay": 206,
+        "SeedlingBed": 420,
+        "IrrigationPipe": 212,
+        "WaterValve": 300,
+        "WaterPump": 552,
+        "WaterTank": 474,
+        "DrainChannel": 90,
+        "ServiceGate": 320,
+        "ServiceCabinet": 158,
+        "ServiceLamp": 86,
+        "PottingBench": 344,
+        "NurseryRack": 516,
+        "NurseryCart": 572,
+        "ServiceSlab": 96,
+        "ServiceGuardrail": 96,
+        "SupplyCase": 176,
+        "FernCluster": 956,
+        "BroadleafCluster": 252,
+        "GroundcoverPatch": 260,
+        "RoofSpan": 156,
+        "RoofGlazing": 150,
+        "RoofVent": 348,
+        "CableTray": 468,
+        "JunctionCabinet": 440,
+        "ServiceSupport": 224,
+        "WallGlazing": 184,
+        "WallKickplate": 240,
+        "WallBrace": 84,
+        "GrowRail": 120,
+        "GrowLamp": 176,
+        "HangingPlanter": 344,
+        "SeedlingTrough": 132,
+        "IvoryRosette": 232,
+        "VerdantSpire": 230,
+        "CrossingDeck": 300,
+        "CrossingStep": 84,
+        "CrossingRail": 72,
+        "CirculationFan": 744,
+        "ClimateSensor": 152,
+        "InspectionDesk": 204,
+        "InspectionScope": 320,
+        "SpecimenTray": 180,
+        "TrellisPlanter": 108,
+        "TrellisScreen": 168,
+        "TrellisVine": 544,
+        "WashStation": 536,
+        "HoseReel": 582,
+        "WashTray": 140,
+        "ServiceCanopy": 216,
+        "ServiceMarker": 94
+      }
+    }
+  ],
+  "errors": []
+}
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

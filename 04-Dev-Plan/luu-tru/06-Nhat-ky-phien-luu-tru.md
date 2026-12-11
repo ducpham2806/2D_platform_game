@@ -4,6 +4,23 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-82 native clock substitution
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `ca801ef`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
+- **Mục tiêu:** kiểm riêng clock substitution tại witness Shoot 5/34 của ST81 trước sửa curve/export; không mở rộng grid hay đặt quality threshold.
+- **Predeclare:** [plan82](qa/ST-22-82/plan.md) commit `2c1e477` trước implementation/measurement; giữ nguyên byte.
+- **OWR:** root điều phối; `clock_worker82` đo scratch riêng; fresh reviewer sau freeze, không tính parent là reviewer độc lập thứ hai.
+- **Đã làm/kết quả:** packet9file/30.584byte; requested/actual lệch1,169ns, native response max7,145nm, remaining40,157683mm; baseline mới khớp ST81, chưa cô lập nguyên nhân.
+- **Bằng chứng:** fresh Bpy actual frame/fps, native hai clock, đủ 6832 ordinal vertices và Muzzle origin; baseline digests phải khớp ST81.
+- **Phạm vi:** một native-clock counterfactual; chưa phân rã importer/curve/FP/backend hoặc tổng quát hóa full curve/clock error bound.
+- **Reviewer:** fresh reviewer PASS, 6832×3 reductions/0ULP + own native10points/two clocks; 0 open findings; parent vendored audit.json nguyên byte.
+- **Parent:** hai subprocess exit0; summary/pins/preservation nguyên byte trong cùng môi trường.
+- **Bảo toàn:** 3413 old tracked files được ghim, gồm plan82; tám đường dẫn docs/canvas được phép cập nhật; nguồn model/GLB/blend/animation/VFX/runtime nguyên.
+- **Canvas:** chỉ thêm một QA file node, 3 boards/128 assets/197 motion nodes; old nodes/edges/layout/index/jobs giữ.
+- **Kiểm tra:** 895 tests/78 files, lint/format/build/assets đạt; docs0cảnh báo/native OhMyGame đạt. Không gameplay/UI thay đổi cần playtest mới, không khẳng định CI.
+- **File chính:** QA82/Story82/start/plan/CONTEXT/canonicaldoc/source index/canvas/nhật ký; ST79 chuyển archive nguyên nội dung.
+- **Chặn:** catalog local curl7/HTTP000; Tripo login/credit/jobs chưa xác minh. Không activation/generation/refill/purchase hoặc gửi lại uncertain jobs.
+- **Tiếp:** đối chiếu local TRS theo joint/channel tại cùng timestamp trước sửa curve/export; diagnostic/model/art vẫn DRAFT, human/G1 chưa duyệt; candidate qua hợp đồng asset/hai phòng trước runtime.
 ## 2026-12-11: Lượt giờ · ST-22-81 diagnostic GLB/Blender hữu hạn
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `02d4b9e`; Git sạch/fetch trước triển khai, PR #18 DRAFT, không chạy chồng công việc cũ.

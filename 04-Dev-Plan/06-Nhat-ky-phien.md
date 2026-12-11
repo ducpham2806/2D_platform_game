@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-85 fixed finite Shoot sweep
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `6db35ef`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
+- **Mục tiêu:** kiểm nguyên policy84 trên fixed Shoot samples/keys/segments trước candidate; không source repair/export.
+- **Predeclare:** plan+grid commit `ba52b37` trước poserun, immutable; method-only review riêng, không runtime approval.
+- **OWR:** root điều phối; shoot_sweep_worker85; shoot_sweep_method85 plan-only; fresh runtime reviewer sau freeze, write sets tách.
+- **Grid:**47aliases/45logicalrequested rows,19phase+8keys+7midsegments+12near-key+control84; dedupF64requested only,44actualgroups đã readback; collision04/05 giữ logicalweight.
+- **Policy/controls:** onecopy patchonce,8curves/64co/122others/original11actions giữ; B0/B1/B2 mỗirow reset, Nativefreshperrow/endpointclampcache; B2allcoords/Muzzle exactB0 bắtbuộc.
+- **Kết quả:** max baseline40,157683mm→residual0,355298µm; maxrowRMS0,114898µm(row25), pooledRMS0,108300µm;45rollbackexact/control84exact.
+- **Coverage/summary:** actualclocks/collisions/12sides phải ghi; maxrowRMS táchpooledRMS307440logicalpairs/effect, không timeintegral/independentclock estimate/fullcurveproof.
+- **Reviewer:** freshshoot_sweep_runtime85 PASS hữuhạn: ownrawdecoder/all180streams,744numeric/5700exactchecks;17oneULP(max6,94e−18)reductiondifferences, ties/digests/controls exact;7ownbackendprobes; parent5reviewreportsbyteexact.
+- **Parent:** 5stableJSONbyteexact, cảhai backendexit0; không tính root là reviewer độc lập thứ hai.
+- **Bảo toàn:**3577othertrackedfiles gồm plan+grid; tám docs/canvas paths được phép cập nhật, nguồn/model/animation/VFX/runtime nguyên.
+- **Canvas:** chỉ append một QAfile,3boards/128assets/200motionnodes, oldnodes/assets/edges/layout/index/jobs nguyên.
+- **Kiểm tra:**895tests/78files,lint/format/build/assets đạt; docs0cảnhbáo/native OhMyGameproject-preview-canvas đạt, không CI/art/human/G1 hoặc gameplay/UI playtest mới.
+- **File chính:**QA85/Story85/start/plan/CONTEXT/canonicaldoc/sourceindex/canvas/nhật ký; ST82 archive nguyên nội dung.
+- **Chặn/tiếp:**catalogcurl7/HTTP000,Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase/uncertainjobretry. Tiếp theo Save As một candidate .blend DRAFT riêng với policy đã giữ nguyên, rồi reopen và kiểm parity trên fixed grid trước export; nguồn gốc giữ nguyên, asset gate/hai phòng trước runtime.; diagnostic/art DRAFT,G1 mở,candidate qua assetgate/hai phòng.
+
 ## 2026-12-11: Lượt giờ · ST-22-84 zero-tangent handle counterfactual
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `3a28185`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
@@ -60,21 +78,3 @@ Mẫu:
 - **Kiểm tra:** 895 tests/78 files, lint/format/build/assets đạt; docs0cảnh báo/native OhMyGame đạt; không CI/human/G1 claim hoặc gameplay/UI playtest mới.
 - **File chính:** QA83/Story83/start/plan/CONTEXT/canonicaldoc/source index/canvas/nhật ký; ST80 archive nguyên nội dung.
 - **Chặn/tiếp:** catalog curl7/HTTP000, Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase hoặc gửi lại uncertain jobs. thử tangent-handling counterfactual cho hai CUBIC channels trên scratch trước source repair/export; diagnostic/art DRAFT, G1 mở, candidate qua hợp đồng/hai phòng trước runtime.
-
-## 2026-12-11: Lượt giờ · ST-22-82 native clock substitution
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `ca801ef`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
-- **Mục tiêu:** kiểm riêng clock substitution tại witness Shoot 5/34 của ST81 trước sửa curve/export; không mở rộng grid hay đặt quality threshold.
-- **Predeclare:** [plan82](qa/ST-22-82/plan.md) commit `2c1e477` trước implementation/measurement; giữ nguyên byte.
-- **OWR:** root điều phối; `clock_worker82` đo scratch riêng; fresh reviewer sau freeze, không tính parent là reviewer độc lập thứ hai.
-- **Đã làm/kết quả:** packet9file/30.584byte; requested/actual lệch1,169ns, native response max7,145nm, remaining40,157683mm; baseline mới khớp ST81, chưa cô lập nguyên nhân.
-- **Bằng chứng:** fresh Bpy actual frame/fps, native hai clock, đủ 6832 ordinal vertices và Muzzle origin; baseline digests phải khớp ST81.
-- **Phạm vi:** một native-clock counterfactual; chưa phân rã importer/curve/FP/backend hoặc tổng quát hóa full curve/clock error bound.
-- **Reviewer:** fresh reviewer PASS, 6832×3 reductions/0ULP + own native10points/two clocks; 0 open findings; parent vendored audit.json nguyên byte.
-- **Parent:** hai subprocess exit0; summary/pins/preservation nguyên byte trong cùng môi trường.
-- **Bảo toàn:** 3413 old tracked files được ghim, gồm plan82; tám đường dẫn docs/canvas được phép cập nhật; nguồn model/GLB/blend/animation/VFX/runtime nguyên.
-- **Canvas:** chỉ thêm một QA file node, 3 boards/128 assets/197 motion nodes; old nodes/edges/layout/index/jobs giữ.
-- **Kiểm tra:** 895 tests/78 files, lint/format/build/assets đạt; docs0cảnh báo/native OhMyGame đạt. Không gameplay/UI thay đổi cần playtest mới, không khẳng định CI.
-- **File chính:** QA82/Story82/start/plan/CONTEXT/canonicaldoc/source index/canvas/nhật ký; ST79 chuyển archive nguyên nội dung.
-- **Chặn:** catalog local curl7/HTTP000; Tripo login/credit/jobs chưa xác minh. Không activation/generation/refill/purchase hoặc gửi lại uncertain jobs.
-- **Tiếp:** đối chiếu local TRS theo joint/channel tại cùng timestamp trước sửa curve/export; diagnostic/model/art vẫn DRAFT, human/G1 chưa duyệt; candidate qua hợp đồng asset/hai phòng trước runtime.

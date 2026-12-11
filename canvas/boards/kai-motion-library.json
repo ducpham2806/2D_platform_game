@@ -1856,6 +1856,15 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-84/README.md"
       }
+    },
+    {
+      "id": "unit-k-shoot85-qa",
+      "type": "file",
+      "title": "ST85 · fixed finite Shoot sweep · DRAFT",
+      "description": "Đã đo45logicalrows/44actualclocks, maxresidual0,355µm/pooledRMS0,108µm,45rollback/control84 exact; source-zero-tangent memorycopy. Finite diagnostic DRAFT; chưa fullcurve/art/runtime/G1 hoặc persistedcandidate.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-85/README.md"
+      }
     }
   ],
   "edges": []

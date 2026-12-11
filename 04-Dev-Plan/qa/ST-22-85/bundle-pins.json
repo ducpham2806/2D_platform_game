@@ -1,0 +1,22 @@
+{
+  "worker": {
+    "files": 21,
+    "bytes": 1256837,
+    "shaList": "0f6914627d2738ded0b155c87dbce60da716b1f371c52b4cd06273a8842bddfe"
+  },
+  "reviewer": {
+    "files": 17,
+    "bytes": 182495,
+    "shaList": "bef8ba28f9a1a7f9f0abde4a367e2b49ac41a7b521b3a65804cdea15583d6197"
+  },
+  "method-review": {
+    "files": 6,
+    "bytes": 61809,
+    "shaList": "819b01998bf45055584881390deace7c059640eb976944ace9cbf4047725d4de"
+  },
+  "static-preflight": {
+    "files": 8,
+    "bytes": 60140,
+    "shaList": "14bf8bc3663c9ffbee98e8fd564052344732d9969619033bf067be996e38f2cd"
+  }
+}
