@@ -1,0 +1,24 @@
+{
+  "status": "FINAL_RUN2_PASS",
+  "initialRun": {
+    "resultsScratch": "/workspace/work/unit-k-clock82-worker/run1-results",
+    "transientScratch": "/workspace/work/unit-k-clock82-worker/run1-transient",
+    "exitCode": 1,
+    "failure": "KeyError maxDistanceMeters while comparing fresh baseline to frozen ST81 metric object; actual ST81 field is maxVertexDistanceMeters (and rmsVertexDistanceMeters).",
+    "stage": "Both backend subprocesses exited0; baseline full-coordinate digests/Muzzle equality passed before final metric schema lookup; no accepted summary/preservation report written.",
+    "correction": "Only ST81 baseline field-name lookup corrected. No sampling, time, source, reducer, grid or metric definition change."
+  },
+  "finalRun": {
+    "resultsScratch": "/workspace/work/unit-k-clock82-worker/run2-results",
+    "transientScratch": "/workspace/work/unit-k-clock82-worker/run2-transient",
+    "exitCode": 0,
+    "subprocesses": 2,
+    "subprocessExitCodes": [
+      0,
+      0
+    ]
+  },
+  "sourceOrRuntimeEdits": false,
+  "generationOrInstall": false,
+  "independence": "Worker uses pinned ST81 shared reviewer probes; fresh independent review must distinguish code reuse from independent corroboration."
+}

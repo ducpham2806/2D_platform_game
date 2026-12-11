@@ -1,0 +1,42 @@
+{
+  "reviewer": "clock_reviewer82",
+  "status": "PASS_ONE_CASE_NATIVE_CLOCK_SUBSTITUTION_CORRECTNESS",
+  "payloadExcludingOwnManifestAndList": [
+    {
+      "path": "README.md",
+      "bytes": 3789,
+      "sha256": "3024161d78c028321a5757d72f365e239b9bc6852c56ebd837e26a1f58164737"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 9826,
+      "sha256": "7df6d5cb0e82fc0e7c306c89e23962c7b89dc5893a462c5ed75cc6f87424a696"
+    },
+    {
+      "path": "execution.json",
+      "bytes": 1412,
+      "sha256": "ed0be2347e46fb764269bca97a080fc56777c8fba14e7822a9bdff372dcd4d5a"
+    },
+    {
+      "path": "final-stamp.json",
+      "bytes": 757,
+      "sha256": "e7427d04052aec4e004d537dcda331f9d51abbe8261cdcba17f5928742d82a97"
+    },
+    {
+      "path": "native-probe.mjs",
+      "bytes": 2401,
+      "sha256": "84c75fdea4873407f0b77e572d645282f4f3ad59327b73bf8b8c68afce50bc19"
+    },
+    {
+      "path": "results/audit.json",
+      "bytes": 2806,
+      "sha256": "cbec17f2e4b821251b5b6ce9fe76ac05ba4f9afc8c0ade7c450e3cbdfce7cf72"
+    },
+    {
+      "path": "source-review.md",
+      "bytes": 2772,
+      "sha256": "5bed5e0d236791df391ce4a917883933dd453333195ffe6f9026e595fb4acaec"
+    }
+  ],
+  "totalFilesIncludingOwnManifestAndList": 9
+}

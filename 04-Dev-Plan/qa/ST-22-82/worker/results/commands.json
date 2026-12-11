@@ -1,0 +1,33 @@
+[
+  {
+    "name": "bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-81/reviewer/selected-bpy.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-clock82-worker/run2-transient/bpy-request.json",
+      "/workspace/work/unit-k-clock82-worker/run2-transient/bpy.json"
+    ],
+    "exitCode": 0,
+    "logOutsidePackage": "/workspace/work/unit-k-clock82-worker/run2-transient/bpy.log"
+  },
+  {
+    "name": "native",
+    "argv": [
+      "node",
+      "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-81/reviewer/selected-native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-clock82-worker/run2-transient/native-request.json",
+      "/workspace/work/unit-k-clock82-worker/run2-transient/native.json"
+    ],
+    "exitCode": 0,
+    "logOutsidePackage": "/workspace/work/unit-k-clock82-worker/run2-transient/native.log"
+  }
+]

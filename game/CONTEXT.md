@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn nháp/concept. [ST81](../04-Dev-Plan/qa/ST-22-81/README.md) đo 209 mẫu GLB/Blender: max vertex distance 40,158 mm tại Shoot 5/34. V2 sửa locator metadata, giữ số đo; review độc lập ở QA81. Tiếp theo cô lập nguyên nhân trước sửa curve/export; diagnostic DRAFT, nguồn/runtime giữ, G1 mở.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn nháp/concept. [ST82](../04-Dev-Plan/qa/ST-22-82/README.md) kiểm native clock substitution tại Shoot 5/34: response 7,145 nm, remaining 40,158 mm; chưa cô lập nguyên nhân. Tiếp theo đối chiếu local TRS theo joint/channel trước sửa curve/export. Diagnostic/model/art DRAFT, nguồn/runtime giữ, G1 mở.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

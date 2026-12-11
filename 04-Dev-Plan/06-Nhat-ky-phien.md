@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-82 native clock substitution
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `ca801ef`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
+- **Mục tiêu:** kiểm riêng clock substitution tại witness Shoot 5/34 của ST81 trước sửa curve/export; không mở rộng grid hay đặt quality threshold.
+- **Predeclare:** [plan82](qa/ST-22-82/plan.md) commit `2c1e477` trước implementation/measurement; giữ nguyên byte.
+- **OWR:** root điều phối; `clock_worker82` đo scratch riêng; fresh reviewer sau freeze, không tính parent là reviewer độc lập thứ hai.
+- **Đã làm/kết quả:** packet9file/30.584byte; requested/actual lệch1,169ns, native response max7,145nm, remaining40,157683mm; baseline mới khớp ST81, chưa cô lập nguyên nhân.
+- **Bằng chứng:** fresh Bpy actual frame/fps, native hai clock, đủ 6832 ordinal vertices và Muzzle origin; baseline digests phải khớp ST81.
+- **Phạm vi:** một native-clock counterfactual; chưa phân rã importer/curve/FP/backend hoặc tổng quát hóa full curve/clock error bound.
+- **Reviewer:** fresh reviewer PASS, 6832×3 reductions/0ULP + own native10points/two clocks; 0 open findings; parent vendored audit.json nguyên byte.
+- **Parent:** hai subprocess exit0; summary/pins/preservation nguyên byte trong cùng môi trường.
+- **Bảo toàn:** 3413 old tracked files được ghim, gồm plan82; tám đường dẫn docs/canvas được phép cập nhật; nguồn model/GLB/blend/animation/VFX/runtime nguyên.
+- **Canvas:** chỉ thêm một QA file node, 3 boards/128 assets/197 motion nodes; old nodes/edges/layout/index/jobs giữ.
+- **Kiểm tra:** 895 tests/78 files, lint/format/build/assets đạt; docs0cảnh báo/native OhMyGame đạt. Không gameplay/UI thay đổi cần playtest mới, không khẳng định CI.
+- **File chính:** QA82/Story82/start/plan/CONTEXT/canonicaldoc/source index/canvas/nhật ký; ST79 chuyển archive nguyên nội dung.
+- **Chặn:** catalog local curl7/HTTP000; Tripo login/credit/jobs chưa xác minh. Không activation/generation/refill/purchase hoặc gửi lại uncertain jobs.
+- **Tiếp:** đối chiếu local TRS theo joint/channel tại cùng timestamp trước sửa curve/export; diagnostic/model/art vẫn DRAFT, human/G1 chưa duyệt; candidate qua hợp đồng asset/hai phòng trước runtime.
+
 ## 2026-12-11: Lượt giờ · ST-22-81 diagnostic GLB/Blender hữu hạn
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `02d4b9e`; Git sạch/fetch trước triển khai, PR #18 DRAFT, không chạy chồng công việc cũ.
@@ -59,20 +77,3 @@ Mẫu:
 - **File chính:** QA/ST-22-80, Story80/start/plan/CONTEXT/canonicaldoc/index/canvasQA; chuyển mục ST77 sang lưu trữ nguyên nội dung.
 - **Chặn:**catalog localcurl7/HTTP000;Tripo login/credit/job mới NOT VERIFIED; không activation retry/generation/balance/refill/purchase. Priorcreditblocked79 là lịch sử, fresh80 đã hoàn tất finite review.
 - **Tiếp theo:** họa sĩ chốt tay/tỉ lệ; fullcurve/event/PBR/neutral/roundtrip còn kiểm riêng; model/motion/VFX/PR DRAFT,assetgate/hai phòng trước mọi runtime candidate,art/human/G1 chưa duyệt.
-
-## 2026-12-11: Lượt giờ · ST-22-79 bàn giao DCC Unit-K
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `56b204c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
-- **Mục tiêu:** source GLB11clip thiếu bản Blender tương ứng để tiếp tục chỉnh; tạo imported editable DRAFT, không khôi phục authoring history/control rig gốc.
-- **OWR:** `dcc_worker79` dựng scratch; fresh studio_qa sau freeze; root tích hợp/tái lập/canvas/docs/check; write sets tách.
-- **Đã làm:** gói13file/2,85MB với .blend editable,3script/inventory/sourcepins/2PNG/manifest; chưa xuất GLB production hoặc thay asset/runtime.
-- **Import:** Blender4.3.2/importer4.3.47; source1mesh/6primitives→1modelmesh6832vertices/3626triangles,13bones/6materials; custom-shape Icosphere tách khỏi model count.
-- **Action:**11clip map tên action/NLA rõ,130Fcurves/action khác39GLTFchannels; CUBICSPLINE/linear quaternion qua importer không được gọi lossless.
-- **Display:** reference/rest display không active action và NLA muted; không rest-apply/repair, không tự neutral/Tpose/bind pose hoặc art approval.
-- **Ảnh / reopen:** root mở2PNG nguồn+freshfallback,6832/6832front và624/624handband trong khung; inspector khớp1report nguyên byte; DCC render không thay nghiệm thu trong game/asset gate.
-- **Reviewer:** fresh agent hết workspace credit sau partial18automatedgroups; independent review NOT VERIFIED. Parent serial fallback18PASS,4stableJSON exact; không OWR/human approval.
-- **Bảo toàn:**642oldfiles/6roots ghim; model/source78/helper/clip/VFX/runtime/build config nguyên, canvas chỉ append; không job/provider generation mới.
-- **Kiểm tra:**895tests/78files,lint/format/build/assets đạt;docs0 cảnh báo/native project-preview-canvas đạt;0human/art approvals,G1 mở.
-- **File chính:** `dcc-review-handoff/`, QA/ST-22-79, Story79/start/plan/CONTEXT/canvas; chuyển mục ST76 sang lưu trữ nguyên nội dung.
-- **Chặn:**agent credit hết (không refill), catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED, không activation retry/balance/refill/purchase. Model/motion/VFX/PR vẫn DRAFT.
-- **Tiếp theo:** ưu tiên fresh independent review frozen79 khi credit sẵn, rồi họa sĩ chốt tay/tỉ lệ; nếu xuất ứng viên mới vẫn cần taskID/hash/hợp đồng asset/hai phòng trước runtime; full curve parity/art/contact/profile/performance/human/G1 chưa duyệt.

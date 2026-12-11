@@ -1829,6 +1829,15 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-81/README.md"
       }
+    },
+    {
+      "id": "unit-k-clock82-qa",
+      "type": "file",
+      "title": "ST82 · native clock substitution · DRAFT",
+      "description": "Đối chiếu riêng tại Shoot 5/34: native ở requested time và actual Blender time. Kiểm giả thuyết clock tại một mẫu; chưa cô lập importer/curve/FP/backend hoặc duyệt art/full curve/runtime/G1.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-82/README.md"
+      }
     }
   ],
   "edges": []

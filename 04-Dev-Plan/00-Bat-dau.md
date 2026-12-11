@@ -43,7 +43,7 @@
 
 ## Việc đang chờ
 
-1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn nháp/concept. [ST80](qa/ST-22-80/README.md) đã review DCC79; [ST81](qa/ST-22-81/README.md) đã đo 209 mẫu GLB/Blender, max vertex distance 40,158 mm tại Shoot 5/34. V2 sửa locator metadata, số đo nguyên; review độc lập ở QA81. Tiếp theo cô lập nguyên nhân trước sửa curve/export. Diagnostic DRAFT, nguồn/runtime giữ, 0 human approvals, G1 mở.
+1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn nháp/concept. [ST82](qa/ST-22-82/README.md) kiểm riêng native clock tại Shoot 5/34: response 7,145 nm, còn lệch 40,158 mm. Tiếp theo đối chiếu local TRS theo joint/channel trước sửa curve/export; diagnostic/model/art DRAFT, nguồn/runtime giữ, G1 mở.
 2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).
