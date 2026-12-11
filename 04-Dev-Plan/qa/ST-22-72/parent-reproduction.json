@@ -1,0 +1,20 @@
+{
+  "status": "SELF_VERIFIED",
+  "independentReview": "NOT_VERIFIED_AGENT_CREDIT",
+  "source": "Audit re-executed against retained gzip reports and selected PNG/MP4, no original external frame directory required.",
+  "outputs": {
+    "media-audit.json": {
+      "byteIdentical": true,
+      "sha256": "38e6f0306a75064f80d049ef677b46a0f1b4e81e17f5a012d512250f9938c6a3"
+    },
+    "compare.mp4": {
+      "byteIdentical": true,
+      "sha256": "c7ce11728a7e1cc8320aefc1fcc87547162b3628a4eceb972d16a79f9483c95a"
+    },
+    "compare-cut.png": {
+      "byteIdentical": true,
+      "sha256": "82bb80141f1517788576392ddfcd5c71d16f9b98bf3601c73fa4519a6754ec4b"
+    }
+  },
+  "groupCountPerRun": 9
+}

@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-11T03:07:21.617827+00:00",
+  "checks": [
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "seconds": 9.609
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "seconds": 5.066
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "exitCode": 0,
+      "seconds": 5.798
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 6.043
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assets-check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.357
+    }
+  ]
+}

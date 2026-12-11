@@ -4,6 +4,24 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-10: Lượt giờ · Đo vận tốc retrigger một rig
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `e618fd4`, PR #18 DRAFT; Git sạch/fetch0:0 trước lượt, không chạy chồng.
+- **Mục tiêu:** chẩn đoán vận tốc trên frozen67 sau review68, chưa sửa motion hay tích hợp runtime.
+- **OWR:** Worker source/recipe/raw; Reviewer audit độc lập; parent reproduce/plots/canvas/integration.
+- **Đã đo:**10unpausedprofiles/23triggers/19seams/4h,76six-slotstencils,456pose+456metricrows; pause+FX fixture riêng.
+- **Toán:** hai anchor riêng, second-order one-sided derivative; Muzzle/bodymarkers m/s, localArmR/ForearmR spatial-parent rad/s; không jump/h.
+- **Kết quả:** cutjump0 trong mẫu nhưng rapid.34 finestgap6,941105953m/s, recursive.46 là5,002395276m/s; chưa C1/art/G1.
+- **Default:** gap0,0750373→0,00795399→0,000511096→0,0000321615m/s; không nhận limiting mismatch hoặc C1 counterexample.
+- **Nguồn:** nativeRun LEFT/RIGHT/DELTA vectors và key/wrap/fadeflags giữ; rapid.38 có inheritedRun cusp, không quy mọi gap cho carry.
+- **Bảo toàn:**58source/evidence files và6runtime/data/package roots nguyên; protectedmarkerpositions max9,993e−16m, không fullskin/contactvelocityclaim.
+- **Kiểm tra:** Worker12execution+8guard/repro; parent3outputs byte-identical,3plots mở/đối chiếu raw;895tests/78files, lint/format/build/docs/assets/native.
+- **Review:** 17independentgroups PASS; allraw/formula/source/flags và3plots đối chiếu;114finestslot replays residual0.
+- **Bàn giao:** diagnosticpackage10files, QA69/PNG+SVG/plotmanifest, Story/kếhoạch/CONTEXT/nhật ký/canvas3boards/101media/checksums.
+- **Chặn:** catalogcurl7/connectionrefused, Tripo login/credit/jobs chưa xác minh; không activationretry/generation/balance/purchase.
+- **Quyết định:** diagnostic execution PASS; model/motion DRAFT, PRdraft/G1mở; không chọn gameplaypolicy hoặc promote runtime.
+- **Tiếp theo:** cân nhắc velocity carry riêng một rig cho early/recur witnesses; giữ sourcebaseline, đo gap và trade-off quỹ đạo trước tích hợp.
+
 ## 2026-12-10: Lượt giờ · Review độc lập frozen pose carry
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `afa36f2`, PR #18 DRAFT; Git sạch/fetch0:0 và không có tác vụ cũ chạy chồng.

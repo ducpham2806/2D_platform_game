@@ -137,3 +137,9 @@ Ba biểu đồ QA mới đã mở: Muzzlehseries/ArmR-ForearmRrate/rawbranchste
 [ST-22-71](../../04-Dev-Plan/qa/ST-22-71/README.md) bổ sung observer chỉ đọc, không rig/mixer mới: copied native masked FK cùng thời điểm, normalized world Muzzle +Y và guide2m. Frozen67/70/GLB/runtime giữ.10profiles×2 +manual pause/FX fixture riêng,7.688trace/322ledger;10core self-groups/5repro-guardgroups đạt,3outputs byte-identical.142frozenfiles/6roots nguyên.
 
 Rapid maxangle pose67 17,622° vsvelocity70 30,194°; source aim→fire/flash-age và ngoài carry gap0 trong mẫu, manualBurst sớm có thể còn khác hướng.2m không là range/target/miss/hit; source annotation không dispatch. Hai PNG+SVG từ raw đã mở, chưa new model/animatedguide render. Parent serial fallback vì workspace agent hết credit; fresh independent review NOT VERIFIED, không OWR PASS. Cần audit độc lập71 trước preview/chọn profile; chưa aim/contact/art/C1/runtime/G1.
+
+## Native guide3D preview · ST-22-72 · DRAFT
+
+[QA72](../../04-Dev-Plan/qa/ST-22-72/README.md) chuẩn bị preview độc lập khi review71 còn bị chặn. Frozen71 observer +67/70 helpers giữ nguyên, không actor/rig/mixer tham chiếu mới. Cyanliềnactual/amberđứtnative2m là debug overlay depthtestfalse, không raycast/range/target/miss/hit. Hai variant capture riêng,1character+1FXmixer mỗi lượt,81rows/74live,11PNG/3MP4; sidebar tách source age annotation và actual manualFX.
+
+9selfgroups/rawGLBTRS-FK/Float32buffers và12encodedcomparisons đạt; actor/FX/clocks khớpfrozen70, guide/actor/stats/button không bị cắt trong mẫu PC/touch. Parent đã mở keyframes/encodedcomparecut. Retainedgzip replay tái lập audit/media bytes; không performance hoặc mỹ thuật/contact/targetaim/C1/runtime/G1 acceptance. Fresh review71+72 NOT VERIFIED (prioragentcredit chưa có bằng chứng refill); chưa chọnprofile.

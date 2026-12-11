@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · Preview native guide3D · self-verified
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `cb18289`, PR #18 DRAFT; Git sạch/fetch0:0, không capture/agent cũ chạy chồng.
+- **Mục tiêu:** phần preview nháp độc lập từ frozen71/67/70 trong lúc chờ review, không mở rộng motion/chọnprofile/runtime.
+- **OWR:** chỉ parent live; lỗi credit71 chưa có bằng chứng refill, không retryagent/refill/balance. Parent serial fallback, fresh review71+72 **NOT VERIFIED**.
+- **Đã làm:** model3D +cyanactual/ambernative +Y guides2m/bốnmarker, sidebar sourceAGE vsactualmanualFX; camera riêngreview.
+- **Ngữ nghĩa:** normalizedworldforward, depthtestfalse overlay xuyên sàn;2m không range/target/miss/hit, không auto dispatch.
+- **Capture:** mỗi variant79PCframes+2touchrows,74live×14nodes;11PNG/3H264MP4, compare1920×576; hai capture riêng/2mixers mỗi lượt.
+- **Tự kiểm:**9groups/rawGLBtopology-TRS FK không gọi71oracle; matrices residual≤4,441e−16, metrics≤1,295e−15.
+- **Rendered:** Float32lineendpoint residual≤1,064e−7m; marker≤7,772e−16m, guide/bodyNDC/UItext/button bounds đạt trong mẫu.
+- **Bảo toàn:** actor/bone/FX/action/clock receipts khớp exactfrozen70;182oldfiles/6runtime roots giữ; guide không thêm rig/mixer.
+- **Lifecycle:** pause giữ guide/pose, FXtiếp/hết hạn; retryreuse/globalclocks, dispose0helpermixers/guideẩn/nullDTO, không GPU/GCclaim.
+- **Media:**8still/H264+4hstackhalfcomparisons đạt; parent mởpaused/touchcut/controlearly/postbridge/decodedcomparecut, nguyên ảnh cuối.
+- **Repro:** audit từ retainedgzip/PNG/MP4 khớp auditJSON/compareMP4/comparePNG bytes; không drop/round rawrows.
+- **Kiểm tra:**895tests/78files, lint/format/build/assets đạt; docs/native saucậpnhật; canvas109assets/157motionnodes append. [QA72](qa/ST-22-72/README.md).
+- **Chặn:** catalogcurl7/Tripo login-credit-jobs chưa xácminh; không activationretry/generation/purchase. Source/model/preview DRAFT, G1/PRdraft mở.
+- **Tiếp theo:** fresh independent audit71 source/raw/cue/plots và72 source/raw/encoded/visual; chưa chọnprofile hoặc promote runtime.
+
 ## 2026-12-11: Lượt giờ · Hướng nòng native / cue · self-verified
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `a44d327`, PR #18 DRAFT; Git sạch/fetch0:0 đầu lượt, gộp hourly trùng và không chạy chồng.
@@ -60,21 +78,3 @@ Mẫu:
 - **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native;3boards/104media; warningsVitecũ. [QA ST-22-70](qa/ST-22-70/README.md).
 - **Bảo toàn:**91source/evidencefiles+6runtime/data/package roots nguyên; Story/kếhoạch/CONTEXT/canvas/stamp/SHA vànhật ký cập nhật.
 - **Chặn / tiếp:** catalogcurl7, Tripo login/credit/jobs chưa xácminh; không activationretry/generation/purchase. Tiếp theo hướng nòng current/native/cue vàarc trade-off trước chọnprofile/runtime; PRdraft/G1mở.
-
-## 2026-12-10: Lượt giờ · Đo vận tốc retrigger một rig
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `e618fd4`, PR #18 DRAFT; Git sạch/fetch0:0 trước lượt, không chạy chồng.
-- **Mục tiêu:** chẩn đoán vận tốc trên frozen67 sau review68, chưa sửa motion hay tích hợp runtime.
-- **OWR:** Worker source/recipe/raw; Reviewer audit độc lập; parent reproduce/plots/canvas/integration.
-- **Đã đo:**10unpausedprofiles/23triggers/19seams/4h,76six-slotstencils,456pose+456metricrows; pause+FX fixture riêng.
-- **Toán:** hai anchor riêng, second-order one-sided derivative; Muzzle/bodymarkers m/s, localArmR/ForearmR spatial-parent rad/s; không jump/h.
-- **Kết quả:** cutjump0 trong mẫu nhưng rapid.34 finestgap6,941105953m/s, recursive.46 là5,002395276m/s; chưa C1/art/G1.
-- **Default:** gap0,0750373→0,00795399→0,000511096→0,0000321615m/s; không nhận limiting mismatch hoặc C1 counterexample.
-- **Nguồn:** nativeRun LEFT/RIGHT/DELTA vectors và key/wrap/fadeflags giữ; rapid.38 có inheritedRun cusp, không quy mọi gap cho carry.
-- **Bảo toàn:**58source/evidence files và6runtime/data/package roots nguyên; protectedmarkerpositions max9,993e−16m, không fullskin/contactvelocityclaim.
-- **Kiểm tra:** Worker12execution+8guard/repro; parent3outputs byte-identical,3plots mở/đối chiếu raw;895tests/78files, lint/format/build/docs/assets/native.
-- **Review:** 17independentgroups PASS; allraw/formula/source/flags và3plots đối chiếu;114finestslot replays residual0.
-- **Bàn giao:** diagnosticpackage10files, QA69/PNG+SVG/plotmanifest, Story/kếhoạch/CONTEXT/nhật ký/canvas3boards/101media/checksums.
-- **Chặn:** catalogcurl7/connectionrefused, Tripo login/credit/jobs chưa xác minh; không activationretry/generation/balance/purchase.
-- **Quyết định:** diagnostic execution PASS; model/motion DRAFT, PRdraft/G1mở; không chọn gameplaypolicy hoặc promote runtime.
-- **Tiếp theo:** cân nhắc velocity carry riêng một rig cho early/recur witnesses; giữ sourcebaseline, đo gap và trade-off quỹ đạo trước tích hợp.

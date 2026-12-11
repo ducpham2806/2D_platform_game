@@ -680,6 +680,21 @@
       "name": "ST71 · guide2m tại hai witness (DRAFT)",
       "path": "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.png",
       "description": "Đồ thị hình học đã mở, actual/native +Y cùng thời điểm;2m không là range/target/miss/hit. Không model render, independent review NOT VERIFIED do agent credit."
+    },
+    "unit-k-aim72-paused": {
+      "name": "ST72 · actual/native guide +pauseFX · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-paused-carry.png",
+      "description": "Ảnh đã mở: cyanactual/ambernative2m, characterpaused/FXtiếp; guide debug xuyên sàn do depthtestfalse, không range/hit. Parent self-verified, peer review NOT VERIFIED."
+    },
+    "unit-k-aim72-touch": {
+      "name": "ST72 · native guide touch giả lập · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-cut.png",
+      "description": "Touch frame23/wall.766667,16,7ms saucut.75; nguyênsource70actor/FX, thêm guide và camera review. Chưa máy thật/target/art/G1."
+    },
+    "unit-k-aim72-compare": {
+      "name": "ST72 · guide67 trái /70 phải · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-72/media/compare.mp4",
+      "description": "H2641920×576/79frames/30fps, ghép hai capture riêng; encodedcut đã mở,12media comparisons. Guide2m không range/target/hit; fresh peer review71+72 NOT VERIFIED do priorcredit."
     }
   }
 }

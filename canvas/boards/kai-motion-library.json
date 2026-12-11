@@ -1414,6 +1414,45 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-71/README.md"
       }
+    },
+    {
+      "id": "unit-k-aim72-paused",
+      "type": "asset",
+      "title": "ST72 · actual/native guide +pauseFX · DRAFT",
+      "description": "Ảnh đã mở: cyanactual/ambernative2m, characterpaused/FXtiếp; guide debug xuyên sàn do depthtestfalse, không range/hit. Parent self-verified, peer review NOT VERIFIED.",
+      "data": {
+        "assetId": "unit-k-aim72-paused",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-aim72-touch",
+      "type": "asset",
+      "title": "ST72 · native guide touch giả lập · DRAFT",
+      "description": "Touch frame23/wall.766667,16,7ms saucut.75; nguyênsource70actor/FX, thêm guide và camera review. Chưa máy thật/target/art/G1.",
+      "data": {
+        "assetId": "unit-k-aim72-touch",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-aim72-compare",
+      "type": "asset",
+      "title": "ST72 · guide67 trái /70 phải · DRAFT",
+      "description": "H2641920×576/79frames/30fps, ghép hai capture riêng; encodedcut đã mở,12media comparisons. Guide2m không range/target/hit; fresh peer review71+72 NOT VERIFIED do priorcredit.",
+      "data": {
+        "assetId": "unit-k-aim72-compare",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-aim72-qa",
+      "type": "file",
+      "title": "ST72 · native guide preview QA · SELF-VERIFIED",
+      "description": "Same-author capture/rawGLBFK/encoded evidence; no independent OWR PASS. Frozen motion/runtime and G1 retained.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-72/README.md"
+      }
     }
   ],
   "edges": []
