@@ -1,0 +1,11 @@
+# ST-22-82 · Clock substitution at one frozen witness · pre-execution
+
+Base: `ca801ef089fb22ebac3226fa339ac01e947d2bd4`. Fixed case: ST81 `Shoot::mid-02`, phase 5/34, requested seconds from its immutable metrics row; no new time grid or acceptance threshold.
+
+Read-only GLB/native Three r170 and saved Blender4.3.2 import. Reuse the pinned ST81 reviewer native/Bpy probes by repo path, not copied source. Fresh Bpy evaluation at requested time yields actual combined frame/fps. Fresh owned native rigs evaluate N(requested) and N(actual Bpy seconds); compare both with B(actual). All 6832 ordinal vertices after fixed C(x,y,z)=(x,-z,y) and Muzzle origin only. Keep direct mapping/static/weight/topology/source pins from ST81 and require fresh baseline coordinate digests to match ST81 exactly. No source changes, save/reimport/export, retiming of saved action, event dispatch, generation/install/purchase.
+
+Report clock difference, max Euclidean distance/RMS and lowest-ordinal witnesses for baseline B−N(requested), native clock response N(actual)−N(requested), remaining difference B−N(actual). Report the same vector decomposition at original global ordinal3934 and Muzzle origin. Floating-point reconstruction residual is measured, not silently zeroed. Native clocks/action states are retained. Raw full coordinates stay external transient; portable runner, report/digests/commands retained. No new plot needed for three scalar comparisons.
+
+This is a one-case native-clock substitution, not a general clock error bound, interpolation diagnosis, causal separation of importer/FP/skin/backend effects, quality tolerance, full curve, aim/contact/art/runtime/human/G1 acceptance. A remaining discrepancy only shows whether this clock substitution removes the difference at this case. Diagnostic/art DRAFT, G1 OPEN.
+
+OWR: root orchestrates/integrates, worker owns separate scratch, fresh reviewer independently audits after freeze (may add targeted corroborating probes, no new product scope). Root reruns portable command, game required checks and native OhMyGame validator, updates journal/start/plan/CONTEXT and commits. No parallel overlapping prior job; catalog local curl7/HTTP000, Tripo login/credit/jobs unverified; no generation retry.
