@@ -1,0 +1,12 @@
+ST87 PASS bounded readonly preparation; planned export and independent review BLOCKED/NOTVERIFIED.
+Base344e8e2; actualinitialGitclean0:0/rootonly; sourcecandidate86SHA8dc90067... and originalGLBc036e1cf... preserved.
+Workerexport_worker87 failed with workspace-agentcredit exhaustion before any filehandoff; externalworkerdirempty. No replacement/retry/refill/purchase; completedindependentreviewers0. Rootselfreview/reproduction isnot independentapproval.
+Elevenclipmaprows sourcedfrompinnedGLB,selectedfutureShoot mapsUnit-K.Shoot.ZeroTangent.DRAFT; originalShootretained/excluded,10rowsfuturefullbundle.
+NineteenproposedRNAoptionsvalidatedagainst104installedproperties; dynamicformatcallbackhandledexplicitly, defaultuninstantiated. ACTIVE_ACTIONS/mergednameShoot supportedbutunapplied;newactioncurrentlyunassigned.
+Twofreshreadonlyruns/5stableJSONbyteexact;12actiondigests/referenceframe0/noaction/11mutedNLA/13identityposebases/fakeuser/rawusers1/zeroRefs exact86.
+3751oldtrackedfiles beforeafterunchanged;alloldmodels/assets/animation/VFX/runtime preserved. Zeroexport/save/pose/action/selectionmutation/newmodel/media.
+Vertexcorrespondence/sampling/axis/material/socket/actualinterpolation/roundtrip/fullruntimeKai contract NOT_RUN;staticCUBICSPLINEbranchisnotparityproof.
+895tests/78files,lint/format/build/original5GLBgate/docs0warnings/nativeOhMyGameproject-preview-canvasPASS; noCI/newplaytest/art/human/G1acceptance.
+Canvas3boards/128assets/203nodes,only1QAfilerefappend;oldnodes/assets/jobs/index/edges/layout/viewport unchanged. Journal3entries/ST84archiveunchanged;context/startbudgets retained.
+Catalogcurl7/HTTP000;Tripo login/credit/jobs NOT_VERIFIED;noactivation/generation/uncertainjobretry/refill/purchase. Environmentavailable;agentcreditistheseparateblocker.
+Nextindependentmethodreviewofmapping/options/correspondence,thenonepredeclaredShootGLBdraft/roundtrip andasset/two-room gates before runtime. Model/art DRAFT,0human/artapprovals,G1OPEN.

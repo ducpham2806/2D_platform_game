@@ -1,0 +1,57 @@
+{
+  "status": "PASS_READONLY_SOURCE_AND_CLIP_MAPPING",
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "candidateBytes": 3942552,
+  "actionDigestsExact86": {
+    "AirLand_Unit-K Rig": "5ba074b663ceffb36bed8a24c247c840a0822d382bbb7de71c631339a464a686",
+    "Dash_Unit-K Rig": "bd4286e4e441918888467b5b9e88b799baaacf4710f0b1470d442f359cde45a4",
+    "DashToFall_Unit-K Rig": "f03f76f448707e53ee8f28f7b837bcdc5af86cb3bbf004e66b758f157bf14798",
+    "DashToIdle_Unit-K Rig": "fe5cebcfb866e4e89e2cd77bc4d3265dd3dae196fc873a9f1e2becb682e94013",
+    "Fall_Unit-K Rig": "d1db0ced9ea64790e9d0460240dace9da446dc54bf08afb85df33bac3d0542a0",
+    "Idle_Unit-K Rig": "2edc2a08247e4e1e0c7d7398016942b9dd12316e757b3d95c9abf9bd1766644d",
+    "Jump_Unit-K Rig": "787d81af6c7b961d3167146b393137efd12dfaedca231c0d022b734e7b0c8b02",
+    "Land_Unit-K Rig": "5b84e72ec2f920718b19aa46dcf66116db5fc943f5687187b4d52f7d44be8cdf",
+    "Pose_Check_Unit-K Rig": "ff30f87ab49cc3b688cf172bf69de0ecac3de01107fe9cac0a88709f4a237c34",
+    "Run_Unit-K Rig": "33d5e6ea1956d0fa1c08991b7538eb9c92e50621430675c4daf68f53534edca7",
+    "Shoot_Unit-K Rig": "cc9662263e1374aa346ca94465de147218be6e98e6ae94cec7546e6bbf1fe5fe",
+    "Unit-K.Shoot.ZeroTangent.DRAFT": "912d607679679ccee985e46c7801b4b7323a9843800d1306957906a97ae79c04"
+  },
+  "sourceClipRows": 11,
+  "selectedClipCount": 1,
+  "selectedAction": "Unit-K.Shoot.ZeroTangent.DRAFT",
+  "newActionCurveCount": 130,
+  "newActionFakeUser": true,
+  "newActionRawUsers": 1,
+  "activeActionRefs": [],
+  "nlaStripRefs": [],
+  "opening": {
+    "frame": 0,
+    "subframe": 0.0,
+    "fps": 24,
+    "fpsBase": 1.0,
+    "activeAction": null,
+    "mutedNlaTracks": 11,
+    "identityPoseBases": 13
+  },
+  "selectedObjectPlan": [
+    {
+      "name": "Unit-K Rig",
+      "type": "ARMATURE"
+    },
+    {
+      "name": "Unit-K Skin",
+      "type": "MESH"
+    },
+    {
+      "name": "Muzzle",
+      "type": "EMPTY"
+    }
+  ],
+  "muzzle": {
+    "parent": "Unit-K Rig",
+    "parentBone": "Forearm.R"
+  },
+  "actionsUnchangedWithinProcess": true,
+  "actionAssignmentsCopiesRenamesFrameSetsExportsSaves": 0,
+  "scope": "Action properties helper is shared pinned ST86 code; root self-check, no independent review or posed evaluation."
+}

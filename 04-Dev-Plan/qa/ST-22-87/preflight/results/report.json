@@ -1,0 +1,51 @@
+{
+  "status": "PASS_READONLY_PREFLIGHT_EXPORT_NOT_RUN",
+  "baseCommit": "344e8e2a793d3b1aebb7f46e3f47f8337c83da2d",
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "sourceClipRows": 11,
+  "mappedActionRows": 11,
+  "selectedProposedClips": [
+    "Shoot"
+  ],
+  "validatedProposedRnaOptions": [
+    "export_format",
+    "use_selection",
+    "export_cameras",
+    "export_lights",
+    "export_yup",
+    "export_apply",
+    "export_extras",
+    "export_skins",
+    "export_def_bones",
+    "export_all_influences",
+    "export_animations",
+    "export_animation_mode",
+    "export_nla_strips_merged_animation_name",
+    "export_force_sampling",
+    "export_frame_range",
+    "export_frame_step",
+    "export_optimize_animation_size",
+    "export_attributes",
+    "export_materials"
+  ],
+  "profile": "SHOOT_ONLY_ROUNDTRIP_PROPOSAL",
+  "sourceActionsExact86": true,
+  "readonlyAstBoundaryChecked": true,
+  "proposedSettingsApplied": false,
+  "exportInvocations": 0,
+  "posesEvaluated": 0,
+  "candidateSaved": false,
+  "fullMapApplied": false,
+  "fullRuntimeKaiProfileAccepted": false,
+  "roundtrip": "NOT_RUN",
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "rootIsIndependentReviewer": false,
+  "candidateModelArt": "DRAFT",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "limits": [
+    "RNA option support and source action presence only; no actual exporter, interpolation or roundtrip proof.",
+    "Vertex correspondence/sampling/axis/material/socket behavior require a separate predeclared reviewed export.",
+    "Shoot-only proposal is not the full eleven-clip map or production Kai asset contract."
+  ]
+}

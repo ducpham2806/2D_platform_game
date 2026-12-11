@@ -1884,6 +1884,15 @@
         "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate",
         "directory": true
       }
+    },
+    {
+      "id": "unit-k-export87-preflight-qa",
+      "type": "file",
+      "title": "ST87 · clip mapping/export preflight · DRAFT",
+      "description": "11clip mapping rows/19supportedRNAoptions; two readonly runs/fiveJSONbyteexact. Workerworkspacecreditblocked; independentreview NOT_VERIFIED, export/roundtrip NOT_RUN. Candidate/source/runtime unchanged,G1open.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-87/README.md"
+      }
     }
   ],
   "edges": []

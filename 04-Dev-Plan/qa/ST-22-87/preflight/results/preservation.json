@@ -1,0 +1,16 @@
+{
+  "guardedOtherTrackedFiles": 3751,
+  "beforeDigest": "ff06acc52f9aa7d5a8b160d062da66292b355db47817d0669ffa061dde3293a8",
+  "afterDigest": "ff06acc52f9aa7d5a8b160d062da66292b355db47817d0669ffa061dde3293a8",
+  "unchanged": true,
+  "changedFiles": [],
+  "candidateSha256BeforeAfter": [
+    "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+    "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+  ],
+  "sourceGLBSha256BeforeAfter": [
+    "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+  ],
+  "sourceFilesSavedOrExported": false
+}

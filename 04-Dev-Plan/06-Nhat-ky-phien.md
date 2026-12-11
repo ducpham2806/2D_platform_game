@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-87 clip mapping/export preflight
+
+- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `344e8e2`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.
+- **Mục tiêu:** chuẩn bị clipmap/exportGLB từ candidate86; thu hẹp về readonlypreflight khi Worker bịcreditblock.
+- **OWR/chặn:** export_worker87 lỗi “Your workspace is out of credits. Ask your workspace owner to refill in order to continue.”; dir trống/khônghandoff. Khôngretry/thayagent/refill/purchase; independentreview NOT_VERIFIED.
+- **Đã làm:** explicit11clipmaprows, selectedShoot→persistedDraftAction; originalShoot không chọn/không sửa,10mappingrows cho fullbundle tươnglai.
+- **Preflight:**19proposedRNAoptions được kiểm type/enum bằng actualBlender4.3.2/exporter4.3.47; ACTIVE_ACTIONS/mergednameShoot chưaápdụng, newaction vẫnunassigned.
+- **Kết quả:**2freshreadonlyruns/5JSONbyteexact;12action fingerprints/context/fakeuser/rawusers1/zeroRefs exact86;3751othertrackedfiles/sourcecandidate/glb nguyên.
+- **Self-review:**rootASTboundary/sourcepreservation/staticcodechecks+tái lập; không gọi root làindependentreviewer, không artifact/export/parityapproval.
+- **Lỗi harness:**StringProperty.is_array vàdynamicexport_format enumcallback; sửa metadatareadout trướcfreeze, khôngsource/action/frame/export mutation.
+- **Chưa làm:**0export/SaveAs/pose/actionassignment; vertexcorrespondence,interpolation,roundtrip/fullKaiassetcontract/hai phòng chờ review/predeclare riêng.
+- **Canvas:**append1QAfilenode,3boards/128assets/203motionnodes;oldnodes/assets/jobs/index/edges/layout/viewport nguyên.
+- **Kiểm tra:**895tests/78files,lint/build/assets đạt; format/docs0warnings/nativeOhMyGameproject-preview-canvas đạt; không CI/newgameplayUIplaytest/human/art/G1.
+- **File chính:**QA87/preflight/clipmap/settings/README/Story87/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký; ST84archive nguyên nộidung.
+- **Provider:**catalogcurl7/HTTP000,Tripo login/credit/jobs NOT_VERIFIED; khôngactivation/generation/uncertainjobretry/refill/purchase.
+- **Tiếp:**reviewđộc lập mapping/options/correspondence trướcpredeclare mộtShootGLBnháp/roundtrip; candidate/model/art DRAFT,0humanapprovals,G1 mở.
+
 ## 2026-12-11: Lượt giờ · ST-22-86 persisted Shoot candidate
 
 - **Nhánh/nền:** `feat/ohmygame-studio-integration`, `b80c65a`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.
@@ -59,21 +76,3 @@ Mẫu:
 - **Kiểm tra:**895tests/78files,lint/format/build/assets đạt; docs0cảnhbáo/native OhMyGameproject-preview-canvas đạt, không CI/art/human/G1 hoặc gameplay/UI playtest mới.
 - **File chính:**QA85/Story85/start/plan/CONTEXT/canonicaldoc/sourceindex/canvas/nhật ký; ST82 archive nguyên nội dung.
 - **Chặn/tiếp:**catalogcurl7/HTTP000,Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase/uncertainjobretry. Tiếp theo Save As một candidate .blend DRAFT riêng với policy đã giữ nguyên, rồi reopen và kiểm parity trên fixed grid trước export; nguồn gốc giữ nguyên, asset gate/hai phòng trước runtime.; diagnostic/art DRAFT,G1 mở,candidate qua assetgate/hai phòng.
-
-## 2026-12-11: Lượt giờ · ST-22-84 zero-tangent handle counterfactual
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `3a28185`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
-- **Mục tiêu:** thử source-zero-tangent handle policy tại một matched timestamp Shoot5/34 sau83, không sửa source/export.
-- **Predeclare:** [plan84](qa/ST-22-84/plan.md) commit `9db491f` trước poserun; method-only review/static preflight riêng, không runtime approval.
-- **OWR:** root điều phối; tangent_worker84 triển khai scratch; tangent_method_reviewer84 plan-only; fresh runtime reviewer sau freeze, write sets tách.
-- **Static:** 64keyvalues/64frames packedF32 exact, tám curves/mỗi8keys, signs toàn+1;32source4Dtangents đều0, không normalize derivative hoặc fit pose.
-- **Can thiệp:** chỉ copied action trong bộ nhớ,8curves/64keys handles FREE theo saved-frame thirds/sourceΔt; co/122othercurves/originalaction nguyên, B0/B1/B2 cùngclock, cleanup/remove ownedcopy.
-- **Kết quả:** max vertex40,157683mm→0,279963µm; RMS5,198420mm→0,107796µm; Muzzle residual0,214883µm, B2rollback exact, source-specific onecase chưafullcurve/repair.
-- **Controls:** native/B0 fullcoordinate digests/Muzzle exact82, B2 rollback exactB0; source/model/weights/triangles/tool pins; actualF32handles/u_source/u_Bpy giữ.
-- **Reviewer:** fresh bounded-runtime PASS, ownallmetrics/digests/selectedcoords/Muzzle/controls exact,177criticalfiles giữ; parent3coreJSON exact/preservation JSONequal(keyorderbyteskhác).
-- **Parent:** hai subprocess exit0; report/native/bpy/pins/preservation nguyên byte; không tính parent là reviewer độc lập thứ hai.
-- **Bảo toàn:** 3515 other tracked files gồm plan84; tám docs/canvas paths được phép cập nhật, source/model/animation/VFX/runtime nguyên.
-- **Canvas:** chỉ append một QA file,3boards/128assets/199motionnodes; oldnodes/assets/edges/layout/index/jobs giữ.
-- **Kiểm tra:**895tests/78files,lint/format/build/assets đạt; docs0cảnh báo/native OhMyGame đạt; không CI/art/human/G1 hoặc gameplay/UI playtest mới.
-- **File chính:**QA84/Story84/start/plan/CONTEXT/canonicaldoc/sourceindex/canvas/nhật ký; ST81 archive nguyên nội dung.
-- **Chặn/tiếp:**catalogcurl7/HTTP000,Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase/uncertainjobretry. fixed Shoot sample/key/segment validation trước Save As candidate; diagnostic/art DRAFT,G1 mở,candidate qua hợp đồng/hai phòng.

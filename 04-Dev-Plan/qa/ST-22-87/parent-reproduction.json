@@ -1,0 +1,44 @@
+{
+  "status": "PASS_TWO_FRESH_READONLY_RUNS_FIVE_REPORTS_BYTE_EXACT",
+  "stableReports": [
+    {
+      "file": "source.json",
+      "byteIdentical": true,
+      "sha256": "684a53a5b0222b2fc0c8d3b80f76a567f16dbfe4b6037f9cb527a4bc8e0aa77f"
+    },
+    {
+      "file": "operator-rna.json",
+      "byteIdentical": true,
+      "sha256": "6b6efcd501056dcb9c34de59691d1e7ead45f1f891ed787016e0aa6cceed866f"
+    },
+    {
+      "file": "report.json",
+      "byteIdentical": true,
+      "sha256": "eb601060b4c96542ad47161ab79c1ef8f7d732e54c27f7577f0486297acca0b0"
+    },
+    {
+      "file": "pins.json",
+      "byteIdentical": true,
+      "sha256": "4b76770e169fd752173956c2f27983efbbe38f82eeef0ab1e92b20b8f9f2e15c"
+    },
+    {
+      "file": "preservation.json",
+      "byteIdentical": true,
+      "sha256": "717410bb283ef0f1905dd2afc89869aeb1d209a64e179f91ca0193428cb6dc0f"
+    }
+  ],
+  "finalExitCodes": [
+    0,
+    0
+  ],
+  "blenderSubprocessExitCodes": [
+    0,
+    0
+  ],
+  "exportsOrSaves": 0,
+  "posesOrActionAssignments": 0,
+  "rootIsIndependentReviewer": false,
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

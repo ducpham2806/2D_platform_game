@@ -1,0 +1,53 @@
+{
+  "status": "VERIFIED_STATIC_CODE_ONLY",
+  "installedExporterPythonFiles": {
+    "__init__.py": "ef5e163399d294be0960dfbdcbaef80ac97b855bf098b0a62a5b90cfa7cf1c50",
+    "blender/exp/animation/action.py": "103d6d6d0eaa6aef8961100bb753e481969cd71f8c1fd26dec40fa6b18567e45",
+    "blender/exp/animation/sampled/armature/sampler.py": "fe7ee1167fe58a7a46bdfbb07aaacfa89f9d440a703a22cd32623d3acedae9fc",
+    "blender/exp/animation/sampled/object/sampler.py": "3cb6bcef03af34128cd1f00b3255f03d4eaaf532e7cd76c680acc602b7158f8a"
+  },
+  "facts": [
+    {
+      "file": "__init__.py",
+      "lines": [
+        673,
+        690
+      ],
+      "finding": "ACTIVE_ACTIONS is the installed active-actions-merged enum; ACTIONS includes active and NLA actions. A proposed mode is not an actual export."
+    },
+    {
+      "file": "blender/exp/animation/action.py",
+      "lines": [
+        55,
+        64
+      ],
+      "finding": "ACTIVE_ACTIONS merge name uses gltf_nla_strips_merged_animation_name when nonempty; Shoot is a proposed merged name."
+    },
+    {
+      "file": "__init__.py",
+      "lines": [
+        646,
+        665
+      ],
+      "finding": "Playback-range clipping defaultsFalse; frame step1..120; always-sample defaultsTrue. ProposedFalse is type-supported, not interpolation proof."
+    },
+    {
+      "file": "__init__.py",
+      "lines": [
+        135,
+        153
+      ],
+      "finding": "export_format uses get_format_items dynamic callback; empty RNA enum_items/default raw0 is not an unsupportedGLB conclusion. Callback exposes actual options; dynamic default remains uninstantiated."
+    },
+    {
+      "file": "blender/exp/animation/sampled/armature/sampler.py",
+      "lines": [
+        215,
+        219
+      ],
+      "finding": "CUBICSPLINE handling branch exists, including LINEAR for single-keycase; this does not establish future quaternion sampling/parity."
+    }
+  ],
+  "futureExportAndRoundtrip": "NOT_RUN",
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED"
+}

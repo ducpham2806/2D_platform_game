@@ -1,0 +1,30 @@
+{
+  "story": "ST-22-87",
+  "baseCommit": "344e8e2a793d3b1aebb7f46e3f47f8337c83da2d",
+  "status": "PASS_READONLY_PREPARATION_EXPORT_AND_INDEPENDENT_REVIEW_BLOCKED",
+  "OWR": {
+    "root": "root",
+    "worker": "export_worker87",
+    "workerFinalHandoff": false,
+    "freshIndependentReviewer": "NOT_STARTED_WORKSPACE_AGENT_CREDIT_BLOCKED"
+  },
+  "completedScope": [
+    "11clipmaprows",
+    "19proposedRNAoptions",
+    "2freshreadonlyruns5stableJSONbyteexact"
+  ],
+  "independentReview": "NOT_VERIFIED",
+  "exportRoundtrip": "NOT_RUN",
+  "actualExportsSavesPosesAssignments": 0,
+  "agentRetryReplacementRefillPurchase": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "next": "Tiếp theo review độc lập clip map/options/correspondence, rồi predeclare một Shoot GLB nháp và roundtrip; asset contract/hai phòng trước runtime.",
+  "preflightPacket": {
+    "files": 13,
+    "bytes": 69958,
+    "shaList": "adbc60228f6f2563201f189e5a60c92e737e8f74fdd0e84164553cac43eaf53d"
+  },
+  "rootReadonlyReproductionStableReportsByteExact": 5,
+  "rootSelfReview": "PASS_BOUNDED_READONLY_SOURCE_RNA_AST_PRESERVATION_AND_REPRODUCTION_ONLY"
+}

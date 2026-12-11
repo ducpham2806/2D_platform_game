@@ -1,0 +1,87 @@
+{
+  "schema": "ST87_CLIP_MAP_V1",
+  "taskId": "ST-22-87",
+  "status": "DRAFT_PREEXPORT_NOT_APPLIED",
+  "candidate": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend",
+    "sha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+  },
+  "originalGLB": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+  },
+  "profile": "SHOOT_ONLY_ROUNDTRIP_PROPOSAL",
+  "selectedClips": [
+    "Shoot"
+  ],
+  "selectedObjects": [
+    "Unit-K Rig",
+    "Unit-K Skin",
+    "Muzzle"
+  ],
+  "fullSourceClipMapping": [
+    {
+      "clip": "Pose_Check",
+      "action": "Pose_Check_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "Run",
+      "action": "Run_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "Jump",
+      "action": "Jump_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "Dash",
+      "action": "Dash_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "DashToIdle",
+      "action": "DashToIdle_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "Idle",
+      "action": "Idle_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "DashToFall",
+      "action": "DashToFall_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "AirLand",
+      "action": "AirLand_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "Shoot",
+      "action": "Unit-K.Shoot.ZeroTangent.DRAFT",
+      "selectedForProposedFirstExport": true,
+      "replacesOriginalAction": "Shoot_Unit-K Rig"
+    },
+    {
+      "clip": "Fall",
+      "action": "Fall_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    },
+    {
+      "clip": "Land",
+      "action": "Land_Unit-K Rig",
+      "selectedForProposedFirstExport": false
+    }
+  ],
+  "fullMapApplied": false,
+  "newActionMustBeBoundInMemoryOnlyInFutureTask": true,
+  "vertexCorrespondence": "OPEN_DESIGN_DECISION_BEFORE_EXPORT",
+  "independentMethodReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "exportOrRuntimePromotion": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}
