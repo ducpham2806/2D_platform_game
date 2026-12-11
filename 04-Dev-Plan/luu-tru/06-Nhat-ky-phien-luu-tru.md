@@ -4,6 +4,24 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · Hướng nòng native / cue · self-verified
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `a44d327`, PR #18 DRAFT; Git sạch/fetch0:0 đầu lượt, gộp hourly trùng và không chạy chồng.
+- **Mục tiêu:** diagnostic riêng trên frozen67/70; không sửa motion/GLB/runtime hoặc chọn game policy.
+- **OWR bị chặn:** Worker báo workspace hết credit; chỉ recipe và Reviewer scaffold phục hồi, không completed review. Không retry/refill/mua credit.
+- **Cách tiếp:** parent serial fallback triển khai/test/self-review; fresh independent review **NOT VERIFIED**.
+- **Đã làm:** observer copied native masked FK cùng thời điểm, world Muzzle+Y chuẩn hóa sau transform; không rig/mixer mới trong observer.
+- **Raw:**10profiles×2 +manualpause/FX riêng,7.688trace/322cue; giữ command before/after và double gần nhau, cue annotation không dispatch.
+- **Kết quả:** rapid maxangle17,621945° pose67 vs30,194023° velocity70; sampled2m tipgap0,808799/1,371627m, không range/target/miss/hit.
+- **Biên:** source aim→fire260rows/flashage777rows vàngoàicarry3.218live rows mỗi variant gap0; actualmanualFX167rows có thể trùng carry khác hướng lớn.
+- **Sửa:** r170 worldmatrix dirtyflag không đủ làm freshness proof; observer dùng numeric TRS/local/world coherence, rejectdirty/staticchain.
+- **Tự kiểm:**10coregroups/5repro-guardgroups;3outputs byte-identical qua2lượt vàretained; native66matrix comparator residual0.
+- **Hình:**2PNG+SVG từ raw/12series lineage đã mở, appendnativecanvas106assets/153motionnodes; chưa render model/animatedguide mới.
+- **Kiểm tra:**895tests/78files, lint/format/build/assets logs phục hồi trên cùng source; docs/native check sau cập nhật. [QA71](qa/ST-22-71/README.md).
+- **Bảo toàn:**142frozenfiles/6runtime roots nguyên; source/manifest/SHA, Story/plan/CONTEXT/canvas vànhật ký cập nhật.
+- **Chặn:** catalogcurl7; Tripo login/credit/jobs chưa xác minh; không publicMCPactivationretry/generation/balance/purchase. G1/PRdraft giữ.
+- **Tiếp theo:** fresh independent audit frozen71 source/raw/cue/plots khi agent khả dụng; sau đó animatednativeguide và arc/aim trade-off trước chọnprofile/runtime.
+
 ## 2026-12-10: Lượt giờ · Velocity carry một rig · candidate
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `d61aacb`, PR #18 DRAFT; Git sạch/fetch0:0 đầu lượt, không tác vụ cũ chạy chồng.

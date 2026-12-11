@@ -149,3 +149,11 @@ Rapid maxangle pose67 17,622° vsvelocity70 30,194°; source aim→fire/flash-ag
 [QA73](../../04-Dev-Plan/qa/ST-22-73/README.md)/freshstudio_qa đã kiểm source/rawGLB/cue/plots vàsource/raw/encoded/visual72:20PASS(18nhóm riêng+2sharedCLI),0lỗichặn;2scope ngoài review NOT VERIFIED.7.688trace/322ledger và162mediarows tính lại; observer9groups,Chromium8selectedframes/UI0errors và12encodedcomparisons. Native71rawGLB FK residual8,667e−8 tại age5,55e−17/tinyweightnormalize được khai báo, không exactness/C1.
 
 Bốn runner/43pins được parent reproduce,4reports byte-identical.227oldfiles/6runtime roots nguyên; chỉ append QAfile node, không thêm/sửa asset/layout/jobs. CaptionNOTVERIFIED/credit trong media71/72 giữ lịch sử; review73 là trạng thái kỹ thuật hiện tại. Model/motion/preview vẫn DRAFT; sourceclock authored ages vsglobalclocks và hidden-retained debuggeometry sau dispose rõ, không GPU/GC/performance/art/target/contact/profile/runtime/human/G1 acceptance.
+
+## Shorter bridge0,08 experiment · ST-22-74 · DRAFT
+
+[QA74](../../04-Dev-Plan/qa/ST-22-74/README.md) chọn trước một durationcandidate.08 vsfrozen70.12; exactJSONclone chỉđổiT, hai variant importcùnghelper92/sourceGLB/envelope/observer71. Không helperfork hoặc chọn runtime/gamepolicy.10profiles×2/23receipts/19seams/4h+4holdouts,960poses/960metrics; denseunioncảhaiT,7.784trace/322cues/3.841pairedtrajectories/5.346uniform-grid rateintervals.
+
+Rapid samplednativeangle30,194→23,638°/tipgap1,371627→1,080564m, nhưng defaultfiniteconfiguration socketrate6,889→10,704m/s vàfinestbranchgaps córegression; finerh khôngmonotonic. Proxy rate không instantaneous/game speed/smoothnessbound,2m khôngtarget/range/miss/hit; khôngwinner. ProtectedPelvis/feet vàclocks giữ; pairedPC/touch/11PNG/3MP4 +plot đọc được, sourcecaptionpending là trạng thái lúc capture. Model/motion/art/contact/controller/runtime/performance/human/G1 vẫn DRAFT; xemQA74 cho freshreview cuối.
+
+Fresh independent74 đã kiểm28groups(27riêng+1supplementalsharedCLI),0lỗichặn,2scope NOT VERIFIED; raw/config/flags/summary/session/media/10plotseries/freshPC-touch/visual đạt hữu hạn. Parent5reports byte-identical. Pendingcaption là lịch sử; kết quả vẫn mixed, khôngwinner/C1/art/G1claim vàkhôngpromote runtime.

@@ -695,6 +695,26 @@
       "name": "ST72 · guide67 trái /70 phải · DRAFT",
       "path": "04-Dev-Plan/qa/ST-22-72/media/compare.mp4",
       "description": "H2641920×576/79frames/30fps, ghép hai capture riêng; encodedcut đã mở,12media comparisons. Guide2m không range/target/hit; fresh peer review71+72 NOT VERIFIED do priorcredit."
+    },
+    "unit-k-short74-paused": {
+      "name": "ST74 · T=.08 paused carry +FX · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/pc-paused-carry.png",
+      "description": "Ảnh đã mở: T=.08 chỉ đổi duration từcontrol70.12; cyanactual/ambernative2m, sourceAGE khácactualFX. Không range/hit hoặc profile/runtime/G1 acceptance."
+    },
+    "unit-k-short74-touch": {
+      "name": "ST74 · T=.08 touch cut giả lập · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/touch-cut.png",
+      "description": "Đã mở: frame23/wall.766667 saucut.75 16,7ms; mộtcharacter+FXmixer, không extra reference rig. Chưa điện thoại thật hoặc art/target acceptance."
+    },
+    "unit-k-short74-tradeoff": {
+      "name": "ST74 · shorter bridge trade-off · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-74/plots/short-bridge-tradeoff.png",
+      "description": "Plot đã mở từ retainedraw: rapidangle30.194→23.638deg, defaultsocket-rateproxy6.889→10.704m/s; primary/finerh không C1proof. Một candidatepredeclared, khôngwinner/weightedscore."
+    },
+    "unit-k-short74-compare": {
+      "name": "ST74 · .12 trái / .08 phải · DRAFT",
+      "path": "04-Dev-Plan/qa/ST-22-74/media/compare.mp4",
+      "description": "Hai capture riêng, H2641920×576/79frames/30fps; decodedcomparecut đã mở. Sameimmutablehelper70/GLB, chỉT.12→.08. Captionreviewpending đúnglúc capture; xemQA74 cho trạng thái cuối."
     }
   }
 }

@@ -1,0 +1,31 @@
+{
+  "status": "PARENT_SELF_VERIFIED",
+  "independentReview": "Separate fresh reviewer74 required",
+  "outputs": {
+    "media-audit.json": {
+      "byteIdentical": true,
+      "sha256": "c8838f56c94c4b92b2adb92a4ffa1041277cc428a1abb605d6a67dfde85f9aa3"
+    },
+    "compare.mp4": {
+      "byteIdentical": true,
+      "sha256": "a84c446d12eeeae3229eed03a5ee58a220d630b20edab785400338228db7aacf"
+    },
+    "compare-cut.png": {
+      "byteIdentical": true,
+      "sha256": "17a61d8953d152998bd20c71aff791cc57db8380f25f8de7d85d841ccee970d2"
+    },
+    "plots/short-bridge-tradeoff.png": {
+      "byteIdentical": true,
+      "sha256": "c4a68e94524f576faa98e1ef7e79d7feccd9ca6c9d8d5bb138b15b0b4966db51"
+    },
+    "plots/plot-manifest.json": {
+      "byteIdentical": true,
+      "sha256": "b221d08a5e349959b91a6c9fbe2452a38d7aa60e47a215ad3ec953da84c150ce"
+    },
+    "plots/short-bridge-tradeoff.svg": {
+      "byteIdentical": true,
+      "sha256": "9389ddb62d78f762b6a12275e6fc6a11c77e622afc716991ef4fd8ce4edfc5ad"
+    }
+  },
+  "scope": "Retained gzip source vsoriginalJSON media audit; plot fromretainednumeric rows. No additional animation samples."
+}

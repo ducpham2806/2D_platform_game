@@ -1462,6 +1462,55 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-73/README.md"
       }
+    },
+    {
+      "id": "unit-k-short74-paused",
+      "type": "asset",
+      "title": "ST74 · T=.08 paused carry +FX · DRAFT",
+      "description": "Ảnh đã mở: T=.08 chỉ đổi duration từcontrol70.12; cyanactual/ambernative2m, sourceAGE khácactualFX. Không range/hit hoặc profile/runtime/G1 acceptance.",
+      "data": {
+        "assetId": "unit-k-short74-paused",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-short74-touch",
+      "type": "asset",
+      "title": "ST74 · T=.08 touch cut giả lập · DRAFT",
+      "description": "Đã mở: frame23/wall.766667 saucut.75 16,7ms; mộtcharacter+FXmixer, không extra reference rig. Chưa điện thoại thật hoặc art/target acceptance.",
+      "data": {
+        "assetId": "unit-k-short74-touch",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-short74-tradeoff",
+      "type": "asset",
+      "title": "ST74 · shorter bridge trade-off · DRAFT",
+      "description": "Plot đã mở từ retainedraw: rapidangle30.194→23.638deg, defaultsocket-rateproxy6.889→10.704m/s; primary/finerh không C1proof. Một candidatepredeclared, khôngwinner/weightedscore.",
+      "data": {
+        "assetId": "unit-k-short74-tradeoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-short74-compare",
+      "type": "asset",
+      "title": "ST74 · .12 trái / .08 phải · DRAFT",
+      "description": "Hai capture riêng, H2641920×576/79frames/30fps; decodedcomparecut đã mở. Sameimmutablehelper70/GLB, chỉT.12→.08. Captionreviewpending đúnglúc capture; xemQA74 cho trạng thái cuối.",
+      "data": {
+        "assetId": "unit-k-short74-compare",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-short74-qa",
+      "type": "file",
+      "title": "ST74 · T.08/.12 experiment QA · DRAFT",
+      "description": "One predeclared duration candidate, samehelper; finite branch/aim/configuration-rate trade-off with raw/review/media evidence. No profile/runtime/G1 decision.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-74/README.md"
+      }
     }
   ],
   "edges": []

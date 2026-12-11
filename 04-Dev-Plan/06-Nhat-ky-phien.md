@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · Shorter bridge0,08 · candidate
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `20c163e`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
+- **Mục tiêu:** một candidatepredeclaredT.08 vscontrol70.12, exactconfigclone chỉđổiT; cùnghelper92/GLB/envelope/observer, khônghelperfork/profile/runtime decision.
+- **OWR:** `short_bridge_worker74` triển khai/raw; fresh `short_bridge_reviewer74` audit; root Orchestrator render/plot/reproduce/integration; scratchwrites riêng/repo-readonly.
+- **Raw:**10profiles×2/23receipts/19seams;76primary+4holdoutstencils mỗi variant,960poses/960metrics;7.784trace/322cues/3.841trajectories/5.346fixed-gridrates.
+- **Gain:** rapid samplednativeangle30,194023→23,637725°;tip2mgap1,371627→1,080564m, khôngtarget/range/miss/hit.
+- **Cost:** defaultsocket-rateproxy6,889352→10,704197m/s, shifted/recursive cũng tăng;ratefixed1/240không instantaneous/game speed/smoothnessbound.
+- **Finite:** rapid.34gap h1/15360 2,0437e−5→2,3627e−5m/s;default/recursivefinest cũng tăng,finerholdoutnonmonotonic;khôngC1/winnerclaim.
+- **Bảo toàn:** sampledcutjump0;pairedPelvis/feet/clocks exact;277oldfiles/6runtime roots nguyên,source/model/preview DRAFT.
+- **Worker:**11files/cfg088…/CLI/raw/report/schema/SHA,50selfexecutions/8guards; parent2numericoutputs byte-identical.
+- **Media:**81rows/74live mỗi variant PC/touch,11PNG/3MP4;control exactfrozen70candidate,body/native/FX/clocks pair exact,4owncuts0,12encodedchecks đạt.
+- **Plot:**4panel/10series/680raw-IDrefs từretainedraw đã mở;parentretainedgzip/media/plot rerun khớp bytes; maxpairedsocketpathdeviation165,131mm(default).
+- **Review:**28PASS(27reviewerassertions/visual+1sharedCLI),0NEEDS WORK;2scope ngoài reviewNOTVERIFIED;54pins/5portable runners, parent5reports byte-identical.
+- **Giới hạn:** nativeGLBtinyweightresidual8,667e−8 giữwitness;guide6primitivesdisposechỉẩn/giữbuffers;sourceAGE khôngdispatchFX,khôngGPU/GC/art/contact/target/G1acceptance.
+- **Kiểm tra:**895tests/78files,lint/format/build/assets;docs/native saucậpnhật;canvas113assets/163motionnodes append. [QA74](qa/ST-22-74/README.md).
+- **Chặn / tiếp:** catalogcurl7/Tripo login-credit-jobs chưa xácminh,khôngactivationretry/generation/purchase. GiữcảhaiDRAFT,đánhgiáart/motion/aim trướcprofiledecision,khôngpromoteruntime/mergePR.
+
 ## 2026-12-11: Lượt giờ · Review độc lập native aim71/72
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `6e9060f`, PR #18 DRAFT; Git sạch/fetch0:0, không tác vụ cũ chạy chồng.
@@ -60,21 +78,3 @@ Mẫu:
 - **Kiểm tra:**895tests/78files, lint/format/build/assets đạt; docs/native saucậpnhật; canvas109assets/157motionnodes append. [QA72](qa/ST-22-72/README.md).
 - **Chặn:** catalogcurl7/Tripo login-credit-jobs chưa xácminh; không activationretry/generation/purchase. Source/model/preview DRAFT, G1/PRdraft mở.
 - **Tiếp theo:** fresh independent audit71 source/raw/cue/plots và72 source/raw/encoded/visual; chưa chọnprofile hoặc promote runtime.
-
-## 2026-12-11: Lượt giờ · Hướng nòng native / cue · self-verified
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `a44d327`, PR #18 DRAFT; Git sạch/fetch0:0 đầu lượt, gộp hourly trùng và không chạy chồng.
-- **Mục tiêu:** diagnostic riêng trên frozen67/70; không sửa motion/GLB/runtime hoặc chọn game policy.
-- **OWR bị chặn:** Worker báo workspace hết credit; chỉ recipe và Reviewer scaffold phục hồi, không completed review. Không retry/refill/mua credit.
-- **Cách tiếp:** parent serial fallback triển khai/test/self-review; fresh independent review **NOT VERIFIED**.
-- **Đã làm:** observer copied native masked FK cùng thời điểm, world Muzzle+Y chuẩn hóa sau transform; không rig/mixer mới trong observer.
-- **Raw:**10profiles×2 +manualpause/FX riêng,7.688trace/322cue; giữ command before/after và double gần nhau, cue annotation không dispatch.
-- **Kết quả:** rapid maxangle17,621945° pose67 vs30,194023° velocity70; sampled2m tipgap0,808799/1,371627m, không range/target/miss/hit.
-- **Biên:** source aim→fire260rows/flashage777rows vàngoàicarry3.218live rows mỗi variant gap0; actualmanualFX167rows có thể trùng carry khác hướng lớn.
-- **Sửa:** r170 worldmatrix dirtyflag không đủ làm freshness proof; observer dùng numeric TRS/local/world coherence, rejectdirty/staticchain.
-- **Tự kiểm:**10coregroups/5repro-guardgroups;3outputs byte-identical qua2lượt vàretained; native66matrix comparator residual0.
-- **Hình:**2PNG+SVG từ raw/12series lineage đã mở, appendnativecanvas106assets/153motionnodes; chưa render model/animatedguide mới.
-- **Kiểm tra:**895tests/78files, lint/format/build/assets logs phục hồi trên cùng source; docs/native check sau cập nhật. [QA71](qa/ST-22-71/README.md).
-- **Bảo toàn:**142frozenfiles/6runtime roots nguyên; source/manifest/SHA, Story/plan/CONTEXT/canvas vànhật ký cập nhật.
-- **Chặn:** catalogcurl7; Tripo login/credit/jobs chưa xác minh; không publicMCPactivationretry/generation/balance/purchase. G1/PRdraft giữ.
-- **Tiếp theo:** fresh independent audit frozen71 source/raw/cue/plots khi agent khả dụng; sau đó animatednativeguide và arc/aim trade-off trước chọnprofile/runtime.

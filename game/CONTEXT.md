@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ frozen67/70/GLB; [ST71](../04-Dev-Plan/qa/ST-22-71/README.md) nativeaim/cue7.688rows/322ledger, [ST72](../04-Dev-Plan/qa/ST-22-72/README.md) guide3D paired81rows/variant. [ST73](../04-Dev-Plan/qa/ST-22-73/README.md) freshreview20PASS(18kiểmriêng+2sharedCLI),0lỗichặn; rawGLB71FK≤8,667e−8(tinyweightnormalization), không exact/C1claim. Parent4reports byte-identical;227oldfiles/6runtime roots giữ. CaptionNOTVERIFIED cũ là lịch sử; model/art/contact/target/runtime/G1 vẫn DRAFT. Tiếp theo motion/aimtrade-off trước chọnprofile.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ frozen67/70/GLB; [ST73](../04-Dev-Plan/qa/ST-22-73/README.md) đã review71/72. [ST74](../04-Dev-Plan/qa/ST-22-74/README.md) thử duy nhấtT.08 vs70.12,cùnghelper92:rapid nativeangle30,194→23,638° nhưng defaultfixed-grid socketrateproxy6,889→10,704m/s,selectedfinestgaps tăng.28freshreviewPASS(27riêng+1sharedCLI),5parentreports byte-identical;277oldfiles/6runtime roots nguyên. NativeGLBtinyweightlimit≈8,667e−8,không C1/winnerclaim. Giữ hai cấu hình DRAFT; art/target/contact/profile/controller/runtime/performance/human/G1 chưa nghiệm thu.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
