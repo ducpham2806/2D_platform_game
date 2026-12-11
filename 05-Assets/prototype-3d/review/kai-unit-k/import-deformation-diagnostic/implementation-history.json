@@ -1,0 +1,31 @@
+{
+  "initialPreflight": {
+    "status": "BLOCKED_BEFORE_ANIMATED_MEASUREMENT",
+    "reason": "Harness initially assumed literal raw node names for Three animation tracks; GLTFLoader sanitizes periods/spaces. Mandatory channel gate rejected those lookups.",
+    "correction": "Use actual GLTFLoader parser node associations to derive loaded names and track paths. No source data, sample phase, time offset, quality threshold or geometry remapping changed.",
+    "animatedArrayFilesWritten": false,
+    "failedReportScratch": "/workspace/work/unit-k-import81-worker/preflight-attempt-1"
+  },
+  "completedAttempt2": "Successful diagnostic; later strengthened raw/native accessor digests and static/provenance/STEP-boundary receipts. Superseded arrays removed.",
+  "completedAttempt3": "Successful diagnostic; then added explicit saved opening state and direct Blender action influence1/REPLACE receipts. Superseded arrays removed.",
+  "finalAttempt4": {
+    "status": "MEASURED_DIAGNOSTIC_DRAFT",
+    "commands": "results/commands.json",
+    "preflight": "results/preflight.json",
+    "gridChanged": false,
+    "numericQualityThreshold": null,
+    "allVertexArraysExternalOnly": true
+  },
+  "freezeScope": "package directory only; scratch outside package not a deliverable",
+  "approvals": {
+    "human": 0,
+    "art": 0,
+    "G1": 0
+  },
+  "revision2ProvenanceLocatorFix": {
+    "report": "provenance-fix.json",
+    "scope": "LOW navigation-only installed importer line locators",
+    "measurementsChanged": false,
+    "originalFreezePreserved": "/workspace/work/unit-k-import81-worker/frozen-v1"
+  }
+}

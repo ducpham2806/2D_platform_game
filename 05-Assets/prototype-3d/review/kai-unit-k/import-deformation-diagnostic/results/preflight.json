@@ -1,0 +1,5709 @@
+{
+  "status": "MANDATORY_PREFLIGHT_READY",
+  "measurementAuthorizedByPreflight": true,
+  "checks": [
+    {
+      "check": "versions",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "correspondence",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "primitive counts and parser associations",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "native primitive 0 accessor order",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "native primitive 1 accessor order",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "native primitive 2 accessor order",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "native primitive 3 accessor order",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "native primitive 4 accessor order",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "native primitive 5 accessor order",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "units",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "complete channels",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Pose_Check unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Run unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Jump unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Dash unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToIdle unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Idle unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "DashToFall unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "AirLand unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Shoot unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Fall unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land duration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Pelvis.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Pelvis.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Pelvis.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Spine.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Spine.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Spine.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Helmet.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Helmet.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native Helmet.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ArmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ArmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ArmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ForearmR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ForearmR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ForearmR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ArmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ArmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ArmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ForearmL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ForearmL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ForearmL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ThighR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ThighR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ThighR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ShinR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ShinR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ShinR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native FootR.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native FootR.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native FootR.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ThighL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ThighL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ThighL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ShinL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ShinL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native ShinL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native FootL.position",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native FootL.quaternion",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land native FootL.scale",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land no extra native targets",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "Land unequal nonconstant ranges explained",
+      "ok": true,
+      "details": null
+    },
+    {
+      "check": "socket mapping",
+      "ok": true,
+      "details": {
+        "native": {
+          "rawNode": 1,
+          "name": "Muzzle",
+          "parentRawNode": 2,
+          "parentName": "Forearm.R",
+          "loadedName": "Muzzle",
+          "loadedParent": "ForearmR"
+        },
+        "blender": {
+          "status": "MAPPED_RAW_NODE_PARENT_BONE",
+          "rawNode": 1,
+          "rawName": "Muzzle",
+          "rawParentNode": 2,
+          "rawParentName": "Forearm.R",
+          "blenderObject": "Muzzle",
+          "parent": "Unit-K Rig",
+          "parentType": "BONE",
+          "parentBone": "Forearm.R",
+          "matrixWorld": [
+            [
+              0.9284771084785461,
+              -0.31265711784362793,
+              -0.20044156908988953,
+              -0.41258856654167175
+            ],
+            [
+              -0.3713906407356262,
+              -0.7816425561904907,
+              -0.5011036396026611,
+              -0.20797106623649597
+            ],
+            [
+              -2.980232238769531e-07,
+              0.5397053956985474,
+              -0.8418547511100769,
+              0.7495284080505371
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metric": "evaluated matrix_world translation ORIGIN only"
+        }
+      }
+    },
+    {
+      "check": "static coordinates finite",
+      "ok": true,
+      "details": null
+    }
+  ],
+  "sourceReport": "source.json",
+  "nativeReport": "native-preflight.json",
+  "blenderReport": "blender-preflight.json",
+  "channelTrackMap": [
+    {
+      "clip": "Pose_Check",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 0,
+      "nativeTrack": "Pelvis.position",
+      "sampler": 0,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 1,
+      "nativeTrack": "Pelvis.quaternion",
+      "sampler": 1,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 2,
+      "nativeTrack": "Pelvis.scale",
+      "sampler": 2,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 3,
+      "nativeTrack": "Spine.position",
+      "sampler": 3,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 4,
+      "nativeTrack": "Spine.quaternion",
+      "sampler": 4,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 5,
+      "nativeTrack": "Spine.scale",
+      "sampler": 5,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 6,
+      "nativeTrack": "Helmet.position",
+      "sampler": 6,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 7,
+      "nativeTrack": "Helmet.quaternion",
+      "sampler": 7,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 8,
+      "nativeTrack": "Helmet.scale",
+      "sampler": 8,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 9,
+      "nativeTrack": "ArmR.position",
+      "sampler": 9,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 10,
+      "nativeTrack": "ArmR.quaternion",
+      "sampler": 10,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 11,
+      "nativeTrack": "ArmR.scale",
+      "sampler": 11,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 12,
+      "nativeTrack": "ForearmR.position",
+      "sampler": 12,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 13,
+      "nativeTrack": "ForearmR.quaternion",
+      "sampler": 13,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 14,
+      "nativeTrack": "ForearmR.scale",
+      "sampler": 14,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 15,
+      "nativeTrack": "ArmL.position",
+      "sampler": 15,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 16,
+      "nativeTrack": "ArmL.quaternion",
+      "sampler": 16,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 17,
+      "nativeTrack": "ArmL.scale",
+      "sampler": 17,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 18,
+      "nativeTrack": "ForearmL.position",
+      "sampler": 18,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 19,
+      "nativeTrack": "ForearmL.quaternion",
+      "sampler": 19,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 20,
+      "nativeTrack": "ForearmL.scale",
+      "sampler": 20,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 21,
+      "nativeTrack": "ThighR.position",
+      "sampler": 21,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 22,
+      "nativeTrack": "ThighR.quaternion",
+      "sampler": 22,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 23,
+      "nativeTrack": "ThighR.scale",
+      "sampler": 23,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 24,
+      "nativeTrack": "ShinR.position",
+      "sampler": 24,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 25,
+      "nativeTrack": "ShinR.quaternion",
+      "sampler": 25,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 26,
+      "nativeTrack": "ShinR.scale",
+      "sampler": 26,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 27,
+      "nativeTrack": "FootR.position",
+      "sampler": 27,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 28,
+      "nativeTrack": "FootR.quaternion",
+      "sampler": 28,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 29,
+      "nativeTrack": "FootR.scale",
+      "sampler": 29,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 30,
+      "nativeTrack": "ThighL.position",
+      "sampler": 30,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 31,
+      "nativeTrack": "ThighL.quaternion",
+      "sampler": 31,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 32,
+      "nativeTrack": "ThighL.scale",
+      "sampler": 32,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 33,
+      "nativeTrack": "ShinL.position",
+      "sampler": 33,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 34,
+      "nativeTrack": "ShinL.quaternion",
+      "sampler": 34,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 35,
+      "nativeTrack": "ShinL.scale",
+      "sampler": 35,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 36,
+      "nativeTrack": "FootL.position",
+      "sampler": 36,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 37,
+      "nativeTrack": "FootL.quaternion",
+      "sampler": 37,
+      "sourceToNativeTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channel": 38,
+      "nativeTrack": "FootL.scale",
+      "sampler": 38,
+      "sourceToNativeTimesExact": true
+    }
+  ],
+  "staticCoordinatePreflight": {
+    "units": "meters",
+    "conversion": "C(x,y,z)=(x,-z,y), fixed proper rotation; no best fit",
+    "nativeVsSavedMaxDistanceMeters": 1.0563721984464235e-06,
+    "nativeVsSavedMaxAbsComponentMeters": 9.924519153992062e-07,
+    "numericParityThreshold": null,
+    "interpretation": "Observed static residual, not a quality gate. Pinned importer skin_into_bind_pose plus backend/float32 representation can change coordinates; no spatial remapping.",
+    "objectWorldMatrixRelations": [
+      {
+        "blenderObject": "Unit-K",
+        "nativeName": "Unit-K",
+        "nativeMatrixColumnMajor": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "blenderMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "CWorldCInverseMaxAbsComponent": 0.0
+      },
+      {
+        "blenderObject": "Unit-K Rig",
+        "nativeName": "Unit-K_Rig",
+        "nativeMatrixColumnMajor": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "blenderMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "CWorldCInverseMaxAbsComponent": 0.0
+      },
+      {
+        "blenderObject": "Unit-K Skin",
+        "nativeName": "Unit-K_Skin",
+        "nativeMatrixColumnMajor": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "blenderMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "CWorldCInverseMaxAbsComponent": 0.0
+      },
+      {
+        "blenderObject": "Muzzle",
+        "nativeName": "Muzzle",
+        "nativeMatrixColumnMajor": [
+          0.9284765995870262,
+          -1.0527168242679963e-07,
+          0.3713907159302837,
+          0,
+          -0.20044150043409473,
+          -0.8418542158536002,
+          0.5011035449532967,
+          0,
+          0.3126565563468404,
+          -0.5397050054232388,
+          -0.7816420432970508,
+          0,
+          -0.4125882830708921,
+          0.7495287335211105,
+          0.20797114689563861,
+          1
+        ],
+        "blenderMatrixRows": [
+          [
+            0.9284771084785461,
+            -0.31265711784362793,
+            -0.20044156908988953,
+            -0.41258856654167175
+          ],
+          [
+            -0.3713906407356262,
+            -0.7816425561904907,
+            -0.5011036396026611,
+            -0.20797106623649597
+          ],
+          [
+            -2.980232238769531e-07,
+            0.5397053956985474,
+            -0.8418547511100769,
+            0.7495284080505371
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "CWorldCInverseMaxAbsComponent": 5.614967875100518e-07
+      }
+    ],
+    "nativeWorldMatrices": "native-preflight.json/referenceState",
+    "blenderWorldMatrices": "blender-preflight.json/objects"
+  },
+  "nativeTargetPaths": "Only translations/rotations/scales of 13 raw skin joints; no animated mesh/root/object/Muzzle or morph target channels in actual source. All 39 tracks and 130 imported scalar components per clip checked.",
+  "deformationRelevantInventory": {
+    "morphTargets": [],
+    "shapeKeys": null,
+    "drivers": [],
+    "constraints": [
+      {
+        "object": "Unit-K",
+        "constraints": []
+      },
+      {
+        "object": "Unit-K Rig",
+        "constraints": []
+      },
+      {
+        "object": "Unit-K Skin",
+        "constraints": []
+      },
+      {
+        "object": "Muzzle",
+        "constraints": []
+      }
+    ],
+    "boneConstraints": {
+      "Pelvis": [],
+      "Spine": [],
+      "Helmet": [],
+      "Arm.R": [],
+      "Forearm.R": [],
+      "Arm.L": [],
+      "Forearm.L": [],
+      "Thigh.R": [],
+      "Shin.R": [],
+      "Foot.R": [],
+      "Thigh.L": [],
+      "Shin.L": [],
+      "Foot.L": []
+    },
+    "modifiers": [
+      {
+        "name": "Armature",
+        "type": "ARMATURE",
+        "object": "Unit-K Rig",
+        "showViewport": true,
+        "showRender": true,
+        "useVertexGroups": true,
+        "useDeformPreserveVolume": false,
+        "useBoneEnvelopes": false
+      }
+    ]
+  },
+  "clockPolicy": {
+    "source": "t=start+(end-start)*n/d; derive sampler bounds from actual source and validate frozen metadata.",
+    "native": "Actual installed r170 GLTFLoader+AnimationMixer; one owned cloned rig/mixer/action weight1, LoopOnce/clamp endpoint. Reset before each sample and record effective clock/weight; no end wrap.",
+    "blender": "Read-only saved blend, mapped direct active action only, all NLA muted, identity basis reset before sample. Frame=t*(fps/fps_base), record requested/actualframe; no stash-NLA+1 offset.",
+    "cleanup": "Stop/uncache native owned action/root; clear Blender action/resetbasis/frame0, quit without save. Verify all pinned source hashes unchanged.",
+    "events": "Metadata read only; no Shoot/cue/plant dispatch.",
+    "channelInventory": "Inventory every source channel target/path and each sampler start/end, including unequal ranges. Record loaded AnimationClip duration and imported action keyframe times; verify complete target coverage including object transforms/morph targets. Unexplained range/target discrepancies stop measurement; no hidden offset to force agreement.",
+    "nativeState": "Before each sample explicitly reset mixer time/timeScale and action time/timeScale, enabled/paused/effective weight, loop/clamp state; evaluate then propagate world matrices/skeleton/deformation state via verified r170 API before vertex/socket reads. Record post-evaluation clocks/state at endpoints; clamp may pause endpoint action, never wrap.",
+    "blenderEvaluation": "Inventory constraints/drivers/modifiers/shape keys. Use evaluated object/geometry after dependency-graph evaluation, include animated object transforms; release temporary evaluated meshes. Record every deformation-relevant source target and whether represented in Blender."
+  },
+  "framePrecision": "Source seconds decoded from float32. Bpy keyframes stored float32(source seconds*24); scene subframe stored float32. Requested/actual frame recorded for every row; no offset or adjustment. Native mixer requested time is double.",
+  "deviations": [],
+  "thresholds": null,
+  "humanApprovals": 0
+}

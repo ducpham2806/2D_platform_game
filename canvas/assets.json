@@ -785,6 +785,11 @@
       "name": "ST79 · DCC cận tay trái · DRAFT",
       "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-left-hand-DRAFT.png",
       "description": "Đã mở: cổ tay sáng, khối tay tối và các khối ngón; còn bóng/che khuất, cắt thân/cẳng trên. Không suy số ngón, lòng/mu tay, topology hoặc chất lượng."
+    },
+    "unit-k-import81-heatmap": {
+      "name": "ST81 · finite import diagnostic heatmap · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/max-distance-heatmap.png",
+      "description": "Heatmap thực mở: 11 clip × 19 phase, max vertex distance theo mm tuyến tính; Shoot 5/34 sáng nhất 40,158 mm. Nhãn 0.000 có thể là số dương nhỏ. Scientific diagnostic DRAFT, chưa cô lập nguyên nhân/full curve/art acceptance; nguồn/runtime giữ nguyên."
     }
   }
 }

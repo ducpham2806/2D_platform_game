@@ -1,0 +1,2226 @@
+{
+  "status": "PASS",
+  "rows": 209,
+  "verticesPerRow": 6832,
+  "coordinateScalarsPerBackend": 4283664,
+  "metricPolicy": "Delta=Bpy-C(native); sequential component squared Euclidean norm; Kahan ascending global ordinal; exact tie lowest ordinal. math.fsum corroboration within one ULP.",
+  "rawStreamScope": "Frozen/reproduced backend outputs, independently reduced. Selected backend API samples separately corroborated.",
+  "allRowMetricsAndWitnessesExact": true,
+  "perClip": [
+    {
+      "clip": "Pose_Check",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 7.479786403698406e-05,
+      "maximumRowRmsVertexDistanceMeters": 2.2673112514080865e-05,
+      "pooledRmsVertexDistanceMeters": 7.665810901812927e-06,
+      "maximumMuzzleOriginDistanceMeters": 1.782041279780931e-06,
+      "maximumWitnessRowId": "Pose_Check::mid-07"
+    },
+    {
+      "clip": "Run",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 0.0004417582684326997,
+      "maximumRowRmsVertexDistanceMeters": 0.00010634788036996573,
+      "pooledRmsVertexDistanceMeters": 3.049523753874363e-05,
+      "maximumMuzzleOriginDistanceMeters": 3.758887419765042e-07,
+      "maximumWitnessRowId": "Run::mid-02"
+    },
+    {
+      "clip": "Jump",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 0.001856859981300424,
+      "maximumRowRmsVertexDistanceMeters": 0.00047128040247939397,
+      "pooledRmsVertexDistanceMeters": 0.00013224799719257967,
+      "maximumMuzzleOriginDistanceMeters": 5.789666387391086e-06,
+      "maximumWitnessRowId": "Jump::mid-01"
+    },
+    {
+      "clip": "Dash",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 0.00020963345866919714,
+      "maximumRowRmsVertexDistanceMeters": 4.8748725128762586e-05,
+      "pooledRmsVertexDistanceMeters": 1.298510250520866e-05,
+      "maximumMuzzleOriginDistanceMeters": 1.8631011645064983e-05,
+      "maximumWitnessRowId": "Dash::mid-02"
+    },
+    {
+      "clip": "DashToIdle",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 9.166488887178961e-06,
+      "maximumRowRmsVertexDistanceMeters": 3.1845868820703855e-06,
+      "pooledRmsVertexDistanceMeters": 1.1092997907209299e-06,
+      "maximumMuzzleOriginDistanceMeters": 2.7210550210718846e-06,
+      "maximumWitnessRowId": "DashToIdle::mid-02"
+    },
+    {
+      "clip": "Idle",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 6.055515822035012e-07,
+      "maximumRowRmsVertexDistanceMeters": 1.7567996435731804e-07,
+      "pooledRmsVertexDistanceMeters": 1.46364293523222e-07,
+      "maximumMuzzleOriginDistanceMeters": 1.9490233522368793e-07,
+      "maximumWitnessRowId": "Idle::mid-00"
+    },
+    {
+      "clip": "DashToFall",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 1.5070391181959512e-05,
+      "maximumRowRmsVertexDistanceMeters": 6.804718668524831e-06,
+      "pooledRmsVertexDistanceMeters": 2.122262850324212e-06,
+      "maximumMuzzleOriginDistanceMeters": 5.43354398387174e-07,
+      "maximumWitnessRowId": "DashToFall::mid-03"
+    },
+    {
+      "clip": "AirLand",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 1.1330743925779753e-05,
+      "maximumRowRmsVertexDistanceMeters": 3.0980677004857727e-06,
+      "pooledRmsVertexDistanceMeters": 8.810783891342254e-07,
+      "maximumMuzzleOriginDistanceMeters": 5.781502628720991e-07,
+      "maximumWitnessRowId": "AirLand::mid-02"
+    },
+    {
+      "clip": "Shoot",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 0.04015767560807953,
+      "maximumRowRmsVertexDistanceMeters": 0.005198419222669988,
+      "pooledRmsVertexDistanceMeters": 0.002133574979398746,
+      "maximumMuzzleOriginDistanceMeters": 0.03800882415060692,
+      "maximumWitnessRowId": "Shoot::mid-02"
+    },
+    {
+      "clip": "Fall",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 4.950515373164655e-07,
+      "maximumRowRmsVertexDistanceMeters": 1.888722277545148e-07,
+      "pooledRmsVertexDistanceMeters": 1.6710271892210926e-07,
+      "maximumMuzzleOriginDistanceMeters": 1.7305451680188347e-07,
+      "maximumWitnessRowId": "Fall::mid-00"
+    },
+    {
+      "clip": "Land",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 7.220965254811892e-07,
+      "maximumRowRmsVertexDistanceMeters": 2.2939897320793487e-07,
+      "pooledRmsVertexDistanceMeters": 1.6544690957460312e-07,
+      "maximumMuzzleOriginDistanceMeters": 2.0918035951026456e-07,
+      "maximumWitnessRowId": "Land::mid-15"
+    }
+  ],
+  "rowAuditDigest": "0e825a5c377b535b2e6f8611402b88096541aeb3951c176ec2c416e7be1b3127",
+  "maximumVertex": {
+    "rowId": "Shoot::mid-02",
+    "maxMeters": 0.04015767560807953,
+    "rmsMeters": 0.005198419222669988,
+    "sumSquaredMeters2": 0.18462497841671688,
+    "maxAbsComponentMeters": 0.03399646897417741,
+    "witnessGlobalOrdinal": 3934,
+    "exactMaximumTieCount": 3,
+    "socketOriginMeters": 0.03800882415060692
+  },
+  "maximumSocketOriginMeters": 0.03800882415060692,
+  "maximumBpyClockResidualSeconds": 4.6748741100444136e-08,
+  "rowAudit": [
+    {
+      "rowId": "Pose_Check::start",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.1492948264856688e-07,
+      "sumSquaredMeters2": 9.024242582811694e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-00",
+      "maxMeters": 3.107094900632541e-07,
+      "rmsMeters": 1.2237234857101802e-07,
+      "sumSquaredMeters2": 1.02309143258783e-10,
+      "maxAbsComponentMeters": 2.882280476512733e-07,
+      "witnessGlobalOrdinal": 1440,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 7.919238511167647e-08
+    },
+    {
+      "rowId": "Pose_Check::mid-01",
+      "maxMeters": 9.097497526605972e-07,
+      "rmsMeters": 1.935398693415664e-07,
+      "sumSquaredMeters2": 2.559108767610961e-10,
+      "maxAbsComponentMeters": 8.731173981590956e-07,
+      "witnessGlobalOrdinal": 3937,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 9.107915173444495e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-02",
+      "maxMeters": 1.4530090951341558e-06,
+      "rmsMeters": 2.4711110374425045e-07,
+      "sumSquaredMeters2": 4.1718854836016995e-10,
+      "maxAbsComponentMeters": 1.1940054452930227e-06,
+      "witnessGlobalOrdinal": 3940,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.476430536745955e-06
+    },
+    {
+      "rowId": "Pose_Check::mid-03",
+      "maxMeters": 6.448972455272715e-07,
+      "rmsMeters": 1.5300543521652052e-07,
+      "sumSquaredMeters2": 1.5994165102200416e-10,
+      "maxAbsComponentMeters": 5.89796583794211e-07,
+      "witnessGlobalOrdinal": 3937,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 5.2168487534005e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-04",
+      "maxMeters": 3.518941235537554e-07,
+      "rmsMeters": 1.439522831552397e-07,
+      "sumSquaredMeters2": 1.4157447912854233e-10,
+      "maxAbsComponentMeters": 3.295810067083238e-07,
+      "witnessGlobalOrdinal": 5564,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 8.272363268514503e-08
+    },
+    {
+      "rowId": "Pose_Check::mid-05",
+      "maxMeters": 6.63504096266095e-06,
+      "rmsMeters": 1.3885985319201603e-06,
+      "sumSquaredMeters2": 1.3173502591636831e-08,
+      "maxAbsComponentMeters": 6.624676683678055e-06,
+      "witnessGlobalOrdinal": 1310,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.0630498463812501e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-06",
+      "maxMeters": 4.1761459705491923e-05,
+      "rmsMeters": 1.1239383815163337e-05,
+      "sumSquaredMeters2": 8.630438500564037e-07,
+      "maxAbsComponentMeters": 4.168317016076638e-05,
+      "witnessGlobalOrdinal": 5160,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.379686019679404e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-07",
+      "maxMeters": 7.479786403698406e-05,
+      "rmsMeters": 2.2673112514080865e-05,
+      "sumSquaredMeters2": 3.5121264523123955e-06,
+      "maxAbsComponentMeters": 7.437096871562576e-05,
+      "witnessGlobalOrdinal": 1334,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.782041279780931e-06
+    },
+    {
+      "rowId": "Pose_Check::mid-08",
+      "maxMeters": 4.1207088250496275e-07,
+      "rmsMeters": 1.4930093690799306e-07,
+      "sumSquaredMeters2": 1.5229053901128213e-10,
+      "maxAbsComponentMeters": 3.959425567412467e-07,
+      "witnessGlobalOrdinal": 5454,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 5.322775153719424e-08
+    },
+    {
+      "rowId": "Pose_Check::mid-09",
+      "maxMeters": 2.211445821076457e-05,
+      "rmsMeters": 4.862401000068103e-06,
+      "sumSquaredMeters2": 1.6152858989268517e-07,
+      "maxAbsComponentMeters": 2.1473696275302323e-05,
+      "witnessGlobalOrdinal": 5278,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.6160954559537464e-06
+    },
+    {
+      "rowId": "Pose_Check::mid-10",
+      "maxMeters": 3.8526259236512096e-05,
+      "rmsMeters": 1.0194603489830689e-05,
+      "sumSquaredMeters2": 7.100493522311785e-07,
+      "maxAbsComponentMeters": 3.5095166769055774e-05,
+      "witnessGlobalOrdinal": 1328,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.5832000563913693e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-11",
+      "maxMeters": 3.6830111668909964e-05,
+      "rmsMeters": 9.737671585402787e-06,
+      "sumSquaredMeters2": 6.478255976880587e-07,
+      "maxAbsComponentMeters": 3.316422008331488e-05,
+      "witnessGlobalOrdinal": 1328,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.343750304420158e-08
+    },
+    {
+      "rowId": "Pose_Check::mid-12",
+      "maxMeters": 2.0853097095556728e-05,
+      "rmsMeters": 5.5415617099276564e-06,
+      "sumSquaredMeters2": 2.0980324705548498e-07,
+      "maxAbsComponentMeters": 1.9301671748434e-05,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 7.43924992136064e-08
+    },
+    {
+      "rowId": "Pose_Check::mid-13",
+      "maxMeters": 1.3528740982321926e-05,
+      "rmsMeters": 3.865062811417944e-06,
+      "sumSquaredMeters2": 1.0206127038335925e-07,
+      "maxAbsComponentMeters": 1.3509194189992302e-05,
+      "witnessGlobalOrdinal": 1316,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.071326077591856e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-14",
+      "maxMeters": 9.875090423893897e-06,
+      "rmsMeters": 2.8586985078664262e-06,
+      "sumSquaredMeters2": 5.583217770945267e-08,
+      "maxAbsComponentMeters": 9.671295614410713e-06,
+      "witnessGlobalOrdinal": 1328,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.6325494764609522e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-15",
+      "maxMeters": 2.8925059626939252e-05,
+      "rmsMeters": 1.0373537617802317e-05,
+      "sumSquaredMeters2": 7.351934514607812e-07,
+      "maxAbsComponentMeters": 2.8262442521617692e-05,
+      "witnessGlobalOrdinal": 1340,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.5307745259774076e-07
+    },
+    {
+      "rowId": "Pose_Check::mid-16",
+      "maxMeters": 2.9716638799743386e-05,
+      "rmsMeters": 9.496147736859405e-06,
+      "sumSquaredMeters2": 6.160880468126564e-07,
+      "maxAbsComponentMeters": 2.9709285198180335e-05,
+      "witnessGlobalOrdinal": 1374,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.4675349227320587e-07
+    },
+    {
+      "rowId": "Pose_Check::end",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0655598682374558e-07,
+      "sumSquaredMeters2": 7.757174633677467e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "Run::start",
+      "maxMeters": 4.3128769915235657e-07,
+      "rmsMeters": 2.129816442971958e-07,
+      "sumSquaredMeters2": 3.099075872770944e-10,
+      "maxAbsComponentMeters": 3.6985690332613785e-07,
+      "witnessGlobalOrdinal": 5169,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.3878428699202925e-07
+    },
+    {
+      "rowId": "Run::mid-00",
+      "maxMeters": 3.0113744842603046e-05,
+      "rmsMeters": 6.78147585657259e-06,
+      "sumSquaredMeters2": 3.141928498676681e-07,
+      "maxAbsComponentMeters": 1.9626347741996675e-05,
+      "witnessGlobalOrdinal": 1337,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.9755977813296288e-07
+    },
+    {
+      "rowId": "Run::mid-01",
+      "maxMeters": 3.99504817267883e-05,
+      "rmsMeters": 1.2497900749129413e-05,
+      "sumSquaredMeters2": 1.0671414780589315e-06,
+      "maxAbsComponentMeters": 3.891568754071928e-05,
+      "witnessGlobalOrdinal": 1295,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.131578147567604e-07
+    },
+    {
+      "rowId": "Run::mid-02",
+      "maxMeters": 0.0004417582684326997,
+      "rmsMeters": 0.00010634788036996573,
+      "sumSquaredMeters2": 7.726904317554878e-05,
+      "maxAbsComponentMeters": 0.0003042382372313579,
+      "witnessGlobalOrdinal": 1289,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.1613919989325535e-07
+    },
+    {
+      "rowId": "Run::mid-03",
+      "maxMeters": 3.273653629868711e-05,
+      "rmsMeters": 7.79712799337586e-06,
+      "sumSquaredMeters2": 4.1535284018482386e-07,
+      "maxAbsComponentMeters": 3.090964164842447e-05,
+      "witnessGlobalOrdinal": 1322,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.9710234761594004e-07
+    },
+    {
+      "rowId": "Run::mid-04",
+      "maxMeters": 1.9107584550935748e-05,
+      "rmsMeters": 3.955654642171501e-06,
+      "sumSquaredMeters2": 1.069016953240443e-07,
+      "maxAbsComponentMeters": 1.7837726748459737e-05,
+      "witnessGlobalOrdinal": 1316,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.1508308984698964e-07
+    },
+    {
+      "rowId": "Run::mid-05",
+      "maxMeters": 9.576510385510833e-05,
+      "rmsMeters": 1.8665607620847516e-05,
+      "sumSquaredMeters2": 2.3803023304683716e-06,
+      "maxAbsComponentMeters": 8.176444149032847e-05,
+      "witnessGlobalOrdinal": 1316,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.789554110435489e-07
+    },
+    {
+      "rowId": "Run::mid-06",
+      "maxMeters": 4.8158143747242376e-05,
+      "rmsMeters": 1.0385546476990633e-05,
+      "sumSquaredMeters2": 7.368966206750047e-07,
+      "maxAbsComponentMeters": 4.634664338298844e-05,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.863700834672284e-07
+    },
+    {
+      "rowId": "Run::mid-07",
+      "maxMeters": 6.332547072305285e-06,
+      "rmsMeters": 1.4062563444591808e-06,
+      "sumSquaredMeters2": 1.3510668784058161e-08,
+      "maxAbsComponentMeters": 5.7679317158609855e-06,
+      "witnessGlobalOrdinal": 689,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.5282390353291045e-07
+    },
+    {
+      "rowId": "Run::mid-08",
+      "maxMeters": 5.351126739202041e-07,
+      "rmsMeters": 2.1700110934747687e-07,
+      "sumSquaredMeters2": 3.2171533732129933e-10,
+      "maxAbsComponentMeters": 4.0269222850719544e-07,
+      "witnessGlobalOrdinal": 4621,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 8.84487908465984e-08
+    },
+    {
+      "rowId": "Run::mid-09",
+      "maxMeters": 2.034630807715161e-05,
+      "rmsMeters": 5.616783931237587e-06,
+      "sumSquaredMeters2": 2.1553772414078626e-07,
+      "maxAbsComponentMeters": 1.7620635646309335e-05,
+      "witnessGlobalOrdinal": 689,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.3089140601916449e-07
+    },
+    {
+      "rowId": "Run::mid-10",
+      "maxMeters": 0.0002854802463121967,
+      "rmsMeters": 6.844248516890915e-05,
+      "sumSquaredMeters2": 3.200364163829026e-05,
+      "maxAbsComponentMeters": 0.0002346167993991788,
+      "witnessGlobalOrdinal": 668,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.7813319903012696e-07
+    },
+    {
+      "rowId": "Run::mid-11",
+      "maxMeters": 3.961278511320336e-05,
+      "rmsMeters": 9.436849134024365e-06,
+      "sumSquaredMeters2": 6.084177586231942e-07,
+      "maxAbsComponentMeters": 3.749967965904766e-05,
+      "witnessGlobalOrdinal": 4742,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 3.758887419765042e-07
+    },
+    {
+      "rowId": "Run::mid-12",
+      "maxMeters": 1.7650971820694713e-05,
+      "rmsMeters": 3.758331523891719e-06,
+      "sumSquaredMeters2": 9.650238152264342e-08,
+      "maxAbsComponentMeters": 1.680655564584299e-05,
+      "witnessGlobalOrdinal": 707,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.3741197718966712e-07
+    },
+    {
+      "rowId": "Run::mid-13",
+      "maxMeters": 3.3417643684617735e-05,
+      "rmsMeters": 6.687361278859133e-06,
+      "sumSquaredMeters2": 3.0553251157106184e-07,
+      "maxAbsComponentMeters": 2.965960257861333e-05,
+      "witnessGlobalOrdinal": 680,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.4002384258434957e-07
+    },
+    {
+      "rowId": "Run::mid-14",
+      "maxMeters": 0.00012611225687588916,
+      "rmsMeters": 2.7313711936712553e-05,
+      "sumSquaredMeters2": 5.096937489892028e-06,
+      "maxAbsComponentMeters": 0.00011565704713045744,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.8467597331027953e-07
+    },
+    {
+      "rowId": "Run::mid-15",
+      "maxMeters": 1.5984334874694253e-05,
+      "rmsMeters": 3.4446816488743342e-06,
+      "sumSquaredMeters2": 8.106736191540982e-08,
+      "maxAbsComponentMeters": 1.5248705489079306e-05,
+      "witnessGlobalOrdinal": 1334,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8278923731125565e-07
+    },
+    {
+      "rowId": "Run::mid-16",
+      "maxMeters": 3.3541987480067946e-06,
+      "rmsMeters": 7.899680988364672e-07,
+      "sumSquaredMeters2": 4.263506847928994e-09,
+      "maxAbsComponentMeters": 2.907403483243254e-06,
+      "witnessGlobalOrdinal": 1337,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.2140117714353817e-07
+    },
+    {
+      "rowId": "Run::end",
+      "maxMeters": 4.852538902571178e-07,
+      "rmsMeters": 2.1327082391988196e-07,
+      "sumSquaredMeters2": 3.107497236998989e-10,
+      "maxAbsComponentMeters": 4.754559634889688e-07,
+      "witnessGlobalOrdinal": 1443,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 8.77945618459794e-08
+    },
+    {
+      "rowId": "Jump::start",
+      "maxMeters": 2.516255384849679e-07,
+      "rmsMeters": 1.199108849977396e-07,
+      "sumSquaredMeters2": 9.823473416930977e-11,
+      "maxAbsComponentMeters": 2.4798358035094115e-07,
+      "witnessGlobalOrdinal": 4678,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "Jump::mid-00",
+      "maxMeters": 0.0007438249110344107,
+      "rmsMeters": 0.00020177318570505025,
+      "sumSquaredMeters2": 0.000278147242984066,
+      "maxAbsComponentMeters": 0.0007339509258444815,
+      "witnessGlobalOrdinal": 4639,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.5362754347781034e-07
+    },
+    {
+      "rowId": "Jump::mid-01",
+      "maxMeters": 0.001856859981300424,
+      "rmsMeters": 0.00047128040247939397,
+      "sumSquaredMeters2": 0.0015174228477441054,
+      "maxAbsComponentMeters": 0.0018229029843085665,
+      "witnessGlobalOrdinal": 698,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 5.789666387391086e-06
+    },
+    {
+      "rowId": "Jump::mid-02",
+      "maxMeters": 0.0002602055265672597,
+      "rmsMeters": 7.475344021910758e-05,
+      "sumSquaredMeters2": 3.817774086561043e-05,
+      "maxAbsComponentMeters": 0.00025025975264680866,
+      "witnessGlobalOrdinal": 4612,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.0231166523443427e-06
+    },
+    {
+      "rowId": "Jump::mid-03",
+      "maxMeters": 0.00019934743965712128,
+      "rmsMeters": 5.5753489170764814e-05,
+      "sumSquaredMeters2": 2.1236941021810074e-05,
+      "maxAbsComponentMeters": 0.00018075360143388064,
+      "witnessGlobalOrdinal": 3223,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.4706755159009404e-06
+    },
+    {
+      "rowId": "Jump::mid-04",
+      "maxMeters": 0.0004603845636850771,
+      "rmsMeters": 0.00015126490607508212,
+      "sumSquaredMeters2": 0.00015632348260526016,
+      "maxAbsComponentMeters": 0.0003991382178601399,
+      "witnessGlobalOrdinal": 3238,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.3010864016478343e-07
+    },
+    {
+      "rowId": "Jump::mid-05",
+      "maxMeters": 0.0001549984483561149,
+      "rmsMeters": 5.161526366678775e-05,
+      "sumSquaredMeters2": 1.8201373349254277e-05,
+      "maxAbsComponentMeters": 0.00014829299802443519,
+      "witnessGlobalOrdinal": 707,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 9.236782368701311e-08
+    },
+    {
+      "rowId": "Jump::mid-06",
+      "maxMeters": 0.0004788854339376599,
+      "rmsMeters": 0.00015791065279728954,
+      "sumSquaredMeters2": 0.0001703612097912294,
+      "maxAbsComponentMeters": 0.00046657040308728526,
+      "witnessGlobalOrdinal": 707,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.3952893149321177e-07
+    },
+    {
+      "rowId": "Jump::mid-07",
+      "maxMeters": 4.825261655879709e-05,
+      "rmsMeters": 1.6010770856929494e-05,
+      "sumSquaredMeters2": 1.7513475604149587e-06,
+      "maxAbsComponentMeters": 4.731454372863819e-05,
+      "witnessGlobalOrdinal": 446,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 4.243759664306949e-08
+    },
+    {
+      "rowId": "Jump::mid-08",
+      "maxMeters": 3.8807012674037486e-07,
+      "rmsMeters": 2.0160303291347915e-07,
+      "sumSquaredMeters2": 2.7767832463556806e-10,
+      "maxAbsComponentMeters": 3.551654098599144e-07,
+      "witnessGlobalOrdinal": 1100,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.780324848163626e-08
+    },
+    {
+      "rowId": "Jump::mid-09",
+      "maxMeters": 0.00020068509369064656,
+      "rmsMeters": 7.017401407951697e-05,
+      "sumSquaredMeters2": 3.3643447865884295e-05,
+      "maxAbsComponentMeters": 0.0001964213544067145,
+      "witnessGlobalOrdinal": 443,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.5005129940627377e-08
+    },
+    {
+      "rowId": "Jump::mid-10",
+      "maxMeters": 0.0001940908989882292,
+      "rmsMeters": 3.869825895870643e-05,
+      "sumSquaredMeters2": 1.023129744364462e-05,
+      "maxAbsComponentMeters": 0.0001741979727303833,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 8.766021916773633e-08
+    },
+    {
+      "rowId": "Jump::mid-11",
+      "maxMeters": 6.63486639950754e-05,
+      "rmsMeters": 1.368089738079479e-05,
+      "sumSquaredMeters2": 1.2787246238786995e-06,
+      "maxAbsComponentMeters": 5.720388014471278e-05,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 8.903590022682018e-08
+    },
+    {
+      "rowId": "Jump::mid-12",
+      "maxMeters": 0.00021622834415722524,
+      "rmsMeters": 4.4656464594720525e-05,
+      "sumSquaredMeters2": 1.3624373239239974e-05,
+      "maxAbsComponentMeters": 0.0001910679187680231,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 8.523459485852957e-08
+    },
+    {
+      "rowId": "Jump::mid-13",
+      "maxMeters": 3.67659793390881e-06,
+      "rmsMeters": 7.254070543921464e-07,
+      "sumSquaredMeters2": 3.595103575646836e-09,
+      "maxAbsComponentMeters": 3.5500344057470823e-06,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 7.305812656345445e-08
+    },
+    {
+      "rowId": "Jump::mid-14",
+      "maxMeters": 4.232390990991338e-05,
+      "rmsMeters": 8.800405878998573e-06,
+      "sumSquaredMeters2": 5.291188853150896e-07,
+      "maxAbsComponentMeters": 3.801701062849938e-05,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.3657625006759037e-08
+    },
+    {
+      "rowId": "Jump::mid-15",
+      "maxMeters": 0.00017803581328475557,
+      "rmsMeters": 3.692692173858489e-05,
+      "sumSquaredMeters2": 9.316098455366302e-06,
+      "maxAbsComponentMeters": 0.00016000021387441166,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.3636251318959805e-07
+    },
+    {
+      "rowId": "Jump::mid-16",
+      "maxMeters": 1.0158056623467733e-05,
+      "rmsMeters": 2.159385766107348e-06,
+      "sumSquaredMeters2": 3.1857253131075467e-08,
+      "maxAbsComponentMeters": 9.316417786287001e-06,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 7.816079025388228e-08
+    },
+    {
+      "rowId": "Jump::end",
+      "maxMeters": 3.96029336712573e-07,
+      "rmsMeters": 1.685075649598647e-07,
+      "sumSquaredMeters2": 1.93993269833539e-10,
+      "maxAbsComponentMeters": 3.524100733454105e-07,
+      "witnessGlobalOrdinal": 5375,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.2410529356825147e-07
+    },
+    {
+      "rowId": "Dash::start",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0655598682374558e-07,
+      "sumSquaredMeters2": 7.757174633677467e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "Dash::mid-00",
+      "maxMeters": 5.336773151452013e-05,
+      "rmsMeters": 1.5190412156919624e-05,
+      "sumSquaredMeters2": 1.5764745820681292e-06,
+      "maxAbsComponentMeters": 5.1565767342517596e-05,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 7.224541039203696e-06
+    },
+    {
+      "rowId": "Dash::mid-01",
+      "maxMeters": 9.878480130139425e-05,
+      "rmsMeters": 2.4147777900697245e-05,
+      "sumSquaredMeters2": 3.9838428929628605e-06,
+      "maxAbsComponentMeters": 8.431194963283428e-05,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 9.718157829719418e-06
+    },
+    {
+      "rowId": "Dash::mid-02",
+      "maxMeters": 0.00020963345866919714,
+      "rmsMeters": 4.8748725128762586e-05,
+      "sumSquaredMeters2": 1.6235825793875358e-05,
+      "maxAbsComponentMeters": 0.00015293748042680133,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8631011645064983e-05
+    },
+    {
+      "rowId": "Dash::mid-03",
+      "maxMeters": 3.552668186823337e-06,
+      "rmsMeters": 1.4079976859921221e-06,
+      "sumSquaredMeters2": 1.3544149529042652e-08,
+      "maxAbsComponentMeters": 3.1977881673750375e-06,
+      "witnessGlobalOrdinal": 5172,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.4584204425731007e-07
+    },
+    {
+      "rowId": "Dash::mid-04",
+      "maxMeters": 6.071334955295076e-06,
+      "rmsMeters": 2.515086758160127e-06,
+      "sumSquaredMeters2": 4.321691869212675e-08,
+      "maxAbsComponentMeters": 5.587282796731818e-06,
+      "witnessGlobalOrdinal": 698,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.1068424493659574e-07
+    },
+    {
+      "rowId": "Dash::mid-05",
+      "maxMeters": 5.125887451409503e-06,
+      "rmsMeters": 2.104287558983223e-06,
+      "sumSquaredMeters2": 3.0252274526251214e-08,
+      "maxAbsComponentMeters": 4.575618378188651e-06,
+      "witnessGlobalOrdinal": 698,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 4.1831556410140197e-07
+    },
+    {
+      "rowId": "Dash::mid-06",
+      "maxMeters": 5.886009153005204e-07,
+      "rmsMeters": 2.4577586987824184e-07,
+      "sumSquaredMeters2": 4.12692276760825e-10,
+      "maxAbsComponentMeters": 5.742198614377969e-07,
+      "witnessGlobalOrdinal": 6260,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.2317677373138882e-07
+    },
+    {
+      "rowId": "Dash::mid-07",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-08",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-09",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-10",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-11",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-12",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-13",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-14",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-15",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::mid-16",
+      "maxMeters": 4.768167660700408e-07,
+      "rmsMeters": 2.2367403922993133e-07,
+      "sumSquaredMeters2": 3.4180547803935727e-10,
+      "maxAbsComponentMeters": 4.032954474819661e-07,
+      "witnessGlobalOrdinal": 1319,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1795448460336337e-07
+    },
+    {
+      "rowId": "Dash::end",
+      "maxMeters": 4.5314616741084435e-07,
+      "rmsMeters": 1.861394533291731e-07,
+      "sumSquaredMeters2": 2.367144260573891e-10,
+      "maxAbsComponentMeters": 3.719519891531853e-07,
+      "witnessGlobalOrdinal": 1316,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.7454144991824024e-07
+    },
+    {
+      "rowId": "DashToIdle::start",
+      "maxMeters": 4.5314616741084435e-07,
+      "rmsMeters": 1.861394533291731e-07,
+      "sumSquaredMeters2": 2.367144260573891e-10,
+      "maxAbsComponentMeters": 3.719519891531853e-07,
+      "witnessGlobalOrdinal": 1316,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.7454144991824024e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-00",
+      "maxMeters": 3.680265858220573e-07,
+      "rmsMeters": 1.8994961050473943e-07,
+      "sumSquaredMeters2": 2.4650439815512397e-10,
+      "maxAbsComponentMeters": 3.075445283995393e-07,
+      "witnessGlobalOrdinal": 4630,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8273025644428373e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-01",
+      "maxMeters": 3.0181629142476548e-06,
+      "rmsMeters": 1.0666069851996053e-06,
+      "sumSquaredMeters2": 7.77242794870887e-09,
+      "maxAbsComponentMeters": 2.4621660417167845e-06,
+      "witnessGlobalOrdinal": 1810,
+      "exactMaximumTieCount": 8,
+      "socketOriginMeters": 9.707232052114951e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-02",
+      "maxMeters": 9.166488887178961e-06,
+      "rmsMeters": 3.1845868820703855e-06,
+      "sumSquaredMeters2": 6.928736753979505e-08,
+      "maxAbsComponentMeters": 8.016693610279901e-06,
+      "witnessGlobalOrdinal": 1810,
+      "exactMaximumTieCount": 8,
+      "socketOriginMeters": 2.7210550210718846e-06
+    },
+    {
+      "rowId": "DashToIdle::mid-03",
+      "maxMeters": 8.59717141611383e-06,
+      "rmsMeters": 3.1498760519899026e-06,
+      "sumSquaredMeters2": 6.778518518428935e-08,
+      "maxAbsComponentMeters": 8.174607286581814e-06,
+      "witnessGlobalOrdinal": 1810,
+      "exactMaximumTieCount": 8,
+      "socketOriginMeters": 2.4571854930802095e-06
+    },
+    {
+      "rowId": "DashToIdle::mid-04",
+      "maxMeters": 3.0180656613404816e-06,
+      "rmsMeters": 1.203104938757349e-06,
+      "sumSquaredMeters2": 9.889056924701e-09,
+      "maxAbsComponentMeters": 2.966893140388116e-06,
+      "witnessGlobalOrdinal": 1094,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 4.864637531189383e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-05",
+      "maxMeters": 1.680392959749789e-06,
+      "rmsMeters": 4.6021030793159835e-07,
+      "sumSquaredMeters2": 1.4469733800610248e-09,
+      "maxAbsComponentMeters": 1.616707692782271e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.4810321253964703e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-06",
+      "maxMeters": 1.3489593527036303e-06,
+      "rmsMeters": 3.150462346040967e-07,
+      "sumSquaredMeters2": 6.781042157379159e-10,
+      "maxAbsComponentMeters": 9.751114741218814e-07,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.5628073370358562e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-07",
+      "maxMeters": 8.280741086077311e-07,
+      "rmsMeters": 2.152580386025435e-07,
+      "sumSquaredMeters2": 3.1656771038635234e-10,
+      "maxAbsComponentMeters": 6.1974613951854e-07,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 9.462073541752198e-08
+    },
+    {
+      "rowId": "DashToIdle::mid-08",
+      "maxMeters": 3.741921398608023e-07,
+      "rmsMeters": 1.2384121228741612e-07,
+      "sumSquaredMeters2": 1.0477996452110081e-10,
+      "maxAbsComponentMeters": 3.530816032881745e-07,
+      "witnessGlobalOrdinal": 5348,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.1490483042252142e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-09",
+      "maxMeters": 7.479875083515639e-07,
+      "rmsMeters": 2.3075732811182432e-07,
+      "sumSquaredMeters2": 3.6379678866896925e-10,
+      "maxAbsComponentMeters": 6.880358809635556e-07,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.7914026613980007e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-10",
+      "maxMeters": 9.551520399057232e-07,
+      "rmsMeters": 2.4779797348458436e-07,
+      "sumSquaredMeters2": 4.195110052500722e-10,
+      "maxAbsComponentMeters": 9.119895978959569e-07,
+      "witnessGlobalOrdinal": 1328,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.527148874355399e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-11",
+      "maxMeters": 7.257677151756773e-07,
+      "rmsMeters": 2.1706607489035182e-07,
+      "sumSquaredMeters2": 3.219079956922518e-10,
+      "maxAbsComponentMeters": 6.853893194727623e-07,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.795029259808995e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-12",
+      "maxMeters": 5.625923318176918e-07,
+      "rmsMeters": 1.713504505041683e-07,
+      "sumSquaredMeters2": 2.0059419409868912e-10,
+      "maxAbsComponentMeters": 5.62568394590901e-07,
+      "witnessGlobalOrdinal": 5254,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.377729256879113e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-13",
+      "maxMeters": 4.1460824569511157e-07,
+      "rmsMeters": 1.4801079669253436e-07,
+      "sumSquaredMeters2": 1.4966996264540132e-10,
+      "maxAbsComponentMeters": 3.954183913634779e-07,
+      "witnessGlobalOrdinal": 1431,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.5133557444420987e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-14",
+      "maxMeters": 2.8228691185149876e-07,
+      "rmsMeters": 1.1057513260345008e-07,
+      "sumSquaredMeters2": 8.353390718024853e-11,
+      "maxAbsComponentMeters": 2.7648942757529937e-07,
+      "witnessGlobalOrdinal": 789,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 6.621546848344282e-08
+    },
+    {
+      "rowId": "DashToIdle::mid-15",
+      "maxMeters": 4.083436877447992e-07,
+      "rmsMeters": 1.3949198811672127e-07,
+      "sumSquaredMeters2": 1.329371567634976e-10,
+      "maxAbsComponentMeters": 3.955049507897712e-07,
+      "witnessGlobalOrdinal": 1516,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.2336632833991977e-07
+    },
+    {
+      "rowId": "DashToIdle::mid-16",
+      "maxMeters": 4.7651985335949797e-07,
+      "rmsMeters": 1.8006392558457988e-07,
+      "sumSquaredMeters2": 2.2151405417261977e-10,
+      "maxAbsComponentMeters": 4.739658230334953e-07,
+      "witnessGlobalOrdinal": 3843,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.0094136602900121e-07
+    },
+    {
+      "rowId": "DashToIdle::end",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0655598682374558e-07,
+      "sumSquaredMeters2": 7.757174633677467e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "Idle::start",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0655598682374558e-07,
+      "sumSquaredMeters2": 7.757174633677467e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "Idle::mid-00",
+      "maxMeters": 6.055515822035012e-07,
+      "rmsMeters": 1.7566895341222655e-07,
+      "sumSquaredMeters2": 2.1083265871021405e-10,
+      "maxAbsComponentMeters": 5.948061760907564e-07,
+      "witnessGlobalOrdinal": 6284,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.7876373082400948e-07
+    },
+    {
+      "rowId": "Idle::mid-01",
+      "maxMeters": 3.425605825552812e-07,
+      "rmsMeters": 1.2821257554624398e-07,
+      "sumSquaredMeters2": 1.1230758965667144e-10,
+      "maxAbsComponentMeters": 3.34435182214321e-07,
+      "witnessGlobalOrdinal": 5442,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.6390487145669943e-07
+    },
+    {
+      "rowId": "Idle::mid-02",
+      "maxMeters": 3.191834431928541e-07,
+      "rmsMeters": 1.1103011281161054e-07,
+      "sumSquaredMeters2": 8.422275041695162e-11,
+      "maxAbsComponentMeters": 3.117992006806958e-07,
+      "witnessGlobalOrdinal": 5406,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.629081547410373e-07
+    },
+    {
+      "rowId": "Idle::mid-03",
+      "maxMeters": 5.364394610547802e-07,
+      "rmsMeters": 1.512201298989255e-07,
+      "sumSquaredMeters2": 1.5623094915517847e-10,
+      "maxAbsComponentMeters": 5.219421197466545e-07,
+      "witnessGlobalOrdinal": 1516,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.4063528285260495e-07
+    },
+    {
+      "rowId": "Idle::mid-04",
+      "maxMeters": 3.58623442593397e-07,
+      "rmsMeters": 1.1906401563804225e-07,
+      "sumSquaredMeters2": 9.685207044925597e-11,
+      "maxAbsComponentMeters": 3.4814577265507296e-07,
+      "witnessGlobalOrdinal": 1478,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.648511413390457e-07
+    },
+    {
+      "rowId": "Idle::mid-05",
+      "maxMeters": 5.929792522173144e-07,
+      "rmsMeters": 1.671059169568562e-07,
+      "sumSquaredMeters2": 1.907794152769674e-10,
+      "maxAbsComponentMeters": 5.762256238828201e-07,
+      "witnessGlobalOrdinal": 1443,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8681061324106236e-07
+    },
+    {
+      "rowId": "Idle::mid-06",
+      "maxMeters": 5.553574382301933e-07,
+      "rmsMeters": 1.5144475484322654e-07,
+      "sumSquaredMeters2": 1.566954300733947e-10,
+      "maxAbsComponentMeters": 5.459420695519412e-07,
+      "witnessGlobalOrdinal": 1564,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.3626663643938896e-07
+    },
+    {
+      "rowId": "Idle::mid-07",
+      "maxMeters": 5.887651854139746e-07,
+      "rmsMeters": 1.6271237906902133e-07,
+      "sumSquaredMeters2": 1.8087937464131966e-10,
+      "maxAbsComponentMeters": 5.876004036675653e-07,
+      "witnessGlobalOrdinal": 1501,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.6641389323142277e-07
+    },
+    {
+      "rowId": "Idle::mid-08",
+      "maxMeters": 5.515701203690829e-07,
+      "rmsMeters": 1.6714034573233913e-07,
+      "sumSquaredMeters2": 1.9085803581186468e-10,
+      "maxAbsComponentMeters": 5.425468800890343e-07,
+      "witnessGlobalOrdinal": 5454,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.9490233522368793e-07
+    },
+    {
+      "rowId": "Idle::mid-09",
+      "maxMeters": 5.88782465352716e-07,
+      "rmsMeters": 1.6265577682490472e-07,
+      "sumSquaredMeters2": 1.8075355265019426e-10,
+      "maxAbsComponentMeters": 5.874797495142303e-07,
+      "witnessGlobalOrdinal": 1501,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.6779605563853043e-07
+    },
+    {
+      "rowId": "Idle::mid-10",
+      "maxMeters": 5.559874254537433e-07,
+      "rmsMeters": 1.5184303375069627e-07,
+      "sumSquaredMeters2": 1.5752068873133824e-10,
+      "maxAbsComponentMeters": 5.45775120430747e-07,
+      "witnessGlobalOrdinal": 1564,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.358540968508838e-07
+    },
+    {
+      "rowId": "Idle::mid-11",
+      "maxMeters": 4.793887487314181e-07,
+      "rmsMeters": 1.5065306723101585e-07,
+      "sumSquaredMeters2": 1.5506144042288387e-10,
+      "maxAbsComponentMeters": 4.6176028889455267e-07,
+      "witnessGlobalOrdinal": 1478,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.8706904304506198e-07
+    },
+    {
+      "rowId": "Idle::mid-12",
+      "maxMeters": 5.134452089401665e-07,
+      "rmsMeters": 1.50244401900413e-07,
+      "sumSquaredMeters2": 1.5422133422608443e-10,
+      "maxAbsComponentMeters": 5.011598136483997e-07,
+      "witnessGlobalOrdinal": 6256,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.520591185760023e-07
+    },
+    {
+      "rowId": "Idle::mid-13",
+      "maxMeters": 5.313703821728212e-07,
+      "rmsMeters": 1.477010815592618e-07,
+      "sumSquaredMeters2": 1.490442440614756e-10,
+      "maxAbsComponentMeters": 5.204663771074536e-07,
+      "witnessGlobalOrdinal": 1540,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.555029322936666e-07
+    },
+    {
+      "rowId": "Idle::mid-14",
+      "maxMeters": 3.219790689109022e-07,
+      "rmsMeters": 1.0876775311030266e-07,
+      "sumSquaredMeters2": 8.082545756504677e-11,
+      "maxAbsComponentMeters": 3.169799143165619e-07,
+      "witnessGlobalOrdinal": 5398,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.6339890827048084e-07
+    },
+    {
+      "rowId": "Idle::mid-15",
+      "maxMeters": 4.5548785294081474e-07,
+      "rmsMeters": 1.5194154239010664e-07,
+      "sumSquaredMeters2": 1.577251391001394e-10,
+      "maxAbsComponentMeters": 4.423274926335097e-07,
+      "witnessGlobalOrdinal": 1501,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.649860926089591e-07
+    },
+    {
+      "rowId": "Idle::mid-16",
+      "maxMeters": 6.054864302463756e-07,
+      "rmsMeters": 1.7567996435731804e-07,
+      "sumSquaredMeters2": 2.108590895568529e-10,
+      "maxAbsComponentMeters": 5.948793069254776e-07,
+      "witnessGlobalOrdinal": 6284,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.785851976407474e-07
+    },
+    {
+      "rowId": "Idle::end",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0655598682374558e-07,
+      "sumSquaredMeters2": 7.757174633677467e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "DashToFall::start",
+      "maxMeters": 4.5314616741084435e-07,
+      "rmsMeters": 1.861394533291731e-07,
+      "sumSquaredMeters2": 2.367144260573891e-10,
+      "maxAbsComponentMeters": 3.719519891531853e-07,
+      "witnessGlobalOrdinal": 1316,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.7454144991824024e-07
+    },
+    {
+      "rowId": "DashToFall::mid-00",
+      "maxMeters": 5.785977447079378e-07,
+      "rmsMeters": 2.56347059978088e-07,
+      "sumSquaredMeters2": 4.4895678516908545e-10,
+      "maxAbsComponentMeters": 4.968074308608905e-07,
+      "witnessGlobalOrdinal": 3025,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.680093260962383e-07
+    },
+    {
+      "rowId": "DashToFall::mid-01",
+      "maxMeters": 9.86239598246558e-06,
+      "rmsMeters": 4.3317851274173455e-06,
+      "sumSquaredMeters2": 1.281981238492596e-07,
+      "maxAbsComponentMeters": 8.751301377396548e-06,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 5.43354398387174e-07
+    },
+    {
+      "rowId": "DashToFall::mid-02",
+      "maxMeters": 7.316557224119919e-06,
+      "rmsMeters": 3.2340907518756577e-06,
+      "sumSquaredMeters2": 7.145823131702383e-08,
+      "maxAbsComponentMeters": 6.9759065615682125e-06,
+      "witnessGlobalOrdinal": 698,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 4.243271191024578e-08
+    },
+    {
+      "rowId": "DashToFall::mid-03",
+      "maxMeters": 1.5070391181959512e-05,
+      "rmsMeters": 6.804718668524831e-06,
+      "sumSquaredMeters2": 3.16350268149887e-07,
+      "maxAbsComponentMeters": 1.4842033825318568e-05,
+      "witnessGlobalOrdinal": 680,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.9632300993000263e-07
+    },
+    {
+      "rowId": "DashToFall::mid-04",
+      "maxMeters": 3.3145157195834204e-06,
+      "rmsMeters": 1.5272419262464527e-06,
+      "sumSquaredMeters2": 1.5935420701578952e-08,
+      "maxAbsComponentMeters": 3.188600376041739e-06,
+      "witnessGlobalOrdinal": 1644,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 2.129838683592866e-07
+    },
+    {
+      "rowId": "DashToFall::mid-05",
+      "maxMeters": 1.0768072383259298e-06,
+      "rmsMeters": 4.287941985724796e-07,
+      "sumSquaredMeters2": 1.2561620230313637e-09,
+      "maxAbsComponentMeters": 7.931840571018256e-07,
+      "witnessGlobalOrdinal": 1722,
+      "exactMaximumTieCount": 8,
+      "socketOriginMeters": 1.4437962653903665e-07
+    },
+    {
+      "rowId": "DashToFall::mid-06",
+      "maxMeters": 4.794425880454814e-07,
+      "rmsMeters": 2.072784701858478e-07,
+      "sumSquaredMeters2": 2.935325362320635e-10,
+      "maxAbsComponentMeters": 4.7665384927952914e-07,
+      "witnessGlobalOrdinal": 12,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.5164829000051857e-07
+    },
+    {
+      "rowId": "DashToFall::mid-07",
+      "maxMeters": 5.30726436978274e-07,
+      "rmsMeters": 2.2025289318272805e-07,
+      "sumSquaredMeters2": 3.3142945407903465e-10,
+      "maxAbsComponentMeters": 4.942307696431669e-07,
+      "witnessGlobalOrdinal": 1596,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.581242917012432e-07
+    },
+    {
+      "rowId": "DashToFall::mid-08",
+      "maxMeters": 4.1921022068685283e-07,
+      "rmsMeters": 1.8891958738989333e-07,
+      "sumSquaredMeters2": 2.438382509330455e-10,
+      "maxAbsComponentMeters": 3.537027805644577e-07,
+      "witnessGlobalOrdinal": 4639,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.2402182066348062e-07
+    },
+    {
+      "rowId": "DashToFall::mid-09",
+      "maxMeters": 8.457011193437101e-06,
+      "rmsMeters": 1.8493439966243973e-06,
+      "sumSquaredMeters2": 2.3365940224355976e-08,
+      "maxAbsComponentMeters": 6.458666816228087e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.3382610387057043e-07
+    },
+    {
+      "rowId": "DashToFall::mid-10",
+      "maxMeters": 2.4530248316879623e-06,
+      "rmsMeters": 5.415439244042794e-07,
+      "sumSquaredMeters2": 2.003619424308372e-09,
+      "maxAbsComponentMeters": 1.8085363757136541e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.4817573717229136e-07
+    },
+    {
+      "rowId": "DashToFall::mid-11",
+      "maxMeters": 8.549577791704324e-06,
+      "rmsMeters": 1.842720582745157e-06,
+      "sumSquaredMeters2": 2.3198870005968353e-08,
+      "maxAbsComponentMeters": 6.642134438183955e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 4.240025500843213e-07
+    },
+    {
+      "rowId": "DashToFall::mid-12",
+      "maxMeters": 1.1544895581904384e-06,
+      "rmsMeters": 2.953508419880795e-07,
+      "sumSquaredMeters2": 5.959698429044771e-10,
+      "maxAbsComponentMeters": 1.033164686692345e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.9664644963176255e-07
+    },
+    {
+      "rowId": "DashToFall::mid-13",
+      "maxMeters": 3.0296012467561067e-07,
+      "rmsMeters": 1.151034580056472e-07,
+      "sumSquaredMeters2": 9.05158428984684e-11,
+      "maxAbsComponentMeters": 2.8568337273604527e-07,
+      "witnessGlobalOrdinal": 5482,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.114173680809497e-07
+    },
+    {
+      "rowId": "DashToFall::mid-14",
+      "maxMeters": 3.68555167750121e-07,
+      "rmsMeters": 1.483317438799196e-07,
+      "sumSquaredMeters2": 1.5031975624847355e-10,
+      "maxAbsComponentMeters": 3.2655058701536177e-07,
+      "witnessGlobalOrdinal": 6268,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 4.170601136276999e-07
+    },
+    {
+      "rowId": "DashToFall::mid-15",
+      "maxMeters": 3.68555167750121e-07,
+      "rmsMeters": 1.483317438799196e-07,
+      "sumSquaredMeters2": 1.5031975624847355e-10,
+      "maxAbsComponentMeters": 3.2655058701536177e-07,
+      "witnessGlobalOrdinal": 6268,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 4.170601136276999e-07
+    },
+    {
+      "rowId": "DashToFall::mid-16",
+      "maxMeters": 3.68555167750121e-07,
+      "rmsMeters": 1.483317438799196e-07,
+      "sumSquaredMeters2": 1.5031975624847355e-10,
+      "maxAbsComponentMeters": 3.2655058701536177e-07,
+      "witnessGlobalOrdinal": 6268,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 4.170601136276999e-07
+    },
+    {
+      "rowId": "DashToFall::end",
+      "maxMeters": 3.80147578184779e-07,
+      "rmsMeters": 1.6964832056870195e-07,
+      "sumSquaredMeters2": 1.966287358536082e-10,
+      "maxAbsComponentMeters": 3.7221160709144385e-07,
+      "witnessGlobalOrdinal": 1437,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.0981504197431036e-07
+    },
+    {
+      "rowId": "AirLand::start",
+      "maxMeters": 3.80147578184779e-07,
+      "rmsMeters": 1.6964832056870195e-07,
+      "sumSquaredMeters2": 1.966287358536082e-10,
+      "maxAbsComponentMeters": 3.7221160709144385e-07,
+      "witnessGlobalOrdinal": 1437,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.0981504197431036e-07
+    },
+    {
+      "rowId": "AirLand::mid-00",
+      "maxMeters": 2.8710749598002877e-07,
+      "rmsMeters": 1.3145202989862536e-07,
+      "sumSquaredMeters2": 1.1805447427565285e-10,
+      "maxAbsComponentMeters": 2.621921926238002e-07,
+      "witnessGlobalOrdinal": 1437,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.3538006335575646e-07
+    },
+    {
+      "rowId": "AirLand::mid-01",
+      "maxMeters": 6.983463282431662e-06,
+      "rmsMeters": 1.949731107103822e-06,
+      "sumSquaredMeters2": 2.5971515896536683e-08,
+      "maxAbsComponentMeters": 5.785116911377619e-06,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 4.023886965280229e-07
+    },
+    {
+      "rowId": "AirLand::mid-02",
+      "maxMeters": 1.1330743925779753e-05,
+      "rmsMeters": 3.0980677004857727e-06,
+      "sumSquaredMeters2": 6.557369639345117e-08,
+      "maxAbsComponentMeters": 8.433316269151891e-06,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 5.781502628720991e-07
+    },
+    {
+      "rowId": "AirLand::mid-03",
+      "maxMeters": 1.166695059666788e-06,
+      "rmsMeters": 3.661968930979233e-07,
+      "sumSquaredMeters2": 9.161723239635549e-10,
+      "maxAbsComponentMeters": 9.748844917306654e-07,
+      "witnessGlobalOrdinal": 695,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.802779658949962e-07
+    },
+    {
+      "rowId": "AirLand::mid-04",
+      "maxMeters": 3.647433864191161e-07,
+      "rmsMeters": 1.7099854536685426e-07,
+      "sumSquaredMeters2": 1.9977111320010733e-10,
+      "maxAbsComponentMeters": 3.298133472995346e-07,
+      "witnessGlobalOrdinal": 1431,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.089104805854582e-07
+    },
+    {
+      "rowId": "AirLand::mid-05",
+      "maxMeters": 7.449817891563741e-07,
+      "rmsMeters": 2.3776833898660788e-07,
+      "sumSquaredMeters2": 3.862388056230457e-10,
+      "maxAbsComponentMeters": 5.751208358995008e-07,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.457551272025724e-07
+    },
+    {
+      "rowId": "AirLand::mid-06",
+      "maxMeters": 1.7936854284198145e-06,
+      "rmsMeters": 4.579967866707234e-07,
+      "sumSquaredMeters2": 1.433087538696038e-09,
+      "maxAbsComponentMeters": 1.4258669002037427e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 4.861421614523918e-08
+    },
+    {
+      "rowId": "AirLand::mid-07",
+      "maxMeters": 2.037307895815708e-06,
+      "rmsMeters": 4.945540681292801e-07,
+      "sumSquaredMeters2": 1.6709960181036034e-09,
+      "maxAbsComponentMeters": 1.5332673351242665e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.4240569317036875e-08
+    },
+    {
+      "rowId": "AirLand::mid-08",
+      "maxMeters": 4.3008135936212035e-07,
+      "rmsMeters": 1.930115308983134e-07,
+      "sumSquaredMeters2": 2.545155776399428e-10,
+      "maxAbsComponentMeters": 4.141154208436859e-07,
+      "witnessGlobalOrdinal": 6058,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 9.01414724798992e-08
+    },
+    {
+      "rowId": "AirLand::mid-09",
+      "maxMeters": 1.422360386227255e-06,
+      "rmsMeters": 3.7316715065768745e-07,
+      "sumSquaredMeters2": 9.513814309584042e-10,
+      "maxAbsComponentMeters": 1.215780319113735e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.2007520531093287e-07
+    },
+    {
+      "rowId": "AirLand::mid-10",
+      "maxMeters": 1.5106902234704042e-06,
+      "rmsMeters": 4.230315945896374e-07,
+      "sumSquaredMeters2": 1.2226255475038226e-09,
+      "maxAbsComponentMeters": 1.2847779424507433e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8239359754184404e-07
+    },
+    {
+      "rowId": "AirLand::mid-11",
+      "maxMeters": 1.1032242983173154e-06,
+      "rmsMeters": 3.491618483480217e-07,
+      "sumSquaredMeters2": 8.329164230072248e-10,
+      "maxAbsComponentMeters": 1.0534769676606714e-06,
+      "witnessGlobalOrdinal": 1331,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 2.110088035264558e-07
+    },
+    {
+      "rowId": "AirLand::mid-12",
+      "maxMeters": 4.67420956916111e-07,
+      "rmsMeters": 1.9691729534073608e-07,
+      "sumSquaredMeters2": 2.6492050966785053e-10,
+      "maxAbsComponentMeters": 4.1762660440980426e-07,
+      "witnessGlobalOrdinal": 1316,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 3.3408443407509823e-08
+    },
+    {
+      "rowId": "AirLand::mid-13",
+      "maxMeters": 3.978480983169133e-07,
+      "rmsMeters": 1.357809975382589e-07,
+      "sumSquaredMeters2": 1.2595802652625523e-10,
+      "maxAbsComponentMeters": 3.823990950557743e-07,
+      "witnessGlobalOrdinal": 5414,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.0021104748275812e-07
+    },
+    {
+      "rowId": "AirLand::mid-14",
+      "maxMeters": 4.863688411442494e-07,
+      "rmsMeters": 1.662159417857337e-07,
+      "sumSquaredMeters2": 1.8875271492300424e-10,
+      "maxAbsComponentMeters": 4.77324146208602e-07,
+      "witnessGlobalOrdinal": 1437,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.891685168004594e-07
+    },
+    {
+      "rowId": "AirLand::mid-15",
+      "maxMeters": 5.430274851427389e-07,
+      "rmsMeters": 1.715105467007993e-07,
+      "sumSquaredMeters2": 2.0096920764547544e-10,
+      "maxAbsComponentMeters": 5.397452791378043e-07,
+      "witnessGlobalOrdinal": 1507,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.2482049068844395e-07
+    },
+    {
+      "rowId": "AirLand::mid-16",
+      "maxMeters": 4.685607173081317e-07,
+      "rmsMeters": 1.6413882562921042e-07,
+      "sumSquaredMeters2": 1.8406469746729312e-10,
+      "maxAbsComponentMeters": 4.476462556191052e-07,
+      "witnessGlobalOrdinal": 1437,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.2514752519963783e-07
+    },
+    {
+      "rowId": "AirLand::end",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0655598682374558e-07,
+      "sumSquaredMeters2": 7.757174633677467e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "Shoot::start",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0431247367707961e-07,
+      "sumSquaredMeters2": 7.433962166876191e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.6524430156374217e-07
+    },
+    {
+      "rowId": "Shoot::mid-00",
+      "maxMeters": 0.004368905643944595,
+      "rmsMeters": 0.0005672609816650781,
+      "sumSquaredMeters2": 0.0021984352656556987,
+      "maxAbsComponentMeters": 0.004210133618597955,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.004160816400537463
+    },
+    {
+      "rowId": "Shoot::mid-01",
+      "maxMeters": 0.027178528808300705,
+      "rmsMeters": 0.003524628706341313,
+      "sumSquaredMeters2": 0.08487398736000569,
+      "maxAbsComponentMeters": 0.023300204820295933,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.025813487893219605
+    },
+    {
+      "rowId": "Shoot::mid-02",
+      "maxMeters": 0.04015767560807953,
+      "rmsMeters": 0.005198419222669988,
+      "sumSquaredMeters2": 0.18462497841671688,
+      "maxAbsComponentMeters": 0.03399646897417741,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.03800882415060692
+    },
+    {
+      "rowId": "Shoot::mid-03",
+      "maxMeters": 0.011824215629064026,
+      "rmsMeters": 0.0015286067164544277,
+      "sumSquaredMeters2": 0.01596391418820406,
+      "maxAbsComponentMeters": 0.010439690065460638,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.011166665426405147
+    },
+    {
+      "rowId": "Shoot::mid-04",
+      "maxMeters": 0.012959625578760875,
+      "rmsMeters": 0.0016716043358552621,
+      "sumSquaredMeters2": 0.019090391532201566,
+      "maxAbsComponentMeters": 0.011569885135205293,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.012247278069090579
+    },
+    {
+      "rowId": "Shoot::mid-05",
+      "maxMeters": 0.0002850839694039694,
+      "rmsMeters": 3.56627441431999e-05,
+      "sumSquaredMeters2": 8.689151577033048e-06,
+      "maxAbsComponentMeters": 0.0002656627745840634,
+      "witnessGlobalOrdinal": 3937,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.0002710872334878358
+    },
+    {
+      "rowId": "Shoot::mid-06",
+      "maxMeters": 0.0011651355814338879,
+      "rmsMeters": 0.00015188195313278456,
+      "sumSquaredMeters2": 0.00015760144836051744,
+      "maxAbsComponentMeters": 0.001023034307310322,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.001095889826730637
+    },
+    {
+      "rowId": "Shoot::mid-07",
+      "maxMeters": 0.0014865518343484098,
+      "rmsMeters": 0.00017975085984158845,
+      "sumSquaredMeters2": 0.0002207444588654158,
+      "maxAbsComponentMeters": 0.0013942293754407586,
+      "witnessGlobalOrdinal": 3937,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.001432246566833889
+    },
+    {
+      "rowId": "Shoot::mid-08",
+      "maxMeters": 0.002345442333316104,
+      "rmsMeters": 0.00028303182536633235,
+      "sumSquaredMeters2": 0.0005472911208107932,
+      "maxAbsComponentMeters": 0.0021934905886524803,
+      "witnessGlobalOrdinal": 3937,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.0022521255305100103
+    },
+    {
+      "rowId": "Shoot::mid-09",
+      "maxMeters": 0.003088722167939626,
+      "rmsMeters": 0.0004452485139982342,
+      "sumSquaredMeters2": 0.0013544183063348874,
+      "maxAbsComponentMeters": 0.002388696070220353,
+      "witnessGlobalOrdinal": 3948,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.0028547868719680136
+    },
+    {
+      "rowId": "Shoot::mid-10",
+      "maxMeters": 0.005848419181253365,
+      "rmsMeters": 0.0007702221164076949,
+      "sumSquaredMeters2": 0.004053030085979444,
+      "maxAbsComponentMeters": 0.004903371229627362,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.00548227783969026
+    },
+    {
+      "rowId": "Shoot::mid-11",
+      "maxMeters": 0.017674472485168215,
+      "rmsMeters": 0.00231423814806783,
+      "sumSquaredMeters2": 0.036590130143203566,
+      "maxAbsComponentMeters": 0.014986320534867925,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.016610643952009268
+    },
+    {
+      "rowId": "Shoot::mid-12",
+      "maxMeters": 0.028586546386992272,
+      "rmsMeters": 0.0037443786950607624,
+      "sumSquaredMeters2": 0.09578718021975438,
+      "maxAbsComponentMeters": 0.023574632025094466,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.026901539435030368
+    },
+    {
+      "rowId": "Shoot::mid-13",
+      "maxMeters": 0.027832147611503603,
+      "rmsMeters": 0.0036475706257455957,
+      "sumSquaredMeters2": 0.09089819868168807,
+      "maxAbsComponentMeters": 0.02120784897583272,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.026239835795234225
+    },
+    {
+      "rowId": "Shoot::mid-14",
+      "maxMeters": 0.0195746515064442,
+      "rmsMeters": 0.002567032156146761,
+      "sumSquaredMeters2": 0.04502051674760424,
+      "maxAbsComponentMeters": 0.016982318114616313,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.018490617685791653
+    },
+    {
+      "rowId": "Shoot::mid-15",
+      "maxMeters": 0.008914241722514928,
+      "rmsMeters": 0.0011696988468714558,
+      "sumSquaredMeters2": 0.00934751092068833,
+      "maxAbsComponentMeters": 0.008419833386568876,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.008434427757354819
+    },
+    {
+      "rowId": "Shoot::mid-16",
+      "maxMeters": 0.0011927292485947624,
+      "rmsMeters": 0.00015655821010209417,
+      "sumSquaredMeters2": 0.00016745555256333783,
+      "maxAbsComponentMeters": 0.00116298766426981,
+      "witnessGlobalOrdinal": 3934,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 0.0011297359303953623
+    },
+    {
+      "rowId": "Shoot::end",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0655598682374558e-07,
+      "sumSquaredMeters2": 7.757174633677467e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    },
+    {
+      "rowId": "Fall::start",
+      "maxMeters": 3.9117979007433706e-07,
+      "rmsMeters": 1.6062632261327615e-07,
+      "sumSquaredMeters2": 1.762711716071175e-10,
+      "maxAbsComponentMeters": 3.560760974963273e-07,
+      "witnessGlobalOrdinal": 6260,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.498184169418337e-07
+    },
+    {
+      "rowId": "Fall::mid-00",
+      "maxMeters": 4.950515373164655e-07,
+      "rmsMeters": 1.6348352261225987e-07,
+      "sumSquaredMeters2": 1.8259792231615316e-10,
+      "maxAbsComponentMeters": 3.841575502150363e-07,
+      "witnessGlobalOrdinal": 1482,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 9.64390948706219e-08
+    },
+    {
+      "rowId": "Fall::mid-01",
+      "maxMeters": 3.54842917596626e-07,
+      "rmsMeters": 1.515183459271263e-07,
+      "sumSquaredMeters2": 1.5684775212982747e-10,
+      "maxAbsComponentMeters": 2.964906569147274e-07,
+      "witnessGlobalOrdinal": 6316,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.6428960569674645e-07
+    },
+    {
+      "rowId": "Fall::mid-02",
+      "maxMeters": 3.3323150829471086e-07,
+      "rmsMeters": 1.4463135816641862e-07,
+      "sumSquaredMeters2": 1.429133457549095e-10,
+      "maxAbsComponentMeters": 2.995013760193066e-07,
+      "witnessGlobalOrdinal": 5386,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 8.41030139338339e-08
+    },
+    {
+      "rowId": "Fall::mid-03",
+      "maxMeters": 3.675988525917374e-07,
+      "rmsMeters": 1.5870161158572737e-07,
+      "sumSquaredMeters2": 1.7207212878400511e-10,
+      "maxAbsComponentMeters": 3.3392393167241963e-07,
+      "witnessGlobalOrdinal": 1510,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 9.345357524413998e-08
+    },
+    {
+      "rowId": "Fall::mid-04",
+      "maxMeters": 3.9432353005669064e-07,
+      "rmsMeters": 1.6397750881925893e-07,
+      "sumSquaredMeters2": 1.8370307505903117e-10,
+      "maxAbsComponentMeters": 3.6073347237097764e-07,
+      "witnessGlobalOrdinal": 4627,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.0302054477870134e-07
+    },
+    {
+      "rowId": "Fall::mid-05",
+      "maxMeters": 4.807232377033555e-07,
+      "rmsMeters": 1.8100557081471732e-07,
+      "sumSquaredMeters2": 2.2383692986185e-10,
+      "maxAbsComponentMeters": 4.068841881199603e-07,
+      "witnessGlobalOrdinal": 5426,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.637236531154235e-07
+    },
+    {
+      "rowId": "Fall::mid-06",
+      "maxMeters": 4.2060189784698434e-07,
+      "rmsMeters": 1.70453965669439e-07,
+      "sumSquaredMeters2": 1.9850071574577836e-10,
+      "maxAbsComponentMeters": 3.7322778956294655e-07,
+      "witnessGlobalOrdinal": 1516,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.0550654895567813e-07
+    },
+    {
+      "rowId": "Fall::mid-07",
+      "maxMeters": 4.208041332254398e-07,
+      "rmsMeters": 1.888722277545148e-07,
+      "sumSquaredMeters2": 2.4371601222462504e-10,
+      "maxAbsComponentMeters": 4.009151624018159e-07,
+      "witnessGlobalOrdinal": 5522,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.2426861772360084e-07
+    },
+    {
+      "rowId": "Fall::mid-08",
+      "maxMeters": 4.189472853659871e-07,
+      "rmsMeters": 1.7640200519879939e-07,
+      "sumSquaredMeters2": 2.125959039374903e-10,
+      "maxAbsComponentMeters": 3.6632800859415227e-07,
+      "witnessGlobalOrdinal": 1482,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 4.88608777600162e-08
+    },
+    {
+      "rowId": "Fall::mid-09",
+      "maxMeters": 3.7704693959187297e-07,
+      "rmsMeters": 1.7008364187887755e-07,
+      "sumSquaredMeters2": 1.976391378440325e-10,
+      "maxAbsComponentMeters": 3.2670581157079326e-07,
+      "witnessGlobalOrdinal": 6328,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.237214445351488e-07
+    },
+    {
+      "rowId": "Fall::mid-10",
+      "maxMeters": 3.714013627272113e-07,
+      "rmsMeters": 1.7477386456468678e-07,
+      "sumSquaredMeters2": 2.086896143166693e-10,
+      "maxAbsComponentMeters": 3.637288734370525e-07,
+      "witnessGlobalOrdinal": 1325,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 8.787252856576354e-08
+    },
+    {
+      "rowId": "Fall::mid-11",
+      "maxMeters": 4.4523352041927954e-07,
+      "rmsMeters": 1.7729928463797344e-07,
+      "sumSquaredMeters2": 2.147641682279928e-10,
+      "maxAbsComponentMeters": 3.5993539354572945e-07,
+      "witnessGlobalOrdinal": 1544,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.637236531154235e-07
+    },
+    {
+      "rowId": "Fall::mid-12",
+      "maxMeters": 3.8155045555308587e-07,
+      "rmsMeters": 1.713581696680153e-07,
+      "sumSquaredMeters2": 2.006122676353949e-10,
+      "maxAbsComponentMeters": 3.430951708849328e-07,
+      "witnessGlobalOrdinal": 4630,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.0366026632401626e-07
+    },
+    {
+      "rowId": "Fall::mid-13",
+      "maxMeters": 4.2198802849273164e-07,
+      "rmsMeters": 1.675943084696092e-07,
+      "sumSquaredMeters2": 1.9189620644496938e-10,
+      "maxAbsComponentMeters": 3.6656162860637664e-07,
+      "witnessGlobalOrdinal": 1466,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 9.210197898605484e-08
+    },
+    {
+      "rowId": "Fall::mid-14",
+      "maxMeters": 3.7347214481594887e-07,
+      "rmsMeters": 1.4443956040505963e-07,
+      "sumSquaredMeters2": 1.4253455811956695e-10,
+      "maxAbsComponentMeters": 3.5722067126542356e-07,
+      "witnessGlobalOrdinal": 1428,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 8.813903758489709e-08
+    },
+    {
+      "rowId": "Fall::mid-15",
+      "maxMeters": 4.264314476874462e-07,
+      "rmsMeters": 1.752353846436272e-07,
+      "sumSquaredMeters2": 2.0979323029315829e-10,
+      "maxAbsComponentMeters": 3.66950042796077e-07,
+      "witnessGlobalOrdinal": 6300,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.7305451680188347e-07
+    },
+    {
+      "rowId": "Fall::mid-16",
+      "maxMeters": 4.1777868479741224e-07,
+      "rmsMeters": 1.5852656043850667e-07,
+      "sumSquaredMeters2": 1.7169273993001469e-10,
+      "maxAbsComponentMeters": 3.351883137159284e-07,
+      "witnessGlobalOrdinal": 6312,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 9.903291344388288e-08
+    },
+    {
+      "rowId": "Fall::end",
+      "maxMeters": 3.96029336712573e-07,
+      "rmsMeters": 1.685075649598647e-07,
+      "sumSquaredMeters2": 1.93993269833539e-10,
+      "maxAbsComponentMeters": 3.524100733454105e-07,
+      "witnessGlobalOrdinal": 5375,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.2410529356825147e-07
+    },
+    {
+      "rowId": "Land::start",
+      "maxMeters": 3.914846739323251e-07,
+      "rmsMeters": 1.605723450074746e-07,
+      "sumSquaredMeters2": 1.7615272156755462e-10,
+      "maxAbsComponentMeters": 3.562105195253906e-07,
+      "witnessGlobalOrdinal": 6260,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.5433537659037053e-07
+    },
+    {
+      "rowId": "Land::mid-00",
+      "maxMeters": 4.7530736995237703e-07,
+      "rmsMeters": 1.6032480637028113e-07,
+      "sumSquaredMeters2": 1.756100254493487e-10,
+      "maxAbsComponentMeters": 4.422480055499278e-07,
+      "witnessGlobalOrdinal": 1504,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.7642482570189175e-07
+    },
+    {
+      "rowId": "Land::mid-01",
+      "maxMeters": 4.06499691775852e-07,
+      "rmsMeters": 1.6607202047974803e-07,
+      "sumSquaredMeters2": 1.8842598601789498e-10,
+      "maxAbsComponentMeters": 3.6031938410729936e-07,
+      "witnessGlobalOrdinal": 5473,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 7.508084528881076e-08
+    },
+    {
+      "rowId": "Land::mid-02",
+      "maxMeters": 3.8752973321921436e-07,
+      "rmsMeters": 1.4786998732909953e-07,
+      "sumSquaredMeters2": 1.4938532249930143e-10,
+      "maxAbsComponentMeters": 3.0445635817999417e-07,
+      "witnessGlobalOrdinal": 6268,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.2508271563566007e-07
+    },
+    {
+      "rowId": "Land::mid-03",
+      "maxMeters": 3.654812203838757e-07,
+      "rmsMeters": 1.5498619036901245e-07,
+      "sumSquaredMeters2": 1.6410955360924161e-10,
+      "maxAbsComponentMeters": 3.2471266364630935e-07,
+      "witnessGlobalOrdinal": 1440,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.0420693505408302e-07
+    },
+    {
+      "rowId": "Land::mid-04",
+      "maxMeters": 4.565112108368489e-07,
+      "rmsMeters": 1.6020485401381545e-07,
+      "sumSquaredMeters2": 1.7534734674518468e-10,
+      "maxAbsComponentMeters": 4.423389228236374e-07,
+      "witnessGlobalOrdinal": 1564,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 6.035227645195415e-08
+    },
+    {
+      "rowId": "Land::mid-05",
+      "maxMeters": 4.254779223083524e-07,
+      "rmsMeters": 1.6133035200201537e-07,
+      "sumSquaredMeters2": 1.7781976028350747e-10,
+      "maxAbsComponentMeters": 3.452742893816918e-07,
+      "witnessGlobalOrdinal": 6268,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 9.65548792274186e-08
+    },
+    {
+      "rowId": "Land::mid-06",
+      "maxMeters": 3.595616662146107e-07,
+      "rmsMeters": 1.427400737415726e-07,
+      "sumSquaredMeters2": 1.3920014614875314e-10,
+      "maxAbsComponentMeters": 3.3488044337559586e-07,
+      "witnessGlobalOrdinal": 1568,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 2.0918035951026456e-07
+    },
+    {
+      "rowId": "Land::mid-07",
+      "maxMeters": 3.8925225868239924e-07,
+      "rmsMeters": 1.580567506640081e-07,
+      "sumSquaredMeters2": 1.7067658969293294e-10,
+      "maxAbsComponentMeters": 3.363257548016918e-07,
+      "witnessGlobalOrdinal": 5464,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.0415602710219127e-07
+    },
+    {
+      "rowId": "Land::mid-08",
+      "maxMeters": 5.618338088100162e-07,
+      "rmsMeters": 1.8946381380032807e-07,
+      "sumSquaredMeters2": 2.452451390060771e-10,
+      "maxAbsComponentMeters": 5.500574984385054e-07,
+      "witnessGlobalOrdinal": 5406,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 6.680362414026468e-08
+    },
+    {
+      "rowId": "Land::mid-09",
+      "maxMeters": 3.453224325660804e-07,
+      "rmsMeters": 1.655892408598305e-07,
+      "sumSquaredMeters2": 1.8733205097607082e-10,
+      "maxAbsComponentMeters": 3.436669635537015e-07,
+      "witnessGlobalOrdinal": 2418,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 9.243844030827284e-08
+    },
+    {
+      "rowId": "Land::mid-10",
+      "maxMeters": 4.0877038427082956e-07,
+      "rmsMeters": 1.4899975853672464e-07,
+      "sumSquaredMeters2": 1.5167674039662335e-10,
+      "maxAbsComponentMeters": 3.8246149869358703e-07,
+      "witnessGlobalOrdinal": 6340,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.359359364916607e-07
+    },
+    {
+      "rowId": "Land::mid-11",
+      "maxMeters": 4.5905935422870696e-07,
+      "rmsMeters": 1.861777003707066e-07,
+      "sumSquaredMeters2": 2.368117139398977e-10,
+      "maxAbsComponentMeters": 4.5018929983875466e-07,
+      "witnessGlobalOrdinal": 6276,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 5.749117842600949e-08
+    },
+    {
+      "rowId": "Land::mid-12",
+      "maxMeters": 4.0936098219127557e-07,
+      "rmsMeters": 1.6946286550679008e-07,
+      "sumSquaredMeters2": 1.9619907215239723e-10,
+      "maxAbsComponentMeters": 3.9402704277158307e-07,
+      "witnessGlobalOrdinal": 6304,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 1.2957070518378125e-07
+    },
+    {
+      "rowId": "Land::mid-13",
+      "maxMeters": 5.073211593972983e-07,
+      "rmsMeters": 1.611143614342207e-07,
+      "sumSquaredMeters2": 1.7734394552915698e-10,
+      "maxAbsComponentMeters": 4.838269516138638e-07,
+      "witnessGlobalOrdinal": 1440,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 6.007616440127678e-08
+    },
+    {
+      "rowId": "Land::mid-14",
+      "maxMeters": 4.288915352214169e-07,
+      "rmsMeters": 1.541495699973448e-07,
+      "sumSquaredMeters2": 1.623425984042626e-10,
+      "maxAbsComponentMeters": 4.1461230249062453e-07,
+      "witnessGlobalOrdinal": 1440,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 5.671834096169191e-08
+    },
+    {
+      "rowId": "Land::mid-15",
+      "maxMeters": 7.220965254811892e-07,
+      "rmsMeters": 2.2939897320793487e-07,
+      "sumSquaredMeters2": 3.595264090252961e-10,
+      "maxAbsComponentMeters": 7.093048830508764e-07,
+      "witnessGlobalOrdinal": 6300,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 8.492989596252103e-08
+    },
+    {
+      "rowId": "Land::mid-16",
+      "maxMeters": 3.706634813350901e-07,
+      "rmsMeters": 1.8836780562292e-07,
+      "sumSquaredMeters2": 2.424159630935666e-10,
+      "maxAbsComponentMeters": 3.5406898213352633e-07,
+      "witnessGlobalOrdinal": 1520,
+      "exactMaximumTieCount": 4,
+      "socketOriginMeters": 5.731293016706993e-08
+    },
+    {
+      "rowId": "Land::end",
+      "maxMeters": 2.3682354608366938e-07,
+      "rmsMeters": 1.0655598682374558e-07,
+      "sumSquaredMeters2": 7.757174633677467e-11,
+      "maxAbsComponentMeters": 2.1282568885006015e-07,
+      "witnessGlobalOrdinal": 5369,
+      "exactMaximumTieCount": 3,
+      "socketOriginMeters": 1.8353609372721408e-07
+    }
+  ]
+}

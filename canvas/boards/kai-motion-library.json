@@ -1800,6 +1800,35 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-80/README.md"
       }
+    },
+    {
+      "id": "unit-k-import81-heatmap",
+      "type": "asset",
+      "title": "ST81 · finite import diagnostic heatmap · DRAFT",
+      "description": "Heatmap thực mở: 11 clip × 19 phase, max vertex distance theo mm tuyến tính; Shoot 5/34 sáng nhất 40,158 mm. Nhãn 0.000 có thể là số dương nhỏ. Scientific diagnostic DRAFT, chưa cô lập nguyên nhân/full curve/art acceptance; nguồn/runtime giữ nguyên.",
+      "data": {
+        "assetId": "unit-k-import81-heatmap",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-import81-packet",
+      "type": "file",
+      "title": "ST81 · dữ liệu/recipe finite import · DRAFT",
+      "description": "V2: 37 file gồm read-only samplers, preflight, 209 rows, summary/coverage/witness/plot/SHA. Sửa locator metadata, số đo nguyên; không chứa GLB/blend/raw arrays. Diagnostic DRAFT, 0 human/G1 approvals.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-import81-qa",
+      "type": "file",
+      "title": "ST81 · kiểm chứng finite import diagnostic · DRAFT",
+      "description": "Kế hoạch a488c25 được commit trước triển khai/đo. Fresh independent review PASS tính đúng phép đo hữu hạn; LOW locator finding CLOSED. Root khớp 4 core reports/10 audit JSON; nguồn/runtime giữ, chưa full curve/art/G1 acceptance.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-81/README.md"
+      }
     }
   ],
   "edges": []

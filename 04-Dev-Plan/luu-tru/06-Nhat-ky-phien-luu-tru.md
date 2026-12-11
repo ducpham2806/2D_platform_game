@@ -4,6 +4,23 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-78 Idle@0 và cận tay trái
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `bad781e`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không công việc cũ chạy chồng.
+- **Mục tiêu:** bổ sung ảnh cho ART77-06/07; Idle tại 0 s không tự là neutral/T-pose/bind pose hoặc duyệt art.
+- **OWR:** `idle_hand_worker78` triển khai scratch; fresh `idle_hand_reviewer78` kiểm sau freeze; root tích hợp/tái lập/canvas/docs/check, write sets tách.
+- **Đã làm:** gói 17 file/6 PNG gốc: 4 góc toàn thân và 2 góc cận cẳng/bàn tay trái; 2 follow-up mới chờ người review, findings77 giữ nguyên.
+- **Capture:** clone từ GLB gốc, một owned rig/mixer/action native Idle@0, weight1; không wall-time advance/overlay/FX hoặc sửa/export model/material/clip.
+- **Framing:** 6.832 vertices toàn thân; Forearm.L weight>0,5 có842 vertices, dải thấp45%Y có624 vertices; heuristic lấy khung, không phân đoạn ngón/occlusion proof.
+- **Worker / parent:**7 nhóm self/guard/manifest; parent tái chạy9 outputs byte-identical cùng môi trường,0errors/externals; đã mở cả6ảnh.
+- **Reviewer:** 9 kỹ thuật PASS/0 product defects trong phạm vi; 3 nhóm quan sát DRAFT/12ảnh mở; parent khớp6JSON+3PNG, không human approval.
+- **Quan sát:** cổ tay sáng/khối tay tối/các khối ngón rõ hơn nhưng còn bóng/che khuất; tỉ lệ, cấu tạo tay, palette và art acceptance chưa xác minh.
+- **Bảo toàn:**582 file cũ/6 roots được ghim; source77/76/model/helper/clip/VFX/runtime/build config giữ; canvas chỉ thêm3media+3file,3boards/125assets/187nodes.
+- **Kiểm tra:**895 tests/78 files,lint/format/build/assets đạt; docs0 cảnh báo/native project-preview-canvas đạt. Không có human/art approvals, G1 mở.
+- **File chính:** `idle-hand-review/`, QA/ST-22-78, Story78/start/plan/CONTEXT/canvas; chuyển mục ST75 sang lưu trữ nguyên nội dung.
+- **Chặn:**agent credit hết (không refill), catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED; không activation retry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT.
+- **Tiếp theo:** người review dùng concept và ảnh mới chốt tạo hình; nếu cần pose trung tính phải định nghĩa/xác minh riêng, rồi assetgate và hai phòng trước runtime; chưa art/profile/performance/human/G1 acceptance.
+
 ## 2026-12-11: Lượt giờ · ST-22-77 gói ghi nhận tạo hình
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `ff92f52`, PR #18 DRAFT; Git sạch/fetch0:0, không công việc/agent cũ chạy chồng.

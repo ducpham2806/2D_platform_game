@@ -25,6 +25,24 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-81 diagnostic GLB/Blender hữu hạn
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `02d4b9e`; Git sạch/fetch trước triển khai, PR #18 DRAFT, không chạy chồng công việc cũ.
+- **Mục tiêu:** đo chênh lệch posed vertices GLB native/Blender import trước authoring/export; không tự duyệt full curve/art/runtime.
+- **Môi trường:** exec transport mất kết nối/timeout 45 s đã phục hồi; đọc lại Git sạch trước local writes. Trong outage chỉ đọc GitHub/làm plan, không remote API writes.
+- **Predeclare:** ba file plan/review/record commit `a488c25` trước triển khai/đo; 11 clip × 19 phase = 209 mẫu, bảy nhóm làm rõ đã tích hợp.
+- **OWR:** root điều phối; `sampling_plan_reviewer81` review plan; `import_diagnostic_worker81` triển khai; fresh `import_diagnostic_reviewer81` review sau freeze, write sets riêng.
+- **Đã làm:** packet V2 37 file với sampler, metrics/witness/coverage/heatmap; 209/209 mẫu vertex và Muzzle origin hợp lệ, không sửa model/clip/VFX/runtime.
+- **Mapping/clock:** explicit importer ordinals, all weights/triangle multisets, native LoopOnce/clamp và Bpy direct action/reset/NLA muted/depsgraph; không best fit/nearest-neighbor.
+- **Kết quả:** max vertex distance 40,157676 mm tại Shoot 5/34, primitive 1/local 1776/global 3934; max Muzzle-origin distance 38,008824 mm. Chưa cô lập nguyên nhân hoặc có quality threshold.
+- **Coverage/ảnh:** 31 exact-key rows; 282 STEP boundaries/145 adjacent vector changes ở sampler endpoint, chưa kiểm hai phía đầy đủ. Heatmap thực mở, nhãn 0.000 có thể là số dương nhỏ.
+- **Lỗi đã sửa:** LOW-01 số dòng chỉ dẫn importer; V2 tìm exact source statement, bốn core reports và PNG nguyên byte; reviewer kiểm đóng lỗi, không sửa sampling/metrics.
+- **Review/tái lập:** fresh review PASS tính đúng phép đo hữu hạn, 209 rows + 5 backend rows/49 vertex pairs/actual PNG, 0 lỗi mở; vendored audit khớp 10 JSON; root tái lập V2 khớp bốn core reports, không tính root là reviewer thứ hai hay human approval.
+- **Bảo toàn:** 756 old files/6 Git roots gồm ba predeclared files; source79/QA80 nguyên. Canvas chỉ append một plot + hai file nodes, 3 boards/128 assets/196 motion nodes.
+- **Kiểm tra:** 895 tests/78 files, lint/format/build/assets/docs 0 cảnh báo/native OhMyGame đạt; nguồn/runtime/G1 giữ, không khẳng định CI.
+- **File chính:** diagnostic packet/QA81/Story81/start/plan/CONTEXT/canvas/nhật ký; chuyển mục ST78 sang archive nguyên nội dung.
+- **Chặn/tiếp:** catalog curl7/HTTP000, Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase. Cô lập nguyên nhân tại Shoot 5/34 trước sửa curve/export; art/tay/tỉ lệ/full curve/contact/PBR/roundtrip/runtime/human/G1 còn chờ, asset candidate qua hợp đồng/hai phòng.
+
 ## 2026-12-11: Lượt giờ · ST-22-80 review frozen DCC79
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `66b2a9c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
@@ -58,20 +76,3 @@ Mẫu:
 - **File chính:** `dcc-review-handoff/`, QA/ST-22-79, Story79/start/plan/CONTEXT/canvas; chuyển mục ST76 sang lưu trữ nguyên nội dung.
 - **Chặn:**agent credit hết (không refill), catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED, không activation retry/balance/refill/purchase. Model/motion/VFX/PR vẫn DRAFT.
 - **Tiếp theo:** ưu tiên fresh independent review frozen79 khi credit sẵn, rồi họa sĩ chốt tay/tỉ lệ; nếu xuất ứng viên mới vẫn cần taskID/hash/hợp đồng asset/hai phòng trước runtime; full curve parity/art/contact/profile/performance/human/G1 chưa duyệt.
-
-## 2026-12-11: Lượt giờ · ST-22-78 Idle@0 và cận tay trái
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `bad781e`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không công việc cũ chạy chồng.
-- **Mục tiêu:** bổ sung ảnh cho ART77-06/07; Idle tại 0 s không tự là neutral/T-pose/bind pose hoặc duyệt art.
-- **OWR:** `idle_hand_worker78` triển khai scratch; fresh `idle_hand_reviewer78` kiểm sau freeze; root tích hợp/tái lập/canvas/docs/check, write sets tách.
-- **Đã làm:** gói 17 file/6 PNG gốc: 4 góc toàn thân và 2 góc cận cẳng/bàn tay trái; 2 follow-up mới chờ người review, findings77 giữ nguyên.
-- **Capture:** clone từ GLB gốc, một owned rig/mixer/action native Idle@0, weight1; không wall-time advance/overlay/FX hoặc sửa/export model/material/clip.
-- **Framing:** 6.832 vertices toàn thân; Forearm.L weight>0,5 có842 vertices, dải thấp45%Y có624 vertices; heuristic lấy khung, không phân đoạn ngón/occlusion proof.
-- **Worker / parent:**7 nhóm self/guard/manifest; parent tái chạy9 outputs byte-identical cùng môi trường,0errors/externals; đã mở cả6ảnh.
-- **Reviewer:** 9 kỹ thuật PASS/0 product defects trong phạm vi; 3 nhóm quan sát DRAFT/12ảnh mở; parent khớp6JSON+3PNG, không human approval.
-- **Quan sát:** cổ tay sáng/khối tay tối/các khối ngón rõ hơn nhưng còn bóng/che khuất; tỉ lệ, cấu tạo tay, palette và art acceptance chưa xác minh.
-- **Bảo toàn:**582 file cũ/6 roots được ghim; source77/76/model/helper/clip/VFX/runtime/build config giữ; canvas chỉ thêm3media+3file,3boards/125assets/187nodes.
-- **Kiểm tra:**895 tests/78 files,lint/format/build/assets đạt; docs0 cảnh báo/native project-preview-canvas đạt. Không có human/art approvals, G1 mở.
-- **File chính:** `idle-hand-review/`, QA/ST-22-78, Story78/start/plan/CONTEXT/canvas; chuyển mục ST75 sang lưu trữ nguyên nội dung.
-- **Chặn:**agent credit hết (không refill), catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED; không activation retry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT.
-- **Tiếp theo:** người review dùng concept và ảnh mới chốt tạo hình; nếu cần pose trung tính phải định nghĩa/xác minh riêng, rồi assetgate và hai phòng trước runtime; chưa art/profile/performance/human/G1 acceptance.

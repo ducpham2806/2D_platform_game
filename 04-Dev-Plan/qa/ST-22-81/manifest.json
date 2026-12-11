@@ -1,0 +1,460 @@
+{
+  "story": "ST-22-81",
+  "status": "PASS_FINITE_MEASUREMENT_CORRECTNESS_DIAGNOSTIC_ART_DRAFT",
+  "rootQaPayloadFilesExcludingOwnManifestAndShaList": 52,
+  "rootQaPayloadBytesExcludingOwnManifestAndShaList": 428000,
+  "rootQaFilesIncludingOwnManifestAndShaList": 54,
+  "sourcePacketShaListSha256": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba",
+  "reviewerBundleShaListSha256": "382ef15df1139c6923ac2ec7347b550f012618c89cd8ebd41a6c77b6b2aaaa21",
+  "payload": [
+    {
+      "path": "README.md",
+      "bytes": 10127,
+      "sha256": "929cd27a20dca42250bc2449756890ee7a5903043614d3da29a1c449b7262801"
+    },
+    {
+      "path": "audit-integration.py",
+      "bytes": 5892,
+      "sha256": "e274d6723afc0bb77b96924d22b8f1c008205407dad47d21a4c286b3a0994b63"
+    },
+    {
+      "path": "canvas-append.json",
+      "bytes": 305,
+      "sha256": "49670927e2fa0e8d637c8d42875ac531410acd6fc363398481c88e223ab531ef"
+    },
+    {
+      "path": "checks/assets-check.txt",
+      "bytes": 4557,
+      "sha256": "ca4622313af926a7e071e5933e3c7784e79e2c5f7f97e4da1b27beff086f8a25"
+    },
+    {
+      "path": "checks/build.txt",
+      "bytes": 1617,
+      "sha256": "3baeacf114f7f2377d22e440b8941956a153eb74e8477c9c07f1f0c4b5337f89"
+    },
+    {
+      "path": "checks/format-check.txt",
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "checks/lint.txt",
+      "bytes": 250,
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    {
+      "path": "checks/test.txt",
+      "bytes": 1100,
+      "sha256": "9e977af50927d69fbb4aac01495fe1b00efa2dae25118ea1dc0a9fc00582b7ae"
+    },
+    {
+      "path": "docs-check.txt",
+      "bytes": 101,
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "environment-episode.json",
+      "bytes": 666,
+      "sha256": "5493077f0eb878839a1199b2d761dcb57e2bb743b68ef48fb3cfde4dc031ced9"
+    },
+    {
+      "path": "final-format-check.txt",
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "game-checks.json",
+      "bytes": 614,
+      "sha256": "ef0be0310483ae0c36529f72fa0de22a316f1882125be9d7bf8ebef9d87ea677"
+    },
+    {
+      "path": "handoff.json",
+      "bytes": 1239,
+      "sha256": "58c7a22ebd863730e852e39eab5031558e69c255b663497247f02ee21a42224f"
+    },
+    {
+      "path": "integration-audit.json",
+      "bytes": 650,
+      "sha256": "64d7a37445e16819b4f649c617be468d12564b869ed9218f60524349e6bf8157"
+    },
+    {
+      "path": "measurement-plan.json",
+      "bytes": 12897,
+      "sha256": "358cb7d4e6281c0ea1dfe84cda82bee74110404cf0eaf27aa675ca44659564c4"
+    },
+    {
+      "path": "parent-reproduction.json",
+      "bytes": 1421,
+      "sha256": "36f607487f577c77bd79e0ea70bf02f8087ed77dac7299b174c433d2d35f64ae"
+    },
+    {
+      "path": "parent-reviewer-reproduction.json",
+      "bytes": 2447,
+      "sha256": "44a77f91d8f36c1355e0ee775f18b27e865596e22f58a66c797b6f2aaad023b1"
+    },
+    {
+      "path": "parent-reviewer-run.log",
+      "bytes": 134,
+      "sha256": "0c3d898eaf6b8449ce6f27985a05421b72bbf57661e770c911d641ceb3bd8a07"
+    },
+    {
+      "path": "parent-run.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "parent-visual-review.json",
+      "bytes": 725,
+      "sha256": "dde18e3d932a58d48e85073f4e742b73455db0fe708640533f4100ec7a8b22b4"
+    },
+    {
+      "path": "plan-review.json",
+      "bytes": 1362,
+      "sha256": "28931fe9b46b290755273112f3676375e9b21c0a06ed6ab2dc79323bcbc0e14f"
+    },
+    {
+      "path": "predeclaration.md",
+      "bytes": 813,
+      "sha256": "785fd7aaed52aeeaa97129319d967fecce82b246695d17daeaa5c99894c5e31a"
+    },
+    {
+      "path": "protected-files.json",
+      "bytes": 127074,
+      "sha256": "ff7c0bc6d51e12417725ffbd8c64a77e494bb348bb4c5a4fdb42642caa456d83"
+    },
+    {
+      "path": "provider-status.json",
+      "bytes": 505,
+      "sha256": "46624366ccf6067c26f485b9c2b0abbc7b94aab23ca75c6503eb82d83872da6a"
+    },
+    {
+      "path": "review-scope.json",
+      "bytes": 1997,
+      "sha256": "4c3efc8dc089ef57b8d420fcbf1915c90de658a64d25f1a01e240aa9adbca33f"
+    },
+    {
+      "path": "reviewer/README.md",
+      "bytes": 5618,
+      "sha256": "53984199a8deed670ace1ed166e1f2b4725729472e24c5f6c9a03d1276a1f0ca"
+    },
+    {
+      "path": "reviewer/SHA256SUMS",
+      "bytes": 1941,
+      "sha256": "382ef15df1139c6923ac2ec7347b550f012618c89cd8ebd41a6c77b6b2aaaa21"
+    },
+    {
+      "path": "reviewer/audit.py",
+      "bytes": 28057,
+      "sha256": "1013ff570b794c75ba64736866059d9dc4b83153b5f09d2983b9413a43f49f51"
+    },
+    {
+      "path": "reviewer/final-stamp.json",
+      "bytes": 1702,
+      "sha256": "146e91841f90670de4d144179f81285ddfabe633868b640588d26057a6af7ece"
+    },
+    {
+      "path": "reviewer/manifest.json",
+      "bytes": 3672,
+      "sha256": "438e2d1ea38f6a512b2e3cb86819069b23cf048ca189d955198a424254f8c763"
+    },
+    {
+      "path": "reviewer/plot-visual-receipt.json",
+      "bytes": 1730,
+      "sha256": "6d43b4c6631e73a102fb43157e526aee1b9c51298590d207fdb2e62665d2d12d"
+    },
+    {
+      "path": "reviewer/raw.py",
+      "bytes": 1808,
+      "sha256": "11a42aa384e599efaca100b7ef0d2ad17e7c72bdebce58b71197cd1fae3b5bee"
+    },
+    {
+      "path": "reviewer/reproduce.py",
+      "bytes": 501,
+      "sha256": "4a35cabb5f5e5a3df430bc85e8cdae1174946a002efcc7278b9d326c0887f1e0"
+    },
+    {
+      "path": "reviewer/results/coverage-audit.json",
+      "bytes": 4912,
+      "sha256": "ca1546447b9c1df87368baf0ab61085bf2a932311d4835bbe6cbe8fed64f5e3a"
+    },
+    {
+      "path": "reviewer/results/findings.json",
+      "bytes": 1905,
+      "sha256": "7371692720520e7d5d25ed5e1c8e7693962e2e0224352ffe844ecf92a652c2b9"
+    },
+    {
+      "path": "reviewer/results/input-pins.json",
+      "bytes": 1393,
+      "sha256": "8570a57e0cef767272128ca02a6aef46c31ea621c0a507103f664bf4be7ce9e6"
+    },
+    {
+      "path": "reviewer/results/metrics-audit.json",
+      "bytes": 79492,
+      "sha256": "5aeea29fb95e20a74c874840b3a030f6065cd12bf58fe4238d72767e50d851dd"
+    },
+    {
+      "path": "reviewer/results/plot-data-audit.json",
+      "bytes": 861,
+      "sha256": "d462743c7a7daab9dc74e2eea1fe46d4442a563d19470617780cbab98e90ea7f"
+    },
+    {
+      "path": "reviewer/results/preservation-audit.json",
+      "bytes": 18215,
+      "sha256": "ff4c43f6ebcdaf552bdaa3ad467ec745fbac5a86f92115e0cb08e0d06cc48358"
+    },
+    {
+      "path": "reviewer/results/provenance-audit.json",
+      "bytes": 12429,
+      "sha256": "f6cc68a4628882b0af9b1ed89c2f1c4d4ab068e7fd9d7f38f7802bcd8a8b7061"
+    },
+    {
+      "path": "reviewer/results/reproduction-audit.json",
+      "bytes": 1616,
+      "sha256": "bb31b3c1631b0233cd4e44dd3b35061f80d4b36759a2f1d812dd934e9a2208e8"
+    },
+    {
+      "path": "reviewer/results/selected-backend-audit.json",
+      "bytes": 41253,
+      "sha256": "6f17506365e9f1e4de5caa9ba7058a8038ddd17c6806f195e69ddbde03644cd8"
+    },
+    {
+      "path": "reviewer/results/technical-conclusion.json",
+      "bytes": 1199,
+      "sha256": "b11474ac90b44ee11390e20ced4f9cedeb0cc35c2adf2da3ded46d9501d57f20"
+    },
+    {
+      "path": "reviewer/review-execution.json",
+      "bytes": 2734,
+      "sha256": "d554d8661f06280c7ec1ea82b43f4b6b49879c046dc793562f6cdddaad0b8d3b"
+    },
+    {
+      "path": "reviewer/revision-comparison.json",
+      "bytes": 2325,
+      "sha256": "d1b8903863c31efae318b7d55ceefc788b0f0a6938eb76c41632907c83a0ee49"
+    },
+    {
+      "path": "reviewer/selected-bpy.py",
+      "bytes": 8377,
+      "sha256": "9be805294c30502fe602aa27aebbe5ded2ab10fc4dbf0a678fc401f5be8cfd55"
+    },
+    {
+      "path": "reviewer/selected-native.mjs",
+      "bytes": 3659,
+      "sha256": "5d2d1d32151e322abbec3a28dad409ef643911af8487abad31b635364bb74bd4"
+    },
+    {
+      "path": "reviewer/source-review.md",
+      "bytes": 7717,
+      "sha256": "39dd87ba3995f9704463f606c58d9d813e61d3e2fdc4f42cb5322668f30e2b27"
+    },
+    {
+      "path": "stamp.txt",
+      "bytes": 1422,
+      "sha256": "4d5cf74e0daa4e57f9d60d9edeed20869a177d8aa8161db4eed70a1580f9a6e2"
+    },
+    {
+      "path": "studio-check.txt",
+      "bytes": 659,
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "validation-summary.json",
+      "bytes": 2571,
+      "sha256": "a90065bc7416844aa13d10b1149356bb75c8944924ea30991698a7268aebb4c2"
+    },
+    {
+      "path": "whitespace-review.json",
+      "bytes": 13071,
+      "sha256": "2cf08491e95c9d03932a279afd3a60b259c00904619957ca09d5450fef5b9cdc"
+    }
+  ],
+  "frozenDiagnosticFiles": [
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/README.md",
+      "bytes": 10843,
+      "sha256": "00126aec0fcccfaf3cb1072ea980414c6eea8ad1cec1004d1f0bfe33097699ad"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/SHA256SUMS",
+      "bytes": 3232,
+      "sha256": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/analyze.py",
+      "bytes": 16988,
+      "sha256": "d6898279e1ae41e70d909054e4927117b2574c54379333648a1ba3815008c99d"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/blender_sample.py",
+      "bytes": 18288,
+      "sha256": "06c76c70e3f1e7378f6e5053cd5ce5f9a6b8a2765b66f75f46579c51e108db4e"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/common.py",
+      "bytes": 5384,
+      "sha256": "40be2b743896c1c0cc4ba1c41ca87b980b5fc9e4d0cc2965a28bd7bda32542ba"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/implementation-history.json",
+      "bytes": 1601,
+      "sha256": "deb05051e959bd7a95d80c168689b1fa8d425e1708c1ad889f532b63783f2ea1"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/manifest.json",
+      "bytes": 6140,
+      "sha256": "a3a8c4dae7e686ce6bc82a88a7bace0266f7bef189a4529ba97fed7d7b86f5a9"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/native.mjs",
+      "bytes": 8380,
+      "sha256": "564db896808019b1899bc22a58d2bb50c38d35f95dcf2096f0e742b678955a5e"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/provenance-fix.json",
+      "bytes": 7738,
+      "sha256": "e0e8cf00ed2100cc96a1cb8ed76fc81fcbe6cd705d16d37bda7ad326922586ee"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/blender-cleanup.json",
+      "bytes": 351,
+      "sha256": "933394c6759ab585e3c93dafcd074c17277ee231e242d51a35a223e1630bea0f"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/blender-preflight.json",
+      "bytes": 2002511,
+      "sha256": "98dd4dae8218d4147928a323272b94db7e9fd218844b3685fc868fefdc993aaf"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/blender-preflight.log",
+      "bytes": 151,
+      "sha256": "312c8958209223605865a0ea8bf4ed2523fdeeecf9f32ae01ce272b870b8ddef"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/blender-rows.json",
+      "bytes": 392522,
+      "sha256": "df7af56927b711ab823858cedda9957807e42d572b560408a491c9ade8d428ca"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/blender-sample.log",
+      "bytes": 165,
+      "sha256": "a0988feccb37e5dfa5f9d531de8f926fdc03f7f70fbce2a66bd823eed9fc5be6"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/commands.json",
+      "bytes": 2878,
+      "sha256": "95eb323a53118a2d63a4ba363acbf3822c4f85c4c6996920eaeb923196ba2645"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/coverage-summary.json",
+      "bytes": 4915,
+      "sha256": "99bcaabcd2715501f0fd045babe2697c96bbe9934ba13194206672f8035d58e0"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/coverage.json",
+      "bytes": 2048851,
+      "sha256": "9c71db1a494570ab6fbac6ba23e5981a0a08e447a1a90e56b038a3d16b0a3f66"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/execution.json",
+      "bytes": 656,
+      "sha256": "55ba349bb1a82d86bca928cacb904bab1d523223e9472728815db99c3bba5681"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/heatmap-table.json",
+      "bytes": 32319,
+      "sha256": "8f610068a1bc39c09aab399078442ada0a0a3f59a8c88ddcfad9a80f1b5fc2e5"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/mandatory-preflight.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/max-distance-heatmap.png",
+      "bytes": 184800,
+      "sha256": "0563cfc5044c93455b2e49f5e3803375f346de76291e2a1e092b8740bbd1e932"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/max-distance-heatmap.svg",
+      "bytes": 181007,
+      "sha256": "5e91a258c4d2dfa43f6de182977b95871766cb8a156a120af92130b5dc5997bd"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/metrics-and-plot.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/metrics.jsonl",
+      "bytes": 861878,
+      "sha256": "453b3f692f8742f6a0773e2193007947a1804d204273655ba2eb546fc4496315"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/native-preflight.json",
+      "bytes": 395072,
+      "sha256": "c2c7273d6ffe144286fc18a744fb0eede7bceb4c5151c10c6d37e7803a60f384"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/native-preflight.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/native-rows.json",
+      "bytes": 593324,
+      "sha256": "e77be007aad4a33d24d185102f3a5e756a866a04e98fb71220d5ee53c384351a"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/native-sample.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/plan.json",
+      "bytes": 12897,
+      "sha256": "358cb7d4e6281c0ea1dfe84cda82bee74110404cf0eaf27aa675ca44659564c4"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/plot-receipt.json",
+      "bytes": 6243,
+      "sha256": "b5483b6df733e83dfdccc6736e6ae5f1f3ff2fd8ca624b312867df473d4eb3a9"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/predeclaration-proof.json",
+      "bytes": 806,
+      "sha256": "5188a90a6acf50ea27c3600d65aeb08bb796973527a6afabf435077a2cf71389"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/preflight.json",
+      "bytes": 123991,
+      "sha256": "031d0ed272e2cc94ea0ed8f81cc0f64b053f19cdba818be87648210c510f7ac0"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/preservation-before.json",
+      "bytes": 18572,
+      "sha256": "ee58ce82570be768810240f4d0005fd80e418fb4085cef3344ed246099ef73c4"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/preservation.json",
+      "bytes": 38593,
+      "sha256": "d3312ab8c35e829bc4a9ed0ff61179db7518b36dbbccf99a08bccd253fbf30be"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/source.json",
+      "bytes": 899572,
+      "sha256": "656fe9a4f28285a48fa9096f6694fb3ac829d0db4130eef5972b8e3b85c0e47f"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/summary.json",
+      "bytes": 12923,
+      "sha256": "9482b38250e577ce4be9ceb48caa8de9869106bfed17397301109656064c7847"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/run.py",
+      "bytes": 4668,
+      "sha256": "31b9304300d7111e550e6be92c4458cd3af3883d28c4b230637aa043af5960de"
+    }
+  ],
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

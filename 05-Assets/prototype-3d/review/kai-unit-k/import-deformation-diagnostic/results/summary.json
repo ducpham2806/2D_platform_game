@@ -1,0 +1,400 @@
+{
+  "status": "MEASURED_DIAGNOSTIC_DRAFT",
+  "rowCount": 209,
+  "validVertexRows": 209,
+  "validSocketRows": 209,
+  "clips": [
+    {
+      "clip": "Pose_Check",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 7.479786403698406e-05,
+      "maximumRowRmsVertexDistanceMeters": 2.2673112514080865e-05,
+      "pooledRmsVertexDistanceMeters": 7.665810901812927e-06,
+      "maximumMuzzleOriginDistanceMeters": 1.782041279780931e-06,
+      "maximumWitnessRowId": "Pose_Check::mid-07",
+      "maximumWitness": {
+        "primitive": 0,
+        "localOrdinal": 1334,
+        "sourceGlobalOrdinal": 1334,
+        "blenderOrdinal": 1334,
+        "nativeWorldAfterC": [
+          0.14034819833158577,
+          0.16563702168326427,
+          0.00940339956283674
+        ],
+        "blenderWorld": [
+          0.140348881483078,
+          0.16571098566055298,
+          0.009414516389369965
+        ],
+        "deltaMeters": [
+          6.831514922367443e-07,
+          7.396397728870463e-05,
+          1.1116826533224058e-05
+        ],
+        "squaredDistanceMeters2": 5.594720464495154e-09,
+        "distanceMeters": 7.479786403698406e-05
+      }
+    },
+    {
+      "clip": "Run",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 0.0004417582684326997,
+      "maximumRowRmsVertexDistanceMeters": 0.00010634788036996573,
+      "pooledRmsVertexDistanceMeters": 3.049523753874363e-05,
+      "maximumMuzzleOriginDistanceMeters": 3.758887419765042e-07,
+      "maximumWitnessRowId": "Run::mid-02",
+      "maximumWitness": {
+        "primitive": 0,
+        "localOrdinal": 1289,
+        "sourceGlobalOrdinal": 1289,
+        "blenderOrdinal": 1289,
+        "nativeWorldAfterC": [
+          0.2583584263093082,
+          -0.3767891488779473,
+          0.5700148021271927
+        ],
+        "blenderWorld": [
+          0.2586022913455963,
+          -0.37658125162124634,
+          0.5697107315063477
+        ],
+        "deltaMeters": [
+          0.00024386503628809342,
+          0.00020789725670095072,
+          -0.00030407062084503167
+        ],
+        "squaredDistanceMeters2": 1.9515036772865713e-07,
+        "distanceMeters": 0.0004417582684326997
+      }
+    },
+    {
+      "clip": "Jump",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 0.001856859981300424,
+      "maximumRowRmsVertexDistanceMeters": 0.00047128040247939397,
+      "pooledRmsVertexDistanceMeters": 0.00013224799719257967,
+      "maximumMuzzleOriginDistanceMeters": 5.789666387391086e-06,
+      "maximumWitnessRowId": "Jump::mid-01",
+      "maximumWitness": {
+        "primitive": 0,
+        "localOrdinal": 698,
+        "sourceGlobalOrdinal": 698,
+        "blenderOrdinal": 698,
+        "nativeWorldAfterC": [
+          -0.23902644082832397,
+          0.18975690545149088,
+          0.007311098181340677
+        ],
+        "blenderWorld": [
+          -0.2392778992652893,
+          0.1879613995552063,
+          0.006910029333084822
+        ],
+        "deltaMeters": [
+          -0.000251458436965335,
+          -0.0017955058962845771,
+          -0.0004010688482558554
+        ],
+        "squaredDistanceMeters2": 3.4479289901550104e-06,
+        "distanceMeters": 0.001856859981300424
+      }
+    },
+    {
+      "clip": "Dash",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 0.00020963345866919714,
+      "maximumRowRmsVertexDistanceMeters": 4.8748725128762586e-05,
+      "pooledRmsVertexDistanceMeters": 1.298510250520866e-05,
+      "maximumMuzzleOriginDistanceMeters": 1.8631011645064983e-05,
+      "maximumWitnessRowId": "Dash::mid-02",
+      "maximumWitness": {
+        "primitive": 0,
+        "localOrdinal": 1331,
+        "sourceGlobalOrdinal": 1331,
+        "blenderOrdinal": 1331,
+        "nativeWorldAfterC": [
+          0.18175269091295748,
+          0.15651687546914234,
+          0.014054690788558182
+        ],
+        "blenderWorld": [
+          0.1817275881767273,
+          0.1566683053970337,
+          0.014197466894984245
+        ],
+        "deltaMeters": [
+          -2.5102736230186995e-05,
+          0.00015142992789135556,
+          0.00014277610642606312
+        ],
+        "squaredDistanceMeters2": 4.394618699360999e-08,
+        "distanceMeters": 0.00020963345866919714
+      }
+    },
+    {
+      "clip": "DashToIdle",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 9.166488887178961e-06,
+      "maximumRowRmsVertexDistanceMeters": 3.1845868820703855e-06,
+      "pooledRmsVertexDistanceMeters": 1.1092997907209299e-06,
+      "maximumMuzzleOriginDistanceMeters": 2.7210550210718846e-06,
+      "maximumWitnessRowId": "DashToIdle::mid-02",
+      "maximumWitness": {
+        "primitive": 0,
+        "localOrdinal": 1810,
+        "sourceGlobalOrdinal": 1810,
+        "blenderOrdinal": 1810,
+        "nativeWorldAfterC": [
+          0.30760284548444733,
+          -0.3186425947716377,
+          0.7452575677482437
+        ],
+        "blenderWorld": [
+          0.30760473012924194,
+          -0.31865060329437256,
+          0.7452616095542908
+        ],
+        "deltaMeters": [
+          1.8846447946141431e-06,
+          -8.008522734859191e-06,
+          4.041806047072605e-06
+        ],
+        "squaredDistanceMeters2": 8.40245185187754e-11,
+        "distanceMeters": 9.166488887178961e-06
+      }
+    },
+    {
+      "clip": "Idle",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 6.055515822035012e-07,
+      "maximumRowRmsVertexDistanceMeters": 1.7567996435731804e-07,
+      "pooledRmsVertexDistanceMeters": 1.46364293523222e-07,
+      "maximumMuzzleOriginDistanceMeters": 1.9490233522368793e-07,
+      "maximumWitnessRowId": "Idle::mid-00",
+      "maximumWitness": {
+        "primitive": 3,
+        "localOrdinal": 568,
+        "sourceGlobalOrdinal": 6284,
+        "blenderOrdinal": 6284,
+        "nativeWorldAfterC": [
+          0.2300077503369671,
+          -0.04058833114982842,
+          1.4035400171708974
+        ],
+        "blenderWorld": [
+          0.23000767827033997,
+          -0.04058842360973358,
+          1.4035406112670898
+        ],
+        "deltaMeters": [
+          -7.206662713810097e-08,
+          -9.245990516271174e-08,
+          5.940961924633115e-07
+        ],
+        "squaredDistanceMeters2": 3.6669271870916374e-13,
+        "distanceMeters": 6.055515822035012e-07
+      }
+    },
+    {
+      "clip": "DashToFall",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 1.5070391181959512e-05,
+      "maximumRowRmsVertexDistanceMeters": 6.804718668524831e-06,
+      "pooledRmsVertexDistanceMeters": 2.122262850324212e-06,
+      "maximumMuzzleOriginDistanceMeters": 5.43354398387174e-07,
+      "maximumWitnessRowId": "DashToFall::mid-03",
+      "maximumWitness": {
+        "primitive": 0,
+        "localOrdinal": 680,
+        "sourceGlobalOrdinal": 680,
+        "blenderOrdinal": 680,
+        "nativeWorldAfterC": [
+          -0.08512995339741283,
+          0.121834531903706,
+          0.06967510076712755
+        ],
+        "blenderWorld": [
+          -0.08513161540031433,
+          0.12181968986988068,
+          0.0696730837225914
+        ],
+        "deltaMeters": [
+          -1.6620029014979831e-06,
+          -1.4842033825318568e-05,
+          -2.0170445361455958e-06
+        ],
+        "squaredDistanceMeters2": 2.2711669037728302e-10,
+        "distanceMeters": 1.5070391181959512e-05
+      }
+    },
+    {
+      "clip": "AirLand",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 1.1330743925779753e-05,
+      "maximumRowRmsVertexDistanceMeters": 3.0980677004857727e-06,
+      "pooledRmsVertexDistanceMeters": 8.810783891342254e-07,
+      "maximumMuzzleOriginDistanceMeters": 5.781502628720991e-07,
+      "maximumWitnessRowId": "AirLand::mid-02",
+      "maximumWitness": {
+        "primitive": 0,
+        "localOrdinal": 695,
+        "sourceGlobalOrdinal": 695,
+        "blenderOrdinal": 695,
+        "nativeWorldAfterC": [
+          -0.12427132689401518,
+          0.22628826205549413,
+          0.004732324249803438
+        ],
+        "blenderWorld": [
+          -0.12427069246768951,
+          0.22629669308662415,
+          0.004739867523312569
+        ],
+        "deltaMeters": [
+          6.344263256685689e-07,
+          8.431031130018418e-06,
+          7.5432735091307546e-06
+        ],
+        "squaredDistanceMeters2": 1.2838575791159476e-10,
+        "distanceMeters": 1.1330743925779753e-05
+      }
+    },
+    {
+      "clip": "Shoot",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 0.04015767560807953,
+      "maximumRowRmsVertexDistanceMeters": 0.005198419222669988,
+      "pooledRmsVertexDistanceMeters": 0.002133574979398746,
+      "maximumMuzzleOriginDistanceMeters": 0.03800882415060692,
+      "maximumWitnessRowId": "Shoot::mid-02",
+      "maximumWitness": {
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "sourceGlobalOrdinal": 3934,
+        "blenderOrdinal": 3934,
+        "nativeWorldAfterC": [
+          -0.43234163810455556,
+          -0.503262950536308,
+          0.957424915225669
+        ],
+        "blenderWorld": [
+          -0.4405655562877655,
+          -0.47847890853881836,
+          0.9269165992736816
+        ],
+        "deltaMeters": [
+          -0.008223918183209944,
+          0.024784041997489625,
+          -0.03050831595198733
+        ],
+        "squaredDistanceMeters2": 0.0016126389102437454,
+        "distanceMeters": 0.04015767560807953
+      }
+    },
+    {
+      "clip": "Fall",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 4.950515373164655e-07,
+      "maximumRowRmsVertexDistanceMeters": 1.888722277545148e-07,
+      "pooledRmsVertexDistanceMeters": 1.6710271892210926e-07,
+      "maximumMuzzleOriginDistanceMeters": 1.7305451680188347e-07,
+      "maximumWitnessRowId": "Fall::mid-00",
+      "maximumWitness": {
+        "primitive": 0,
+        "localOrdinal": 1482,
+        "sourceGlobalOrdinal": 1482,
+        "blenderOrdinal": 1482,
+        "nativeWorldAfterC": [
+          0.18021034620441778,
+          -0.11860428195311101,
+          1.3072390291038634
+        ],
+        "blenderWorld": [
+          0.18021005392074585,
+          -0.1186043918132782,
+          1.3072394132614136
+        ],
+        "deltaMeters": [
+          -2.9228367193212534e-07,
+          -1.0986016718561586e-07,
+          3.841575502150363e-07
+        ],
+        "squaredDistanceMeters2": 2.4507602459939586e-13,
+        "distanceMeters": 4.950515373164655e-07
+      }
+    },
+    {
+      "clip": "Land",
+      "validVertexRows": 19,
+      "validSocketRows": 19,
+      "plannedRows": 19,
+      "maximumRowMaxVertexDistanceMeters": 7.220965254811892e-07,
+      "maximumRowRmsVertexDistanceMeters": 2.2939897320793487e-07,
+      "pooledRmsVertexDistanceMeters": 1.6544690957460312e-07,
+      "maximumMuzzleOriginDistanceMeters": 2.0918035951026456e-07,
+      "maximumWitnessRowId": "Land::mid-15",
+      "maximumWitness": {
+        "primitive": 3,
+        "localOrdinal": 584,
+        "sourceGlobalOrdinal": 6300,
+        "blenderOrdinal": 6300,
+        "nativeWorldAfterC": [
+          0.2789868849833856,
+          -0.0645218397515868,
+          1.3965995371245603
+        ],
+        "blenderWorld": [
+          0.2789868116378784,
+          -0.06452195346355438,
+          1.3966002464294434
+        ],
+        "deltaMeters": [
+          -7.334550716775468e-08,
+          -1.1371196757814506e-07,
+          7.093048830508764e-07
+        ],
+        "squaredDistanceMeters2": 5.214233921120056e-13,
+        "distanceMeters": 7.220965254811892e-07
+      }
+    }
+  ],
+  "accumulation": "Squared Euclidean norms in ascending source global ordinal, Kahan compensated binary64 sum. sq=dx*dx+dy*dy+dz*dz. Max witness rank by squared norm, exact ties lowest ordinal. Per-clip pooled RMS uses Kahan row sums in declared phase order.",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "noNumericQualityThreshold": true,
+  "interpretation": "Combined import/backend/FP/clock differences at the declared finite samples; causes are not isolated by this diagnostic. No source defect or repair/export authorization is inferred.",
+  "notClaims": [
+    "continuous/full-curve",
+    "C1",
+    "aim",
+    "contact",
+    "PBR",
+    "neutral",
+    "roundtrip",
+    "runtime",
+    "G1"
+  ],
+  "humanApprovals": 0
+}

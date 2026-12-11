@@ -1,0 +1,41 @@
+{
+  "status": "PASS_SAME_ENVIRONMENT_CORE_REPORT_REPRODUCTION",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 PACKAGE/run.py REPO FRESH_RESULTS FRESH_TRANSIENT",
+  "exitCode": 0,
+  "stableOutputs": [
+    {
+      "file": "metrics.jsonl",
+      "sha256": "453b3f692f8742f6a0773e2193007947a1804d204273655ba2eb546fc4496315",
+      "byteIdentical": true
+    },
+    {
+      "file": "summary.json",
+      "sha256": "9482b38250e577ce4be9ceb48caa8de9869106bfed17397301109656064c7847",
+      "byteIdentical": true
+    },
+    {
+      "file": "coverage.json",
+      "sha256": "9c71db1a494570ab6fbac6ba23e5981a0a08e447a1a90e56b038a3d16b0a3f66",
+      "byteIdentical": true
+    },
+    {
+      "file": "heatmap-table.json",
+      "sha256": "8f610068a1bc39c09aab399078442ada0a0a3f59a8c88ddcfad9a80f1b5fc2e5",
+      "byteIdentical": true
+    }
+  ],
+  "noDuplicateLargeArraysInRepo": true,
+  "parentIsIndependentReviewer": false,
+  "manualReceiptsNotAutoreproduced": [
+    "coverage-summary.json",
+    "plot visual inspection/history/README"
+  ],
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "packageRevision": 2,
+  "sourceShaListSha256": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba",
+  "resultsScratch": "/workspace/work/import81-parent-v2-results",
+  "transientScratch": "/workspace/work/import81-parent-v2-transient",
+  "sourceLocatorReportMatchesV2": true,
+  "priorV1ReproductionAlsoPassed": true
+}

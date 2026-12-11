@@ -1,0 +1,65 @@
+{
+  "status": "PASS_SAME_ENVIRONMENT_INDEPENDENT_AUDIT_REPRODUCTION",
+  "reviewerBundleShaList": "382ef15df1139c6923ac2ec7347b550f012618c89cd8ebd41a6c77b6b2aaaa21",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 REVIEW/audit.py REPO PACKAGE EXISTING_PARENT_V2_RESULTS EXISTING_PARENT_V2_TRANSIENT NEW_REVIEW_RESULTS NEW_REVIEW_TRANSIENT",
+  "exitCode": 0,
+  "stableJsonOutputs": [
+    {
+      "file": "coverage-audit.json",
+      "sha256": "ca1546447b9c1df87368baf0ab61085bf2a932311d4835bbe6cbe8fed64f5e3a",
+      "byteIdentical": true
+    },
+    {
+      "file": "findings.json",
+      "sha256": "7371692720520e7d5d25ed5e1c8e7693962e2e0224352ffe844ecf92a652c2b9",
+      "byteIdentical": true
+    },
+    {
+      "file": "input-pins.json",
+      "sha256": "8570a57e0cef767272128ca02a6aef46c31ea621c0a507103f664bf4be7ce9e6",
+      "byteIdentical": true
+    },
+    {
+      "file": "metrics-audit.json",
+      "sha256": "5aeea29fb95e20a74c874840b3a030f6065cd12bf58fe4238d72767e50d851dd",
+      "byteIdentical": true
+    },
+    {
+      "file": "plot-data-audit.json",
+      "sha256": "d462743c7a7daab9dc74e2eea1fe46d4442a563d19470617780cbab98e90ea7f",
+      "byteIdentical": true
+    },
+    {
+      "file": "preservation-audit.json",
+      "sha256": "ff4c43f6ebcdaf552bdaa3ad467ec745fbac5a86f92115e0cb08e0d06cc48358",
+      "byteIdentical": true
+    },
+    {
+      "file": "provenance-audit.json",
+      "sha256": "f6cc68a4628882b0af9b1ed89c2f1c4d4ab068e7fd9d7f38f7802bcd8a8b7061",
+      "byteIdentical": true
+    },
+    {
+      "file": "reproduction-audit.json",
+      "sha256": "bb31b3c1631b0233cd4e44dd3b35061f80d4b36759a2f1d812dd934e9a2208e8",
+      "byteIdentical": true
+    },
+    {
+      "file": "selected-backend-audit.json",
+      "sha256": "6f17506365e9f1e4de5caa9ba7058a8038ddd17c6806f195e69ddbde03644cd8",
+      "byteIdentical": true
+    },
+    {
+      "file": "technical-conclusion.json",
+      "sha256": "b11474ac90b44ee11390e20ced4f9cedeb0cc35c2adf2da3ded46d9501d57f20",
+      "byteIdentical": true
+    }
+  ],
+  "workerReproduction": "parent-reproduction.json (already reran V2 full entry point, six subprocesses exit0)",
+  "wrapperRunSeparately": false,
+  "wrapperReason": "reproduce.py only calls Worker run.py, already executed directly by parent; no need duplicate full pipeline",
+  "parentIsAdditionalIndependentReviewer": false,
+  "manualVisualReceiptAutoReproduced": false,
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}
