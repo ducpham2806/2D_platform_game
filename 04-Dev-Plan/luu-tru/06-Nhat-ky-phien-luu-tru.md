@@ -4,6 +4,23 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-76 góc kiểm Unit-K
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `79582ab`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
+- **Mục tiêu:** camera toàn thân75 khó xem chi tiết; thêm góc kiểm mũ/pháo trong bản riêng, không chỉnh asset hoặc chọn profile.
+- **OWR:** `inspection_worker76` triển khai scratch; fresh `inspection_reviewer76` kiểm độc lập; root build/capture/integrate/canvas/check, write sets tách.
+- **Đã làm:** gói9file, staticZIP9file;7preset và zoom0,75–1,50× đồng bộ, resetview; JSON nháp gắn góc/zoom/anchor/camera với frame/scenario/source hashes.
+- **Framing:** fixed source control70 frame0/Runphase0,12,6skinnedmeshes/6.832vertices; Helmet/ForearmRweight>0,5; không auto-follow, detail crop/zoom crop khai báo.
+- **Bảo toàn:** nguồn75/helper/model/clip/VFX/cue/game/buildconfig giữ;2activeownedrigs/4mixers, source/templates/renderers/guides vẫn giữ, không GPU/GC/performance claim.
+- **Worker:**13 nhóm self-check;158manualrows exactfrozen74,21view×zoom camera-only,4góc mới×3frames×2panel fullbodyfrustum ởzoom1;3ảnh mở/0errors.
+- **Reviewer:** 18PASS(17kỹ thuật+1quan sát ảnh)/0NEEDS WORK/2scope ngoài NOTVERIFIED;39pins/21filebundle. Tái dựng GLB/projection độc lập residual≤5,56e−16m,30cases exact; Parent tái lập runner:4report/pins/measurement/projection outputs khớp nguyên byte.
+- **Ảnh:** root mở bản tích hợp PCmũ/pháo frame0 và Pixel7ngang giả lập góc sau frame13; thấy visor/vỏ/miệngnòng, có nhãn crop; không duyệt art.
+- **Kiểm tra:**895test/78file,lint/format/build/assets đạt;docs0cảnhbáo,OhMyGame native project/preview/canvas đạt;440oldfiles/6roots được ghim.
+- **Lỗi / quyết định:** không đổi defaultcamera75; giữ ánh sáng nguồn nên góc sau tối hơn. Frustum chỉ hữu hạn, không occlusion/contact/C1 proof.
+- **File chính:** `bridge-inspection-room/`, QA/ST-22-76, Story76/start/plan/CONTEXT/canvas; chuyển mục ST73 sang lưu trữ nguyên byte.
+- **Chặn:**catalogcurl7;Tripo login/credit/job mới NOT VERIFIED; khôngactivationretry/job/balance/purchase. Model/motion/VFX/công cụ/PR DRAFT,G1 mở.
+- **Tiếp theo:** dùng góc mới thu nhận xét art/motion/aim của người review trước profile decision; chưa runtime/performance/máythật/human/G1 acceptance.
+
 ## 2026-12-11: Lượt giờ · ST-22-75 phòng đối chiếu Unit-K
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `32bfe1c`, PR #18 DRAFT; đầu phiên Git sạch, không công việc cũ chạy chồng.

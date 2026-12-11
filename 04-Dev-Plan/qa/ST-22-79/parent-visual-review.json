@@ -1,0 +1,20 @@
+{
+  "status": "DRAFT_DCC_VISUAL_OBSERVATIONS_ONLY",
+  "opened": [
+    "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-front-DRAFT.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-left-hand-DRAFT.png",
+    "04-Dev-Plan/qa/ST-22-79/parent-fallback/fresh-saved-reference-DRAFT.png"
+  ],
+  "observations": [
+    "Full-body front shows complete head and both feet; shoulder/cannon/body armor visible.",
+    "Hand detail shows bright cuff, dark hand and digit-like blocks; shadow/overlap remain and upper cuff/body are intentionally cropped."
+  ],
+  "render": "Blender Workbench material diffuse colors, not PBR or game-light parity",
+  "neutralPoseVerified": false,
+  "fingerAnatomyOrQualityAccepted": false,
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "freshFullbodyObservation": "Complete head/body/bothfeet visible in fresh saved-camera render; same reference shape in this finite view.",
+  "independentReviewComplete": false,
+  "parentIsIndependentReviewer": false
+}

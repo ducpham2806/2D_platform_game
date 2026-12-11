@@ -775,6 +775,16 @@
       "name": "ST78 · cận tay trái phía sau · DRAFT",
       "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/left-hand-rear-oblique.png",
       "description": "Đã mở góc cận sau cùng Idle@0; thấy khối cổ tay/tay và một phần ngón. Hai góc không đủ để duyệt cấu tạo tay hoặc mọi pose."
+    },
+    "unit-k-dcc79-front": {
+      "name": "ST79 · DCC reference toàn thân · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-front-DRAFT.png",
+      "description": "Đã mở ảnh Blender Workbench: đủ đầu/hai chân, thấy vai/pháo/giáp. Imported reference display không active action; chưa neutral/Tpose/bind, PBR/game-light hoặc art acceptance."
+    },
+    "unit-k-dcc79-hand": {
+      "name": "ST79 · DCC cận tay trái · DRAFT",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-left-hand-DRAFT.png",
+      "description": "Đã mở: cổ tay sáng, khối tay tối và các khối ngón; còn bóng/che khuất, cắt thân/cẳng trên. Không suy số ngón, lòng/mu tay, topology hoặc chất lượng."
     }
   }
 }

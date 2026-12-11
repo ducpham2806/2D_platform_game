@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-79 bàn giao DCC Unit-K
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `56b204c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
+- **Mục tiêu:** source GLB11clip thiếu bản Blender tương ứng để tiếp tục chỉnh; tạo imported editable DRAFT, không khôi phục authoring history/control rig gốc.
+- **OWR:** `dcc_worker79` dựng scratch; fresh studio_qa sau freeze; root tích hợp/tái lập/canvas/docs/check; write sets tách.
+- **Đã làm:** gói13file/2,85MB với .blend editable,3script/inventory/sourcepins/2PNG/manifest; chưa xuất GLB production hoặc thay asset/runtime.
+- **Import:** Blender4.3.2/importer4.3.47; source1mesh/6primitives→1modelmesh6832vertices/3626triangles,13bones/6materials; custom-shape Icosphere tách khỏi model count.
+- **Action:**11clip map tên action/NLA rõ,130Fcurves/action khác39GLTFchannels; CUBICSPLINE/linear quaternion qua importer không được gọi lossless.
+- **Display:** reference/rest display không active action và NLA muted; không rest-apply/repair, không tự neutral/Tpose/bind pose hoặc art approval.
+- **Ảnh / reopen:** root mở2PNG nguồn+freshfallback,6832/6832front và624/624handband trong khung; inspector khớp1report nguyên byte; DCC render không thay nghiệm thu trong game/asset gate.
+- **Reviewer:** fresh agent hết workspace credit sau partial18automatedgroups; independent review NOT VERIFIED. Parent serial fallback18PASS,4stableJSON exact; không OWR/human approval.
+- **Bảo toàn:**642oldfiles/6roots ghim; model/source78/helper/clip/VFX/runtime/build config nguyên, canvas chỉ append; không job/provider generation mới.
+- **Kiểm tra:**895tests/78files,lint/format/build/assets đạt;docs0 cảnh báo/native project-preview-canvas đạt;0human/art approvals,G1 mở.
+- **File chính:** `dcc-review-handoff/`, QA/ST-22-79, Story79/start/plan/CONTEXT/canvas; chuyển mục ST76 sang lưu trữ nguyên nội dung.
+- **Chặn:**agent credit hết (không refill), catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED, không activation retry/balance/refill/purchase. Model/motion/VFX/PR vẫn DRAFT.
+- **Tiếp theo:** ưu tiên fresh independent review frozen79 khi credit sẵn, rồi họa sĩ chốt tay/tỉ lệ; nếu xuất ứng viên mới vẫn cần taskID/hash/hợp đồng asset/hai phòng trước runtime; full curve parity/art/contact/profile/performance/human/G1 chưa duyệt.
+
 ## 2026-12-11: Lượt giờ · ST-22-78 Idle@0 và cận tay trái
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `bad781e`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không công việc cũ chạy chồng.
@@ -39,7 +56,7 @@ Mẫu:
 - **Bảo toàn:**582 file cũ/6 roots được ghim; source77/76/model/helper/clip/VFX/runtime/build config giữ; canvas chỉ thêm3media+3file,3boards/125assets/187nodes.
 - **Kiểm tra:**895 tests/78 files,lint/format/build/assets đạt; docs0 cảnh báo/native project-preview-canvas đạt. Không có human/art approvals, G1 mở.
 - **File chính:** `idle-hand-review/`, QA/ST-22-78, Story78/start/plan/CONTEXT/canvas; chuyển mục ST75 sang lưu trữ nguyên nội dung.
-- **Chặn:**catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED; không activation retry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT.
+- **Chặn:**agent credit hết (không refill), catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED; không activation retry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT.
 - **Tiếp theo:** người review dùng concept và ảnh mới chốt tạo hình; nếu cần pose trung tính phải định nghĩa/xác minh riêng, rồi assetgate và hai phòng trước runtime; chưa art/profile/performance/human/G1 acceptance.
 
 ## 2026-12-11: Lượt giờ · ST-22-77 gói ghi nhận tạo hình
@@ -58,20 +75,3 @@ Mẫu:
 - **File chính:** `art-review-packet/`, QA/ST-22-77, Story77/start/plan/CONTEXT/canvas; chuyển mục ST74 sang lưu trữ nguyên byte.
 - **Chặn:**catalogcụcbộcurl7;Tripo login/credit/job mới NOTVERIFIED; không activationretry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT,G1 mở.
 - **Tiếp theo:** người review chốt câu hỏi tạo hình, bổ sung cận tay/pose trung tính khi cần; giữ assetgate/hai phòng trước runtime và chưa human/performance/G1 acceptance.
-
-## 2026-12-11: Lượt giờ · ST-22-76 góc kiểm Unit-K
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `79582ab`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
-- **Mục tiêu:** camera toàn thân75 khó xem chi tiết; thêm góc kiểm mũ/pháo trong bản riêng, không chỉnh asset hoặc chọn profile.
-- **OWR:** `inspection_worker76` triển khai scratch; fresh `inspection_reviewer76` kiểm độc lập; root build/capture/integrate/canvas/check, write sets tách.
-- **Đã làm:** gói9file, staticZIP9file;7preset và zoom0,75–1,50× đồng bộ, resetview; JSON nháp gắn góc/zoom/anchor/camera với frame/scenario/source hashes.
-- **Framing:** fixed source control70 frame0/Runphase0,12,6skinnedmeshes/6.832vertices; Helmet/ForearmRweight>0,5; không auto-follow, detail crop/zoom crop khai báo.
-- **Bảo toàn:** nguồn75/helper/model/clip/VFX/cue/game/buildconfig giữ;2activeownedrigs/4mixers, source/templates/renderers/guides vẫn giữ, không GPU/GC/performance claim.
-- **Worker:**13 nhóm self-check;158manualrows exactfrozen74,21view×zoom camera-only,4góc mới×3frames×2panel fullbodyfrustum ởzoom1;3ảnh mở/0errors.
-- **Reviewer:** 18PASS(17kỹ thuật+1quan sát ảnh)/0NEEDS WORK/2scope ngoài NOTVERIFIED;39pins/21filebundle. Tái dựng GLB/projection độc lập residual≤5,56e−16m,30cases exact; Parent tái lập runner:4report/pins/measurement/projection outputs khớp nguyên byte.
-- **Ảnh:** root mở bản tích hợp PCmũ/pháo frame0 và Pixel7ngang giả lập góc sau frame13; thấy visor/vỏ/miệngnòng, có nhãn crop; không duyệt art.
-- **Kiểm tra:**895test/78file,lint/format/build/assets đạt;docs0cảnhbáo,OhMyGame native project/preview/canvas đạt;440oldfiles/6roots được ghim.
-- **Lỗi / quyết định:** không đổi defaultcamera75; giữ ánh sáng nguồn nên góc sau tối hơn. Frustum chỉ hữu hạn, không occlusion/contact/C1 proof.
-- **File chính:** `bridge-inspection-room/`, QA/ST-22-76, Story76/start/plan/CONTEXT/canvas; chuyển mục ST73 sang lưu trữ nguyên byte.
-- **Chặn:**catalogcurl7;Tripo login/credit/job mới NOT VERIFIED; khôngactivationretry/job/balance/purchase. Model/motion/VFX/công cụ/PR DRAFT,G1 mở.
-- **Tiếp theo:** dùng góc mới thu nhận xét art/motion/aim của người review trước profile decision; chưa runtime/performance/máythật/human/G1 acceptance.

@@ -1743,6 +1743,54 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-78/README.md"
       }
+    },
+    {
+      "id": "unit-k-dcc79-front",
+      "type": "asset",
+      "title": "ST79 · DCC reference toàn thân · DRAFT",
+      "description": "Đã mở ảnh Blender Workbench: đủ đầu/hai chân, thấy vai/pháo/giáp. Imported reference display không active action; chưa neutral/Tpose/bind, PBR/game-light hoặc art acceptance.",
+      "data": {
+        "assetId": "unit-k-dcc79-front",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-dcc79-hand",
+      "type": "asset",
+      "title": "ST79 · DCC cận tay trái · DRAFT",
+      "description": "Đã mở: cổ tay sáng, khối tay tối và các khối ngón; còn bóng/che khuất, cắt thân/cẳng trên. Không suy số ngón, lòng/mu tay, topology hoặc chất lượng.",
+      "data": {
+        "assetId": "unit-k-dcc79-hand",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-dcc79-blend",
+      "type": "file",
+      "title": "ST79 · Blender editable import · DRAFT",
+      "description": "Bản import từ source GLB11clip: mesh/deform rig/11mapped actions; mở không active action,11NLA muted. Không khôi phục authoring/control rig gốc, không lossless motion hoặc runtime approval.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend"
+      }
+    },
+    {
+      "id": "unit-k-dcc79-recipe",
+      "type": "file",
+      "title": "ST79 · recipe và inventory DCC · DRAFT",
+      "description": "13file/2PNG, builder/inspector/source/tool pins và báo cáo mở lại. Giữ source GLB gốc, không xuất GLB mới;0human/art approvals,G1 mở.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-dcc79-qa",
+      "type": "file",
+      "title": "ST79 · kiểm chứng DCC handoff · DRAFT",
+      "description": "Fresh independent review NOT VERIFIED do workspace agent credit; parent serial18automatedchecks đạt. Full curve/event/PBR/art/roundtrip và G1 chưa duyệt; GLB vẫn là nguồn kiểm trước mọi export ứng viên.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-79/README.md"
+      }
     }
   ],
   "edges": []

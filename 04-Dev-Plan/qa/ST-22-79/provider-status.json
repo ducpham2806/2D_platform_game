@@ -1,0 +1,14 @@
+{
+  "observedAt": "2026-12-11T09:59:34.376790+00:00",
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "result": "curl7/connectionrefused/HTTP000",
+  "tripoLoginCreditsJobs": "NOT_VERIFIED",
+  "activationRetry": false,
+  "jobSubmitted": false,
+  "balanceRefillPurchase": false,
+  "independentWork": "Local editable Blender4.3.2 import handoff, not provider-generated model",
+  "latestObservedAt": "2026-12-11T12:04:39.482530+00:00",
+  "latestCurlExitCode": 7,
+  "latestHttpStatus": "000",
+  "latestError": "curl: (7) Failed to connect to 127.0.0.1 port 43110 after 0 ms: Could not connect to server"
+}

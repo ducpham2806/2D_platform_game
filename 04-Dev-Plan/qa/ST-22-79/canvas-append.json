@@ -1,0 +1,16 @@
+{
+  "board": "kai-motion-library",
+  "oldAssets": 125,
+  "newAssets": 127,
+  "oldNodes": 187,
+  "newNodes": 192,
+  "addedNodeIds": [
+    "unit-k-dcc79-front",
+    "unit-k-dcc79-hand",
+    "unit-k-dcc79-blend",
+    "unit-k-dcc79-recipe",
+    "unit-k-dcc79-qa"
+  ],
+  "existingNodesAssetsEdgesViewportLayoutIndexJobsChanged": false,
+  "humanArtApprovals": 0
+}
