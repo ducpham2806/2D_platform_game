@@ -1,0 +1,65 @@
+{
+  "schema": "ST86_WORKER_CANDIDATE_PROVENANCE_V1",
+  "status": "PASS_PERSISTED_DRAFT_CANDIDATE_FIXED_FINITE_PARITY_EXACT85",
+  "baseCommit": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "predeclarationCommit": "57f8705220f79550b04c5158c8940ad6602ee495",
+  "planSha256": "c80b6a9f5972f92259d557d299063b68bba318835647238dc6cfc118428c938f",
+  "methodReceiptSha256": "740e85bf8ae05fd2de8694ab94bb65c22c6a1e1f2398331d6119164c3eb64595",
+  "candidate": {
+    "basename": "Unit-K-Shoot-ZeroTangent-draft.blend",
+    "sha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+    "bytes": 3942552,
+    "action": "Unit-K.Shoot.ZeroTangent.DRAFT",
+    "actions": 12,
+    "newFakeUser": true,
+    "newRawUsers": 1,
+    "newActiveOrNlaRefs": 0
+  },
+  "sourceGLB": {
+    "relative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+  },
+  "sourceDCC": {
+    "relative": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend",
+    "sha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad"
+  },
+  "successfulSaveCount": 1,
+  "saveOptions": {
+    "check_existing": false,
+    "compress": false,
+    "relative_remap": false,
+    "copy": false
+  },
+  "sourceCanonicalDigest": "e8d54e15a61998308baa85ca534103c6967272411406dae56fe932a7ce51ad6d",
+  "candidateCanonicalDigest": "1accae94e15b92d4c86763fa224eea1cf23c706796738091dff5b3e7307cfefc",
+  "successfulBuilderReceipt": "results/build.json",
+  "createPipelineFinalOverallExit": 1,
+  "finalReadonlySameCandidateExit": 0,
+  "postSaveChanges": "Readonly helper variable alias only; see build-code-pins.json/history. No candidate rebuild or rewrite.",
+  "frozen85All45RowsFullCoordinateMuzzleClockHandleMetricProjectionExact": true,
+  "guardedOtherTrackedFiles": 3657,
+  "stableCoreFiles": [
+    "results/report.json",
+    "results/bpy.json",
+    "results/native.json",
+    "results/pins.json",
+    "results/preservation.json"
+  ],
+  "pathDependentFiles": [
+    "results/commands.json",
+    "create-commands.json",
+    "implementation-history.json"
+  ],
+  "rawStreamsExternalOnly": "run4-transient/Shoot85::NN-{B0,B1,B2,N}-points.json",
+  "sharedImplementation": "Pinned phase1 authoring/static wrappers,ST85 backends/reducers,ST81 decoder; not independent implementation",
+  "futureAcceptance": "Independent artifact review and parent readonly reproduction pending; export/runtime/art not accepted",
+  "limits": [
+    "Fixed finite Shoot grid and combined two-channel persisted candidate only; no policy search or isolated channel contribution.",
+    "Requested logical rows with realized clock collisions; equal-row pooled RMS is descriptive and nonuniform, not an independent-clock estimate or time integration.",
+    "All source tangents zero; nonzero derivative behavior untested. Actual Float32 handles, brackets, normalized parameters and endpoint clamp states retained; no exact full-curve/source-time/C1 proof.",
+    "Current importer/tool pins do not prove historical ST79 importer identity or isolate all interpolation/import/skin/FP/backend causes.",
+    "No quality threshold, fullcurve/contact/aim/PBR/neutral/roundtrip/runtime/performance/human/art/G1 acceptance. Muzzle origin only."
+  ],
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

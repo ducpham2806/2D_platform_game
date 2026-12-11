@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-86 persisted Shoot candidate
+
+- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `b80c65a`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.
+- **Mục tiêu:** Save As một .blend DRAFT riêng bằng policy84/85, fresh reopen/fixed-grid parity trước export.
+- **OWR:** root; candidate_worker86 external-only; candidate_method86 method-only; fresh reviewer sau freeze, write sets tách.
+- **Predeclare:** plan commit `57f8705`/method-only READY_WITH_REQUIREMENTS trước build; source GLB/blend và QA85/grid giữ nguyên.
+- **Candidate:** original11actions nguyên + một action `Unit-K.Shoot.ZeroTangent.DRAFT` fakeuser, không assignment/NLAref; saved reference frame0/noactiveaction/NLAmuted.
+- **Policy:** giữ nguyên8curves/64handles FREE, co/122others/metadata nguyên; không fitting/retime/normalize/GLBexport/runtime promotion.
+- **Kết quả:** onecandidate SaveAs3.942.552bytes/SHA8dc90067…, freshreadonly135Bpy/45native states exact85/45rows/44clocks;12actions/source-minus-new inventory/fakeuser/metadata/45rollback exact; chưa export/art/G1.
+- **Review/tái lập:** freshcandidate_reviewer86 PASS boundedsource-minus-new/7ownbackendprobes/180rawstreams;744numeric/5767exactchecks,17oneULP(max6,94e−18)reductions; parent5Worker+5ReviewerJSONbyteexact; finalfullcreateCLI vẫnNOT_VERIFIED; root không là independent reviewer thứhai.
+- **Bảo toàn:** 3657othertrackedfiles gồm immutableplan; source/model/runtime cũ không đổi; candidate là bản sao DRAFT riêng.
+- **Canvas:** chỉ append2file references(candidate+QA), không sửa oldnodes/assets/jobs/index/edges/layout/viewport.
+- **Kiểm tra:**895tests/78files,lint/build/assets đạt; format/docs0warnings/nativeOhMyGameproject-preview-canvas đạt; không CI/art/human/G1 hoặc gameplay/UI playtest mới.
+- **File chính:**QA86/Story86/candidatefolder/start/plan/CONTEXT/canonicaldoc/sourceindex/canvas/nhật ký; ST83archive nguyên nội dung.
+- **Chặn:**catalogcurl7/HTTP000,Tripo login/credit/jobs NOT_VERIFIED; không activation/generation/uncertainjobretry/refill/purchase.
+- **Tiếp:** Tiếp theo chốt clip mapping và export GLB nháp riêng, kiểm roundtrip/asset contract/hai phòng trước runtime.; candidate/model/art DRAFT,0human/artapprovals,G1 mở; export/hai phòng/assetcontract trước runtime.
+
 ## 2026-12-11: Lượt giờ · ST-22-85 fixed finite Shoot sweep
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `6db35ef`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
@@ -60,21 +77,3 @@ Mẫu:
 - **Kiểm tra:**895tests/78files,lint/format/build/assets đạt; docs0cảnh báo/native OhMyGame đạt; không CI/art/human/G1 hoặc gameplay/UI playtest mới.
 - **File chính:**QA84/Story84/start/plan/CONTEXT/canonicaldoc/sourceindex/canvas/nhật ký; ST81 archive nguyên nội dung.
 - **Chặn/tiếp:**catalogcurl7/HTTP000,Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase/uncertainjobretry. fixed Shoot sample/key/segment validation trước Save As candidate; diagnostic/art DRAFT,G1 mở,candidate qua hợp đồng/hai phòng.
-
-## 2026-12-11: Lượt giờ · ST-22-83 joint affine diagnostic
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `938ae68`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
-- **Mục tiêu:** khoanh vùng sai khác theo joint tại một matched timestamp Shoot5/34 sau clock82; chưa sửa curve/export.
-- **Predeclare:** [plan83](qa/ST-22-83/plan.md) commit `d5a8477` trước posed measurement; static method review có trước chạy, không runtime approval.
-- **OWR:** root điều phối; joint_worker83 triển khai scratch; joint_method_reviewer83 plan-only; fresh runtime reviewer sau freeze, write sets riêng.
-- **Phương pháp:** default-reference-normalized AFFINE; fixedK từ native default/Bpy edit-rest, virtual parent cho Pelvis; raw TRS khác basis ghi riêng, không angle/TRS parity.
-- **Reference:** default hierarchy không exact inverse-bind; K có scale/shear/translation. Static reconstruction bằng0 do công thức, không chứng minh parity.
-- **Kết quả:** 13rows; local linear maxArm.R0,062873/kếForearm.R0,036964, world normalized-origin maxForearm.R10,934641mm; không mixedunit/angles/vertex/causeclaim.
-- **Source clue:** current importer CUBICSPLINE bỏ tangent và tạo BEZIER/AUTO handles; pin/hash/call path, chỉ static behavior, chưa chứng minh nguyên nhân hoặc original79pipeline.
-- **Reviewer:** fresh runtime PASS finite-with-limits, all13rows + own native/Bpy4joints/reference+pose exact; lower nearzero rank roundoff ghi rõ, không blocker; parent3reviewJSON exact.
-- **Parent:** hai subprocess exit0; report/native/bpy/pins/preservation nguyên byte; không tính root là reviewer độc lập thứ hai.
-- **Bảo toàn:** 3458 other tracked files gồm plan83; tám docs/canvas paths được phép cập nhật, nguồn/model/GLB/blend/animation/VFX/runtime nguyên.
-- **Canvas:** chỉ thêm một QA file, 3 boards/128 assets/198 motion nodes; old nodes/assets/edges/layout/index/jobs giữ.
-- **Kiểm tra:** 895 tests/78 files, lint/format/build/assets đạt; docs0cảnh báo/native OhMyGame đạt; không CI/human/G1 claim hoặc gameplay/UI playtest mới.
-- **File chính:** QA83/Story83/start/plan/CONTEXT/canonicaldoc/source index/canvas/nhật ký; ST80 archive nguyên nội dung.
-- **Chặn/tiếp:** catalog curl7/HTTP000, Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase hoặc gửi lại uncertain jobs. thử tangent-handling counterfactual cho hai CUBIC channels trên scratch trước source repair/export; diagnostic/art DRAFT, G1 mở, candidate qua hợp đồng/hai phòng trước runtime.

@@ -1,0 +1,42 @@
+{
+  "status": "FROZEN_PHASE1_STATIC_ONLY",
+  "files": {
+    "authoring_snapshot.py": {
+      "sha256": "bc5424008ced8ed2c17274e6935f0122c227f746748fb236e2a91963f251983d",
+      "bytes": 8705
+    },
+    "source_preflight.py": {
+      "sha256": "e9da8cea493b658f7ac06c6041caf6517572af45743ff2ed74ca95c84ea2e15a",
+      "bytes": 6286
+    },
+    "source-preflight.json": {
+      "sha256": "cba074053748894ab9539ec73b419fa517d133d6c4328b90ac0b1c6fb9f89ab0",
+      "bytes": 8850
+    },
+    "method-proposal.md": {
+      "sha256": "a617ba7e6de05475a4ec7c6c184eb457b88a6df4373cff3330b85ca106541341",
+      "bytes": 10897
+    },
+    "phase1-pins.json": {
+      "sha256": "abca3ff23101bb96f47116be24dcb6f364f5026181745e12558adb166aae6bff",
+      "bytes": 5922
+    },
+    "implementation-history.json": {
+      "sha256": "f3d900ad6f9aba8a8199090607a7e4ff8ccb2f2972e476692e248ca094fd3d25",
+      "bytes": 3735
+    },
+    "preservation.json": {
+      "sha256": "4424f0a8632cc7799af4152befb5c04f9de525b49ac288267028d53425d2102d",
+      "bytes": 755
+    },
+    "reproduction.json": {
+      "sha256": "09861614c110d8802c2ef3e5883373f31bfd7273d7992d0e0e811f6550ede191",
+      "bytes": 943
+    },
+    "commands.json": {
+      "sha256": "b57aa7cab1b3d48c283edb7a92c599a50bf15d77de838b097039d88b11480104",
+      "bytes": 1017
+    }
+  },
+  "fullSnapshotsRetainedExternalTransientOnly": true
+}

@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn nháp/concept. [ST85](../04-Dev-Plan/qa/ST-22-85/README.md) đo policy84 trên45logicalrows/44actualclocks: max residual0,355µm; maxrowRMS0,115µm, pooledRMS0,108µm;45rollback exact. Finite diagnostic/art DRAFT, chưa fullcurve/G1. Tiếp theo Save As candidate .blend riêng/reopen/fixed-grid parity trước export; nguồn/runtime nguyên, asset gate/hai phòng trước runtime.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn nháp/concept. [ST86](../04-Dev-Plan/qa/ST-22-86/README.md) có .blend candidate DRAFT riêng:11action gốc+1copiedShoot/fakeuser, source-minus-new inventory exact; readonly135Bpy/45native states khớp85/45mẫu/44clocks. MộtSaveAs, finalfullcreateCLI chưa rerun sau sửa readonly harness. Chưa fullcurve/art/G1/export; nguồn/runtime gốc nguyên. Tiếp theo clip mapping/GLB nháp/roundtrip và asset gate/hai phòng trước runtime.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

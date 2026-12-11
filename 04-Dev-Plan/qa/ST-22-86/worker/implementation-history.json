@@ -1,0 +1,237 @@
+{
+  "phase1History": "Frozen root QA86/static-preflight/implementation-history.json, unchanged",
+  "phase2PolicyGridOrInventoryFieldExclusionChanges": 0,
+  "createCliInvocations": 3,
+  "overallCreateCliSuccessClaim": false,
+  "memoryActionCopyAttempts": 2,
+  "successfulCandidateSaveAsCount": 1,
+  "firstTwoArtifactDirsVerifiedEmpty": true,
+  "createAttempts": [
+    {
+      "createCliAttempt": 1,
+      "status": "NEEDS_WORK_HARNESS",
+      "createCliExitCode": 1,
+      "cause": "Blender --python did not add script directory to sys.path; failed importing bpy_common before source open.",
+      "commands": [
+        {
+          "name": "builder",
+          "argv": [
+            "blender",
+            "--background",
+            "--factory-startup",
+            "--disable-autoexec",
+            "--python-exit-code",
+            "1",
+            "--python",
+            "/workspace/work/unit-k-candidate86-worker/package/build_bpy.py",
+            "--",
+            "/workspace/work/2D_platform_game",
+            "/workspace/work/unit-k-candidate86-worker/artifact",
+            "/workspace/work/unit-k-candidate86-worker/run1-results/build.json",
+            "/workspace/work/unit-k-candidate86-worker/run1-transient/builder"
+          ],
+          "exitCode": 1,
+          "timedOut": false,
+          "timeoutBoundSeconds": 180,
+          "externalLog": "/workspace/work/unit-k-candidate86-worker/run1-transient/builder/builder.log",
+          "candidateShaBeforeAndAfter": null
+        }
+      ],
+      "failureReceiptSha256": "9e877c2a31f35d763ad370040331b669ad724a09b98c49d5a2a0f40e22e09971",
+      "preservationReceiptSha256": "c70b42d6346f67e2a60cc983826aafbf3506aa9b0d84e75a118d4b3635f32f45",
+      "actualLogs": [
+        {
+          "path": "/workspace/work/unit-k-candidate86-worker/run1-transient/builder/builder.log",
+          "sha256": "dca3ac6b523b035d6d4ea13629b019d4762358d3ddd2cfe0b1ea8b021d40055b",
+          "bytes": 337
+        }
+      ],
+      "candidateSaveCountThisAttempt": 0,
+      "memoryActionCopyCountThisAttempt": 0
+    },
+    {
+      "createCliAttempt": 2,
+      "status": "NEEDS_WORK_HARNESS",
+      "createCliExitCode": 1,
+      "cause": "Expected candidate inventory wrongly Python-sorted original names; actual authoring exact, only three expected inventory list positions differed. Source ID order is retained in final expectation.",
+      "commands": [
+        {
+          "name": "builder",
+          "argv": [
+            "blender",
+            "--background",
+            "--factory-startup",
+            "--disable-autoexec",
+            "--python-exit-code",
+            "1",
+            "--python",
+            "/workspace/work/unit-k-candidate86-worker/package/build_bpy.py",
+            "--",
+            "/workspace/work/2D_platform_game",
+            "/workspace/work/unit-k-candidate86-worker/artifact2",
+            "/workspace/work/unit-k-candidate86-worker/run2-results/build.json",
+            "/workspace/work/unit-k-candidate86-worker/run2-transient/builder"
+          ],
+          "exitCode": 1,
+          "timedOut": false,
+          "timeoutBoundSeconds": 180,
+          "externalLog": "/workspace/work/unit-k-candidate86-worker/run2-transient/builder/builder.log",
+          "candidateShaBeforeAndAfter": null
+        }
+      ],
+      "failureReceiptSha256": "98c3e7dc4058e366294d09691ca420be49b0a78605a3e27cee824d4943833d8c",
+      "preservationReceiptSha256": "c70b42d6346f67e2a60cc983826aafbf3506aa9b0d84e75a118d4b3635f32f45",
+      "actualLogs": [
+        {
+          "path": "/workspace/work/unit-k-candidate86-worker/run2-transient/builder/builder.log",
+          "sha256": "400f3a7cf926071863b2ac413b717e76f610ef23dedf5619ef669a53e750f864",
+          "bytes": 2231
+        }
+      ],
+      "candidateSaveCountThisAttempt": 0,
+      "memoryActionCopyCountThisAttempt": 1,
+      "exactExpectedOrderDiff": {
+        "status": "NEEDS_WORK_EXACT_FIELD_MISMATCH",
+        "label": "Pre-save candidate authoring",
+        "differenceCount": 3,
+        "differences": [
+          {
+            "path": "$.inventory.actions[1]",
+            "expected": "DashToFall_Unit-K Rig",
+            "actual": "Dash_Unit-K Rig"
+          },
+          {
+            "path": "$.inventory.actions[2]",
+            "expected": "DashToIdle_Unit-K Rig",
+            "actual": "DashToFall_Unit-K Rig"
+          },
+          {
+            "path": "$.inventory.actions[3]",
+            "expected": "Dash_Unit-K Rig",
+            "actual": "DashToIdle_Unit-K Rig"
+          }
+        ]
+      }
+    },
+    {
+      "createCliAttempt": 3,
+      "status": "NEEDS_WORK_HARNESS",
+      "createCliExitCode": 1,
+      "cause": "Builder SaveAs/presaved/saved source-minus-new and fresh reopen authoring passed. Verbatim ST85 measure helper required transient alias; first posed state failed before point stream write. Candidate unchanged; no new Save.",
+      "commands": [
+        {
+          "name": "builder",
+          "argv": [
+            "blender",
+            "--background",
+            "--factory-startup",
+            "--disable-autoexec",
+            "--python-exit-code",
+            "1",
+            "--python",
+            "/workspace/work/unit-k-candidate86-worker/package/build_bpy.py",
+            "--",
+            "/workspace/work/2D_platform_game",
+            "/workspace/work/unit-k-candidate86-worker/artifact3",
+            "/workspace/work/unit-k-candidate86-worker/run3-results/build.json",
+            "/workspace/work/unit-k-candidate86-worker/run3-transient/builder"
+          ],
+          "exitCode": 0,
+          "timedOut": false,
+          "timeoutBoundSeconds": 180,
+          "externalLog": "/workspace/work/unit-k-candidate86-worker/run3-transient/builder/builder.log",
+          "candidateShaBeforeAndAfter": null
+        },
+        {
+          "name": "reopen",
+          "argv": [
+            "blender",
+            "--background",
+            "--factory-startup",
+            "--disable-autoexec",
+            "--python-exit-code",
+            "1",
+            "--python",
+            "/workspace/work/unit-k-candidate86-worker/package/reopen_bpy.py",
+            "--",
+            "/workspace/work/2D_platform_game",
+            "/workspace/work/unit-k-candidate86-worker/artifact3/Unit-K-Shoot-ZeroTangent-draft.blend",
+            "/workspace/work/unit-k-candidate86-worker/run3-results/bpy.json",
+            "/workspace/work/unit-k-candidate86-worker/run3-transient/readonly"
+          ],
+          "exitCode": 1,
+          "timedOut": false,
+          "timeoutBoundSeconds": 180,
+          "externalLog": "/workspace/work/unit-k-candidate86-worker/run3-transient/readonly/reopen.log",
+          "candidateShaBeforeAndAfter": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+        }
+      ],
+      "failureReceiptSha256": "3d7f6a2bd4b63640887039e7d6040ccaaeeeb5e9176cda3abe4cd73e9d8a0485",
+      "preservationReceiptSha256": "ed9f7ca23b01fe118d998ba6a593728c2c9586936845d7ffe9aa4b3d24c2153a",
+      "actualLogs": [
+        {
+          "path": "/workspace/work/unit-k-candidate86-worker/run3-transient/builder/builder.log",
+          "sha256": "fc699ecaab249a2efcc454aac94127dcfda46284fd1b70dee1070f22ce097639",
+          "bytes": 1780
+        },
+        {
+          "path": "/workspace/work/unit-k-candidate86-worker/run3-transient/readonly/reopen.log",
+          "sha256": "aa6b5a8eb350fdcd63cb22a8357193d44db53ec01e96a6a83c0e2342410427c7",
+          "bytes": 2274
+        }
+      ],
+      "candidateSaveCountThisAttempt": 1,
+      "memoryActionCopyCountThisAttempt": 1
+    }
+  ],
+  "finalReadonlyAttempt": {
+    "attempt": 4,
+    "status": "PASS_SAME_FROZEN_CANDIDATE",
+    "readonlyCliExitCode": 0,
+    "commands": [
+      {
+        "name": "reopen",
+        "argv": [
+          "blender",
+          "--background",
+          "--factory-startup",
+          "--disable-autoexec",
+          "--python-exit-code",
+          "1",
+          "--python",
+          "/workspace/work/unit-k-candidate86-worker/package/reopen_bpy.py",
+          "--",
+          "/workspace/work/2D_platform_game",
+          "/workspace/work/unit-k-candidate86-worker/artifact3/Unit-K-Shoot-ZeroTangent-draft.blend",
+          "/workspace/work/unit-k-candidate86-worker/run4-results/bpy.json",
+          "/workspace/work/unit-k-candidate86-worker/run4-transient"
+        ],
+        "exitCode": 0,
+        "timedOut": false,
+        "timeoutBoundSeconds": 180,
+        "externalLog": "/workspace/work/unit-k-candidate86-worker/run4-transient/reopen.log",
+        "candidateShaBeforeAndAfter": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+      },
+      {
+        "name": "native",
+        "argv": [
+          "node",
+          "/workspace/work/unit-k-candidate86-worker/package/native.mjs",
+          "/workspace/work/2D_platform_game",
+          "/workspace/work/unit-k-candidate86-worker/run4-results/native.json",
+          "/workspace/work/unit-k-candidate86-worker/run4-transient",
+          "/workspace/work/unit-k-candidate86-worker/run4-results/bpy.json"
+        ],
+        "exitCode": 0,
+        "timedOut": false,
+        "timeoutBoundSeconds": 180,
+        "externalLog": "/workspace/work/unit-k-candidate86-worker/run4-transient/native.log",
+        "candidateShaBeforeAndAfter": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+      }
+    ],
+    "fullFreshBpyStateCount": 135,
+    "freshNativeStates": 45,
+    "candidateUnchanged": true
+  },
+  "noPostSaveAssetModification": true
+}

@@ -1,0 +1,45 @@
+{
+  "story": "ST-22-86",
+  "status": "PASS_FROZEN_PERSISTED_CANDIDATE_BOUNDED_ARTIFACT_AND_RUNTIME_DRAFT",
+  "baseCommit": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "predeclarationCommit": "57f8705220f79550b04c5158c8940ad6602ee495",
+  "OWR": {
+    "root": "root",
+    "worker": "candidate_worker86",
+    "methodReviewer": "candidate_method86",
+    "runtimeReviewer": "candidate_reviewer86"
+  },
+  "methodReview": "METHOD_ONLY_READY_WITH_REQUIREMENTS",
+  "candidateWorkingPath": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend",
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "candidateBytes": 3942552,
+  "actualSaveAsCount": 1,
+  "workerFreeze": {
+    "files": 28,
+    "bytes": 1262628,
+    "shaList": "f4fb85ede8dd29c60a22e37e1d2d4c708fa7651b915935c3cef3698a7e0530c9"
+  },
+  "protectedOtherTrackedFilesIncludingPlan": 3657,
+  "oldSourcesAndRuntimePreserved": true,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchaseUncertainJobRetry": false,
+  "finalFullCreateInvocation": "NOT_VERIFIED_NOT_RERUN_AFTER_READONLY_ALIAS_FIX",
+  "sameFrozenCandidateParentReportsByteExact": 5,
+  "candidate": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend",
+    "sha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+    "bytes": 3942552,
+    "originalActions": 11,
+    "savedActions": 12,
+    "newAction": "Unit-K.Shoot.ZeroTangent.DRAFT",
+    "newActionFakeUser": true,
+    "rawUsers": 1,
+    "activeActionRefs": 0,
+    "nlaStripRefs": 0,
+    "openingReferenceOnly": true
+  },
+  "independentArtifactRuntimeReview": "PASS_BOUNDED_DRAFT",
+  "sameFrozenCandidateParentReviewerReportsByteExact": 5,
+  "next": "Predeclare clip mapping and separate DRAFT GLB export/roundtrip, then asset contract and two-room gates before runtime."
+}

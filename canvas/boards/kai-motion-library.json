@@ -1865,6 +1865,25 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-85/README.md"
       }
+    },
+    {
+      "id": "unit-k-candidate86-qa",
+      "type": "file",
+      "title": "ST86 · persisted Shoot candidate · DRAFT",
+      "description": "Saved candidate + fresh readonly135Bpy/45native states exact85 on45logicalrows/44actualclocks. Persistence/finite parity only; source/runtime unchanged, no export/art/G1 approval. See QA for independent review and reproduction.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-86/README.md"
+      }
+    },
+    {
+      "id": "unit-k-shoot-zero-tangent-candidate",
+      "type": "file",
+      "title": "Unit-K · Shoot .blend candidate · DRAFT",
+      "description": "Separate frozen editor project: original11actions plus one fakeuser Shoot action using unchanged84/85 zero-source-tangent handles. Saved reference display, not neutral/PBR/art or runtime acceptance; provenance/hash/usage in folder.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate",
+        "directory": true
+      }
     }
   ],
   "edges": []

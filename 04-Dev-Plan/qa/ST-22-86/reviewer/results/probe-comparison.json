@@ -1,0 +1,92 @@
+{
+  "status": "PASS_OWN_SEVEN_EXISTING_GRID_ROLES_PERSISTED_ACTION",
+  "workerModuleImports": 0,
+  "nativeInput": "Own freshly read Bpy B0 actualSeconds per row",
+  "coordinateDigestComparisons": 28,
+  "selectedCoordinateTriplesCompared": 224,
+  "allCoordinateDigestsExact": true,
+  "allSelectedCoordinatesExact": true,
+  "allMuzzleClocksExact": true,
+  "all64ActualStoredHandleRecordsExact": true,
+  "checks": [
+    {
+      "rowId": "Shoot85::00",
+      "roles": [
+        "start"
+      ],
+      "allFourFullCoordinateDigestsExact": true,
+      "selectedCoordinatesPerState": 8,
+      "allMuzzleAndClocksExact": true,
+      "bpyRollbackExact": true,
+      "freshNativePerRow": true
+    },
+    {
+      "rowId": "Shoot85::02",
+      "roles": [
+        "existing-grid-residual-worst-witness"
+      ],
+      "allFourFullCoordinateDigestsExact": true,
+      "selectedCoordinatesPerState": 8,
+      "allMuzzleAndClocksExact": true,
+      "bpyRollbackExact": true,
+      "freshNativePerRow": true
+    },
+    {
+      "rowId": "Shoot85::05",
+      "roles": [
+        "explicit84control"
+      ],
+      "allFourFullCoordinateDigestsExact": true,
+      "selectedCoordinatesPerState": 8,
+      "allMuzzleAndClocksExact": true,
+      "bpyRollbackExact": true,
+      "freshNativePerRow": true
+    },
+    {
+      "rowId": "Shoot85::12",
+      "roles": [
+        "near-key2-minus"
+      ],
+      "allFourFullCoordinateDigestsExact": true,
+      "selectedCoordinatesPerState": 8,
+      "allMuzzleAndClocksExact": true,
+      "bpyRollbackExact": true,
+      "freshNativePerRow": true
+    },
+    {
+      "rowId": "Shoot85::14",
+      "roles": [
+        "near-key2-plus"
+      ],
+      "allFourFullCoordinateDigestsExact": true,
+      "selectedCoordinatesPerState": 8,
+      "allMuzzleAndClocksExact": true,
+      "bpyRollbackExact": true,
+      "freshNativePerRow": true
+    },
+    {
+      "rowId": "Shoot85::18",
+      "roles": [
+        "sourcekey3"
+      ],
+      "allFourFullCoordinateDigestsExact": true,
+      "selectedCoordinatesPerState": 8,
+      "allMuzzleAndClocksExact": true,
+      "bpyRollbackExact": true,
+      "freshNativePerRow": true
+    },
+    {
+      "rowId": "Shoot85::44",
+      "roles": [
+        "end"
+      ],
+      "allFourFullCoordinateDigestsExact": true,
+      "selectedCoordinatesPerState": 8,
+      "allMuzzleAndClocksExact": true,
+      "bpyRollbackExact": true,
+      "freshNativePerRow": true
+    }
+  ],
+  "cleanupVerified": true,
+  "policyOrGridChange": false
+}

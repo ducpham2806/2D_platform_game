@@ -1,0 +1,38 @@
+{
+  "status": "ACTUAL_SAVE_PRODUCER_IDENTIFIED",
+  "successfulBuilderAttempt": 3,
+  "builderSourceCodeExactFinal": {
+    "build_bpy.py": "088283ff1581d1eef5476f016af5fa3d1d199f3b99f76ae52e5096829f6dbb02",
+    "bpy_common.py": "aa382498ca22e1af4f6f653e8807ac0bbb2c341473313f88c37e59e2c9005a45",
+    "authoring_snapshot.py": "bc5424008ced8ed2c17274e6935f0122c227f746748fb236e2a91963f251983d",
+    "source_preflight.py": "e9da8cea493b658f7ac06c6041caf6517572af45743ff2ed74ca95c84ea2e15a",
+    "create.py": "411e635e8c94c081cfaae31e147d2f7ec229149fffe335f0034b7d21fe1e902a",
+    "run.py": "98681ae401b51accd5d9f63199bba919906e6fd469cff3d81b76948abe0b87fb",
+    "infra.py": "60142d1cbb7ef0c3a52bd789ad645c7bb87a717d40f19fcddcabfdbf2ab97cd4"
+  },
+  "allPackageCodeAtBuild": {
+    "authoring_snapshot.py": "bc5424008ced8ed2c17274e6935f0122c227f746748fb236e2a91963f251983d",
+    "bpy_common.py": "aa382498ca22e1af4f6f653e8807ac0bbb2c341473313f88c37e59e2c9005a45",
+    "bpy_logic.py": "414b97bed4084dcbb49da7963b5b01cee9fd1767e566b58597ffc45b945fa6f5",
+    "build_bpy.py": "088283ff1581d1eef5476f016af5fa3d1d199f3b99f76ae52e5096829f6dbb02",
+    "component_witnesses.py": "ebec9d9465619be205a5ede11cc47a8f0d6229aefcca253204908a35def7ba09",
+    "create.py": "411e635e8c94c081cfaae31e147d2f7ec229149fffe335f0034b7d21fe1e902a",
+    "infra.py": "60142d1cbb7ef0c3a52bd789ad645c7bb87a717d40f19fcddcabfdbf2ab97cd4",
+    "native.mjs": "8936c5977ccf8ee0934f9e82f44aaaa4c06598c8d631ff813d1e818e85404316",
+    "reduce85_block.py": "539e6a71c5969b3a37c4f5c7cf41efcb479de246f5afd95306be501c38948070",
+    "reduce_fresh.py": "71556cd366cb753e06ca835283e1a2fc561c34680ac56cfac352b681f89c5817",
+    "reopen_bpy.py": "47c5c56f1fdaee055809c02c199dbee52c4edb7f9b5fd6dc9391fed3a070c191",
+    "run.py": "98681ae401b51accd5d9f63199bba919906e6fd469cff3d81b76948abe0b87fb",
+    "source_preflight.py": "e9da8cea493b658f7ac06c6041caf6517572af45743ff2ed74ca95c84ea2e15a"
+  },
+  "inputsJsonAtBuildSha256ReconstructedFromOnlyPostSaveAliasDiff": "ad7cf8ec7a7256e018208772e0ccc3a24b263e15f5bdabecbfc516521c6c66c1",
+  "postSaveCodeChanges": [
+    {
+      "file": "reopen_bpy.py",
+      "change": "Added transient=tmp alias required by unchanged pinned ST85 measure helper; readonly only; candidate not rebuilt",
+      "atBuildSha256": "47c5c56f1fdaee055809c02c199dbee52c4edb7f9b5fd6dc9391fed3a070c191",
+      "finalSha256": "e6347bb26c7a90d2bb611b2afcf61464f6e5406de2cc232858c95fa8f7800604"
+    }
+  ],
+  "reconstructionDisclosure": "Builder/dispatcher executed files have unchanged final bytes. At-build whole package pins reconstructed from known one-line post-save readonly script diff; original input JSON was not separately archived before mutation."
+}

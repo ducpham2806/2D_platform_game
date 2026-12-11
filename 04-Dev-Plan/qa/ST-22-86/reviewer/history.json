@@ -1,0 +1,41 @@
+{
+  "status": "PASS_CORRECTED_EXTERNAL_REVIEW_HARNESS",
+  "productChanges": 0,
+  "workerChanges": 0,
+  "candidateChanges": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "exitCode": 1,
+      "cause": "Initial portable harness correctly rejected outputs nested inside reviewer code folder before subprocesses. Code relocated to separate package directory; no backend ran."
+    },
+    {
+      "attempt": 2,
+      "exitCode": 1,
+      "subprocessExitCodes": {
+        "audit": 0,
+        "ownBpy": 0,
+        "ownNative": 1
+      },
+      "cause": "Reviewer dispatcher passed extra candidate argument to native CLI; native rejected .blend as JSON before measurement. Fixed dispatcher only. Source/candidate critical guard unchanged."
+    },
+    {
+      "attempt": 3,
+      "exitCode": 0,
+      "subprocessExitCodes": {
+        "audit": 0,
+        "ownBpy": 0,
+        "ownNative": 0
+      },
+      "cause": "Fresh corrected complete readonly review; final results archived."
+    }
+  ],
+  "noGridPolicyOrArtifactModification": true,
+  "rawArraysRetainedExternal": true,
+  "builderCreateInvocationsByReviewer": 0,
+  "reviewerActionCopyPatchSaveCounts": [
+    0,
+    0,
+    0
+  ]
+}
