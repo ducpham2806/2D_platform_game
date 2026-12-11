@@ -143,3 +143,9 @@ Rapid maxangle pose67 17,622° vsvelocity70 30,194°; source aim→fire/flash-ag
 [QA72](../../04-Dev-Plan/qa/ST-22-72/README.md) chuẩn bị preview độc lập khi review71 còn bị chặn. Frozen71 observer +67/70 helpers giữ nguyên, không actor/rig/mixer tham chiếu mới. Cyanliềnactual/amberđứtnative2m là debug overlay depthtestfalse, không raycast/range/target/miss/hit. Hai variant capture riêng,1character+1FXmixer mỗi lượt,81rows/74live,11PNG/3MP4; sidebar tách source age annotation và actual manualFX.
 
 9selfgroups/rawGLBTRS-FK/Float32buffers và12encodedcomparisons đạt; actor/FX/clocks khớpfrozen70, guide/actor/stats/button không bị cắt trong mẫu PC/touch. Parent đã mở keyframes/encodedcomparecut. Retainedgzip replay tái lập audit/media bytes; không performance hoặc mỹ thuật/contact/targetaim/C1/runtime/G1 acceptance. Fresh review71+72 NOT VERIFIED (prioragentcredit chưa có bằng chứng refill); chưa chọnprofile.
+
+## Fresh independent review71/72 · ST-22-73
+
+[QA73](../../04-Dev-Plan/qa/ST-22-73/README.md)/freshstudio_qa đã kiểm source/rawGLB/cue/plots vàsource/raw/encoded/visual72:20PASS(18nhóm riêng+2sharedCLI),0lỗichặn;2scope ngoài review NOT VERIFIED.7.688trace/322ledger và162mediarows tính lại; observer9groups,Chromium8selectedframes/UI0errors và12encodedcomparisons. Native71rawGLB FK residual8,667e−8 tại age5,55e−17/tinyweightnormalize được khai báo, không exactness/C1.
+
+Bốn runner/43pins được parent reproduce,4reports byte-identical.227oldfiles/6runtime roots nguyên; chỉ append QAfile node, không thêm/sửa asset/layout/jobs. CaptionNOTVERIFIED/credit trong media71/72 giữ lịch sử; review73 là trạng thái kỹ thuật hiện tại. Model/motion/preview vẫn DRAFT; sourceclock authored ages vsglobalclocks và hidden-retained debuggeometry sau dispose rõ, không GPU/GC/performance/art/target/contact/profile/runtime/human/G1 acceptance.

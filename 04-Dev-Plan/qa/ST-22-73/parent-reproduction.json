@@ -1,0 +1,90 @@
+{
+  "status": "PASS_PARENT_REPRODUCTION",
+  "testedBaseCommit": "6e9060fc9be5d43554b0ebcc72e4d54eaa2ae31d",
+  "method": "Executed four exact vendored reviewer runners against same pinned repo in fresh external directories. This is Orchestrator reproduction, not a second independent reviewer.",
+  "checks": [
+    {
+      "runner": "raw",
+      "status": "PASS_WITH_LIMITS",
+      "groupCount": 6,
+      "sameGroupsStatsWitnessesSamplesUiCountsHashes": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "ee54b585ba5fb6db384fdabe76b0029587647c83af0e9c0fa2b634b341adffee",
+      "parentReportSha256": "ee54b585ba5fb6db384fdabe76b0029587647c83af0e9c0fa2b634b341adffee"
+    },
+    {
+      "runner": "observer",
+      "status": "PASS_WITH_LIMITS",
+      "groupCount": 9,
+      "sameGroupsStatsWitnessesSamplesUiCountsHashes": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "d313ecf62782092d7752f322a357a83ade3e9a0792332935a4e0fd8feadd3a95",
+      "parentReportSha256": "d313ecf62782092d7752f322a357a83ade3e9a0792332935a4e0fd8feadd3a95"
+    },
+    {
+      "runner": "render",
+      "status": "PASS_WITH_LIMITS",
+      "groupCount": 2,
+      "sameGroupsStatsWitnessesSamplesUiCountsHashes": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "57720ded65da9fbef83d810dc355054fb42b71abcbacb1d872f7fb61696b9f0f",
+      "parentReportSha256": "57720ded65da9fbef83d810dc355054fb42b71abcbacb1d872f7fb61696b9f0f"
+    },
+    {
+      "runner": "cli",
+      "status": "PASS",
+      "groupCount": 2,
+      "sameGroupsStatsWitnessesSamplesUiCountsHashes": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "11e97c27874a3a4eb1baf675de1fe75572291071ad3c4b0840c9e5085468bb18",
+      "parentReportSha256": "11e97c27874a3a4eb1baf675de1fe75572291071ad3c4b0840c9e5085468bb18"
+    }
+  ],
+  "execution": [
+    {
+      "label": "raw",
+      "command": [
+        "python3",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-73/reviewer/review_raw.py",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/unit-k-review73-parent/raw"
+      ],
+      "exitCode": 0,
+      "seconds": 6.406
+    },
+    {
+      "label": "observer",
+      "command": [
+        "node",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-73/reviewer/probe_observer.mjs",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/unit-k-review73-parent/observer"
+      ],
+      "exitCode": 0,
+      "seconds": 0.152
+    },
+    {
+      "label": "render",
+      "command": [
+        "node",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-73/reviewer/probe_render.mjs",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/unit-k-review73-parent/render"
+      ],
+      "exitCode": 0,
+      "seconds": 2.627
+    },
+    {
+      "label": "cli",
+      "command": [
+        "node",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-73/reviewer/reproduce_cli.mjs",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/unit-k-review73-parent/cli"
+      ],
+      "exitCode": 0,
+      "seconds": 2.035
+    }
+  ],
+  "limits": "No product edits or fresh human/art/performance/G1 acceptance."
+}

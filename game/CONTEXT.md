@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ frozen67/70/GLB. [ST71](../04-Dev-Plan/qa/ST-22-71/README.md) current/native +Y/cue:7.688rows/322ledger, rapidangle17,622° pose67 vs30,194° velocity70. [ST72](../04-Dev-Plan/qa/ST-22-72/README.md) previewactual/native2m nháp:paired81rows/variant, rawGLBFK/9selfgroups/12encodedchecks; actor/FX/clocks khớpfrozen70.182oldfiles/6runtime roots nguyên. Fresh review71+72 NOT VERIFIED doagentcredit; chưa target/contact/art/C1/runtime/G1. Audit độc lập trước chọnprofile.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ frozen67/70/GLB; [ST71](../04-Dev-Plan/qa/ST-22-71/README.md) nativeaim/cue7.688rows/322ledger, [ST72](../04-Dev-Plan/qa/ST-22-72/README.md) guide3D paired81rows/variant. [ST73](../04-Dev-Plan/qa/ST-22-73/README.md) freshreview20PASS(18kiểmriêng+2sharedCLI),0lỗichặn; rawGLB71FK≤8,667e−8(tinyweightnormalization), không exact/C1claim. Parent4reports byte-identical;227oldfiles/6runtime roots giữ. CaptionNOTVERIFIED cũ là lịch sử; model/art/contact/target/runtime/G1 vẫn DRAFT. Tiếp theo motion/aimtrade-off trước chọnprofile.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

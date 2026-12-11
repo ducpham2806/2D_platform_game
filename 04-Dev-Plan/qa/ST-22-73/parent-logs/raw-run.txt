@@ -1,0 +1,126 @@
+{
+  "groups": 6,
+  "statuses": {
+    "PASS": 6
+  },
+  "stats71": {
+    "nativeOracleMaxWitness": {
+      "variant": "pose67",
+      "scenario": "mid",
+      "sample_id": 85,
+      "time": 0.30000000000000004,
+      "shotAge": 5.551115123125783e-17,
+      "shotWeight": 7.919302844717607e-45,
+      "runTime": 0.42000000000000004,
+      "expectedQ": [
+        [
+          -0.937433743603564,
+          0.29934800896223307,
+          0.17132307151700057,
+          0.047510037653027054
+        ],
+        [
+          -0.3977950492721408,
+          0.08889970420283848,
+          0.006318797949092843,
+          0.9131352829879484
+        ]
+      ],
+      "actualQ": [
+        [
+          -0.9374337189359067,
+          0.29934800108518156,
+          0.17132306700880043,
+          0.047510036402845526
+        ],
+        [
+          -0.39779504313062747,
+          0.08889970283032589,
+          0.006318797851537731,
+          0.9131352688901537
+        ]
+      ],
+      "residual": 8.666619777386586e-08
+    },
+    "rows": 7688,
+    "liveRows": 7586,
+    "groups": 22,
+    "maxResiduals": {
+      "angle_rad": 2.220446049250313e-16,
+      "socket_gap_m": 1.1102230246251565e-16,
+      "tip_gap_m": 8.881784197001252e-16,
+      "actual_position_m": 0.0,
+      "native_position_m": 0.0,
+      "actual_forward": 2.220446049250313e-16,
+      "native_forward": 2.220446049250313e-16,
+      "actual_tip_m": 8.881784197001252e-16,
+      "native_tip_m": 8.881784197001252e-16,
+      "rawGLB_native_FK": 8.666619777386586e-08,
+      "rawGLB_native_quaternions": 2.4667657361199247e-08
+    },
+    "rawGlbChain": [
+      "Unit-K",
+      "Unit-K Rig",
+      "Pelvis",
+      "Spine",
+      "Arm.R",
+      "Forearm.R",
+      "Muzzle"
+    ],
+    "sourceShootDuration": 0.6000000238418579
+  },
+  "stats72": {
+    "rows": 162,
+    "liveRows": 148,
+    "maxResiduals": {
+      "nativeRawGLB": 8.881784197001252e-16,
+      "nativeQuaternionRawGLB": 2.220446049250313e-16,
+      "actualRawFK": 3.3306690738754696e-16,
+      "metrics": 4.440892098500626e-16,
+      "float32Buffers": 0.0,
+      "bufferEndpointM": 1.0635447322826508e-07,
+      "markersM": 0.0,
+      "NDC": 4.440892098500626e-16
+    },
+    "checks": [
+      {
+        "variant": "candidate",
+        "rows": 81,
+        "liveRows": 74,
+        "maxSampledAngleDegrees": 66.291145057261
+      },
+      {
+        "variant": "control",
+        "rows": 81,
+        "liveRows": 74,
+        "maxSampledAngleDegrees": 55.442578953990754
+      }
+    ]
+  },
+  "media": [
+    {
+      "variant": "candidate",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79"
+    },
+    {
+      "variant": "control",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79"
+    },
+    {
+      "variant": "compare",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79"
+    }
+  ]
+}

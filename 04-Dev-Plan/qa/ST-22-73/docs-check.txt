@@ -1,0 +1,5 @@
+
+> cyber-vanguard@0.1.0 docs-check
+> node scripts/docs-check.mjs
+
+docs-check: đạt (0 cảnh báo)

@@ -4,6 +4,24 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-10: Lượt giờ · Velocity carry một rig · candidate
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `d61aacb`, PR #18 DRAFT; Git sạch/fetch0:0 đầu lượt, không tác vụ cũ chạy chồng.
+- **Mục tiêu:** candidate riêng sau diagnostic69; giữ source67/69/GLB/runtime và G1 mở.
+- **OWR:** Worker helper/config/25categories; Reviewer core/source/raw/media; parent reproduce/render/plot/canvas/integration.
+- **Đã làm:** outgoing actualpose+authoredlocalomega từ4Float64samplers; integratedtaper3/quintic0,12s→currentnative, vẫn1character+1FXmixer, không historygrow.
+- **Biên:** same-time/adaptive/tinyh/pausedShoot cómetadata; pausegiữauthoredrate, FXtiếp; cache/invalid/read/resetrefs/dispose/source kiểm.
+- **Sửa:** review phát hiện nativecontinuation thay historicalleft ngay saucompletedbridge; helper92c0 dùngretainedlastbridge khi offsetâm lọtpreT, khôngthêmmixer/history.
+- **Regression:** T/T+1e−8capturerate khớphistoricalleft trong~1e−11rad/s độc lập; trướcfixlệch~2,85e−5/1,91e−5rad/s, sourcecũ khôngđổi.
+- **Số:**10profiles/19seams/4h mỗi variant,912pairedposes/metrics+131arcrows; rapid.34gap6,9411→2,0437e−5m/s, recursive.46→2,7994e−5.
+- **Đánh đổi:** sampledarcmax145,577mmrapid/120,148mmrecursive; default không cải thiện; hholdout1/61440 nonmonotonic nên chưaC1/art/G1.
+- **Repro:** Worker22core+3guards; parent4outputsbyte-identical saufix; controlmetricskhớpfrozen69, ghostcurrentresidual2,78e−17.
+- **Media:** capturelạihelperfinal PC/Pixel7mỗivariant79frames/81rows; protected/nativeoutsidebridge/clockgap0,4owncutjump0, pauseFX/retry/dispose đạt;10PNG+3MP4+plot.
+- **Review:**23corePASS; 6independentmediaPASS; source/matrix/skin6832/6216protected và finerholdout được kiểm, không performance claim.
+- **Kiểm tra:**895tests/78files, lint/format/build/docs/assets/native;3boards/104media; warningsVitecũ. [QA ST-22-70](qa/ST-22-70/README.md).
+- **Bảo toàn:**91source/evidencefiles+6runtime/data/package roots nguyên; Story/kếhoạch/CONTEXT/canvas/stamp/SHA vànhật ký cập nhật.
+- **Chặn / tiếp:** catalogcurl7, Tripo login/credit/jobs chưa xácminh; không activationretry/generation/purchase. Tiếp theo hướng nòng current/native/cue vàarc trade-off trước chọnprofile/runtime; PRdraft/G1mở.
+
 ## 2026-12-10: Lượt giờ · Đo vận tốc retrigger một rig
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `e618fd4`, PR #18 DRAFT; Git sạch/fetch0:0 trước lượt, không chạy chồng.
