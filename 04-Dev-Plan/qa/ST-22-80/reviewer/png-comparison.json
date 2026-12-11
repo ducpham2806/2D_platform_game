@@ -1,0 +1,92 @@
+{
+  "schema": "ST80_SAME_ENV_PNG_COMPARISON_V1",
+  "images": [
+    {
+      "label": "frozen-front",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-front-DRAFT.png",
+      "sha256": "e0b9152ee7cc0fac5a3b683cfae298334801f39f0afbfd12c3347efb4081765b",
+      "bytes": 1026332,
+      "dimensions": [
+        1280,
+        800
+      ],
+      "decodedRgbaSha256": "674a80d7cca1a50010fb66df223f581d63f5113ee4b72343e6fda2b93502028c",
+      "pngMetadata": {
+        "exif": {
+          "bytes": 60,
+          "sha256": "ef20c4551ea0c7d272c9de4d00ade2c06509d5af8331658d5249b996efdaa7bb"
+        },
+        "dpi": [
+          71.9836,
+          71.9836
+        ],
+        "File": "<untitled>",
+        "Date": "2026/12/11 10:14:44",
+        "Time": "00:00:00:00",
+        "Frame": "00",
+        "Camera": "DRAFT Front - imported reference",
+        "Scene": "Scene",
+        "RenderTime": "00:01.71"
+      }
+    },
+    {
+      "label": "frozen-left-hand",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-left-hand-DRAFT.png",
+      "sha256": "a047afe1b6397a0fab33397fb94db9f99876809ce1711bcf6be028c6d4538fdf",
+      "bytes": 1084184,
+      "dimensions": [
+        1280,
+        800
+      ],
+      "decodedRgbaSha256": "eb3a63a5e268b86f2fe360b916bb2928d077dacaac4d0b6cbe6b8414b1ca05f8",
+      "pngMetadata": {
+        "exif": {
+          "bytes": 60,
+          "sha256": "ef20c4551ea0c7d272c9de4d00ade2c06509d5af8331658d5249b996efdaa7bb"
+        },
+        "dpi": [
+          71.9836,
+          71.9836
+        ],
+        "File": "<untitled>",
+        "Date": "2026/12/11 10:14:46",
+        "Time": "00:00:00:00",
+        "Frame": "00",
+        "Camera": "DRAFT Left hand - imported reference",
+        "Scene": "Scene",
+        "RenderTime": "00:01.35"
+      }
+    },
+    {
+      "label": "fresh-front",
+      "path": "run/fresh-saved-reference-DRAFT.png",
+      "sha256": "bbbaa57765c57818b190486ede0c57afec6d37e27990bc7efc6482c77059e31c",
+      "bytes": 1026444,
+      "dimensions": [
+        1280,
+        800
+      ],
+      "decodedRgbaSha256": "674a80d7cca1a50010fb66df223f581d63f5113ee4b72343e6fda2b93502028c",
+      "pngMetadata": {
+        "exif": {
+          "bytes": 60,
+          "sha256": "ef20c4551ea0c7d272c9de4d00ade2c06509d5af8331658d5249b996efdaa7bb"
+        },
+        "dpi": [
+          71.9836,
+          71.9836
+        ],
+        "File": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend",
+        "Date": "2026/12/11 12:58:27",
+        "Time": "00:00:00:00",
+        "Frame": "00",
+        "Camera": "DRAFT Front - imported reference",
+        "Scene": "Scene",
+        "RenderTime": "00:04.60"
+      }
+    }
+  ],
+  "frozenFrontVsFreshPngByteEqual": false,
+  "frozenFrontVsFreshDecodedRgbaEqual": true,
+  "limits": "This actual same-environment pair only; Date/RenderTime metadata varies. No PNG byte identity guarantee or cross-renderer/GPU pixel guarantee."
+}

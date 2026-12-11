@@ -1,0 +1,33 @@
+{
+  "story": "ST-22-80",
+  "status": "COMPLETE_FINITE_INDEPENDENT_REVIEW_ART_DRAFT",
+  "baseCommit": "66b2a9c10b817dd831707f5e306aeaeb11fa3e95",
+  "scope": "Fresh independent review of frozen79 editableDCC import; no newasset/GLB/model/clip/VFX/runtimechanges",
+  "engine": "Three0.170.0/Blender4.3.2/importer4.3.47",
+  "OWR": {
+    "orchestrator": "root",
+    "worker": "dcc_worker79 source frozen in prior session",
+    "reviewer": "dcc79_fresh_reviewer80"
+  },
+  "writeSets": {
+    "reviewer": "/workspace/work/unit-k-dcc80-reviewer ONLY;repo/productreadonly",
+    "root": "newQA80/story80/docs/appendQAfilenode only"
+  },
+  "source79ShaList": "0a06ca023fa235d95da63b8262387987d80caf98827d7caf04b0107475014d47",
+  "prior79Blocker": "workspace agent out-of-credits; no finalindependentreview at79",
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "providerJobOrRefillPurchase": false,
+  "results": {
+    "independentCliPASS": 18,
+    "needsWork": 0,
+    "corroborationExecutions": 1,
+    "auditAssessments": 1,
+    "additiveGroupsFromCorroborationAndAudit": 0,
+    "draftVisualReceipts": 1,
+    "reviewerImagesOpened": 3,
+    "sourceBundleFiles": 20,
+    "parentStableJsonExact": 5,
+    "completedIndependentReviewers": 1
+  }
+}

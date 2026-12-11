@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-80 review frozen DCC79
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `66b2a9c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
+- **Mục tiêu:** hoàn tất independent review79 trước asset mới, không dùng partial18PASS/parentfallback làm OWR approval.
+- **OWR:** giữ frozen Worker79; fresh `dcc79_fresh_reviewer80` review trong scratch riêng; root tích hợp/reproduce/docs/canvas/check/nhật ký.
+- **Nguồn:**13file/2.852.698byte, SHA-list0a06…/blend92ab…/originalGLBc036…; nguyên cả source/QA79/story79 và nhãn blocked lịch sử.
+- **Đã làm:** freshReviewer80 kết luận finite technical/evidence PASS:18CLIgroups/0needs-work, owncorroboration/audit0additivegroups, finalstamp/receipt/bundle20files; model/clip/VFX/runtime không đổi hoặc export/generate mới.
+- **Phạm vi:** mesh/rig/helper/action/NLA/reference display/extras/clock/socket/sourcepins/guards/selected-action/reset và actual images, không fullcurve/neutral/art/PBR/roundtrip acceptance.
+- **Số liệu giữ:**6832vertices/3626triangles/13bones/6materials/11actions130Fcurves; helperIcosphere42/80 không tính model;1,542µm coordinate residual là diagnostic,10µm bound chọn sau đo.
+- **Ảnh:** Reviewer thực mở3PNG,1visualreceiptDRAFT; root mởfreshPNG; Workbench warnings/metadata variation được giữ, không GPU/pixel guarantee hoặc human acceptance.
+- **Parent:** vendored2commands exit0,5stableJSON byte-identical; technicalreport chỉkhácPNGhash,RGBA khớp cặp; root không được tính reviewer độc lập thứ hai.
+- **Bảo toàn:**705oldfiles/6Gitroots được ghim; canvas chỉ thêm QAfile, giữ127assets/oldnodes/layout/viewport/index/jobs; nguồn model/helper/clip/VFX/runtime nguyên.
+- **Kiểm tra:** 895tests/78files,lint/format/build/assets/docs0cảnhbáo/nativeproject-preview-canvas đạt;0human/art approvals,G1 mở, không khẳng định CI.
+- **File chính:** QA/ST-22-80, Story80/start/plan/CONTEXT/canonicaldoc/index/canvasQA; chuyển mục ST77 sang lưu trữ nguyên nội dung.
+- **Chặn:**catalog localcurl7/HTTP000;Tripo login/credit/job mới NOT VERIFIED; không activation retry/generation/balance/refill/purchase. Priorcreditblocked79 là lịch sử, fresh80 đã hoàn tất finite review.
+- **Tiếp theo:** họa sĩ chốt tay/tỉ lệ; fullcurve/event/PBR/neutral/roundtrip còn kiểm riêng; model/motion/VFX/PR DRAFT,assetgate/hai phòng trước mọi runtime candidate,art/human/G1 chưa duyệt.
+
 ## 2026-12-11: Lượt giờ · ST-22-79 bàn giao DCC Unit-K
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `56b204c`, PR #18 DRAFT; đầu phiên Git sạch/fetch0:0, không agent/công việc cũ chạy chồng.
@@ -58,20 +75,3 @@ Mẫu:
 - **File chính:** `idle-hand-review/`, QA/ST-22-78, Story78/start/plan/CONTEXT/canvas; chuyển mục ST75 sang lưu trữ nguyên nội dung.
 - **Chặn:**agent credit hết (không refill), catalog local curl7/HTTP000; Tripo login/credit/job mới NOT VERIFIED; không activation retry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT.
 - **Tiếp theo:** người review dùng concept và ảnh mới chốt tạo hình; nếu cần pose trung tính phải định nghĩa/xác minh riêng, rồi assetgate và hai phòng trước runtime; chưa art/profile/performance/human/G1 acceptance.
-
-## 2026-12-11: Lượt giờ · ST-22-77 gói ghi nhận tạo hình
-
-- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `ff92f52`, PR #18 DRAFT; Git sạch/fetch0:0, không công việc/agent cũ chạy chồng.
-- **Mục tiêu:** dùng góc76 để thu ghi nhận tạo hình theo concept, chưa sửa/tạo model hoặc tự duyệt art/profile.
-- **OWR:** `art_packet_worker77` capture/inventory/findings; fresh `art_packet_reviewer77` thách thức từng ID; root tích hợp/tái lập/canvas/check/nhật ký, scratch writes tách.
-- **Đã làm:** gói16file/6PNG nguyên bản,8ghi nhận AI có ref/hash/vùng/quan sát/câu hỏi/giới hạn/action;6DRAFT+2NOTVERIFIED(hand/neutralproportions),0human/art approvals.
-- **Capture:** source76 giữ nguyên,PC1280×800/frame0/Runphase0,12/zoom1/guideẩn/FXchưaphát; hai variant cùng pose, không là neutralpose hoặc so bridge motion/aim.
-- **Inventory:**1rawmesh/6primitives→6SkinnedMeshes,6.832vertices/3.626triangles,13joints;11clips chứa7runtime names,6materials/0textures-images; rawForearm.R→loadedForearmR, không assetgate/art proof.
-- **Worker:**6self-checkgroups/4guards,2freshcaptures khớp8outputs; Parent chạy vendoredcapturer khớp8report/inventory/PNG bytes,0errors/externals.
-- **Reviewer:** 9evidencePASS(8kỹ thuật+1visual/challenge8ID),0NEEDS WORK sauS3linkfix/2scope ngoàiNOTVERIFIED;47filepins+1Gitblob,3freshPNG/pose/clock/observer76 khớp; Parent tái lập4technicaloutputs byte-identical,0art approvals.
-- **Ảnh:** root mở5conceptrefs/6PNG và đọc8mục; mũ/visor/vai/pháo/màu/lưng là quan sát, bàn tay/tỉ lệ trung tính chưa đủ chứng cứ; mọi artAcceptance NOT VERIFIED.
-- **Lỗi sửa:** root handoff đếm thiếu cấp link QA77; Reviewer bắtS3, Worker sửa4→5 ../ và README/DELIV/SHA; findings/ảnh/scripts không đổi, giữ backup/fixhistory.
-- **Kiểm tra:**895test/78file,lint/format/build/assets đạt;docs0cảnhbáo/nativeproject-preview-canvas đạt;519oldfiles/6roots ghim, nguồn/model/clip/VFX/runtime nguyên.
-- **File chính:** `art-review-packet/`, QA/ST-22-77, Story77/start/plan/CONTEXT/canvas; chuyển mục ST74 sang lưu trữ nguyên byte.
-- **Chặn:**catalogcụcbộcurl7;Tripo login/credit/job mới NOTVERIFIED; không activationretry/job/balance/purchase. Model/motion/VFX/packet/PR DRAFT,G1 mở.
-- **Tiếp theo:** người review chốt câu hỏi tạo hình, bổ sung cận tay/pose trung tính khi cần; giữ assetgate/hai phòng trước runtime và chưa human/performance/G1 acceptance.

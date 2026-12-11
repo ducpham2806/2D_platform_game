@@ -1,0 +1,60 @@
+{
+  "schema": "ST80_FRESH_INDEPENDENT_REVIEW_FINAL_V1",
+  "reviewer": "fresh studio_qa reviewer80",
+  "status": "PASS_FINITE_SAVED_IMPORTED_DRAFT_HANDOFF",
+  "conclusion": "Current independent technical/evidence review passes for the pinned editable imported DRAFT handoff. No product defect or review blocker found in the finite reviewed scope. This conclusion is new ST80 evidence; frozen ST79 pending/blocked labels remain historical and unchanged.",
+  "reviewedRepositoryHead": "66b2a9c10b817dd831707f5e306aeaeb11fa3e95",
+  "sourceGlbSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "packetSha256sumsSha256": "0a06ca023fa235d95da63b8262387987d80caf98827d7caf04b0107475014d47",
+  "blendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+  "counts": {
+    "portableCliAutomatedGroupsPassed": 18,
+    "portableCliNeedsWorkGroups": 0,
+    "ownSmallBpyCorroborationExecutions": 1,
+    "additionalAutomatedGroupsFromCorroboration": 0,
+    "ownCodeAuditAssessments": 1,
+    "additionalAutomatedGroupsFromAudit": 0,
+    "separateVisualReceiptGroups": 1,
+    "actualImagesOpened": 3,
+    "visualStatus": "DRAFT_OBSERVATIONS_ONLY",
+    "productDefectsFoundInFiniteScope": 0,
+    "humanApprovals": 0,
+    "artApprovals": 0,
+    "modelApprovals": 0,
+    "profileApprovals": 0,
+    "g1Approvals": 0
+  },
+  "evidence": {
+    "portableCliReport": "run/technical-report.json",
+    "actionSelectionReset": "run/action-smoke.json",
+    "coordinateMeasurement": "run/coordinate-measurement.json",
+    "workerInspectorExactSavedReport": "run/worker-reopen.json",
+    "directBpyCorroboration": "corroboration.json",
+    "codeAudit": "audit.json",
+    "actualVisualReceipt": "visual-receipt.json",
+    "sourceToolRunnerPins": "source-tool-runner-pins.json",
+    "preservation": "preservation.json",
+    "pngComparison": "png-comparison.json"
+  },
+  "actualRun": {
+    "portableRunnerExitCode": 0,
+    "corroborationExitCode": 0,
+    "outerWorkbenchEglBadMatchLines": 2,
+    "nestedInspectorEglBadMatchLines": 0,
+    "workerInspectorByteIdentical": true,
+    "noBlendSaved": true,
+    "freshPreviewRenderOnly": true,
+    "newGlbExports": 0,
+    "networkProviderInstallPurchaseRefillActions": 0
+  },
+  "notVerified": [
+    "Original authoring history/procedural modifiers/control or IK rig/constraints reconstruction",
+    "Anatomical neutral/T-pose/bind pose",
+    "Full animation curve/event parity, C0/C1, aim/contact, PBR/material fidelity or GLB export-roundtrip",
+    "Concept fidelity, proportions, palette, anatomy, topology/skin quality or art approval",
+    "Runtime/asset-gate promotion, device/profile/performance approval",
+    "Human acceptance or G1 approval"
+  ],
+  "draftStatus": "Model, animations, VFX, source authoring claims, art and runtime acceptance remain DRAFT/unverified.",
+  "g1": "OPEN_NOT_ACCEPTED"
+}

@@ -1791,6 +1791,15 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-79/README.md"
       }
+    },
+    {
+      "id": "unit-k-dcc80-qa",
+      "type": "file",
+      "title": "ST80 · fresh review frozen DCC79 · DRAFT",
+      "description": "Fresh independent finite DCC handoff review PASS:18CLIgroups, owncorroboration/audit0additivegroups,1DRAFTvisualreceipt/3ảnh mở. Source/QA79blocked labels giữ lịch sử; art/fullcurve/neutral/runtime/G1 chưa duyệt.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-80/README.md"
+      }
     }
   ],
   "edges": []
