@@ -1,0 +1,1 @@
+{"groups":10,"witnesses":[{"name":"control70","nativeReferenceRetriggerMatrixJump":0.873495704921448,"globalCharacterClockRetainedByReset":0.387},{"name":"short74","nativeReferenceRetriggerMatrixJump":0.873495704921448,"globalCharacterClockRetainedByReset":0.387}]}

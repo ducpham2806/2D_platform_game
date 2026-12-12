@@ -1,0 +1,20 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "sourceClip": "Fall",
+  "sourceDuration": 0.800000011920929,
+  "clip": "Land",
+  "duration": 0.45,
+  "packedDuration": 0.44999998807907104,
+  "referenceStart": "Fall0 = raw Jump END",
+  "referenceEnd": "Idle0",
+  "idleHoldSeconds": 0.3,
+  "rootMode": "identity asset scene/root",
+  "displayGroupOffset": [
+    0,
+    0,
+    0
+  ],
+  "pelvisLocalCushionMetres": 0.025,
+  "footPolicy": "source foot-min Y / ankleXZ / worldQuaternion recover to Idle0; not planted/contact accepted",
+  "worldGravity": "none"
+}

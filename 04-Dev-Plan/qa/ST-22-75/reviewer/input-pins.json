@@ -1,0 +1,66 @@
+{
+  "source": {
+    "app.mjs": "fc0c646f0ea46d9bc006e82ebd59d8de242a4962ac41a29a86b0293b14e1d54a",
+    "build-review-room.mjs": "7805a38b5bbfc3343f7de91f9b0cef3fd37693f7ba5cc6d778b46e33e38ed5fc",
+    "index.html": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+    "style.css": "7073ec0d834cba8d3af1b0b482f3c0a2e49f0be1bbc264e57bf4b75ea98218ba",
+    "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+    "README.md": "c9eed6e03bb7dc590e84f3248dba344d6d2f5f75dc09d05df4ffed8de28ed6e8",
+    "DELIVERABLES.json": "f28a902bff7fef5dbcc8c666852fa177ba07a83a7b1eeb4f6fb014cefd0cf02b",
+    "SHA256SUMS": "b1c1637877a9fb1730c8a39156d7b8796293a4166295df4c44fe74c345590525"
+  },
+  "frozen": {
+    "helper": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs",
+      "sha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31"
+    },
+    "observer": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs",
+      "sha256": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc"
+    },
+    "control": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json",
+      "sha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+    },
+    "candidate": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/single-rig-short-bridge-scenarios.json",
+      "sha256": "088fcdd154d79cfd00b82a1258345bffc93b5ed1743548cfebc7c8baa593272e"
+    },
+    "fixture": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json",
+      "sha256": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61"
+    },
+    "profiles": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json",
+      "sha256": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24"
+    },
+    "events": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json",
+      "sha256": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf"
+    },
+    "model": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+      "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+    },
+    "fit": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+      "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f"
+    },
+    "concept": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+      "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc"
+    }
+  },
+  "tools": {
+    "game/package.json": "6d4b424df7e7584f8f1427ec483a95e1db52cdfaf22a0a66c75fdbe36546933a",
+    "game/package-lock.json": "437cff05d6a0ac00be7f2c7636270183e8aa8ad126f4e676f30e8433770bf0cf",
+    "game/node_modules/three/build/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "game/node_modules/three/LICENSE": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+    "game/node_modules/vite/package.json": "c9586ac07b42763a8a7f6aac6b4a805d70f057bd8c67c43da81c0cc4e5da8293",
+    "game/node_modules/playwright/package.json": "d3b3f37fddb0762afacc4098a7bdd13c4ca321edd4645402bf9f739ecda69c0d"
+  },
+  "references": {
+    "04-Dev-Plan/qa/ST-22-74/media/control/render-report.json.gz": "8ef205d8a67645e274b8d8ba8b78ff3db7ffd750d8f8c31d3e13ea8e1601de77",
+    "04-Dev-Plan/qa/ST-22-74/media/candidate/render-report.json.gz": "bc9203108e7801bad7fec93d01150a09de3947611242399f585c1740c1395de0"
+  }
+}

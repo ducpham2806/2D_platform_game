@@ -1,0 +1,1677 @@
+{
+  "node": "v24.22.3",
+  "three": "170",
+  "logicalRows": 45,
+  "rows": [
+    {
+      "rowId": "Shoot85::00",
+      "clock": {
+        "seconds": 0,
+        "time": 0,
+        "actionTime": 0,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "e4f7f9d40f9e522450cc2b37e6f7cac38de7913fdf8d5ef760e655a76b090241",
+      "vertex3934": [
+        -0.48410678309847743,
+        -0.11971351571087521,
+        0.7140224057270589
+      ],
+      "muzzleOrigin": [
+        -0.4125882306274732,
+        -0.20797112089175407,
+        0.7495287179955343
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::01",
+      "clock": {
+        "seconds": 0.01764705901344617,
+        "time": 0.01764705901344617,
+        "actionTime": 0.01764705901344617,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "948b721de5042ec8e2979f19ffc9ca65b9fb0ec3cb600e243d28584f35bc50df",
+      "vertex3934": [
+        -0.48415033632377885,
+        -0.14969143530908874,
+        0.7216802226065928
+      ],
+      "muzzleOrigin": [
+        -0.41115079330149795,
+        -0.23501275659444548,
+        0.7611307645706786
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::02",
+      "clock": {
+        "seconds": 0.05294117828210195,
+        "time": 0.05294117828210195,
+        "actionTime": 0.05294117828210195,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "e4f3a60631ce287ad291e511841077a17df1c33a9e622be1cc33fcf790d991f9",
+      "vertex3934": [
+        -0.4726082561587815,
+        -0.326141359829111,
+        0.798437068039121
+      ],
+      "muzzleOrigin": [
+        -0.3914744940652315,
+        -0.38858741608319497,
+        0.8591232193758267
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::03",
+      "clock": {
+        "seconds": 0.06499999761581421,
+        "time": 0.06499999761581421,
+        "actionTime": 0.06499999761581421,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "2db6def93a7e5182f299852f54bb324662b5dd7a8b5b1ceb2509d29689e47b4c",
+      "vertex3934": [
+        -0.46144211492965326,
+        -0.395231198576177,
+        0.8470582267931055
+      ],
+      "muzzleOrigin": [
+        -0.3775024877357226,
+        -0.44544929257572463,
+        0.9148615320577586
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::04",
+      "clock": {
+        "seconds": 0.08823529879252116,
+        "time": 0.08823529879252116,
+        "actionTime": 0.08823529879252116,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "f84bac36638558a3912f57990d2c928b86302139c4d6630ec1c20c324819869a",
+      "vertex3934": [
+        -0.4323416365634037,
+        -0.5032629547747631,
+        0.9574249207678639
+      ],
+      "muzzleOrigin": [
+        -0.3447920800599101,
+        -0.5283416714329343,
+        1.034048279874364
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::05",
+      "clock": {
+        "seconds": 0.08823529879252116,
+        "time": 0.08823529879252116,
+        "actionTime": 0.08823529879252116,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "f84bac36638558a3912f57990d2c928b86302139c4d6630ec1c20c324819869a",
+      "vertex3934": [
+        -0.4323416365634037,
+        -0.5032629547747631,
+        0.9574249207678639
+      ],
+      "muzzleOrigin": [
+        -0.3447920800599101,
+        -0.5283416714329343,
+        1.034048279874364
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::06",
+      "clock": {
+        "seconds": 0.12352941433588664,
+        "time": 0.12352941433588664,
+        "actionTime": 0.12352941433588664,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "87f9c6215dd2d7fb7fe03200ee9d9d2ef9c97fd62ceccd2c0d8879a26cb7c808",
+      "vertex3934": [
+        -0.3986136177042119,
+        -0.5738110503501594,
+        1.0749843254367104
+      ],
+      "muzzleOrigin": [
+        -0.30979891009909555,
+        -0.5745517855393056,
+        1.1542080902334004
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::07",
+      "clock": {
+        "seconds": 0.12995116909344992,
+        "time": 0.12995116909344992,
+        "actionTime": 0.12995116909344992,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "e6353268e41dd9c6af9a85385b4a3f2d6b06045a3900986a99b22ad2d7c23bf8",
+      "vertex3934": [
+        -0.3975172275524875,
+        -0.5754887756172765,
+        1.078715434601161
+      ],
+      "muzzleOrigin": [
+        -0.3086955167852568,
+        -0.5754886075733077,
+        1.1579348108659133
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::08",
+      "clock": {
+        "seconds": 0.12999999523162842,
+        "time": 0.12999999523162842,
+        "actionTime": 0.12999999523162842,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::09",
+      "clock": {
+        "seconds": 0.13004882136980692,
+        "time": 0.13004882136980692,
+        "actionTime": 0.13004882136980692,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "6a46e204282bf2d22d692b1c40539825c2fe1ecd09dc55a54e33610bf6b7ca05",
+      "vertex3934": [
+        -0.3975171629023087,
+        -0.5754888735763288,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.30869545177692725,
+        -0.5754886619199281,
+        1.157935030354953
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::10",
+      "clock": {
+        "seconds": 0.1550000011920929,
+        "time": 0.1550000011920929,
+        "actionTime": 0.1550000011920929,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::11",
+      "clock": {
+        "seconds": 0.1588235298792521,
+        "time": 0.1588235298792521,
+        "actionTime": 0.1588235298792521,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::12",
+      "clock": {
+        "seconds": 0.17998536427815756,
+        "time": 0.17998536427815756,
+        "actionTime": 0.17998536427815756,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::13",
+      "clock": {
+        "seconds": 0.18000000715255737,
+        "time": 0.18000000715255737,
+        "actionTime": 0.18000000715255737,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::14",
+      "clock": {
+        "seconds": 0.18001465002695718,
+        "time": 0.18001465002695718,
+        "actionTime": 0.18001465002695718,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "975a4a9f6ee01456f9ac20ea7343a41f6507d0149bbab27c1698f9b851e02755",
+      "vertex3934": [
+        -0.3975171629023087,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.30869545177692725,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::15",
+      "clock": {
+        "seconds": 0.1875,
+        "time": 0.1875,
+        "actionTime": 0.1875,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::16",
+      "clock": {
+        "seconds": 0.19411766529083252,
+        "time": 0.19411766529083252,
+        "actionTime": 0.19411766529083252,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::17",
+      "clock": {
+        "seconds": 0.19498534997304282,
+        "time": 0.19498534997304282,
+        "actionTime": 0.19498534997304282,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::18",
+      "clock": {
+        "seconds": 0.19499999284744263,
+        "time": 0.19499999284744263,
+        "actionTime": 0.19499999284744263,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::19",
+      "clock": {
+        "seconds": 0.19501463572184244,
+        "time": 0.19501463572184244,
+        "actionTime": 0.19501463572184244,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "4fd1d4a11880f64293911c3ee48750536afc5ca5781c198dc3ec884393a4b2af",
+      "vertex3934": [
+        -0.39751716290231187,
+        -0.5754888757375796,
+        1.078715661672406
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769308,
+        -0.5754886629054338,
+        1.1579350375354864
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::20",
+      "clock": {
+        "seconds": 0.22250000635782877,
+        "time": 0.22250000635782877,
+        "actionTime": 0.22250000635782877,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "533f51c393f19ecaaad0d4caedd3151f5eb5fa11587ebf6667f4157f35da5dec",
+      "vertex3934": [
+        -0.3975171705512401,
+        -0.5802981963042882,
+        1.0956640816038816
+      ],
+      "muzzleOrigin": [
+        -0.3086954604292847,
+        -0.5775332715462175,
+        1.1748351927808525
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::21",
+      "clock": {
+        "seconds": 0.229411780834198,
+        "time": 0.229411780834198,
+        "actionTime": 0.229411780834198,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "cbcf477ebd51d2c8dd0a44dc312684981abb264177917485286f2daab9591b89",
+      "vertex3934": [
+        -0.39751717346764054,
+        -0.5819344925180501,
+        1.1019476911377244
+      ],
+      "muzzleOrigin": [
+        -0.30869546369769774,
+        -0.5781498488350971,
+        1.181076612367412
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::22",
+      "clock": {
+        "seconds": 0.24994629621505737,
+        "time": 0.24994629621505737,
+        "actionTime": 0.24994629621505737,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "5281b8be644d195d6d7ab30fe6d03db7296f8ff4cdb4090656d135895958889b",
+      "vertex3934": [
+        -0.39751717856672275,
+        -0.5845578557145611,
+        1.11272069093835
+      ],
+      "muzzleOrigin": [
+        -0.30869546937527,
+        -0.5790316052280059,
+        1.1917470810716988
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::23",
+      "clock": {
+        "seconds": 0.25,
+        "time": 0.25,
+        "actionTime": 0.25,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "36ab8a3f0364e9a9344ccb78584472df829ca32bc2e22ecea3e30d348831ce0e",
+      "vertex3934": [
+        -0.3975171785667695,
+        -0.5845578784886307,
+        1.1127207887166521
+      ],
+      "muzzleOrigin": [
+        -0.3086954693753219,
+        -0.5790316122330323,
+        1.1917471777472874
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::24",
+      "clock": {
+        "seconds": 0.2500537037849426,
+        "time": 0.2500537037849426,
+        "actionTime": 0.2500537037849426,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "d3115053ab0b97365c2271153811cc9082502c9b804fb02b19929cb0e60d9688",
+      "vertex3934": [
+        -0.39751717856673013,
+        -0.5845578593510448,
+        1.1127207065512432
+      ],
+      "muzzleOrigin": [
+        -0.30869546937527825,
+        -0.5790316063465446,
+        1.1917470965085148
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::25",
+      "clock": {
+        "seconds": 0.2647058963775635,
+        "time": 0.2647058963775635,
+        "actionTime": 0.2647058963775635,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "0021f1c50dd950daed12f852fbf5b211e23571794d06bddcd54b05da98909c79",
+      "vertex3934": [
+        -0.3975171761120454,
+        -0.5833314899693454,
+        1.1075673229208132
+      ],
+      "muzzleOrigin": [
+        -0.3086954666478022,
+        -0.5786373039370274,
+        1.1866474997181502
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::26",
+      "clock": {
+        "seconds": 0.2800000111262004,
+        "time": 0.2800000111262004,
+        "actionTime": 0.2800000111262004,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "a053ac6fae7a24ed4374bc17f8efea564868f41984842094a40eee9904e9c034",
+      "vertex3934": [
+        -0.39751717055123187,
+        -0.5802981915942644,
+        1.095664063941878
+      ],
+      "muzzleOrigin": [
+        -0.30869546042927554,
+        -0.5775332697064482,
+        1.174835175219087
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::27",
+      "clock": {
+        "seconds": 0.30000001192092896,
+        "time": 0.30000001192092896,
+        "actionTime": 0.30000001192092896,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "16e372d1384c2b946bec955b381a9ae0ef106a6e981bb789c151573c42474695",
+      "vertex3934": [
+        -0.39751716401176085,
+        -0.5762358924300653,
+        1.081218857096529
+      ],
+      "muzzleOrigin": [
+        -0.3086954530395586,
+        -0.5758260327339911,
+        1.1604371728389034
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::28",
+      "clock": {
+        "seconds": 0.3099414110183716,
+        "time": 0.3099414110183716,
+        "actionTime": 0.3099414110183716,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "30715189e81fd59657ef00023a4641114787e748a4bf4fb46cab9cdb891c1891",
+      "vertex3934": [
+        -0.39751716290235134,
+        -0.5754889026390886,
+        1.0787157510499652
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769759,
+        -0.5754886751722097,
+        1.1579351269130096
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::29",
+      "clock": {
+        "seconds": 0.3100000023841858,
+        "time": 0.3100000023841858,
+        "actionTime": 0.3100000023841858,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::30",
+      "clock": {
+        "seconds": 0.31005859375,
+        "time": 0.31005859375,
+        "actionTime": 0.31005859375,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::31",
+      "clock": {
+        "seconds": 0.33529412746429443,
+        "time": 0.33529412746429443,
+        "actionTime": 0.33529412746429443,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "aafc50c6549a9838a29039dab44629e0c64b19bc4239b12183047a2304beba75",
+      "vertex3934": [
+        -0.3975171629023087,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.30869545177692725,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::32",
+      "clock": {
+        "seconds": 0.3449999888737996,
+        "time": 0.3449999888737996,
+        "actionTime": 0.3449999888737996,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::33",
+      "clock": {
+        "seconds": 0.3705882628758748,
+        "time": 0.3705882628758748,
+        "actionTime": 0.3705882628758748,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::34",
+      "clock": {
+        "seconds": 0.37993164857228595,
+        "time": 0.37993164857228595,
+        "actionTime": 0.37993164857228595,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::35",
+      "clock": {
+        "seconds": 0.3799999952316284,
+        "time": 0.3799999952316284,
+        "actionTime": 0.3799999952316284,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "ef72594b32e84ee47bf65aeb560d894c5ebc86bf0d031fab97a06f2274192eb2",
+      "vertex3934": [
+        -0.3975171629023088,
+        -0.5754888735763286,
+        1.07871565449187
+      ],
+      "muzzleOrigin": [
+        -0.3086954517769273,
+        -0.5754886619199279,
+        1.1579350303549527
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::36",
+      "clock": {
+        "seconds": 0.3800683418909709,
+        "time": 0.3800683418909709,
+        "actionTime": 0.3800683418909709,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "63608011cca1bcac855d7e0248dd2c7982961971372174160c90123ca7598d14",
+      "vertex3934": [
+        -0.39751720713665073,
+        -0.5754888065517125,
+        1.0787155040403025
+      ],
+      "muzzleOrigin": [
+        -0.3086954962563192,
+        -0.575488624735402,
+        1.1579348801782137
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::37",
+      "clock": {
+        "seconds": 0.4058823585510254,
+        "time": 0.4058823585510254,
+        "actionTime": 0.4058823585510254,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "289fac0491749b36ea750b3bb03b9bd9908b7e3bcb5c1cc932ab3273664e1039",
+      "vertex3934": [
+        -0.40331850854842016,
+        -0.5662295523811298,
+        1.058924752729499
+      ],
+      "muzzleOrigin": [
+        -0.3145553625953471,
+        -0.5701797941189353,
+        1.1381112756691798
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::38",
+      "clock": {
+        "seconds": 0.4411764939626058,
+        "time": 0.4411764939626058,
+        "actionTime": 0.4411764939626058,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "5236ab44beb7733f70ec361ae674404f92cff007f58fbe9a3f8d8797c1c3a9f2",
+      "vertex3934": [
+        -0.42505143453819394,
+        -0.5220972627970732,
+        0.9834206420105492
+      ],
+      "muzzleOrigin": [
+        -0.3370323392753423,
+        -0.5416143156659411,
+        1.061117035214731
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::39",
+      "clock": {
+        "seconds": 0.47647058963775635,
+        "time": 0.47647058963775635,
+        "actionTime": 0.47647058963775635,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "75f858360c80a00ada78ec67f6d7508f512e0e662223f125a02e5f01762e3479",
+      "vertex3934": [
+        -0.45216530654975795,
+        -0.43726354645719423,
+        0.8838663616655814
+      ],
+      "muzzleOrigin": [
+        -0.36667893754614456,
+        -0.478773388221162,
+        0.9555184368818479
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::40",
+      "clock": {
+        "seconds": 0.49000000953674316,
+        "time": 0.49000000953674316,
+        "actionTime": 0.49000000953674316,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "2db6def93a7e5182f299852f54bb324662b5dd7a8b5b1ceb2509d29689e47b4c",
+      "vertex3934": [
+        -0.46144211492965326,
+        -0.395231198576177,
+        0.8470582267931055
+      ],
+      "muzzleOrigin": [
+        -0.3775024877357226,
+        -0.44544929257572463,
+        0.9148615320577586
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::41",
+      "clock": {
+        "seconds": 0.5117647250493368,
+        "time": 0.5117647250493368,
+        "actionTime": 0.5117647250493368,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "80ad647a799af2b93af80091f4f943297697fa8980bf6af704a3c71370da3313",
+      "vertex3934": [
+        -0.4732107169726247,
+        -0.32143927139754513,
+        0.7955778655970427
+      ],
+      "muzzleOrigin": [
+        -0.3922775605334622,
+        -0.3846384048683841,
+        0.8557501181656338
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::42",
+      "clock": {
+        "seconds": 0.5470588604609171,
+        "time": 0.5470588604609171,
+        "actionTime": 0.5470588604609171,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "234334d5a6042e0137970a123745bdc7b77db8fa75976765724a0b73bd253c6d",
+      "vertex3934": [
+        -0.4827582570703005,
+        -0.20582371215699755,
+        0.7399092115015955
+      ],
+      "muzzleOrigin": [
+        -0.4070533770875717,
+        -0.2849600829307313,
+        0.7865054810125975
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::43",
+      "clock": {
+        "seconds": 0.5823529561360677,
+        "time": 0.5823529561360677,
+        "actionTime": 0.5823529561360677,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": false,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": false
+      },
+      "coordinateF64Sha256": "133d4862de52b6ea008a90aacdd109834a71b594a4ac37b1cb0960e2fbaded84",
+      "vertex3934": [
+        -0.484184548221256,
+        -0.13063446343620821,
+        0.7166502925340086
+      ],
+      "muzzleOrigin": [
+        -0.4121237492531602,
+        -0.21785095929639062,
+        0.7536033779898582
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    },
+    {
+      "rowId": "Shoot85::44",
+      "clock": {
+        "seconds": 0.6000000238418579,
+        "time": 0.6000000238418579,
+        "actionTime": 0.6000000238418579,
+        "duration": 0.6000000238418579,
+        "weight": 1,
+        "rawTimeScale": 1,
+        "effectiveTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "paused": true,
+        "enabled": true,
+        "loop": 2200,
+        "clamp": true,
+        "activeActions": 1,
+        "oneSetTimeUpdate": true,
+        "clampObserved": true
+      },
+      "coordinateF64Sha256": "bdb7677f1b6dc19581b5873874c63430b6c76216db5c33c025ccc40f0fdeb3f8",
+      "vertex3934": [
+        -0.4841067926063919,
+        -0.11971354076920719,
+        0.7140223245154087
+      ],
+      "muzzleOrigin": [
+        -0.41258823650433174,
+        -0.20797115755061593,
+        0.7495286457743229
+      ],
+      "cleanup": {
+        "activeActions": 0,
+        "stoppedAndUncached": true
+      }
+    }
+  ],
+  "primitives": [
+    {
+      "primitive": 0,
+      "mesh": 0,
+      "count": 2158,
+      "attributeF64Sha256": {
+        "POSITION": "474de64b54ab387d2d980910b72b9074b92145ecdec632b86adb7f9ff9ad3606",
+        "JOINTS_0": "2ce78c04add913ee414f162b8a79ee5b5fc2761345ab147e1f850922696a615e",
+        "WEIGHTS_0": "5877e6fb600516fd432be30770b2ef209b1c8ddebb99d9306d7db439261c88f3"
+      },
+      "indicesF64Sha256": "9238822c74c0e1397b9959f0602560b66567a9dcc155fce3d8067ac850445468",
+      "materialName": "Graphite | flexible joint",
+      "morphAttributes": [],
+      "offset": 0
+    },
+    {
+      "primitive": 1,
+      "mesh": 0,
+      "count": 1800,
+      "attributeF64Sha256": {
+        "POSITION": "fb4b3e3f5c739af222cee7c49253427a1443b207651b43054574f92d01df9e2e",
+        "JOINTS_0": "c008bda0db8c4a583f9756ac914cbfefa4dd4ac38928960d87e09e31ec77cdbb",
+        "WEIGHTS_0": "9028f1bf8861bfa82057d514980d01f75226357eadeedfcb83e24d6c73d76eeb"
+      },
+      "indicesF64Sha256": "2a90cc132d329c9af715be2fa8ef1a71d23c39ed6c614c54523efb22d0e3a515",
+      "materialName": "Petrol | enamel",
+      "morphAttributes": [],
+      "offset": 2158
+    },
+    {
+      "primitive": 2,
+      "mesh": 0,
+      "count": 1758,
+      "attributeF64Sha256": {
+        "POSITION": "8399f0ddd41dc9e89a96749f86791bd71cfceac02bc5ba25a493a6384c12cc38",
+        "JOINTS_0": "8fb988af6280e5831f8fb47243bad08c2c3307c577dc294ed789b694f4a6e427",
+        "WEIGHTS_0": "aec265fe185e300e710a02c8e5665ed63b6375752fed0330e840e11dcddd6dc0"
+      },
+      "indicesF64Sha256": "29c942818c020028351e7cc0861b72e952044560800468153bc0899cd1b17598",
+      "materialName": "Porcelain | warm satin",
+      "morphAttributes": [],
+      "offset": 3958
+    },
+    {
+      "primitive": 3,
+      "mesh": 0,
+      "count": 644,
+      "attributeF64Sha256": {
+        "POSITION": "1f3ff3ef7d3fdbfa000da49505a422815f3b4b21bab274ab286415d843333de4",
+        "JOINTS_0": "164840be50568779d6ef05579be752f0170b0942f544e98f3268c1a6f395b2cd",
+        "WEIGHTS_0": "1e927ef434dea06591193b7ac08ed3f9789f4663d3614f06345c26354ac4090d"
+      },
+      "indicesF64Sha256": "8100ac537a27daaec110f099f5525758121f5c8623de05f4d2722e7f3ea7d11d",
+      "materialName": "Ice | optical core",
+      "morphAttributes": [],
+      "offset": 5716
+    },
+    {
+      "primitive": 4,
+      "mesh": 0,
+      "count": 280,
+      "attributeF64Sha256": {
+        "POSITION": "20925f2e3fac27dca62022443e65c0a9034e6b04e62dda34dcd5b32b9b213968",
+        "JOINTS_0": "74f44e4025d31d7dd7773371ad3b543a925d0a3b748a7194ead7a7801dc5128c",
+        "WEIGHTS_0": "8fb678d41bc648160f5615a52b32898fb61960cfab7271daaec6940c898a459e"
+      },
+      "indicesF64Sha256": "2ceb83368b89c44ce03404240f06e7f251062fe294a150c8ec3b58e3e6339ddd",
+      "materialName": "Recess | carbon",
+      "morphAttributes": [],
+      "offset": 6360
+    },
+    {
+      "primitive": 5,
+      "mesh": 0,
+      "count": 192,
+      "attributeF64Sha256": {
+        "POSITION": "f0b8589c5b3d4603b9b184d143d82a3dc2cd41fbadda2f5c894030645fb48e79",
+        "JOINTS_0": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+        "WEIGHTS_0": "8917607dad987d0a80e28ded745ea531dafd7e02de727f9441520b14d04b51d0"
+      },
+      "indicesF64Sha256": "3b109fa64204a7ed4cbf30ec42f09b77de5c918f9ca50bacada8b481fdd3f07a",
+      "materialName": "Amber | latch",
+      "morphAttributes": [],
+      "offset": 6640
+    }
+  ],
+  "muzzleRawNode": 1,
+  "sourceGLBParseCount": 1,
+  "ownedRigMixerActionCount": 45,
+  "maxOwnedAnimatedRigMixerActionsInUse": 1,
+  "sharedST84Implementation": "04-Dev-Plan/qa/ST-22-84/worker/native.mjs: loader/correspondence/vertex/Muzzle policy reused and extended, not independent implementation",
+  "cleanup": {
+    "ownedAnimatedRigMixerActionsInUse": 0,
+    "allRowsStoppedAndUncached": true
+  }
+}

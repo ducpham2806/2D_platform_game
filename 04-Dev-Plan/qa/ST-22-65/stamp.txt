@@ -1,0 +1,14 @@
+ST-22-65
+Base: b029e51903545ef67c6143e0ac0766ce8b03472c
+Branch: feat/ohmygame-studio-integration
+Recorded: 2026-12-10T16:11:29.580886+00:00
+Node: v24.22.3
+Three: r170; OhMyGame ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b beta.5.12
+Chromium: /usr/bin/chromium; Playwright; SwiftShader, not device performance
+PC: 960x576; Pixel7 landscape PNG: 2265x945 (863x360 CSS at2.625DPR)
+Model c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971
+Fit 19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f
+Helper 7d7d891ba8cd417d9696f08ed8537fe0edc65e4877188a104d741a8ca2c3ac25
+Recipe 24ec437a41d307246c6ade9b10437ebd30e2856cb7c72f8c4daebb6998c2bd74
+Movie: 79 H264 frames/30fps, firstPTS0,lastPTS2.60,duration79/30s
+Final media report SHA256: 50b65a1793d97633eba98588d77178fd53b83f04f1a5b98f7294fd809c654a04

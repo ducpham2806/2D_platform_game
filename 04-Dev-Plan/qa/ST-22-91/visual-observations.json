@@ -1,0 +1,20 @@
+{
+  "status": "ROOT_TECHNICAL_OBSERVATION_DRAFT_NO_ART_APPROVAL",
+  "inspectedActualFiles": [
+    "captures/shoot-worst88-row03.png",
+    "captures/run-half.png",
+    "captures/land-half.png"
+  ],
+  "scene": "Actual r170 raw export left/guarded derivative right, translated side-by-side with perspective differences; no Blender source rendered.",
+  "observations": [
+    "Both full characters are visible in all three stills.",
+    "Shoot row03 shows raw cannon raised behind/above the head versus guarded cannon down/forward.",
+    "Run half shows a raised rear leg/forward support leg on both characters.",
+    "Land half shows both feet near the grid with arms away from torso; no contact/PBR/shape approval inferred."
+  ],
+  "newJumpLandPoseCheckFlaggedBoundaryInteriorsShown": false,
+  "worstGuardedJumpEndShown": false,
+  "independentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

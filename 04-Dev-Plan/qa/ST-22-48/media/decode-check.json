@@ -1,0 +1,16 @@
+{
+  "status": "PASS_DECODE_ONLY",
+  "scope": "Both final movies separately decoded end-to-end with ffmpeg -hide_banner -loglevel error -i VIDEO -f null -, exit0; not animation quality approval.",
+  "videos": [
+    {
+      "path": "pose-temporal-comparison.mp4",
+      "sha256": "f0099016f598f10ae1f78e702f22896663fdc69d44893425f7d4d677f514c0de",
+      "ffmpegDecodeExitCode": 0
+    },
+    {
+      "path": "jump-temporal-comparison.mp4",
+      "sha256": "64510e0682184a85257235631471ae428aa5c30ec9e51aa053a2ae84ca411f2e",
+      "ffmpegDecodeExitCode": 0
+    }
+  ]
+}

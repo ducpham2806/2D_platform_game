@@ -1,0 +1,55 @@
+{
+  "status": "OPENED_SAMPLED_IMAGES_ONLY",
+  "case": "rapid",
+  "reportSha256": "2366fc2ddc533ab96a398512e9b72193d98df5ff8a526cf9c5eaf17e2f3425e8",
+  "exactSheetCells": 22,
+  "decodedSheetCells": 16,
+  "opened": [
+    {
+      "source": "package",
+      "path": "media/exact-time-stills.png",
+      "sha256": "9ef5baa8c5001e260d887170095e20b2ca3bae9756f8f52f407b991afc81409e"
+    },
+    {
+      "source": "package",
+      "path": "media/decoded-threequarter-sequence.png",
+      "sha256": "43f86d1bb4d0d06d3a18de0dacb9381f52198c0561dbd245d058236649fc4b67"
+    },
+    {
+      "source": "render",
+      "path": "frames/taper3-vs-constant-witness.png",
+      "sha256": "fba17456a047adbdf41e95324739af1ca66d4678a3a4a7759333100371c2232f"
+    },
+    {
+      "source": "render",
+      "path": "frames/last-aim-start.png",
+      "sha256": "e3a5fda56d6fb55ad23765a89f6ffea470d5f60439847490bc102256f6b5cbe8"
+    },
+    {
+      "source": "render",
+      "path": "frames/last-burst.png",
+      "sha256": "e13af688f4c7adba97276d171b11fdd260307b20509881f0cec039e859ddff52"
+    },
+    {
+      "source": "package",
+      "path": "media/decoded-cut-C-05x.png",
+      "sha256": "ecc2e6c32c8b6ee76631df224421e84c068150010e68b5df384d2426b2081c40"
+    },
+    {
+      "source": "package",
+      "path": "media/decoded-last-burst-05x.png",
+      "sha256": "d1e26efe2fe3031d560f73f8891f1fea2cd74a863da795b39c33dc3a8a0f4b15"
+    }
+  ],
+  "observations": [
+    "Exact0.36s side witness shows different current arm/ray orientation between constant left and p3 right; both differ from the amber incoming-native reference.",
+    "Exact native-aim0.45s and burst0.533333s show matching poses with an overlapping amber guide; HUD reports zero native deltas.",
+    "Decoded cut-C0.5x shows two diagnostic lines before native return; decoded burst0.5x shows attached flash, with no duplicate visible rig or detached flash in inspected images.",
+    "Some downward native endpoints are partially hidden by HUD. Lines have depthTest=false and do not establish occlusion/contact or gameplay trajectory."
+  ],
+  "limits": [
+    "Actual tool-opened sheets and full-resolution images listed only; not continuous playback.",
+    "Diagnostic2m cyan current/amber same-time incoming-native guides, not target/range/projectile/hit/miss.",
+    "No natural-motion/art/C1/C2/contact/aim acceptance, runtime/performance or G1 approval."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "task": "ST-22-90",
+  "baseCommit": "4988f5b72da969ce241d31bab1f94d02e8e43141",
+  "predeclarationCommit": "818046461f97a303a10538829b0f4e301a0ad982",
+  "status": "PASS_READONLY_ANIMATION_PREFLIGHT_TOOL_AND_BOUNDED_REGRESSIONS",
+  "output": "CLI/lib/tests/npm commands/policy documentation, no project model creation",
+  "checks": "shape/time/refs/count/nonzero keys/CUBIC middle-key negative dot; optional manifest Kai names",
+  "policyNotGltfValidityOrAutomaticRepair": true,
+  "normDeviationReportedWithoutTolerance": true,
+  "CLI": {
+    "stdoutOnly": true,
+    "assetOrReportWrites": false,
+    "exitCodes": {
+      "PASS": 0,
+      "NEEDS_WORK": 1,
+      "NOT_VERIFIED": 2
+    }
+  },
+  "cases": [
+    {
+      "case": "bad88-sign",
+      "status": "NEEDS_WORK",
+      "exitCode": 1,
+      "clipCount": 1,
+      "rotationChannels": 13,
+      "cubicRotationChannels": 2,
+      "signFindings": 2,
+      "missingRequiredClips": [],
+      "sourceSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+      "sourceUnchanged": true
+    },
+    {
+      "case": "fixed89-sign",
+      "status": "PASS",
+      "exitCode": 0,
+      "clipCount": 1,
+      "rotationChannels": 13,
+      "cubicRotationChannels": 2,
+      "signFindings": 0,
+      "missingRequiredClips": [],
+      "sourceSha256": "6134a5ea96409051258977dab243c29a1d17f698e96eb3addf56df3256f12f5d",
+      "sourceUnchanged": true
+    },
+    {
+      "case": "fixed89-kai",
+      "status": "NEEDS_WORK",
+      "exitCode": 1,
+      "clipCount": 1,
+      "rotationChannels": 13,
+      "cubicRotationChannels": 2,
+      "signFindings": 0,
+      "missingRequiredClips": [
+        "Idle",
+        "Run",
+        "Jump",
+        "Fall",
+        "Land",
+        "Dash"
+      ],
+      "sourceSha256": "6134a5ea96409051258977dab243c29a1d17f698e96eb3addf56df3256f12f5d",
+      "sourceUnchanged": true
+    },
+    {
+      "case": "original11-kai",
+      "status": "PASS",
+      "exitCode": 0,
+      "clipCount": 11,
+      "rotationChannels": 143,
+      "cubicRotationChannels": 29,
+      "signFindings": 0,
+      "missingRequiredClips": [],
+      "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+      "sourceUnchanged": true
+    },
+    {
+      "case": "shipped-kai",
+      "status": "PASS",
+      "exitCode": 0,
+      "clipCount": 7,
+      "rotationChannels": 77,
+      "cubicRotationChannels": 0,
+      "signFindings": 0,
+      "missingRequiredClips": [],
+      "sourceSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "sourceUnchanged": true
+    }
+  ],
+  "rootReadonlyRuns": 2,
+  "stableJsonByteIdentical": 6,
+  "newNodeTests": 15,
+  "existingAssetTests": 17,
+  "productGLBEditsExportsSourceSavesProviderGeneration": 0,
+  "protectedOtherTrackedFiles": 3948,
+  "canvas": {
+    "boards": 3,
+    "assets": 128,
+    "motionNodes": 209,
+    "appendedFileRefs": 2
+  },
+  "OWR": "SERIAL_ROOT_METHOD_IMPLEMENTATION_SELF_QA_NOT_INDEPENDENT",
+  "independentReview89And90": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "completedIndependentReviewers": 0,
+  "rootIsIndependentReviewer": false,
+  "productionGateCIManifestLockDependenciesRuntimeInputControllerVfx": "UNCHANGED",
+  "newGameplayOrVisualPlaytest": "NOT_RUN_TOOL_ONLY_CHANGE",
+  "fullKaiRuntimeContract": "NOT_VERIFIED_NAMES_ONLY_OPTION",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "next": "Independent review frozen89/preflight when credit available; separately predeclare full Kai bundle/export sign policy and full asset/two-room/art/G1 gates before runtime"
+}

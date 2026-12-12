@@ -1,0 +1,7 @@
+{
+  "catalog": "http://127.0.0.1:43110/model3d-models/catalog",
+  "result": "curl: (7) Failed to connect to 127.0.0.1 port 43110 after 0 ms: Could not connect to server\nHTTP 000\n",
+  "loginCreditJobs": "NOT_VERIFIED",
+  "submissions": 0,
+  "purchases": 0
+}

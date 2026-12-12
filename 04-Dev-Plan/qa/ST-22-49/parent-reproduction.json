@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "defaultBuilder": "Frozen authoring controls; no SciPy/provider request",
+  "freshOutputSha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9",
+  "archivedSha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9",
+  "byteExact": true
+}

@@ -1,0 +1,681 @@
+{
+  "status": "STATIC_PREFLIGHT_EXACT_KEY_MATCH_NO_POSED_MEASUREMENT",
+  "blender": "4.3.2",
+  "importerVersion": [
+    4,
+    3,
+    47
+  ],
+  "sourceGLBSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "savedBlendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+  "currentInstalledSourcePins": {
+    "io/imp/gltf2_io_gltf.py": "12e8fa6304419323019db88f07bb0e8b24f7cc68b4230c04fb8bf3e6d9212382",
+    "io/imp/gltf2_io_binary.py": "ce95a9a794f5161be00f3480556261769ede4ce46c9bca2734ba14b9909fc99a",
+    "blender/imp/blender_gltf.py": "9598d4de7d0ae818dc8b0547b9d9e983c33597c29a028e432e8f934b9cb135a2",
+    "blender/imp/scene.py": "8b277800b899de183e80b7cd1e32064075dce5dcd2df08a902e9fac98169a5d0",
+    "blender/imp/vnode.py": "0d067cba15fa43e9690ee4e0644ede2d4104b6cf03e0e49d19acea6dc8a28866",
+    "blender/imp/animation_node.py": "d840648409511a6bd1748d9014ca1b5b303f60a1dee2dae9922c2af698543021",
+    "blender/imp/animation_utils.py": "bbecf3076e1a5a14aa1a1d1362fd1c37e682d0ffa69a3ce66864c288264a9ba0"
+  },
+  "historicalST79ImporterSourceHashRetained": false,
+  "scope": {
+    "objectImportCalls": 0,
+    "createdBpyDatablocks": 0,
+    "activeActionAssignments": 0,
+    "posedMeshEvaluations": 0,
+    "saved": false,
+    "sourceGLTFReadPreComputeVnodesOnly": true,
+    "bpyDatablockIdentityInventoryUnchanged": true,
+    "savedFrameUnchanged": true
+  },
+  "settings": {
+    "bone_heuristic": "BLENDER",
+    "guess_original_bind_pose": true,
+    "debugValue": 0,
+    "sceneScaleLength": 1.0,
+    "fps": 24,
+    "fpsBase": 1.0
+  },
+  "curves": 8,
+  "keysPerCurve": 8,
+  "matchedScalarValues": 64,
+  "matchedScalarTimes": 64,
+  "channels": [
+    {
+      "node": 3,
+      "name": "Arm.R",
+      "rotationAfterWXYZ": [
+        0.7071067690849304,
+        -0.7071067690849304,
+        0.0,
+        0.0
+      ],
+      "rotationBeforeWXYZ": [
+        0.7071067690849304,
+        0.7071067690849304,
+        0.0,
+        0.0
+      ],
+      "editBoneRotationWXYZ": [
+        0.046383559703826904,
+        -0.9596967101097107,
+        0.19599848985671997,
+        0.19599857926368713
+      ],
+      "editBoneRotationConjugateWXYZ": [
+        0.046383559703826904,
+        0.9596967101097107,
+        -0.19599848985671997,
+        -0.19599857926368713
+      ],
+      "mapColumnsXYZWToWXYZ": [
+        [
+          -0.9596966505050659,
+          0.046383555978536606,
+          -0.19599856436252594,
+          0.19599847495555878
+        ],
+        [
+          0.19599847495555878,
+          0.19599856436252594,
+          0.046383555978536606,
+          0.9596966505050659
+        ],
+        [
+          0.19599856436252594,
+          -0.19599847495555878,
+          -0.9596966505050659,
+          0.046383555978536606
+        ],
+        [
+          0.046383555978536606,
+          0.9596966505050659,
+          -0.19599847495555878,
+          -0.19599856436252594
+        ]
+      ],
+      "zeroMapsExactlyToZero": true,
+      "keyRows": [
+        {
+          "keyOrdinal": 0,
+          "sourceSeconds": 0.0,
+          "savedFrame": 0.0,
+          "savedValuesWXYZ": [
+            1.0000001192092896,
+            3.725290298461914e-09,
+            2.9802322387695312e-08,
+            0.0
+          ],
+          "convertedValuesWXYZ": [
+            1.0000001192092896,
+            3.725290298461914e-09,
+            2.9802322387695312e-08,
+            0.0
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 1,
+          "sourceSeconds": 0.12999999523162842,
+          "savedFrame": 3.119999885559082,
+          "savedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "convertedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 2,
+          "sourceSeconds": 0.18000000715255737,
+          "savedFrame": 4.320000171661377,
+          "savedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "convertedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 3,
+          "sourceSeconds": 0.19499999284744263,
+          "savedFrame": 4.679999828338623,
+          "savedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "convertedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 4,
+          "sourceSeconds": 0.25,
+          "savedFrame": 6.0,
+          "savedValuesWXYZ": [
+            0.9393759369850159,
+            -0.3122353255748749,
+            0.004955485463142395,
+            0.14162451028823853
+          ],
+          "convertedValuesWXYZ": [
+            0.9393759369850159,
+            -0.3122353255748749,
+            0.004955485463142395,
+            0.14162451028823853
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 5,
+          "sourceSeconds": 0.3100000023841858,
+          "savedFrame": 7.440000057220459,
+          "savedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "convertedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 6,
+          "sourceSeconds": 0.3799999952316284,
+          "savedFrame": 9.119999885559082,
+          "savedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "convertedValuesWXYZ": [
+            0.943443775177002,
+            -0.3025098443031311,
+            -1.4901161193847656e-08,
+            0.13565325736999512
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 7,
+          "sourceSeconds": 0.6000000238418579,
+          "savedFrame": 14.40000057220459,
+          "savedValuesWXYZ": [
+            1.0000001192092896,
+            3.725290298461914e-09,
+            2.9802322387695312e-08,
+            0.0
+          ],
+          "convertedValuesWXYZ": [
+            1.0000001192092896,
+            3.725290298461914e-09,
+            2.9802322387695312e-08,
+            0.0
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "adjacentDotsAfterPreviousSign": [
+        0.9434438943862915,
+        1.000000238418579,
+        1.000000238418579,
+        0.9999144673347473,
+        0.9999144673347473,
+        1.000000238418579,
+        0.9434438943862915
+      ],
+      "flipKeyOrdinals": [],
+      "allKeyCoordinatesPackedFloat32Exact": true,
+      "eachScalarCurveExactlyEightKeys": true,
+      "sourceTimesFiniteStrictlyIncreasing": true
+    },
+    {
+      "node": 2,
+      "name": "Forearm.R",
+      "rotationAfterWXYZ": [
+        0.7071067690849304,
+        -0.7071067690849304,
+        0.0,
+        0.0
+      ],
+      "rotationBeforeWXYZ": [
+        0.7071067690849304,
+        0.7071067690849304,
+        0.0,
+        0.0
+      ],
+      "editBoneRotationWXYZ": [
+        0.9552096128463745,
+        -0.2770138084888458,
+        0.10401615500450134,
+        0.004314064979553223
+      ],
+      "editBoneRotationConjugateWXYZ": [
+        0.9552096128463745,
+        0.2770138084888458,
+        -0.10401615500450134,
+        -0.004314064979553223
+      ],
+      "mapColumnsXYZWToWXYZ": [
+        [
+          -0.27701377868652344,
+          0.9552095532417297,
+          -0.004314064513891935,
+          0.10401614755392075
+        ],
+        [
+          0.10401614755392075,
+          0.004314064513891935,
+          0.9552095532417297,
+          0.27701377868652344
+        ],
+        [
+          0.004314064513891935,
+          -0.10401614755392075,
+          -0.27701377868652344,
+          0.9552095532417297
+        ],
+        [
+          0.9552095532417297,
+          0.27701377868652344,
+          -0.10401614755392075,
+          -0.004314064513891935
+        ]
+      ],
+      "zeroMapsExactlyToZero": true,
+      "keyRows": [
+        {
+          "keyOrdinal": 0,
+          "sourceSeconds": 0.0,
+          "savedFrame": 0.0,
+          "savedValuesWXYZ": [
+            1.0,
+            7.8580342233181e-10,
+            2.0954757928848267e-09,
+            -7.450580596923828e-09
+          ],
+          "convertedValuesWXYZ": [
+            1.0,
+            7.8580342233181e-10,
+            2.0954757928848267e-09,
+            -7.450580596923828e-09
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 1,
+          "sourceSeconds": 0.12999999523162842,
+          "savedFrame": 3.119999885559082,
+          "savedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "convertedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 2,
+          "sourceSeconds": 0.18000000715255737,
+          "savedFrame": 4.320000171661377,
+          "savedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "convertedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 3,
+          "sourceSeconds": 0.19499999284744263,
+          "savedFrame": 4.679999828338623,
+          "savedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "convertedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 4,
+          "sourceSeconds": 0.25,
+          "savedFrame": 6.0,
+          "savedValuesWXYZ": [
+            0.9765604734420776,
+            -0.18766553699970245,
+            0.00010750442743301392,
+            0.1054096594452858
+          ],
+          "convertedValuesWXYZ": [
+            0.9765604734420776,
+            -0.18766553699970245,
+            0.00010750442743301392,
+            0.1054096594452858
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 5,
+          "sourceSeconds": 0.3100000023841858,
+          "savedFrame": 7.440000057220459,
+          "savedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "convertedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 6,
+          "sourceSeconds": 0.3799999952316284,
+          "savedFrame": 9.119999885559082,
+          "savedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "convertedValuesWXYZ": [
+            0.9810224175453186,
+            -0.1692916750907898,
+            1.862645149230957e-08,
+            0.09452727437019348
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "keyOrdinal": 7,
+          "sourceSeconds": 0.6000000238418579,
+          "savedFrame": 14.40000057220459,
+          "savedValuesWXYZ": [
+            1.0,
+            7.8580342233181e-10,
+            2.0954757928848267e-09,
+            -7.450580596923828e-09
+          ],
+          "convertedValuesWXYZ": [
+            1.0,
+            7.8580342233181e-10,
+            2.0954757928848267e-09,
+            -7.450580596923828e-09
+          ],
+          "exactFloat32KeyValueAndFramePackedByteMatch": true,
+          "sequentialImporterSign": 1,
+          "mappedIncomingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mappedOutgoingTangentWXYZPerSecond": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "adjacentDotsAfterPreviousSign": [
+        0.9810224175453186,
+        1.0000001192092896,
+        1.0000001192092896,
+        0.9997620582580566,
+        0.9997620582580566,
+        1.0000001192092896,
+        0.9810224175453186
+      ],
+      "flipKeyOrdinals": [],
+      "allKeyCoordinatesPackedFloat32Exact": true,
+      "eachScalarCurveExactlyEightKeys": true,
+      "sourceTimesFiniteStrictlyIncreasing": true
+    }
+  ]
+}

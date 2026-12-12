@@ -1,0 +1,2088 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "testedBaseCommit": "20c163e126b49275e5b712465e9baaf725062f50",
+  "scope": "Frozen ST74 finite parameter-isolation/numeric evidence only; media/plot reviewed separately",
+  "groups": [
+    {
+      "name": "parameter isolation, immutable inputs, CSV envelope and exact population counts",
+      "status": "PASS",
+      "detail": {
+        "candidateOnlyChangedField": "bridgeDurationSeconds .12\u2192.08",
+        "rawRows": 19693,
+        "types": {
+          "('pose', 'control70', 'unpaused-branch')": 480,
+          "('metric', 'control70', 'unpaused-branch')": 480,
+          "('pose', 'short74', 'unpaused-branch')": 480,
+          "('metric', 'short74', 'unpaused-branch')": 480,
+          "('branch-pair', 'paired', 'unpaused-branch')": 480,
+          "('trace', 'control70', 'unpaused-shoot-stream')": 3209,
+          "('trace', 'short74', 'unpaused-shoot-stream')": 3209,
+          "('trajectory', 'paired', 'unpaused-shoot-stream')": 3209,
+          "('trace', 'control70', 'manual-wall-paused')": 683,
+          "('trace', 'short74', 'manual-wall-paused')": 683,
+          "('trajectory', 'paired', 'manual-wall-paused')": 632,
+          "('cue', 'control70', 'source-age-annotation')": 161,
+          "('rate', 'control70', 'unpaused-fixed-grid')": 2673,
+          "('cue', 'short74', 'source-age-annotation')": 161,
+          "('rate', 'short74', 'unpaused-fixed-grid')": 2673
+        },
+        "helper": {
+          "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs",
+          "sha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31"
+        }
+      }
+    },
+    {
+      "name": "independent six-slot spatial derivatives, nativeRun baselines and source/key/wrap/fade/carry flags",
+      "status": "PASS",
+      "detail": {
+        "metricRows": 960,
+        "poseRows": 960,
+        "stencils": 160,
+        "separateAnchorRows": 320,
+        "maxResidual": 2.3953949934707452e-11
+      }
+    },
+    {
+      "name": "branch pairs retain gap signs, h and homologous boundary times",
+      "status": "PASS",
+      "detail": {
+        "pairs": 480,
+        "homologousBridgeEnds": "different wall time retained; cut wall times equal"
+      }
+    },
+    {
+      "name": "independently selected carried seams, explicit skip semantics and branch report summaries",
+      "status": "PASS",
+      "detail": {
+        "triggerReceipts": 46,
+        "independentlySelectedSeams": 38,
+        "summaryEntries": 38,
+        "sourceKeys": "direct binary Float32 key times",
+        "holdout": "finer h retained, estimator h fixed"
+      }
+    },
+    {
+      "name": "native angles, sockets, diagnostic tips and distinct sourceAGE/manualFX population summaries",
+      "status": "PASS",
+      "detail": {
+        "rows": 7784,
+        "liveRows": 7682,
+        "maxResiduals": {
+          "angle_rad": 2.220446049250313e-16,
+          "socket_gap_m": 1.1102230246251565e-16,
+          "tip_gap_m": 8.881784197001252e-16,
+          "actual_position_m": 0.0,
+          "native_position_m": 0.0,
+          "actual_forward": 2.220446049250313e-16,
+          "native_forward": 2.220446049250313e-16,
+          "actual_tip_m": 8.881784197001252e-16,
+          "native_tip_m": 8.881784197001252e-16,
+          "rawGLB_native_FK": 8.666619777386586e-08,
+          "rawGLB_native_quaternions": 2.4667657361199247e-08
+        },
+        "nativeOracle": "independent raw GLB binary sampling/FK; known tinyweight residual retained"
+      }
+    },
+    {
+      "name": "independent exact-double dense grid, cue ledger and ordered equal-time commands",
+      "status": "PASS",
+      "detail": {
+        "count": 322,
+        "statusCounts": {
+          "REACHABLE_ANNOTATION_ONLY": 188,
+          "SUPERSEDED_BEFORE_CUE": 132,
+          "TIE_NOT_DISPATCHED": 2
+        },
+        "ties": [
+          {
+            "variant": "control70",
+            "scenario": "mid",
+            "event_index": 0,
+            "cue": "aim-start",
+            "source_age_s": 0.13,
+            "scheduled_time_s": 0.30000000000000004,
+            "next_trigger_s": 0.3,
+            "delta_to_next_s": 5.551115123125783e-17,
+            "status": "TIE_NOT_DISPATCHED",
+            "tie_kind": "NEAR_EQUAL_DOUBLE",
+            "dispatched": false
+          },
+          {
+            "variant": "short74",
+            "scenario": "mid",
+            "event_index": 0,
+            "cue": "aim-start",
+            "source_age_s": 0.13,
+            "scheduled_time_s": 0.30000000000000004,
+            "next_trigger_s": 0.3,
+            "delta_to_next_s": 5.551115123125783e-17,
+            "status": "TIE_NOT_DISPATCHED",
+            "tie_kind": "NEAR_EQUAL_DOUBLE",
+            "dispatched": false
+          }
+        ],
+        "distinctNearDoubleGridPairs": 40
+      }
+    },
+    {
+      "name": "same-time paired trajectories, protected body/native reference and global clocks",
+      "status": "PASS",
+      "detail": {
+        "rows": 3841,
+        "maxResidual": 2.0990154059319366e-16
+      }
+    },
+    {
+      "name": "independent fixed-grid rates, all per-profile summary witnesses and signed deltas",
+      "status": "PASS",
+      "detail": {
+        "intervals": 5346,
+        "summaryWitnesses": 120,
+        "maxResidual": 7.238654120556021e-14,
+        "population": "finite 1/240 interval configuration proxy; not instantaneous/smoothness/game speed"
+      }
+    },
+    {
+      "name": "separate manual pause/FX expiry/reset/dispose evidence",
+      "status": "PASS",
+      "detail": {
+        "witnesses": [
+          {
+            "variant": "control70",
+            "sample_id": 112,
+            "time_s": 0.4,
+            "shot_age_s": 0.020000000000000018,
+            "angle_rad": 0.5124457332565212,
+            "source_flash_age_annotation": false,
+            "actual_fx_visible": true
+          },
+          {
+            "variant": "short74",
+            "sample_id": 112,
+            "time_s": 0.4,
+            "shot_age_s": 0.020000000000000018,
+            "angle_rad": 0.38101816474325817,
+            "source_flash_age_annotation": false,
+            "actual_fx_visible": true
+          }
+        ],
+        "rows": 1366,
+        "visibleFxRowsPerVariant": 167
+      }
+    }
+  ],
+  "stats": {
+    "branch": {
+      "maxRecomputationResidual": 2.3953949934707452e-11,
+      "finiteWitnesses": [
+        {
+          "variant": "control70",
+          "row_id": "default-cut-1@0.00006510416666666667:marker:Muzzle",
+          "seam_time_s": 0.42,
+          "h_s": 6.510416666666667e-05,
+          "velocity_gap": 3.540788426311489e-05,
+          "native_run_velocity_gap": 1.2294137965975345e-11
+        },
+        {
+          "variant": "control70",
+          "row_id": "default-cut-1@0.000016276041666666666:marker:Muzzle",
+          "seam_time_s": 0.42,
+          "h_s": 1.6276041666666666e-05,
+          "velocity_gap": 5.383434226659355e-06,
+          "native_run_velocity_gap": 1.1847328009585783e-11
+        },
+        {
+          "variant": "control70",
+          "row_id": "early-cut-1@0.00006510416666666667:marker:Muzzle",
+          "seam_time_s": 0.2,
+          "h_s": 6.510416666666667e-05,
+          "velocity_gap": 9.799613742636342e-06,
+          "native_run_velocity_gap": 1.5465693491492846e-11
+        },
+        {
+          "variant": "control70",
+          "row_id": "early-cut-1@0.000016276041666666666:marker:Muzzle",
+          "seam_time_s": 0.2,
+          "h_s": 1.6276041666666666e-05,
+          "velocity_gap": 5.56660616968231e-05,
+          "native_run_velocity_gap": 9.266872099847337e-11
+        },
+        {
+          "variant": "control70",
+          "row_id": "rapid-cut-1@0.00006510416666666667:marker:Muzzle",
+          "seam_time_s": 0.34,
+          "h_s": 6.510416666666667e-05,
+          "velocity_gap": 2.043714826224765e-05,
+          "native_run_velocity_gap": 4.9411491290768786e-11
+        },
+        {
+          "variant": "control70",
+          "row_id": "rapid-cut-1@0.000016276041666666666:marker:Muzzle",
+          "seam_time_s": 0.34,
+          "h_s": 1.6276041666666666e-05,
+          "velocity_gap": 4.9917882430000825e-05,
+          "native_run_velocity_gap": 3.511432899240504e-11
+        },
+        {
+          "variant": "control70",
+          "row_id": "recursive-cut-2@0.00006510416666666667:marker:Muzzle",
+          "seam_time_s": 0.46,
+          "h_s": 6.510416666666667e-05,
+          "velocity_gap": 2.7993541657554812e-05,
+          "native_run_velocity_gap": 1.8534442908837483e-11
+        },
+        {
+          "variant": "control70",
+          "row_id": "recursive-cut-2@0.000016276041666666666:marker:Muzzle",
+          "seam_time_s": 0.46,
+          "h_s": 1.6276041666666666e-05,
+          "velocity_gap": 1.100812776534718e-05,
+          "native_run_velocity_gap": 9.067416227204032e-11
+        },
+        {
+          "variant": "short74",
+          "row_id": "default-cut-1@0.00006510416666666667:marker:Muzzle",
+          "seam_time_s": 0.42,
+          "h_s": 6.510416666666667e-05,
+          "velocity_gap": 0.00011930668645987531,
+          "native_run_velocity_gap": 1.2294137965975345e-11
+        },
+        {
+          "variant": "short74",
+          "row_id": "default-cut-1@0.000016276041666666666:marker:Muzzle",
+          "seam_time_s": 0.42,
+          "h_s": 1.6276041666666666e-05,
+          "velocity_gap": 1.0590953475199558e-05,
+          "native_run_velocity_gap": 1.1847328009585783e-11
+        },
+        {
+          "variant": "short74",
+          "row_id": "early-cut-1@0.00006510416666666667:marker:Muzzle",
+          "seam_time_s": 0.2,
+          "h_s": 6.510416666666667e-05,
+          "velocity_gap": 1.419042181312437e-05,
+          "native_run_velocity_gap": 1.5465693491492846e-11
+        },
+        {
+          "variant": "short74",
+          "row_id": "early-cut-1@0.000016276041666666666:marker:Muzzle",
+          "seam_time_s": 0.2,
+          "h_s": 1.6276041666666666e-05,
+          "velocity_gap": 5.629400437233451e-05,
+          "native_run_velocity_gap": 9.266872099847337e-11
+        },
+        {
+          "variant": "short74",
+          "row_id": "rapid-cut-1@0.00006510416666666667:marker:Muzzle",
+          "seam_time_s": 0.34,
+          "h_s": 6.510416666666667e-05,
+          "velocity_gap": 2.3627020202452334e-05,
+          "native_run_velocity_gap": 4.9411491290768786e-11
+        },
+        {
+          "variant": "short74",
+          "row_id": "rapid-cut-1@0.000016276041666666666:marker:Muzzle",
+          "seam_time_s": 0.34,
+          "h_s": 1.6276041666666666e-05,
+          "velocity_gap": 5.029656516585289e-05,
+          "native_run_velocity_gap": 3.511432899240504e-11
+        },
+        {
+          "variant": "short74",
+          "row_id": "recursive-cut-2@0.00006510416666666667:marker:Muzzle",
+          "seam_time_s": 0.46,
+          "h_s": 6.510416666666667e-05,
+          "velocity_gap": 8.56126958676326e-05,
+          "native_run_velocity_gap": 1.8534442908837483e-11
+        },
+        {
+          "variant": "short74",
+          "row_id": "recursive-cut-2@0.000016276041666666666:marker:Muzzle",
+          "seam_time_s": 0.46,
+          "h_s": 1.6276041666666666e-05,
+          "velocity_gap": 2.9432090514486154e-05,
+          "native_run_velocity_gap": 9.067416227204032e-11
+        }
+      ],
+      "flags": {
+        "anchor Shoot-key": 342,
+        "anchor trigger-1": 420,
+        "cross Run-key": 141,
+        "anchor carry-nominal-end": 459,
+        "cross Shoot-key": 24,
+        "anchor Run-key": 144,
+        "anchor trigger-2": 108
+      }
+    },
+    "trace": {
+      "maxResiduals": {
+        "angle_rad": 2.220446049250313e-16,
+        "socket_gap_m": 1.1102230246251565e-16,
+        "tip_gap_m": 8.881784197001252e-16,
+        "actual_position_m": 0.0,
+        "native_position_m": 0.0,
+        "actual_forward": 2.220446049250313e-16,
+        "native_forward": 2.220446049250313e-16,
+        "actual_tip_m": 8.881784197001252e-16,
+        "native_tip_m": 8.881784197001252e-16,
+        "rawGLB_native_FK": 8.666619777386586e-08,
+        "rawGLB_native_quaternions": 2.4667657361199247e-08
+      },
+      "nativeOracleMaxWitness": {
+        "variant": "control70",
+        "scenario": "mid",
+        "sample_id": 87,
+        "time_s": 0.30000000000000004,
+        "sample_kind": "sample",
+        "shot_age_s": 5.551115123125783e-17,
+        "shot_weight": 7.919302844717607e-45,
+        "residual": 8.666619777386586e-08
+      },
+      "summaries": [
+        {
+          "variant": "control70",
+          "scenario": "default",
+          "population": "unpaused-shoot-stream",
+          "rows": 294,
+          "manualFx": 0,
+          "sourceAimToFire": 29,
+          "sourceFlashAge": 75
+        },
+        {
+          "variant": "control70",
+          "scenario": "early",
+          "population": "unpaused-shoot-stream",
+          "rows": 245,
+          "manualFx": 0,
+          "sourceAimToFire": 17,
+          "sourceFlashAge": 53
+        },
+        {
+          "variant": "control70",
+          "scenario": "mid",
+          "population": "unpaused-shoot-stream",
+          "rows": 270,
+          "manualFx": 0,
+          "sourceAimToFire": 15,
+          "sourceFlashAge": 54
+        },
+        {
+          "variant": "control70",
+          "scenario": "late",
+          "population": "unpaused-shoot-stream",
+          "rows": 370,
+          "manualFx": 0,
+          "sourceAimToFire": 30,
+          "sourceFlashAge": 99
+        },
+        {
+          "variant": "control70",
+          "scenario": "shifted",
+          "population": "unpaused-shoot-stream",
+          "rows": 268,
+          "manualFx": 0,
+          "sourceAimToFire": 30,
+          "sourceFlashAge": 76
+        },
+        {
+          "variant": "control70",
+          "scenario": "run-loop",
+          "population": "unpaused-shoot-stream",
+          "rows": 373,
+          "manualFx": 0,
+          "sourceAimToFire": 32,
+          "sourceFlashAge": 77
+        },
+        {
+          "variant": "control70",
+          "scenario": "rapid",
+          "population": "unpaused-shoot-stream",
+          "rows": 312,
+          "manualFx": 0,
+          "sourceAimToFire": 18,
+          "sourceFlashAge": 57
+        },
+        {
+          "variant": "control70",
+          "scenario": "recursive",
+          "population": "unpaused-shoot-stream",
+          "rows": 331,
+          "manualFx": 0,
+          "sourceAimToFire": 15,
+          "sourceFlashAge": 57
+        },
+        {
+          "variant": "control70",
+          "scenario": "equal-time",
+          "population": "unpaused-shoot-stream",
+          "rows": 333,
+          "manualFx": 0,
+          "sourceAimToFire": 32,
+          "sourceFlashAge": 76
+        },
+        {
+          "variant": "control70",
+          "scenario": "gap",
+          "population": "unpaused-shoot-stream",
+          "rows": 413,
+          "manualFx": 0,
+          "sourceAimToFire": 30,
+          "sourceFlashAge": 100
+        },
+        {
+          "variant": "control70",
+          "scenario": "manual-pause-fx",
+          "population": "manual-wall-paused",
+          "rows": 632,
+          "manualFx": 167,
+          "sourceAimToFire": 12,
+          "sourceFlashAge": 53
+        },
+        {
+          "variant": "short74",
+          "scenario": "default",
+          "population": "unpaused-shoot-stream",
+          "rows": 294,
+          "manualFx": 0,
+          "sourceAimToFire": 29,
+          "sourceFlashAge": 75
+        },
+        {
+          "variant": "short74",
+          "scenario": "early",
+          "population": "unpaused-shoot-stream",
+          "rows": 245,
+          "manualFx": 0,
+          "sourceAimToFire": 17,
+          "sourceFlashAge": 53
+        },
+        {
+          "variant": "short74",
+          "scenario": "mid",
+          "population": "unpaused-shoot-stream",
+          "rows": 270,
+          "manualFx": 0,
+          "sourceAimToFire": 15,
+          "sourceFlashAge": 54
+        },
+        {
+          "variant": "short74",
+          "scenario": "late",
+          "population": "unpaused-shoot-stream",
+          "rows": 370,
+          "manualFx": 0,
+          "sourceAimToFire": 30,
+          "sourceFlashAge": 99
+        },
+        {
+          "variant": "short74",
+          "scenario": "shifted",
+          "population": "unpaused-shoot-stream",
+          "rows": 268,
+          "manualFx": 0,
+          "sourceAimToFire": 30,
+          "sourceFlashAge": 76
+        },
+        {
+          "variant": "short74",
+          "scenario": "run-loop",
+          "population": "unpaused-shoot-stream",
+          "rows": 373,
+          "manualFx": 0,
+          "sourceAimToFire": 32,
+          "sourceFlashAge": 77
+        },
+        {
+          "variant": "short74",
+          "scenario": "rapid",
+          "population": "unpaused-shoot-stream",
+          "rows": 312,
+          "manualFx": 0,
+          "sourceAimToFire": 18,
+          "sourceFlashAge": 57
+        },
+        {
+          "variant": "short74",
+          "scenario": "recursive",
+          "population": "unpaused-shoot-stream",
+          "rows": 331,
+          "manualFx": 0,
+          "sourceAimToFire": 15,
+          "sourceFlashAge": 57
+        },
+        {
+          "variant": "short74",
+          "scenario": "equal-time",
+          "population": "unpaused-shoot-stream",
+          "rows": 333,
+          "manualFx": 0,
+          "sourceAimToFire": 32,
+          "sourceFlashAge": 76
+        },
+        {
+          "variant": "short74",
+          "scenario": "gap",
+          "population": "unpaused-shoot-stream",
+          "rows": 413,
+          "manualFx": 0,
+          "sourceAimToFire": 30,
+          "sourceFlashAge": 100
+        },
+        {
+          "variant": "short74",
+          "scenario": "manual-pause-fx",
+          "population": "manual-wall-paused",
+          "rows": 632,
+          "manualFx": 167,
+          "sourceAimToFire": 12,
+          "sourceFlashAge": 53
+        }
+      ]
+    },
+    "cues": {
+      "count": 322,
+      "statusCounts": {
+        "REACHABLE_ANNOTATION_ONLY": 188,
+        "SUPERSEDED_BEFORE_CUE": 132,
+        "TIE_NOT_DISPATCHED": 2
+      },
+      "ties": [
+        {
+          "variant": "control70",
+          "scenario": "mid",
+          "event_index": 0,
+          "cue": "aim-start",
+          "source_age_s": 0.13,
+          "scheduled_time_s": 0.30000000000000004,
+          "next_trigger_s": 0.3,
+          "delta_to_next_s": 5.551115123125783e-17,
+          "status": "TIE_NOT_DISPATCHED",
+          "tie_kind": "NEAR_EQUAL_DOUBLE",
+          "dispatched": false
+        },
+        {
+          "variant": "short74",
+          "scenario": "mid",
+          "event_index": 0,
+          "cue": "aim-start",
+          "source_age_s": 0.13,
+          "scheduled_time_s": 0.30000000000000004,
+          "next_trigger_s": 0.3,
+          "delta_to_next_s": 5.551115123125783e-17,
+          "status": "TIE_NOT_DISPATCHED",
+          "tie_kind": "NEAR_EQUAL_DOUBLE",
+          "dispatched": false
+        }
+      ],
+      "distinctNearDoubleGridPairs": 40
+    },
+    "trajectories": {
+      "rows": 3841,
+      "maxResidual": 2.0990154059319366e-16
+    },
+    "rates": {
+      "intervals": 5346,
+      "maxResidual": 7.238654120556021e-14,
+      "witnesses": [
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 1.3295682873221855,
+          "recordId": 123,
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.42916666666666664,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.7100124893854473,
+          "recordId": 123,
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.42916666666666664,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 3.158786440465122,
+          "recordId": 123,
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.42916666666666664,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 6.889351881181654,
+          "recordId": "default:51->52",
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.19583333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 10.628461890178476,
+          "recordId": "default:271->272",
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.9791666666666666,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "default:52->53",
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 0.2750957915936285,
+          "recordId": 60,
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.2125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.15060694996996576,
+          "recordId": 60,
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.2125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 0.6961798635538996,
+          "recordId": 60,
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.2125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 9.472140889901533,
+          "recordId": "early:78->82",
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.2833333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 10.384490230015052,
+          "recordId": "early:78->82",
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.2833333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "early:52->56",
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 0.8525101138785487,
+          "recordId": 94,
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.3208333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.47584851707355175,
+          "recordId": 94,
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.3208333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 2.116627015189784,
+          "recordId": 94,
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.3208333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 6.889351881181654,
+          "recordId": "mid:51->52",
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.19583333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 8.075443089958851,
+          "recordId": "mid:52->53",
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "mid:52->53",
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 0.26658492857458904,
+          "recordId": 192,
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.72,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.1447734081888185,
+          "recordId": 192,
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.72,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 0.6736193460155158,
+          "recordId": 192,
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.72,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 7.1032604427237676,
+          "recordId": "late:222->224",
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.8041666666666667,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 10.205962965518907,
+          "recordId": "late:222->224",
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.8041666666666667,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "late:52->53",
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 0.916333929100678,
+          "recordId": 97,
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3208333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.5014887839014951,
+          "recordId": 97,
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3208333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 2.25702828718667,
+          "recordId": 97,
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3208333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 6.411426638348181,
+          "recordId": "shifted:31->32",
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.11666666666666667,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666666
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 8.469383774248215,
+          "recordId": "shifted:25->26",
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.09166666666666666,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666666
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 5.960709563503461,
+          "recordId": "shifted:22->23",
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.07916666666666666,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666666
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 0.6808503731794704,
+          "recordId": 204,
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.7625,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.3718857422862104,
+          "recordId": 203,
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.7583333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 1.698581538901015,
+          "recordId": 204,
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.7625,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 12.787486386169464,
+          "recordId": "run-loop:129->130",
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.5208333333333334,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666763
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 19.66139258064345,
+          "recordId": "run-loop:128->129",
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.5166666666666666,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 6.014333876347618,
+          "recordId": "run-loop:351->352",
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 1.2958333333333334,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 0.5269851126361078,
+          "recordId": 109,
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.3958333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.34282010172236926,
+          "recordId": 108,
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.39166666666666666,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 1.3716267638973445,
+          "recordId": 109,
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.3958333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 7.307326246044923,
+          "recordId": "rapid:138->142",
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.4708333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 11.650255223284159,
+          "recordId": "rapid:85->91",
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.3416666666666667,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 5.982281181800074,
+          "recordId": "rapid:81->82",
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.325,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666707
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 1.0850543355445297,
+          "recordId": 133,
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.4708333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.6105202323390968,
+          "recordId": 132,
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.4666666666666667,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 2.6606164836448483,
+          "recordId": 133,
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.4708333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 7.6788755882651,
+          "recordId": "recursive:87->88",
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.35,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 12.332650530600434,
+          "recordId": "recursive:308->309",
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 1.0208333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 5.982281181800074,
+          "recordId": "recursive:81->82",
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.325,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666707
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 1.2899482548825922,
+          "recordId": 150,
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.55,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0.6914523277872622,
+          "recordId": 150,
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.55,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 3.0772048903710956,
+          "recordId": 150,
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.55,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 7.6788755882651,
+          "recordId": "equal-time:87->88",
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.35,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 12.562151388580874,
+          "recordId": "equal-time:310->311",
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 1.1041666666666667,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 5.982281181800074,
+          "recordId": "equal-time:81->82",
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.325,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666707
+        },
+        {
+          "variant": "control70",
+          "measure": "maxAngleRad",
+          "value": 0,
+          "recordId": 0,
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketGapM",
+          "value": 0,
+          "recordId": 0,
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxTipGapM",
+          "value": 0,
+          "recordId": 0,
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "control70",
+          "measure": "maxSocketRateMPerS",
+          "value": 7.67887683274442,
+          "recordId": "gap:254->255",
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0.95,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 11.931346707605654,
+          "recordId": "gap:253->254",
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0.9458333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "control70",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "gap:52->53",
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 1.3268378680190684,
+          "recordId": 122,
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.425,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.7089727591618555,
+          "recordId": 122,
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.425,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 3.1531819354869466,
+          "recordId": 122,
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.425,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 10.704197060332977,
+          "recordId": "default:127->128",
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.45,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666707
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 13.22404652519352,
+          "recordId": "default:126->127",
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.4458333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "default:52->53",
+          "scenario": "default",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 0.2657480217780689,
+          "recordId": 59,
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.20833333333333334,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.14480461930167796,
+          "recordId": 59,
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.20833333333333334,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 0.6721639916917862,
+          "recordId": 59,
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.20833333333333334,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 8.188568926668786,
+          "recordId": "early:74->75",
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.26666666666666666,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 9.418242445111018,
+          "recordId": "early:74->75",
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.26666666666666666,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "early:52->56",
+          "scenario": "early",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 0.8126037104827653,
+          "recordId": 92,
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.3125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.45833107602976525,
+          "recordId": 92,
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.3125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 2.0244878884071817,
+          "recordId": 92,
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.3125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 9.682669438979579,
+          "recordId": "mid:96->97",
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.3333333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 11.853988212963449,
+          "recordId": "mid:96->97",
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.3333333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "mid:52->53",
+          "scenario": "mid",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 0.26658492857458904,
+          "recordId": 192,
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.72,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.1447734081888185,
+          "recordId": 192,
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.72,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 0.6736193460155158,
+          "recordId": 192,
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.72,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 7.206807885276541,
+          "recordId": "late:214->215",
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.7791666666666667,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 9.561883657886046,
+          "recordId": "late:215->216",
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.7833333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "late:52->53",
+          "scenario": "late",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 0.8766543132520057,
+          "recordId": 95,
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.48383428904165876,
+          "recordId": 95,
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 2.1662214106150928,
+          "recordId": 95,
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3125,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 10.280714736180588,
+          "recordId": "shifted:99->100",
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3333333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 12.368416042825274,
+          "recordId": "shifted:99->100",
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3333333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.86979993398603,
+          "recordId": "shifted:100->101",
+          "scenario": "shifted",
+          "seam": null,
+          "timeSeconds": 0.3375,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666707
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 0.5961857158576134,
+          "recordId": 194,
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.73,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.3380071918504444,
+          "recordId": 194,
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.73,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 1.4982446614753655,
+          "recordId": 194,
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.73,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 12.787486386169464,
+          "recordId": "run-loop:129->130",
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.5208333333333334,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666763
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 19.66139258064345,
+          "recordId": "run-loop:128->129",
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.5166666666666666,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 8.168916640917644,
+          "recordId": "run-loop:205->206",
+          "scenario": "run-loop",
+          "seam": null,
+          "timeSeconds": 0.7708333333333334,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666763
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 0.4125561287998818,
+          "recordId": 108,
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.39166666666666666,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.2708359744707775,
+          "recordId": 108,
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.39166666666666666,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 1.080564148975355,
+          "recordId": 108,
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.39166666666666666,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 7.361841654168726,
+          "recordId": "rapid:130->131",
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.45,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666707
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 11.597902090581385,
+          "recordId": "rapid:85->91",
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.3416666666666667,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 5.982281181800074,
+          "recordId": "rapid:81->82",
+          "scenario": "rapid",
+          "seam": null,
+          "timeSeconds": 0.325,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666707
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 1.0536883133066375,
+          "recordId": 133,
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.4708333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.595270127656579,
+          "recordId": 133,
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.4708333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 2.5919563770180734,
+          "recordId": 133,
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.4708333333333333,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 8.741797077392762,
+          "recordId": "recursive:107->108",
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.4125,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 12.332650530600434,
+          "recordId": "recursive:308->309",
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 1.0208333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 5.982281181800074,
+          "recordId": "recursive:81->82",
+          "scenario": "recursive",
+          "seam": null,
+          "timeSeconds": 0.325,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666707
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 1.2899482548825922,
+          "recordId": 150,
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.55,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0.6914523277872622,
+          "recordId": 150,
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.55,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 3.0772048903710956,
+          "recordId": 150,
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.55,
+          "kind": "command-after",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 9.450843759512882,
+          "recordId": "equal-time:160->161",
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.5791666666666666,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 12.562151388580874,
+          "recordId": "equal-time:310->311",
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 1.1041666666666667,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.461211746993714,
+          "recordId": "equal-time:162->163",
+          "scenario": "equal-time",
+          "seam": null,
+          "timeSeconds": 0.5875,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxAngleRad",
+          "value": 0,
+          "recordId": 0,
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketGapM",
+          "value": 0,
+          "recordId": 0,
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxTipGapM",
+          "value": 0,
+          "recordId": 0,
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0,
+          "kind": "sample",
+          "hSeconds": null,
+          "deltaSeconds": null
+        },
+        {
+          "variant": "short74",
+          "measure": "maxSocketRateMPerS",
+          "value": 7.67887683274442,
+          "recordId": "gap:254->255",
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0.95,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxArmRConfigurationRateRadPerS",
+          "value": 11.931346707605654,
+          "recordId": "gap:253->254",
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0.9458333333333333,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.004166666666666652
+        },
+        {
+          "variant": "short74",
+          "measure": "maxForearmRConfigurationRateRadPerS",
+          "value": 7.758404337738447,
+          "recordId": "gap:52->53",
+          "scenario": "gap",
+          "seam": null,
+          "timeSeconds": 0.2,
+          "kind": "uniform-grid-finite-interval",
+          "hSeconds": null,
+          "deltaSeconds": 0.00416666666666668
+        }
+      ],
+      "excludedTinyOrCommandRowsRemainRaw": 1052
+    },
+    "manual": {
+      "witnesses": [
+        {
+          "variant": "control70",
+          "sample_id": 112,
+          "time_s": 0.4,
+          "shot_age_s": 0.020000000000000018,
+          "angle_rad": 0.5124457332565212,
+          "source_flash_age_annotation": false,
+          "actual_fx_visible": true
+        },
+        {
+          "variant": "short74",
+          "sample_id": 112,
+          "time_s": 0.4,
+          "shot_age_s": 0.020000000000000018,
+          "angle_rad": 0.38101816474325817,
+          "source_flash_age_annotation": false,
+          "actual_fx_visible": true
+        }
+      ],
+      "rows": 1366,
+      "visibleFxRowsPerVariant": 167
+    }
+  },
+  "inputHashes": {
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/short-bridge-study.json": "3e24301d36b677bd2336c2499e9de3522e4fa0f7659865633b4d2572dc97c30a",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/single-rig-short-bridge-scenarios.json": "088fcdd154d79cfd00b82a1258345bffc93b5ed1743548cfebc7c8baa593272e",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/short-bridge-report.json": "99cc8cd4d2a19f5e06bf426176de88626e88b3816a44519525c4b5ed5ea5071b",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/run-velocity-carry-study.mjs": "c1ebb91027a31e8d339c8dd9c3d5891908b3ba5e032bcac93cdf5e5740442b77",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/run-single-rig-aim-cue.mjs": "aa66938ea2d78eaabdde60b8c26e2b427cf61ca66338660ebe0d63a562ec08cb",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/run-short-bridge-study.mjs": "b9ec5d6531afa58b9b1ff46b5890d7457dd8458b79c41e634e1637b30bf848d2",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/short-bridge-raw.csv.gz": "6da2e2da978219f1e427357ef0db9d6e76a9338cc5e7119270e77c433856fe2e",
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+  },
+  "utilityProvenance": {
+    "source": "04-Dev-Plan/qa/ST-22-73/reviewer/review_raw.py",
+    "sha256": "2204f89077165d0f4e560fcab2715d51b64c4c6eaf83159e9926771e06c47c5d",
+    "reused": "raw GLB STEP/LINEAR/CUBICSPLINE sampler and FK only"
+  },
+  "limits": [
+    "No parameter search, scalar score, profile/winner/policy/runtime selection",
+    "Finite data support mixed gains and regressions; no C1/C2 or universal gain",
+    "Raw GLB native tinyweight residual preserved, not exactness",
+    "2m is a diagnostic guide, no target/range/miss/hit",
+    "Manual sourceAGE and actual FX remain separate",
+    "Model/preview DRAFT; art/contact/performance/real-device/human/G1 not verified"
+  ]
+}

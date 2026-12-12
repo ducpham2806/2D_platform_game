@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-10T15:59:51.447568+00:00",
+  "catalogExitCode": 7,
+  "error": "curl: (7) Failed to connect to 127.0.0.1 port 43110 after 0 ms: Could not connect to server",
+  "catalogStatus": "UNAVAILABLE_NOT_VERIFIED",
+  "publicMcp": "NOT_RETRIED_AFTER_ST64_APP_COULD_NOT_START",
+  "providerLoginCreditsJobs": "NOT_VERIFIED",
+  "generationSubmitted": false,
+  "purchaseMade": false
+}

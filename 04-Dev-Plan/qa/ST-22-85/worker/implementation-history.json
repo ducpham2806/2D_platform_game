@@ -1,0 +1,38 @@
+{
+  "status": "IMPLEMENTATION_HISTORY_NOT_SOURCE_ASSET_DEFECT",
+  "planCommittedBeforePosedMeasurements": true,
+  "initialBoundedPass": {
+    "subprocessExitCodes": [
+      0,
+      0
+    ],
+    "logicalRows": 45,
+    "BpyStates": 135,
+    "nativeStates": 45,
+    "allStaticClockCurveRollbackST84ControlsPassed": true,
+    "guardedFiles": 3577,
+    "guardUnchanged": true,
+    "sourceCodeSha256": {
+      "run.py": "2e6ccce7699afa1518f0e8bf3c8737b7fb7879baff64ed8ac0253c80862b26ea",
+      "bpy_probe.py": "529f42420df6b8052a68f3afb6e465577b7221b498fbc6ad22149659365f30e2",
+      "native.mjs": "8936c5977ccf8ee0934f9e82f44aaaa4c06598c8d631ff813d1e818e85404316",
+      "static-preflight/static_grid.py": "b68cfb821a934fa5685a871e7b2caf699811531897560dc00af5ca722525cea2",
+      "static-preflight/source-preflight.json": "0f1ba960a99b372b8c87855e26254df86d9e3e42c27cc85274c84ae8ae9d5840",
+      "static-preflight/static-grid.json": "293aaf8ab77aa1925b7e29da990872f076643c4aeca75c76d4805470302f47b4",
+      "static-preflight/static_bpy_preflight.py": "f00ee0abd68b779e49e7b5d94cdf10512bf2173d2942d61e581863d0807aea14",
+      "static-preflight/static-bpy-preflight.json": "bb3eb3e1cadc0ef4a1145772cc0c3c6508fcf11c650eb471b7d2c2ec29f4bbe3",
+      "static-preflight/method-proposal.md": "0633c15c1c602ec30df116dc2d6505c641ccba99632c2873029e543458f309de",
+      "static-preflight/phase1-pins.json": "e8ab6589426fd30126a53e8a348bea6885fc0b8be2525471c59e88a54118d6cd"
+    }
+  },
+  "preFreezeReductionCompletion": {
+    "change": "Added deterministic vertex/axis witness and lossless per-axis ordinal ties for summary maximum absolute components, using existing captured fixed-grid streams only. Added helper to portable runner.",
+    "additionalBackendEvaluations": 0,
+    "allPerRowNumericalMetricsDigestsClocksFixed3934MuzzleAlgebraByteEquivalentAsJsonValues": true,
+    "allPriorSummaryValuesUnchanged": true,
+    "backendCodeUnchanged": true,
+    "additionalGuardPinCompletion": "Pinned all six unchanged vendored method-review packet files; numerical/backends unchanged."
+  },
+  "extraGridOrPolicyExperiments": false,
+  "newSourceAssetRuntimeChange": false
+}

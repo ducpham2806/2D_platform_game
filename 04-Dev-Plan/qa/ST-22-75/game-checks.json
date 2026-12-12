@@ -1,0 +1,31 @@
+{
+  "baseCommit": "32bfe1c852cc42f5da10791691b3001a925258a3",
+  "tests": {
+    "passed": 895,
+    "files": 78
+  },
+  "checks": {
+    "test": {
+      "exitCode": 0,
+      "log": "checks/test.txt"
+    },
+    "lint": {
+      "exitCode": 0,
+      "log": "checks/lint.txt"
+    },
+    "format-check": {
+      "exitCode": 0,
+      "log": "checks/format-check.txt"
+    },
+    "build": {
+      "exitCode": 0,
+      "log": "checks/build.txt"
+    },
+    "assets-check": {
+      "exitCode": 0,
+      "log": "checks/assets-check.txt"
+    }
+  },
+  "runtimeChanged": false,
+  "note": "Existing game checks; standalone review room has separate fresh browser verification. No CI or human acceptance claim."
+}

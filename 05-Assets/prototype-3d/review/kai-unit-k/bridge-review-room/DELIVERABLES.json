@@ -1,0 +1,12 @@
+{
+  "story": "ST-22-75",
+  "status": "DRAFT_SELF_CHECK_PENDING_INDEPENDENT_REVIEW",
+  "files": {
+    "README.md": "c9eed6e03bb7dc590e84f3248dba344d6d2f5f75dc09d05df4ffed8de28ed6e8",
+    "app.mjs": "fc0c646f0ea46d9bc006e82ebd59d8de242a4962ac41a29a86b0293b14e1d54a",
+    "build-review-room.mjs": "7805a38b5bbfc3343f7de91f9b0cef3fd37693f7ba5cc6d778b46e33e38ed5fc",
+    "index.html": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+    "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+    "style.css": "7073ec0d834cba8d3af1b0b482f3c0a2e49f0be1bbc264e57bf4b75ea98218ba"
+  }
+}

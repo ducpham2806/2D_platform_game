@@ -1,0 +1,21 @@
+{
+  "status": "MOTION_QUALITY_ADVISORY_DRAFT_ASSET_UNCHANGED",
+  "sourceSha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "candidateSha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f",
+  "runtimeKaiSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+  "rendererSha256": "f64c0e61c0f9352638ad9de5e33211765d2d27b0e9f1e94121916c04ebeaa7d0",
+  "numericReviewerSha256": "94b34783349c2c749ccb840626b866c690e865a7f3147bad60b90402a4e18320",
+  "mediaVerifierSha256": "8596cb443825e86839f615ce0d456bb9d977ea53864c24f64aeb6d9d1b86dfa3",
+  "plotScriptSha256": "a5dc098a3eab7cc099204a0b92bfdbccebd8457b223173dbb4f353c33d20e0ba",
+  "uiBuilderSha256": "52d5dda09a2bfdb6c6b9fcdce0e951c25ccdb32919eb8682018fe05e6ad8bdb0",
+  "uiVerifierSha256": "2e465d0a0e8a74b7076d010d29c21744dce64027f5411804f14548e265c4cd5b",
+  "technicalConsistencyChecks": 16,
+  "videos": 2,
+  "decodedFrames": 1758,
+  "sampledSequenceSheets": 4,
+  "limits": [
+    "No new animation/model authored",
+    "Sampled sequence/decoded-frame viewing, not continuous-video human signoff",
+    "No artistic threshold, contact, blend, runtime, concept or G1 acceptance"
+  ]
+}

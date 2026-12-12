@@ -1,0 +1,827 @@
+{
+  "blender": "4.3.2",
+  "embeddedPython": "3.13.5",
+  "gltfExporterVersion": [
+    4,
+    3,
+    47
+  ],
+  "registration": "ALREADY_REGISTERED",
+  "exportOperatorInvocations": 0,
+  "checkedProposedOptions": [
+    "export_format",
+    "use_selection",
+    "export_cameras",
+    "export_lights",
+    "export_yup",
+    "export_apply",
+    "export_extras",
+    "export_skins",
+    "export_def_bones",
+    "export_all_influences",
+    "export_animations",
+    "export_animation_mode",
+    "export_nla_strips_merged_animation_name",
+    "export_force_sampling",
+    "export_frame_range",
+    "export_frame_step",
+    "export_optimize_animation_size",
+    "export_attributes",
+    "export_materials"
+  ],
+  "properties": {
+    "filepath": {
+      "type": "STRING",
+      "readonly": false,
+      "description": "Filepath used for exporting the file",
+      "default": ""
+    },
+    "check_existing": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Check and warn on overwriting existing files",
+      "default": true
+    },
+    "export_import_convert_lighting_mode": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "Optional backwards compatibility for non-standard render engines. Applies to lights",
+      "items": [
+        {
+          "id": "SPEC",
+          "description": "Physically-based glTF lighting units (cd, lx, nt)"
+        },
+        {
+          "id": "COMPAT",
+          "description": "Non-physical, unitless lighting. Useful when exposure controls are not available"
+        },
+        {
+          "id": "RAW",
+          "description": "Blender lighting strengths with no conversion"
+        }
+      ],
+      "default": "SPEC"
+    },
+    "gltf_export_id": {
+      "type": "STRING",
+      "readonly": false,
+      "description": "Identifier of caller (in case of add-on calling this exporter). Can be useful in case of Extension added by other add-ons",
+      "default": ""
+    },
+    "export_use_gltfpack": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Use gltfpack to simplify the mesh and/or compress its textures",
+      "default": false
+    },
+    "export_gltfpack_tc": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Convert all textures to KTX2 with BasisU supercompression",
+      "default": true
+    },
+    "export_gltfpack_tq": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Texture encoding quality",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 10
+    },
+    "export_gltfpack_si": {
+      "type": "FLOAT",
+      "readonly": false,
+      "description": "Simplify meshes targeting triangle count ratio",
+      "default": 1.0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "export_gltfpack_sa": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Aggressively simplify to the target ratio disregarding quality",
+      "default": false
+    },
+    "export_gltfpack_slb": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Lock border vertices during simplification to avoid gaps on connected meshes",
+      "default": false
+    },
+    "export_gltfpack_vp": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Use N-bit quantization for positions",
+      "default": 14,
+      "minimum": 1,
+      "maximum": 16
+    },
+    "export_gltfpack_vt": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Use N-bit quantization for texture coordinates",
+      "default": 12,
+      "minimum": 1,
+      "maximum": 16
+    },
+    "export_gltfpack_vn": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Use N-bit quantization for normals and tangents",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 16
+    },
+    "export_gltfpack_vc": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Use N-bit quantization for colors",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 16
+    },
+    "export_gltfpack_vpi": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "Type to use for vertex position attributes",
+      "items": [
+        {
+          "id": "Integer",
+          "description": "Use integer attributes for positions"
+        },
+        {
+          "id": "Normalized",
+          "description": "Use normalized attributes for positions"
+        },
+        {
+          "id": "Floating-point",
+          "description": "Use floating-point attributes for positions"
+        }
+      ],
+      "default": "Integer"
+    },
+    "export_gltfpack_noq": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Disable quantization; produces much larger glTF files with no extensions",
+      "default": true
+    },
+    "export_format": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "Output format. Binary is most efficient, but JSON may be easier to edit later",
+      "items": [
+        {
+          "id": "GLB",
+          "description": "Exports a single file, with all data packed in binary form. Most efficient and portable, but more difficult to edit later"
+        },
+        {
+          "id": "GLTF_SEPARATE",
+          "description": "Exports multiple files, with separate JSON, binary and texture data. Easiest to edit later"
+        }
+      ],
+      "enumResolution": "Installed get_format_items callback; RNA enum_items is empty for this dynamic property",
+      "defaultResolution": "NOT_RESOLVED_NO_OPERATOR_INSTANCE; installed class declares raw default index0"
+    },
+    "ui_tab": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "Export setting categories",
+      "items": [
+        {
+          "id": "GENERAL",
+          "description": "General settings"
+        },
+        {
+          "id": "MESHES",
+          "description": "Mesh settings"
+        },
+        {
+          "id": "OBJECTS",
+          "description": "Object settings"
+        },
+        {
+          "id": "ANIMATION",
+          "description": "Animation settings"
+        }
+      ],
+      "default": "GENERAL"
+    },
+    "export_copyright": {
+      "type": "STRING",
+      "readonly": false,
+      "description": "Legal rights and conditions for the model",
+      "default": ""
+    },
+    "export_image_format": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "Output format for images. PNG is lossless and generally preferred, but JPEG might be preferable for web applications due to the smaller file size. Alternatively they can be omitted if they are not needed",
+      "items": [
+        {
+          "id": "AUTO",
+          "description": "Save PNGs as PNGs, JPEGs as JPEGs, WebPs as WebPs. For other formats, use PNG"
+        },
+        {
+          "id": "JPEG",
+          "description": "Save images as JPEGs. (Images that need alpha are saved as PNGs though.) Be aware of a possible loss in quality"
+        },
+        {
+          "id": "WEBP",
+          "description": "Save images as WebPs as main image (no fallback)"
+        },
+        {
+          "id": "NONE",
+          "description": "Don't export images"
+        }
+      ],
+      "default": "AUTO"
+    },
+    "export_image_add_webp": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Creates WebP textures for every texture. For already WebP textures, nothing happens",
+      "default": false
+    },
+    "export_image_webp_fallback": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "For all WebP textures, create a PNG fallback texture",
+      "default": false
+    },
+    "export_texture_dir": {
+      "type": "STRING",
+      "readonly": false,
+      "description": "Folder to place texture files in. Relative to the .gltf file",
+      "default": ""
+    },
+    "export_jpeg_quality": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Quality of JPEG export",
+      "default": 75,
+      "minimum": 0,
+      "maximum": 100
+    },
+    "export_image_quality": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Quality of image export",
+      "default": 75,
+      "minimum": 0,
+      "maximum": 100
+    },
+    "export_keep_originals": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Keep original textures files if possible. WARNING: if you use more than one texture, where pbr standard requires only one, only one texture will be used. This can lead to unexpected results",
+      "default": false
+    },
+    "export_texcoords": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export UVs (texture coordinates) with meshes",
+      "default": true
+    },
+    "export_normals": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export vertex normals with meshes",
+      "default": true
+    },
+    "export_gn_mesh": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export Geometry nodes instance meshes",
+      "default": false
+    },
+    "export_draco_mesh_compression_enable": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Compress mesh using Draco",
+      "default": false
+    },
+    "export_draco_mesh_compression_level": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Compression level (0 = most speed, 6 = most compression, higher values currently not supported)",
+      "default": 6,
+      "minimum": 0,
+      "maximum": 10
+    },
+    "export_draco_position_quantization": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Quantization bits for position values (0 = no quantization)",
+      "default": 14,
+      "minimum": 0,
+      "maximum": 30
+    },
+    "export_draco_normal_quantization": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Quantization bits for normal values (0 = no quantization)",
+      "default": 10,
+      "minimum": 0,
+      "maximum": 30
+    },
+    "export_draco_texcoord_quantization": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Quantization bits for texture coordinate values (0 = no quantization)",
+      "default": 12,
+      "minimum": 0,
+      "maximum": 30
+    },
+    "export_draco_color_quantization": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Quantization bits for color values (0 = no quantization)",
+      "default": 10,
+      "minimum": 0,
+      "maximum": 30
+    },
+    "export_draco_generic_quantization": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Quantization bits for generic values like weights or joints (0 = no quantization)",
+      "default": 12,
+      "minimum": 0,
+      "maximum": 30
+    },
+    "export_tangents": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export vertex tangents with meshes",
+      "default": false
+    },
+    "export_materials": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "Export materials",
+      "items": [
+        {
+          "id": "EXPORT",
+          "description": "Export all materials used by included objects"
+        },
+        {
+          "id": "PLACEHOLDER",
+          "description": "Do not export materials, but write multiple primitive groups per mesh, keeping material slot information"
+        },
+        {
+          "id": "NONE",
+          "description": "Do not export materials, and combine mesh primitive groups, losing material slot information"
+        }
+      ],
+      "default": "EXPORT"
+    },
+    "export_unused_images": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export images not assigned to any material",
+      "default": false
+    },
+    "export_unused_textures": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export image texture nodes not assigned to any material. This feature is not standard and needs an external extension to be included in the glTF file",
+      "default": false
+    },
+    "export_vertex_color": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "How to export vertex color",
+      "items": [
+        {
+          "id": "MATERIAL",
+          "description": "Export vertex color when used by material"
+        },
+        {
+          "id": "ACTIVE",
+          "description": "Export active vertex color"
+        },
+        {
+          "id": "NONE",
+          "description": "Do not export vertex color"
+        }
+      ],
+      "default": "MATERIAL"
+    },
+    "export_all_vertex_colors": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export all vertex colors, even if not used by any material. If no Vertex Color is used in the mesh materials, a fake COLOR_0 will be created, in order to keep material unchanged",
+      "default": true
+    },
+    "export_active_vertex_color_when_no_material": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "When there is no material on object, export active vertex color",
+      "default": true
+    },
+    "export_attributes": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export Attributes (when starting with underscore)",
+      "default": false
+    },
+    "use_mesh_edges": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export loose edges as lines, using the material from the first material slot",
+      "default": false
+    },
+    "use_mesh_vertices": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export loose points as glTF points, using the material from the first material slot",
+      "default": false
+    },
+    "export_cameras": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export cameras",
+      "default": false
+    },
+    "use_selection": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export selected objects only",
+      "default": false
+    },
+    "use_visible": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export visible objects only",
+      "default": false
+    },
+    "use_renderable": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export renderable objects only",
+      "default": false
+    },
+    "use_active_collection_with_nested": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Include active collection and nested collections",
+      "default": true
+    },
+    "use_active_collection": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export objects in the active collection only",
+      "default": false
+    },
+    "use_active_scene": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export active scene only",
+      "default": false
+    },
+    "collection": {
+      "type": "STRING",
+      "readonly": false,
+      "description": "Export only objects from this collection (and its children)",
+      "default": ""
+    },
+    "at_collection_center": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export at Collection center of mass of root objects of the collection",
+      "default": false
+    },
+    "export_extras": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export custom properties as glTF extras",
+      "default": false
+    },
+    "export_yup": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export using glTF convention, +Y up",
+      "default": true
+    },
+    "export_apply": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Apply modifiers (excluding Armatures) to mesh objects -WARNING: prevents exporting shape keys",
+      "default": false
+    },
+    "export_shared_accessors": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export Primitives using shared accessors for attributes",
+      "default": false
+    },
+    "export_animations": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Exports active actions and NLA tracks as glTF animations",
+      "default": true
+    },
+    "export_frame_range": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Clips animations to selected playback range",
+      "default": false
+    },
+    "export_frame_step": {
+      "type": "INT",
+      "readonly": false,
+      "description": "How often to evaluate animated values (in frames)",
+      "default": 1,
+      "minimum": 1,
+      "maximum": 120
+    },
+    "export_force_sampling": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Apply sampling to all animations",
+      "default": true
+    },
+    "export_pointer_animation": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export material, Light & Camera animation as Animation Pointer. Available only for baked animation mode 'NLA Tracks' and 'Scene'",
+      "default": false
+    },
+    "export_animation_mode": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "Export Animation mode",
+      "items": [
+        {
+          "id": "ACTIONS",
+          "description": "Export actions (actives and on NLA tracks) as separate animations"
+        },
+        {
+          "id": "ACTIVE_ACTIONS",
+          "description": "All the currently assigned actions become one glTF animation"
+        },
+        {
+          "id": "BROADCAST",
+          "description": "Broadcast all compatible actions to all objects. Animated objects will get all actions compatible with them, others will get no animation at all"
+        },
+        {
+          "id": "NLA_TRACKS",
+          "description": "Export individual NLA Tracks as separate animation"
+        },
+        {
+          "id": "SCENE",
+          "description": "Export baked scene as a single animation"
+        }
+      ],
+      "default": "ACTIONS"
+    },
+    "export_nla_strips_merged_animation_name": {
+      "type": "STRING",
+      "readonly": false,
+      "description": "Name of single glTF animation to be exported",
+      "default": "Animation"
+    },
+    "export_def_bones": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export Deformation bones only",
+      "default": false
+    },
+    "export_hierarchy_flatten_bones": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Flatten Bone Hierarchy. Useful in case of non decomposable transformation matrix",
+      "default": false
+    },
+    "export_hierarchy_flatten_objs": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Flatten Object Hierarchy. Useful in case of non decomposable transformation matrix",
+      "default": false
+    },
+    "export_armature_object_remove": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Remove Armature object if possible. If Armature has multiple root bones, object will not be removed",
+      "default": false
+    },
+    "export_leaf_bone": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Append a final bone to the end of each chain to specify last bone length (use this when you intend to edit the armature from exported data)",
+      "default": false
+    },
+    "export_optimize_animation_size": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Reduce exported file size by removing duplicate keyframes",
+      "default": true
+    },
+    "export_optimize_animation_keep_anim_armature": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "If all keyframes are identical in a rig, force keeping the minimal animation. When off, all possible channels for the bones will be exported, even if empty (minimal animation, 2 keyframes)",
+      "default": true
+    },
+    "export_optimize_animation_keep_anim_object": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "If all keyframes are identical for object transformations, force keeping the minimal animation",
+      "default": false
+    },
+    "export_optimize_disable_viewport": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "When exporting animations, disable viewport for other objects, for performance",
+      "default": false
+    },
+    "export_negative_frame": {
+      "type": "ENUM",
+      "readonly": false,
+      "description": "Negative Frames are slid or cropped",
+      "items": [
+        {
+          "id": "SLIDE",
+          "description": "Slide animation to start at frame 0"
+        },
+        {
+          "id": "CROP",
+          "description": "Keep only frames above frame 0"
+        }
+      ],
+      "default": "SLIDE"
+    },
+    "export_anim_slide_to_zero": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Set all glTF animation starting at 0.0s. Can be useful for looping animations",
+      "default": false
+    },
+    "export_bake_animation": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Force exporting animation on every object. Can be useful when using constraints or driver. Also useful when exporting only selection",
+      "default": false
+    },
+    "export_anim_single_armature": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export all actions, bound to a single armature. WARNING: Option does not support exports including multiple armatures",
+      "default": true
+    },
+    "export_reset_pose_bones": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Reset pose bones between each action exported. This is needed when some bones are not keyed on some animations",
+      "default": true
+    },
+    "export_current_frame": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export the scene in the current animation frame. When off, frame 0 is used as rest transformations for objects",
+      "default": false
+    },
+    "export_rest_position_armature": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export armatures using rest position as joints' rest pose. When off, current frame pose is used as rest pose",
+      "default": true
+    },
+    "export_anim_scene_split_object": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export Scene as seen in Viewport, But split animation by Object",
+      "default": true
+    },
+    "export_skins": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export skinning (armature) data",
+      "default": true
+    },
+    "export_influence_nb": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Choose how many Bone influences to export",
+      "default": 4,
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "export_all_influences": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Allow export of all joint vertex influences. Models may appear incorrectly in many viewers",
+      "default": false
+    },
+    "export_morph": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export shape keys (morph targets)",
+      "default": true
+    },
+    "export_morph_normal": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export vertex normals with shape keys (morph targets)",
+      "default": true
+    },
+    "export_morph_tangent": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export vertex tangents with shape keys (morph targets)",
+      "default": false
+    },
+    "export_morph_animation": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export shape keys animations (morph targets)",
+      "default": true
+    },
+    "export_morph_reset_sk_data": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Reset shape keys between each action exported. This is needed when some SK channels are not keyed on some animations",
+      "default": true
+    },
+    "export_lights": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export directional, point, and spot lights. Uses \"KHR_lights_punctual\" glTF extension",
+      "default": false
+    },
+    "export_try_sparse_sk": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Try using Sparse Accessor if it saves space",
+      "default": true
+    },
+    "export_try_omit_sparse_sk": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Omitting Sparse Accessor if data is empty",
+      "default": false
+    },
+    "export_gpu_instances": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export using EXT_mesh_gpu_instancing. Limited to children of a given Empty. Multiple materials might be omitted",
+      "default": false
+    },
+    "export_action_filter": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Filter Actions to be exported",
+      "default": false
+    },
+    "export_convert_animation_pointer": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export TRS and weights as Animation Pointer. Using KHR_animation_pointer extension",
+      "default": false
+    },
+    "export_nla_strips": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "When on, multiple actions become part of the same glTF animation if they're pushed onto NLA tracks with the same name. When off, all the currently assigned actions become one glTF animation",
+      "default": true
+    },
+    "export_original_specular": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export original glTF PBR Specular, instead of Blender Principled Shader Specular",
+      "default": false
+    },
+    "will_save_settings": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Store glTF export settings in the Blender project",
+      "default": false
+    },
+    "export_hierarchy_full_collections": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export full hierarchy, including intermediate collections",
+      "default": false
+    },
+    "export_extra_animations": {
+      "type": "BOOLEAN",
+      "readonly": false,
+      "description": "Export additional animationsThis feature is not standard and needs an external extension to be included in the glTF file",
+      "default": false
+    },
+    "export_loglevel": {
+      "type": "INT",
+      "readonly": false,
+      "description": "Log Level",
+      "default": -1,
+      "minimum": -2147483648,
+      "maximum": 2147483647
+    },
+    "filter_glob": {
+      "type": "STRING",
+      "readonly": false,
+      "description": "",
+      "default": "*.glb"
+    }
+  }
+}

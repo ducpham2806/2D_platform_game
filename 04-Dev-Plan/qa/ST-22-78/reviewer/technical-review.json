@@ -1,0 +1,82 @@
+{
+  "schema": "ST78_FRESH_REVIEWER_TECHNICAL_REVIEW_V1",
+  "reviewerRole": "Fresh same-AI studio_qa; not human feedback",
+  "status": "PASS_TECHNICAL_EVIDENCE_ONLY",
+  "technicalGroupCount": 9,
+  "technicalGroups": [
+    {
+      "id": "packet-and-pins",
+      "status": "PASS"
+    },
+    {
+      "id": "raw-idle-first-key-pose",
+      "status": "PASS"
+    },
+    {
+      "id": "raw-skin-and-framing",
+      "status": "PASS"
+    },
+    {
+      "id": "independent-camera-projection",
+      "status": "PASS"
+    },
+    {
+      "id": "fresh-browser-held-six-views",
+      "status": "PASS"
+    },
+    {
+      "id": "fresh-three-images",
+      "status": "PASS"
+    },
+    {
+      "id": "source-and-lifecycle-invariance",
+      "status": "PASS"
+    },
+    {
+      "id": "negative-guards-and-links",
+      "status": "PASS"
+    },
+    {
+      "id": "followup-boundaries-and77-preservation",
+      "status": "PASS"
+    }
+  ],
+  "rawEndpointMaxLocalResidual": 0,
+  "rawEndpointMaxWorldResidual": 0,
+  "rawSkinBoundsMaxResidual": 0,
+  "rawCameraMaxResidual": 0,
+  "rawProjectionMaxResidual": 1.3322676295501878e-15,
+  "rawQuaternionLengthResidual": 3.487399813373315e-8,
+  "liveViews": 6,
+  "freshImages": 3,
+  "sourceRigTotalClaim": "NOT_CLAIMED_SOURCE_TEMPLATE_RETAINED",
+  "followups": [
+    {
+      "id": "ART78-06-FOLLOWUP",
+      "mapsTo": "ART77-06",
+      "artAcceptance": "NOT_VERIFIED",
+      "sourceRecordStatusChanged": false
+    },
+    {
+      "id": "ART78-07-FOLLOWUP",
+      "mapsTo": "ART77-07",
+      "artAcceptance": "NOT_VERIFIED",
+      "sourceRecordStatusChanged": false
+    }
+  ],
+  "humanFeedbackCollected": false,
+  "modelArtAccepted": false,
+  "profileWinnerSelected": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "notVerified": [
+    "art/profile/model acceptance",
+    "neutral/Tpose/bindpose",
+    "full Idle curve quality",
+    "topology/contact/skin quality",
+    "main gameplay regression",
+    "performance/GPU/GC",
+    "real phone",
+    "provider/login/credit/jobs"
+  ],
+  "build": "No Vite build. Native ephemeral HTTP probe only."
+}

@@ -1,0 +1,1993 @@
+{
+  "version": 1,
+  "id": "kai-motion-library",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "motion-document",
+      "type": "document",
+      "title": "Phạm vi và review còn thiếu",
+      "data": {
+        "documentId": "unit-k-motion-library"
+      }
+    },
+    {
+      "id": "unit-k-motion-library",
+      "type": "asset",
+      "title": "8 clip nguồn phục hồi · NHÁP ĐÃ REVIEW NGUỒN",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "data": {
+        "assetId": "unit-k-motion-library",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-motion-run",
+      "type": "asset",
+      "title": "Run · nguồn phục hồi",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "data": {
+        "assetId": "unit-k-motion-run",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-motion-dash",
+      "type": "asset",
+      "title": "Dash · nguồn phục hồi",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "data": {
+        "assetId": "unit-k-motion-dash",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-motion-airland",
+      "type": "asset",
+      "title": "AirLand · tên clip gốc",
+      "description": "Review độc lập tính nguyên vẹn nguồn đã đạt; chất lượng animation/gameplay còn chờ. Không có Tripo mới hoặc nghiệm thu runtime.",
+      "data": {
+        "assetId": "unit-k-motion-airland",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "motion-builder",
+      "type": "file",
+      "title": "Assembler tương thích có điều kiện",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/assemble-motion.mjs"
+      }
+    },
+    {
+      "id": "motion-verifier",
+      "type": "file",
+      "title": "Tự kiểm bằng loader game",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/verify-motion.mjs"
+      }
+    },
+    {
+      "id": "motion-audit",
+      "type": "file",
+      "title": "Đối chiếu 454 mẫu",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/loader-audit.json"
+      }
+    },
+    {
+      "id": "motion-contact",
+      "type": "asset",
+      "title": "Đo đế chân trong nguồn",
+      "data": {
+        "assetId": "unit-k-motion-contact",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "motion-review",
+      "type": "file",
+      "title": "Review độc lập: topology, weights và hơn 3 triệu đỉnh",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-46/independent/review-report.json"
+      }
+    },
+    {
+      "id": "unit-k-clearance-model",
+      "type": "asset",
+      "title": "IK hai cặp chân/clip · BẢN SAO NHÁP",
+      "description": "Chỉ chỉnh Pose_Check trái/Jump phải; đã kiểm hữu hạn 1920 Hz và review ảnh. Sáu clip khác giữ nguyên; toàn thư viện/contact/gameplay chưa duyệt. Không phải Tripo mới.",
+      "data": {
+        "assetId": "unit-k-clearance-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-clearance-pose",
+      "type": "asset",
+      "title": "Pose_Check 1,3 s · so sánh nguồn/IK",
+      "description": "Trái nguồn, phải bản sao; cùng camera/root/mặt phẳng Y=0. Ảnh tĩnh để review, chưa chứng minh độ mượt hoặc collision game.",
+      "data": {
+        "assetId": "unit-k-clearance-pose",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-clearance-jump",
+      "type": "asset",
+      "title": "Jump 1/60 s · so sánh nguồn/IK",
+      "description": "Trái nguồn, phải bản sao; cùng camera/root/mặt phẳng Y=0. Ảnh tĩnh để review, chưa chứng minh độ mượt hoặc collision game.",
+      "data": {
+        "assetId": "unit-k-clearance-jump",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "clearance-builder",
+      "type": "file",
+      "title": "Mã dựng bản sao IK giới hạn",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/clearance-study/clearance-study.mjs"
+      }
+    },
+    {
+      "id": "clearance-review",
+      "type": "file",
+      "title": "101 kiểm độc lập + review ảnh nháp",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-47/independent/visual-review.md"
+      }
+    },
+    {
+      "id": "unit-k-temporal-pose",
+      "type": "asset",
+      "title": "Pose_Check · video so sánh nhịp · NHÁP",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-pose",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-temporal-jump",
+      "type": "asset",
+      "title": "Jump · video so sánh nhịp · NHÁP",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-jump",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-temporal-takeoff",
+      "type": "asset",
+      "title": "Jump · chuỗi ảnh takeoff có thời điểm",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-takeoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-temporal-terminal",
+      "type": "asset",
+      "title": "Pose_Check · chuỗi ảnh kết thúc contact",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-terminal",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-temporal-velocity",
+      "type": "asset",
+      "title": "Vận tốc nguồn/IK · có advisory",
+      "description": "Bằng chứng review local của nguồn và bản sao IK bất biến. Đã kiểm media/timeline và số đo; có góc gãy vận tốc mới, chưa duyệt chất lượng mỹ thuật, contact/blend hoặc gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-temporal-velocity",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "temporal-review-ui",
+      "type": "file",
+      "title": "Trang chọn góc/tốc độ video · HTTP local",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-48/review.html"
+      }
+    },
+    {
+      "id": "temporal-independent-review",
+      "type": "file",
+      "title": "Review nhịp: cần chỉnh profile trước runtime",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-48/independent/review.md"
+      }
+    },
+    {
+      "id": "unit-k-smooth-model",
+      "type": "asset",
+      "title": "Curve chân C1 · BẢN SAO NHÁP",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới.",
+      "data": {
+        "assetId": "unit-k-smooth-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-smooth-pose-video",
+      "type": "asset",
+      "title": "Pose_Check · IK v1 → curve mượt local",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới.",
+      "data": {
+        "assetId": "unit-k-smooth-pose-video",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-smooth-jump-video",
+      "type": "asset",
+      "title": "Jump · IK v1 → curve mượt local",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới.",
+      "data": {
+        "assetId": "unit-k-smooth-jump-video",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-smooth-diagnostic",
+      "type": "asset",
+      "title": "Nguồn / IK v1 / curve mới · số đo",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới.",
+      "data": {
+        "assetId": "unit-k-smooth-diagnostic",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-smooth-takeoff",
+      "type": "asset",
+      "title": "Jump takeoff · chuỗi ảnh bản sao mới",
+      "description": "Bản nháp local: sáu rotation CUBICSPLINE, 138 kiểm kỹ thuật đạt. Có đánh đổi foot world tối đa 4,198°; ankle XZ 4,745 mm; chưa duyệt mỹ thuật, contact/blend/gameplay/G1 hoặc model Tripo mới.",
+      "data": {
+        "assetId": "unit-k-smooth-takeoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "smooth-builder",
+      "type": "file",
+      "title": "Recipe + controls đóng băng · tái lập model nháp",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/smooth-motion-study/build-smooth.mjs"
+      }
+    },
+    {
+      "id": "smooth-independent-review",
+      "type": "file",
+      "title": "138 kiểm độc lập và đánh đổi của curve mới",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-49/README.md"
+      }
+    },
+    {
+      "id": "unit-k-shoot-model",
+      "type": "asset",
+      "title": "Unit-K · Shoot nháp · 9 clip",
+      "description": "Thêm Shoot author local, giữ nguyên tám clip cũ và mesh/rig. Model không có VFX geometry. Còn thiếu Fall/Land; chưa duyệt mỹ thuật/gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-shoot-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-shoot-preview",
+      "type": "asset",
+      "title": "Shoot + MuzzleBurst · preview nháp",
+      "description": "Preview hai góc ở 1×/0,25×; fire 0,18 s, flash trong [0,18;0,38). Đã kiểm event/socket/timeline, timing chưa là nhịp game.",
+      "data": {
+        "assetId": "unit-k-shoot-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-shoot-flash-frame",
+      "type": "asset",
+      "title": "Shoot · gần đỉnh chớp nòng",
+      "description": "Khung WebGL đã xem: pháo nâng về trước, chớp nguồn gắn theo Muzzle. Bằng chứng review asset, không phải gameplay.",
+      "data": {
+        "assetId": "unit-k-shoot-flash-frame",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-shoot-side-frame",
+      "type": "asset",
+      "title": "Shoot · góc ngang lúc recoil",
+      "description": "Khung WebGL đã xem: recoil nhẹ, chớp bám nòng; chân/thân giữ Idle0. Chưa nghiệm thu mỹ thuật hoặc nhịp thời gian thực.",
+      "data": {
+        "assetId": "unit-k-shoot-side-frame",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "shoot-authoring-recipe",
+      "type": "file",
+      "title": "Builder + controls Shoot nháp",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/build-shoot.mjs"
+      }
+    },
+    {
+      "id": "shoot-art-events",
+      "type": "file",
+      "title": "Lịch fire/flash chỉ cho art preview",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json"
+      }
+    },
+    {
+      "id": "shoot-review",
+      "type": "file",
+      "title": "625 kiểm asset + socket/media + giới hạn",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-50/README.md"
+      }
+    },
+    {
+      "id": "unit-k-fall-model",
+      "type": "asset",
+      "title": "Unit-K · Fall in-place nháp · 10 clip",
+      "description": "Thêm Fall author local, giữ chín clip cũ. Root cố định, 39 TRS; còn đúng Land và nghiệm thu mỹ thuật/gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-fall-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-fall-preview",
+      "type": "asset",
+      "title": "Jump pose → hai vòng Fall · preview nháp",
+      "description": "Preview 3/4/ngang ở 1×/0,5×, display group cố định +0,35 m. Không gravity/root descent; đã kiểm source math và timeline.",
+      "data": {
+        "assetId": "unit-k-fall-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-fall-peak",
+      "type": "asset",
+      "title": "Fall · đỉnh flex nhìn ngang",
+      "description": "Khung WebGL đã xem: flex/brace nhẹ, chân trên không, cannon/thân không có sập khớp nhìn thấy. Chưa là duyệt anatomy/contact.",
+      "data": {
+        "assetId": "unit-k-fall-peak",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-fall-loop-frame",
+      "type": "asset",
+      "title": "Fall · seam một vòng",
+      "description": "Khung WebGL đã xem ở loop boundary. Offset hiển thị +0,35 m không nằm trong animation; cần xem cùng audit seam/limits.",
+      "data": {
+        "assetId": "unit-k-fall-loop-frame",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "fall-authoring-recipe",
+      "type": "file",
+      "title": "Recipe Fall loop + controls đóng băng",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/fall-motion-study/build-fall.mjs"
+      }
+    },
+    {
+      "id": "fall-preview-settings",
+      "type": "file",
+      "title": "Display placement và loop intent chỉ cho review",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/fall-motion-study/preview-settings.json"
+      }
+    },
+    {
+      "id": "fall-independent-review",
+      "type": "file",
+      "title": "940 kiểm Fall và bằng chứng loop/preview",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-51/README.md"
+      }
+    },
+    {
+      "id": "unit-k-land-model",
+      "type": "asset",
+      "title": "Unit-K · Land recovery nháp · 11 clip",
+      "description": "Thêm Land recovery 0,45s từ Fall0 về Idle0, giữ mười clip cũ. Gốc asset cố định, pelvis nhún25mm, quỹ đạo bàn chân được author; chưa nghiệm thu contact/mỹ thuật/gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-land-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-land-preview",
+      "type": "asset",
+      "title": "Fall → Land → Idle0 · preview recovery nháp",
+      "description": "Góc3/4/ngang,1×/0,5×. Offset hiển thị0, không gravity hoặc contact controller; review pose và đường đi chân.",
+      "data": {
+        "assetId": "unit-k-land-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-land-mid",
+      "type": "asset",
+      "title": "Land · giữa động tác recovery nhìn ngang",
+      "description": "Mẫu WebGL giữa động tác; xem cùng footY, quỹ đạo và giới hạn QA. Chưa là duyệt anatomy hoặc va chạm.",
+      "data": {
+        "assetId": "unit-k-land-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-land-idle",
+      "type": "asset",
+      "title": "Land · biên sang Idle0",
+      "description": "Mẫu WebGL tại biên Idle0 sau Land. Điểm nối pose không chứng minh velocity/contact trong gameplay.",
+      "data": {
+        "assetId": "unit-k-land-idle",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "land-authoring-recipe",
+      "type": "file",
+      "title": "Recipe Land + controls đóng băng",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/land-motion-study/build-land.mjs"
+      }
+    },
+    {
+      "id": "land-preview-settings",
+      "type": "file",
+      "title": "Phạm vi pose recovery và thời gian giữ Idle0",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/land-motion-study/preview-settings.json"
+      }
+    },
+    {
+      "id": "land-independent-review",
+      "type": "file",
+      "title": "Review Land và bằng chứng Fall→Land→Idle0",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-52/README.md"
+      }
+    },
+    {
+      "id": "unit-k-land-plant-model",
+      "type": "asset",
+      "title": "Unit-K · pha giữ chân Land nháp · 11 clip",
+      "description": "Thay riêng Land trên bản sao, giữ mười clip khác. Land 0,6 s có pha giữ target chân từ 0,3 s; không phải nghiệm thu gravity/contact/gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-land-plant-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-land-plant-preview",
+      "type": "asset",
+      "title": "Fall → Land giữ chân → Idle0 · preview nháp",
+      "description": "Góc 3/4/ngang, 1×/0,5×; có nhãn air-recenter/target-lock, offset0. Đường đi chân trên asset, chưa có contact controller.",
+      "data": {
+        "assetId": "unit-k-land-plant-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-land-plant-at",
+      "type": "asset",
+      "title": "Land · mốc bắt đầu giữ target chân",
+      "description": "Mẫu WebGL đã xem ở mốc 0,3 s. Xem cùng drift/floor/phase trong QA; không tự nghiệm thu planted feet trong game.",
+      "data": {
+        "assetId": "unit-k-land-plant-at",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-land-plant-recovery",
+      "type": "asset",
+      "title": "Land · đứng dậy trong pha giữ chân",
+      "description": "Mẫu WebGL đã xem ở 0,45 s: recovery trong pha target-lock. Chưa duyệt nhịp mỹ thuật, anatomy hoặc contact toàn clip.",
+      "data": {
+        "assetId": "unit-k-land-plant-recovery",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "plant-authoring-recipe",
+      "type": "file",
+      "title": "Recipe Land: recenter rồi giữ target chân",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/build-land.mjs"
+      }
+    },
+    {
+      "id": "plant-preview-settings",
+      "type": "file",
+      "title": "Mốc plant và phạm vi review asset",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/preview-settings.json"
+      }
+    },
+    {
+      "id": "plant-independent-review",
+      "type": "file",
+      "title": "Bằng chứng Land target-lock và giới hạn",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-53/README.md"
+      }
+    },
+    {
+      "id": "unit-k-moving-blend-preview",
+      "type": "asset",
+      "title": "Fall đang chạy → Land · so fade tuyến tính/quintic",
+      "description": "Hai mixer cùng nguồn; panel trái linear, phải quintic. Preview phase0,4/fade0,12; source vẫn chạy, root0. Chỉ review asset, không đổi GLB/runtime hoặc duyệt world contact.",
+      "data": {
+        "assetId": "unit-k-moving-blend-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-moving-blend-quarter",
+      "type": "asset",
+      "title": "Blend · một phần tư fade nhìn ngang",
+      "description": "Mẫu WebGL đã xem: cùng clocks, weights khác. Xem cùng số đo seam/peak và giới hạn; không chứng minh nhịp tự nhiên toàn clip.",
+      "data": {
+        "assetId": "unit-k-moving-blend-quarter",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-moving-blend-end",
+      "type": "asset",
+      "title": "Blend · hết fade tuyến tính/quintic",
+      "description": "Exact-time still ở cuối fade0,12s của preset preview. Không đại diện cho ca fade0,36s đang cần xử lý vì overlap plant và dip sàn.",
+      "data": {
+        "assetId": "unit-k-moving-blend-end",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-moving-blend-plant",
+      "type": "asset",
+      "title": "Blend · Land target-lock sau fade ngắn",
+      "description": "Mẫu WebGL đã xem tại mốc plant: source weight0, Land weight1. Đây là constraint asset, không phải tiếp đất trong gameplay.",
+      "data": {
+        "assetId": "unit-k-moving-blend-plant",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "moving-blend-player",
+      "type": "file",
+      "title": "Helper review: source chuyển động, weights linear/quintic",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/moving-blend-study/transition-player.mjs"
+      }
+    },
+    {
+      "id": "moving-blend-scenarios",
+      "type": "file",
+      "title": "Preset và ca fade dài cần xử lý",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/moving-blend-study/transition-scenarios.json"
+      }
+    },
+    {
+      "id": "moving-blend-review",
+      "type": "file",
+      "title": "Review độc lập moving-source blend",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-54/README.md"
+      }
+    },
+    {
+      "id": "unit-k-retimed-preview",
+      "type": "asset",
+      "title": "Land retiming · cùng fade dài, clock target khác",
+      "description": "Trái unretimed/phải retimed; cùng phase0,6/fade0,36/linear và GLB. Custom target-clock; plant/end muộn0,21s. Không đổi runtime hoặc nghiệm thu contact/G1.",
+      "data": {
+        "assetId": "unit-k-retimed-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-retime-floor-witness",
+      "type": "asset",
+      "title": "Blend · mẫu dip sàn cũ và retimed",
+      "description": "Mẫu WebGL đã xem tại elapsed0,266667s: baseline chân phải−7,594mm, retimed+25,477mm. Dip xảy ra trước plant cũ; đây là witness hữu hạn trong video.",
+      "data": {
+        "assetId": "unit-k-retime-floor-witness",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-retime-plant",
+      "type": "asset",
+      "title": "Land · mốc plant retimed đến muộn",
+      "description": "Mẫu WebGL đã xem: assetplant0,3s tại elapsed0,51s bên retimed; source đã hết weight. Không chứng minh world support/contact hoặc nhịp mỹ thuật.",
+      "data": {
+        "assetId": "unit-k-retime-plant",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-retime-catchup",
+      "type": "asset",
+      "title": "Land · hết pha hồi tốc độ target",
+      "description": "Exact-time still ở cuối catch-up tốc độ target. Xem cùng clocks/timescale và đánh đổi hồi tư thế lâu hơn; chưa là gameplay policy.",
+      "data": {
+        "assetId": "unit-k-retime-catchup",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "retime-player",
+      "type": "file",
+      "title": "Helper review: clock target trước/sau fade",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs"
+      }
+    },
+    {
+      "id": "retime-scenarios",
+      "type": "file",
+      "title": "Recipe retiming và baseline giữ nguyên",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retime-scenarios.json"
+      }
+    },
+    {
+      "id": "retime-review",
+      "type": "file",
+      "title": "Review độc lập retiming/floor/event",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-55/README.md"
+      }
+    },
+    {
+      "id": "unit-k-shoot-overlay-preview",
+      "type": "asset",
+      "title": "Shoot trong Fall→Land · toàn thân / tay phải",
+      "description": "Hai panel cùng base retimed/quintic/shotclock. Trái full-body diagnostic, phải chỉ hai rotation tay phải; VFX nguồn bám Muzzle hiện tại. Chỉ partial-body study, không hủy fullstate/gameplay/G1.",
+      "data": {
+        "assetId": "unit-k-shoot-overlay-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-shoot-overlay-witness",
+      "type": "asset",
+      "title": "Shoot · đối chiếu thay đổi chân ngoài ý muốn",
+      "description": "Mẫu WebGL đã xem tại elapsed0,275s: full-body chân phải−6,012mm, mask+32,450mm theo base. Witness của video, không phải cực trị liên tục/dải thử.",
+      "data": {
+        "assetId": "unit-k-shoot-overlay-witness",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-shoot-overlay-burst",
+      "type": "asset",
+      "title": "Shoot · MuzzleBurst trên body đang chuyển động",
+      "description": "Mẫu WebGL đã xem khi flash ON, overlay1. Fitted MuzzleBurst nguồn dùng socket +Y/offset2mm, không có projectile/damage/audio hoặc target-aim acceptance.",
+      "data": {
+        "assetId": "unit-k-shoot-overlay-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-shoot-overlay-fire",
+      "type": "asset",
+      "title": "Shoot · exact global fire boundary",
+      "description": "Exact-time still theo elapsed=trigger+fire; kiểm bằng globaltime để tránh trừ số float làm miss event. Nhịp là art review, chưa weapon cadence.",
+      "data": {
+        "assetId": "unit-k-shoot-overlay-fire",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "shoot-overlay-player",
+      "type": "file",
+      "title": "Helper partial-body mask + injectedclock",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs"
+      }
+    },
+    {
+      "id": "shoot-overlay-scenarios",
+      "type": "file",
+      "title": "Recipe, mask và event half-open",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/overlay-scenarios.json"
+      }
+    },
+    {
+      "id": "shoot-overlay-review",
+      "type": "file",
+      "title": "Bằng chứng body protection và Muzzle VFX",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-56/README.md"
+      }
+    },
+    {
+      "id": "unit-k-retrigger-preview",
+      "type": "asset",
+      "title": "Shoot liên tiếp · restart /queue",
+      "description": "Hai panel art review cùng global retimed base, restart trái/queue phải. Queue B trễ0,4s; restart cắt flash và nhảy pose tay. Không chọn weapon cadence/runtime/G1.",
+      "data": {
+        "assetId": "unit-k-retrigger-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-retrigger-cut",
+      "type": "asset",
+      "title": "Shoot · exact replacement",
+      "description": "Mẫu WebGL đã xem tại0,44s: restart sang B beta0/flashOFF, queue giữ A beta1/flashON và B pending; thân/chân theo cùng base.",
+      "data": {
+        "assetId": "unit-k-retrigger-cut",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-retrigger-queued-burst",
+      "type": "asset",
+      "title": "Shoot · burst của B sau queue",
+      "description": "Mẫu WebGL đã xem tại1,053333s: queue B flashON trên currentMuzzle; restart đã về base. Không nghiệm thu aim/contact hoặc latency gameplay.",
+      "data": {
+        "assetId": "unit-k-retrigger-queued-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-retrigger-handoff",
+      "type": "asset",
+      "title": "Shoot · handoff ở cuối clip A",
+      "description": "Exact-time still tại0,840000024s: queue chuyển từ A beta0 sang B beta0; xem cùng report và pose gap diagnostic hữu hạn.",
+      "data": {
+        "assetId": "unit-k-retrigger-handoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "retrigger-player",
+      "type": "file",
+      "title": "Planner và cloned-rig adapter hữu hạn",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs"
+      }
+    },
+    {
+      "id": "retrigger-scenarios",
+      "type": "file",
+      "title": "Recipe request, tie và policy nháp",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-scenarios.json"
+      }
+    },
+    {
+      "id": "retrigger-review",
+      "type": "file",
+      "title": "Bằng chứng cut jump, latency và currentMuzzle VFX",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-57/README.md"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-preview",
+      "type": "asset",
+      "title": "Shoot · hard restart /pose carry",
+      "description": "Hai panel cùng global base và restart schedule; candidate chỉ giữ C0 pose tại cut rồi chuyển sang live shot trong0,12s. Chưa nghiệm thu vận tốc/C1, art hoặc gameplay.",
+      "data": {
+        "assetId": "unit-k-pose-carry-preview",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-cut",
+      "type": "asset",
+      "title": "Shoot · pose được giữ tại cut",
+      "description": "Exact-time WebGL đã xem tại0,44s: candidate giữ outgoing pose, hard control về beta0; flash cũ tắt ở cả hai dù pose carry còn hoạt động.",
+      "data": {
+        "assetId": "unit-k-pose-carry-cut",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-mid",
+      "type": "asset",
+      "title": "Shoot · giữa pha nối pose",
+      "description": "Mẫu WebGL đã xem giữa bridge0,12s; local quaternion chuyển dần sang native incoming. Body/chân theo base; không suy ra vận tốc hoặc contact liên tục.",
+      "data": {
+        "assetId": "unit-k-pose-carry-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-burst",
+      "type": "asset",
+      "title": "Shoot · fire/VFX sau bridge",
+      "description": "Mẫu WebGL đã xem khi fire B: bridge đã kết thúc trước aim/fire, hai panel cùng native shot và fitted MuzzleBurst hiện tại. Không thêm damage/audio/projectile.",
+      "data": {
+        "assetId": "unit-k-pose-carry-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "pose-carry-player",
+      "type": "file",
+      "title": "Adapter captured local pose · C0 study",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs"
+      }
+    },
+    {
+      "id": "pose-carry-recipe",
+      "type": "file",
+      "title": "Recipe bridge durations và aim/fire guard",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-scenarios.json"
+      }
+    },
+    {
+      "id": "pose-carry-review",
+      "type": "file",
+      "title": "Core/raw/media review và giới hạn C0",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-58/README.md"
+      }
+    },
+    {
+      "id": "unit-k-velocity-default",
+      "type": "asset",
+      "title": "Diagnostic · default pose và vận tốc",
+      "description": "Biểu đồ đã mở: vị trí cut0 không bảo đảm vận tốc; default Muzzle gap hữu hạn0,307m/s, raw source/h có provenance. Không đổi animation hoặc nghiệm thu art/C1.",
+      "data": {
+        "assetId": "unit-k-velocity-default",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-velocity-rapid",
+      "type": "asset",
+      "title": "Diagnostic · vận tốc khi bắn dồn",
+      "description": "Biểu đồ đã mở: rapid carry giữ jump0 nhưng Muzzle finite velocity gap B8,290/C1,735m/s. Không gọi hard jump/h là vận tốc vật lý.",
+      "data": {
+        "assetId": "unit-k-velocity-rapid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-velocity-grid",
+      "type": "asset",
+      "title": "Diagnostic ·24grid ở h nhỏ nhất",
+      "description": "Biểu đồ đã mở: cut/bridge-end và local angular gap tách đơn vị m/s/rad/s. Chỉ finite diagnostic; raw source/boundary flags giữ riêng, chưa C1/contact/gameplay.",
+      "data": {
+        "assetId": "unit-k-velocity-grid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "velocity-audit-script",
+      "type": "file",
+      "title": "Diagnostic CLI · raw pose và finite branch velocity",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/run-velocity-audit.mjs"
+      }
+    },
+    {
+      "id": "velocity-audit-recipe",
+      "type": "file",
+      "title": "Recipe ·7h,34profile và frozen sources",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-scenarios.json"
+      }
+    },
+    {
+      "id": "velocity-audit-review",
+      "type": "file",
+      "title": "Raw/plot review · velocity mismatch còn giữ",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-59/README.md"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-default",
+      "type": "asset",
+      "title": "Shoot velocity carry · default candidate",
+      "description": "Preview mới pose-only trái/velocity candidate phải, default A0,24/B0,44; outgoing angular prediction giữ finite velocity tốt hơn trong mẫu. Không nghiệm thu C1/art/runtime/G1.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-default",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-rapid",
+      "type": "asset",
+      "title": "Shoot velocity carry · rapid candidate",
+      "description": "Preview mới A0,24/B0,28/C0,32; candidate lấy pose/velocity đã sửa recursively, source clocks/aim/fire/VFX giữ nguyên. Arc thay đổi đáng kể, chưa chọn policy.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-rapid",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-default-mid",
+      "type": "asset",
+      "title": "Shoot · giữa bridge default",
+      "description": "Mẫu WebGL đã xem tại0,5s: cùng body/base và flashOFF, candidate prediction có captured omega riêng; native beta và carry alpha tách trường.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-default-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-rapid-arc",
+      "type": "asset",
+      "title": "Shoot · rapid trajectory witness345mm",
+      "description": "Exact WebGL đã xem tại0,35s: Muzzle hai mode cách345,121mm do lịch sử/arc khác; đây không là C0 gap của candidate. Body/feet theo base, flashOFF.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-rapid-arc",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-velocity-carry-rapid-burst",
+      "type": "asset",
+      "title": "Shoot · native burst sau velocity carry",
+      "description": "Mẫu WebGL đã xem: bridge đã hết trước aim/fire, cả hai panel cùng native shot/MuzzleBurst hiện tại. Không thêm damage/projectile/audio hoặc thay runtime.",
+      "data": {
+        "assetId": "unit-k-velocity-carry-rapid-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "velocity-carry-player",
+      "type": "file",
+      "title": "Adapter velocity-aware · finite candidate",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs"
+      }
+    },
+    {
+      "id": "velocity-carry-recipe",
+      "type": "file",
+      "title": "Recipe · capture step, controls và preview cases",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-scenarios.json"
+      }
+    },
+    {
+      "id": "velocity-carry-review",
+      "type": "file",
+      "title": "Raw/integrity/media evidence và arc tradeoff",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-60/README.md"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-default",
+      "type": "asset",
+      "title": "Shoot taper · default constant/taper3",
+      "description": "Preview mới A0,24/B0,44, bridge0,12s; constant trái/taper3 phải, fixed root; draft không C1/C2/art/G1.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-default",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-rapid",
+      "type": "asset",
+      "title": "Shoot taper · rapid constant/taper3",
+      "description": "Preview mới A0,24/B0,28/C0,32; same clocks/current-actor VFX; remaining arc còn cần duyệt.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-rapid",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-default-mid",
+      "type": "asset",
+      "title": "Shoot taper · default giữa bridge",
+      "description": "Ảnh đã mở tại0,5s: body/feet tương ứng, flashOFF; predictionage/rate/cap khác giữa constant và taper3.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-default-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-rapid-arc",
+      "type": "asset",
+      "title": "Shoot taper · rapid witness192,716mm",
+      "description": "Ảnh side đã mở tại0,36s: cung tay constant trái/taper3 phải khác; Muzzle cách192,716mm, không là own cut gap.170,308mm là max so oldC0 không được vẽ.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-rapid-arc",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-tapered-velocity-rapid-burst",
+      "type": "asset",
+      "title": "Shoot taper · native MuzzleBurst",
+      "description": "Ảnh đã mở tại0,533333s: bridgeOFF, cả hai cùng native pose và active C MuzzleBurst cyan; old A/B bị suppression.",
+      "data": {
+        "assetId": "unit-k-tapered-velocity-rapid-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "tapered-velocity-player",
+      "type": "file",
+      "title": "Adapter · bounded integrated taper",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs"
+      }
+    },
+    {
+      "id": "tapered-velocity-recipe",
+      "type": "file",
+      "title": "Recipe · frozen controls/p1/p3",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json"
+      }
+    },
+    {
+      "id": "tapered-velocity-review",
+      "type": "file",
+      "title": "Raw/media review · remaining arc",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-61/README.md"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-default",
+      "type": "asset",
+      "title": "Muzzle aim · default guides",
+      "description": "Frozen61 default, cyan current+Y/amber same-time native,2m diagnostic; fixedroot, không range/target/hit.",
+      "data": {
+        "assetId": "unit-k-aim-reference-default",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-rapid",
+      "type": "asset",
+      "title": "Muzzle aim · rapid guides",
+      "description": "Frozen61 rapid current/native guides, trướcaim tách rồi nativefire chồng; không đổi weaponpolicy/runtime.",
+      "data": {
+        "assetId": "unit-k-aim-reference-rapid",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-default-mid",
+      "type": "asset",
+      "title": "Muzzle aim · default giữa bridge",
+      "description": "Ảnh đã mở0,5s: guides tách trướcaim, HUD đo native delta; depthtestdisabled, tip có thể sauHUD.",
+      "data": {
+        "assetId": "unit-k-aim-reference-default-mid",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-rapid-guides",
+      "type": "asset",
+      "title": "Muzzle aim · rapid0,36s",
+      "description": "Ảnh đã mở: constant28,592°/p3 12,472° so native cùng thời điểm; không là khoảng cách hai panel hoặc oldC0.",
+      "data": {
+        "assetId": "unit-k-aim-reference-rapid-guides",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-aim-reference-rapid-burst",
+      "type": "asset",
+      "title": "Muzzle aim · native burst",
+      "description": "Ảnh đã mở: active C burst cyan, native guides trùng (amber đè cyan); actual/native delta0 trong mẫu, không nghiệm thu targetaim.",
+      "data": {
+        "assetId": "unit-k-aim-reference-rapid-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "aim-reference-player",
+      "type": "file",
+      "title": "Wrapper · frozen motion/native reference",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-player.mjs"
+      }
+    },
+    {
+      "id": "aim-reference-recipe",
+      "type": "file",
+      "title": "Recipe · nativeguide2m/52profiles",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-scenarios.json"
+      }
+    },
+    {
+      "id": "aim-reference-review",
+      "type": "file",
+      "title": "Aim raw/guide/media review · draft",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-62/README.md"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-movie",
+      "type": "asset",
+      "title": "Unit-K lifecycle · cancel/reset/dispose",
+      "description": "Control trái liên tục, lifecycle phải hủy giữa flash/reset generation2/dispose; hardcut chỉreview, không gamepolicy/G1.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-movie",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-cancel",
+      "type": "asset",
+      "title": "Lifecycle · hủy giữa flash",
+      "description": "Ảnh cuối đã mở tạiwall0,535s: controlflashON, bên phải livebase/FXOFF còn1mixer; rapidMuzzlejump561,635mm, không C0.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-cancel",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-reset",
+      "type": "asset",
+      "title": "Lifecycle · fresh generation2",
+      "description": "Ảnh đã mở tạiwall0,82s: bên phải localclock0/generation2,13mixers, không giữ oldflash; hai panel khác localclock.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-reset",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-replay",
+      "type": "asset",
+      "title": "Lifecycle · burst lượt mới",
+      "description": "Ảnh đã mở: generation2 activeC burst gắn currentMuzzle; control lượt cũ không flash.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-replay",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-review-lifecycle-dispose",
+      "type": "asset",
+      "title": "Lifecycle · disposed root rỗng",
+      "description": "Ảnh đã mở tạiwall1,4s: bên phải0actor/mount/mixer, nền cảnh còn; không là phépđoGPU/GC hoặc game-controller teardown.",
+      "data": {
+        "assetId": "unit-k-review-lifecycle-dispose",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "review-lifecycle-session",
+      "type": "file",
+      "title": "Session · owned review lifecycle",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/lifecycle-study/lifecycle-review-session.mjs"
+      }
+    },
+    {
+      "id": "review-lifecycle-recipe",
+      "type": "file",
+      "title": "Recipe · lifecycle/preview fixtures",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/lifecycle-study/lifecycle-scenarios.json"
+      }
+    },
+    {
+      "id": "review-lifecycle-review",
+      "type": "file",
+      "title": "Lifecycle raw/resource/media evidence",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-63/README.md"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-paused-burst",
+      "type": "asset",
+      "title": "Single rig · pause giữ pose, burst sáng",
+      "description": "Ảnh PC đã mở, wall0,866667s: một Kai phục hồi trong cảnh thử, VFX cyan ở nòng; characterclock0,82 đứng trong khi FXclock tiếp tục. Native full-body và sourceburst0,20s, chưa gameplay/art acceptance.",
+      "data": {
+        "assetId": "unit-k-single-rig-paused-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-touch-retry",
+      "type": "asset",
+      "title": "Single rig · touch retry Idle",
+      "description": "Ảnh Pixel7ngang đã mở: Kai phục hồi đứng Idle, BurstOFF và hai mixer hiển thị; explicit review Retry giữ globalclocks. Không phải runtime model replacement hoặc đo máy thật/G1.",
+      "data": {
+        "assetId": "unit-k-single-rig-touch-retry",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-study",
+      "type": "file",
+      "title": "Single rig · native full-body helper",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-study/single-rig-review-session.mjs"
+      }
+    },
+    {
+      "id": "single-rig-qa",
+      "type": "file",
+      "title": "Single rig · nguồn, lifecycle và preview QA",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-65/README.md"
+      }
+    },
+    {
+      "id": "unit-k-masked-rig-paused-burst",
+      "type": "asset",
+      "title": "Một rig · Shoot tay phải khi Run",
+      "description": "Ảnh PC đã mở: Kai phục hồi ở poseRun, cannon phải và burstcyan; clock0,52 giữ khi pause, shotweight1. Cảnhmaskhaiquaternion, không runtime/model hoặc art/G1 acceptance.",
+      "data": {
+        "assetId": "unit-k-masked-rig-paused-burst",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-masked-rig-touch-retry",
+      "type": "asset",
+      "title": "Shoot mask · retry Run trên touch",
+      "description": "Ảnh Pixel7ngang đã mở: Kai về phaseRun, shotweight0/BurstOFF, hai mixer hiển thị. ExplicitStep review, không humanplay hoặc realdeviceperformance/G1.",
+      "data": {
+        "assetId": "unit-k-masked-rig-touch-retry",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "masked-single-rig-helper",
+      "type": "file",
+      "title": "Single rig · Run body + Shoot arm helper",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/single-rig-overlay-session.mjs"
+      }
+    },
+    {
+      "id": "masked-single-rig-qa",
+      "type": "file",
+      "title": "Shoot mask · finite source/body/FX/lifecycle QA",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-66/README.md"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-cut-selfverified",
+      "type": "asset",
+      "title": "Pose carry tại cut · SELF-VERIFIED / chờ review",
+      "description": "Ảnh đã mở: CARRY67 giữ cannon hướng trước tại retrigger, carryage0; body ở phaseRun. Bảnnháp self-verified, chưa independentreview/C1/art/G1.",
+      "data": {
+        "assetId": "unit-k-pose-carry-cut-selfverified",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-pose-carry-paused-selfverified",
+      "type": "asset",
+      "title": "Pose carry đang pause · SELF-VERIFIED",
+      "description": "Ảnh đã mở: carryage0,04/blend0,21 giữ khi rigpause, burstcyan tại nòng; hai mixer/session. Không modelproduction hoặc reviewđộc lập.",
+      "data": {
+        "assetId": "unit-k-pose-carry-paused-selfverified",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-pose-carry-qa",
+      "type": "file",
+      "title": "ST67 · self-verification và independentreview blocker",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-67/README.md"
+      }
+    },
+    {
+      "id": "single-rig-pose-carry-independent-qa",
+      "type": "file",
+      "title": "ST68 · Independent frozen67 pose-carry audit",
+      "description": "Fresh independent code/raw/encoded/sample-image review; finite technical evidence only. Unit-K motion remains DRAFT, not velocity/C1/art/runtime/G1 approval. Historical67 evidence retained unchanged.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-68/README.md"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity-muzzle-convergence",
+      "type": "asset",
+      "title": "Single rig · Muzzle finite velocity gaps",
+      "description": "Four h-series: default shrinks; early/late/recursive selected gaps persist. NativeRun dashed comparator, not isolated carry contribution. DRAFT/DIAGNOSTIC, no C1/art/G1.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity-muzzle-convergence",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity-arm-rate-gaps",
+      "type": "asset",
+      "title": "Single rig · local arm rate gaps",
+      "description": "Finite spatial-parent ArmR/ForearmR angular gaps at h1/15360s from six-slot raw traces. DRAFT diagnostic, no motion acceptance.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity-arm-rate-gaps",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity-raw-branch-stencil",
+      "type": "asset",
+      "title": "Single rig · raw recursive branch poses",
+      "description": "Six recorded MuzzleXYZ samples around recursivecut.46, h1/240s; two separate anchors. Lines connect samples only, no new animation or runtime/G1 approval.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity-raw-branch-stencil",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-velocity-qa",
+      "type": "file",
+      "title": "ST69 · frozen67 finite velocity diagnostic",
+      "description": "Diagnostic execution, raw/plot/source review and limits; model/motion remains DRAFT.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-69/README.md"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity70-early",
+      "type": "asset",
+      "title": "Velocity70 · early carry (DRAFT)",
+      "description": "Ảnh đã mở: candidate giữ một rig/2mixers, cannon tay phải tiếp outgoingrate trong bridge. Early frame.3667, bodyRun. Không modelproduction hoặc C1/art/G1 acceptance.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity70-early",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity70-paused",
+      "type": "asset",
+      "title": "Velocity70 · pause +muzzleburst (DRAFT)",
+      "description": "Ảnh đã mở: authoredclock.42/carryage.04 giữ khi pause; burstcyan tại nòng, FX clock.4333 tiếp. Candidatep3 riêng, không runtime hoặc art/G1.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity70-paused",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-velocity70-tradeoff",
+      "type": "asset",
+      "title": "Velocity70 · finite gap /trajectory trade-off",
+      "description": "Đồ thị đã mở từ raw: ba selected clean cut gaps giảm theo4h, đi kèm arcdeviation mẫu rapid145.577mm. Estimatorh trùng finesth, không C1 proof hoặc qualitythreshold.",
+      "data": {
+        "assetId": "unit-k-single-rig-velocity70-tradeoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-velocity70-qa",
+      "type": "file",
+      "title": "ST70 · integratedtaper3 candidate QA (DRAFT)",
+      "description": "Fresh numeric/source/lifecycle and pairedPC/touch review, with trajectory trade-off and G1 limits.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-70/README.md"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-aim71-angle-cue",
+      "type": "asset",
+      "title": "ST71 · góc / cue (SELF-VERIFIED, DRAFT)",
+      "description": "Đồ thị đã mở: rapid30,194° velocity70 vs17,622° pose67; actual manualFX và source age annotation khác nhau. Từ retained raw, không game policy hoặc independent acceptance.",
+      "data": {
+        "assetId": "unit-k-single-rig-aim71-angle-cue",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-single-rig-aim71-guides",
+      "type": "asset",
+      "title": "ST71 · guide2m tại hai witness (DRAFT)",
+      "description": "Đồ thị hình học đã mở, actual/native +Y cùng thời điểm;2m không là range/target/miss/hit. Không model render, independent review NOT VERIFIED do agent credit.",
+      "data": {
+        "assetId": "unit-k-single-rig-aim71-guides",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "single-rig-aim71-qa",
+      "type": "file",
+      "title": "ST71 · raw/observer/cue QA · peer review NOT VERIFIED",
+      "description": "Same-author diagnostic and byte reproduction. Worker agent credit failed; no completed independent report. Frozen motion/runtime and G1 retained.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-71/README.md"
+      }
+    },
+    {
+      "id": "unit-k-aim72-paused",
+      "type": "asset",
+      "title": "ST72 · actual/native guide +pauseFX · DRAFT",
+      "description": "Ảnh đã mở: cyanactual/ambernative2m, characterpaused/FXtiếp; guide debug xuyên sàn do depthtestfalse, không range/hit. Parent self-verified, peer review NOT VERIFIED.",
+      "data": {
+        "assetId": "unit-k-aim72-paused",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-aim72-touch",
+      "type": "asset",
+      "title": "ST72 · native guide touch giả lập · DRAFT",
+      "description": "Touch frame23/wall.766667,16,7ms saucut.75; nguyênsource70actor/FX, thêm guide và camera review. Chưa máy thật/target/art/G1.",
+      "data": {
+        "assetId": "unit-k-aim72-touch",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-aim72-compare",
+      "type": "asset",
+      "title": "ST72 · guide67 trái /70 phải · DRAFT",
+      "description": "H2641920×576/79frames/30fps, ghép hai capture riêng; encodedcut đã mở,12media comparisons. Guide2m không range/target/hit; fresh peer review71+72 NOT VERIFIED do priorcredit.",
+      "data": {
+        "assetId": "unit-k-aim72-compare",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-aim72-qa",
+      "type": "file",
+      "title": "ST72 · native guide preview QA · SELF-VERIFIED",
+      "description": "Same-author capture/rawGLBFK/encoded evidence; no independent OWR PASS. Frozen motion/runtime and G1 retained.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-72/README.md"
+      }
+    },
+    {
+      "id": "unit-k-aim73-review",
+      "type": "file",
+      "title": "ST73 · independent71/72 review · finite PASS",
+      "description": "20PASS:18independent numeric/probe/visual +2supplementalsharedCLI;0blockingfindings. Frozen source/media unchanged; oldNOTVERIFIED captions historical. Model/art/runtime/G1 remain DRAFT.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-73/README.md"
+      }
+    },
+    {
+      "id": "unit-k-short74-paused",
+      "type": "asset",
+      "title": "ST74 · T=.08 paused carry +FX · DRAFT",
+      "description": "Ảnh đã mở: T=.08 chỉ đổi duration từcontrol70.12; cyanactual/ambernative2m, sourceAGE khácactualFX. Không range/hit hoặc profile/runtime/G1 acceptance.",
+      "data": {
+        "assetId": "unit-k-short74-paused",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-short74-touch",
+      "type": "asset",
+      "title": "ST74 · T=.08 touch cut giả lập · DRAFT",
+      "description": "Đã mở: frame23/wall.766667 saucut.75 16,7ms; mộtcharacter+FXmixer, không extra reference rig. Chưa điện thoại thật hoặc art/target acceptance.",
+      "data": {
+        "assetId": "unit-k-short74-touch",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-short74-tradeoff",
+      "type": "asset",
+      "title": "ST74 · shorter bridge trade-off · DRAFT",
+      "description": "Plot đã mở từ retainedraw: rapidangle30.194→23.638deg, defaultsocket-rateproxy6.889→10.704m/s; primary/finerh không C1proof. Một candidatepredeclared, khôngwinner/weightedscore.",
+      "data": {
+        "assetId": "unit-k-short74-tradeoff",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-short74-compare",
+      "type": "asset",
+      "title": "ST74 · .12 trái / .08 phải · DRAFT",
+      "description": "Hai capture riêng, H2641920×576/79frames/30fps; decodedcomparecut đã mở. Sameimmutablehelper70/GLB, chỉT.12→.08. Captionreviewpending đúnglúc capture; xemQA74 cho trạng thái cuối.",
+      "data": {
+        "assetId": "unit-k-short74-compare",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "unit-k-short74-qa",
+      "type": "file",
+      "title": "ST74 · T.08/.12 experiment QA · DRAFT",
+      "description": "One predeclared duration candidate, samehelper; finite branch/aim/configuration-rate trade-off with raw/review/media evidence. No profile/runtime/G1 decision.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-74/README.md"
+      }
+    },
+    {
+      "id": "unit-k-room75-art",
+      "type": "asset",
+      "title": "ST75 · hai panel không guide · DRAFT",
+      "description": "Ảnh chạy đã mở: control 0,12 s và candidate 0,08 s hiển thị đồng thời ở frame13, hai rig và 4 mixer tổng. Model/motion/VFX còn nháp; không duyệt art/profile/G1.",
+      "data": {
+        "assetId": "unit-k-room75-art",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-room75-guides",
+      "type": "asset",
+      "title": "ST75 · đối chiếu guide cùng timeline · DRAFT",
+      "description": "Ảnh chạy đã mở ở frame23: cyan thực, hổ phách native; hai panel dùng cùng helper70 và camera. Guide 2 m không là tầm bắn/target/miss/hit; JSON tải cục bộ chỉ là ghi nhận nháp.",
+      "data": {
+        "assetId": "unit-k-room75-guides",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-room75-touch",
+      "type": "asset",
+      "title": "ST75 · phòng review cảm ứng giả lập · DRAFT",
+      "description": "Đã mở ảnh toàn trang Pixel7 ngang giả lập 915×412 CSS, có cuộn; timeline/guide và hai panel. Không là kiểm điện thoại thật hoặc nghiệm thu art/human/G1.",
+      "data": {
+        "assetId": "unit-k-room75-touch",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-room75-source",
+      "type": "file",
+      "title": "ST75 · nguồn phòng đối chiếu · DRAFT",
+      "description": "Build tĩnh riêng dùng nguồn GLB/helper đã ghim; 11 kịch bản, timeline 30fps và ghi nhận JSON nháp. Không nối game entry hoặc quyết định profile/runtime/G1.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-room75-build",
+      "type": "file",
+      "title": "ST75 · bản tĩnh ZIP để review · DRAFT",
+      "description": "Giải nén và phục vụ qua HTTP khi cần review. Bản đã build từ nguồn ghim và giữ Three MIT; không tự mở/publish hoặc gửi dữ liệu.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-75/build/unit-k-review-room-DRAFT.zip"
+      }
+    },
+    {
+      "id": "unit-k-room75-qa",
+      "type": "file",
+      "title": "ST75 · QA phòng đối chiếu · DRAFT",
+      "description": "Nguồn/checksum, kiểm UI và lifecycle, ảnh PC/cảm ứng giả lập, ghi nhận DRAFT cùng phạm vi chưa nghiệm thu.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-75/README.md"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-helmet",
+      "type": "asset",
+      "title": "ST76 · góc mũ đồng bộ · DRAFT",
+      "description": "Ảnh đã mở: frame0/zoom1, thấy mũ/visor và một phần thân ở cả hai panel; cận cảnh có cắt thân đã ghi nhãn. Không duyệt mesh/art/profile/G1.",
+      "data": {
+        "assetId": "unit-k-inspect76-helmet",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-cannon",
+      "type": "asset",
+      "title": "ST76 · góc pháo tay đồng bộ · DRAFT",
+      "description": "Ảnh đã mở: frame0/zoom1 nhìn từ ngoài/bên dưới, thấy vỏ và miệng nòng nháp; JSON gắn preset/zoom/anchor/camera cùng frame. Không thay mesh/motion/VFX hoặc duyệt tạo hình.",
+      "data": {
+        "assetId": "unit-k-inspect76-cannon",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-touch",
+      "type": "asset",
+      "title": "ST76 · góc sau cảm ứng giả lập · DRAFT",
+      "description": "Đã mở ảnh toàn trang Pixel7 ngang giả lập915×412 CSS, góc sau frame13/zoom1 thấy hai actor và FX; có cuộn. Không là điện thoại thật/human/performance/G1 acceptance.",
+      "data": {
+        "assetId": "unit-k-inspect76-touch",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-source",
+      "type": "file",
+      "title": "ST76 · nguồn góc kiểm Unit-K · DRAFT",
+      "description": "Bản riêng mở rộng frozen75: bảy camera preset/zoom dùng chung, fixed source anchors và view metadata. Giữ model/clip/VFX/helper/runtime, không chọn profile hoặc duyệt G1.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/bridge-inspection-room",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-inspect76-build",
+      "type": "file",
+      "title": "ST76 · bản static góc kiểm · DRAFT",
+      "description": "Bản static đã build, relative assets/provenance/Three MIT. Giải nén và phục vụ qua HTTP khi cần; không tự mở/publish/gửi dữ liệu.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-76/build/unit-k-inspection-room-DRAFT.zip"
+      }
+    },
+    {
+      "id": "unit-k-inspect76-qa",
+      "type": "file",
+      "title": "ST76 · QA góc kiểm · DRAFT",
+      "description": "Measurement/framing provenance, kiểm camera-only invariants, ảnh PC/cảm ứng giả lập và ghi nhận JSON nháp; phạm vi art/human/G1 chưa nghiệm thu.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-76/README.md"
+      }
+    },
+    {
+      "id": "unit-k-art77-front",
+      "type": "asset",
+      "title": "ST77 · ghi nhận AI góc trước · DRAFT",
+      "description": "Ảnh thực đã mở, frame0/Runphase0,12/zoom1/guideẩn. Thấy mảng vai/giáp/pháo; không dùng pose Run khác concept để duyệt tỉ lệ hoặc chọn profile.",
+      "data": {
+        "assetId": "unit-k-art77-front",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-art77-helmet",
+      "type": "asset",
+      "title": "ST77 · ghi nhận AI mũ/visor · DRAFT",
+      "description": "Đã mở: các mảng mũ/đường tối và visor hiện rõ; ART77-01/02 là câu hỏi nháp, không suy topology lỗi hoặc khớp màu/độ dày.",
+      "data": {
+        "assetId": "unit-k-art77-helmet",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-art77-cannon",
+      "type": "asset",
+      "title": "ST77 · ghi nhận AI pháo · DRAFT",
+      "description": "Đã mở: vỏ sáng/khe tối/miệng nòng có viền sáng; ART77-04/05 chờ người review, không đo số khe/tỉ lệ/palette từ ảnh khác pose và ánh sáng.",
+      "data": {
+        "assetId": "unit-k-art77-cannon",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-art77-packet",
+      "type": "file",
+      "title": "ST77 · gói ghi nhận có nguồn · DRAFT",
+      "description": "6PNG nguyên bản, inventory/provenance/reproducer và8ghi nhận AI;6DRAFT+2NOTVERIFIED,0human approval. Giữ source76/model/clip/VFX/helper/runtime.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/art-review-packet",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-art77-findings",
+      "type": "file",
+      "title": "ST77 · 8 câu hỏi tạo hình · DRAFT",
+      "description": "Mũ/visor/vai/pháo/màu/lưng có nhận xét nháp; bàn tay/neutralproportions chưa đủ bằng chứng. Mỗi ID có ref/capture/hash/vùng/giới hạn/việc người review cần chốt.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/findings.md"
+      }
+    },
+    {
+      "id": "unit-k-art77-qa",
+      "type": "file",
+      "title": "ST77 · kiểm chứng gói ghi nhận · DRAFT",
+      "description": "Phân biệt evidence review và human art acceptance; source/pose/inventory/pins được kiểm, G1/profile/runtime chưa duyệt.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-77/README.md"
+      }
+    },
+    {
+      "id": "unit-k-idle78-front",
+      "type": "asset",
+      "title": "ST78 · toàn thân Idle@0 · DRAFT",
+      "description": "Đã mở ảnh gốc: một actor từ clip Idle tại 0 s, giáp/vai/pháo và chân hiện rõ. Không xác minh neutral/T-pose/bind pose hoặc duyệt tỉ lệ.",
+      "data": {
+        "assetId": "unit-k-idle78-front",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-idle78-hand-front",
+      "type": "asset",
+      "title": "ST78 · cận tay trái phía trước · DRAFT",
+      "description": "Đã mở: cổ tay sáng, bàn tay tối và các khối ngón nhìn rõ hơn. Còn bóng và che khuất; không suy số ngón, topology hay lòng/mu bàn tay.",
+      "data": {
+        "assetId": "unit-k-idle78-hand-front",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-idle78-hand-rear",
+      "type": "asset",
+      "title": "ST78 · cận tay trái phía sau · DRAFT",
+      "description": "Đã mở góc cận sau cùng Idle@0; thấy khối cổ tay/tay và một phần ngón. Hai góc không đủ để duyệt cấu tạo tay hoặc mọi pose.",
+      "data": {
+        "assetId": "unit-k-idle78-hand-rear",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-idle78-packet",
+      "type": "file",
+      "title": "ST78 · gói Idle@0 và cận tay · DRAFT",
+      "description": "17 file: 6 PNG, capture/probe và pose/framing/provenance. Không thay GLB, material, clip, helper hoặc runtime.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-idle78-followup",
+      "type": "file",
+      "title": "ST78 · bổ sung ART77-06/07 · DRAFT",
+      "description": "Hai ghi nhận mới liên kết câu hỏi cũ; findings77 giữ NOT_VERIFIED. Cần người review chốt bàn tay và tỉ lệ.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/followup.md"
+      }
+    },
+    {
+      "id": "unit-k-idle78-qa",
+      "type": "file",
+      "title": "ST78 · kiểm chứng Idle@0 · DRAFT",
+      "description": "Tách kiểm chứng endpoint/framing/nguồn/ảnh khỏi duyệt art; một owned rig/mixer/action trong capture, G1 mở.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-78/README.md"
+      }
+    },
+    {
+      "id": "unit-k-dcc79-front",
+      "type": "asset",
+      "title": "ST79 · DCC reference toàn thân · DRAFT",
+      "description": "Đã mở ảnh Blender Workbench: đủ đầu/hai chân, thấy vai/pháo/giáp. Imported reference display không active action; chưa neutral/Tpose/bind, PBR/game-light hoặc art acceptance.",
+      "data": {
+        "assetId": "unit-k-dcc79-front",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-dcc79-hand",
+      "type": "asset",
+      "title": "ST79 · DCC cận tay trái · DRAFT",
+      "description": "Đã mở: cổ tay sáng, khối tay tối và các khối ngón; còn bóng/che khuất, cắt thân/cẳng trên. Không suy số ngón, lòng/mu tay, topology hoặc chất lượng.",
+      "data": {
+        "assetId": "unit-k-dcc79-hand",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-dcc79-blend",
+      "type": "file",
+      "title": "ST79 · Blender editable import · DRAFT",
+      "description": "Bản import từ source GLB11clip: mesh/deform rig/11mapped actions; mở không active action,11NLA muted. Không khôi phục authoring/control rig gốc, không lossless motion hoặc runtime approval.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend"
+      }
+    },
+    {
+      "id": "unit-k-dcc79-recipe",
+      "type": "file",
+      "title": "ST79 · recipe và inventory DCC · DRAFT",
+      "description": "13file/2PNG, builder/inspector/source/tool pins và báo cáo mở lại. Giữ source GLB gốc, không xuất GLB mới;0human/art approvals,G1 mở.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-dcc79-qa",
+      "type": "file",
+      "title": "ST79 · kiểm chứng DCC handoff · DRAFT",
+      "description": "Fresh independent review NOT VERIFIED do workspace agent credit; parent serial18automatedchecks đạt. Full curve/event/PBR/art/roundtrip và G1 chưa duyệt; GLB vẫn là nguồn kiểm trước mọi export ứng viên.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-79/README.md"
+      }
+    },
+    {
+      "id": "unit-k-dcc80-qa",
+      "type": "file",
+      "title": "ST80 · fresh review frozen DCC79 · DRAFT",
+      "description": "Fresh independent finite DCC handoff review PASS:18CLIgroups, owncorroboration/audit0additivegroups,1DRAFTvisualreceipt/3ảnh mở. Source/QA79blocked labels giữ lịch sử; art/fullcurve/neutral/runtime/G1 chưa duyệt.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-80/README.md"
+      }
+    },
+    {
+      "id": "unit-k-import81-heatmap",
+      "type": "asset",
+      "title": "ST81 · finite import diagnostic heatmap · DRAFT",
+      "description": "Heatmap thực mở: 11 clip × 19 phase, max vertex distance theo mm tuyến tính; Shoot 5/34 sáng nhất 40,158 mm. Nhãn 0.000 có thể là số dương nhỏ. Scientific diagnostic DRAFT, chưa cô lập nguyên nhân/full curve/art acceptance; nguồn/runtime giữ nguyên.",
+      "data": {
+        "assetId": "unit-k-import81-heatmap",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-import81-packet",
+      "type": "file",
+      "title": "ST81 · dữ liệu/recipe finite import · DRAFT",
+      "description": "V2: 37 file gồm read-only samplers, preflight, 209 rows, summary/coverage/witness/plot/SHA. Sửa locator metadata, số đo nguyên; không chứa GLB/blend/raw arrays. Diagnostic DRAFT, 0 human/G1 approvals.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-import81-qa",
+      "type": "file",
+      "title": "ST81 · kiểm chứng finite import diagnostic · DRAFT",
+      "description": "Kế hoạch a488c25 được commit trước triển khai/đo. Fresh independent review PASS tính đúng phép đo hữu hạn; LOW locator finding CLOSED. Root khớp 4 core reports/10 audit JSON; nguồn/runtime giữ, chưa full curve/art/G1 acceptance.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-81/README.md"
+      }
+    },
+    {
+      "id": "unit-k-clock82-qa",
+      "type": "file",
+      "title": "ST82 · native clock substitution · DRAFT",
+      "description": "Đối chiếu riêng tại Shoot 5/34: native ở requested time và actual Blender time. Kiểm giả thuyết clock tại một mẫu; chưa cô lập importer/curve/FP/backend hoặc duyệt art/full curve/runtime/G1.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-82/README.md"
+      }
+    },
+    {
+      "id": "unit-k-joint83-qa",
+      "type": "file",
+      "title": "ST83 · joint affine diagnostic · DRAFT",
+      "description": "13 joint tại một timestamp Shoot 5/34, so world/local affine frames sau chuẩn hóa default-reference cố định. Không gọi raw TRS khác basis là lỗi rotation hoặc tự duyệt art/full curve/runtime/G1.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-83/README.md"
+      }
+    },
+    {
+      "id": "unit-k-tangent84-qa",
+      "type": "file",
+      "title": "ST84 · zero-tangent handle counterfactual · DRAFT",
+      "description": "Một copied action trong bộ nhớ, thay handle-only của hai source-zero-tangent CUBIC channels tại Shoot5/34; baseline/intervention/rollback có controls. Không source repair/export hoặc art/full curve/runtime/G1 approval.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-84/README.md"
+      }
+    },
+    {
+      "id": "unit-k-shoot85-qa",
+      "type": "file",
+      "title": "ST85 · fixed finite Shoot sweep · DRAFT",
+      "description": "Đã đo45logicalrows/44actualclocks, maxresidual0,355µm/pooledRMS0,108µm,45rollback/control84 exact; source-zero-tangent memorycopy. Finite diagnostic DRAFT; chưa fullcurve/art/runtime/G1 hoặc persistedcandidate.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-85/README.md"
+      }
+    },
+    {
+      "id": "unit-k-candidate86-qa",
+      "type": "file",
+      "title": "ST86 · persisted Shoot candidate · DRAFT",
+      "description": "Saved candidate + fresh readonly135Bpy/45native states exact85 on45logicalrows/44actualclocks. Persistence/finite parity only; source/runtime unchanged, no export/art/G1 approval. See QA for independent review and reproduction.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-86/README.md"
+      }
+    },
+    {
+      "id": "unit-k-shoot-zero-tangent-candidate",
+      "type": "file",
+      "title": "Unit-K · Shoot .blend candidate · DRAFT",
+      "description": "Separate frozen editor project: original11actions plus one fakeuser Shoot action using unchanged84/85 zero-source-tangent handles. Saved reference display, not neutral/PBR/art or runtime acceptance; provenance/hash/usage in folder.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-export87-preflight-qa",
+      "type": "file",
+      "title": "ST87 · clip mapping/export preflight · DRAFT",
+      "description": "11clip mapping rows/19supportedRNAoptions; two readonly runs/fiveJSONbyteexact. Workerworkspacecreditblocked; independentreview NOT_VERIFIED, export/roundtrip NOT_RUN. Candidate/source/runtime unchanged,G1open.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-87/README.md"
+      }
+    },
+    {
+      "id": "unit-k-roundtrip88-qa",
+      "type": "file",
+      "title": "ST88 · Shoot GLB parity · NEEDS WORK",
+      "description": "45 logical rows/44 clocks; max vertex 1.342m, Muzzle1.262m. Two root readonly runs/five JSON exact, actual r170 stills. Independent review NOT_VERIFIED; DRAFT/G1 open.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-88/README.md"
+      }
+    },
+    {
+      "id": "unit-k-roundtrip88-artifact",
+      "type": "file",
+      "title": "Shoot-only GLB diagnostic · quarantined DRAFT",
+      "description": "One export from candidate86; debug vertex IDs retained. Structural/source controls passed, pose/Muzzle parity failed. No production/runtime/art approval.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-glb-roundtrip-study",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-sign89-qa",
+      "type": "file",
+      "title": "ST89 · sign-only counterfactual · DRAFT",
+      "description": "72 sign-byte changes; vertex max1.342m→0.357µm on45rows/44clocks. Source/baseline exact; two root readonly runs/ten reports exact. Independent review NOT_VERIFIED; no art/runtime approval.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-89/README.md"
+      }
+    },
+    {
+      "id": "unit-k-sign89-artifact",
+      "type": "file",
+      "title": "Shoot sign-continuity GLB copy · DRAFT",
+      "description": "Separate6134a5ea… from frozen88; no export/source save or runtime change. Shoot-only/debug IDs, finite technical evidence only, G1open.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-sign-continuity-study",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-animation90-qa",
+      "type": "file",
+      "title": "ST90 · read-only animation preflight · QA",
+      "description": "15Node tests; ST88 two CUBIC sign findings, ST89 sign clear but six Kai names missing. Five actual GLB cases/two runs/sixJSON exact. Root self-QA, independent review NOT_VERIFIED.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-90/README.md"
+      }
+    },
+    {
+      "id": "unit-k-animation90-policy",
+      "type": "file",
+      "title": "Kai animation export preflight policy · DRAFT",
+      "description": "CLI stdout-only: CUBIC key sign/shape/time and optional manifest clip-name coverage. No repair/export/runtime/art/G1 approval.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/export-animation-policy/README.md"
+      }
+    },
+    {
+      "id": "unit-k-full91-qa",
+      "type": "file",
+      "title": "ST91 · full action bundle · finite QA/DRAFT",
+      "description": "One export/11clips;75rows/74clip-clocks,guarded vertex max0.581µm. Two readonly runs/ten reports exact. Five new sign-boundary interiors NOT_VERIFIED; no independent/art/runtime approval.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-91/README.md"
+      }
+    },
+    {
+      "id": "unit-k-full91-artifact",
+      "type": "file",
+      "title": "Unit-K full action bundle study · raw+guarded DRAFT",
+      "description": "Raw27cb377f…/guardfb11fe45…,818980bytes each. Eleven named clips,13joints/6materials/debug IDs. Experimental sign guard, no production consumer/G1 acceptance.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/full-animation-bundle-study",
+        "directory": true
+      }
+    },
+    {
+      "id": "unit-k-jump99-qa",
+      "type": "file",
+      "title": "ST99 · Jump · QA",
+      "description": "90 thời điểm Jump. Sai số đỉnh trên 25 mẫu mới trong vùng giảm từ 16,44 xuống 0,2092 mm. Gốc Muzzle giữ nguyên.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-99/README.md"
+      }
+    },
+    {
+      "id": "unit-k-jump99-artifact",
+      "type": "file",
+      "title": "ST99 · Unit-K Jump · DRAFT",
+      "description": "Bản nghiên cứu Thigh.R. Chưa duyệt art, runtime hoặc G1.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/jump-thigh-study",
+        "directory": true
+      }
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-candidate86-worker/phase1/source_preflight.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-candidate86-worker/phase1/source-preflight7.json",
+      "/workspace/work/unit-k-candidate86-worker/phase1/transient7"
+    ],
+    "exitCode": 0,
+    "timeoutSeconds": 180
+  },
+  {
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-candidate86-worker/phase1/source_preflight.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-candidate86-worker/phase1/source-preflight8.json",
+      "/workspace/work/unit-k-candidate86-worker/phase1/transient8"
+    ],
+    "exitCode": 0,
+    "timeoutSeconds": 180
+  }
+]

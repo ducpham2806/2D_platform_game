@@ -1,0 +1,53 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "groups": [
+    {
+      "name": "opened scientific plot and seven retained/decoded/fresh diagnostic views",
+      "status": "PASS"
+    }
+  ],
+  "images": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/plots/short-bridge-tradeoff.png",
+      "sha256": "c4a68e94524f576faa98e1ef7e79d7feccd9ca6c9d8d5bb138b15b0b4966db51"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/compare-cut.png",
+      "sha256": "17a61d8953d152998bd20c71aff791cc57db8380f25f8de7d85d841ccee970d2"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/touch-cut.png",
+      "sha256": "eaa9cdb8fef43058bbef08434ba26e5319d5102ce7f082112a101c134958789c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/pc-post-bridge.png",
+      "sha256": "f35f62c033992e093ef96b2138c604f4689915ac518085f1e01e0d3c7c6cf613"
+    },
+    {
+      "path": "media/decoded-compare-23.png",
+      "sha256": "17a61d8953d152998bd20c71aff791cc57db8380f25f8de7d85d841ccee970d2"
+    },
+    {
+      "path": "render/live-candidate-13.png",
+      "sha256": "e4b76474cd01e4e099630a05f024bdb80acebe1c7828250cb6e74b84e6291da9"
+    },
+    {
+      "path": "render/live-candidate-72.png",
+      "sha256": "f24611fa3600b7e16cb2785a686d34497e2db31a01563d82da60f75b58752a61"
+    },
+    {
+      "path": "render/live-touch-cut.png",
+      "sha256": "eaa9cdb8fef43058bbef08434ba26e5319d5102ce7f082112a101c134958789c"
+    }
+  ],
+  "observations": [
+    "Four-panel scientific figure labels/control-candidate colors/h-holdout/nativeRun baseline and mixed rate trade-off are readable; footer preserves finite-only and DRAFT limits",
+    "PC/touch actor/feet/actual cyan solid/native amber dashed guide endpoints and six controls lie inside canvas/viewport; source AGE/manualFX and clocks visible",
+    "Compare control-left .12 versus candidate-right .08 is correctly labelled; frame23 wall .766667 does not depict exact .75 cut",
+    "Paused view holds character/guide while explicit FX can age; postbridge shows overlapping actual/native guides; disposed view hides actor/guides and disables owned controls",
+    "Historical review-pending captions describe capture time, not current acceptance"
+  ],
+  "limits": [
+    "Static/decoded visual inspection and emulated browser probes only; no artistic acceptance, continuous smoothness judgment, real-device or human playtest"
+  ]
+}

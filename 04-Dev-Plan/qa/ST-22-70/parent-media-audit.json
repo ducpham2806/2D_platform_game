@@ -1,0 +1,59 @@
+{
+  "status": "PASS_PARENT_PAIRED_CHECKS",
+  "independentReview": "Separate independent review70 required; this is same-author paired verification",
+  "pairedRows": 81,
+  "liveRows": 74,
+  "protectedTransformMaxResidual": 0,
+  "outsideBridgeNativeMaxResidual": 0,
+  "clockActionMaxResidual": 0,
+  "cutJumps": [
+    {
+      "wallTime": 0.3,
+      "candidateM": 0,
+      "controlM": 0
+    },
+    {
+      "wallTime": 0.34,
+      "candidateM": 0,
+      "controlM": 0
+    },
+    {
+      "wallTime": 0.38,
+      "candidateM": 0,
+      "controlM": 0
+    },
+    {
+      "wallTime": 0.75,
+      "candidateM": 0,
+      "controlM": 0
+    }
+  ],
+  "pausedCarryFrames": [
+    13,
+    17,
+    19
+  ],
+  "encoded": [
+    {
+      "width": 960,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79"
+    },
+    {
+      "width": 960,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79"
+    }
+  ],
+  "reportSha256": {
+    "candidate": "df64a143967eab3afd1d6da7daa7717a91979d718ea7454efe1c63377f95de40",
+    "control": "1795aa83b6760c15e0112399dd095f16752490008a9db8f185d4dfda3bb495c0"
+  },
+  "limits": [
+    "Same-author paired audit against frozen67 pose carry; independent source/raw/encoded review separate",
+    "Sampled pose continuity only; no C1/velocity/contact/aim/art/G1 approval",
+    "Rendered with explicit time steps and SwiftShader, no hardware performance claim"
+  ]
+}

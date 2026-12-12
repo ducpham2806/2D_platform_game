@@ -1,0 +1,31 @@
+{
+  "status": "SELF_VERIFIED_INDEPENDENT_REVIEW_NOT_VERIFIED",
+  "baseCommit": "cb18289e0908a8d075a84998b1623ae421a4f365",
+  "gameTests": 895,
+  "gameTestFiles": 78,
+  "testLintFormatBuildAssetsPassed": true,
+  "finalGameFormatPassed": true,
+  "docsWarnings": 0,
+  "nativeProjectOk": true,
+  "nativePreviewRunnable": true,
+  "nativeCanvasOk": true,
+  "nativeUpstreamCommit": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "boards": 3,
+  "assets": 109,
+  "motionNodes": 157,
+  "frozenFilesAfterDocs": 182,
+  "protectedGitRootsUnchanged": [
+    "game/src",
+    "game/public",
+    "game/scripts",
+    "game/package.json",
+    "game/package-lock.json",
+    "03-Data"
+  ],
+  "journalLatestEntries": 3,
+  "archived69Unchanged": true,
+  "startLines": 60,
+  "contextBytes": 20098,
+  "independentReview": "NOT_VERIFIED_AGENT_CREDIT",
+  "sourceMotionGlbOrRuntimeChanges": false
+}

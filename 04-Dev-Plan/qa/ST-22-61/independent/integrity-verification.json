@@ -1,0 +1,2072 @@
+{
+  "status": "PASS_INDEPENDENT_RAW_DENSE_PROTECTED_MATRICES_AND_TWO_CONTROL_ARCS",
+  "profiles": 52,
+  "samples": 17836,
+  "protectedJoints": 11,
+  "maxProtectedMatrixGap": 0,
+  "aggregate": {
+    "pose-carry": {
+      "profiles": 13,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0.345121197940734,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "maxPredictionEndRadians": 0,
+      "minPredictionNativeUnitDot": 1
+    },
+    "velocity-carry": {
+      "profiles": 13,
+      "maxMuzzleDeviationFromPoseCarryM": 0.345121197940734,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "maxPredictionEndRadians": 1.7365803206402677,
+      "minPredictionNativeUnitDot": 0.9127674691209035
+    },
+    "taper1": {
+      "profiles": 13,
+      "maxMuzzleDeviationFromPoseCarryM": 0.2597978888255133,
+      "maxMuzzleDeviationFromConstantM": 0.09770317358482057,
+      "maxMuzzleDifferenceBetweenPowersM": 0.09704416519451152,
+      "maxPredictionEndRadians": 0.8682901603201338,
+      "minPredictionNativeUnitDot": 0.9127674691209035
+    },
+    "taper3": {
+      "profiles": 13,
+      "maxMuzzleDeviationFromPoseCarryM": 0.17030787846355275,
+      "maxMuzzleDeviationFromConstantM": 0.19271556531017367,
+      "maxMuzzleDifferenceBetweenPowersM": 0.09704416519451152,
+      "maxPredictionEndRadians": 0.4341450801600669,
+      "minPredictionNativeUnitDot": 0.9127674691209035
+    }
+  },
+  "profilesData": [
+    {
+      "profileId": "grid-0",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0.010144831219284237,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010144831219284237,
+        "actualMuzzle": [
+          -0.3414798441673816,
+          1.0382194754379281,
+          0.5344528796370326
+        ],
+        "referenceMuzzle": [
+          -0.3416073832638241,
+          1.0477621975318896,
+          0.5378934884907186
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "grid-00"
+    },
+    {
+      "profileId": "grid-1",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.010144831219284237,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010144831219284237,
+        "actualMuzzle": [
+          -0.3416073832638241,
+          1.0477621975318896,
+          0.5378934884907186
+        ],
+        "referenceMuzzle": [
+          -0.3414798441673816,
+          1.0382194754379281,
+          0.5344528796370326
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9391818918457043,
+      "maxPredictionEndRadians": 0.04720382871368012,
+      "workerProfileId": "grid-01"
+    },
+    {
+      "profileId": "grid-2",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.008210807409277461,
+      "maxMuzzleDeviationFromConstantM": 0.0023256875675959107,
+      "maxMuzzleDifferenceBetweenPowersM": 0.00267903466870144,
+      "poseCarryWitness": {
+        "timeSeconds": 0.48333333333333334,
+        "activeId": "B",
+        "deviationM": 0.008210807409277461,
+        "actualMuzzle": [
+          -0.337773685280201,
+          1.0585373311726207,
+          0.5436155105947118
+        ],
+        "referenceMuzzle": [
+          -0.3376896953658534,
+          1.0507517483174595,
+          0.5410087878223492
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.5,
+        "activeId": "B",
+        "deviationM": 0.0023256875675959107,
+        "actualMuzzle": [
+          -0.3495896178174049,
+          1.0186506439962626,
+          0.5219625465161473
+        ],
+        "referenceMuzzle": [
+          -0.349631267024626,
+          1.0207988769618144,
+          0.5228525932179133
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.00267903466870144,
+        "actualMuzzle": [
+          -0.3474790463271497,
+          1.0259111968566441,
+          0.5262626139833493
+        ],
+        "referenceMuzzle": [
+          -0.3474347385736631,
+          1.0234262781994927,
+          0.5252623925846449
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9391818918457043,
+      "maxPredictionEndRadians": 0.02360191435684006,
+      "workerProfileId": "grid-02"
+    },
+    {
+      "profileId": "grid-3",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.005893819416860887,
+      "maxMuzzleDeviationFromConstantM": 0.004953080476367553,
+      "maxMuzzleDifferenceBetweenPowersM": 0.00267903466870144,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4791666666666667,
+        "activeId": "B",
+        "deviationM": 0.005893819416860887,
+        "actualMuzzle": [
+          -0.33337731317434305,
+          1.0707129606165458,
+          0.5497157155536813
+        ],
+        "referenceMuzzle": [
+          -0.3333314201973951,
+          1.0650777615661444,
+          0.5479895832251533
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.004953080476367553,
+        "actualMuzzle": [
+          -0.3474347385736631,
+          1.0234262781994927,
+          0.5252623925846449
+        ],
+        "referenceMuzzle": [
+          -0.3475162566106068,
+          1.0280243660840778,
+          0.5271019438398858
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.00267903466870144,
+        "actualMuzzle": [
+          -0.3474347385736631,
+          1.0234262781994927,
+          0.5252623925846449
+        ],
+        "referenceMuzzle": [
+          -0.3474790463271497,
+          1.0259111968566441,
+          0.5262626139833493
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9391818918457043,
+      "maxPredictionEndRadians": 0.01180095717842003,
+      "workerProfileId": "grid-03"
+    },
+    {
+      "profileId": "grid-4",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 1.616585372808217e-14,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.7666666666666667,
+        "activeId": "B",
+        "deviationM": 1.616585372808217e-14,
+        "actualMuzzle": [
+          -0.34143880303014734,
+          1.046020612899666,
+          0.5343661137498664
+        ],
+        "referenceMuzzle": [
+          -0.34143880303016233,
+          1.0460206128996634,
+          0.534366113749861
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "grid-04"
+    },
+    {
+      "profileId": "grid-5",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 1.616585372808217e-14,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7666666666666667,
+        "activeId": "B",
+        "deviationM": 1.616585372808217e-14,
+        "actualMuzzle": [
+          -0.34143880303016233,
+          1.0460206128996634,
+          0.534366113749861
+        ],
+        "referenceMuzzle": [
+          -0.34143880303014734,
+          1.046020612899666,
+          0.5343661137498664
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9434437089053054,
+      "maxPredictionEndRadians": 1.7159276067245145e-13,
+      "workerProfileId": "grid-05"
+    },
+    {
+      "profileId": "grid-6",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 1.3234026103597826e-14,
+      "maxMuzzleDeviationFromConstantM": 3.5375022836247756e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.254124880797222e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.3234026103597826e-14,
+        "actualMuzzle": [
+          -0.33753796238245465,
+          1.0595882662309462,
+          0.5408484076792233
+        ],
+        "referenceMuzzle": [
+          -0.3375379623824422,
+          1.0595882662309488,
+          0.5408484076792269
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.775,
+        "activeId": "B",
+        "deviationM": 3.5375022836247756e-15,
+        "actualMuzzle": [
+          -0.3474693042350927,
+          1.0248602977891352,
+          0.523356518100191
+        ],
+        "referenceMuzzle": [
+          -0.347469304235096,
+          1.0248602977891343,
+          0.52335651810019
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.7708333333333334,
+        "activeId": "B",
+        "deviationM": 4.254124880797222e-15,
+        "actualMuzzle": [
+          -0.3447364392329812,
+          1.0344808552493232,
+          0.5285003836780581
+        ],
+        "referenceMuzzle": [
+          -0.34473643923297725,
+          1.034480855249324,
+          0.5285003836780594
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9434437089053054,
+      "maxPredictionEndRadians": 8.579638033622573e-14,
+      "workerProfileId": "grid-06"
+    },
+    {
+      "profileId": "grid-7",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 9.950596442268225e-15,
+      "maxMuzzleDeviationFromConstantM": 7.759855363937756e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.254124880797222e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7541666666666667,
+        "activeId": "B",
+        "deviationM": 9.950596442268225e-15,
+        "actualMuzzle": [
+          -0.3283473379607842,
+          1.0912604786620075,
+          0.5543068713044605
+        ],
+        "referenceMuzzle": [
+          -0.32834733796077475,
+          1.0912604786620095,
+          0.554306871304463
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.775,
+        "activeId": "B",
+        "deviationM": 7.759855363937756e-15,
+        "actualMuzzle": [
+          -0.3474693042350888,
+          1.024860297789136,
+          0.5233565181001926
+        ],
+        "referenceMuzzle": [
+          -0.347469304235096,
+          1.0248602977891343,
+          0.52335651810019
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.7708333333333334,
+        "activeId": "B",
+        "deviationM": 4.254124880797222e-15,
+        "actualMuzzle": [
+          -0.34473643923297725,
+          1.034480855249324,
+          0.5285003836780594
+        ],
+        "referenceMuzzle": [
+          -0.3447364392329812,
+          1.0344808552493232,
+          0.5285003836780581
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9434437089053054,
+      "maxPredictionEndRadians": 4.289819016811286e-14,
+      "workerProfileId": "grid-07"
+    },
+    {
+      "profileId": "grid-8",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0.010141044104422256,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010141044104422256,
+        "actualMuzzle": [
+          -0.3341127430125373,
+          0.9783593814640745,
+          0.5450617524134216
+        ],
+        "referenceMuzzle": [
+          -0.3341516747231386,
+          0.9876314965325854,
+          0.5491687150387738
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "grid-08"
+    },
+    {
+      "profileId": "grid-9",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.010141044104422256,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010141044104422256,
+        "actualMuzzle": [
+          -0.3341516747231386,
+          0.9876314965325854,
+          0.5491687150387738
+        ],
+        "referenceMuzzle": [
+          -0.3341127430125373,
+          0.9783593814640745,
+          0.5450617524134216
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.04720382871368012,
+      "workerProfileId": "grid-09"
+    },
+    {
+      "profileId": "grid-10",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.008205521111575057,
+      "maxMuzzleDeviationFromConstantM": 0.0023256875256832802,
+      "maxMuzzleDifferenceBetweenPowersM": 0.0026789711159399036,
+      "poseCarryWitness": {
+        "timeSeconds": 0.48333333333333334,
+        "activeId": "B",
+        "deviationM": 0.008205521111575057,
+        "actualMuzzle": [
+          -0.3308186945229778,
+          0.998415968365852,
+          0.5555521040005132
+        ],
+        "referenceMuzzle": [
+          -0.3308128906826134,
+          0.9908399733045228,
+          0.5524001455841225
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.5,
+        "activeId": "B",
+        "deviationM": 0.0023256875256832802,
+        "actualMuzzle": [
+          -0.34180999643998244,
+          0.9596199625173654,
+          0.5311464650989433
+        ],
+        "referenceMuzzle": [
+          -0.3418336859700103,
+          0.9617024066508906,
+          0.5321816886033288
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.0026789711159399036,
+        "actualMuzzle": [
+          -0.3395411085585635,
+          0.9663362308773864,
+          0.5360457296609626
+        ],
+        "referenceMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.02360191435684006,
+      "workerProfileId": "grid-10"
+    },
+    {
+      "profileId": "grid-11",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.005888635027179933,
+      "maxMuzzleDeviationFromConstantM": 0.004952962832601553,
+      "maxMuzzleDifferenceBetweenPowersM": 0.0026789711159399036,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4791666666666667,
+        "activeId": "B",
+        "deviationM": 0.005888635027179933,
+        "actualMuzzle": [
+          -0.3268046663045359,
+          1.0105851468169957,
+          0.5624343119651891
+        ],
+        "referenceMuzzle": [
+          -0.32681848616836545,
+          1.0050922710412276,
+          0.5603120143407563
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.004952962832601553,
+        "actualMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ],
+        "referenceMuzzle": [
+          -0.339560829753425,
+          0.9683859810015216,
+          0.5370302259236268
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.0026789711159399036,
+        "actualMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ],
+        "referenceMuzzle": [
+          -0.3395411085585635,
+          0.9663362308773864,
+          0.5360457296609626
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.01180095717842003,
+      "workerProfileId": "grid-11"
+    },
+    {
+      "profileId": "grid-12",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 1.598229574898881e-14,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.598229574898881e-14,
+        "actualMuzzle": [
+          -0.33748324529663665,
+          1.05918441397303,
+          0.5409568687298049
+        ],
+        "referenceMuzzle": [
+          -0.3374832452966516,
+          1.0591844139730269,
+          0.5409568687298001
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "grid-12"
+    },
+    {
+      "profileId": "grid-13",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 1.598229574898881e-14,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.598229574898881e-14,
+        "actualMuzzle": [
+          -0.3374832452966516,
+          1.0591844139730269,
+          0.5409568687298001
+        ],
+        "referenceMuzzle": [
+          -0.33748324529663665,
+          1.05918441397303,
+          0.5409568687298049
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9425606195477574,
+      "maxPredictionEndRadians": 1.7159276067245145e-13,
+      "workerProfileId": "grid-13"
+    },
+    {
+      "profileId": "grid-14",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 1.3304275519428916e-14,
+      "maxMuzzleDeviationFromConstantM": 3.621437911838241e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.325597599836452e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.3304275519428916e-14,
+        "actualMuzzle": [
+          -0.337483245296649,
+          1.0591844139730275,
+          0.5409568687298006
+        ],
+        "referenceMuzzle": [
+          -0.33748324529663665,
+          1.05918441397303,
+          0.5409568687298049
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.7791666666666667,
+        "activeId": "B",
+        "deviationM": 3.621437911838241e-15,
+        "actualMuzzle": [
+          -0.3496250090667929,
+          1.0170551454227845,
+          0.5190957760374331
+        ],
+        "referenceMuzzle": [
+          -0.3496250090667962,
+          1.0170551454227834,
+          0.5190957760374322
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.7708333333333334,
+        "activeId": "B",
+        "deviationM": 4.325597599836452e-15,
+        "actualMuzzle": [
+          -0.34469966979113553,
+          1.034259491317578,
+          0.5285567465416222
+        ],
+        "referenceMuzzle": [
+          -0.34469966979113165,
+          1.0342594913175782,
+          0.5285567465416241
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9425606195477574,
+      "maxPredictionEndRadians": 8.579638033622573e-14,
+      "workerProfileId": "grid-14"
+    },
+    {
+      "profileId": "grid-15",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 9.687769470106279e-15,
+      "maxMuzzleDeviationFromConstantM": 7.724033107467241e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.325597599836452e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7583333333333333,
+        "activeId": "B",
+        "deviationM": 9.687769470106279e-15,
+        "actualMuzzle": [
+          -0.3330376740528474,
+          1.0743921206468374,
+          0.5477962749027945
+        ],
+        "referenceMuzzle": [
+          -0.33303767405283824,
+          1.0743921206468394,
+          0.5477962749027969
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.775,
+        "activeId": "B",
+        "deviationM": 7.724033107467241e-15,
+        "actualMuzzle": [
+          -0.3474416867759024,
+          1.0247045252697347,
+          0.5233954030394816
+        ],
+        "referenceMuzzle": [
+          -0.3474416867759096,
+          1.024704525269733,
+          0.5233954030394792
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.7708333333333334,
+        "activeId": "B",
+        "deviationM": 4.325597599836452e-15,
+        "actualMuzzle": [
+          -0.34469966979113165,
+          1.0342594913175782,
+          0.5285567465416241
+        ],
+        "referenceMuzzle": [
+          -0.34469966979113553,
+          1.034259491317578,
+          0.5285567465416222
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9425606195477574,
+      "maxPredictionEndRadians": 4.289819016811286e-14,
+      "workerProfileId": "grid-15"
+    },
+    {
+      "profileId": "grid-16",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0.010144831219284237,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010144831219284237,
+        "actualMuzzle": [
+          -0.3414798441673816,
+          1.0382194754379281,
+          0.5344528796370326
+        ],
+        "referenceMuzzle": [
+          -0.3416073832638241,
+          1.0477621975318896,
+          0.5378934884907186
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "grid-16"
+    },
+    {
+      "profileId": "grid-17",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.010144831219284237,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010144831219284237,
+        "actualMuzzle": [
+          -0.3416073832638241,
+          1.0477621975318896,
+          0.5378934884907186
+        ],
+        "referenceMuzzle": [
+          -0.3414798441673816,
+          1.0382194754379281,
+          0.5344528796370326
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9391818918457043,
+      "maxPredictionEndRadians": 0.04720382871368012,
+      "workerProfileId": "grid-17"
+    },
+    {
+      "profileId": "grid-18",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.008210807409277461,
+      "maxMuzzleDeviationFromConstantM": 0.0023256875675959107,
+      "maxMuzzleDifferenceBetweenPowersM": 0.00267903466870144,
+      "poseCarryWitness": {
+        "timeSeconds": 0.48333333333333334,
+        "activeId": "B",
+        "deviationM": 0.008210807409277461,
+        "actualMuzzle": [
+          -0.337773685280201,
+          1.0585373311726207,
+          0.5436155105947118
+        ],
+        "referenceMuzzle": [
+          -0.3376896953658534,
+          1.0507517483174595,
+          0.5410087878223492
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.5,
+        "activeId": "B",
+        "deviationM": 0.0023256875675959107,
+        "actualMuzzle": [
+          -0.3495896178174049,
+          1.0186506439962626,
+          0.5219625465161473
+        ],
+        "referenceMuzzle": [
+          -0.349631267024626,
+          1.0207988769618144,
+          0.5228525932179133
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.00267903466870144,
+        "actualMuzzle": [
+          -0.3474790463271497,
+          1.0259111968566441,
+          0.5262626139833493
+        ],
+        "referenceMuzzle": [
+          -0.3474347385736631,
+          1.0234262781994927,
+          0.5252623925846449
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9391818918457043,
+      "maxPredictionEndRadians": 0.02360191435684006,
+      "workerProfileId": "grid-18"
+    },
+    {
+      "profileId": "grid-19",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.005893819416860887,
+      "maxMuzzleDeviationFromConstantM": 0.004953080476367553,
+      "maxMuzzleDifferenceBetweenPowersM": 0.00267903466870144,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4791666666666667,
+        "activeId": "B",
+        "deviationM": 0.005893819416860887,
+        "actualMuzzle": [
+          -0.33337731317434305,
+          1.0707129606165458,
+          0.5497157155536813
+        ],
+        "referenceMuzzle": [
+          -0.3333314201973951,
+          1.0650777615661444,
+          0.5479895832251533
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.004953080476367553,
+        "actualMuzzle": [
+          -0.3474347385736631,
+          1.0234262781994927,
+          0.5252623925846449
+        ],
+        "referenceMuzzle": [
+          -0.3475162566106068,
+          1.0280243660840778,
+          0.5271019438398858
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.00267903466870144,
+        "actualMuzzle": [
+          -0.3474347385736631,
+          1.0234262781994927,
+          0.5252623925846449
+        ],
+        "referenceMuzzle": [
+          -0.3474790463271497,
+          1.0259111968566441,
+          0.5262626139833493
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9391818918457043,
+      "maxPredictionEndRadians": 0.01180095717842003,
+      "workerProfileId": "grid-19"
+    },
+    {
+      "profileId": "grid-20",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 1.616585372808217e-14,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.7666666666666667,
+        "activeId": "B",
+        "deviationM": 1.616585372808217e-14,
+        "actualMuzzle": [
+          -0.34143880303014734,
+          1.046020612899666,
+          0.5343661137498664
+        ],
+        "referenceMuzzle": [
+          -0.34143880303016233,
+          1.0460206128996634,
+          0.534366113749861
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "grid-20"
+    },
+    {
+      "profileId": "grid-21",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 1.616585372808217e-14,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7666666666666667,
+        "activeId": "B",
+        "deviationM": 1.616585372808217e-14,
+        "actualMuzzle": [
+          -0.34143880303016233,
+          1.0460206128996634,
+          0.534366113749861
+        ],
+        "referenceMuzzle": [
+          -0.34143880303014734,
+          1.046020612899666,
+          0.5343661137498664
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9434437089053054,
+      "maxPredictionEndRadians": 1.7159276067245145e-13,
+      "workerProfileId": "grid-21"
+    },
+    {
+      "profileId": "grid-22",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 1.3234026103597826e-14,
+      "maxMuzzleDeviationFromConstantM": 3.5375022836247756e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.254124880797222e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.3234026103597826e-14,
+        "actualMuzzle": [
+          -0.33753796238245465,
+          1.0595882662309462,
+          0.5408484076792233
+        ],
+        "referenceMuzzle": [
+          -0.3375379623824422,
+          1.0595882662309488,
+          0.5408484076792269
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.775,
+        "activeId": "B",
+        "deviationM": 3.5375022836247756e-15,
+        "actualMuzzle": [
+          -0.3474693042350927,
+          1.0248602977891352,
+          0.523356518100191
+        ],
+        "referenceMuzzle": [
+          -0.347469304235096,
+          1.0248602977891343,
+          0.52335651810019
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.7708333333333334,
+        "activeId": "B",
+        "deviationM": 4.254124880797222e-15,
+        "actualMuzzle": [
+          -0.3447364392329812,
+          1.0344808552493232,
+          0.5285003836780581
+        ],
+        "referenceMuzzle": [
+          -0.34473643923297725,
+          1.034480855249324,
+          0.5285003836780594
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9434437089053054,
+      "maxPredictionEndRadians": 8.579638033622573e-14,
+      "workerProfileId": "grid-22"
+    },
+    {
+      "profileId": "grid-23",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 9.950596442268225e-15,
+      "maxMuzzleDeviationFromConstantM": 7.759855363937756e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.254124880797222e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7541666666666667,
+        "activeId": "B",
+        "deviationM": 9.950596442268225e-15,
+        "actualMuzzle": [
+          -0.3283473379607842,
+          1.0912604786620075,
+          0.5543068713044605
+        ],
+        "referenceMuzzle": [
+          -0.32834733796077475,
+          1.0912604786620095,
+          0.554306871304463
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.775,
+        "activeId": "B",
+        "deviationM": 7.759855363937756e-15,
+        "actualMuzzle": [
+          -0.3474693042350888,
+          1.024860297789136,
+          0.5233565181001926
+        ],
+        "referenceMuzzle": [
+          -0.347469304235096,
+          1.0248602977891343,
+          0.52335651810019
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.7708333333333334,
+        "activeId": "B",
+        "deviationM": 4.254124880797222e-15,
+        "actualMuzzle": [
+          -0.34473643923297725,
+          1.034480855249324,
+          0.5285003836780594
+        ],
+        "referenceMuzzle": [
+          -0.3447364392329812,
+          1.0344808552493232,
+          0.5285003836780581
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9434437089053054,
+      "maxPredictionEndRadians": 4.289819016811286e-14,
+      "workerProfileId": "grid-23"
+    },
+    {
+      "profileId": "grid-24",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0.010141044104422256,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010141044104422256,
+        "actualMuzzle": [
+          -0.3341127430125373,
+          0.9783593814640745,
+          0.5450617524134216
+        ],
+        "referenceMuzzle": [
+          -0.3341516747231386,
+          0.9876314965325854,
+          0.5491687150387738
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "grid-24"
+    },
+    {
+      "profileId": "grid-25",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.010141044104422256,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010141044104422256,
+        "actualMuzzle": [
+          -0.3341516747231386,
+          0.9876314965325854,
+          0.5491687150387738
+        ],
+        "referenceMuzzle": [
+          -0.3341127430125373,
+          0.9783593814640745,
+          0.5450617524134216
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.04720382871368012,
+      "workerProfileId": "grid-25"
+    },
+    {
+      "profileId": "grid-26",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.008205521111575057,
+      "maxMuzzleDeviationFromConstantM": 0.0023256875256832802,
+      "maxMuzzleDifferenceBetweenPowersM": 0.0026789711159399036,
+      "poseCarryWitness": {
+        "timeSeconds": 0.48333333333333334,
+        "activeId": "B",
+        "deviationM": 0.008205521111575057,
+        "actualMuzzle": [
+          -0.3308186945229778,
+          0.998415968365852,
+          0.5555521040005132
+        ],
+        "referenceMuzzle": [
+          -0.3308128906826134,
+          0.9908399733045228,
+          0.5524001455841225
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.5,
+        "activeId": "B",
+        "deviationM": 0.0023256875256832802,
+        "actualMuzzle": [
+          -0.34180999643998244,
+          0.9596199625173654,
+          0.5311464650989433
+        ],
+        "referenceMuzzle": [
+          -0.3418336859700103,
+          0.9617024066508906,
+          0.5321816886033288
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.0026789711159399036,
+        "actualMuzzle": [
+          -0.3395411085585635,
+          0.9663362308773864,
+          0.5360457296609626
+        ],
+        "referenceMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.02360191435684006,
+      "workerProfileId": "grid-26"
+    },
+    {
+      "profileId": "grid-27",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.005888635027179933,
+      "maxMuzzleDeviationFromConstantM": 0.004952962832601553,
+      "maxMuzzleDifferenceBetweenPowersM": 0.0026789711159399036,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4791666666666667,
+        "activeId": "B",
+        "deviationM": 0.005888635027179933,
+        "actualMuzzle": [
+          -0.3268046663045359,
+          1.0105851468169957,
+          0.5624343119651891
+        ],
+        "referenceMuzzle": [
+          -0.32681848616836545,
+          1.0050922710412276,
+          0.5603120143407563
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.004952962832601553,
+        "actualMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ],
+        "referenceMuzzle": [
+          -0.339560829753425,
+          0.9683859810015216,
+          0.5370302259236268
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "B",
+        "deviationM": 0.0026789711159399036,
+        "actualMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ],
+        "referenceMuzzle": [
+          -0.3395411085585635,
+          0.9663362308773864,
+          0.5360457296609626
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.01180095717842003,
+      "workerProfileId": "grid-27"
+    },
+    {
+      "profileId": "grid-28",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 1.598229574898881e-14,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.598229574898881e-14,
+        "actualMuzzle": [
+          -0.33748324529663665,
+          1.05918441397303,
+          0.5409568687298049
+        ],
+        "referenceMuzzle": [
+          -0.3374832452966516,
+          1.0591844139730269,
+          0.5409568687298001
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "grid-28"
+    },
+    {
+      "profileId": "grid-29",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 1.598229574898881e-14,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.598229574898881e-14,
+        "actualMuzzle": [
+          -0.3374832452966516,
+          1.0591844139730269,
+          0.5409568687298001
+        ],
+        "referenceMuzzle": [
+          -0.33748324529663665,
+          1.05918441397303,
+          0.5409568687298049
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9425606195477574,
+      "maxPredictionEndRadians": 1.7159276067245145e-13,
+      "workerProfileId": "grid-29"
+    },
+    {
+      "profileId": "grid-30",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 1.3304275519428916e-14,
+      "maxMuzzleDeviationFromConstantM": 3.621437911838241e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.325597599836452e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.3304275519428916e-14,
+        "actualMuzzle": [
+          -0.337483245296649,
+          1.0591844139730275,
+          0.5409568687298006
+        ],
+        "referenceMuzzle": [
+          -0.33748324529663665,
+          1.05918441397303,
+          0.5409568687298049
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.7791666666666667,
+        "activeId": "B",
+        "deviationM": 3.621437911838241e-15,
+        "actualMuzzle": [
+          -0.3496250090667929,
+          1.0170551454227845,
+          0.5190957760374331
+        ],
+        "referenceMuzzle": [
+          -0.3496250090667962,
+          1.0170551454227834,
+          0.5190957760374322
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.7708333333333334,
+        "activeId": "B",
+        "deviationM": 4.325597599836452e-15,
+        "actualMuzzle": [
+          -0.34469966979113553,
+          1.034259491317578,
+          0.5285567465416222
+        ],
+        "referenceMuzzle": [
+          -0.34469966979113165,
+          1.0342594913175782,
+          0.5285567465416241
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9425606195477574,
+      "maxPredictionEndRadians": 8.579638033622573e-14,
+      "workerProfileId": "grid-30"
+    },
+    {
+      "profileId": "grid-31",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 373,
+      "maxMuzzleDeviationFromPoseCarryM": 9.687769470106279e-15,
+      "maxMuzzleDeviationFromConstantM": 7.724033107467241e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.325597599836452e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.7583333333333333,
+        "activeId": "B",
+        "deviationM": 9.687769470106279e-15,
+        "actualMuzzle": [
+          -0.3330376740528474,
+          1.0743921206468374,
+          0.5477962749027945
+        ],
+        "referenceMuzzle": [
+          -0.33303767405283824,
+          1.0743921206468394,
+          0.5477962749027969
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.775,
+        "activeId": "B",
+        "deviationM": 7.724033107467241e-15,
+        "actualMuzzle": [
+          -0.3474416867759024,
+          1.0247045252697347,
+          0.5233954030394816
+        ],
+        "referenceMuzzle": [
+          -0.3474416867759096,
+          1.024704525269733,
+          0.5233954030394792
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.7708333333333334,
+        "activeId": "B",
+        "deviationM": 4.325597599836452e-15,
+        "actualMuzzle": [
+          -0.34469966979113165,
+          1.0342594913175782,
+          0.5285567465416241
+        ],
+        "referenceMuzzle": [
+          -0.34469966979113553,
+          1.034259491317578,
+          0.5285567465416222
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9425606195477574,
+      "maxPredictionEndRadians": 4.289819016811286e-14,
+      "workerProfileId": "grid-31"
+    },
+    {
+      "profileId": "fixture-rapid-pose-carry-0",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 280,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0.345121197940734,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.35,
+        "activeId": "C",
+        "deviationM": 0.345121197940734,
+        "actualMuzzle": [
+          -0.42704720727786216,
+          0.7642885027688542,
+          0.28604547436451344
+        ],
+        "referenceMuzzle": [
+          -0.2465469202068279,
+          0.9075152608562318,
+          0.5429781180731347
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-rapid-oldC0"
+    },
+    {
+      "profileId": "fixture-rapid-velocity-carry-0",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 280,
+      "maxMuzzleDeviationFromPoseCarryM": 0.345121197940734,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.35,
+        "activeId": "C",
+        "deviationM": 0.345121197940734,
+        "actualMuzzle": [
+          -0.2465469202068279,
+          0.9075152608562318,
+          0.5429781180731347
+        ],
+        "referenceMuzzle": [
+          -0.42704720727786216,
+          0.7642885027688542,
+          0.28604547436451344
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9139998136327011,
+      "maxPredictionEndRadians": 1.7365803206402677,
+      "workerProfileId": "fixture-rapid-constant"
+    },
+    {
+      "profileId": "fixture-rapid-tapered-velocity-carry-1",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 280,
+      "maxMuzzleDeviationFromPoseCarryM": 0.2597978888255133,
+      "maxMuzzleDeviationFromConstantM": 0.09770317358482057,
+      "maxMuzzleDifferenceBetweenPowersM": 0.09704416519451152,
+      "poseCarryWitness": {
+        "timeSeconds": 0.3458333333333333,
+        "activeId": "C",
+        "deviationM": 0.2597978888255133,
+        "actualMuzzle": [
+          -0.2934053461417217,
+          0.8577371266080064,
+          0.48944779502533775
+        ],
+        "referenceMuzzle": [
+          -0.42689879701662586,
+          0.764832956812002,
+          0.2868564407028531
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.3625,
+        "activeId": "C",
+        "deviationM": 0.09770317358482057,
+        "actualMuzzle": [
+          -0.2993017116411995,
+          0.850716084258559,
+          0.48115476092592424
+        ],
+        "referenceMuzzle": [
+          -0.24691981726947873,
+          0.9063347453393462,
+          0.5420531337297685
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.3541666666666667,
+        "activeId": "C",
+        "deviationM": 0.09704416519451152,
+        "actualMuzzle": [
+          -0.2960091142875797,
+          0.8540282246241672,
+          0.48528713753811026
+        ],
+        "referenceMuzzle": [
+          -0.34732624412436514,
+          0.80956494977714,
+          0.41595360038983065
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9371771515923975,
+      "maxPredictionEndRadians": 0.8682901603201338,
+      "workerProfileId": "fixture-rapid-taper1"
+    },
+    {
+      "profileId": "fixture-rapid-tapered-velocity-carry-3",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 280,
+      "maxMuzzleDeviationFromPoseCarryM": 0.17030787846355275,
+      "maxMuzzleDeviationFromConstantM": 0.19271556531017367,
+      "maxMuzzleDifferenceBetweenPowersM": 0.09704416519451152,
+      "poseCarryWitness": {
+        "timeSeconds": 0.3375,
+        "activeId": "C",
+        "deviationM": 0.17030787846355275,
+        "actualMuzzle": [
+          -0.3393965065677412,
+          0.8166797827705693,
+          0.4278999411475243
+        ],
+        "referenceMuzzle": [
+          -0.42501504906518345,
+          0.7656529621154816,
+          0.2898039519906938
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.36,
+        "activeId": "C",
+        "deviationM": 0.19271556531017367,
+        "actualMuzzle": [
+          -0.34911820513191977,
+          0.8076498789891153,
+          0.41289663715369695
+        ],
+        "referenceMuzzle": [
+          -0.24628723698156776,
+          0.906611293407557,
+          0.5424023109999905
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.3541666666666667,
+        "activeId": "C",
+        "deviationM": 0.09704416519451152,
+        "actualMuzzle": [
+          -0.34732624412436514,
+          0.80956494977714,
+          0.41595360038983065
+        ],
+        "referenceMuzzle": [
+          -0.2960091142875797,
+          0.8540282246241672,
+          0.48528713753811026
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9583593994908578,
+      "maxPredictionEndRadians": 0.4341450801600669,
+      "workerProfileId": "fixture-rapid-taper3"
+    },
+    {
+      "profileId": "fixture-equal-pose-carry-0",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0.010141044104422256,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "C",
+        "deviationM": 0.010141044104422256,
+        "actualMuzzle": [
+          -0.3341127430125373,
+          0.9783593814640745,
+          0.5450617524134216
+        ],
+        "referenceMuzzle": [
+          -0.3341516747231386,
+          0.9876314965325854,
+          0.5491687150387738
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-equal-oldC0"
+    },
+    {
+      "profileId": "fixture-equal-velocity-carry-0",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.010141044104422256,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "C",
+        "deviationM": 0.010141044104422256,
+        "actualMuzzle": [
+          -0.3341516747231386,
+          0.9876314965325854,
+          0.5491687150387738
+        ],
+        "referenceMuzzle": [
+          -0.3341127430125373,
+          0.9783593814640745,
+          0.5450617524134216
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.04720382871368012,
+      "workerProfileId": "fixture-equal-constant"
+    },
+    {
+      "profileId": "fixture-equal-tapered-velocity-carry-1",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.008205521111575057,
+      "maxMuzzleDeviationFromConstantM": 0.0023256875256832802,
+      "maxMuzzleDifferenceBetweenPowersM": 0.0026789711159399036,
+      "poseCarryWitness": {
+        "timeSeconds": 0.48333333333333334,
+        "activeId": "C",
+        "deviationM": 0.008205521111575057,
+        "actualMuzzle": [
+          -0.3308186945229778,
+          0.998415968365852,
+          0.5555521040005132
+        ],
+        "referenceMuzzle": [
+          -0.3308128906826134,
+          0.9908399733045228,
+          0.5524001455841225
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.5,
+        "activeId": "C",
+        "deviationM": 0.0023256875256832802,
+        "actualMuzzle": [
+          -0.34180999643998244,
+          0.9596199625173654,
+          0.5311464650989433
+        ],
+        "referenceMuzzle": [
+          -0.3418336859700103,
+          0.9617024066508906,
+          0.5321816886033288
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "C",
+        "deviationM": 0.0026789711159399036,
+        "actualMuzzle": [
+          -0.3395411085585635,
+          0.9663362308773864,
+          0.5360457296609626
+        ],
+        "referenceMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.02360191435684006,
+      "workerProfileId": "fixture-equal-taper1"
+    },
+    {
+      "profileId": "fixture-equal-tapered-velocity-carry-3",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 308,
+      "maxMuzzleDeviationFromPoseCarryM": 0.005888635027179933,
+      "maxMuzzleDeviationFromConstantM": 0.004952962832601553,
+      "maxMuzzleDifferenceBetweenPowersM": 0.0026789711159399036,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4791666666666667,
+        "activeId": "C",
+        "deviationM": 0.005888635027179933,
+        "actualMuzzle": [
+          -0.3268046663045359,
+          1.0105851468169957,
+          0.5624343119651891
+        ],
+        "referenceMuzzle": [
+          -0.32681848616836545,
+          1.0050922710412276,
+          0.5603120143407563
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "C",
+        "deviationM": 0.004952962832601553,
+        "actualMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ],
+        "referenceMuzzle": [
+          -0.339560829753425,
+          0.9683859810015216,
+          0.5370302259236268
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.49583333333333335,
+        "activeId": "C",
+        "deviationM": 0.0026789711159399036,
+        "actualMuzzle": [
+          -0.33951759944728893,
+          0.9639268068859551,
+          0.5348748284733116
+        ],
+        "referenceMuzzle": [
+          -0.3395411085585635,
+          0.9663362308773864,
+          0.5360457296609626
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217,
+      "maxPredictionEndRadians": 0.01180095717842003,
+      "workerProfileId": "fixture-equal-taper3"
+    },
+    {
+      "profileId": "fixture-gap-pose-carry-0",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 443,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-gap-oldC0"
+    },
+    {
+      "profileId": "fixture-gap-velocity-carry-0",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 443,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-gap-constant"
+    },
+    {
+      "profileId": "fixture-gap-tapered-velocity-carry-1",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 443,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-gap-taper1"
+    },
+    {
+      "profileId": "fixture-gap-tapered-velocity-carry-3",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 443,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-gap-taper3"
+    },
+    {
+      "profileId": "fixture-end-tie-pose-carry-0",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 404,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-end-tie-oldC0"
+    },
+    {
+      "profileId": "fixture-end-tie-velocity-carry-0",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 404,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-end-tie-constant"
+    },
+    {
+      "profileId": "fixture-end-tie-tapered-velocity-carry-1",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 404,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-end-tie-taper1"
+    },
+    {
+      "profileId": "fixture-end-tie-tapered-velocity-carry-3",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 404,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-end-tie-taper3"
+    },
+    {
+      "profileId": "fixture-fire-tie-pose-carry-0",
+      "mode": "pose-carry",
+      "taperPower": 0,
+      "samples": 300,
+      "maxMuzzleDeviationFromPoseCarryM": 0,
+      "maxMuzzleDeviationFromConstantM": 1.6216098555903226e-14,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": null,
+      "constantWitness": {
+        "timeSeconds": 0.4625,
+        "activeId": "B",
+        "deviationM": 1.6216098555903226e-14,
+        "actualMuzzle": [
+          -0.3292793792344331,
+          0.9904232897798654,
+          0.5548523135979719
+        ],
+        "referenceMuzzle": [
+          -0.32927937923444844,
+          0.990423289779863,
+          0.5548523135979672
+        ]
+      },
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 1,
+      "maxPredictionEndRadians": 0,
+      "workerProfileId": "fixture-fire-tie-oldC0"
+    },
+    {
+      "profileId": "fixture-fire-tie-velocity-carry-0",
+      "mode": "velocity-carry",
+      "taperPower": 0,
+      "samples": 300,
+      "maxMuzzleDeviationFromPoseCarryM": 1.6216098555903226e-14,
+      "maxMuzzleDeviationFromConstantM": 0,
+      "maxMuzzleDifferenceBetweenPowersM": 0,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4625,
+        "activeId": "B",
+        "deviationM": 1.6216098555903226e-14,
+        "actualMuzzle": [
+          -0.32927937923444844,
+          0.990423289779863,
+          0.5548523135979672
+        ],
+        "referenceMuzzle": [
+          -0.3292793792344331,
+          0.9904232897798654,
+          0.5548523135979719
+        ]
+      },
+      "constantWitness": null,
+      "powerWitness": null,
+      "minPredictionNativeUnitDot": 0.9127674691209035,
+      "maxPredictionEndRadians": 1.7159276067245145e-13,
+      "workerProfileId": "fixture-fire-tie-constant"
+    },
+    {
+      "profileId": "fixture-fire-tie-tapered-velocity-carry-1",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 1,
+      "samples": 300,
+      "maxMuzzleDeviationFromPoseCarryM": 1.3269835914106199e-14,
+      "maxMuzzleDeviationFromConstantM": 3.5300902413625593e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.30846645292521e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.4583333333333333,
+        "activeId": "B",
+        "deviationM": 1.3269835914106199e-14,
+        "actualMuzzle": [
+          -0.32519490119600214,
+          1.0051020855373485,
+          0.5629105422119887
+        ],
+        "referenceMuzzle": [
+          -0.3251949011959896,
+          1.0051020855373514,
+          0.5629105422119919
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.4791666666666667,
+        "activeId": "B",
+        "deviationM": 3.5300902413625593e-15,
+        "actualMuzzle": [
+          -0.3403355314656326,
+          0.9506547154951746,
+          0.52955934429672
+        ],
+        "referenceMuzzle": [
+          -0.34033553146563583,
+          0.9506547154951738,
+          0.5295593442967188
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.475,
+        "activeId": "B",
+        "deviationM": 4.30846645292521e-15,
+        "actualMuzzle": [
+          -0.33799151444117775,
+          0.9574765045550274,
+          0.5345830130774392
+        ],
+        "referenceMuzzle": [
+          -0.33799151444117387,
+          0.957476504555028,
+          0.5345830130774409
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9127674691209035,
+      "maxPredictionEndRadians": 8.579638033622573e-14,
+      "workerProfileId": "fixture-fire-tie-taper1"
+    },
+    {
+      "profileId": "fixture-fire-tie-tapered-velocity-carry-3",
+      "mode": "tapered-velocity-carry",
+      "taperPower": 3,
+      "samples": 300,
+      "maxMuzzleDeviationFromPoseCarryM": 9.908390628405994e-15,
+      "maxMuzzleDeviationFromConstantM": 7.759855363937756e-15,
+      "maxMuzzleDifferenceBetweenPowersM": 4.30846645292521e-15,
+      "poseCarryWitness": {
+        "timeSeconds": 0.45416666666666666,
+        "activeId": "B",
+        "deviationM": 9.908390628405994e-15,
+        "actualMuzzle": [
+          -0.32040558510389644,
+          1.020585987139671,
+          0.5710330620688621
+        ],
+        "referenceMuzzle": [
+          -0.320405585103887,
+          1.0205859871396727,
+          0.5710330620688645
+        ]
+      },
+      "constantWitness": {
+        "timeSeconds": 0.475,
+        "activeId": "B",
+        "deviationM": 7.759855363937756e-15,
+        "actualMuzzle": [
+          -0.33799151444117387,
+          0.957476504555028,
+          0.5345830130774409
+        ],
+        "referenceMuzzle": [
+          -0.33799151444118103,
+          0.9574765045550272,
+          0.534583013077438
+        ]
+      },
+      "powerWitness": {
+        "timeSeconds": 0.475,
+        "activeId": "B",
+        "deviationM": 4.30846645292521e-15,
+        "actualMuzzle": [
+          -0.33799151444117387,
+          0.957476504555028,
+          0.5345830130774409
+        ],
+        "referenceMuzzle": [
+          -0.33799151444117775,
+          0.9574765045550274,
+          0.5345830130774392
+        ]
+      },
+      "minPredictionNativeUnitDot": 0.9127674691209035,
+      "maxPredictionEndRadians": 4.289819016811286e-14,
+      "workerProfileId": "fixture-fire-tie-taper3"
+    }
+  ],
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "recipeSha256": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+  "limits": [
+    "Independent dense raw protected joint matrices and Muzzle trajectory/prediction-dot only; actual selected skin/feet/native aim-fire tests are separate core evidence",
+    "Deviation versus pose-only and constant controls is a measurable arc tradeoff, not clearance/aim/contact/art acceptance",
+    "Seven finite h velocity evidence is not a universal C1/C2/acceleration limit",
+    "Sampled prediction/native dot is not a proof for arbitrary requests"
+  ],
+  "workerAggregateComparison": {
+    "profiles": 52,
+    "maxDeviationResidualM": 1.2082002065483266e-13,
+    "maxDotResidual": 1.7430501486614958e-14,
+    "maxDeclaredWitnessResidualM": 1.2082002065483266e-13,
+    "nearZeroWitnessTies": 30,
+    "verifiedWitnesses": 66
+  },
+  "auditSha256": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60"
+}

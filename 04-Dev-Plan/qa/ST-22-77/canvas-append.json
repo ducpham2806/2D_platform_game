@@ -1,0 +1,15 @@
+{
+  "oldNodes": 175,
+  "newNodes": 181,
+  "oldAssets": 119,
+  "newAssets": 122,
+  "addedNodeIds": [
+    "unit-k-art77-front",
+    "unit-k-art77-helmet",
+    "unit-k-art77-cannon",
+    "unit-k-art77-packet",
+    "unit-k-art77-findings",
+    "unit-k-art77-qa"
+  ],
+  "oldEntriesEdgesViewportLayoutJobsPreserved": true
+}

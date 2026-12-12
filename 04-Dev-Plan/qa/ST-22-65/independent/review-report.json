@@ -1,0 +1,1501 @@
+{
+  "status": "PASS",
+  "threeRevision": "170",
+  "scope": "Independent actual-GLB native Three oracle and owned resource checks; one character mixer plus one effect mixer, review only.",
+  "inputs": {
+    "model": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+      "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+    },
+    "fittedEffect": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+      "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f"
+    },
+    "helperSha256": "7d7d891ba8cd417d9696f08ed8537fe0edc65e4877188a104d741a8ca2c3ac25",
+    "recipeSha256": "24ec437a41d307246c6ade9b10437ebd30e2856cb7c72f8c4daebb6998c2bd74"
+  },
+  "checks": [
+    {
+      "name": "Construction owns exactly one cloned skeleton and two distinct animation mixers",
+      "status": "PASS"
+    },
+    {
+      "name": "Initial Idle pose and native action clocks agree with an independent native mixer",
+      "status": "PASS"
+    },
+    {
+      "name": "Run after native fade agrees across all character local/world transforms",
+      "status": "PASS"
+    },
+    {
+      "name": "Selecting the same clip is a no-op rather than a retrigger",
+      "status": "PASS"
+    },
+    {
+      "name": "Native Run to Shoot crossfade agrees with the independent mixer",
+      "status": "PASS"
+    },
+    {
+      "name": "Manual MuzzleBurst uses the unchanged source duration and follows native character pose",
+      "status": "PASS"
+    },
+    {
+      "name": "Paused authored clock/fade/pose stay fixed while an active source burst expires",
+      "status": "PASS"
+    },
+    {
+      "name": "Resume continues the same action and mixer without an implicit burst",
+      "status": "PASS"
+    },
+    {
+      "name": "One thousand inspect reads and nested consumer writes cannot tick or mutate owned state",
+      "status": "PASS"
+    },
+    {
+      "name": "Repeated explicit bursts rewind only the existing effect resources",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid commands reject before mutation",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset retains real resources/global clock while resetting Idle local time, fades and cue",
+      "status": "PASS"
+    },
+    {
+      "name": "Twenty reset cycles keep exactly the original rig, mount and two mixers",
+      "status": "PASS"
+    },
+    {
+      "name": "A native one-shot clamps at its authored end without implicit clip switching",
+      "status": "PASS"
+    },
+    {
+      "name": "Dispose clears actual owned mixer caches and detaches actual character and mount",
+      "status": "PASS"
+    },
+    {
+      "name": "Dispose is idempotent and subsequent mutation commands are terminal rejections",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing clips, invalid fade/revision and missing dependencies reject before cloning",
+      "status": "PASS"
+    },
+    {
+      "name": "Rejected clone ownership cannot detach an unowned parented source character",
+      "status": "PASS"
+    },
+    {
+      "name": "Rejected fitted mount ownership preserves the unowned source mount hierarchy",
+      "status": "PASS"
+    },
+    {
+      "name": "Post-binding effect construction failure releases the actual partial roots and both mixer caches",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared source clips/TRS/resources and source GLB bytes remain unchanged",
+      "status": "PASS"
+    }
+  ],
+  "samples": {
+    "initialIdle": {
+      "state": "active",
+      "selectedClip": "Idle",
+      "paused": false,
+      "characterMixerTime": 0,
+      "effectMixerTime": 0,
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 0
+      },
+      "actions": [
+        {
+          "clip": "Idle",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Run",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Jump",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Fall",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Land",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Dash",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Shoot",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.41258823650433174,
+          0.7495286457743229,
+          0.20797115755061593
+        ],
+        "Pelvis": [
+          0,
+          0.8500000238418579,
+          0
+        ],
+        "FootL": [
+          0.20099953781870625,
+          0.13000003658530612,
+          -0.011999868193877916
+        ],
+        "FootR": [
+          -0.20099953781870625,
+          0.13000003658530612,
+          -0.011999868193877916
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9284765569894973,
+        -4.5717322649796444e-8,
+        0.371390799934969,
+        0,
+        -0.2004414783895943,
+        -0.8418543035001098,
+        0.5011036143481595,
+        0,
+        0.31265653275718963,
+        -0.539705064758808,
+        -0.7816420886027163,
+        0,
+        -0.41258823650433174,
+        0.7495286457743229,
+        0.20797115755061593,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7505820185385746,
+          -0.13195601008615362,
+          0.07854684768590206,
+          0,
+          -0.0000011682650816191575,
+          0.39186335641709147,
+          0.6583302799722996,
+          0,
+          -0.15356426827690714,
+          -0.6449700977178308,
+          0.3839106081562108,
+          0,
+          -0.4129891292339558,
+          0.7478448961213696,
+          0.20897338921142045,
+          1
+        ],
+        "forwardOffsetM": 0.002000049043499842,
+        "lateralOffsetM": 1.3592042926326703e-17,
+        "axisDot": 0.9999999999999973
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1
+      }
+    },
+    "run": {
+      "state": "active",
+      "selectedClip": "Run",
+      "paused": false,
+      "characterMixerTime": 0.23,
+      "effectMixerTime": 0.23,
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 0
+      },
+      "actions": [
+        {
+          "clip": "Idle",
+          "time": 0.23,
+          "effectiveWeight": 0,
+          "enabled": false,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Run",
+          "time": 0.23,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Jump",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Fall",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Land",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Dash",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Shoot",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.42306799559102126,
+          0.7487263754326832,
+          0.39910464749188346
+        ],
+        "Pelvis": [
+          0.011346464567747069,
+          0.7832091590930135,
+          0
+        ],
+        "FootL": [
+          0.20557858923488853,
+          0.27920424604270355,
+          0.49801596147873994
+        ],
+        "FootR": [
+          -0.20343868760274847,
+          0.39546445963480886,
+          -0.4923967416505474
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9833849246312116,
+        -0.048345158297946,
+        0.17497556211940551,
+        0,
+        -0.15801066750104578,
+        -0.7024701876334998,
+        0.6939510999202074,
+        0,
+        0.08936581746197508,
+        -0.7100690854264707,
+        -0.6984378590958618,
+        0,
+        -0.42306799559102126,
+        0.7487263754326832,
+        0.39910464749188346,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7358555260687594,
+          -0.20871132638992623,
+          -0.0437211462990201,
+          0,
+          0.17554832415947214,
+          0.5037392825318727,
+          0.5498954029202685,
+          0,
+          -0.1210567513659172,
+          -0.5381837157921341,
+          0.531656909723168,
+          0,
+          -0.4233840246300862,
+          0.7473214008073586,
+          0.4004925835264197,
+          1
+        ],
+        "forwardOffsetM": 0.002000048621234556,
+        "lateralOffsetM": 3.9137783756944945e-17,
+        "axisDot": 0.9999999999999978
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1
+      }
+    },
+    "shootCrossfade": {
+      "state": "active",
+      "selectedClip": "Shoot",
+      "paused": false,
+      "characterMixerTime": 0.255,
+      "effectMixerTime": 0.255,
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 0
+      },
+      "actions": [
+        {
+          "clip": "Idle",
+          "time": 0.23,
+          "effectiveWeight": 0,
+          "enabled": false,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Run",
+          "time": 0.255,
+          "effectiveWeight": 0.7058823704719543,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Jump",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Fall",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Land",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Dash",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Shoot",
+          "time": 0.025,
+          "effectiveWeight": 0.29411762952804565,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.42181571195420337,
+          0.7556415106105338,
+          0.3843295559633539
+        ],
+        "Pelvis": [
+          0.005431273980889537,
+          0.7857393522836896,
+          0
+        ],
+        "FootL": [
+          0.21381209467903306,
+          0.16682816113853416,
+          0.3518947469767427
+        ],
+        "FootR": [
+          -0.2221246324112276,
+          0.3148852047480799,
+          -0.43296454091369596
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9760665036947873,
+        -0.017156008461054306,
+        0.216793640967966,
+        0,
+        -0.1674095142057362,
+        -0.6955699548607783,
+        0.6986818187146964,
+        0,
+        0.1388084391629109,
+        -0.7182532885699826,
+        -0.6817948128152485,
+        0,
+        -0.42181571195420337,
+        0.7556415106105338,
+        0.3843295559633539,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7426303889948217,
+          -0.18806684148448166,
+          -0.009289144588286502,
+          0,
+          0.13786021366549572,
+          0.5173072202515944,
+          0.5480357662548966,
+          0,
+          -0.1282574897407004,
+          -0.5328972389972902,
+          0.5352812575005009,
+          0,
+          -0.42215053914493345,
+          0.7542503367871866,
+          0.38572695366613285,
+          1
+        ],
+        "forwardOffsetM": 0.002000048547948419,
+        "lateralOffsetM": 3.2851325826310784e-17,
+        "axisDot": 0.9999999999999977
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1
+      }
+    },
+    "activeBurst": {
+      "state": "active",
+      "selectedClip": "Shoot",
+      "paused": false,
+      "characterMixerTime": 0.29000000000000004,
+      "effectMixerTime": 0.29000000000000004,
+      "burst": {
+        "visible": true,
+        "timeSeconds": 0.035,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 1
+      },
+      "actions": [
+        {
+          "clip": "Idle",
+          "time": 0.23,
+          "effectiveWeight": 0,
+          "enabled": false,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Run",
+          "time": 0.29000000000000004,
+          "effectiveWeight": 0.29411762952804565,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Jump",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Fall",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Land",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Dash",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Shoot",
+          "time": 0.060000000000000005,
+          "effectiveWeight": 0.7058823704719543,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.3954764147697532,
+          0.856569511115163,
+          0.43336040966567513
+        ],
+        "Pelvis": [
+          0.0005209447642862579,
+          0.8257946623910256,
+          0
+        ],
+        "FootL": [
+          0.211105213950043,
+          0.11881773338331353,
+          0.11425052001137773
+        ],
+        "FootR": [
+          -0.22149266390542707,
+          0.16938069211618956,
+          -0.2288126084351758
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9769202212534491,
+        0.058716920412471285,
+        0.20537503914444927,
+        0,
+        -0.13818851938684296,
+        -0.5594351213889802,
+        0.8172736424780201,
+        0,
+        0.16288160576129762,
+        -0.8267917002550276,
+        -0.538409569245711,
+        0,
+        -0.3954764147697532,
+        0.856569511115163,
+        0.43336040966567513,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7491360513371079,
+          -0.15951507151695432,
+          0.017477339971496003,
+          0,
+          0.12059015294966846,
+          0.6146643254204645,
+          0.44113630587196734,
+          0,
+          -0.10587039966472281,
+          -0.428600227391325,
+          0.6261380516807786,
+          0,
+          -0.39575279854612916,
+          0.8554506135962309,
+          0.43499499679811476,
+          1
+        ],
+        "forwardOffsetM": 0.0020000486852208206,
+        "lateralOffsetM": 5.03765646295701e-17,
+        "axisDot": 0.9999999999999976
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1
+      }
+    },
+    "pausedExpired": {
+      "state": "active",
+      "selectedClip": "Shoot",
+      "paused": true,
+      "characterMixerTime": 0.29000000000000004,
+      "effectMixerTime": 0.63,
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0.20000000298023224,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 1
+      },
+      "actions": [
+        {
+          "clip": "Idle",
+          "time": 0.23,
+          "effectiveWeight": 0,
+          "enabled": false,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Run",
+          "time": 0.29000000000000004,
+          "effectiveWeight": 0.29411762952804565,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Jump",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Fall",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Land",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Dash",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Shoot",
+          "time": 0.060000000000000005,
+          "effectiveWeight": 0.7058823704719543,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.3954764147697532,
+          0.856569511115163,
+          0.43336040966567513
+        ],
+        "Pelvis": [
+          0.0005209447642862579,
+          0.8257946623910256,
+          0
+        ],
+        "FootL": [
+          0.211105213950043,
+          0.11881773338331353,
+          0.11425052001137773
+        ],
+        "FootR": [
+          -0.22149266390542707,
+          0.16938069211618956,
+          -0.2288126084351758
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9769202212534491,
+        0.058716920412471285,
+        0.20537503914444927,
+        0,
+        -0.13818851938684296,
+        -0.5594351213889802,
+        0.8172736424780201,
+        0,
+        0.16288160576129762,
+        -0.8267917002550276,
+        -0.538409569245711,
+        0,
+        -0.3954764147697532,
+        0.856569511115163,
+        0.43336040966567513,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7491360513371079,
+          -0.15951507151695432,
+          0.017477339971496003,
+          0,
+          0.12059015294966846,
+          0.6146643254204645,
+          0.44113630587196734,
+          0,
+          -0.10587039966472281,
+          -0.428600227391325,
+          0.6261380516807786,
+          0,
+          -0.39575279854612916,
+          0.8554506135962309,
+          0.43499499679811476,
+          1
+        ],
+        "forwardOffsetM": 0.0020000486852208206,
+        "lateralOffsetM": 5.03765646295701e-17,
+        "axisDot": 0.9999999999999976
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1
+      }
+    },
+    "resumed": {
+      "state": "active",
+      "selectedClip": "Shoot",
+      "paused": false,
+      "characterMixerTime": 0.31000000000000005,
+      "effectMixerTime": 0.65,
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0.20000000298023224,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 1
+      },
+      "actions": [
+        {
+          "clip": "Idle",
+          "time": 0.23,
+          "effectiveWeight": 0,
+          "enabled": false,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Run",
+          "time": 0.31000000000000005,
+          "effectiveWeight": 0.05882350727915764,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Jump",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Fall",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Land",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Dash",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Shoot",
+          "time": 0.08,
+          "effectiveWeight": 0.9411764740943909,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.3604517964201954,
+          0.9780986456620306,
+          0.5027029064873855
+        ],
+        "Pelvis": [
+          -0.00010418885776444636,
+          0.8451891728869523,
+          0
+        ],
+        "FootL": [
+          0.20351026639024863,
+          0.1261845341333594,
+          0.008054932707779738
+        ],
+        "FootR": [
+          -0.20459998217997122,
+          0.1295182822208068,
+          -0.05628814937477703
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9833318946927619,
+        0.11865264478133453,
+        0.13776672658511502,
+        0,
+        -0.08925008089742253,
+        -0.3451447933680473,
+        0.9342962580556917,
+        0,
+        0.1584059567477763,
+        -0.9310190994830136,
+        -0.32880211920277497,
+        0,
+        -0.3604517964201954,
+        0.9780986456620306,
+        0.5027029064873855,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7526970921825122,
+          -0.14148079399307137,
+          0.019637278604828515,
+          0,
+          0.1254074194621292,
+          0.7049947498302057,
+          0.27241673260847593,
+          0,
+          -0.06837718057064666,
+          -0.26442592503255496,
+          0.7157926314913123,
+          0,
+          -0.3606303009335207,
+          0.9774083392472082,
+          0.5045715445566052,
+          1
+        ],
+        "forwardOffsetM": 0.002000048759745616,
+        "lateralOffsetM": 4.074671360642834e-17,
+        "axisDot": 0.9999999999999976
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1
+      }
+    },
+    "retriggeredWhilePaused": {
+      "state": "active",
+      "selectedClip": "Shoot",
+      "paused": true,
+      "characterMixerTime": 0.31000000000000005,
+      "effectMixerTime": 0.6900000000000001,
+      "burst": {
+        "visible": true,
+        "timeSeconds": 0.01,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 5
+      },
+      "actions": [
+        {
+          "clip": "Idle",
+          "time": 0.23,
+          "effectiveWeight": 0,
+          "enabled": false,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Run",
+          "time": 0.31000000000000005,
+          "effectiveWeight": 0.05882350727915764,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Jump",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Fall",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Land",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Dash",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Shoot",
+          "time": 0.08,
+          "effectiveWeight": 0.9411764740943909,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.3604517964201954,
+          0.9780986456620306,
+          0.5027029064873855
+        ],
+        "Pelvis": [
+          -0.00010418885776444636,
+          0.8451891728869523,
+          0
+        ],
+        "FootL": [
+          0.20351026639024863,
+          0.1261845341333594,
+          0.008054932707779738
+        ],
+        "FootR": [
+          -0.20459998217997122,
+          0.1295182822208068,
+          -0.05628814937477703
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9833318946927619,
+        0.11865264478133453,
+        0.13776672658511502,
+        0,
+        -0.08925008089742253,
+        -0.3451447933680473,
+        0.9342962580556917,
+        0,
+        0.1584059567477763,
+        -0.9310190994830136,
+        -0.32880211920277497,
+        0,
+        -0.3604517964201954,
+        0.9780986456620306,
+        0.5027029064873855,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7526970921825122,
+          -0.14148079399307137,
+          0.019637278604828515,
+          0,
+          0.1254074194621292,
+          0.7049947498302057,
+          0.27241673260847593,
+          0,
+          -0.06837718057064666,
+          -0.26442592503255496,
+          0.7157926314913123,
+          0,
+          -0.3606303009335207,
+          0.9774083392472082,
+          0.5045715445566052,
+          1
+        ],
+        "forwardOffsetM": 0.002000048759745616,
+        "lateralOffsetM": 4.074671360642834e-17,
+        "axisDot": 0.9999999999999976
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1
+      }
+    },
+    "reset": {
+      "state": "active",
+      "selectedClip": "Idle",
+      "paused": false,
+      "characterMixerTime": 0.31000000000000005,
+      "effectMixerTime": 0.6900000000000001,
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 0
+      },
+      "actions": [
+        {
+          "clip": "Idle",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Run",
+          "time": 0,
+          "effectiveWeight": 0.05882350727915764,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Jump",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Fall",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Land",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Dash",
+          "time": 0,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        },
+        {
+          "clip": "Shoot",
+          "time": 0,
+          "effectiveWeight": 0.9411764740943909,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.41258823650433174,
+          0.7495286457743229,
+          0.20797115755061593
+        ],
+        "Pelvis": [
+          0,
+          0.8500000238418579,
+          0
+        ],
+        "FootL": [
+          0.20099953781870625,
+          0.13000003658530612,
+          -0.011999868193877916
+        ],
+        "FootR": [
+          -0.20099953781870625,
+          0.13000003658530612,
+          -0.011999868193877916
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9284765569894973,
+        -4.5717322649796444e-8,
+        0.371390799934969,
+        0,
+        -0.2004414783895943,
+        -0.8418543035001098,
+        0.5011036143481595,
+        0,
+        0.31265653275718963,
+        -0.539705064758808,
+        -0.7816420886027163,
+        0,
+        -0.41258823650433174,
+        0.7495286457743229,
+        0.20797115755061593,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7505820185385746,
+          -0.13195601008615362,
+          0.07854684768590206,
+          0,
+          -0.0000011682650816191575,
+          0.39186335641709147,
+          0.6583302799722996,
+          0,
+          -0.15356426827690714,
+          -0.6449700977178308,
+          0.3839106081562108,
+          0,
+          -0.4129891292339558,
+          0.7478448961213696,
+          0.20897338921142045,
+          1
+        ],
+        "forwardOffsetM": 0.002000049043499842,
+        "lateralOffsetM": 1.3592042926326703e-17,
+        "axisDot": 0.9999999999999973
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1
+      }
+    }
+  },
+  "maxNativePoseResidual": 0,
+  "protectedFiles": [
+    {
+      "path": "game/public/assets/prototype3d/kai.glb",
+      "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "matchesBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/terrain-kit.glb",
+      "sha256": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "matchesBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/verdant-kit.glb",
+      "sha256": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "matchesBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/verdant-scenery.glb",
+      "sha256": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+      "matchesBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/thorna.glb",
+      "sha256": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "matchesBase": true
+    },
+    {
+      "path": "game/src/prototype3d/models.ts",
+      "sha256": "edf29322590749deae069697ff4e7430e62f35d6b2281718163edff46b4cd3d6",
+      "matchesBase": true
+    },
+    {
+      "path": "game/src/prototype3d/view.ts",
+      "sha256": "cf13836fa91430e77f2aaae0275d0f29c8b6d218a40d61171d1cdf5e4379747d",
+      "matchesBase": true
+    },
+    {
+      "path": "game/src/prototype3d/main.ts",
+      "sha256": "d84a8446e9f38d2e419a70050d68f92a8c7aa54f49d9fb0e2d02c603c45f2f5a",
+      "matchesBase": true
+    },
+    {
+      "path": "game/src/prototype3d/ohmygame-playtest.ts",
+      "sha256": "d0b72684eae35009b344b9720b9b75131bbe991bac78d40da5fb189b775d7829",
+      "matchesBase": true
+    }
+  ],
+  "resources": {
+    "createdCharacterClones": 1,
+    "createdMixers": 2,
+    "resetCycles": 20,
+    "sourceGeometriesObserved": 29,
+    "sourceMaterialsObserved": 18,
+    "sharedDisposeEvents": 0,
+    "cachedBefore": {
+      "character": {
+        "actions": {
+          "total": 7,
+          "inUse": 2
+        },
+        "bindings": {
+          "total": 39,
+          "inUse": 39
+        },
+        "controls": {
+          "total": 2,
+          "inUse": 0
+        }
+      },
+      "effect": {
+        "actions": {
+          "total": 1,
+          "inUse": 0
+        },
+        "bindings": {
+          "total": 1,
+          "inUse": 0
+        },
+        "controls": {
+          "total": 0,
+          "inUse": 0
+        }
+      }
+    },
+    "cachedAfter": {
+      "character": {
+        "actions": {
+          "total": 0,
+          "inUse": 0
+        },
+        "bindings": {
+          "total": 0,
+          "inUse": 0
+        },
+        "controls": {
+          "total": 2,
+          "inUse": 0
+        }
+      },
+      "effect": {
+        "actions": {
+          "total": 0,
+          "inUse": 0
+        },
+        "bindings": {
+          "total": 0,
+          "inUse": 0
+        },
+        "controls": {
+          "total": 0,
+          "inUse": 0
+        }
+      }
+    }
+  }
+}

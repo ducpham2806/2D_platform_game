@@ -1,0 +1,29 @@
+{
+  "status": "PASS_DIAGNOSTIC_REVIEW",
+  "motionObservationStatus": "NEEDS_WORK_SELECTED_BRANCH_VELOCITY_MISMATCH",
+  "targetCommit": "e618fd45fad28d4b12114a1739991434fb410658",
+  "independentReviewer": "/root/carry_audit_reviewer",
+  "groupCount": 17,
+  "files": [
+    "review-velocity.mjs",
+    "review-report.json",
+    "review.md",
+    "DELIVERABLES.json",
+    "SHA256SUMS"
+  ],
+  "workerPackageSha256Sums": "0cad4f48ab534ac4d3c2aad4cc4bf2973efc4813aebd6bb6778d5f29431ebceb",
+  "reproduce": [
+    "node",
+    "review-velocity.mjs",
+    "REPO",
+    "WORKER_PACKAGE_DIR",
+    "EXTERNAL_REPORT_JSON",
+    "PLOTS_DIR"
+  ],
+  "limits": [
+    "Finite branch measurements only, no globalC0/C1/C2/art/G1 acceptance",
+    "Ten unpaused CSV profiles; pause is a separate active-carry/FX execution fixture",
+    "Default downward convergence is not a nonzero limiting-gap witness",
+    "Scratch reproduced/guard-fixtures excluded; all retained deliverables explicitly listed"
+  ]
+}

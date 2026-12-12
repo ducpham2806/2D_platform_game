@@ -1,0 +1,32 @@
+{
+  "status": "PASS_SVG_WHITESPACE_ONLY_NORMALIZATION",
+  "reason": "Matplotlib SVG path attribute line endings contain trailing spaces rejected by git diff --check. Strip only trailing line whitespace; XML geometry/text structure and PNG bytes stay unchanged.",
+  "oldPlotScriptSha256": "40a2ac98b4961f1e96753f0a8619aa09e96fc55b5735a58831b6726ffb3fc9db",
+  "newPlotScriptSha256": "042d0d8793cf90a6d4484cf7ecd77475a88e3e4f6a42d5b44c854f4f9ed627c3",
+  "files": [
+    {
+      "path": "default-seam-velocity.svg",
+      "oldSha256": "e51bdf3940156b96201af192d8a8ef9fdb332835a0891ac2e42714415bc33380",
+      "newSha256": "0f1a1bdbb7c14072fdac284b9f24d241ee14f70d40f3945210079d73638b8248",
+      "xmlGeometryTextEquivalent": true,
+      "normalizedTreeSha256": "35e3834553e2a22570cee50b029f2e385a70f946b17f99d7144d66a752a23c43",
+      "pngSha256Unchanged": "ae73b833f96b03c01664caafbed7f7733b719b97bae121e19b2b5209e4433a2d"
+    },
+    {
+      "path": "grid-finest-velocity.svg",
+      "oldSha256": "83a83a802f929205ca903b9429cddf7b63aa91156d17c95393762b0247228fb5",
+      "newSha256": "9263694619d357878dcd60098eeb09e1ac25c031ca0f68a3272e8878108e550c",
+      "xmlGeometryTextEquivalent": true,
+      "normalizedTreeSha256": "20161cfd48b1b5f96f9285fc38bcce7a68cf998d648397cb38e09297e5ceb82b",
+      "pngSha256Unchanged": "ab3ae46d50bed804f6843e2bfc1675e1e278ac499f5b94f1679beb7e4ad92c35"
+    },
+    {
+      "path": "rapid-seam-velocity.svg",
+      "oldSha256": "c1b49c1ebf42abd9ae977acb0daa5b575aae62a329a1aed9ea5d96250c01c061",
+      "newSha256": "e50c44d4a952534d4923e5933671699cd2e64e40b3d2b24fd68c69acd3be47b4",
+      "xmlGeometryTextEquivalent": true,
+      "normalizedTreeSha256": "75dc468ff9b36b8680c1d297a9fa9c23173848326dfbf07f152e97d541670d57",
+      "pngSha256Unchanged": "28446948182fbd07840bcdfc9977e91a85c4a3e2a987cb2a3cb1685b52390c95"
+    }
+  ]
+}

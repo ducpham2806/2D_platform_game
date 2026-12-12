@@ -1,0 +1,37 @@
+
+> cyber-vanguard@0.1.0 prebuild
+> npm run sync-data
+
+
+> cyber-vanguard@0.1.0 sync-data
+> node scripts/sync-data.mjs
+
+sync-data: prototype3d.json, thorna-arena.json, audio.json -> public/data
+
+> cyber-vanguard@0.1.0 build
+> tsc --noEmit && vite build
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./src/core/audio-config" without a file extension (vite.config.ts:7:34). Add the file extension
+  - import "./json-check" without a file extension (src/core/audio-config.ts:1:72). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 36 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  17.62 kB │ gzip:   4.07 kB
+dist/assets/index-D7LBmy9k.css   11.69 kB │ gzip:   3.42 kB
+dist/assets/index-D_zTQPII.js   705.74 kB │ gzip: 191.29 kB
+
+✓ built in 445ms
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 700 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

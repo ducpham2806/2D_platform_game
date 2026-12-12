@@ -1,0 +1,16 @@
+{
+  "clip": "Shoot",
+  "fireTime": 0.18,
+  "aimWindow": [
+    0.13,
+    0.38
+  ],
+  "duration": 0.6,
+  "flashWindow": [
+    0.18,
+    0.38
+  ],
+  "recoilPeakTime": 0.25,
+  "status": "DRAFT / REVIEW ONLY",
+  "timingPurpose": "Art preview only; not gameplay pacing"
+}

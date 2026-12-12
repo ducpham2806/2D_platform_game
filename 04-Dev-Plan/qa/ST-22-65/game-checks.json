@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-12-10T16:00:19.992410+00:00",
+  "checks": [
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 10.293
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 6.19
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 6.453
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 6.529
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assets-check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.362
+    }
+  ],
+  "unitTests": {
+    "files": 78,
+    "passed": 895
+  },
+  "warnings": [
+    "Existing Vite config-native warning",
+    "Existing chunk-size warning"
+  ],
+  "finalDocsCheck": {
+    "exitCode": 0,
+    "warnings": 0
+  },
+  "finalFormatCheck": {
+    "exitCode": 0
+  },
+  "nativeOhMyGame": {
+    "project": true,
+    "previewRunnable": true,
+    "canvasIssues": 0,
+    "boards": 3,
+    "media": 94
+  }
+}

@@ -1,0 +1,13 @@
+# Reviewer conclusion
+
+Technical evidence PASS (9 groups); art observations DRAFT (3 groups), approvals0. No product changes were made by this reviewer.
+
+ART78-06-FOLLOWUP accurately adds limited visual evidence for ART77-06: cuff, dark hand and hanging digit-like blocks are visible in the two oblique crops. Partial shadow and overlap remain. The source raw bone Forearm.L loads as ForearmL and lies on world +X; 842 vertices with >0.5 corresponding weight and624 lower45% worldY vertices provide framing only. No finger count, anatomical palm/dorsal assertion, articulation, topology or skin quality is accepted.
+
+ART78-07-FOLLOWUP accurately adds four full-body views for ART77-07. The figure has both legs down and lowered arms; rear V-shaped light region and dark back are visible. Idle at authored0 is a source pose, not a verified neutral/Tpose/bindpose. Full frustum inclusion is not proof of unoccluded silhouette, all-pose fidelity or correct concept proportions. Different concept/aux pose, lighting and perspective prohibit pixel metrics/palette thresholds. Prior frozen77 stays six DRAFT_OBSERVATION_NOT_APPROVAL and two NOT_VERIFIED byte-for-byte. New evidence is not human approval or automatic resolution.
+
+Static code review of frozen `probe.mjs` and actual local request inventory support: source GLB only; no SourceRun/carry helper/FX loaded; original clip and rig are not exported/rewritten; one AnimationMixer/one native Idle action, update(0); no actor root floor translation or authored pose edits; camera changes alone between six views. Original source bytes/core refs remain pinned and unchanged. Independent source semantic fingerprint of nodes, clip tracks and material properties remains identical through six draws and disposal.
+
+Two reviewer harness adjustments occurred before the successful frozen run: (1) compare prior status against actual DRAFT_OBSERVATION_NOT_APPROVAL enum rather than shorthand DRAFT; (2) compare live camera DTO through JSON representation because -0 is serialized as0 in packet JSON. Neither was a product defect. Successful run retains measured nonzero NDC/quaternion-length residuals rather than claiming general exactness. Earlier failed scratch outputs are excluded from this deliverable.
+
+Not verified by this review: human feedback, full Idle animation curve/contact/root drift, animation/VFX quality, topology/skin quality, model/profile/art acceptance, neutral pose, main game runtime, real phone or performance/GPU/GC. No job/provider/credit/purchase was used. Required next action is human art review of hand detail and intended neutral-pose/camera requirement; G1 stays open.

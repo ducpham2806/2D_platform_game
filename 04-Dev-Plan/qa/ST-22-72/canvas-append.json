@@ -1,0 +1,13 @@
+{
+  "oldAssets": 106,
+  "newAssets": 109,
+  "oldMotionNodes": 153,
+  "newMotionNodes": 157,
+  "oldEntriesAndNodesUnchanged": true,
+  "oldEdgesViewportAndEditorJobsUnchanged": true,
+  "newAssetIds": [
+    "unit-k-aim72-paused",
+    "unit-k-aim72-touch",
+    "unit-k-aim72-compare"
+  ]
+}

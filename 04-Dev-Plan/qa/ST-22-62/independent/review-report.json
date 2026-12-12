@@ -1,0 +1,1531 @@
+{
+  "status": "PASS_ALL_RAW_AND_ACTUAL_AIM_REFERENCE_ROWS_NOT_ART_OR_G1_ACCEPTANCE",
+  "node": "24.22.3",
+  "three": "170",
+  "checks": [
+    {
+      "ok": true,
+      "name": "Independent parallel/antiparallel/right-angle and nonunit-direction fixtures"
+    },
+    {
+      "ok": true,
+      "name": "Independent translation-invariance, unit-length, positive guide length and immutable-input fixtures"
+    },
+    {
+      "ok": true,
+      "name": "Actual wrapper metrics agree with independent analytic world-matrix fixtures"
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-00",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-01",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-02",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-03",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-04",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-05",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-06",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-07",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-08",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-09",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-10",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-11",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-12",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-13",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-14",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-15",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-16",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-17",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-18",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-19",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-20",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-21",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-22",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-23",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-24",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-25",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-26",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-27",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-28",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-29",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-30",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage grid-31",
+      "samples": 400
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-rapid-oldC0",
+      "samples": 322
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-rapid-constant",
+      "samples": 322
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-rapid-taper1",
+      "samples": 322
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-rapid-taper3",
+      "samples": 322
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-equal-oldC0",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-equal-constant",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-equal-taper1",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-equal-taper3",
+      "samples": 334
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-gap-oldC0",
+      "samples": 471
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-gap-constant",
+      "samples": 471
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-gap-taper1",
+      "samples": 471
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-gap-taper3",
+      "samples": 471
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-end-tie-oldC0",
+      "samples": 430
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-end-tie-constant",
+      "samples": 430
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-end-tie-taper1",
+      "samples": 430
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-end-tie-taper3",
+      "samples": 430
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-fire-tie-oldC0",
+      "samples": 326
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-fire-tie-constant",
+      "samples": 326
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-fire-tie-taper1",
+      "samples": 326
+    },
+    {
+      "ok": true,
+      "name": "All raw/actual trace vectors, normalized direction, diagnostic equations, native aim/fire and event/cursor coverage fixture-fire-tie-taper3",
+      "samples": 326
+    },
+    {
+      "ok": true,
+      "name": "All 52 profile maxima/witnesses and 112 event ledger rows independently verified"
+    },
+    {
+      "ok": true,
+      "name": "Original source defaults/tracks and pinned source/runtime/oracle files remain unchanged"
+    }
+  ],
+  "stats": {
+    "profiles": 52,
+    "traceRows": 19276,
+    "eventRows": 112,
+    "actualWrapperSamples": 19276,
+    "effectiveFireExactRows": 80,
+    "effectiveFlashRows": 3320,
+    "nativeAimRows": 100,
+    "maxActualTraceResidual": 0,
+    "maxRawPositionComponentResidualM": 9.602318939982979e-13,
+    "maxRawDirectionComponentResidual": 3.9063197121436133e-13,
+    "maxRawQuaternionComponentResidual": 2.0550228185811648e-13,
+    "maxRawSocketMetricResidualM": 9.775513731824503e-14,
+    "maxRawAngleResidualRad": 3.345657084707909e-13,
+    "maxRawTipMetricResidualM": 7.467360063628803e-13,
+    "maxRecordedMetricResidual": 1.3322676295501878e-15,
+    "maxClockResidualSeconds": 1.1102230246251565e-16,
+    "maxInactiveNativeGap": 0,
+    "maxAimFireFlashNativeGap": 0,
+    "maxDirectionNormError": 2.220446049250313e-16,
+    "maxAggregateMetricResidual": 5.273559366969494e-13,
+    "maxDeclaredWitnessRawResidual": 5.273559366969494e-13
+  },
+  "totals": {
+    "oldC0": {
+      "all": {
+        "samples": 4819,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "bridge": {
+        "samples": 384,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "preaim": {
+        "samples": 975,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "constant": {
+      "all": {
+        "samples": 4819,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "bridge": {
+        "samples": 384,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "preaim": {
+        "samples": 975,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "taper1": {
+      "all": {
+        "samples": 4819,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "bridge": {
+        "samples": 384,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "preaim": {
+        "samples": 975,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "taper3": {
+      "all": {
+        "samples": 4819,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "bridge": {
+        "samples": 384,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "preaim": {
+        "samples": 975,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.548688721249035,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    }
+  },
+  "rawTotals": {
+    "oldC0": {
+      "all": {
+        "samples": 4819,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "bridge": {
+        "samples": 384,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "preaim": {
+        "samples": 975,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-04",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "constant": {
+      "all": {
+        "samples": 4819,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "bridge": {
+        "samples": 384,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "preaim": {
+        "samples": 975,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-05",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "taper1": {
+      "all": {
+        "samples": 4819,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "bridge": {
+        "samples": 384,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "preaim": {
+        "samples": 975,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-06",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "taper3": {
+      "all": {
+        "samples": 4819,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "bridge": {
+        "samples": 384,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "preaim": {
+        "samples": 975,
+        "socketSeparationM": {
+          "max": 0.5591588340556585,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "angleRadians": {
+          "max": 1.0459227088834717,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        },
+        "tipSeparationM": {
+          "max": 2.5486887212490346,
+          "witness": {
+            "profileId": "grid-07",
+            "timeSeconds": 0.72,
+            "activeId": "B"
+          }
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    }
+  },
+  "inputs": {
+    "helperSha256": "0b4863d27f9d180470a1da1cc3b5a6454b98501e6ae6a04e1ec92969948f6805",
+    "recipeSha256": "bc874c5794115dfeee250170c3a86351668eef0fde587f991c6cad57a256431a",
+    "auditSha256": "ece824ad19c09c7e88715e9d3e8826cbd726a9c64a7d70a0b7767a2a391e1e1c",
+    "traceGzipSha256": "aebda42053e73e7d9d25396fdb3ace67ea00bf4e109f416753c2f3414501338d",
+    "traceRawSha256": "06fe8bc94ef8ea04328586772debbaf3d6edfc67a3aa60b941b871b8be5df5bb",
+    "ledgerSha256": "b952d8c5850ebc1d9a0e5aef32d4709f8b926957324aeab72cbb72d0b885c70a"
+  },
+  "proof": {
+    "rows": 19276,
+    "rawSha256": "689be71033ea72d0f5372952edb009f549dae59e5ea9d6ac6ac4fb1a6c6409cb",
+    "gzipSha256": "4a9abe38bacc1601234d78a6c571464dcdbe59754d6c39e88429d4daa93330b0"
+  },
+  "protectedBefore": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-audit.json": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+    "04-Dev-Plan/qa/ST-22-61/independent/candidate-math.mjs": "ab72b6ab97ddcd9dcf3ddb4a4da912179247780222e63940001b50f6e50b9dc9",
+    "04-Dev-Plan/qa/ST-22-61/independent/gltf-audit-lib.mjs": "f51e37ab33ade516cfb88c3e079d3473cde9b8dc2a169883bcb377fa09615fb9",
+    "04-Dev-Plan/qa/ST-22-61/independent/overlay-math.mjs": "958b13b98d7b4ab4c25ce196ba6be9a6e11d09b8cc4d8d4f5996caff5e572c8b",
+    "04-Dev-Plan/qa/ST-22-61/independent/blend-math.mjs": "be9d300063b822bb8b93a25da445ff445fe18ed2d400f19dc7991ee78ab43b61",
+    "04-Dev-Plan/qa/ST-22-61/independent/retime-math.mjs": "380e108dfe3f6850f2d5fcd046ecc1f88bb0d78412cc07d0efff5dbd6fa20375",
+    "04-Dev-Plan/qa/ST-22-61/independent/velocity-math.mjs": "3d8cecfa354f58c4cca5a236674bbc3336e087f2383106d265505fed5ba4455c"
+  },
+  "protectedAfter": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-audit.json": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+    "04-Dev-Plan/qa/ST-22-61/independent/candidate-math.mjs": "ab72b6ab97ddcd9dcf3ddb4a4da912179247780222e63940001b50f6e50b9dc9",
+    "04-Dev-Plan/qa/ST-22-61/independent/gltf-audit-lib.mjs": "f51e37ab33ade516cfb88c3e079d3473cde9b8dc2a169883bcb377fa09615fb9",
+    "04-Dev-Plan/qa/ST-22-61/independent/overlay-math.mjs": "958b13b98d7b4ab4c25ce196ba6be9a6e11d09b8cc4d8d4f5996caff5e572c8b",
+    "04-Dev-Plan/qa/ST-22-61/independent/blend-math.mjs": "be9d300063b822bb8b93a25da445ff445fe18ed2d400f19dc7991ee78ab43b61",
+    "04-Dev-Plan/qa/ST-22-61/independent/retime-math.mjs": "380e108dfe3f6850f2d5fcd046ecc1f88bb0d78412cc07d0efff5dbd6fa20375",
+    "04-Dev-Plan/qa/ST-22-61/independent/velocity-math.mjs": "3d8cecfa354f58c4cca5a236674bbc3336e087f2383106d265505fed5ba4455c"
+  },
+  "sourcePoseBefore": "128853042c317e0d8cf45e7619ba04f5a5320a91c64c85af62f89d9be19c1c8d",
+  "sourcePoseAfter": "128853042c317e0d8cf45e7619ba04f5a5320a91c64c85af62f89d9be19c1c8d",
+  "sourceTracksBefore": "630cabc59fc4f96ca0647dc121f86dfdadfc049d9d4fb8e3e44db069b72b920b",
+  "sourceTracksAfter": "630cabc59fc4f96ca0647dc121f86dfdadfc049d9d4fb8e3e44db069b72b920b",
+  "limits": [
+    "Reference is same-time native incoming, not oldC0 or intended gameplay target",
+    "2m guide tip separation is diagnostic geometry, not projectile range or target miss/hit",
+    "Finite raw matrix/ray/clock/ledger proof; no continuous aim/contact, natural motion, C1/C2, art/runtime/G1 acceptance",
+    "taper_power is configured input3 for frozen controls, ignored by those modes"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS_CODE_DOCS_WITH_RAW_TOOL_OUTPUT_EXCEPTION",
+  "exception": {
+    "path": "checks/build.txt",
+    "line": 27,
+    "detail": "Original Vite reporter output has trailing space; preserve evidence bytes, no source/code whitespace defect."
+  },
+  "check": "git diff --cached --check -- . :(exclude)04-Dev-Plan/qa/ST-22-75/checks/build.txt",
+  "exitCode": 0
+}

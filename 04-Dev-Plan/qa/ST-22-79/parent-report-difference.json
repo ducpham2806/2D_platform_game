@@ -1,0 +1,55 @@
+{
+  "status": "MEASURED_PNG_METADATA_VARIATION",
+  "technicalReportDifferentFields": [
+    "/render/sha256"
+  ],
+  "fourStableJsonOutputsExact": true,
+  "pngFilesByteIdentical": false,
+  "imageDimensions": [
+    [
+      1280,
+      800
+    ],
+    [
+      1280,
+      800
+    ]
+  ],
+  "decodedRGBAHashes": [
+    "674a80d7cca1a50010fb66df223f581d63f5113ee4b72343e6fda2b93502028c",
+    "674a80d7cca1a50010fb66df223f581d63f5113ee4b72343e6fda2b93502028c"
+  ],
+  "decodedPixelsSameInThisPair": true,
+  "pngMetadata": [
+    {
+      "exif": "b'Exif\\x00\\x00MM\\x00*\\x00\\x00\\x00\\x18\\x00\\x00\\x00H\\x00\\x00\\x00\\x01\\x00\\x00\\x00H\\x00\\x00\\x00\\x01\\x00\\x02\\x01\\x1a\\x00\\x05\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\x08\\x01\\x1b\\x00\\x05\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\x10\\x00\\x00\\x00\\x00'",
+      "dpi": [
+        71.9836,
+        71.9836
+      ],
+      "File": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend",
+      "Date": "2026/12/11 10:22:09",
+      "Time": "00:00:00:00",
+      "Frame": "00",
+      "Camera": "DRAFT Front - imported reference",
+      "Scene": "Scene",
+      "RenderTime": "00:03.82"
+    },
+    {
+      "exif": "b'Exif\\x00\\x00MM\\x00*\\x00\\x00\\x00\\x18\\x00\\x00\\x00H\\x00\\x00\\x00\\x01\\x00\\x00\\x00H\\x00\\x00\\x00\\x01\\x00\\x02\\x01\\x1a\\x00\\x05\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\x08\\x01\\x1b\\x00\\x05\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\x10\\x00\\x00\\x00\\x00'",
+      "dpi": [
+        71.9836,
+        71.9836
+      ],
+      "File": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend",
+      "Date": "2026/12/11 11:59:57",
+      "Time": "00:00:00:00",
+      "Frame": "00",
+      "Camera": "DRAFT Front - imported reference",
+      "Scene": "Scene",
+      "RenderTime": "00:04.07"
+    }
+  ],
+  "crossRendererPixelGuaranteeOrArtApproval": false,
+  "parentIsIndependentReviewer": false
+}

@@ -1,0 +1,206 @@
+{
+  "status": "CAPTURED_ACTUAL_R170_PAIRED_SCENE_DRAFT",
+  "assetSha256": "fb11fe45e1f27654719b76360c079c16296992657a2cb22e56d42a035d94d930",
+  "referenceSha256": "27cb377fd7d0f976e5ace8f17da3c378b04bdb4b9430ffe3def1220aa8bea0fb",
+  "sourceBpyReportSha256": "aa9e7e04733146d17bd67ea5d0619e0ae3507843261e6c769d913076c4f9fcdc",
+  "frames": [
+    {
+      "name": "shoot-worst88-row03",
+      "png": "shoot-worst88-row03.png",
+      "sha256": "20f90e3a2ec519f149a962fac1fcd36ae004a50397dfa3ee574f34b3f66b53c8",
+      "clipName": "Shoot",
+      "seconds": 0.06499999761581421,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ],
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "cameraPosition": [
+        0.4894987503756695,
+        1.4421663655920751,
+        3.7504909890211726
+      ],
+      "center": [
+        0.03925127954210872,
+        0.9168776496195874,
+        -0.0015712679251669581
+      ],
+      "bounds": [
+        [
+          -1.486497299512377,
+          -3.0415982294111357e-7,
+          -0.49881006352671287
+        ],
+        [
+          1.5649998585965945,
+          1.8337556033989977,
+          0.49566752767637895
+        ]
+      ],
+      "freshRigs": 2
+    },
+    {
+      "name": "run-half",
+      "png": "run-half.png",
+      "sha256": "123cab0a0851d475a5143ee0c1d7b78a9b2732e9264d1f05d5045cc30d5d6481",
+      "clipName": "Run",
+      "seconds": 0.30000001192092896,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ],
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "cameraPosition": [
+        0.4739994067727426,
+        1.432059191234376,
+        4.0938716907074895
+      ],
+      "center": [
+        -0.018315133884800217,
+        0.8576922271339095,
+        -0.008749481438700357
+      ],
+      "bounds": [
+        [
+          -1.6866159229274964,
+          -3.0635604909151626e-7,
+          -0.5893014751736074
+        ],
+        [
+          1.649985655157896,
+          1.7153847606238681,
+          0.5718025122962067
+        ]
+      ],
+      "freshRigs": 2
+    },
+    {
+      "name": "land-half",
+      "png": "land-half.png",
+      "sha256": "52d15a977f29616ba26e0caca6e892cb2ae4b91f0108085ee9541147c37fe2d0",
+      "clipName": "Land",
+      "seconds": 0.30000001192092896,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ],
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "cameraPosition": [
+        0.4782327707823888,
+        1.47471287141004,
+        4.269672069292151
+      ],
+      "center": [
+        -0.024355796281740005,
+        0.8883595431685564,
+        0.08143401042441069
+      ],
+      "bounds": [
+        [
+          -1.7274720639366672,
+          -5.811178849348119e-8,
+          -0.12049746280794035
+        ],
+        [
+          1.6787604713731872,
+          1.7767191444489012,
+          0.28336548365676173
+        ]
+      ],
+      "freshRigs": 2
+    }
+  ],
+  "pageErrors": [],
+  "browser": "156.0.8078.79",
+  "headless": true,
+  "softwareRendererRequested": true,
+  "artHumanG1Approval": false,
+  "limits": "Technical screenshot only; no performance/PBR/quality approval or imagebyteidentityacrossGPUs"
+}

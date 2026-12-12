@@ -1,0 +1,640 @@
+{
+  "status": "REQUESTED_GRID_ONLY_ACTUAL_BPY_CLOCKS_NOT_YET_MEASURED",
+  "sourceDurationSeconds": 0.6000000238418579,
+  "sourceDurationFloat64LEHex": "000000403333e33f",
+  "construction": {
+    "ST81Phases": 19,
+    "sourceCubicKeys": 8,
+    "sourceSegmentMidpoints": 7,
+    "internalKeyOffsets": 12,
+    "explicitST84ActualTimeControl": 1,
+    "aliasCount": 47,
+    "logicalRequestedRowsAfterExactFloat64Dedup": 45,
+    "dedupRule": "Exact little-endian packed Float64 requested seconds; preserve every category alias; ascending time row IDs. No post hoc actual-clock dedup."
+  },
+  "rows": [
+    {
+      "requestedSeconds": 0.0,
+      "requestedSecondsFloat64LEHex": "0000000000000000",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::endpoint-0",
+          "n": 0,
+          "d": 1
+        },
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 0
+        }
+      ],
+      "rowId": "Shoot85::00",
+      "requestedFrameAt24": 0.0
+    },
+    {
+      "requestedSeconds": 0.017647059524760526,
+      "requestedSecondsFloat64LEHex": "1e1e1e1e1212923f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-00",
+          "n": 1,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::01",
+      "requestedFrameAt24": 0.42352942859425263
+    },
+    {
+      "requestedSeconds": 0.052941178574281586,
+      "requestedSecondsFloat64LEHex": "2e2d2d2d1b1bab3f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-01",
+          "n": 3,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::02",
+      "requestedFrameAt24": 1.270588285782758
+    },
+    {
+      "requestedSeconds": 0.06499999761581421,
+      "requestedSecondsFloat64LEHex": "00000000d7a3b03f",
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 0
+        }
+      ],
+      "rowId": "Shoot85::03",
+      "requestedFrameAt24": 1.559999942779541
+    },
+    {
+      "requestedSeconds": 0.08823529762380264,
+      "requestedSecondsFloat64LEHex": "a6a5a5a59696b63f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-02",
+          "n": 5,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::04",
+      "requestedFrameAt24": 2.117647142971263
+    },
+    {
+      "requestedSeconds": 0.08823529879252116,
+      "requestedSecondsFloat64LEHex": "abaaaaaa9696b63f",
+      "categoryAliases": [
+        {
+          "category": "ST84_actual_time_control",
+          "id": "Shoot::ST84-actual-clock"
+        }
+      ],
+      "rowId": "Shoot85::05",
+      "requestedFrameAt24": 2.117647171020508
+    },
+    {
+      "requestedSeconds": 0.12352941667332368,
+      "requestedSecondsFloat64LEHex": "b4b4b4b49f9fbf3f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-03",
+          "n": 7,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::06",
+      "requestedFrameAt24": 2.9647060001597683
+    },
+    {
+      "requestedSeconds": 0.12995116709498689,
+      "requestedSecondsFloat64LEHex": "000060663da2c03f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 1,
+          "side": "minus",
+          "epsilonSeconds": 4.882813664153218e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::07",
+      "requestedFrameAt24": 3.1188280102796853
+    },
+    {
+      "requestedSeconds": 0.12999999523162842,
+      "requestedSecondsFloat64LEHex": "00000000d7a3c03f",
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 1
+        }
+      ],
+      "rowId": "Shoot85::08",
+      "requestedFrameAt24": 3.119999885559082
+    },
+    {
+      "requestedSeconds": 0.13004882336826995,
+      "requestedSecondsFloat64LEHex": "0000a09970a5c03f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 1,
+          "side": "plus",
+          "epsilonSeconds": 4.882813664153218e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::09",
+      "requestedFrameAt24": 3.121171760838479
+    },
+    {
+      "requestedSeconds": 0.1550000011920929,
+      "requestedSecondsFloat64LEHex": "000000400ad7c33f",
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 1
+        }
+      ],
+      "rowId": "Shoot85::10",
+      "requestedFrameAt24": 3.7200000286102295
+    },
+    {
+      "requestedSeconds": 0.15882353572284474,
+      "requestedSecondsFloat64LEHex": "e2e1e1615454c43f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-04",
+          "n": 9,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::11",
+      "requestedFrameAt24": 3.811764857348274
+    },
+    {
+      "requestedSeconds": 0.1799853587290272,
+      "requestedSecondsFloat64LEHex": "0000c09ec209c73f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 2,
+          "side": "minus",
+          "epsilonSeconds": 1.464842353016138e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::12",
+      "requestedFrameAt24": 4.319648609496653
+    },
+    {
+      "requestedSeconds": 0.18000000715255737,
+      "requestedSecondsFloat64LEHex": "000000803d0ac73f",
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 2
+        }
+      ],
+      "rowId": "Shoot85::13",
+      "requestedFrameAt24": 4.320000171661377
+    },
+    {
+      "requestedSeconds": 0.18001465557608753,
+      "requestedSecondsFloat64LEHex": "00004061b80ac73f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 2,
+          "side": "plus",
+          "epsilonSeconds": 1.464842353016138e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::14",
+      "requestedFrameAt24": 4.320351733826101
+    },
+    {
+      "requestedSeconds": 0.1875,
+      "requestedSecondsFloat64LEHex": "000000000000c83f",
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 2
+        }
+      ],
+      "rowId": "Shoot85::15",
+      "requestedFrameAt24": 4.5
+    },
+    {
+      "requestedSeconds": 0.1941176547723658,
+      "requestedSecondsFloat64LEHex": "6a6969e9d8d8c83f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-05",
+          "n": 11,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::16",
+      "requestedFrameAt24": 4.65882371453678
+    },
+    {
+      "requestedSeconds": 0.19498534442391247,
+      "requestedSecondsFloat64LEHex": "0000c09e47f5c83f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 3,
+          "side": "minus",
+          "epsilonSeconds": 1.464842353016138e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::17",
+      "requestedFrameAt24": 4.679648266173899
+    },
+    {
+      "requestedSeconds": 0.19499999284744263,
+      "requestedSecondsFloat64LEHex": "00000080c2f5c83f",
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 3
+        }
+      ],
+      "rowId": "Shoot85::18",
+      "requestedFrameAt24": 4.679999828338623
+    },
+    {
+      "requestedSeconds": 0.1950146412709728,
+      "requestedSecondsFloat64LEHex": "000040613df6c83f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 3,
+          "side": "plus",
+          "epsilonSeconds": 1.464842353016138e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::19",
+      "requestedFrameAt24": 4.680351390503347
+    },
+    {
+      "requestedSeconds": 0.2224999964237213,
+      "requestedSecondsFloat64LEHex": "00000040e17acc3f",
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 3
+        }
+      ],
+      "rowId": "Shoot85::20",
+      "requestedFrameAt24": 5.3399999141693115
+    },
+    {
+      "requestedSeconds": 0.22941177382188682,
+      "requestedSecondsFloat64LEHex": "f0f0f0705d5dcd3f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-06",
+          "n": 13,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::21",
+      "requestedFrameAt24": 5.505882571725284
+    },
+    {
+      "requestedSeconds": 0.24994628905551508,
+      "requestedSecondsFloat64LEHex": "0000a0703dfecf3f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 4,
+          "side": "minus",
+          "epsilonSeconds": 5.371094448491931e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::22",
+      "requestedFrameAt24": 5.998710937332362
+    },
+    {
+      "requestedSeconds": 0.25,
+      "requestedSecondsFloat64LEHex": "000000000000d03f",
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 4
+        }
+      ],
+      "rowId": "Shoot85::23",
+      "requestedFrameAt24": 6.0
+    },
+    {
+      "requestedSeconds": 0.2500537109444849,
+      "requestedSecondsFloat64LEHex": "0000b047e100d03f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 4,
+          "side": "plus",
+          "epsilonSeconds": 5.371094448491931e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::24",
+      "requestedFrameAt24": 6.001289062667638
+    },
+    {
+      "requestedSeconds": 0.2647058928714079,
+      "requestedSecondsFloat64LEHex": "3c3c3cfcf0f0d03f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-07",
+          "n": 15,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::25",
+      "requestedFrameAt24": 6.352941428913789
+    },
+    {
+      "requestedSeconds": 0.2800000011920929,
+      "requestedSecondsFloat64LEHex": "0000002085ebd13f",
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 4
+        }
+      ],
+      "rowId": "Shoot85::26",
+      "requestedFrameAt24": 6.7200000286102295
+    },
+    {
+      "requestedSeconds": 0.30000001192092896,
+      "requestedSecondsFloat64LEHex": "000000403333d33f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-08",
+          "n": 17,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::27",
+      "requestedFrameAt24": 7.200000286102295
+    },
+    {
+      "requestedSeconds": 0.3099414086318575,
+      "requestedSecondsFloat64LEHex": "0000707d14d6d33f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 5,
+          "side": "minus",
+          "epsilonSeconds": 5.8593752328306437e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::28",
+      "requestedFrameAt24": 7.43859380716458
+    },
+    {
+      "requestedSeconds": 0.3100000023841858,
+      "requestedSecondsFloat64LEHex": "000000400ad7d33f",
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 5
+        }
+      ],
+      "rowId": "Shoot85::29",
+      "requestedFrameAt24": 7.440000057220459
+    },
+    {
+      "requestedSeconds": 0.3100585961365141,
+      "requestedSecondsFloat64LEHex": "0000900200d8d33f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 5,
+          "side": "plus",
+          "epsilonSeconds": 5.8593752328306437e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::30",
+      "requestedFrameAt24": 7.441406307276338
+    },
+    {
+      "requestedSeconds": 0.33529413097045,
+      "requestedSecondsFloat64LEHex": "c4c3c3837575d53f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-09",
+          "n": 19,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::31",
+      "requestedFrameAt24": 8.0470591432908
+    },
+    {
+      "requestedSeconds": 0.3449999988079071,
+      "requestedSecondsFloat64LEHex": "000000e07a14d63f",
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 5
+        }
+      ],
+      "rowId": "Shoot85::32",
+      "requestedFrameAt24": 8.27999997138977
+    },
+    {
+      "requestedSeconds": 0.3705882500199711,
+      "requestedSecondsFloat64LEHex": "888787c7b7b7d73f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-10",
+          "n": 21,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::33",
+      "requestedFrameAt24": 8.894118000479306
+    },
+    {
+      "requestedSeconds": 0.37993163586361334,
+      "requestedSecondsFloat64LEHex": "0000b0c7cc50d83f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 6,
+          "side": "minus",
+          "epsilonSeconds": 6.835936801508069e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::34",
+      "requestedFrameAt24": 9.11835926072672
+    },
+    {
+      "requestedSeconds": 0.3799999952316284,
+      "requestedSecondsFloat64LEHex": "00000080eb51d83f",
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 6
+        }
+      ],
+      "rowId": "Shoot85::35",
+      "requestedFrameAt24": 9.119999885559082
+    },
+    {
+      "requestedSeconds": 0.3800683545996435,
+      "requestedSecondsFloat64LEHex": "000050380a53d83f",
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 6,
+          "side": "plus",
+          "epsilonSeconds": 6.835936801508069e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ],
+      "rowId": "Shoot85::36",
+      "requestedFrameAt24": 9.121640510391444
+    },
+    {
+      "requestedSeconds": 0.40588236906949215,
+      "requestedSecondsFloat64LEHex": "4c4b4b0bfaf9d93f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-11",
+          "n": 23,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::37",
+      "requestedFrameAt24": 9.741176857667812
+    },
+    {
+      "requestedSeconds": 0.4411764881190132,
+      "requestedSecondsFloat64LEHex": "100f0f4f3c3cdc3f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-12",
+          "n": 25,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::38",
+      "requestedFrameAt24": 10.588235714856317
+    },
+    {
+      "requestedSeconds": 0.4764706071685342,
+      "requestedSecondsFloat64LEHex": "d2d2d2927e7ede3f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-13",
+          "n": 27,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::39",
+      "requestedFrameAt24": 11.435294572044821
+    },
+    {
+      "requestedSeconds": 0.49000000953674316,
+      "requestedSecondsFloat64LEHex": "00000000295cdf3f",
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 6
+        }
+      ],
+      "rowId": "Shoot85::40",
+      "requestedFrameAt24": 11.760000228881836
+    },
+    {
+      "requestedSeconds": 0.5117647262180552,
+      "requestedSecondsFloat64LEHex": "4b4b4b6b6060e03f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-14",
+          "n": 29,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::41",
+      "requestedFrameAt24": 12.282353429233325
+    },
+    {
+      "requestedSeconds": 0.5470588452675763,
+      "requestedSecondsFloat64LEHex": "2d2d2d8d8181e13f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-15",
+          "n": 31,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::42",
+      "requestedFrameAt24": 13.129412286421832
+    },
+    {
+      "requestedSeconds": 0.5823529643170974,
+      "requestedSecondsFloat64LEHex": "0f0f0fafa2a2e23f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-16",
+          "n": 33,
+          "d": 34
+        }
+      ],
+      "rowId": "Shoot85::43",
+      "requestedFrameAt24": 13.976471143610336
+    },
+    {
+      "requestedSeconds": 0.6000000238418579,
+      "requestedSecondsFloat64LEHex": "000000403333e33f",
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::endpoint-1",
+          "n": 1,
+          "d": 1
+        },
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 7
+        }
+      ],
+      "rowId": "Shoot85::44",
+      "requestedFrameAt24": 14.40000057220459
+    }
+  ],
+  "actualClockFields": "Future measurement must retain Bpy actual frame/fps/fpsBase/seconds per B0/B1/B2 and native requested/mixer/action times, pause/clamp/cache fields; this file contains no measured actual clock."
+}

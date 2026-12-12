@@ -1,0 +1,1438 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "testedBaseCommit": "6e9060fc9be5d43554b0ebcc72e4d54eaa2ae31d",
+  "observedHead": "6e9060fc9be5d43554b0ebcc72e4d54eaa2ae31d",
+  "scope": "Frozen ST71+72 diagnostic evidence; no game/controller/performance/human/art/G1 acceptance",
+  "groups": [
+    {
+      "name": "71 rows, metrics, 22 summaries and direct raw GLB native oracle",
+      "status": "PASS",
+      "detail": {
+        "rows": 7688,
+        "liveRows": 7586,
+        "maxResidual": 8.666619777386586e-08,
+        "nativeOracle": "direct GLB binary sampler + independently composed FK, no helper66/cache source"
+      }
+    },
+    {
+      "name": "71 independent cue ledger, double ties and same-time command order",
+      "status": "PASS",
+      "detail": {
+        "count": 322,
+        "statusCounts": {
+          "REACHABLE_ANNOTATION_ONLY": 188,
+          "SUPERSEDED_BEFORE_CUE": 132,
+          "TIE_NOT_DISPATCHED": 2
+        },
+        "tieCounts": {
+          "NEAR_EQUAL_DOUBLE": 2
+        }
+      }
+    },
+    {
+      "name": "71 manual burst, authored pause, FX expiry, reset and dispose semantics",
+      "status": "PASS",
+      "detail": [
+        {
+          "variant": "pose67",
+          "sample_id": 112,
+          "time_s": 0.4,
+          "shot_age_s": 0.020000000000000018,
+          "angle_rad": 0.28992270893325806,
+          "source_flash_age_annotation": false,
+          "actual_fx_visible": true
+        },
+        {
+          "variant": "velocity70",
+          "sample_id": 112,
+          "time_s": 0.4,
+          "shot_age_s": 0.020000000000000018,
+          "angle_rad": 0.5124457332565212,
+          "source_flash_age_annotation": false,
+          "actual_fx_visible": true
+        }
+      ]
+    },
+    {
+      "name": "72 raw GLB native, local actual FK, rendered Float32 buffers, markers, style, NDC and frozen70 parity",
+      "status": "PASS",
+      "detail": {
+        "rows": 162,
+        "liveRows": 148,
+        "maxResiduals": {
+          "nativeRawGLB": 8.881784197001252e-16,
+          "nativeQuaternionRawGLB": 2.220446049250313e-16,
+          "actualRawFK": 3.3306690738754696e-16,
+          "metrics": 4.440892098500626e-16,
+          "float32Buffers": 0.0,
+          "bufferEndpointM": 1.0635447322826508e-07,
+          "markersM": 0.0,
+          "NDC": 4.440892098500626e-16
+        },
+        "checks": [
+          {
+            "variant": "candidate",
+            "rows": 81,
+            "liveRows": 74,
+            "maxSampledAngleDegrees": 66.291145057261
+          },
+          {
+            "variant": "control",
+            "rows": 81,
+            "liveRows": 74,
+            "maxSampledAngleDegrees": 55.442578953990754
+          }
+        ]
+      }
+    },
+    {
+      "name": "71 plot lineage and maximum witnesses",
+      "status": "PASS",
+      "detail": {
+        "series": 12,
+        "outputs": 4,
+        "derivation": "independently reselected live rows and exact wall/kind/event witnesses"
+      }
+    },
+    {
+      "name": "72 encoded media stream/frame/still/hstack correspondence",
+      "status": "PASS",
+      "detail": {
+        "streams": 3,
+        "retainedPNG": 11,
+        "lossyComparisons": 12,
+        "maxMAE": 1.5811541521990742
+      }
+    }
+  ],
+  "stats": {
+    "71": {
+      "nativeOracleMaxWitness": {
+        "variant": "pose67",
+        "scenario": "mid",
+        "sample_id": 85,
+        "time": 0.30000000000000004,
+        "shotAge": 5.551115123125783e-17,
+        "shotWeight": 7.919302844717607e-45,
+        "runTime": 0.42000000000000004,
+        "expectedQ": [
+          [
+            -0.937433743603564,
+            0.29934800896223307,
+            0.17132307151700057,
+            0.047510037653027054
+          ],
+          [
+            -0.3977950492721408,
+            0.08889970420283848,
+            0.006318797949092843,
+            0.9131352829879484
+          ]
+        ],
+        "actualQ": [
+          [
+            -0.9374337189359067,
+            0.29934800108518156,
+            0.17132306700880043,
+            0.047510036402845526
+          ],
+          [
+            -0.39779504313062747,
+            0.08889970283032589,
+            0.006318797851537731,
+            0.9131352688901537
+          ]
+        ],
+        "residual": 8.666619777386586e-08
+      },
+      "rows": 7688,
+      "liveRows": 7586,
+      "groups": 22,
+      "maxResiduals": {
+        "angle_rad": 2.220446049250313e-16,
+        "socket_gap_m": 1.1102230246251565e-16,
+        "tip_gap_m": 8.881784197001252e-16,
+        "actual_position_m": 0.0,
+        "native_position_m": 0.0,
+        "actual_forward": 2.220446049250313e-16,
+        "native_forward": 2.220446049250313e-16,
+        "actual_tip_m": 8.881784197001252e-16,
+        "native_tip_m": 8.881784197001252e-16,
+        "rawGLB_native_FK": 8.666619777386586e-08,
+        "rawGLB_native_quaternions": 2.4667657361199247e-08
+      },
+      "summaries": [
+        {
+          "variant": "pose67",
+          "scenario": "default",
+          "rows": 290,
+          "maxAngle": {
+            "value": 1.3295682320650368,
+            "sample_id": 121,
+            "time_s": 0.42916666666666664,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.7100124707143873,
+            "sample_id": 121,
+            "time_s": 0.42916666666666664,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 3.1587863355521724,
+            "sample_id": 121,
+            "time_s": 0.42916666666666664,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 29,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 75,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 257,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "early",
+          "rows": 240,
+          "maxAngle": {
+            "value": 0.21748837899786555,
+            "sample_id": 55,
+            "time_s": 0.2,
+            "sample_kind": "command-after"
+          },
+          "maxSocket": {
+            "value": 0.11764642917125048,
+            "sample_id": 55,
+            "time_s": 0.2,
+            "sample_kind": "command-after"
+          },
+          "maxTip": {
+            "value": 0.5499647183946076,
+            "sample_id": 55,
+            "time_s": 0.2,
+            "sample_kind": "command-after"
+          },
+          "sourceAimToFire": {
+            "rows": 17,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 53,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 202,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "mid",
+          "rows": 265,
+          "maxAngle": {
+            "value": 0.852510018348636,
+            "sample_id": 92,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.47584847093229127,
+            "sample_id": 92,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 2.1166267962887906,
+            "sample_id": 92,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 15,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 54,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 229,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "late",
+          "rows": 365,
+          "maxAngle": {
+            "value": 0.2766380498671934,
+            "sample_id": 194,
+            "time_s": 0.725,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.15000193078959878,
+            "sample_id": 194,
+            "time_s": 0.725,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 0.6988812627554666,
+            "sample_id": 194,
+            "time_s": 0.725,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 30,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 99,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 326,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "shifted",
+          "rows": 262,
+          "maxAngle": {
+            "value": 0.9163338247172504,
+            "sample_id": 94,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.5014887423835692,
+            "sample_id": 94,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 2.257028059426649,
+            "sample_id": 94,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 30,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 76,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 230,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "run-loop",
+          "rows": 367,
+          "maxAngle": {
+            "value": 0.6808502449507697,
+            "sample_id": 201,
+            "time_s": 0.7625,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.37188568994533855,
+            "sample_id": 200,
+            "time_s": 0.7583333333333333,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 1.6985812423196485,
+            "sample_id": 201,
+            "time_s": 0.7625,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 32,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 77,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 335,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "rapid",
+          "rows": 309,
+          "maxAngle": {
+            "value": 0.30756096058682647,
+            "sample_id": 108,
+            "time_s": 0.39166666666666666,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.20349354234863976,
+            "sample_id": 108,
+            "time_s": 0.39166666666666666,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 0.8087988858479487,
+            "sample_id": 108,
+            "time_s": 0.39166666666666666,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 18,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 57,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 247,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "recursive",
+          "rows": 328,
+          "maxAngle": {
+            "value": 0.9832143867783852,
+            "sample_id": 131,
+            "time_s": 0.46249999999999997,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.5646768348403939,
+            "sample_id": 131,
+            "time_s": 0.46249999999999997,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 2.438661141323421,
+            "sample_id": 131,
+            "time_s": 0.46249999999999997,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 15,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 57,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 254,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "equal-time",
+          "rows": 327,
+          "maxAngle": {
+            "value": 1.2899482548825918,
+            "sample_id": 147,
+            "time_s": 0.55,
+            "sample_kind": "command-after"
+          },
+          "maxSocket": {
+            "value": 0.6914523277872622,
+            "sample_id": 147,
+            "time_s": 0.55,
+            "sample_kind": "command-after"
+          },
+          "maxTip": {
+            "value": 3.0772048903710947,
+            "sample_id": 147,
+            "time_s": 0.55,
+            "sample_kind": "command-after"
+          },
+          "sourceAimToFire": {
+            "rows": 32,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 76,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 293,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "gap",
+          "rows": 408,
+          "maxAngle": {
+            "value": 0,
+            "sample_id": 0,
+            "time_s": 0,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0,
+            "sample_id": 0,
+            "time_s": 0,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 0,
+            "sample_id": 0,
+            "time_s": 0,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 30,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 100,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 408,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "pose67",
+          "scenario": "manual-pause-fx",
+          "rows": 683,
+          "maxAngle": {
+            "value": 1.033508807161889,
+            "sample_id": 212,
+            "time_s": 0.7541666666666667,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.5874269060632054,
+            "sample_id": 212,
+            "time_s": 0.7541666666666667,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 2.5490708434272795,
+            "sample_id": 212,
+            "time_s": 0.7541666666666667,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 12,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 53,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 167,
+            "maxAngleRad": 1.0208364885663002,
+            "maxTipM": 2.5202050870727635
+          },
+          "outsideBridge": {
+            "rows": 437,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "default",
+          "rows": 290,
+          "maxAngle": {
+            "value": 1.3295682873221855,
+            "sample_id": 121,
+            "time_s": 0.42916666666666664,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.7100124893854473,
+            "sample_id": 121,
+            "time_s": 0.42916666666666664,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 3.158786440465122,
+            "sample_id": 121,
+            "time_s": 0.42916666666666664,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 29,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 75,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 257,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "early",
+          "rows": 240,
+          "maxAngle": {
+            "value": 0.2750957915936285,
+            "sample_id": 60,
+            "time_s": 0.2125,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.15060694996996576,
+            "sample_id": 60,
+            "time_s": 0.2125,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 0.6961798635538996,
+            "sample_id": 60,
+            "time_s": 0.2125,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 17,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 53,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 202,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "mid",
+          "rows": 265,
+          "maxAngle": {
+            "value": 0.8525101138785487,
+            "sample_id": 92,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.47584851707355175,
+            "sample_id": 92,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 2.116627015189784,
+            "sample_id": 92,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 15,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 54,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 229,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "late",
+          "rows": 365,
+          "maxAngle": {
+            "value": 0.26658492857458904,
+            "sample_id": 190,
+            "time_s": 0.72,
+            "sample_kind": "command-after"
+          },
+          "maxSocket": {
+            "value": 0.1447734081888185,
+            "sample_id": 190,
+            "time_s": 0.72,
+            "sample_kind": "command-after"
+          },
+          "maxTip": {
+            "value": 0.6736193460155158,
+            "sample_id": 190,
+            "time_s": 0.72,
+            "sample_kind": "command-after"
+          },
+          "sourceAimToFire": {
+            "rows": 30,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 99,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 326,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "shifted",
+          "rows": 262,
+          "maxAngle": {
+            "value": 0.916333929100678,
+            "sample_id": 94,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.5014887839014951,
+            "sample_id": 94,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 2.25702828718667,
+            "sample_id": 94,
+            "time_s": 0.3208333333333333,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 30,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 76,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 230,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "run-loop",
+          "rows": 367,
+          "maxAngle": {
+            "value": 0.6808503731794704,
+            "sample_id": 201,
+            "time_s": 0.7625,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.3718857422862104,
+            "sample_id": 200,
+            "time_s": 0.7583333333333333,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 1.698581538901015,
+            "sample_id": 201,
+            "time_s": 0.7625,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 32,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 77,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 335,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "rapid",
+          "rows": 309,
+          "maxAngle": {
+            "value": 0.5269851126361078,
+            "sample_id": 109,
+            "time_s": 0.3958333333333333,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.34282010172236926,
+            "sample_id": 108,
+            "time_s": 0.39166666666666666,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 1.3716267638973445,
+            "sample_id": 109,
+            "time_s": 0.3958333333333333,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 18,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 57,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 247,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "recursive",
+          "rows": 328,
+          "maxAngle": {
+            "value": 1.0850543355445297,
+            "sample_id": 133,
+            "time_s": 0.4708333333333333,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.6105202323390968,
+            "sample_id": 132,
+            "time_s": 0.4666666666666667,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 2.6606164836448483,
+            "sample_id": 133,
+            "time_s": 0.4708333333333333,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 15,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 57,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 254,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "equal-time",
+          "rows": 327,
+          "maxAngle": {
+            "value": 1.2899482548825918,
+            "sample_id": 147,
+            "time_s": 0.55,
+            "sample_kind": "command-after"
+          },
+          "maxSocket": {
+            "value": 0.6914523277872622,
+            "sample_id": 147,
+            "time_s": 0.55,
+            "sample_kind": "command-after"
+          },
+          "maxTip": {
+            "value": 3.0772048903710947,
+            "sample_id": 147,
+            "time_s": 0.55,
+            "sample_kind": "command-after"
+          },
+          "sourceAimToFire": {
+            "rows": 32,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 76,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 293,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "gap",
+          "rows": 408,
+          "maxAngle": {
+            "value": 0,
+            "sample_id": 0,
+            "time_s": 0,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0,
+            "sample_id": 0,
+            "time_s": 0,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 0,
+            "sample_id": 0,
+            "time_s": 0,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 30,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 100,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 0,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "outsideBridge": {
+            "rows": 408,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "manual-pause-fx",
+          "rows": 683,
+          "maxAngle": {
+            "value": 1.1627253834434137,
+            "sample_id": 219,
+            "time_s": 0.7625,
+            "sample_kind": "sample"
+          },
+          "maxSocket": {
+            "value": 0.6449439484174716,
+            "sample_id": 219,
+            "time_s": 0.7625,
+            "sample_kind": "sample"
+          },
+          "maxTip": {
+            "value": 2.8258156323751633,
+            "sample_id": 219,
+            "time_s": 0.7625,
+            "sample_kind": "sample"
+          },
+          "sourceAimToFire": {
+            "rows": 12,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "sourceFlashAgeWindow": {
+            "rows": 53,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          },
+          "actualManualFx": {
+            "rows": 167,
+            "maxAngleRad": 1.1627253834434137,
+            "maxTipM": 2.8258156323751633
+          },
+          "outsideBridge": {
+            "rows": 437,
+            "maxAngleRad": 0,
+            "maxTipM": 0
+          }
+        }
+      ],
+      "rawGlbChain": [
+        "Unit-K",
+        "Unit-K Rig",
+        "Pelvis",
+        "Spine",
+        "Arm.R",
+        "Forearm.R",
+        "Muzzle"
+      ],
+      "sourceShootDuration": 0.6000000238418579
+    },
+    "ledger": {
+      "count": 322,
+      "statuses": {
+        "REACHABLE_ANNOTATION_ONLY": 188,
+        "SUPERSEDED_BEFORE_CUE": 132,
+        "TIE_NOT_DISPATCHED": 2
+      },
+      "ties": [
+        {
+          "variant": "pose67",
+          "scenario": "mid",
+          "event_index": "0",
+          "cue": "aim-start",
+          "source_age_s": "0.13",
+          "scheduled_time_s": "0.30000000000000004",
+          "next_trigger_s": "0.3",
+          "delta_to_next_s": "5.551115123125783e-17",
+          "status": "TIE_NOT_DISPATCHED",
+          "tie_kind": "NEAR_EQUAL_DOUBLE",
+          "dispatched": "false"
+        },
+        {
+          "variant": "velocity70",
+          "scenario": "mid",
+          "event_index": "0",
+          "cue": "aim-start",
+          "source_age_s": "0.13",
+          "scheduled_time_s": "0.30000000000000004",
+          "next_trigger_s": "0.3",
+          "delta_to_next_s": "5.551115123125783e-17",
+          "status": "TIE_NOT_DISPATCHED",
+          "tie_kind": "NEAR_EQUAL_DOUBLE",
+          "dispatched": "false"
+        }
+      ],
+      "equalTimeSampleIds": [
+        147,
+        149
+      ]
+    },
+    "manualWitnesses": [
+      {
+        "variant": "pose67",
+        "sample_id": 112,
+        "time_s": 0.4,
+        "shot_age_s": 0.020000000000000018,
+        "angle_rad": 0.28992270893325806,
+        "source_flash_age_annotation": false,
+        "actual_fx_visible": true
+      },
+      {
+        "variant": "velocity70",
+        "sample_id": 112,
+        "time_s": 0.4,
+        "shot_age_s": 0.020000000000000018,
+        "angle_rad": 0.5124457332565212,
+        "source_flash_age_annotation": false,
+        "actual_fx_visible": true
+      }
+    ],
+    "72": {
+      "rows": 162,
+      "liveRows": 148,
+      "maxResiduals": {
+        "nativeRawGLB": 8.881784197001252e-16,
+        "nativeQuaternionRawGLB": 2.220446049250313e-16,
+        "actualRawFK": 3.3306690738754696e-16,
+        "metrics": 4.440892098500626e-16,
+        "float32Buffers": 0.0,
+        "bufferEndpointM": 1.0635447322826508e-07,
+        "markersM": 0.0,
+        "NDC": 4.440892098500626e-16
+      },
+      "checks": [
+        {
+          "variant": "candidate",
+          "rows": 81,
+          "liveRows": 74,
+          "maxSampledAngleDegrees": 66.291145057261
+        },
+        {
+          "variant": "control",
+          "rows": 81,
+          "liveRows": 74,
+          "maxSampledAngleDegrees": 55.442578953990754
+        }
+      ]
+    },
+    "media": {
+      "streams": [
+        {
+          "variant": "candidate",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 576,
+          "r_frame_rate": "30/1",
+          "nb_read_frames": "79"
+        },
+        {
+          "variant": "control",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 576,
+          "r_frame_rate": "30/1",
+          "nb_read_frames": "79"
+        },
+        {
+          "variant": "compare",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 576,
+          "r_frame_rate": "30/1",
+          "nb_read_frames": "79"
+        }
+      ],
+      "comparisons": [
+        {
+          "variant": "candidate",
+          "frame": 11,
+          "MAE": 1.5811541521990742,
+          "p99": 7.0
+        },
+        {
+          "variant": "candidate",
+          "frame": 13,
+          "MAE": 1.5496600115740742,
+          "p99": 7.0
+        },
+        {
+          "variant": "candidate",
+          "frame": 23,
+          "MAE": 1.578542751736111,
+          "p99": 7.0
+        },
+        {
+          "variant": "candidate",
+          "frame": 34,
+          "MAE": 1.5581211419753087,
+          "p99": 7.0
+        },
+        {
+          "variant": "candidate",
+          "frame": 54,
+          "MAE": 1.5572814187885802,
+          "p99": 7.0
+        },
+        {
+          "variant": "candidate",
+          "frame": 72,
+          "MAE": 1.4712088879243828,
+          "p99": 6.0
+        },
+        {
+          "variant": "control",
+          "frame": 11,
+          "MAE": 1.5785759066358025,
+          "p99": 7.0
+        },
+        {
+          "variant": "control",
+          "frame": 23,
+          "MAE": 1.5804241415895062,
+          "p99": 7.0
+        },
+        {
+          "variant": "control",
+          "frame": 13,
+          "hstackMAE": 0.1618139949845679
+        },
+        {
+          "variant": "candidate",
+          "frame": 13,
+          "hstackMAE": 0.17388298128858024
+        },
+        {
+          "variant": "control",
+          "frame": 23,
+          "hstackMAE": 0.1846119068287037
+        },
+        {
+          "variant": "candidate",
+          "frame": 23,
+          "hstackMAE": 0.18502845293209877
+        }
+      ],
+      "pngs": [
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-cut.png",
+          "size": [
+            960,
+            576
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-disposed.png",
+          "size": [
+            960,
+            576
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-early-carry.png",
+          "size": [
+            960,
+            576
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-paused-carry.png",
+          "size": [
+            960,
+            576
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-post-bridge.png",
+          "size": [
+            960,
+            576
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-retry.png",
+          "size": [
+            960,
+            576
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-cut.png",
+          "size": [
+            2265,
+            945
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-retry.png",
+          "size": [
+            2265,
+            945
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/compare-cut.png",
+          "size": [
+            1920,
+            576
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/control/pc-cut.png",
+          "size": [
+            960,
+            576
+          ]
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/control/pc-early-carry.png",
+          "size": [
+            960,
+            576
+          ]
+        }
+      ]
+    }
+  },
+  "inputHashes": {
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-audit.json": "da0bed03ed19667e49c394f864971f2b8ffa4a634be087c6c81e2d0742938cb3",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/run-single-rig-aim-cue.mjs": "aa66938ea2d78eaabdde60b8c26e2b427cf61ca66338660ebe0d63a562ec08cb",
+    "04-Dev-Plan/qa/ST-22-71/plot-aim-cue.py": "7a4f95e4a9b6571e5d4c593735c1ef81408fe93c365e9ab24aff762bfad1caaf",
+    "04-Dev-Plan/qa/ST-22-72/render-aim-guide.mjs": "bc5be9c7f491a7ca5d9eb181be1a2c45aa6e13b0d6b5265fa944909cb1b13b2d",
+    "04-Dev-Plan/qa/ST-22-72/audit-media.py": "489f082359c9727cf70fb09dcf9eb69121736accd606f5f9af0bbeda053fac76",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-session.mjs": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-trace.csv.gz": "ffdced68cca2c1149534c7b40cbccded8aeb25bca84c7e4a6a620f9b7852cec7",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-ledger.csv": "b6d68de1d2c3c4b781579248cc224004517f463c55f89d5e5ad6df25719c4591",
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/render-report.json.gz": "fb4beb941370f20296f6861567dd7bc47660f2933e72b8fe7c253d6dcb68ec36",
+    "04-Dev-Plan/qa/ST-22-72/media/control/render-report.json.gz": "b599b073a7f498f82f89a197b5ce824d6abec1b225f1aba2f79aa9388429f49a",
+    "04-Dev-Plan/qa/ST-22-70/media/candidate/render-report.json": "df64a143967eab3afd1d6da7daa7717a91979d718ea7454efe1c63377f95de40",
+    "04-Dev-Plan/qa/ST-22-70/media/control/render-report.json": "1795aa83b6760c15e0112399dd095f16752490008a9db8f185d4dfda3bb495c0",
+    "04-Dev-Plan/qa/ST-22-71/plots/plot-manifest.json": "be7514c71619a4c8fee1510dd7d2186e4384a960f51983eefbd23950cc52cbbf",
+    "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.png": "27116109e27066a3b4241c4aeaf4c79e282706444fbbd15da483f388e8fea52f",
+    "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.svg": "1621333683c6caa92997c49f4cf280420726d26cedfd2cbe85f3ce495cd5745f",
+    "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.png": "38629171b7e49dbe3b72695a8399f7b78bf609328b9d85edd2b4543c1d48cf80",
+    "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.svg": "1fbfb26f6fd3f299b15714f5108e034870aac812e9fc1de4369fce5d911ce7f1",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/single-rig-preview.mp4": "92854d43d60d82217a91d661c260bcd4646df816bc86350f16701eabd5b9c7a9",
+    "04-Dev-Plan/qa/ST-22-72/media/control/single-rig-preview.mp4": "1b023c6e5b40f473d37d1217deabab42ca8c9cb1f5b236b65ea11d55949fb8e5",
+    "04-Dev-Plan/qa/ST-22-72/media/compare.mp4": "c7ce11728a7e1cc8320aefc1fcc87547162b3628a4eceb972d16a79f9483c95a",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-early-carry.png": "40fdc70e5aa2f62a0d06d901b670464a69fb9bcab2f1700de921bc0b7b604615",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-paused-carry.png": "100a4bbd9556d3f1e6ee29b235965c8ff0d09ea77165a12516c7df3f621d3aec",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-cut.png": "8d0b8d3f71acaa90419e8e295e4863d692033cb592ea125bc7cf154db755dff3",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-post-bridge.png": "1d9398d5847d59256a2de9093fd645e163872661103bc1370460be5caca607a5",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-retry.png": "53270140fcd067d230a8a8b286057eac83bad17cb42e448d293b550187092cd8",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-disposed.png": "6773fa3f405f8a2e658f169bc0abd2548ea5ddf67556fda13bb52e3b96678d6a",
+    "04-Dev-Plan/qa/ST-22-72/media/control/pc-early-carry.png": "5f9fa76c11feb455d54ef4deb6dc0e609ef1327a0687fc30a045a55fd2114c37",
+    "04-Dev-Plan/qa/ST-22-72/media/control/pc-cut.png": "0a9d98fd8ae389dc6a711556f5f6f9e96ac04b29988ab795f2827a6969019471",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-cut.png": "6ba1a20119418b1bdfb6993b905c4448a83375741974b6c54097409623ce80f8",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-retry.png": "2077180c37c3ece2cc59c7e2519e8644d728ee95d0edabd4797b5ba64144c15c",
+    "04-Dev-Plan/qa/ST-22-72/media/compare-cut.png": "82bb80141f1517788576392ddfcd5c71d16f9b98bf3601c73fa4519a6754ec4b"
+  },
+  "limits": [
+    "240Hz dense samples and event boundaries are finite, 30fps media maxima differ",
+    "2m guide is diagnostic, no range/target/miss/hit; no cue dispatch",
+    "Observer reference may jump on retrigger, no C1 claim",
+    "Raw GLB native oracle independent of helper caches; actual carried pose parity still shares frozen helpers",
+    "Disposed debug objects retained but hidden; no GPU disposal/GC claim"
+  ]
+}

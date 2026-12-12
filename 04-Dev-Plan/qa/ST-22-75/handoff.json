@@ -1,0 +1,35 @@
+{
+  "story": "ST-22-75",
+  "status": "COMPLETE_FINITE_REVIEW_DRAFT_ASSET",
+  "baseCommit": "32bfe1c852cc42f5da10791691b3001a925258a3",
+  "engine": "Three.js r170; Vite 8.3.5",
+  "upstreamOhMyGame": "WhiteTowerAI/ohmygame@ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "target": "standalone bridge review room, no runtime/profile selection",
+  "orchestrator": "root",
+  "worker": "review_room_worker75",
+  "reviewer": "review_room_reviewer75",
+  "writeSets": {
+    "root": [
+      "project QA75,story75,docs,append-only canvas"
+    ],
+    "worker": [
+      "/workspace/work/unit-k-review75-worker ONLY; repo readonly"
+    ],
+    "reviewer": [
+      "separate scratch only; repo/product readonly"
+    ]
+  },
+  "g1": "OPEN_NOT_ACCEPTED",
+  "assets": "DRAFT_REVIEW_ONLY",
+  "providerGenerationOrPurchase": false,
+  "workerSelfCheckGroups": 19,
+  "independentReviewGroups": 13,
+  "independentTechnicalGroups": 12,
+  "independentVisualGroups": 1,
+  "needsWork": 0,
+  "notVerifiedScopes": 2,
+  "parentReproducedByteIdenticalFiles": 2,
+  "sourcePackageFiles": 8,
+  "reviewerBundleFiles": 16,
+  "reviewerInputPins": 26
+}

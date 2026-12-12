@@ -1,0 +1,64 @@
+{
+  "status": "PASS_SAMPLED_ACTUALLY_OPENED_IMAGES",
+  "observedAt": "2026-12-04T22:28:23.818348+00:00",
+  "reportSha256": "e36c3e56fdf8b587abd9dddbb3d06ed94ac19c75a6a6cd7135f2e55dc72ddfa4",
+  "openedPackageFiles": [
+    {
+      "path": "media/exact-stills.png",
+      "sha256": "3c47a0bd6c2b4241a05904c793852c9f81acade1a0261a420f7271b874938e41"
+    },
+    {
+      "path": "media/decoded-sequence.png",
+      "sha256": "2c970ba280df91cfbc5c41d6a18c7d45a96adae1168a832d15410eb3cc12fe2f"
+    },
+    {
+      "path": "media/decoded-cancel-1x.png",
+      "sha256": "e331b5a0a3cd53ba5203c9187b260ee6c584d3540ecf43add8c89aa2ec06e674"
+    },
+    {
+      "path": "media/decoded-reset-05x.png",
+      "sha256": "dc50b68fbbe3fc3c9224bd3a141741deec51805aa299505569ec7e2f43f97de6"
+    },
+    {
+      "path": "media/decoded-replay-burst-1x.png",
+      "sha256": "9b9ad994bac21e2af633d21ab143f78c88cc9535dd32f5839f7cf3b2ba7d0abf"
+    },
+    {
+      "path": "media/decoded-dispose-05x.png",
+      "sha256": "2f9d7b8fe56c047f594ed7c62b632c73bbc3c17f5b9788874ea3f50614092f4f"
+    }
+  ],
+  "openedInputStills": [
+    {
+      "path": "frames/cancel-before.png",
+      "sha256": "b10a01e74948fbd40e7b995fbb36de1019d991a04dce7b6e6eec9f37988347f8"
+    },
+    {
+      "path": "frames/cancel.png",
+      "sha256": "628b9558186d8b77cb5737a7b64f562c9374b720717964f601cd0f78ee8a6602"
+    },
+    {
+      "path": "frames/replay-burst.png",
+      "sha256": "c27575af38ccc714e0a6f9016bd4d72cf37ead97a75b1c932236b11106fbcb75"
+    },
+    {
+      "path": "frames/dispose.png",
+      "sha256": "1f44a61039ab7b9093fe452c8aeb4d864746b74a7c38208c0392cb1d80a7a047"
+    }
+  ],
+  "sheetCells": {
+    "exact": 18,
+    "decoded": 16
+  },
+  "observations": [
+    "Before cancel both raised arms and attached MuzzleBurst match.",
+    "At cancel right arm drops to same-time base and its flash disappears; left burst continues. This hard cut is visible and not C0.",
+    "Reset returns right character to fresh initial pose/generation2, then its own attached burst occurs.",
+    "Dispose removes right character and flash, leaving background/grid. No duplicate rig or detached flash appears in opened samples."
+  ],
+  "limits": [
+    "Two sheets and8full-resolution opened images only, not continuous playback.",
+    "Reset/cancel/dispose are review-session operations, not approved gameplay/controller policy.",
+    "Numeric reported resource cleanup is checked separately from actual retained mixer refs in core QA."
+  ]
+}

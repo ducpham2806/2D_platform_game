@@ -1,0 +1,10 @@
+{
+  "observedAt": "2026-12-11T06:11:48.679969+00:00",
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "catalogResult": "curl exit 7: connection refused; HTTP 000",
+  "tripoLoginCreditsJobs": "NOT VERIFIED",
+  "generatorOrMcpActivationRetry": false,
+  "assetJobSubmitted": false,
+  "purchase": false,
+  "independentWork": "standalone room reuses pinned local model/animation/VFX and native OhMyGame canvas; no provider needed"
+}

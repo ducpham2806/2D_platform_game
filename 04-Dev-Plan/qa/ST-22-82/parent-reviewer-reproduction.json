@@ -1,0 +1,11 @@
+{
+  "status": "PASS_SAME_ENVIRONMENT_INDEPENDENT_AUDIT_REPRODUCTION",
+  "exitCode": 0,
+  "stableReport": "audit.json",
+  "sha256": "cbec17f2e4b821251b5b6ce9fe76ac05ba4f9afc8c0ade7c450e3cbdfce7cf72",
+  "byteIdentical": true,
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 REVIEW/audit.py REPO WORKER_PKG PARENT_RESULTS PARENT_TRANSIENT NEW_AUDIT_RESULTS NEW_AUDIT_TRANSIENT",
+  "parentIsAdditionalIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

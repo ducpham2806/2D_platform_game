@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "runner": "reviewer/review-inspection.mjs",
+  "outputs": [
+    {
+      "file": "report.json",
+      "sha256": "d11ed68b6f4c5c3d32948b82150ea335a913a12832a20588d14aa8e4c5dc9413",
+      "byteIdentical": true
+    },
+    {
+      "file": "input-pins.json",
+      "sha256": "f790f904e65ca34d21a7deadc592d37aae0951a3dab23772df05bbba3341c778",
+      "byteIdentical": true
+    },
+    {
+      "file": "independent-measurement.json",
+      "sha256": "ff10c0c81c709b46c87bbdd2906f133257bb110acacc124ef292b541502d6666",
+      "byteIdentical": true
+    },
+    {
+      "file": "independent-projections.json",
+      "sha256": "9af258136a433af4ceddd52638b20d6622c87d57eb3e52873909d02d818cca56",
+      "byteIdentical": true
+    }
+  ],
+  "parentIsSecondReviewer": false,
+  "independentReviewerCount": 1,
+  "sourceChanged": false,
+  "note": "Parent reran vendored fresh reviewer runner once. Technical report/inputpins/independentmeasurement/projections exact bytes; visual observations remain Reviewer +separate Parent image inspection, not art approval."
+}

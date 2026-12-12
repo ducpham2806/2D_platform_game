@@ -1,0 +1,103 @@
+
+> cyber-vanguard@0.1.0 studio:check
+> node scripts/ohmygame-check.mjs /workspace/work/ohmygame
+
+node:internal/errors:986
+  const err = new Error(message);
+              ^
+
+Error: Command failed: /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --conditions=ohmygame-source --import file:///workspace/work/ohmygame/node_modules/tsx/dist/loader.mjs --input-type=module --eval 
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
+import { join } from 'node:path';
+const [workspace, source] = process.argv.slice(1);
+const load = file => import(pathToFileURL(join(source, file)).href);
+const { validateProjectFile } = await load('src/shared/project-file.ts');
+const { validatePreviewSettings } = await load('src/shared/preview-settings.ts');
+const { resolvePreviewWorkspace } = await load('src/daemon/projects.ts');
+const { checkCanvasWorkspace } = await load('src/daemon/canvas-check.ts');
+const settings = JSON.parse(await readFile(join(workspace, '.ohmygame/settings.json'), 'utf8'));
+const file = validateProjectFile(JSON.parse(await readFile(join(workspace, 'ohmygame.json'), 'utf8')));
+assert.ok(file.ok, JSON.stringify(file));
+assert.equal(settings.version, 1);
+assert.equal(settings.kind, 'web-game');
+validatePreviewSettings(settings);
+const preview = await resolvePreviewWorkspace({ ...settings, workspacePath: workspace });
+assert.equal(preview.runnable, true, JSON.stringify(preview));
+const canvas = await checkCanvasWorkspace(workspace);
+console.log(JSON.stringify({ project: file, preview, canvas }, null, 2));
+if (!canvas.ok) process.exitCode = 1;
+ /workspace/work/2D_platform_game /workspace/work/ohmygame
+    at genericNodeError (node:internal/errors:986:15)
+    at wrappedFn (node:internal/errors:540:14)
+    at checkExecSyncError (node:child_process:943:11)
+    at execFileSync (node:child_process:979:15)
+    at file:///workspace/work/2D_platform_game/game/scripts/ohmygame-check.mjs:45:3
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    '{\n' +
+      '  "project": {\n' +
+      '    "ok": true,\n' +
+      '    "file": {\n' +
+      '      "$schema": "https://www.ohmygame.ai/schema/project-1.json",\n' +
+      '      "type": "general"\n' +
+      '    }\n' +
+      '  },\n' +
+      '  "preview": {\n' +
+      '    "absolutePath": "/workspace/work/2D_platform_game/game",\n' +
+      '    "relativePath": "game",\n' +
+      '    "runnable": true,\n' +
+      '    "mode": "script"\n' +
+      '  },\n' +
+      '  "canvas": {\n' +
+      '    "ok": false,\n' +
+      '    "issues": [\n' +
+      '      {\n' +
+      '        "file": "canvas/boards/kai-motion-library.json",\n' +
+      '        "message": "Node unit-k-animation90-qa: file 04-Dev-Plan/qa/ST-22-90/README.md: File not found"\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n',
+    ''
+  ],
+  pid: 91704,
+  stdout: '{\n' +
+    '  "project": {\n' +
+    '    "ok": true,\n' +
+    '    "file": {\n' +
+    '      "$schema": "https://www.ohmygame.ai/schema/project-1.json",\n' +
+    '      "type": "general"\n' +
+    '    }\n' +
+    '  },\n' +
+    '  "preview": {\n' +
+    '    "absolutePath": "/workspace/work/2D_platform_game/game",\n' +
+    '    "relativePath": "game",\n' +
+    '    "runnable": true,\n' +
+    '    "mode": "script"\n' +
+    '  },\n' +
+    '  "canvas": {\n' +
+    '    "ok": false,\n' +
+    '    "issues": [\n' +
+    '      {\n' +
+    '        "file": "canvas/boards/kai-motion-library.json",\n' +
+    '        "message": "Node unit-k-animation90-qa: file 04-Dev-Plan/qa/ST-22-90/README.md: File not found"\n' +
+    '      }\n' +
+    '    ]\n' +
+    '  }\n' +
+    '}\n',
+  stderr: ''
+}
+
+Node.js v24.22.3
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

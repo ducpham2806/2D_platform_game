@@ -1,0 +1,629 @@
+{
+  "status": "DRAFT / REVIEW ONLY; diagnostic finite-sample geometry audit",
+  "method": "Triangle SAT including normals, edge cross products and in-plane axes, 1 nm projection tolerance. Rigid source skin weights. Counts include contacts; no artistic quality or continuous collision claim.",
+  "samplingHz": 120,
+  "samples": 75,
+  "trianglesByBone": {
+    "ForearmR": 102,
+    "Spine": 380,
+    "Helmet": 560,
+    "Pelvis": 288
+  },
+  "mixedTriangles": 0,
+  "scope": "Forearm.R weighted cannon surfaces vs Spine/Helmet/Pelvis weighted body surfaces; intentional shoulder/upper-arm articulation seams not covered",
+  "maximumIntersections": {
+    "Spine": 0,
+    "Helmet": 0,
+    "Pelvis": 0
+  },
+  "sourceIdle0": {
+    "time": 0,
+    "cannonVsBodySurfaceTrianglePairIntersections": {
+      "Spine": 0,
+      "Helmet": 0,
+      "Pelvis": 0
+    }
+  },
+  "rows": [
+    {
+      "time": 0,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.008333333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.016666666666666666,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.025,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.03333333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.041666666666666664,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.05,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.058333333333333334,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.06666666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.075,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.08333333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.09166666666666666,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.1,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.10833333333333334,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.11666666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.125,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.13333333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.14166666666666666,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.15,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.15833333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.16666666666666666,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.175,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.18,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.18333333333333332,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.19166666666666668,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.2,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.20833333333333334,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.21666666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.225,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.23333333333333334,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.24166666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.25,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.25833333333333336,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.26666666666666666,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.275,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.2833333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.2916666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.3,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.30833333333333335,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.31666666666666665,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.325,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.3333333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.3416666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.35,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.35833333333333334,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.36666666666666664,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.375,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.38,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.38333333333333336,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.39166666666666666,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.4,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.4083333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.4166666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.425,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.43333333333333335,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.44166666666666665,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.45,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.4583333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.4666666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.475,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.48333333333333334,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.49166666666666664,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5083333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5166666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.525,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5333333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5416666666666666,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.55,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5583333333333333,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5666666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.575,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5833333333333334,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.5916666666666667,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    },
+    {
+      "time": 0.6,
+      "cannonVsBodySurfaceTrianglePairIntersections": {
+        "Spine": 0,
+        "Helmet": 0,
+        "Pelvis": 0
+      }
+    }
+  ]
+}

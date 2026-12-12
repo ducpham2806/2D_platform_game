@@ -1,0 +1,28 @@
+{
+  "story": "ST-22-81",
+  "status": "COMPLETE_FINITE_DIAGNOSTIC_ART_DRAFT",
+  "initialBase": "02d4b9ee7cfe472818fff00e346d5f84d9d43e5d",
+  "predeclarationCommit": "a488c2565917f2602ba4b883c03de1b38e469a32",
+  "scope": "Finite209sample diagnostic, no source/newasset/GLB/blend/runtimechanges",
+  "environmentEpisode": "Exec transport unavailable afterinitialread;recoveredbeforelocalpredeclarationcommit. No remoteAPIwriteoccurred.",
+  "OWR": {
+    "orchestrator": "root",
+    "independentPlanReviewer": "sampling_plan_reviewer81",
+    "worker": "import_diagnostic_worker81",
+    "runtimeReviewer": "import_diagnostic_reviewer81"
+  },
+  "writeSets": {
+    "worker": "/workspace/work/unit-k-import81-worker only",
+    "reviewer": "separate scratchonly",
+    "root": "newdiagnosticpacket/QA81/story81/docs/appendcanvas"
+  },
+  "planImmutable": true,
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "providerJobOrRefillPurchase": false,
+  "packageRevision": 2,
+  "sourceShaListSha256": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba",
+  "validVertexRows": 209,
+  "validMuzzleOriginRows": 209,
+  "next": "Isolate combined import/backend/FP/clock causes at Shoot phase5/34 before curve edits or candidate export."
+}

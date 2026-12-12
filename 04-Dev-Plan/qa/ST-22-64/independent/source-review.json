@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "base": "a67243e8af6e46e288ba68a9758550f8c564f2a5",
+  "protectedSources": [
+    {
+      "path": "game/public/assets/prototype3d/kai.glb",
+      "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "matchesBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/terrain-kit.glb",
+      "sha256": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "matchesBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/verdant-kit.glb",
+      "sha256": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "matchesBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/verdant-scenery.glb",
+      "sha256": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+      "matchesBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/thorna.glb",
+      "sha256": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "matchesBase": true
+    },
+    {
+      "path": "game/src/prototype3d/ohmygame-playtest.ts",
+      "sha256": "d0b72684eae35009b344b9720b9b75131bbe991bac78d40da5fb189b775d7829",
+      "matchesBase": true
+    }
+  ],
+  "workerFocusedTestSha256": "6430b8150cb95a2340fa66247ef5bb97a3e43c70f37ef04c809edb666c574b31",
+  "manualChecks": [
+    "Only additive snapshot getter in models.ts; primitive data and fresh arrays/objects",
+    "view getter returns actor snapshot; no per-frame diagnostic invocation",
+    "debug=1 guards cv3d; room links preserve only existing opt-in",
+    "Native Three170 getEffectiveWeight/isRunning methods inspected as read-only",
+    "No changes to simulation bridge or authored GLBs; no review lifecycle module imported",
+    "Worker tests exercise real GLB, copying/pure reads, pause and retry behaviors",
+    "Parent smoke asserts copied values, authored clocks, cue expiry, reset and full-document links"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "task": "ST-22-90",
+  "status": "PASS_READONLY_ANIMATION_PREFLIGHT_TOOL_AND_BOUNDED_REGRESSIONS",
+  "qaFilesIncludingOwnManifestAndShaList": 39,
+  "payloadFilesExcludingOnlyOwnManifestAndShaList": 37,
+  "leafInventories": {
+    "cases": {
+      "files": 7,
+      "bytes": 99934,
+      "shaList": "172ea51842aec60957705291780c7f19db8e340a5aecda40ebefa28eac0d9725"
+    },
+    "policy": {
+      "files": 2,
+      "bytes": 4273,
+      "shaList": "40e7302fa1577f1af9fc054901caba8516a3b5ba643d87c10012886856123401"
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6065,
+      "sha256": "80dd37aad51344801ec639c16fae902cabb4c675055690678ba3d5ae84466e60"
+    },
+    {
+      "path": "audit-integration.py",
+      "bytes": 6293,
+      "sha256": "a8b856955c6dd99c85c84996442baf7418d549fde60cb9ea2ae47aa3424dd397"
+    },
+    {
+      "path": "cases/SHA256SUMS",
+      "bytes": 498,
+      "sha256": "172ea51842aec60957705291780c7f19db8e340a5aecda40ebefa28eac0d9725"
+    },
+    {
+      "path": "cases/bad88-sign.json",
+      "bytes": 6415,
+      "sha256": "049fc3e5536d0d1f4d4b7eaf239b40a19a7d754b9000da4c77b5e5ebc659113a"
+    },
+    {
+      "path": "cases/commands.json",
+      "bytes": 3232,
+      "sha256": "36af7be96bb5ead373fa8fd11fd063bd9265620791f33fcf9eb60ff3ced104a4"
+    },
+    {
+      "path": "cases/fixed89-kai.json",
+      "bytes": 6406,
+      "sha256": "f8a3513f496c466f3d7cc78a8dfacbe35df03f4ecfac849226f592492fe0c6c9"
+    },
+    {
+      "path": "cases/fixed89-sign.json",
+      "bytes": 5582,
+      "sha256": "aea68d70220ebb2643913031bf120c76502acbee869b784e8ee237701af1e244"
+    },
+    {
+      "path": "cases/original11-kai.json",
+      "bytes": 50843,
+      "sha256": "57a10ef060b3126d791a4f481ca1bf4421309d2c2207e6d5a310aea21becd22d"
+    },
+    {
+      "path": "cases/shipped-kai.json",
+      "bytes": 26958,
+      "sha256": "e926059c01671318d5aee4a72c8c7b554ceb2e7e07c91137ed79531415d29cff"
+    },
+    {
+      "path": "check-commands.json",
+      "bytes": 1707,
+      "sha256": "8ef85308ff6cf90fcb3a85bc201b05a180adf16e33e04be3ec46bf46a5b2d574"
+    },
+    {
+      "path": "checks/animation-test.txt",
+      "bytes": 1716,
+      "sha256": "de7a48913d777ade7027f6ca92902840497a2045a11b20d24e49a0b1ee985bb6"
+    },
+    {
+      "path": "checks/assets-check.txt",
+      "bytes": 4557,
+      "sha256": "ca4622313af926a7e071e5933e3c7784e79e2c5f7f97e4da1b27beff086f8a25"
+    },
+    {
+      "path": "checks/assets-test.txt",
+      "bytes": 2105,
+      "sha256": "7122e54fbb1f9eeb61789ae8ae473a6f83cd8feb00c26586dcd70053d1623439"
+    },
+    {
+      "path": "checks/build.txt",
+      "bytes": 1617,
+      "sha256": "16d681ae1ead0c1d234a09f6f46cc0b88b20ce3ae0ba8cda4d77afead7aebea4"
+    },
+    {
+      "path": "checks/docs.txt",
+      "bytes": 101,
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "checks/format.txt",
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "checks/lint.txt",
+      "bytes": 250,
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    {
+      "path": "checks/studio.txt",
+      "bytes": 659,
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "checks/test.txt",
+      "bytes": 1100,
+      "sha256": "9f6deb77a6378d2a65baefb8f1d259af5f69b37203029d4ec489a89a43e67710"
+    },
+    {
+      "path": "code-pins.json",
+      "bytes": 1605,
+      "sha256": "984b4107be21bdd15b2267e741cb7b3660cbde253d4686c7e2b9958138e531a7"
+    },
+    {
+      "path": "game-checks.json",
+      "bytes": 2256,
+      "sha256": "8eb5a8281799fc49bf5283972fb2e52bcfad0d596f7b467f1a802eaa884e7cf6"
+    },
+    {
+      "path": "handoff.json",
+      "bytes": 4009,
+      "sha256": "b8399f71beefb01b93c6f3752e23fdc322902b708a8900923a1f927a84b80d35"
+    },
+    {
+      "path": "history/initial-studio-check.txt",
+      "bytes": 4129,
+      "sha256": "3535c5fc0be0fbf4592ff33c773912a700876f7adee534233c9f88aed64cbb7c"
+    },
+    {
+      "path": "history/initial-test-launch.txt",
+      "bytes": 56,
+      "sha256": "f659bfc69e7a9fe3940d07b450176be9485c1ea2e199a6f9b229676025d03272"
+    },
+    {
+      "path": "integration-audit.json",
+      "bytes": 1197,
+      "sha256": "69ebf033f2b592fd00c5c514bc113f12cd508516a8832be56850a4e02639d6b7"
+    },
+    {
+      "path": "parent-reproduction.json",
+      "bytes": 1319,
+      "sha256": "a9ff224e4370a24a2b7432babbffa30548b58d8df24cd13d2ac2da70dc2a0fa1"
+    },
+    {
+      "path": "plan.md",
+      "bytes": 5090,
+      "sha256": "5d327aad4197ddd9b6196485b086f87cb4614d5758295ebef5ffd5f20cf23896"
+    },
+    {
+      "path": "protected-files.json",
+      "bytes": 657599,
+      "sha256": "1cb2713f7095f0be240eda8d23e764e64874d6d5896ee52dbf9451b65d67be1d"
+    },
+    {
+      "path": "provider-catalog.txt",
+      "bytes": 101,
+      "sha256": "3f07bb367f8ab6cee3e342fbdef9b9184587d61dc4ac6eeb818a1b8e3cc57b81"
+    },
+    {
+      "path": "provider-status.json",
+      "bytes": 408,
+      "sha256": "0fa469c5400cfa2440b0f3ce2c59b099bb5a618379ccab511c1f757532b0dbf3"
+    },
+    {
+      "path": "review-blocker.json",
+      "bytes": 508,
+      "sha256": "f950b3b7a32498e19c7effbb569692f17d75b0d483519a503e989b31d6f2563f"
+    },
+    {
+      "path": "review-scope.json",
+      "bytes": 3568,
+      "sha256": "cbf7f9477ef2c23473ebad174ffaaf4e31efc9f4ff1506b5274cbe2c4372c5a6"
+    },
+    {
+      "path": "run-cases.py",
+      "bytes": 2190,
+      "sha256": "6a6a1c0fa8b6e29f0283ea3407e697484d1d51f9f5c691493d5154fe1659a31c"
+    },
+    {
+      "path": "self-review.md",
+      "bytes": 2752,
+      "sha256": "d1135c1eaae9962a69974d119199a113445e8edc46f74d035ee84bb1f74238bc"
+    },
+    {
+      "path": "stamp.txt",
+      "bytes": 3766,
+      "sha256": "fe2d24afe1553e3a396d1e56355086432233c6470d2fc4019d54ca164fa3de81"
+    },
+    {
+      "path": "validation-summary.json",
+      "bytes": 6053,
+      "sha256": "7fcf59550bd4a132ad50fbde19e23623f890fcfcff39374686b9eebe2bf063ae"
+    },
+    {
+      "path": "whitespace-review.json",
+      "bytes": 536,
+      "sha256": "fd5d563722da158dfec30a76b2bb63e1fdb595a77bcf57eeb18eb96f7958e750"
+    }
+  ],
+  "independentReview89And90": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

@@ -13,6 +13,7 @@ import { bindAudioPanel, loadAudioSettings } from './audio-panel';
 import { PrototypeInput } from './input';
 import { RoomMeasurement } from './measurement';
 import { loadModels, loadVerdantScenery } from './models';
+import { installOhMyGamePlaytest } from './ohmygame-playtest';
 import { RoomMusic } from './room-music';
 import { loadThornaAsset } from './thorna-asset';
 import { VerdantAudio } from './verdant-audio';
@@ -106,6 +107,14 @@ let stationAudio: ReturnType<typeof parseAudioConfig>['station'];
 let toastUntil = 0;
 let lastFrame = 0;
 
+installOhMyGamePlaytest(window, params, () => ({
+  phase,
+  room: arenaMode ? 'thorna-arena' : 'prototype-3d',
+  gray,
+  low,
+  world,
+}));
+
 function labelTime(seconds: number) {
   const elapsed = Math.floor(seconds);
   return `${String(Math.floor(elapsed / 60)).padStart(2, '0')}:${String(elapsed % 60).padStart(2, '0')}`;
@@ -120,6 +129,8 @@ function configureRoomLink() {
   if (!arenaMode) query.set('arena', 'thorna');
   if (gray) query.set('gray', '1');
   if (low) query.set('q', 'low');
+  if (params.get('debug') === '1') query.set('debug', '1');
+  if (params.get('ohmygamePlaytest') === '1') query.set('ohmygamePlaytest', '1');
   roomSwitch.href = query.size ? `?${query}` : './';
   if (!arenaMode) return;
   document.body.classList.add('arena');
@@ -583,6 +594,7 @@ async function boot() {
             camera: view?.camera.position.toArray(),
             yawDeg: config.camera.yawDeg,
             clip: w.clip,
+            kaiPose: view?.kaiSnapshot,
             elapsed: w.elapsed,
             falls: w.falls,
             shots: w.shots,

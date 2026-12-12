@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "runner": "inspect_dcc.py",
+  "inspectorSha256": "b32baa4ae5999937cafc85bacc3281e7789a6fe993d6b7704578c9e2e6ae3b8e",
+  "blendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+  "outputs": [
+    {
+      "file": "reopen-report.json",
+      "sha256": "03e8c5f725bf5b7fb09d4936844ec2c232ba70e4c7484302030d9ff3fb735aec",
+      "byteIdentical": true
+    }
+  ],
+  "packetFilesAfterInspection": 13,
+  "packetUnchanged": true,
+  "noBytecodeCacheCreated": true,
+  "rebuiltBlendByteIdenticalClaim": false,
+  "parentIsIndependentReviewer": false,
+  "humanArtApprovals": 0
+}

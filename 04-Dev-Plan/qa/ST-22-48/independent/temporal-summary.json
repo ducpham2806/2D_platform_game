@@ -1,0 +1,183 @@
+{
+  "status": "TECHNICAL_AUDIT_COMPLETE_MOTION_QUALITY_ADVISORY",
+  "clips": {
+    "Pose_Check": {
+      "duration": 1.5,
+      "speedSource": {
+        "Thigh.L": {
+          "speed": 51.39415249382829,
+          "t0": 1.2239583333333333,
+          "t1": 1.2244791666666666
+        },
+        "Shin.L": {
+          "speed": 68.57747414968614,
+          "t0": 1.2104166666666667,
+          "t1": 1.2109375
+        },
+        "Foot.L": {
+          "speed": 56.593969688889786,
+          "t0": 1.2276041666666666,
+          "t1": 1.228125
+        }
+      },
+      "speedCandidate": {
+        "Thigh.L": {
+          "speed": 137.8107614419996,
+          "t0": 0.8239583333333333,
+          "t1": 0.8244791666666667
+        },
+        "Shin.L": {
+          "speed": 198.16842425896408,
+          "t0": 0.5484375,
+          "t1": 0.5489583333333333
+        },
+        "Foot.L": {
+          "speed": 109.76603113347576,
+          "t0": 0.5421875,
+          "t1": 0.5427083333333333
+        }
+      },
+      "largestBoundary": {
+        "time": 0.824999988079071,
+        "source": {
+          "h": 0.0005208333333333333,
+          "joints": [
+            {
+              "bone": "Thigh.L",
+              "incomingDegS": 48.47989913506007,
+              "outgoingDegS": 48.47989915855705,
+              "velocityVectorJumpDegS": 2.3496976496171278e-8
+            },
+            {
+              "bone": "Shin.L",
+              "incomingDegS": 64.65519715128374,
+              "outgoingDegS": 64.65519721137323,
+              "velocityVectorJumpDegS": 6.00894909279353e-8
+            },
+            {
+              "bone": "Foot.L",
+              "incomingDegS": 53.377384908528455,
+              "outgoingDegS": 53.377384901743646,
+              "velocityVectorJumpDegS": 6.784816391947659e-9
+            }
+          ],
+          "ankleVelocityJumpMS": 0.0008372476285458817
+        },
+        "candidate": {
+          "h": 0.0005208333333333333,
+          "joints": [
+            {
+              "bone": "Thigh.L",
+              "incomingDegS": 137.81076219907752,
+              "outgoingDegS": 48.47987805919461,
+              "velocityVectorJumpDegS": 89.40911375833367
+            },
+            {
+              "bone": "Shin.L",
+              "incomingDegS": 130.44963920501718,
+              "outgoingDegS": 64.6552386223237,
+              "velocityVectorJumpDegS": 194.16197749681754
+            },
+            {
+              "bone": "Foot.L",
+              "incomingDegS": 52.27609614458963,
+              "outgoingDegS": 53.37710915006658,
+              "velocityVectorJumpDegS": 104.8170355651785
+            }
+          ],
+          "ankleVelocityJumpMS": 0.22370525542209363
+        },
+        "maxCandidateJumpDegS": 194.16197749681754
+      }
+    },
+    "Jump": {
+      "duration": 0.23333333432674408,
+      "speedSource": {
+        "Thigh.R": {
+          "speed": 478.51548151726104,
+          "t0": 0.023958333333333335,
+          "t1": 0.024479166666666666
+        },
+        "Shin.R": {
+          "speed": 742.3665798046721,
+          "t0": 0.0515625,
+          "t1": 0.052083333333333336
+        },
+        "Foot.R": {
+          "speed": 578.4047176038151,
+          "t0": 0.0171875,
+          "t1": 0.017708333333333333
+        }
+      },
+      "speedCandidate": {
+        "Thigh.R": {
+          "speed": 1232.5357381896376,
+          "t0": 0.028645833333333332,
+          "t1": 0.029166666666666667
+        },
+        "Shin.R": {
+          "speed": 1950.830285146349,
+          "t0": 0,
+          "t1": 0.0005208333333333333
+        },
+        "Foot.R": {
+          "speed": 1197.0313343557286,
+          "t0": 0.0015625,
+          "t1": 0.0020833333333333333
+        }
+      },
+      "largestBoundary": {
+        "time": 0.02916666679084301,
+        "source": {
+          "h": 0.0005208333022892475,
+          "joints": [
+            {
+              "bone": "Thigh.R",
+              "incomingDegS": 478.5154736434518,
+              "outgoingDegS": 478.5154718888789,
+              "velocityVectorJumpDegS": 0.0000017545728594639356
+            },
+            {
+              "bone": "Shin.R",
+              "incomingDegS": 423.85057291445526,
+              "outgoingDegS": 423.8505731038582,
+              "velocityVectorJumpDegS": 1.8940300545790843e-7
+            },
+            {
+              "bone": "Foot.R",
+              "incomingDegS": 578.4046989390384,
+              "outgoingDegS": 578.4046975762016,
+              "velocityVectorJumpDegS": 0.0000013628369416970916
+            }
+          ],
+          "ankleVelocityJumpMS": 0.06960073351626062
+        },
+        "candidate": {
+          "h": 0.0005208333022892475,
+          "joints": [
+            {
+              "bone": "Thigh.R",
+              "incomingDegS": 1232.5357381896413,
+              "outgoingDegS": 556.6039707711992,
+              "velocityVectorJumpDegS": 676.6043669800159
+            },
+            {
+              "bone": "Shin.R",
+              "incomingDegS": 1163.4607258155988,
+              "outgoingDegS": 265.419814827713,
+              "velocityVectorJumpDegS": 1410.7904017006624
+            },
+            {
+              "bone": "Foot.R",
+              "incomingDegS": 280.1011863043734,
+              "outgoingDegS": 494.97412171267445,
+              "velocityVectorJumpDegS": 734.3280376078978
+            }
+          ],
+          "ankleVelocityJumpMS": 1.0329289570466114
+        },
+        "maxCandidateJumpDegS": 1410.7904017006624
+      }
+    }
+  }
+}

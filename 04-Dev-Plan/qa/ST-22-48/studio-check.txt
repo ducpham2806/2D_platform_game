@@ -1,0 +1,23 @@
+
+> cyber-vanguard@0.1.0 studio:check
+> node scripts/ohmygame-check.mjs /workspace/work/ohmygame
+
+{
+  "project": {
+    "ok": true,
+    "file": {
+      "$schema": "https://www.ohmygame.ai/schema/project-1.json",
+      "type": "general"
+    }
+  },
+  "preview": {
+    "absolutePath": "/workspace/work/2D_platform_game/game",
+    "relativePath": "game",
+    "runnable": true,
+    "mode": "script"
+  },
+  "canvas": {
+    "ok": true,
+    "issues": []
+  }
+}

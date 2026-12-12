@@ -1,0 +1,124 @@
+{
+  "status": "NOT_VERIFIED_NEW_BOUNDARY_INTERIORS",
+  "rows": [
+    {
+      "code": "CUBIC_ROTATION_SIGN_DISCONTINUITY",
+      "animationIndex": 6,
+      "clipName": "Jump",
+      "channelIndex": 25,
+      "samplerIndex": 25,
+      "nodeIndex": 9,
+      "nodeName": "Thigh.R",
+      "keys": [
+        0,
+        1
+      ],
+      "seconds": [
+        0,
+        0.008333333767950535
+      ],
+      "dot": -0.9999191301446569,
+      "normalizedDot": -0.9999191709881222,
+      "rawIntervalMidpointSeconds": 0.004166666883975267,
+      "sourceSampleTimesStrictlyInsideInterval": [],
+      "status": "NOT_VERIFIED_SIGN_BOUNDARY_INTERIOR_HOLDOUT",
+      "requestedNext": "Predeclare readonly midpoint/near-boundary holdouts on frozen files; no re-export or tuning"
+    },
+    {
+      "code": "CUBIC_ROTATION_SIGN_DISCONTINUITY",
+      "animationIndex": 6,
+      "clipName": "Jump",
+      "channelIndex": 25,
+      "samplerIndex": 25,
+      "nodeIndex": 9,
+      "nodeName": "Thigh.R",
+      "keys": [
+        11,
+        12
+      ],
+      "seconds": [
+        0.09166666865348816,
+        0.10000000149011612
+      ],
+      "dot": -0.9994357914469186,
+      "normalizedDot": -0.9994357361389418,
+      "rawIntervalMidpointSeconds": 0.09583333507180214,
+      "sourceSampleTimesStrictlyInsideInterval": [],
+      "status": "NOT_VERIFIED_SIGN_BOUNDARY_INTERIOR_HOLDOUT",
+      "requestedNext": "Predeclare readonly midpoint/near-boundary holdouts on frozen files; no re-export or tuning"
+    },
+    {
+      "code": "CUBIC_ROTATION_SIGN_DISCONTINUITY",
+      "animationIndex": 7,
+      "clipName": "Land",
+      "channelIndex": 13,
+      "samplerIndex": 13,
+      "nodeIndex": 5,
+      "nodeName": "Arm.L",
+      "keys": [
+        38,
+        39
+      ],
+      "seconds": [
+        0.17812497913837433,
+        0.18281249701976776
+      ],
+      "dot": -0.9999964369146502,
+      "normalizedDot": -0.9999963774221359,
+      "rawIntervalMidpointSeconds": 0.18046873807907104,
+      "sourceSampleTimesStrictlyInsideInterval": [],
+      "status": "NOT_VERIFIED_SIGN_BOUNDARY_INTERIOR_HOLDOUT",
+      "requestedNext": "Predeclare readonly midpoint/near-boundary holdouts on frozen files; no re-export or tuning"
+    },
+    {
+      "code": "CUBIC_ROTATION_SIGN_DISCONTINUITY",
+      "animationIndex": 8,
+      "clipName": "Pose_Check",
+      "channelIndex": 34,
+      "samplerIndex": 34,
+      "nodeIndex": 12,
+      "nodeName": "Thigh.L",
+      "keys": [
+        68,
+        69
+      ],
+      "seconds": [
+        0.5666666626930237,
+        0.574999988079071
+      ],
+      "dot": -0.9999980457957234,
+      "normalizedDot": -0.999997979257028,
+      "rawIntervalMidpointSeconds": 0.5708333253860474,
+      "sourceSampleTimesStrictlyInsideInterval": [],
+      "status": "NOT_VERIFIED_SIGN_BOUNDARY_INTERIOR_HOLDOUT",
+      "requestedNext": "Predeclare readonly midpoint/near-boundary holdouts on frozen files; no re-export or tuning"
+    },
+    {
+      "code": "CUBIC_ROTATION_SIGN_DISCONTINUITY",
+      "animationIndex": 8,
+      "clipName": "Pose_Check",
+      "channelIndex": 34,
+      "samplerIndex": 34,
+      "nodeIndex": 12,
+      "nodeName": "Thigh.L",
+      "keys": [
+        171,
+        172
+      ],
+      "seconds": [
+        1.4249998331069946,
+        1.4333332777023315
+      ],
+      "dot": -0.9999980462402924,
+      "normalizedDot": -0.9999979791991982,
+      "rawIntervalMidpointSeconds": 1.429166555404663,
+      "sourceSampleTimesStrictlyInsideInterval": [],
+      "status": "NOT_VERIFIED_SIGN_BOUNDARY_INTERIOR_HOLDOUT",
+      "requestedNext": "Predeclare readonly midpoint/near-boundary holdouts on frozen files; no re-export or tuning"
+    }
+  ],
+  "scope": "Metadata only from raw preflight; no new pose evaluated here",
+  "otherClipsOnlyThreeTimesEach": true,
+  "noAssetModificationOrAdditionalExport": true,
+  "independentReview": "NOT_VERIFIED"
+}

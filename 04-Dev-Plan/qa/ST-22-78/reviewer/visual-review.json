@@ -1,0 +1,121 @@
+{
+  "schema": "ST78_FRESH_AI_VISUAL_REVIEW_V1",
+  "status": "DRAFT_OBSERVATIONS_NOT_ART_APPROVAL",
+  "reviewer": "fresh studio_qa AI reviewer, not human feedback",
+  "imageOpenCount": 12,
+  "referenceImagesOpened": 3,
+  "frozenImagesOpened": 6,
+  "freshImagesOpened": 3,
+  "openedImages": [
+    {
+      "file": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+      "role": "PRIMARY_SELECTED_CONCEPT",
+      "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+      "actualImageOpened": true,
+      "observation": "Opened primary concept front/back and inset; asymmetrical shoulder/cannon versus articulated drawn hand provides review reference, not mesh proof."
+    },
+    {
+      "file": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png",
+      "role": "AUX_GENERATED_NOT_MESH_PROOF",
+      "sha256": "d26845bf57bd6428f66312f79e2cc22c2c2cf990ce60cac2ca0029da3bc75756",
+      "actualImageOpened": true,
+      "observation": "Opened front auxiliary view. Full standing figure, large asymmetric shoulder and drawn left hand visible; different rendering/camera prohibits quantitative pixel proportion or palette tests."
+    },
+    {
+      "file": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-left.png",
+      "role": "AUX_GENERATED_NOT_MESH_PROOF",
+      "sha256": "045470d0ef35a8fb1e989d2673223dc3ee0036d406db02c156c253f5ae54be54",
+      "actualImageOpened": true,
+      "observation": "Opened auxiliary left view. Hand silhouette and digit lines visible as a reference image, not evidence of consistent 3D topology."
+    },
+    {
+      "file": "frozen-packet/captures/front-z-plus.png",
+      "role": "FROZEN_DRAFT_EVIDENCE",
+      "sha256": "37e98ada8849952f9b5d1cbf44ea7c4b2a423e6a5c889b8ee88f3b0285cec823",
+      "actualImageOpened": true,
+      "observation": "Whole head/body/both feet visible. Arms lowered and legs downward in native Idle0 source sample; no neutral-pose designation. Asymmetric cannon and shoulder are visible."
+    },
+    {
+      "file": "frozen-packet/captures/back-z-minus.png",
+      "role": "FROZEN_DRAFT_EVIDENCE",
+      "sha256": "423c0fa383659167b1733c1ac86b22f6553459848c4e34b4ec5466635032d89f",
+      "actualImageOpened": true,
+      "observation": "Whole figure visible, bright V-shaped upper-back region with dark rear torso and hand/cannon surfaces. Darkness limits feature detail."
+    },
+    {
+      "file": "frozen-packet/captures/side-x-plus.png",
+      "role": "FROZEN_DRAFT_EVIDENCE",
+      "sha256": "1d747954a9090bbe3fe522d611680e0458c187394eed52befdaa26efa35f1003",
+      "actualImageOpened": true,
+      "observation": "Whole figure visible; left forearm/hand silhouette on outward +X side, lower hand dark and partly overlapping torso/thigh in screen projection."
+    },
+    {
+      "file": "frozen-packet/captures/side-x-minus.png",
+      "role": "FROZEN_DRAFT_EVIDENCE",
+      "sha256": "b570a330ab6be9f39b85fe50ee8ae38924b713cbf4bcb42f3c20058e8d38ad87",
+      "actualImageOpened": true,
+      "observation": "Whole figure visible; cannon silhouette dominates the near side. This is the opposite side, not an extra palm-side identification."
+    },
+    {
+      "file": "frozen-packet/captures/left-hand-front-oblique.png",
+      "role": "FROZEN_DRAFT_EVIDENCE",
+      "sha256": "afd6c6152158ff9ef455e2ba2d9d5b82d6d5228059df14f7a76d4be4da628bbc",
+      "actualImageOpened": true,
+      "observation": "Bright cuff, dark block-like hand mass and hanging digit-like blocks are visible. Some blocks overlap and faces are dark; do not count fingers or approve articulation/quality. Body/upper arm intentionally cropped."
+    },
+    {
+      "file": "frozen-packet/captures/left-hand-rear-oblique.png",
+      "role": "FROZEN_DRAFT_EVIDENCE",
+      "sha256": "319ca5290f025ca4ed906beb3fd03f04019e7f49bb332c33ed3a2a09da8eaa3a",
+      "actualImageOpened": true,
+      "observation": "Bright cuff and dark hand with lower digit-like blocks visible from the other oblique. Shadow and overlap remain. Camera name is not anatomical palm/dorsal proof."
+    },
+    {
+      "file": "captures/front-z-plus.png",
+      "role": "FRESH_REVIEWER_DRAFT_EVIDENCE",
+      "sha256": "37e98ada8849952f9b5d1cbf44ea7c4b2a423e6a5c889b8ee88f3b0285cec823",
+      "actualImageOpened": true,
+      "observation": "Whole head/body/both feet visible. Arms lowered and legs downward in native Idle0 source sample; no neutral-pose designation. Asymmetric cannon and shoulder are visible. Same visible result as byte-identical frozen image."
+    },
+    {
+      "file": "captures/left-hand-front-oblique.png",
+      "role": "FRESH_REVIEWER_DRAFT_EVIDENCE",
+      "sha256": "afd6c6152158ff9ef455e2ba2d9d5b82d6d5228059df14f7a76d4be4da628bbc",
+      "actualImageOpened": true,
+      "observation": "Bright cuff, dark block-like hand mass and hanging digit-like blocks are visible. Some blocks overlap and faces are dark; do not count fingers or approve articulation/quality. Body/upper arm intentionally cropped. Same visible result as byte-identical frozen image."
+    },
+    {
+      "file": "captures/left-hand-rear-oblique.png",
+      "role": "FRESH_REVIEWER_DRAFT_EVIDENCE",
+      "sha256": "319ca5290f025ca4ed906beb3fd03f04019e7f49bb332c33ed3a2a09da8eaa3a",
+      "actualImageOpened": true,
+      "observation": "Bright cuff and dark hand with lower digit-like blocks visible from the other oblique. Shadow and overlap remain. Camera name is not anatomical palm/dorsal proof. Same visible result as byte-identical frozen image."
+    }
+  ],
+  "visualGroupCount": 3,
+  "visualGroups": [
+    {
+      "id": "reference-context",
+      "status": "DRAFT_REFERENCE_CONTEXT",
+      "finding": "Primary concept plus front/left generated auxiliaries opened; perspective, pose and lighting differ from source render. No quantitative pixel ratio/palette thresholds."
+    },
+    {
+      "id": "ART77-06-followup",
+      "status": "DRAFT_EVIDENCE_SUPPORTED_ACCEPTANCE_NOT_VERIFIED",
+      "finding": "ART78-06-FOLLOWUP narrowly supported: cuff/dark hand/digit blocks visible in both hand crops. Shadow and overlapping forms remain. ForearmL selection and lower45% worldY band are camera-framing evidence, not anatomical segmentation. Does not establish finger count/articulation/topology/contact/skin quality or detailed hand art acceptance. ART77-06 stays NOT_VERIFIED."
+    },
+    {
+      "id": "ART77-07-followup",
+      "status": "DRAFT_EVIDENCE_SUPPORTED_ACCEPTANCE_NOT_VERIFIED",
+      "finding": "ART78-07-FOLLOWUP narrowly supported: four complete body views at native Idle0 show legs downward and arms lowered, V-shaped upper back in rear. Source pose differs from prior Run0.12; this does not establish verified neutral/Tpose/bindpose or accept slenderness/proportions. ART77-07 stays NOT_VERIFIED."
+    }
+  ],
+  "humanFeedbackCollected": false,
+  "modelArtAccepted": false,
+  "profileWinnerSelected": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "newAssetJobSubmitted": false,
+  "purchase": false,
+  "source77FindingsChanged": false,
+  "nextHumanReview": "Human art reviewer must decide hand details and the neutral-pose/camera requirement against the selected concept. New evidence adds observations and does not auto-resolve prior findings."
+}

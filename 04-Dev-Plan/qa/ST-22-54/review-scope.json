@@ -1,0 +1,23 @@
+{
+  "status": "PASS_IMPLEMENTATION_WITH_NEEDS_WORK_DIAGNOSTICS_DRAFT",
+  "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "helperSha256": "8655b449045113511fd8bb3dcab0a9e826ebd2c059d4c2f39bf923fb66660745",
+  "recipeSha256": "200d960e989d68e35a5e53207bc23bfd2b5b8d513bde2331112c1fdb0ac01bd3",
+  "coreReviewerSha256": "165baad4e469a22c502ce9a8e9326a5ddda1b1d030180fa57cdcf58acfdc9721",
+  "rendererSha256": "988b92d874caf8db1433eb232e0908bd133314dc939b0bafbe1ae0c9a8328589",
+  "implementationReviewChecks": 108,
+  "scenarios": 32,
+  "workerRowsIndependentlyVerified": 13088,
+  "finitePresetCases": 24,
+  "needsWorkOverspillCases": 8,
+  "frames": 392,
+  "stills": 12,
+  "panels": 2,
+  "noGLBOrRuntimeChanges": true,
+  "limits": [
+    "Default preset media only, eight long-fade failures are in diagnostics",
+    "Quintic scalar derivative endpoints are not world C1/art proof",
+    "Finite floor/foot checks are not world contact/collision acceptance",
+    "No new Tripo model or gameplay/G1 acceptance"
+  ]
+}

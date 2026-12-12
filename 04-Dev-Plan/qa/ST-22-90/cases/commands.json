@@ -1,0 +1,102 @@
+[
+  {
+    "case": "bad88-sign",
+    "argv": [
+      "node",
+      "/workspace/work/2D_platform_game/game/scripts/asset-animation-check.mjs",
+      "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-glb-roundtrip-study/Unit-K-Shoot-Roundtrip-draft.glb"
+    ],
+    "exitCode": 1,
+    "report": "bad88-sign.json",
+    "sourceSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+    "sourceUnchanged": true,
+    "clipCount": 1,
+    "rotationChannels": 13,
+    "cubicRotationChannels": 2,
+    "signFindings": 2,
+    "missingRequiredClips": [],
+    "status": "NEEDS_WORK"
+  },
+  {
+    "case": "fixed89-sign",
+    "argv": [
+      "node",
+      "/workspace/work/2D_platform_game/game/scripts/asset-animation-check.mjs",
+      "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-sign-continuity-study/Unit-K-Shoot-SignContinuity-draft.glb"
+    ],
+    "exitCode": 0,
+    "report": "fixed89-sign.json",
+    "sourceSha256": "6134a5ea96409051258977dab243c29a1d17f698e96eb3addf56df3256f12f5d",
+    "sourceUnchanged": true,
+    "clipCount": 1,
+    "rotationChannels": 13,
+    "cubicRotationChannels": 2,
+    "signFindings": 0,
+    "missingRequiredClips": [],
+    "status": "PASS"
+  },
+  {
+    "case": "fixed89-kai",
+    "argv": [
+      "node",
+      "/workspace/work/2D_platform_game/game/scripts/asset-animation-check.mjs",
+      "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-sign-continuity-study/Unit-K-Shoot-SignContinuity-draft.glb",
+      "--require-kai-clips"
+    ],
+    "exitCode": 1,
+    "report": "fixed89-kai.json",
+    "sourceSha256": "6134a5ea96409051258977dab243c29a1d17f698e96eb3addf56df3256f12f5d",
+    "sourceUnchanged": true,
+    "clipCount": 1,
+    "rotationChannels": 13,
+    "cubicRotationChannels": 2,
+    "signFindings": 0,
+    "missingRequiredClips": [
+      "Idle",
+      "Run",
+      "Jump",
+      "Fall",
+      "Land",
+      "Dash"
+    ],
+    "status": "NEEDS_WORK"
+  },
+  {
+    "case": "original11-kai",
+    "argv": [
+      "node",
+      "/workspace/work/2D_platform_game/game/scripts/asset-animation-check.mjs",
+      "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+      "--require-kai-clips"
+    ],
+    "exitCode": 0,
+    "report": "original11-kai.json",
+    "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "sourceUnchanged": true,
+    "clipCount": 11,
+    "rotationChannels": 143,
+    "cubicRotationChannels": 29,
+    "signFindings": 0,
+    "missingRequiredClips": [],
+    "status": "PASS"
+  },
+  {
+    "case": "shipped-kai",
+    "argv": [
+      "node",
+      "/workspace/work/2D_platform_game/game/scripts/asset-animation-check.mjs",
+      "/workspace/work/2D_platform_game/game/public/assets/prototype3d/kai.glb",
+      "--require-kai-clips"
+    ],
+    "exitCode": 0,
+    "report": "shipped-kai.json",
+    "sourceSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "sourceUnchanged": true,
+    "clipCount": 7,
+    "rotationChannels": 77,
+    "cubicRotationChannels": 0,
+    "signFindings": 0,
+    "missingRequiredClips": [],
+    "status": "PASS"
+  }
+]

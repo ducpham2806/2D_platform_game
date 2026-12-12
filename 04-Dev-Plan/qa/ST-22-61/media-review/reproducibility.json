@@ -1,0 +1,35 @@
+{
+  "status": "PASS_FRESH_PROCESS_BYTE_IDENTICAL_MATH_JSON_CSV",
+  "cases": [
+    {
+      "case": "default",
+      "outputs": [
+        {
+          "path": "default/render-math-verification.json",
+          "sha256": "88a3565029d1effab544c2d33972cbbc43e0e2ee840e846820516dd2a6fc28be",
+          "freshProcessByteIdentical": true
+        },
+        {
+          "path": "default/render-math-verification.csv",
+          "sha256": "37c3ccaddf127a06f1a4bf417d380ecdd7d83fadaab51f4c0f9e623028783d6c",
+          "freshProcessByteIdentical": true
+        }
+      ]
+    },
+    {
+      "case": "rapid",
+      "outputs": [
+        {
+          "path": "rapid/render-math-verification.json",
+          "sha256": "b202f39e95484bf86dbc2e2ec3beb3b036fc4948b82f86a2f09e6fa8498cedb3",
+          "freshProcessByteIdentical": true
+        },
+        {
+          "path": "rapid/render-math-verification.csv",
+          "sha256": "d433127f2096ec83968dbbeab8e0248c0d976efac846cd521cde3426c99067ed",
+          "freshProcessByteIdentical": true
+        }
+      ]
+    }
+  ]
+}

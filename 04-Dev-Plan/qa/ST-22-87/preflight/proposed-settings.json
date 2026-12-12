@@ -1,0 +1,27 @@
+{
+  "status": "PROPOSED_NOT_EXECUTED",
+  "operator": "bpy.ops.export_scene.gltf",
+  "settings": {
+    "export_format": "GLB",
+    "use_selection": true,
+    "export_cameras": false,
+    "export_lights": false,
+    "export_yup": true,
+    "export_apply": false,
+    "export_extras": true,
+    "export_skins": true,
+    "export_def_bones": false,
+    "export_all_influences": false,
+    "export_animations": true,
+    "export_animation_mode": "ACTIVE_ACTIONS",
+    "export_nla_strips_merged_animation_name": "Shoot",
+    "export_force_sampling": false,
+    "export_frame_range": false,
+    "export_frame_step": 1,
+    "export_optimize_animation_size": false,
+    "export_attributes": false,
+    "export_materials": "EXPORT"
+  },
+  "customVertexIdAttributeDecision": "OPEN_NOT_AUTHORED_OR_EXPORTED",
+  "qualityOrContractAcceptance": false
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "ST83_RUNTIME_REVIEW_BUNDLE_V1",
+  "reviewer": "joint_runtime_reviewer83",
+  "status": "PASS_FINITE_DIAGNOSTIC_WITH_LIMITS",
+  "payloadFilesExcludingManifestAndShaList": 13,
+  "totalFilesIncludingManifestAndShaList": 15,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3108,
+      "sha256": "b0173d61f1eef98f9275d51ace4a6da739d40ebdec83fd0b8b9feb4c9d279b41"
+    },
+    {
+      "path": "actual-commands.json",
+      "bytes": 2935,
+      "sha256": "e511f39b58d9ec0c42add270a065a7e5193b6367c81787193753f27f868e1ab1"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 24306,
+      "sha256": "fcd306efea3204b320cce50f0a276b9566dde3fad3fd19976d28608406c86e86"
+    },
+    {
+      "path": "final-stamp.json",
+      "bytes": 1590,
+      "sha256": "53da444129bbc1139e8bbd25e5933037247954f8c2e645f8aede9f0eaacb3a2a"
+    },
+    {
+      "path": "findings.md",
+      "bytes": 4027,
+      "sha256": "44facc69b516016048ec03898f9ebb0d713b810d5524875f1a6f70dd81f3d6d8"
+    },
+    {
+      "path": "probe-bpy.py",
+      "bytes": 4171,
+      "sha256": "654684d538c6af7b3d15ceca726e01edbb45f5f1d3986df6bc2da631483a968a"
+    },
+    {
+      "path": "probe-native.mjs",
+      "bytes": 3824,
+      "sha256": "ad876b9ac86ffc340d0b77de39a3bbaf99984af8044d2c3be8dfae3e56a0b459"
+    },
+    {
+      "path": "results/audit.json",
+      "bytes": 66518,
+      "sha256": "c2c0b0dd4047418000ff280250dee0de89f54a45e71738dac1f6f1507049bb7e"
+    },
+    {
+      "path": "results/bpy.json",
+      "bytes": 12480,
+      "sha256": "f22be22232855d0e1670fef1947f9739d5599e28c117f8dd605b3302ad467057"
+    },
+    {
+      "path": "results/native.json",
+      "bytes": 7076,
+      "sha256": "8fd2895dfd64dbe71e7d9096a2a61ed5ced47d318c61a6e732c136e1ae9e657d"
+    },
+    {
+      "path": "review.py",
+      "bytes": 1869,
+      "sha256": "f9325ee1b3e3e059327bceb7a3c7fd0e2a5d7bff4d140d35ef5e593709a181e1"
+    },
+    {
+      "path": "source-method-review.md",
+      "bytes": 3139,
+      "sha256": "58e6a9ddf560577bd1ece40a8e961f3526bf20ae99894101311f7c86a025d311"
+    },
+    {
+      "path": "source-pins.json",
+      "bytes": 14468,
+      "sha256": "ac6ec1e0d6cbb407441b984c76e241056d8c9c53a0b7fa7297d7eac1f15b6a5e"
+    }
+  ],
+  "primaryReport": "results/audit.json",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

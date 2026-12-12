@@ -1,0 +1,16 @@
+{
+  "status": "INDEPENDENT_REVIEW_NOT_VERIFIED_CREDIT_BLOCKED",
+  "agent": "dcc_reviewer79",
+  "failure": "Agent errored: Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "partialArtifactsExist": true,
+  "partialAutomatedTechnicalGroupsReported": 18,
+  "reviewerFinalConclusionCompleted": false,
+  "independentVisualReceiptExists": false,
+  "independentStampOrFrozenBundleExists": false,
+  "parentWillRunSerialFallback": true,
+  "parentIsIndependentReviewer": false,
+  "refillPurchaseAttempted": false,
+  "providerJobSubmitted": false,
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

@@ -1,0 +1,250 @@
+{
+  "story": "ST-22-85",
+  "status": "PASS_FIXED_FINITE_DIAGNOSTIC_ART_DRAFT",
+  "baseCommit": "6db35ef7713db3642512977b701c4a6a803e4ba1",
+  "predeclarationCommit": "ba52b37f1026f1a344ed8f7ba169d5419fe148d5",
+  "planAndGridImmutable": true,
+  "OWR": {
+    "root": "root",
+    "worker": "shoot_sweep_worker85",
+    "methodReviewer": "shoot_sweep_method85",
+    "freshRuntimeReviewer": "shoot_sweep_runtime85"
+  },
+  "methodReviewRuntimeApproval": false,
+  "frozenPackets": {
+    "worker": {
+      "files": 21,
+      "bytes": 1256837,
+      "shaList": "0f6914627d2738ded0b155c87dbce60da716b1f371c52b4cd06273a8842bddfe"
+    },
+    "reviewer": {
+      "files": 17,
+      "bytes": 182495,
+      "shaList": "bef8ba28f9a1a7f9f0abde4a367e2b49ac41a7b521b3a65804cdea15583d6197"
+    },
+    "method-review": {
+      "files": 6,
+      "bytes": 61809,
+      "shaList": "819b01998bf45055584881390deace7c059640eb976944ace9cbf4047725d4de"
+    },
+    "static-preflight": {
+      "files": 8,
+      "bytes": 60140,
+      "shaList": "14bf8bc3663c9ffbee98e8fd564052344732d9969619033bf067be996e38f2cd"
+    }
+  },
+  "completedIndependentRuntimeReviewers": 1,
+  "parentIsAdditionalIndependentReviewer": false,
+  "coverage": {
+    "validLogicalRows": 45,
+    "requestedAliasCount": 47,
+    "uniqueActualBpyClockCount": 44,
+    "uniqueNativeActionTimeCount": 44,
+    "nativeClampedLogicalRows": 1,
+    "nearKeyLogicalRowsWithIntendedSidesConfirmed": 12,
+    "validVerticesPerStatePerLogicalRow": 6832,
+    "validVertexPairsPerEffect": 307440,
+    "validMuzzlePairsPerEffect": 45
+  },
+  "summary": [
+    {
+      "name": "baseline_B0_minus_N",
+      "overallMaxDistanceMeters": 0.04015768275001159,
+      "maximumPerRowVertexRmsMeters": 0.005198420147710051,
+      "pooledVertexRmsMeters": 0.0018192833772657756,
+      "deterministicMaxDistanceWitness": {
+        "rowId": "Shoot85::04",
+        "globalOrdinal": 3934,
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "left": [
+          -0.4405655562877655,
+          -0.47847890853881836,
+          0.9269165992736816
+        ],
+        "right": [
+          -0.4323416365634037,
+          -0.5032629547747631,
+          0.9574249207678639
+        ],
+        "delta": [
+          -0.008223919724361817,
+          0.024784046235944768,
+          -0.030508321494182256
+        ],
+        "exactTies": {
+          "count": 3,
+          "lowestGlobalOrdinal": 3934,
+          "inclusiveGlobalOrdinalRanges": [
+            [
+              3934,
+              3936
+            ]
+          ]
+        }
+      },
+      "deterministicMaximumPerRowRmsRowId": "Shoot85::04"
+    },
+    {
+      "name": "interventionResidual_B1_minus_N",
+      "overallMaxDistanceMeters": 3.552983083288564e-07,
+      "maximumPerRowVertexRmsMeters": 1.1489774651977021e-07,
+      "pooledVertexRmsMeters": 1.082996648087629e-07,
+      "deterministicMaxDistanceWitness": {
+        "rowId": "Shoot85::02",
+        "globalOrdinal": 6358,
+        "primitive": 3,
+        "localOrdinal": 642,
+        "left": [
+          -0.3300316035747528,
+          -0.3994223475456238,
+          0.8824122548103333
+        ],
+        "right": [
+          -0.3300316057953788,
+          -0.3994224332453806,
+          0.882411910009654
+        ],
+        "delta": [
+          2.220626016402605e-09,
+          8.569975684658004e-08,
+          3.4480067923059465e-07
+        ],
+        "exactTies": {
+          "count": 1,
+          "lowestGlobalOrdinal": 6358,
+          "inclusiveGlobalOrdinalRanges": [
+            [
+              6358,
+              6358
+            ]
+          ]
+        }
+      },
+      "deterministicMaximumPerRowRmsRowId": "Shoot85::25"
+    },
+    {
+      "name": "response_B1_minus_B0",
+      "overallMaxDistanceMeters": 0.04015765131062678,
+      "maximumPerRowVertexRmsMeters": 0.005198414813074639,
+      "pooledVertexRmsMeters": 0.00181928209890976,
+      "deterministicMaxDistanceWitness": {
+        "rowId": "Shoot85::04",
+        "globalOrdinal": 3934,
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "left": [
+          -0.43234166502952576,
+          -0.5032628178596497,
+          0.9574249982833862
+        ],
+        "right": [
+          -0.4405655562877655,
+          -0.47847890853881836,
+          0.9269165992736816
+        ],
+        "delta": [
+          0.008223891258239746,
+          -0.0247839093208313,
+          0.03050839900970459
+        ],
+        "exactTies": {
+          "count": 3,
+          "lowestGlobalOrdinal": 3934,
+          "inclusiveGlobalOrdinalRanges": [
+            [
+              3934,
+              3936
+            ]
+          ]
+        }
+      },
+      "deterministicMaximumPerRowRmsRowId": "Shoot85::04"
+    },
+    {
+      "name": "rollback_B2_minus_B0",
+      "overallMaxDistanceMeters": 0.0,
+      "maximumPerRowVertexRmsMeters": 0.0,
+      "pooledVertexRmsMeters": 0.0,
+      "deterministicMaxDistanceWitness": {
+        "rowId": "Shoot85::00",
+        "globalOrdinal": 0,
+        "primitive": 0,
+        "localOrdinal": 0,
+        "left": [
+          0.3289998173713684,
+          -0.0650000274181366,
+          1.0530000925064087
+        ],
+        "right": [
+          0.3289998173713684,
+          -0.0650000274181366,
+          1.0530000925064087
+        ],
+        "delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exactTies": {
+          "count": 6832,
+          "lowestGlobalOrdinal": 0,
+          "inclusiveGlobalOrdinalRanges": [
+            [
+              0,
+              6831
+            ]
+          ]
+        }
+      },
+      "deterministicMaximumPerRowRmsRowId": "Shoot85::00"
+    }
+  ],
+  "freshST84ControlExact": true,
+  "all45RollbackCoordinatesAndMuzzleExact": true,
+  "originalKeys122OtherCurvesAndAll11ActionsUnchanged": true,
+  "oneCopyPatchedOnceReusedUnchangedAndRemoved": true,
+  "openingStateAndDatablockInventoryRestored": true,
+  "independentAudit": {
+    "counts": {
+      "logicalRows": 45,
+      "aliases": 47,
+      "uniqueActualClocks": 44,
+      "verticesPerState": 6832,
+      "rawStreams": 180,
+      "vertexPairsPerEffect": 307440,
+      "effects": 4,
+      "numericComparisons": 744,
+      "exactChecks": 5700
+    },
+    "numericRoundoffBudget": {
+      "definition": "8 ULP of larger compared binary64 result; numeric reduction only, never art tolerance, tie or coordinate tolerance.",
+      "nonExactComparisons": 17,
+      "maximumAbsoluteDifference": 6.938893903907228e-18,
+      "maximumBudgetFraction": 0.125
+    },
+    "tiesCoordinatesDigestsControlsExact": true,
+    "workerModuleImports": 0,
+    "ownBackendProbeRows": 7,
+    "ownBackendProbeFullDigestsMuzzleClocksStoredHandlesExact": true
+  },
+  "parentStableWorkerReportsByteExact": 5,
+  "parentStableReviewerReportsByteExact": 5,
+  "protectedOtherTrackedFiles": 3577,
+  "sourceZeroTangentsOnly": true,
+  "fullCurveC1GeneralNonzeroHistoricalCauseVerified": false,
+  "sourceModelAnimationVfxRuntimeChanged": false,
+  "persistedRepairCandidateSaveExport": false,
+  "canvas": {
+    "boards": 3,
+    "assets": 128,
+    "motionNodes": 200,
+    "newQaFileNodes": 1,
+    "newMedia": 0
+  },
+  "providerActivationGenerationRefillPurchaseUncertainJobRetry": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "CI": "NOT_ASSERTED",
+  "next": "Separate DRAFT .blend Save As candidate with unchanged policy; reopen and fixed-grid parity before export; preserve source, asset contract/two-room gates before runtime."
+}

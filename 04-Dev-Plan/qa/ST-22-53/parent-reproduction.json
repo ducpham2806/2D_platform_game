@@ -1,0 +1,8 @@
+{
+  "command": "node build-land.mjs REPO SCRATCH_OUTSIDE_REPO",
+  "candidateSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "freshBuildSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "byteExact": true,
+  "nodeMajor": 24,
+  "threeRevision": 170
+}

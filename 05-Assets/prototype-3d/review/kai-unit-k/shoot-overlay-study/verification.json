@@ -1,0 +1,49 @@
+{
+  "status": "PASS_REPRODUCTION_AND_PREWRITE_GUARDS",
+  "checks": [
+    {
+      "name": "Two byte-exact diagnostic reproductions",
+      "passed": true,
+      "hashes": {
+        "overlay-audit.json": "610733013b69db42e8e37b36c322ea5759cb59c9fcbfac48267ed1c6f0a01e09",
+        "overlay-metrics.csv.gz": "71b43d34dea5b9ac81391a96fc6928ecae419e92af84b1dfd30fdaf507da5003",
+        "overlay-events.csv": "2c276a8dbccb95ace40accecd500fb85939536b290e494bccabf03828aee3c55"
+      }
+    },
+    {
+      "name": "Repository root rejected",
+      "passed": true
+    },
+    {
+      "name": "Repository nested rejected",
+      "passed": true
+    },
+    {
+      "name": "Filesystem root rejected",
+      "passed": true
+    },
+    {
+      "name": "Directory symlink into repository rejected",
+      "passed": true
+    },
+    {
+      "name": "Output file symlink into source rejected",
+      "passed": true
+    },
+    {
+      "name": "Dangling output-file symlink rejected",
+      "passed": true
+    },
+    {
+      "name": "Changed frozen recipe rejected",
+      "passed": true
+    },
+    {
+      "name": "Changed frozen helper rejected",
+      "passed": true
+    }
+  ],
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceAfterSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "limits": "This verifies reproducible diagnostics/input protection, not full-body baseline acceptance, art/contact or G1."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "NOT_VERIFIED_FRESH_INDEPENDENT_REVIEW",
+  "recordedAt": "2026-12-11T01:59:14.121661+00:00",
+  "workerError": "Agent errored: Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "recoveredWorkerFiles": [
+    {
+      "path": "single-rig-aim-cue-scenarios.json",
+      "sha256": "f6af0ccebbe7843f2bb8c7c949f3261d5990cc72c2875044180c870819de61bd"
+    }
+  ],
+  "reviewerScaffoldRecovered": true,
+  "reviewerCompletedReportRecovered": false,
+  "liveAgentsAfterReconnect": [
+    "/root"
+  ],
+  "parentImplementation": "Serial fallback per nama-studio-router, implementation/test/self-review by parent; not independent OWR PASS",
+  "agentRetryOrRefill": false,
+  "providerGenerationOrPurchase": false
+}

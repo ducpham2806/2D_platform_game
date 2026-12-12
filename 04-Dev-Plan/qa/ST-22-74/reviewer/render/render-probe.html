@@ -1,0 +1,411 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Unit-K .08 vs .12 bridge draft</title><style>body{margin:0;overflow:hidden;background:#0d2029;color:#e3f5f3;font:13px system-ui}canvas{display:block}header{position:absolute;top:0;left:0;right:0;padding:12px 16px;height:34px;background:#081820}#stats{position:absolute;top:66px;right:10px;width:204px;line-height:1.3;white-space:pre;font-size:11px}footer{position:absolute;left:12px;bottom:4px;display:flex;gap:6px}button{min-width:70px;height:48px;color:#e3f5f3;background:#163d44;border:1px solid #5b8b8c;border-radius:7px;font:14px system-ui}button:disabled{opacity:.45}@media(max-height:450px){#stats{font-size:9.5px;line-height:1.15;top:60px}header{font-size:12px}}</style></head><body><header>SHORT74_T080 · UNIT-K ONE RIG / ONE FX MIXER · REVIEW ONLY<br>T=0.080s · CYAN actual / AMBER native · 2m diagnostic only, NOT range/target/hit</header><aside id="stats"></aside><footer><button id="shoot">Shoot</button><button id="burst">Burst</button><button id="pause">Pause rig</button><button id="step">Step 1/30</button><button id="retry">Retry</button><button id="dispose">Dispose</button></footer><script type="module">import * as THREE from 'three';(async function client(T, p, config, commands) {
+  const [{ GLTFLoader }, { clone }, module, { measureSingleRigAimReference }] =
+    await Promise.all([
+      import(p.loader),
+      import(p.skeleton),
+      import(p.helper),
+      import(p.observer),
+    ]);
+  const createSession =
+    module.createSingleRigVelocityCarrySession ??
+    module.createSingleRigPoseCarrySession;
+  const loader = new GLTFLoader();
+  const [gltf, fit] = await Promise.all([
+    loader.loadAsync(p.model),
+    loader.loadAsync(p.fit),
+  ]);
+  const scene = new T.Scene();
+  scene.background = new T.Color("#0d2029");
+  scene.add(new T.HemisphereLight(0xd5f4ff, 0x26302b, 2.5));
+  const key = new T.DirectionalLight(0xfff2d6, 3);
+  key.position.set(3, 5, 4);
+  scene.add(key);
+  const floor = new T.Mesh(
+    new T.PlaneGeometry(14, 14),
+    new T.MeshStandardMaterial({ color: 0x163c43, roughness: 0.9 }),
+  );
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.y = -0.025;
+  scene.add(floor);
+  const grid = new T.GridHelper(10, 20, 0x2b6670, 0x21444d);
+  grid.position.y = -0.024;
+  scene.add(grid);
+  const renderer = new T.WebGLRenderer({
+    antialias: true,
+    preserveDrawingBuffer: true,
+  });
+  renderer.setPixelRatio(devicePixelRatio);
+  renderer.outputColorSpace = T.SRGBColorSpace;
+  renderer.toneMapping = T.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  document.body.prepend(renderer.domElement);
+  const camera = new T.PerspectiveCamera(40, 1, 0.05, 40);
+  camera.position.set(3.8, 2.3, 5.8);
+  camera.lookAt(-0.2, 0.25, 0.5);
+  const guides = new T.Group();
+  guides.name = "ST74DiagnosticGuides_NOT_CHARACTER";
+  const sphere = new T.SphereGeometry(0.022, 12, 8);
+  function makeGuide(color, dashed) {
+    const geometry = new T.BufferGeometry().setFromPoints([
+      new T.Vector3(),
+      new T.Vector3(),
+    ]);
+    const material = dashed
+      ? new T.LineDashedMaterial({
+          color,
+          dashSize: 0.09,
+          gapSize: 0.05,
+          depthTest: false,
+        })
+      : new T.LineBasicMaterial({ color, depthTest: false });
+    const line = new T.Line(geometry, material);
+    line.renderOrder = 10;
+    const markers = [0, 1].map(
+      () =>
+        new T.Mesh(
+          sphere,
+          new T.MeshBasicMaterial({ color, depthTest: false }),
+        ),
+    );
+    for (const m of markers) m.renderOrder = 11;
+    guides.add(line, ...markers);
+    return { line, markers };
+  }
+  const actualGuide = makeGuide(0x45efff, false),
+    nativeGuide = makeGuide(0xffc254, true);
+  scene.add(guides);
+  let latestAim = null,
+    latestGuideNdc = null;
+  function refreshGuides() {
+    latestAim = measureSingleRigAimReference(T, session, config.guideLengthM);
+    guides.visible = Boolean(latestAim);
+    latestGuideNdc = null;
+    if (!latestAim) return;
+    for (const [guide, start, end] of [
+      [actualGuide, latestAim.actualMuzzleM, latestAim.actualTipM],
+      [nativeGuide, latestAim.nativeMuzzleM, latestAim.nativeTipM],
+    ]) {
+      const attribute = guide.line.geometry.attributes.position;
+      attribute.setXYZ(0, ...start);
+      attribute.setXYZ(1, ...end);
+      attribute.needsUpdate = true;
+      guide.line.geometry.computeBoundingSphere();
+      guide.line.computeLineDistances();
+      guide.markers[0].position.fromArray(start);
+      guide.markers[1].position.fromArray(end);
+    }
+  }
+  let session, lastFrame, cursor, nextOp, paused;
+  function fresh() {
+    if (session) {
+      session.dispose();
+      session.rootGroup.removeFromParent();
+    }
+    session = createSession(T, gltf, fit, config, {
+      cloneSkeleton: clone,
+    });
+    scene.add(session.rootGroup);
+    lastFrame = -1;
+    cursor = 0;
+    nextOp = 0;
+    paused = false;
+  }
+  function draw() {
+    refreshGuides();
+    renderer.setSize(innerWidth, innerHeight);
+    const stageWidth = innerWidth - 224,
+      height = innerHeight - 116;
+    camera.aspect = stageWidth / height;
+    camera.updateProjectionMatrix();
+    renderer.setScissorTest(false);
+    renderer.setViewport(0, 0, innerWidth, innerHeight);
+    renderer.clear();
+    renderer.setScissorTest(true);
+    renderer.setScissor(0, 58, stageWidth, height);
+    renderer.setViewport(0, 58, stageWidth, height);
+    renderer.render(scene, camera);
+    renderer.setScissorTest(false);
+    if (latestAim)
+      latestGuideNdc = [
+        latestAim.actualMuzzleM,
+        latestAim.actualTipM,
+        latestAim.nativeMuzzleM,
+        latestAim.nativeTipM,
+      ].map((p) => new T.Vector3().fromArray(p).project(camera).toArray());
+    const receipt = session.inspect();
+    const age = receipt.shot.ageSeconds,
+      active = receipt.shot.active,
+      cue = config.sourcePreview;
+    document.querySelector("#stats").textContent = [
+      "DRAFT / REVIEW ONLY",
+      config.variant,
+      "ST74 independent review pending",
+      "Bridge T: " + config.bridgeDurationSeconds.toFixed(3) + "s",
+      "CYAN solid = actual +Y",
+      "AMBER dashed = native +Y",
+      "2m guide; NOT range/hit",
+      "Angle: " +
+        (latestAim
+          ? ((latestAim.angleRadians * 180) / Math.PI).toFixed(3) + " deg"
+          : "--"),
+      "Socket gap: " + (latestAim?.socketSeparationM.toFixed(4) ?? "--") + " m",
+      "Tip gap: " + (latestAim?.tipSeparationM.toFixed(4) ?? "--") + " m",
+      "Shot age: " +
+        age.toFixed(4) +
+        " / weight " +
+        receipt.shot.weight.toFixed(3),
+      "Carry age: " + (receipt.carry?.ageSeconds.toFixed(4) ?? "--"),
+      "Source aim AGE: " +
+        (active && age >= cue.aimWindow[0] && age < cue.aimWindow[1]),
+      "Source flash AGE: " +
+        (active && age >= cue.flashWindow[0] && age < cue.flashWindow[1]),
+      "Actual manual FX: " + receipt.burst.visible,
+      "Paused: " + paused + " / FX age " + receipt.burst.timeSeconds.toFixed(3),
+      "Rig/FX clock: " +
+        (receipt.characterMixerTime?.toFixed(3) ?? "--") +
+        " / " +
+        (receipt.effectMixerTime?.toFixed(3) ?? "--"),
+      "Character rigs: " +
+        receipt.resources.characterRigCount +
+        " / mixers: " +
+        receipt.resources.totalMixerCount,
+      "Guide rigs/mixers: 0 / 0",
+      "No target/art/runtime/G1 approval",
+    ].join("\n");
+    for (const button of document.querySelectorAll("button"))
+      button.disabled = receipt.state === "disposed" && button.id !== "dispose";
+    return receipt;
+  }
+  function tick(dt) {
+    if (session.inspect().state !== "disposed") session.advance(dt, { paused });
+  }
+  function setFrame(index) {
+    const cuts = [];
+    if (index < lastFrame) fresh();
+    for (let frame = lastFrame + 1; frame <= index; frame++) {
+      const target = frame / 30;
+      while (nextOp < commands.length && commands[nextOp].time <= target) {
+        const command = commands[nextOp++];
+        tick(command.time - cursor);
+        cursor = command.time;
+        if (command.op === "shoot") {
+          const before = session.inspect();
+          const beforeAim = measureSingleRigAimReference(
+            T,
+            session,
+            config.guideLengthM,
+          );
+          session.triggerShoot();
+          const after = session.inspect();
+          cuts.push({
+            wallTime: command.time,
+            before,
+            after,
+            beforeAim,
+            afterAim: measureSingleRigAimReference(
+              T,
+              session,
+              config.guideLengthM,
+            ),
+            muzzleJumpM: Math.hypot(
+              ...before.markers.Muzzle.map(
+                (v, i) => v - after.markers.Muzzle[i],
+              ),
+            ),
+          });
+        }
+        if (command.op === "burst") session.triggerBurst();
+        if (command.op === "pause") paused = command.value;
+        if (command.op === "reset") session.reset();
+        if (command.op === "dispose") session.dispose();
+      }
+      tick(target - cursor);
+      cursor = target;
+    }
+    lastFrame = index;
+    const receipt = draw(),
+      resources = session.getOwnedResources();
+    const root = resources.characterRoot;
+    const boneNames = [];
+    root?.traverse((node) => {
+      if (node.isBone) boneNames.push(node.name);
+    });
+    let visibleBounds = null;
+    if (root) {
+      const box = new T.Box3(),
+        point = new T.Vector3();
+      let vertices = 0;
+      root.traverseVisible((node) => {
+        if (!node.isMesh) return;
+        for (let i = 0; i < node.geometry.attributes.position.count; i++) {
+          node.getVertexPosition(i, point).applyMatrix4(node.matrixWorld);
+          box.expandByPoint(point);
+          vertices++;
+        }
+      });
+      const ndc = new T.Box3();
+      for (const x of [box.min.x, box.max.x])
+        for (const y of [box.min.y, box.max.y])
+          for (const z of [box.min.z, box.max.z])
+            ndc.expandByPoint(new T.Vector3(x, y, z).project(camera));
+      visibleBounds = {
+        worldMin: box.min.toArray(),
+        worldMax: box.max.toArray(),
+        ndcMin: ndc.min.toArray(),
+        ndcMax: ndc.max.toArray(),
+        vertices,
+      };
+    }
+    const effect = resources.effectMount?.getObjectByName("UnitK_MuzzleVFX");
+    const raw = root
+      ? {
+          characterMatrix: root.matrixWorld.toArray(),
+          nodes: Object.fromEntries(
+            [...new Set([...boneNames, "Muzzle"])].map((name) => {
+              const node = root.getObjectByName(name);
+              return [
+                name,
+                {
+                  position: node.position.toArray(),
+                  quaternion: node.quaternion.toArray(),
+                  scale: node.scale.toArray(),
+                  worldMatrix: node.matrixWorld.toArray(),
+                },
+              ];
+            }),
+          ),
+          effectMatrix: resources.effectMount.matrixWorld.toArray(),
+          effectMountVisible: resources.effectMount.visible,
+          effectLocal: {
+            position: effect.position.toArray(),
+            quaternion: effect.quaternion.toArray(),
+            scale: effect.scale.toArray(),
+            visible: effect.visible,
+            worldMatrix: effect.matrixWorld.toArray(),
+          },
+          visibleBounds,
+        }
+      : null;
+    return {
+      frame: index,
+      wallTime: index / 30,
+      paused,
+      cuts,
+      receipt,
+      raw,
+      viewport: {
+        width: innerWidth,
+        height: innerHeight,
+        pixelRatio: devicePixelRatio,
+      },
+      guideGeometry: latestAim
+        ? {
+            groupWorldMatrix: guides.matrixWorld.toArray(),
+            actual: {
+              positions: Array.from(
+                actualGuide.line.geometry.attributes.position.array,
+              ),
+              worldMatrix: actualGuide.line.matrixWorld.toArray(),
+              markerWorld: actualGuide.markers.map((m) =>
+                m.matrixWorld.toArray(),
+              ),
+              color: actualGuide.line.material.color.getHexString(),
+              depthTest: actualGuide.line.material.depthTest,
+            },
+            native: {
+              positions: Array.from(
+                nativeGuide.line.geometry.attributes.position.array,
+              ),
+              worldMatrix: nativeGuide.line.matrixWorld.toArray(),
+              markerWorld: nativeGuide.markers.map((m) =>
+                m.matrixWorld.toArray(),
+              ),
+              color: nativeGuide.line.material.color.getHexString(),
+              depthTest: nativeGuide.line.material.depthTest,
+              dashSize: nativeGuide.line.material.dashSize,
+              gapSize: nativeGuide.line.material.gapSize,
+            },
+          }
+        : null,
+      uiLayout: (() => {
+        const rect = (x) => {
+          const r = x.getBoundingClientRect();
+          return {
+            left: r.left,
+            top: r.top,
+            right: r.right,
+            bottom: r.bottom,
+            width: r.width,
+            height: r.height,
+          };
+        };
+        const range = document.createRange();
+        range.selectNodeContents(document.querySelector("#stats"));
+        return {
+          statsText: rect(range),
+          header: rect(document.querySelector("header")),
+          footer: rect(document.querySelector("footer")),
+          buttons: Array.from(document.querySelectorAll("button"), rect),
+        };
+      })(),
+      aimReference: latestAim,
+      guideNdc: latestGuideNdc,
+      guides: {
+        visible: guides.visible,
+        primitives: guides.children.length,
+        helperRigCount: receipt.resources.characterRigCount,
+        referenceRigCount: 0,
+        referenceMixerCount: 0,
+        depthTest: false,
+      },
+      sourceAnnotations: {
+        aimAge:
+          receipt.shot.active &&
+          receipt.shot.ageSeconds >= config.sourcePreview.aimWindow[0] &&
+          receipt.shot.ageSeconds < config.sourcePreview.aimWindow[1],
+        flashAge:
+          receipt.shot.active &&
+          receipt.shot.ageSeconds >= config.sourcePreview.flashWindow[0] &&
+          receipt.shot.ageSeconds < config.sourcePreview.flashWindow[1],
+        dispatched: false,
+      },
+    };
+  }
+  const act = (id, fn) =>
+    (document.querySelector("#" + id).onclick = () => {
+      fn();
+      draw();
+    });
+  act("shoot", () => session.triggerShoot());
+  act("burst", () => session.triggerBurst());
+  act("pause", () => {
+    paused = !paused;
+  });
+  act("step", () => tick(1 / 30));
+  act("retry", () => {
+    session.reset();
+    paused = false;
+  });
+  act("dispose", () => session.dispose());
+  window.singleRigFrame = setFrame;
+  window.singleRigFresh = () => {
+    fresh();
+    return draw();
+  };
+  window.singleRigInspect = () => session.inspect();
+  window.singleRigAim = () => ({
+    aim: latestAim,
+    guideNdc: latestGuideNdc,
+    visible: guides.visible,
+  });
+  window.singleRigInfo = {
+    three: T.REVISION,
+    duration: 2.6,
+    schedule: commands,
+    clips: gltf.animations.map((c) => c.name),
+  };
+  fresh();
+  draw();
+  window.review74Internals=()=>({visible:guides.visible,children:guides.children.map(n=>({type:n.type,visible:n.visible,positions:n.geometry.attributes.position?Array.from(n.geometry.attributes.position.array):null,matrix:n.matrixWorld.toArray(),position:n.position.toArray(),color:n.material.color.getHexString(),depthTest:n.material.depthTest,renderOrder:n.renderOrder,dash:n.material.dashSize,gap:n.material.gapSize})),aim:latestAim,statsText:document.querySelector('#stats').textContent});window.singleRigReady = true;
+}
+)(THREE,{"helper":"/@fs/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs","loader":"/@fs/workspace/work/2D_platform_game/game/node_modules/three/examples/jsm/loaders/GLTFLoader.js","skeleton":"/@fs/workspace/work/2D_platform_game/game/node_modules/three/examples/jsm/utils/SkeletonUtils.js","observer":"/@fs/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs","model":"/@fs/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb","fit":"/@fs/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb"},{"status":"DRAFT_REVIEW_ONLY","threeRevision":"170","sourceRelative":"05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb","sourceSha256":"c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971","vfxRelative":"05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb","vfxSha256":"19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f","weightHelperRelative":"05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs","weightHelperSha256":"ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503","baseClip":"Run","basePhaseSeconds":0.12,"overlayFadeInSeconds":0.06,"overlayFadeOutSeconds":0.08,"rotationMask":["ArmR.quaternion","ForearmR.quaternion"],"limits":["DRAFT candidate one-rig integrated-taper3 angular velocity carry","Authored unpaused-time rate, not wall-time zero while paused","Near-start existingcarry reuses captured rate; fresh shot samples nativeRuncontinuation","Finite source-key-boundary estimates, no global C1/C2/art/contact/aim/runtime/performance/G1 claim"],"bridgeDurationSeconds":0.08,"baselineHelperRelative":"05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-session.mjs","baselineHelperSha256":"c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae","velocityMethod":"integrated-taper3","velocityTimeSemantics":"AUTHORED_UNPAUSED_TIME","velocitySampleSeconds":0.00006510416666666667,"velocityBoundaryEpsilonSeconds":1e-12,"trajectoryOffsetsSeconds":[0,0.01,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.11,0.12],"diagnosticRecipeRelative":"05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json","diagnosticRecipeSha256":"4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24","diagnosticMathRelative":"05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-math.mjs","diagnosticMathSha256":"aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668","guideLengthM":2,"variant":"SHORT74_T080","sourcePreview":{"clip":"Shoot","fireTime":0.18,"aimWindow":[0.13,0.38],"duration":0.6,"flashWindow":[0.18,0.38],"recoilPeakTime":0.25,"status":"DRAFT / REVIEW ONLY","timingPurpose":"Art preview only; not gameplay pacing"}},[{"time":0.3,"op":"shoot"},{"time":0.34,"op":"shoot"},{"time":0.38,"op":"shoot"},{"time":0.4,"op":"burst"},{"time":0.42,"op":"pause","value":true},{"time":0.7,"op":"pause","value":false},{"time":0.75,"op":"shoot"},{"time":0.76,"op":"burst"},{"time":0.78,"op":"pause","value":true},{"time":0.9,"op":"pause","value":false},{"time":1.08,"op":"burst"},{"time":1.8,"op":"reset"},{"time":2.4,"op":"dispose"}]).catch(error=>{window.singleRigError=String(error);console.error(error)});</script></body></html>

@@ -1,0 +1,26 @@
+{
+  "schema": "ST78_FRESH_REVIEWER_STAMP_V1",
+  "dateUtc": "2026-12-11",
+  "baseCommit": "bad781e42cdb0638db3b184e72ce10e656d49937",
+  "status": "PASS_TECHNICAL_EVIDENCE_ONLY",
+  "technicalGroups": 9,
+  "visualGroups": 3,
+  "visualStatus": "DRAFT_OBSERVATIONS_NOT_ART_APPROVAL",
+  "actualImagesOpened": 12,
+  "freshPNGCount": 3,
+  "reportsGeneratedByPortableRunner": 6,
+  "browserClosed": true,
+  "serverClosed": true,
+  "productEdits": false,
+  "source77Edits": false,
+  "humanFeedbackCollected": false,
+  "modelArtAccepted": false,
+  "profileWinnerSelected": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "productDefectsFoundInScope": 0,
+  "harnessAdjustments": [
+    "prior DRAFT enum shorthand corrected to actual DRAFT_OBSERVATION_NOT_APPROVAL",
+    "signed-zero live camera DTO compared in JSON representation"
+  ],
+  "runnerSha256": "d994583ca02bd56ff19608c8ee4b0ee665b4992c5756dc5072001ad8f4467600"
+}

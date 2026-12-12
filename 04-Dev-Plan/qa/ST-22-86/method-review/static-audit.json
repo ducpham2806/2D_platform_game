@@ -1,0 +1,73 @@
+{
+  "schema": "ST86_METHOD_STATIC_AUDIT_V1",
+  "status": "PASS_STATIC_ONLY",
+  "independentImplementation": "Stdlib struct/json source decoder; no Worker or prior decoder imports; static metadata audit only.",
+  "sourceGLBSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceAnimationOrdinal": 8,
+  "sourceDurationSeconds": 0.6000000238418579,
+  "sourceChannels": 39,
+  "constantSTEPChannels": 37,
+  "cubicBoneNames": [
+    "Arm.R",
+    "Forearm.R"
+  ],
+  "sharedSourceKeySeconds": [
+    0.0,
+    0.12999999523162842,
+    0.18000000715255737,
+    0.19499999284744263,
+    0.25,
+    0.3100000023841858,
+    0.3799999952316284,
+    0.6000000238418579
+  ],
+  "zero4DTangentTuples": 32,
+  "zeroTangentTuplePackedFloat32Values": [
+    "00000000000000000000000000000000"
+  ],
+  "samplingGridSha256": "293aaf8ab77aa1925b7e29da990872f076643c4aeca75c76d4805470302f47b4",
+  "requestedGridOwnF64ReconstructionExact": true,
+  "aliases": 47,
+  "logicalRows": 45,
+  "frozen85AllRowsClockDigestMuzzleMetadataInternalControlsExact": true,
+  "frozen85NearKeyRowsStrictBothSides": [
+    "Shoot85::07",
+    "Shoot85::09",
+    "Shoot85::12",
+    "Shoot85::14",
+    "Shoot85::17",
+    "Shoot85::19",
+    "Shoot85::22",
+    "Shoot85::24",
+    "Shoot85::28",
+    "Shoot85::30",
+    "Shoot85::34",
+    "Shoot85::36"
+  ],
+  "frozen85ActualClockGroups": 44,
+  "frozen85CollisionLogicalRows": [
+    [
+      "Shoot85::04",
+      "Shoot85::05"
+    ]
+  ],
+  "frozen85All45RollbackExact": true,
+  "frozen85LogicalPairsPerEffect": 307440,
+  "frozen85OriginalActionDigests": {
+    "AirLand_Unit-K Rig": "5ba074b663ceffb36bed8a24c247c840a0822d382bbb7de71c631339a464a686",
+    "Dash_Unit-K Rig": "bd4286e4e441918888467b5b9e88b799baaacf4710f0b1470d442f359cde45a4",
+    "DashToFall_Unit-K Rig": "f03f76f448707e53ee8f28f7b837bcdc5af86cb3bbf004e66b758f157bf14798",
+    "DashToIdle_Unit-K Rig": "fe5cebcfb866e4e89e2cd77bc4d3265dd3dae196fc873a9f1e2becb682e94013",
+    "Fall_Unit-K Rig": "d1db0ced9ea64790e9d0460240dace9da446dc54bf08afb85df33bac3d0542a0",
+    "Idle_Unit-K Rig": "2edc2a08247e4e1e0c7d7398016942b9dd12316e757b3d95c9abf9bd1766644d",
+    "Jump_Unit-K Rig": "787d81af6c7b961d3167146b393137efd12dfaedca231c0d022b734e7b0c8b02",
+    "Land_Unit-K Rig": "5b84e72ec2f920718b19aa46dcf66116db5fc943f5687187b4d52f7d44be8cdf",
+    "Pose_Check_Unit-K Rig": "ff30f87ab49cc3b688cf172bf69de0ecac3de01107fe9cac0a88709f4a237c34",
+    "Run_Unit-K Rig": "33d5e6ea1956d0fa1c08991b7538eb9c92e50621430675c4daf68f53534edca7",
+    "Shoot_Unit-K Rig": "cc9662263e1374aa346ca94465de147218be6e98e6ae94cec7546e6bbf1fe5fe"
+  },
+  "frozen85HandleRowsDigest": "e503cb7770bc54e9633669a089cc6288c1f0df21a796dbd50a95d641a136f88d",
+  "frozen85CurveDiffDigest": "494f49270c07c3a037472fee6bb78e8860cafe46b59ff6414d4c3fd130d83ef3",
+  "frozen85SummaryDigest": "6de02ac2d6b61fd9816243d8713110128ea6e37e008651316012221634ae51fb",
+  "limits": "No Bpy import, assignment, copy, posed evaluation, save/export or fresh backend measurement; frozen report observations are not reruns or runtime/artifact approval."
+}

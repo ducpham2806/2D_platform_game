@@ -1,0 +1,88 @@
+{
+  "status": "PASS_REPRODUCTION_AND_PREWRITE_GUARDS",
+  "checks": [
+    {
+      "name": "Two byte-exact diagnostic reproductions",
+      "passed": true,
+      "hashes": {
+        "velocity-audit.json": "e7b587e9cae3693a9cb4452b19f3b25c0aeeb39b54a00b9b5cb19f149231aefc",
+        "velocity-poses.csv.gz": "8a19230880717baa3a9fc7b545d0c3ac40168d792e9eec7b6f3d059fc562d9f3",
+        "velocity-metrics.csv.gz": "88e4ea840cdccfba712cec81bcacc165ad386b5a85e0d33c21b742c52b8e61e5",
+        "velocity-events.csv": "9f40a8c34b317c36376a2b92d6afe74aa4ed7500a5fa03cef2e8743f19481d71"
+      }
+    },
+    {
+      "name": "Repository root rejected",
+      "passed": true
+    },
+    {
+      "name": "Repository nested rejected",
+      "passed": true
+    },
+    {
+      "name": "Filesystem root rejected",
+      "passed": true
+    },
+    {
+      "name": "Directory symlink into repository rejected",
+      "passed": true
+    },
+    {
+      "name": "External directory symlink rejected",
+      "passed": true
+    },
+    {
+      "name": "Dangling directory symlink rejected",
+      "passed": true
+    },
+    {
+      "name": "Output file symlink into source rejected",
+      "passed": true
+    },
+    {
+      "name": "Dangling output-file symlink rejected",
+      "passed": true
+    },
+    {
+      "name": "Output hardlink rejected",
+      "passed": true
+    },
+    {
+      "name": "Changed frozen recipe rejected",
+      "passed": true
+    },
+    {
+      "name": "Changed frozen math rejected",
+      "passed": true
+    }
+  ],
+  "protectedBefore": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "protectedAfter": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "limits": "Reproducibility and finite input/output protection only; not acceptance of C1, art/contact, weapon policy, runtime or G1."
+}

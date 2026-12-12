@@ -1,0 +1,271 @@
+{
+  "schema": "ST78_CAPTURE_PROVENANCE_V1",
+  "status": "CAPTURE_SELF_CHECKED_NOT_HUMAN_ART_APPROVAL",
+  "baseCommit": "bad781e42cdb0638db3b184e72ce10e656d49937",
+  "pose": "NativeIdle@0",
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "fullPage": true
+  },
+  "sourceUnchanged": true,
+  "oneOwnedRenderedRigOneMixer": true,
+  "noFX": true,
+  "errors": [],
+  "externalRequests": [],
+  "requestPaths": [
+    "/",
+    "/model.glb",
+    "/probe.mjs",
+    "/source-data.json",
+    "/vendor/three/build/three.module.js",
+    "/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+    "/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+    "/vendor/three/examples/jsm/utils/SkeletonUtils.js"
+  ],
+  "tools": {
+    "node": "v24.22.3",
+    "chromium": "156.0.8078.79",
+    "three": "170"
+  },
+  "reports": [
+    {
+      "id": "front-z-plus",
+      "file": "captures/front-z-plus.png",
+      "pngSha256": "37e98ada8849952f9b5d1cbf44ea7c4b2a423e6a5c889b8ee88f3b0285cec823",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          3.3466641774936168
+        ],
+        "target": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      }
+    },
+    {
+      "id": "back-z-minus",
+      "file": "captures/back-z-minus.png",
+      "pngSha256": "423c0fa383659167b1733c1ac86b22f6553459848c4e34b4ec5466635032d89f",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          -3.1974352939055892
+        ],
+        "target": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      }
+    },
+    {
+      "id": "side-x-plus",
+      "file": "captures/side-x-plus.png",
+      "pngSha256": "1d747954a9090bbe3fe522d611680e0458c187394eed52befdaa26efa35f1003",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          3.2237804347687216,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "target": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      }
+    },
+    {
+      "id": "side-x-minus",
+      "file": "captures/side-x-minus.png",
+      "pngSha256": "b570a330ab6be9f39b85fe50ee8ae38924b713cbf4bcb42f3c20058e8d38ad87",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          -3.3203190366304844,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "target": [
+          -0.04826930093088139,
+          0.8999998662644397,
+          0.07461444179401383
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      }
+    },
+    {
+      "id": "left-hand-front-oblique",
+      "file": "captures/left-hand-front-oblique.png",
+      "pngSha256": "afd6c6152158ff9ef455e2ba2d9d5b82d6d5228059df14f7a76d4be4da628bbc",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          0.6192612923875963,
+          0.8719827493224109,
+          0.30726139627589366
+        ],
+        "target": [
+          0.35999990352720823,
+          0.8408713826591644,
+          0.04800000741550561
+        ],
+        "quaternion": [
+          -0.039091546806883384,
+          0.3823407125634566,
+          0.016192248861553758,
+          0.9230521337180903
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      }
+    },
+    {
+      "id": "left-hand-rear-oblique",
+      "file": "captures/left-hand-rear-oblique.png",
+      "pngSha256": "319ca5290f025ca4ed906beb3fd03f04019e7f49bb332c33ed3a2a09da8eaa3a",
+      "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a",
+      "camera": {
+        "position": [
+          0.6192612923875963,
+          0.8719827493224109,
+          -0.21126138144488246
+        ],
+        "target": [
+          0.35999990352720823,
+          0.8408713826591644,
+          0.04800000741550561
+        ],
+        "quaternion": [
+          -0.016192248861553758,
+          0.9230521337180901,
+          0.03909154680688339,
+          0.38234071256345664
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40,
+        "near": 0.05,
+        "far": 40,
+        "aspect": 1.8181818181818181
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 704,
+        "devicePixelRatio": 1,
+        "renderPixelRatio": 1
+      }
+    }
+  ],
+  "modelArtAccepted": false,
+  "humanFeedbackCollected": false,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

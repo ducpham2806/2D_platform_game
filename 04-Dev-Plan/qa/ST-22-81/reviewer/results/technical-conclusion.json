@@ -1,0 +1,32 @@
+{
+  "status": "PASS_FINITE_MEASUREMENT_CORRECTNESS",
+  "openFindings": [],
+  "closedFindings": [
+    "LOW-01: four source line locators corrected and independently verified in revision2; see findings.json"
+  ],
+  "blockers": [],
+  "independentReview": "Fresh studio_qa reviewer; Worker reproduction separately labeled; no additive check/group inflation.",
+  "evidence": [
+    "input-pins.json",
+    "provenance-audit.json",
+    "coverage-audit.json",
+    "metrics-audit.json",
+    "selected-backend-audit.json",
+    "plot-data-audit.json",
+    "reproduction-audit.json",
+    "preservation-audit.json",
+    "findings.json"
+  ],
+  "limits": [
+    "Only 11 clips x19 declared phases =209rows",
+    "Combined import/backend/FP/clock effects; cause not isolated",
+    "No continuous/full-curve/event dispatch/C1/aim/contact/PBR/neutral/roundtrip/runtime certification",
+    "Historical ST79 importer source hash absent; asset-specific direct mapping corroboration retained",
+    "Plot data validity requires separate actual visual receipt",
+    "No artist/human/G1 acceptance"
+  ],
+  "diagnostic": "MEASURED_DIAGNOSTIC_DRAFT",
+  "humanApprovals": 0,
+  "artistApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

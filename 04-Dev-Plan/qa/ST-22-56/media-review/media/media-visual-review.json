@@ -1,0 +1,36 @@
+{
+  "status": "PASS_SAMPLED_VISUAL_REVIEW_WITHIN_TECHNICAL_DRAFT_SCOPE",
+  "reviewer": "overlay_media_close",
+  "method": "Direct local image inspection of the four listed PNGs; not continuous movie playback.",
+  "reviewedImages": [
+    {
+      "path": "media/decoded-threequarter-burst-05x.png",
+      "sha256": "71bde98b915be056cc34ad5178010d06d2d037f1be1ece1591196ebe0f12e2a8"
+    },
+    {
+      "path": "media/decoded-side-witness-05x.png",
+      "sha256": "e91def6e29214bfc3e3b495e8bb29b919394074767737e26f0ed20a927a48720"
+    },
+    {
+      "path": "media/exact-time-stills.png",
+      "sha256": "2fcf16e0c2d4a40d89599505a3f37b09d56d3617a0ee457575a56c59b33cc5cd"
+    },
+    {
+      "path": "media/decoded-threequarter-sequence.png",
+      "sha256": "504a3059533acda38c251af83ec0db245fb1e5934ffe6f0fe2fb3a71a00e13c0"
+    }
+  ],
+  "observations": [
+    "Full-resolution half-speed three-quarter burst sample shows a cyan/white flash at each cannon muzzle. The muzzle is attached to each forearm, with no detached flash visible in this sample.",
+    "Full-resolution side witness shows a more upright full-body diagnostic on the left and a bent-leg base trajectory on the masked right. Its numerical right-foot values are -6.012151 mm and +32.449849 mm; pixels alone do not establish floor penetration depth.",
+    "The 14-still sheet shows overlay entry, firing, recoil, flash shutdown and overlay exit. The flash is absent at the labeled fire-before and flash-end exact samples, present in firing samples, and both panels return to the same standing end pose.",
+    "The 16-frame decoded half-speed sheet shows a coherent ordered arm raise, muzzle burst, recoil and arm lowering at the selected frames; no detached limb, grossly collapsed joint or cannon passing through the torso is apparent in these samples.",
+    "Character silhouette and teal/off-white armor remain consistent between panels. These views are a technical prototype review and do not establish concept fidelity or final art quality."
+  ],
+  "limits": [
+    "Finite samples only: 14 exact-time stills, 16 decoded half-speed frames, two full-resolution decoded images inspected.",
+    "Not continuous animation smoothness, collision/contact certification, whole-state cancellation, runtime/controller/projectile behavior or G1 approval.",
+    "The 1x witness decode is +8.333333 ms from the separate exact-time witness; decoded comparisons are lossy and time-quantized.",
+    "Default phase .6, fade .36, quintic, retimed base, trigger .24 only. No new source asset or provider job was created."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "DRAFT_REVIEW_ONLY",
+  "threeRevision": "170",
+  "sourceRelative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "vfxRelative": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+  "vfxSha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+  "weightHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs",
+  "weightHelperSha256": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+  "baseClip": "Run",
+  "basePhaseSeconds": 0.12,
+  "overlayFadeInSeconds": 0.06,
+  "overlayFadeOutSeconds": 0.08,
+  "rotationMask": [
+    "ArmR.quaternion",
+    "ForearmR.quaternion"
+  ],
+  "limits": [
+    "Sequential OWR fallback after agent workspace credit error; independent review NOT VERIFIED",
+    "Carry only overlapping Shoot interruptions, initially unchanged native66 playback",
+    "Restore native quaternions before next character update to avoid PropertyMixer cached-write feedback",
+    "Only sampled pose continuity at cuts, no velocity/C1/art/contact/aim/game-policy claim",
+    "One character+one effect mixer/session; sourceburst .20 differs runtimecue .09; no production integration"
+  ],
+  "bridgeDurationSeconds": 0.12,
+  "baselineHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/single-rig-overlay-session.mjs",
+  "baselineHelperSha256": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9"
+}

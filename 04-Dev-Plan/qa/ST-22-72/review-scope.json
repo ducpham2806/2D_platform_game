@@ -1,0 +1,17 @@
+{
+  "status": "DRAFT_SELF_VERIFIED_INDEPENDENT_REVIEW_NOT_VERIFIED",
+  "baseCommit": "cb18289e0908a8d075a84998b1623ae421a4f365",
+  "deliverable": "Native model actual/native +Y2m guide overlay preview and reproducible raw/encoded evidence",
+  "newMotionOrProfileDecisionOrRuntime": false,
+  "renderRowsPerVariant": 81,
+  "liveRowsPerVariant": 74,
+  "selfAuditGroups": 9,
+  "encodedComparisons": 12,
+  "retainedPNGs": 11,
+  "retainedMP4s": 3,
+  "protectedFiles": 182,
+  "protectedGitRoots": 6,
+  "independentReview": "NOT_VERIFIED_AGENT_CREDIT_LAST_KNOWN_FROM71",
+  "providerGenerationOrPurchases": false,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

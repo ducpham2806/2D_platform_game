@@ -1,0 +1,10 @@
+{
+  "observedAt": "2026-12-11T08:04:40.665728+00:00",
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "result": "curl exit7/connectionrefused/HTTP000",
+  "tripoLoginCreditsJobs": "NOT_VERIFIED",
+  "activationRetry": false,
+  "jobSubmitted": false,
+  "balanceRefillPurchase": false,
+  "independentWork": "Draft concept-to-model observation packet from existing local source76/GLB"
+}

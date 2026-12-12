@@ -1,0 +1,97 @@
+{
+  "status": "CAPTURED_ACTUAL_R170_PAIRED_SCENE_DRAFT",
+  "assetSha256": "6134a5ea96409051258977dab243c29a1d17f698e96eb3addf56df3256f12f5d",
+  "referenceSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "frames": [
+    {
+      "name": "baseline-worst-row03",
+      "png": "baseline-worst-row03.png",
+      "sha256": "f121ba651c4b339d8b4b4f871a239e8d490347120a737d82619656918a07788b",
+      "seconds": 0.06499999761581421,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "Shoot"
+        ],
+        [
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "cameraPosition": [
+        0.4894987503756695,
+        1.4421663655920751,
+        3.7504909890211726
+      ],
+      "center": [
+        0.03925127954210872,
+        0.9168776496195874,
+        -0.0015712679251669581
+      ],
+      "bounds": [
+        [
+          -1.486497299512377,
+          -3.0415982294111357e-7,
+          -0.49881006352671287
+        ],
+        [
+          1.5649998585965945,
+          1.8337556033989977,
+          0.49566752767637895
+        ]
+      ]
+    },
+    {
+      "name": "explicit84-clock",
+      "png": "explicit84-clock.png",
+      "sha256": "d790ac401a6a631cc5b3783cd940ea8c455d3f86b92bb6675b0dd680b02f105e",
+      "seconds": 0.08823529879252116,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "Shoot"
+        ],
+        [
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "cameraPosition": [
+        0.4674046683841181,
+        1.4360796130472,
+        4.076196188455903
+      ],
+      "center": [
+        0.007907737497893308,
+        0.8999998603466042,
+        0.24705509773736284
+      ],
+      "bounds": [
+        [
+          -1.549184383600808,
+          -3.0415982294111357e-7,
+          -0.14699999513566916
+        ],
+        [
+          1.5649998585965945,
+          1.8000000248530312,
+          0.6411101906103949
+        ]
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "browser": "156.0.8078.79",
+  "headless": true,
+  "softwareRendererRequested": true,
+  "artHumanG1Approval": false,
+  "limits": "Technical screenshot only; no performance/PBR/quality approval or imagebyteidentityacrossGPUs"
+}

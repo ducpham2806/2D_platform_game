@@ -1,0 +1,8 @@
+{
+  "status": "READ_ONLY_METHOD_PRESERVATION_PASS",
+  "guardedFiles": 62,
+  "changedFiles": [],
+  "includes": "All 60 files under immutable QA84 plus source GLB and saved blend",
+  "baselineSha256": "56a173c0fbc9c42a1072670ba9b51bfb1cfd14994918ea80e69c4712bd651bd4",
+  "reviewerProductWrites": false
+}

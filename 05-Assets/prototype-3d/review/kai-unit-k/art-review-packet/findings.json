@@ -1,0 +1,423 @@
+{
+  "schema": "ST77_DRAFT_ART_FINDINGS_V1",
+  "status": "DRAFT_OBSERVATION_NOT_APPROVAL",
+  "author": "art_packet_worker77 / AI evidence Worker",
+  "humanFeedbackCollected": false,
+  "modelArtAccepted": false,
+  "profileWinnerSelected": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "baseCommit": "ff92f5219bb42062430d76031bb73011802044d6",
+  "primarySelectedConcept": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+    "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+    "region": "Hai toàn thân và hai ô cận mũ/pháo, concept chọn03/12/2026",
+    "role": "PRIMARY_SELECTED_CONCEPT"
+  },
+  "auxiliaryViews": [
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png",
+      "sha256": "d26845bf57bd6428f66312f79e2cc22c2c2cf990ce60cac2ca0029da3bc75756",
+      "region": "front",
+      "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-left.png",
+      "sha256": "045470d0ef35a8fb1e989d2673223dc3ee0036d406db02c156c253f5ae54be54",
+      "region": "left",
+      "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-back.png",
+      "sha256": "c218e1992e4af823de9293fb79134de738681e9da657032af8f3fd9b610f6365",
+      "region": "back",
+      "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-right.png",
+      "sha256": "be3c1063689fd4da22a47b9bc9dd379748648f16f9fb8a2a97c7d30b4802447a",
+      "region": "right",
+      "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+    }
+  ],
+  "comparisonContext": {
+    "model": "Unit-K-Land-Plant-draft.glb",
+    "captureFrame": 0,
+    "timelineSeconds": 0,
+    "sourceRunPhaseSeconds": 0.12,
+    "scenario": "manual-pause-fx",
+    "zoom": 1,
+    "guides": false,
+    "lighting": "Frozen source76 fixed scene lights,notconceptlighting",
+    "pose": "Run sample,notneutralTpose",
+    "pairedVariants": "Same raw pose atframe0;notbridgecomparisonorwinner"
+  },
+  "counts": {
+    "records": 8,
+    "draftObservations": 6,
+    "notVerified": 2,
+    "humanArtApprovals": 0
+  },
+  "findings": [
+    {
+      "id": "ART77-01",
+      "title": "Mảng mũ và đường tối giữa đỉnh",
+      "status": "DRAFT_OBSERVATION_NOT_APPROVAL",
+      "author": "AI_WORKER_DRAFT_NOT_HUMAN_FEEDBACK",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "region": "Ô cận mũ phía trên bên phải: mảng giáp sáng, đường chia panel và đỉnh mũ",
+          "role": "PRIMARY_SELECTED_CONCEPT"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png",
+          "sha256": "d26845bf57bd6428f66312f79e2cc22c2c2cf990ce60cac2ca0029da3bc75756",
+          "region": "Đỉnh mũ nhìn trước",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "path": "captures/helmet-detail.png",
+          "sha256": "d467a663e8bfaa5f8ee6c1141e7b3ff53771dd24c377f27619add631090aa0d0",
+          "cameraId": "helmet-detail",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Đỉnh và mặt trước mũ"
+        }
+      ],
+      "visibleObservation": "Render cận cho thấy các mặt giáp sáng đa giác và một đường tối dọc giữa đỉnh; ảnh concept cũng có các đường chia mảng trên mũ.",
+      "draftInterpretationOrQuestion": "Mức độ nhấn đường giữa và nhịp gập panel trong bản nháp có phải sắc thái người duyệt muốn giữ? Đây là câu hỏi tạo hình, chưa gọi đường tối là lỗ hoặc mesh hỏng.",
+      "observationConfidence": "HIGH_VISIBLE_FEATURE",
+      "limits": [
+        "Góc/ánh sáng và tư thế đầu khác ảnh concept",
+        "Screenshot không chứng minh manifold, khe hở hoặc topology lỗi"
+      ],
+      "nextReviewAction": "Người duyệt mở ảnh cận mũ cùng ô concept, chốt đường chia mảng; chỉ yêu cầu kiểm topology trong DCC nếu nghi vấn còn tồn tại.",
+      "artAcceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "ART77-02",
+      "title": "Dải visor sáng trên mặt tối",
+      "status": "DRAFT_OBSERVATION_NOT_APPROVAL",
+      "author": "AI_WORKER_DRAFT_NOT_HUMAN_FEEDBACK",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "region": "Ô cận mũ: dải visor cyan gấp khúc trên mặt petrol",
+          "role": "PRIMARY_SELECTED_CONCEPT"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png",
+          "sha256": "d26845bf57bd6428f66312f79e2cc22c2c2cf990ce60cac2ca0029da3bc75756",
+          "region": "Visor nhìn trước",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "path": "captures/helmet-detail.png",
+          "sha256": "d467a663e8bfaa5f8ee6c1141e7b3ff53771dd24c377f27619add631090aa0d0",
+          "cameraId": "helmet-detail",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Visor và phần mặt dưới"
+        }
+      ],
+      "visibleObservation": "Một dải sáng gấp khúc chạy ngang mặt tối hiện rõ trong render; concept dùng một dải cyan tạo nét chữ V ở mặt trước.",
+      "draftInterpretationOrQuestion": "Cần người duyệt chốt độ gập và độ đọc của dải visor ở bản nháp; chưa khẳng định độ dày hoặc độ bão hòa khớp concept.",
+      "observationConfidence": "HIGH_VISIBLE_FEATURE",
+      "limits": [
+        "Tone mapping/exposure và ánh sáng ảnh concept khác nhau",
+        "Không đo pixel, mã màu hoặc tỉ lệ dải trên hai ảnh"
+      ],
+      "nextReviewAction": "So cận visor với concept chính, ghi nhận mức độ nhận diện mong muốn; kiểm lại dưới ánh sáng dự kiến trong game khi tới bước nhập asset.",
+      "artAcceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "ART77-03",
+      "title": "Vai bất đối xứng ở phía có bàn tay",
+      "status": "DRAFT_OBSERVATION_NOT_APPROVAL",
+      "author": "AI_WORKER_DRAFT_NOT_HUMAN_FEEDBACK",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "region": "Toàn thân trước: vai trái sáng lớn, đối diện vai petrol phía pháo",
+          "role": "PRIMARY_SELECTED_CONCEPT"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-left.png",
+          "sha256": "045470d0ef35a8fb1e989d2673223dc3ee0036d406db02c156c253f5ae54be54",
+          "region": "Vai sáng nhìn bên của nhân vật",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "path": "captures/front-z-plus.png",
+          "sha256": "2e37e6424d7cf87793aa35097e461e672bd262599946e61826c4c723f7057dd9",
+          "cameraId": "front-z-plus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Hai vai và ngực"
+        },
+        {
+          "path": "captures/helmet-detail.png",
+          "sha256": "d467a663e8bfaa5f8ee6c1141e7b3ff53771dd24c377f27619add631090aa0d0",
+          "cameraId": "helmet-detail",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Vai sáng bên phải ảnh, vai petrol bên trái ảnh"
+        }
+      ],
+      "visibleObservation": "Trong góc trước/cận, mảng vai sáng phía có bàn tay tách biệt với mảng vai petrol phía pháo; hai vai không đối xứng màu và hình. Concept chính có cùng dấu hiệu vai trái sáng nổi bật.",
+      "draftInterpretationOrQuestion": "Dấu hiệu bất đối xứng đã nhìn thấy; độ vươn, bo mép và mối nối vai-ngực vẫn là quyết định art của người duyệt.",
+      "observationConfidence": "HIGH_VISIBLE_FEATURE",
+      "limits": [
+        "Tay đang ở pha Run, không cùng tư thế tay với concept",
+        "Không dùng chiều rộng screenshot để kết luận tỉ lệ vai chuẩn"
+      ],
+      "nextReviewAction": "Người duyệt xác nhận ngôn ngữ mảng vai và độ vươn ở tư thế trung tính trước khi đặt yêu cầu chỉnh mesh.",
+      "artAcceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "ART77-04",
+      "title": "Vỏ pháo, khe dọc và miệng nòng",
+      "status": "DRAFT_OBSERVATION_NOT_APPROVAL",
+      "author": "AI_WORKER_DRAFT_NOT_HUMAN_FEEDBACK",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "region": "Ô cận pháo dưới bên phải: vỏ sáng, khe tối dọc, miệng tối viền cyan",
+          "role": "PRIMARY_SELECTED_CONCEPT"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-right.png",
+          "sha256": "be3c1063689fd4da22a47b9bc9dd379748648f16f9fb8a2a97c7d30b4802447a",
+          "region": "Pháo tay nhìn bên",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "path": "captures/cannon-detail.png",
+          "sha256": "d63794b2fdf593d5dea34e60c627a75242df694f638c018f16bbec9479448b31",
+          "cameraId": "cannon-detail",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Vỏ ngoài và mặt miệng nòng"
+        },
+        {
+          "path": "captures/side-x-minus.png",
+          "sha256": "87ac31eaa7931156c894f44fee4387e1eb6f2da3add1f9b37612c4df6aeb71d8",
+          "cameraId": "side-x-minus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Silhouette phía có pháo"
+        }
+      ],
+      "visibleObservation": "Góc cận nhìn từ ngoài/bên dưới cho thấy vỏ sáng dạng khối, các khe tối dọc và mặt miệng tối với viền sáng; những nhóm chi tiết này cũng có trong concept.",
+      "draftInterpretationOrQuestion": "Cần chốt độ vát, độ nổi khe và hình miệng nòng; không gắn số khe hay kích thước chuẩn từ ảnh.",
+      "observationConfidence": "HIGH_VISIBLE_FEATURE",
+      "limits": [
+        "Cận cảnh cố ý cắt thân và không là hình chiếu kỹ thuật",
+        "Không suy độ sâu nòng, tính kín mesh hoặc hướng bắn gameplay từ ảnh"
+      ],
+      "nextReviewAction": "Người duyệt mở concept cận pháo và render cận, ghi các cạnh/miệng cần ưu tiên; khi có model ứng viên mới phải đo lại socket theo hợp đồng nhập.",
+      "artAcceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "ART77-05",
+      "title": "Nhóm màu và bề mặt vật liệu nháp",
+      "status": "DRAFT_OBSERVATION_NOT_APPROVAL",
+      "author": "AI_WORKER_DRAFT_NOT_HUMAN_FEEDBACK",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "region": "Toàn thân và hai ô cận: giáp sáng/petrol, khớp tối, điểm sáng cyan và khóa vàng",
+          "role": "PRIMARY_SELECTED_CONCEPT"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "path": "captures/front-z-plus.png",
+          "sha256": "2e37e6424d7cf87793aa35097e461e672bd262599946e61826c4c723f7057dd9",
+          "cameraId": "front-z-plus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Các mảng màu toàn thân"
+        },
+        {
+          "path": "captures/cannon-detail.png",
+          "sha256": "d63794b2fdf593d5dea34e60c627a75242df694f638c018f16bbec9479448b31",
+          "cameraId": "cannon-detail",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Mảng vỏ sáng, phần petrol và khóa màu ấm"
+        }
+      ],
+      "visibleObservation": "Render có các mảng giáp sáng, petrol tối, khớp tối và điểm sáng nhỏ; concept cũng dùng các nhóm màu này. Các mặt đa giác lớn đọc rõ trong render cận.",
+      "draftInterpretationOrQuestion": "Đây là nhận diện nhóm màu, chưa là khớp palette/PBR hoặc mức hoàn thiện bề mặt được duyệt. Inventory ghi 0 texture/images và 6 material records, chỉ là dữ liệu file.",
+      "observationConfidence": "HIGH_VISIBLE_FEATURE",
+      "limits": [
+        "Ánh sáng cố định, ACES/exposure và nền khác concept",
+        "Không lấy tên material làm bằng chứng màu nhìn thấy, không so hex/roughness với ảnh concept",
+        "0 texture/images không tự chứng minh thiếu chi tiết hình học hoặc yêu cầu phải thêm texture"
+      ],
+      "nextReviewAction": "Người duyệt chọn mức chi tiết bề mặt phù hợp bản nháp; ghi rõ trước khi yêu cầu texture/PBR cho ứng viên mới.",
+      "artAcceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "ART77-06",
+      "title": "Chi tiết bàn tay trái",
+      "status": "NOT_VERIFIED",
+      "author": "AI_WORKER_DRAFT_NOT_HUMAN_FEEDBACK",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "region": "Bàn tay ở tay không gắn pháo trong toàn thân trước/sau",
+          "role": "PRIMARY_SELECTED_CONCEPT"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-left.png",
+          "sha256": "045470d0ef35a8fb1e989d2673223dc3ee0036d406db02c156c253f5ae54be54",
+          "region": "Bàn tay trong ảnh bên",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "path": "captures/front-z-plus.png",
+          "sha256": "2e37e6424d7cf87793aa35097e461e672bd262599946e61826c4c723f7057dd9",
+          "cameraId": "front-z-plus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Bàn tay phía phải ảnh"
+        },
+        {
+          "path": "captures/side-x-plus.png",
+          "sha256": "eb4fee57af8c6664fb73c5cdf55da4e4350361c8eb1dcdd08ea498ebf80999c1",
+          "cameraId": "side-x-plus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Đầu tay và vùng bị gối/tay che một phần"
+        }
+      ],
+      "visibleObservation": "Có silhouette bàn tay ở tay không gắn pháo trong góc trước/bên, nhưng kích thước trong góc toàn thân và tư thế co tay không đủ đọc rõ từng phần ngón.",
+      "draftInterpretationOrQuestion": "Chưa xác minh hình/ngón, độ tách ngón hoặc articulation của bàn tay; không suy từ số bone.",
+      "observationConfidence": "INSUFFICIENT_FOR_REQUESTED_DETAIL",
+      "limits": [
+        "Không có preset cận bàn tay trong bộ sáu góc này",
+        "13 skin joints không chứng minh số ngón hoặc chất lượng skin tay"
+      ],
+      "nextReviewAction": "Khi người duyệt cần quyết định bàn tay, mở nguồn trong DCC hoặc yêu cầu ảnh cận riêng ở tư thế trung tính; chưa tự thêm yêu cầu số bone/ngón.",
+      "artAcceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "ART77-07",
+      "title": "Độ gọn thân và tỉ lệ toàn thân",
+      "status": "NOT_VERIFIED",
+      "author": "AI_WORKER_DRAFT_NOT_HUMAN_FEEDBACK",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "region": "Hai hình toàn thân trước/sau ở tư thế đứng",
+          "role": "PRIMARY_SELECTED_CONCEPT"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png",
+          "sha256": "d26845bf57bd6428f66312f79e2cc22c2c2cf990ce60cac2ca0029da3bc75756",
+          "region": "Toàn thân nhìn trước đứng tương đối thẳng",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "path": "captures/front-z-plus.png",
+          "sha256": "2e37e6424d7cf87793aa35097e461e672bd262599946e61826c4c723f7057dd9",
+          "cameraId": "front-z-plus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Toàn thân ở pha Run"
+        },
+        {
+          "path": "captures/side-x-plus.png",
+          "sha256": "eb4fee57af8c6664fb73c5cdf55da4e4350361c8eb1dcdd08ea498ebf80999c1",
+          "cameraId": "side-x-plus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Chân co và tay gập ở pha Run"
+        },
+        {
+          "path": "captures/side-x-minus.png",
+          "sha256": "87ac31eaa7931156c894f44fee4387e1eb6f2da3add1f9b37612c4df6aeb71d8",
+          "cameraId": "side-x-minus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Silhouette Run từ bên đối diện"
+        }
+      ],
+      "visibleObservation": "Model render ở pha Run với một chân nâng và tay gập; concept/ảnh phụ là tư thế đứng khác. Thân và chân đều hiện trong các góc toàn thân này.",
+      "draftInterpretationOrQuestion": "Chưa kết luận tiêu chí thân gọn hoặc tỉ lệ đầu/thân/tay chân khớp concept từ hai bộ ảnh khác pose/camera.",
+      "observationConfidence": "INSUFFICIENT_FOR_REQUESTED_DETAIL",
+      "limits": [
+        "Frame0 của timeline có Run source phase0,12, không phải neutral/T-pose",
+        "Không đo IoU, tỉ lệ pixel hoặc chiều rộng silhouette giữa các ảnh"
+      ],
+      "nextReviewAction": "Thu góc trung tính/cùng chuẩn camera của model ứng viên để người duyệt chốt độ gọn; không dùng pose Run hiện tại làm ngưỡng hình thể.",
+      "artAcceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "ART77-08",
+      "title": "Mảng lưng và giới hạn đọc mặt sau",
+      "status": "DRAFT_OBSERVATION_NOT_APPROVAL",
+      "author": "AI_WORKER_DRAFT_NOT_HUMAN_FEEDBACK",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "region": "Toàn thân sau: mảng giáp sáng trên lưng và các mảng petrol",
+          "role": "PRIMARY_SELECTED_CONCEPT"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-back.png",
+          "sha256": "c218e1992e4af823de9293fb79134de738681e9da657032af8f3fd9b610f6365",
+          "region": "Vai/lưng/đai phía sau",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "path": "captures/back-z-minus.png",
+          "sha256": "00d37f520010197561796448ba1271d0810b3ff8e5003829a605c9e0802cfdad",
+          "cameraId": "back-z-minus",
+          "frame": 0,
+          "zoom": 1,
+          "region": "Vai, lưng và đai ở ánh sáng nguồn cố định"
+        }
+      ],
+      "visibleObservation": "Góc sau render cho thấy mảng sáng dạng V ở trên lưng và các mảng tối phía dưới; vùng lưng/khớp sau tối hơn phía trước dưới cùng ánh sáng cố định. Concept sau cũng có mảng sáng trên lưng.",
+      "draftInterpretationOrQuestion": "Có thể ghi dấu hiệu phân mảng lưng, nhưng chưa đánh giá đủ độ chia panel, màu hoặc bề mặt ở vùng tối.",
+      "observationConfidence": "HIGH_VISIBLE_FEATURE",
+      "limits": [
+        "Không xoay ánh sáng theo camera",
+        "Góc sau tối không tự chứng minh material sai hoặc thiếu mesh"
+      ],
+      "nextReviewAction": "Người duyệt đối chiếu dấu hiệu mảng lưng trước; nếu cần duyệt chi tiết vùng tối, yêu cầu kiểm dưới ánh sáng kiểm nhập phù hợp, chưa đổi material chỉ từ capture này.",
+      "artAcceptance": "NOT_VERIFIED"
+    }
+  ],
+  "globalLimits": [
+    "AI image observations and questions are not human feedback or quality acceptance",
+    "Generated auxiliary views do not establish one coherent mesh or invariant dimensions",
+    "No new mesh/material/clip/VFX/helper/runtime/provider job or purchase",
+    "Inventory name coverage and capture validity do not replace asset gate or G1"
+  ]
+}

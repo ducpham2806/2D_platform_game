@@ -1,0 +1,608 @@
+{
+  "schema": "ST77_FACTUAL_GLB_INVENTORY_V1",
+  "status": "FACT_INVENTORY_NOT_ASSET_APPROVAL",
+  "source": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "bytes": 891460
+  },
+  "glbVersion": 2,
+  "embeddedBufferCount": 1,
+  "rawGltfMeshCount": 1,
+  "rawPrimitiveCount": 6,
+  "primitives": [
+    {
+      "meshIndex": 0,
+      "primitiveIndex": 0,
+      "mode": 4,
+      "positionVertices": 2158,
+      "indexCount": 3420,
+      "triangleCount": 1140,
+      "materialIndex": 0
+    },
+    {
+      "meshIndex": 0,
+      "primitiveIndex": 1,
+      "mode": 4,
+      "positionVertices": 1800,
+      "indexCount": 2958,
+      "triangleCount": 986,
+      "materialIndex": 1
+    },
+    {
+      "meshIndex": 0,
+      "primitiveIndex": 2,
+      "mode": 4,
+      "positionVertices": 1758,
+      "indexCount": 2820,
+      "triangleCount": 940,
+      "materialIndex": 2
+    },
+    {
+      "meshIndex": 0,
+      "primitiveIndex": 3,
+      "mode": 4,
+      "positionVertices": 644,
+      "indexCount": 942,
+      "triangleCount": 314,
+      "materialIndex": 3
+    },
+    {
+      "meshIndex": 0,
+      "primitiveIndex": 4,
+      "mode": 4,
+      "positionVertices": 280,
+      "indexCount": 474,
+      "triangleCount": 158,
+      "materialIndex": 4
+    },
+    {
+      "meshIndex": 0,
+      "primitiveIndex": 5,
+      "mode": 4,
+      "positionVertices": 192,
+      "indexCount": 264,
+      "triangleCount": 88,
+      "materialIndex": 5
+    }
+  ],
+  "loaderSkinnedMeshes": [
+    {
+      "name": "Elbow_joint001",
+      "vertices": 2158,
+      "skeletonJointCount": 13
+    },
+    {
+      "name": "Elbow_joint001_1",
+      "vertices": 1800,
+      "skeletonJointCount": 13
+    },
+    {
+      "name": "Elbow_joint001_2",
+      "vertices": 1758,
+      "skeletonJointCount": 13
+    },
+    {
+      "name": "Elbow_joint001_3",
+      "vertices": 644,
+      "skeletonJointCount": 13
+    },
+    {
+      "name": "Elbow_joint001_4",
+      "vertices": 280,
+      "skeletonJointCount": 13
+    },
+    {
+      "name": "Elbow_joint001_5",
+      "vertices": 192,
+      "skeletonJointCount": 13
+    }
+  ],
+  "positionVerticesAcrossPrimitives": 6832,
+  "triangleCount": 3626,
+  "skinJointNamesRaw": [
+    "Pelvis",
+    "Spine",
+    "Helmet",
+    "Arm.R",
+    "Forearm.R",
+    "Arm.L",
+    "Forearm.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L"
+  ],
+  "loaderBoneNamesSanitized": [
+    "Pelvis",
+    "Spine",
+    "Helmet",
+    "ArmR",
+    "ForearmR",
+    "ArmL",
+    "ForearmL",
+    "ThighR",
+    "ShinR",
+    "FootR",
+    "ThighL",
+    "ShinL",
+    "FootL"
+  ],
+  "rawNodeCount": 17,
+  "socket": {
+    "rawNode": "Muzzle",
+    "rawParent": "Forearm.R",
+    "loaderNode": "Muzzle",
+    "loaderParent": "ForearmR",
+    "rawTranslation": [
+      -3.725290298461914e-9,
+      0.4269997477531433,
+      -5.960464477539063e-8
+    ],
+    "sourceAxisAnnotation": {
+      "axis": "+Y_LOCAL",
+      "basis": "Frozen observer71 measures Muzzle local +Y, source socket convention; not a new runtime axis rule",
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs",
+      "sha256": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc"
+    }
+  },
+  "clips": [
+    {
+      "name": "Pose_Check",
+      "durationSeconds": 1.5,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "Run",
+      "durationSeconds": 0.6000000238418579,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "Jump",
+      "durationSeconds": 0.23333333432674408,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "Dash",
+      "durationSeconds": 0.20000000298023224,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "DashToIdle",
+      "durationSeconds": 0.2666666805744171,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "Idle",
+      "durationSeconds": 1.2000000476837158,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "DashToFall",
+      "durationSeconds": 0.21666666865348816,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "AirLand",
+      "durationSeconds": 0.30000001192092896,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "Shoot",
+      "durationSeconds": 0.6000000238418579,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "Fall",
+      "durationSeconds": 0.800000011920929,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    },
+    {
+      "name": "Land",
+      "durationSeconds": 0.6000000238418579,
+      "firstKeySeconds": 0,
+      "channels": 39,
+      "samplers": 39,
+      "targetPaths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targetNodeNames": [
+        "Arm.L",
+        "Arm.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Helmet",
+        "Pelvis",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R"
+      ]
+    }
+  ],
+  "totalClipCount": 11,
+  "requiredRuntimeNamesReference": {
+    "names": [
+      "Idle",
+      "Run",
+      "Jump",
+      "Fall",
+      "Land",
+      "Dash",
+      "Shoot"
+    ],
+    "source": "canvas/documents/unit-k-production.md at ff92f5219bb42062430d76031bb73011802044d6",
+    "present": [
+      "Idle",
+      "Run",
+      "Jump",
+      "Fall",
+      "Land",
+      "Dash",
+      "Shoot"
+    ],
+    "missing": [],
+    "note": "Name membership only;11 total clips including4 auxiliaries. Not clip quality, skin validation or runtime asset gate acceptance."
+  },
+  "materials": [
+    {
+      "index": 0,
+      "name": "Graphite | flexible joint",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.024000000208616257,
+          0.026000000536441803,
+          0.032999999821186066,
+          1
+        ],
+        "metallicFactor": 0.17000000178813934,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    },
+    {
+      "index": 1,
+      "name": "Petrol | enamel",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0430000014603138,
+          0.09399999678134918,
+          0.10199999809265137,
+          1
+        ],
+        "metallicFactor": 0.4399999976158142,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    },
+    {
+      "index": 2,
+      "name": "Porcelain | warm satin",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7799999713897705,
+          0.7200000286102295,
+          0.6399999856948853,
+          1
+        ],
+        "metallicFactor": 0.2800000011920929,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    },
+    {
+      "index": 3,
+      "name": "Ice | optical core",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.017999999225139618,
+          0.8199999928474426,
+          0.9800000190734863,
+          1
+        ],
+        "metallicFactor": 0.20000000298023224,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0.018367345790622755,
+        0.8367346702938728,
+        1
+      ],
+      "extensions": {
+        "KHR_materials_emissive_strength": {
+          "emissiveStrength": 1.9600000381469727
+        }
+      }
+    },
+    {
+      "index": 4,
+      "name": "Recess | carbon",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.00800000037997961,
+          0.017000000923871994,
+          0.020999999716877937,
+          1
+        ],
+        "metallicFactor": 0.2199999988079071,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    },
+    {
+      "index": 5,
+      "name": "Amber | latch",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.949999988079071,
+          0.4000000059604645,
+          0.05999999865889549,
+          1
+        ],
+        "metallicFactor": 0.5400000214576721,
+        "roughnessFactor": 0.3799999952316284
+      },
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {}
+    }
+  ],
+  "textureCount": 0,
+  "imageCount": 0,
+  "limitations": [
+    "6 Three SkinnedMeshes are loader render units; raw glTF has1 mesh and6 primitives",
+    "13 skin joints do not establish finger count or articulation",
+    "Material names/numeric factors are file facts, not a concept palette or PBR match",
+    "No topology/contact/animation quality/art/runtime/G1 acceptance"
+  ]
+}

@@ -97,9 +97,13 @@ Bảng âm có nút −/+ theo `config.sliderSteps`, chặn ở 0/max và giữ 
 
 ## Hợp đồng model trước build
 
+OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, chạy npm trong `game/`. `ohmygame-playtest.ts` cài snapshot khi URL có `ohmygamePlaytest=1`; đọc world hiện hành qua getter, sao chép dữ liệu và không cung cấp mutation. Smoke tám ca kiểm bridge gray và sự vắng mặt ở URL thường. `studio:check` dùng validator từ upstream đã ghim để kiểm project, preview và canvas. Canvas Kai lưu tham chiếu và VFX nháp, hai node Tripo chưa tạo mesh/rig/clip. [ST-22-45](../04-Dev-Plan/qa/ST-22-45/README.md) kiểm lắp VFX trên rig phục hồi trong cảnh riêng; Muzzle +Y cần wrapper đổi trục, không thay runtime. [Bàn giao ST-21-02c](../04-Dev-Plan/qa/ST-21-02c/README.md).
+
 `npm run assets-check` đối chiếu năm GLB/manifest bằng Node, kiểm cấu trúc embedded/indexed, số liệu/hash, clip/socket, module reachable, pivot đúng cha và material thực sự được dùng. `npm run assets-test` có fixture lỗi và đối chiếu hợp đồng với consumer TypeScript; CI chạy cả hai trước build. Không thay cho DCC/GLTFLoader/Khronos Validator hoặc duyệt tạo hình. [ST-22-33](../04-Dev-Plan/qa/ST-22-33/README.md).
 
 ## Phạm vi đã kiểm
+
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST99](../04-Dev-Plan/qa/ST-22-99/README.md) kiểm GLB Jump nháp tại 90 thời điểm, gốc Muzzle giữ nguyên. [ST100](../04-Dev-Plan/qa/ST-22-100/README.md) thử Land Arm.L khóa 31–38 trong bộ nhớ. Tiếp theo kiểm mesh và Muzzle. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

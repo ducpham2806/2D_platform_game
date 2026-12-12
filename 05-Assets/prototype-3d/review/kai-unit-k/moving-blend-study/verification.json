@@ -1,0 +1,45 @@
+{
+  "status": "PASS_REPRODUCIBILITY_AND_PREWRITE_GUARDS",
+  "checks": [
+    {
+      "name": "Two byte-exact audit/CSV reproductions",
+      "passed": true,
+      "sha256": "f79440aad92f0826580cddb847c8605876fd9e24b92b94b0b0a3f04811b05ead"
+    },
+    {
+      "name": "Repository root rejected",
+      "passed": true
+    },
+    {
+      "name": "Repository nested output rejected",
+      "passed": true
+    },
+    {
+      "name": "Filesystem root rejected",
+      "passed": true
+    },
+    {
+      "name": "Directory symlink into repository rejected",
+      "passed": true
+    },
+    {
+      "name": "Output file symlink into source rejected",
+      "passed": true
+    },
+    {
+      "name": "Dangling output file symlink rejected",
+      "passed": true
+    },
+    {
+      "name": "Changed frozen controls rejected",
+      "passed": true
+    },
+    {
+      "name": "Changed frozen helper rejected",
+      "passed": true
+    }
+  ],
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceAfterSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "limits": "This verifies reproducible diagnostics/input protection, not eightoverspillcasesacceptance or art/contact/G1."
+}

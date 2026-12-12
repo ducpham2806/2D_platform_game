@@ -1,0 +1,36 @@
+{
+  "story": "ST-22-76",
+  "status": "COMPLETE_FINITE_REVIEW_ASSETS_DRAFT",
+  "baseCommit": "79582abda3b6587b998021101fed5fe0a5c09623",
+  "scope": "Separate inspection camera extension of frozen75; no source model/clip/VFX/helper/runtime/profile choice",
+  "engine": "Three.js0.170.0/Vite8.3.5",
+  "upstreamOhMyGame": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "OWR": {
+    "orchestrator": "root",
+    "worker": "inspection_worker76",
+    "reviewer": "inspection_reviewer76"
+  },
+  "writeSets": {
+    "worker": [
+      "/workspace/work/unit-k-inspection76-worker ONLY; repo readonly"
+    ],
+    "reviewer": [
+      "separate scratch ONLY; repo/product readonly"
+    ],
+    "root": [
+      "QA76/story76/docs/appendcanvas/newsourceintegration"
+    ]
+  },
+  "g1": "OPEN_NOT_ACCEPTED",
+  "providerJobOrPurchase": false,
+  "workerSelfGroups": 13,
+  "independentPASS": 18,
+  "independentTechnical": 17,
+  "independentVisual": 1,
+  "needsWork": 0,
+  "notVerifiedScopes": 2,
+  "reviewerInputPins": 39,
+  "reviewerBundleFiles": 21,
+  "sourceFiles": 9,
+  "parentReproducedByteIdenticalOutputs": 4
+}

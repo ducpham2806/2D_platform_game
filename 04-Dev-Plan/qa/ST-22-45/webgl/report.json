@@ -1,0 +1,133 @@
+{
+  "scope": "Local standalone Three.js r170 fit-study render; not game VFX integration or performance measurement.",
+  "errors": [],
+  "samples": [
+    {
+      "clip": "DashWake",
+      "time": 0.07500000298023224,
+      "image": "DashWake-active.png",
+      "rendered": {
+        "render": {
+          "frame": 2,
+          "calls": 24,
+          "triangles": 3900,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 23
+      }
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.30000001192092896,
+      "image": "DashWake-end.png",
+      "rendered": {
+        "render": {
+          "frame": 3,
+          "calls": 24,
+          "triangles": 3900,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 23
+      }
+    },
+    {
+      "clip": "Pose_Check",
+      "time": 0.375,
+      "image": "Pose_Check-active.png",
+      "rendered": {
+        "render": {
+          "frame": 4,
+          "calls": 24,
+          "triangles": 3900,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 23
+      }
+    },
+    {
+      "clip": "Pose_Check",
+      "time": 1.5,
+      "image": "Pose_Check-end.png",
+      "rendered": {
+        "render": {
+          "frame": 5,
+          "calls": 24,
+          "triangles": 3900,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 23
+      }
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.05000000074505806,
+      "image": "MuzzleBurst-active.png",
+      "rendered": {
+        "render": {
+          "frame": 6,
+          "calls": 24,
+          "triangles": 3900,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 23
+      }
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.20000000298023224,
+      "image": "MuzzleBurst-end.png",
+      "rendered": {
+        "render": {
+          "frame": 7,
+          "calls": 24,
+          "triangles": 3900,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 23
+      }
+    }
+  ],
+  "metadata": {
+    "clips": [
+      {
+        "name": "DashWake",
+        "duration": 0.30000001192092896,
+        "tracks": 1
+      },
+      {
+        "name": "Pose_Check",
+        "duration": 1.5,
+        "tracks": 39
+      },
+      {
+        "name": "MuzzleBurst",
+        "duration": 0.20000000298023224,
+        "tracks": 1
+      }
+    ],
+    "bounds": {
+      "min": [
+        -0.6197889135186139,
+        -7.852180493006891e-07,
+        -1.5629166207027927
+      ],
+      "max": [
+        0.4149999619895139,
+        1.7999999950507088,
+        0.6612550392520844
+      ]
+    },
+    "renderer": "WebKit WebGL"
+  },
+  "status": "PASS",
+  "source": {
+    "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "bytes": 441936
+  }
+}

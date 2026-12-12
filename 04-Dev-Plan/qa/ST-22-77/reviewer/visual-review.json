@@ -1,0 +1,45 @@
+{
+  "status": "PASS_BOUNDED_VISUAL_OBSERVATION_AND_DRAFT_CHALLENGE",
+  "groupCount": 1,
+  "openedConceptImages": [
+    "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-left.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-back.png",
+    "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-right.png"
+  ],
+  "openedPacketImages": [
+    "captures/front-z-plus.png",
+    "captures/back-z-minus.png",
+    "captures/side-x-plus.png",
+    "captures/side-x-minus.png",
+    "captures/helmet-detail.png",
+    "captures/cannon-detail.png"
+  ],
+  "openedFreshImages": [
+    "fresh-front-z-plus.png",
+    "fresh-helmet-detail.png",
+    "fresh-cannon-detail.png"
+  ],
+  "imageOpens": 14,
+  "findingReview": "finding-review.json",
+  "findingDisposition": {
+    "supportedDraftVisibleObservations": 6,
+    "appropriateNotVerifiedBoundaries": 2,
+    "semanticRevisionsNeeded": 0,
+    "humanArtApprovals": 0
+  },
+  "observations": [
+    "Helmet/cannon closeviews supportlimited panel/visor/slot/muzzle observations;not hole or dimensions claims",
+    "Pale asymmetrical shoulder and upperbackpanel visible;extent/bevel/color/surface decisions remainforhuman",
+    "Fingerarticulation andneutralproportions unverifiedfromsmall Run-phase captures",
+    "Fresh3screensmatchpacketPNGbytes inthisenvironment andopenedseparately"
+  ],
+  "notVerified": [
+    "Humanart/mesh/skin/animationquality/naturalness/contact/target/profile/runtime/performance/C1/G1acceptance",
+    "Realphone/browsercoverage/provider/login/credit/jobstatus"
+  ],
+  "modelArtAccepted": false,
+  "profileWinnerSelected": false,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

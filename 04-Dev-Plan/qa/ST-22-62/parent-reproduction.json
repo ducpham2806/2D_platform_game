@@ -1,0 +1,9 @@
+{
+  "status": "PASS_BYTE_EXACT",
+  "frozenSourceHead": "57852e6d832a25a05e7c66636a88a072bb8c9e0c",
+  "artifacts": {
+    "aim-reference-audit.json": "ece824ad19c09c7e88715e9d3e8826cbd726a9c64a7d70a0b7767a2a391e1e1c",
+    "aim-reference-trace.csv.gz": "aebda42053e73e7d9d25396fdb3ace67ea00bf4e109f416753c2f3414501338d",
+    "aim-reference-events.csv": "b952d8c5850ebc1d9a0e5aef32d4709f8b926957324aeab72cbb72d0b885c70a"
+  }
+}

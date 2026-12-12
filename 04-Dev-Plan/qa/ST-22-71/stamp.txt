@@ -1,0 +1,4 @@
+ST-22-71 | 2026-12-11T02:18:28.305886+00:00
+Base a44d32761d9882db6fe2ebac1f940058d30bd157
+Parent serial fallback; SELF-VERIFIED, independent OWR NOT VERIFIED (agent credit).
+Frozen67/70/GLB/runtime remain; no generation or purchases; G1 open, PR18 draft.

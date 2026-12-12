@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/work/unit-k-dcc79-reviewer/run_review.py", line 243, in <module>
+    assert geometry_delta > 1e-5 and bone_delta > 1e-5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: '/workspace/work/unit-k-dcc79-reviewer/run_review.py', exiting.
+Blender 4.3.2
+Read blend: "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend"
+
+Blender quit

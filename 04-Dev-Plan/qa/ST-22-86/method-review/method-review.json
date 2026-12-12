@@ -1,0 +1,209 @@
+{
+  "schema": "ST86_METHOD_ONLY_REVIEW_V1",
+  "reviewer": "candidate_method86",
+  "status": "METHOD_ONLY_READY_WITH_REQUIREMENTS",
+  "baseCommit": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "target": "/workspace/work/2D_platform_game",
+  "authorizationBoundary": {
+    "methodOnly": true,
+    "candidateCreatedAtReview": false,
+    "finalRuntimeArtifactApproval": "NOT_PERFORMED",
+    "reviewerBpyImport": false,
+    "reviewerAssignmentCopyPoseSaveExport": false,
+    "reviewerProductGitNetworkProviderInstall": false,
+    "reviewerWriteSet": "/workspace/work/unit-k-candidate86-method-reviewer"
+  },
+  "predeclaration": {
+    "plan": "04-Dev-Plan/qa/ST-22-86/plan.md",
+    "planSha256": "c80b6a9f5972f92259d557d299063b68bba318835647238dc6cfc118428c938f",
+    "committedPlanRequiredBeforeBuild": true,
+    "phase1ProposalSha256": "a617ba7e6de05475a4ec7c6c184eb457b88a6df4373cff3330b85ca106541341",
+    "phase1ManifestSha256": "0e9fc3adba3361e71f67aa249cf676b8547ea7cc4a72688cee51420fe25b8392"
+  },
+  "inputPins": {
+    "repo": {
+      "CLAUDE.md": "4603747bdd200c72d29b973af1c3d486378ac3dc6ad33eaae385cc3763306f7f",
+      "04-Dev-Plan/00-Bat-dau.md": "9407cc5324f4783bfcb0766300139586873105a04e8f14b1b687874e5b8d8b7d",
+      "04-Dev-Plan/06-Nhat-ky-phien.md": "273bc8cac22280e5f97b7579e94abfd032bf38138e72f882e20a731253273617",
+      "04-Dev-Plan/qa/ST-22-86/plan.md": "c80b6a9f5972f92259d557d299063b68bba318835647238dc6cfc118428c938f",
+      "04-Dev-Plan/qa/ST-22-86/protected-files.json": "fe33420d6aebaccaaabc165608e1ffd5cc20d5f34849fe6e00ce04f4127e67b5",
+      "04-Dev-Plan/qa/ST-22-85/README.md": "0b2753ffcc7c08830b7f60edc7e0fe370a985a13190962492cb8826ebd6f3eb6",
+      "04-Dev-Plan/qa/ST-22-85/sampling-grid.json": "293aaf8ab77aa1925b7e29da990872f076643c4aeca75c76d4805470302f47b4",
+      "04-Dev-Plan/qa/ST-22-85/worker/README.md": "1ce28d835f1a9d13255fd532620f363b298dad4ffd0c6c8722b5b45223d8bbdc",
+      "04-Dev-Plan/qa/ST-22-85/worker/run.py": "5f82a2c081356fb1dddde2acf35fe8faf28c87bc6d5e0bd2fad589212a98d8d4",
+      "04-Dev-Plan/qa/ST-22-85/worker/bpy_probe.py": "529f42420df6b8052a68f3afb6e465577b7221b498fbc6ad22149659365f30e2",
+      "04-Dev-Plan/qa/ST-22-85/worker/native.mjs": "8936c5977ccf8ee0934f9e82f44aaaa4c06598c8d631ff813d1e818e85404316",
+      "04-Dev-Plan/qa/ST-22-85/worker/component_witnesses.py": "ebec9d9465619be205a5ede11cc47a8f0d6229aefcca253204908a35def7ba09",
+      "04-Dev-Plan/qa/ST-22-85/worker/results/preservation.json": "bc1cddeff6bb59e768e30b94c5605729329cdc066f3cdf360f4c2347d319ef07",
+      "04-Dev-Plan/qa/ST-22-85/worker/results/bpy.json": "fc0bc9f045aca80bd8bc7f5665d98bcbc6052278b67deb16107c9158f4b8d505",
+      "04-Dev-Plan/qa/ST-22-85/worker/results/native.json": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583",
+      "04-Dev-Plan/qa/ST-22-85/worker/results/report.json": "858ffb4dd023c6499a119442de6b88cd4d87613ba7d2853545fd5e62b91c14b3",
+      "04-Dev-Plan/qa/ST-22-85/method-review/method-review.json": "207ffdff527c84700432e0372c626ede7d0b202b93ad3478f5f88ba6685febba",
+      "04-Dev-Plan/qa/ST-22-85/method-review/check-grid.py": "e7a150b307560118b184bf02fa6941946298a3cdfd5b7610c6c7ebf315025784",
+      "04-Dev-Plan/qa/ST-22-84/worker/bpy_probe.py": "c46e390f40a5827cd4a49845c95665e3633cbca6abf52fcd28a68b05cdad02b2",
+      "04-Dev-Plan/qa/ST-22-84/static-preflight/preflight.py": "87dcfaaff93a510f623b1470516a4a1e6010d0f5aeb5bdf19bbd0c5e3db39fbd",
+      "04-Dev-Plan/qa/ST-22-84/static-preflight/static-preflight.json": "b76b6dfd3375106112a5d3f74bd9a0dbbdac3a8bed135ad2945251fabacdd2e2",
+      "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/README.md": "6eca44833859db6c2c79cb2fdb2eb6f2cf45adcc4be40c991f47686f6083511a",
+      "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+      "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+      "game/node_modules/three/src/animation/AnimationAction.js": "2cf89daf2c6313c677883feebbab9436a99719369306af94e0cb506a69f92e85",
+      "game/node_modules/three/src/animation/AnimationMixer.js": "8448a95b7fc00e9ddfb04a582e4d138b2c9d19b040aa5094815b934221bba4d6",
+      "game/node_modules/three/build/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+      "game/node_modules/three/examples/jsm/loaders/GLTFLoader.js": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+      "game/node_modules/three/examples/jsm/utils/SkeletonUtils.js": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991"
+    },
+    "gameStudioGuidance": {
+      "AGENTS.md": "23583d8facaad2bd1980ff7230a9234a22b7353bf6b72a2137b00b29f99cadbf",
+      ".codex/agents/studio_qa.toml": "9161cec9a8b5508412d9a25bd14a12fa09da9ba8f0e25d91b679b0da7773fb7f",
+      ".agents/skills/nama-studio-router/SKILL.md": "bf04cfbe2087b23c5684445a8c10f8a0828f2908dde6f638726715e2878135d5",
+      ".agents/skills/nama-studio-router/references/graph-and-evidence.md": "f4698a3d88c6eaf4230931ab5023a8a63fb525d22bce2748e27ce1c69d959f73",
+      "skills/00-orchestration-and-workflows/router/SKILL.md": "6b2002d7c2b729c052dd993c8cc755c7c3f79e960a47347ab27b214bb92f9c3c",
+      "skills/00-orchestration-and-workflows/game-qa-playtest/SKILL.md": "0058470ce3d64ef35dc8e9a91e106dab0bbdddc8dc9f4d24b808761bbf3c6207",
+      "skills/09-web-and-other-engines/threejs-gltf-loading/SKILL.md": "416fdd451118f72c867993e0f44716c0570ab8859d7c5db09b1b5c597c4b4bf4",
+      "skills/09-web-and-other-engines/threejs-gltf-loading/references/loaders-and-animation.md": "7eee284ea86da906515aac6f982564677d1a46413ff098411fdfc6485c7443b0"
+    },
+    "workerPhase1": {
+      "authoring_snapshot.py": "bc5424008ced8ed2c17274e6935f0122c227f746748fb236e2a91963f251983d",
+      "source_preflight.py": "e9da8cea493b658f7ac06c6041caf6517572af45743ff2ed74ca95c84ea2e15a",
+      "source-preflight.json": "cba074053748894ab9539ec73b419fa517d133d6c4328b90ac0b1c6fb9f89ab0",
+      "method-proposal.md": "a617ba7e6de05475a4ec7c6c184eb457b88a6df4373cff3330b85ca106541341",
+      "phase1-pins.json": "abca3ff23101bb96f47116be24dcb6f364f5026181745e12558adb166aae6bff",
+      "implementation-history.json": "f3d900ad6f9aba8a8199090607a7e4ff8ccb2f2972e476692e248ca094fd3d25",
+      "preservation.json": "4424f0a8632cc7799af4152befb5c04f9de525b49ac288267028d53425d2102d",
+      "reproduction.json": "09861614c110d8802c2ef3e5883373f31bfd7273d7992d0e0e811f6550ede191",
+      "commands.json": "b57aa7cab1b3d48c283edb7a92c599a50bf15d77de838b097039d88b11480104",
+      "manifest.json": "0e9fc3adba3361e71f67aa249cf676b8547ea7cc4a72688cee51420fe25b8392",
+      "SHA256SUMS": "c35d30304560c8fd33b29044fec3ded351c0b852883b9771b48ed9e420af7e67"
+    }
+  },
+  "verifiedStatic": {
+    "ownSourceAndGridAudit": "static-audit.json",
+    "ownAuditSha256": "635aa5b76ebb542c38676ef539cdd43a07824533b2db1da04891e4c915e4f594",
+    "workerReportAndManifestAllPinsExact": true,
+    "workerTwoFreshStaticReportsAndFullSnapshotsByteExactInspected": true,
+    "workerStaticExecutedByReviewer": false,
+    "workerSourceAuthoringDigest": "e8d54e15a61998308baa85ca534103c6967272411406dae56fe932a7ce51ad6d",
+    "workerSourceOriginal11DigestsExactFrozen85": true,
+    "workerOpeningSourceState": {
+      "frame": 0,
+      "subframe": 0.0,
+      "activeAction": null,
+      "nlaTracks": 11,
+      "allNlaMuted": true,
+      "identityPoseBases": true
+    },
+    "workerBoundedCoverage": {
+      "requiredAbsentDomains": {
+        "shape_keys": 0,
+        "node_groups": 0,
+        "curves": 0,
+        "textures": 0,
+        "libraries": 0,
+        "fonts": 0,
+        "metaballs": 0,
+        "lattices": 0,
+        "particles": 0,
+        "hair_curves": 0,
+        "pointclouds": 0,
+        "volumes": 0,
+        "grease_pencils": 0
+      },
+      "allIDLibraryOverrides": 0,
+      "objectAndPoseConstraintCount": 0,
+      "nonRenderImages": [],
+      "imageReadback": [
+        {
+          "name": "Render Result",
+          "type": "RENDER_RESULT",
+          "source": "VIEWER",
+          "filepath": "",
+          "packed": false,
+          "pixelCount": 0
+        }
+      ],
+      "objectModifierTypes": {
+        "Unit-K Skin": [
+          "ARMATURE"
+        ]
+      },
+      "materialNodeTypes": {
+        "Amber | latch": [
+          "ShaderNodeBsdfPrincipled",
+          "ShaderNodeOutputMaterial"
+        ],
+        "Graphite | flexible joint": [
+          "ShaderNodeBsdfPrincipled",
+          "ShaderNodeOutputMaterial"
+        ],
+        "Ice | optical core": [
+          "ShaderNodeBsdfPrincipled",
+          "ShaderNodeOutputMaterial"
+        ],
+        "Petrol | enamel": [
+          "ShaderNodeBsdfPrincipled",
+          "ShaderNodeOutputMaterial"
+        ],
+        "Porcelain | warm satin": [
+          "ShaderNodeBsdfPrincipled",
+          "ShaderNodeOutputMaterial"
+        ],
+        "Recess | carbon": [
+          "ShaderNodeBsdfPrincipled",
+          "ShaderNodeOutputMaterial"
+        ]
+      },
+      "worldNodeTypes": {
+        "ST79 Review Background - DRAFT": []
+      }
+    },
+    "workerKnownLimits": "Directly traversed known-source domains; untraversed pointer bodies are typed-name stubs. Render Result is empty derived cache, not authored image content. All preidentified reload-normalization fields remain retained and mismatches must fail."
+  },
+  "toolBoundary": {
+    "threePinned": "0.170.0",
+    "skillBaseline": "r187",
+    "upgradeAuthorized": false,
+    "blender": "4.3.2",
+    "importer": "4.3.47",
+    "orchestratorPython": "3.12.14",
+    "blenderEmbeddedPython": "3.13.5"
+  },
+  "mandatoryRequirements": [
+    "Root must commit the exact pinned plan before any implementation copy/assignment/pose/save, then issue build GO. Add the plan to the 3656-file immutable guard (3657); bind source/tool/grid/proposal/receipt pins. Phase1 and this receipt do not authorize runtime or art acceptance.",
+    "Use the bounded directly traversed authoring inventory, including custom values/UI/pose markers/text and authored paths. Compare candidate-minus-new to source and saved fresh reopen to pre-save across all captured domains. Reassert absent unsupported domains. Typed-name stubs do not cover untraversed pointer bodies. No posthoc dropping fields, tolerance, or treating possible reload normalization as a waiver: any mismatch is NEEDS_WORK with exact field diff.",
+    "Create precisely one new action Unit-K.Shoot.ZeroTangent.DRAFT from Shoot_Unit-K Rig and patch once. Preserve all11 originals, fake-user flags, metadata and NLA. New copy differs only by name and exact64 handle coordinates/types on8 quaternion curves; co packed bits, BEZIER,122other curves, all other action properties/custom extras/customUI/pose markers exact. Source32zero4Dtangents/64values/64frames/sign controls and frozen85 handleRows/curve fingerprints must match.",
+    "Before the one Save As restore/check the exact source opening reference: frame0/subframe0, no active action, all11NLA muted, source basis. No new NLA binding or Scene provenance mutation. Save options must be recorded as check_existing=False, compress=False, relative_remap=False, copy=False; preserve authored path strings. Saved opening must be read before any reset during fresh reopen.",
+    "Portable create and read-only inspect outputs must be absent/disjoint/outside repo/package/source tree, normalize containment and reject any ancestor/dangling symlink or existing candidate. Record actual source paths and input hashes. Pin the actual saved candidate SHA before/after all read-only processes and root copies exactly those bytes. Rebuilt blend byte identity is not required. External caches/configs only; no HOME, installs, network/provider/export.",
+    "Fresh separate Blender process must reopen actual saved bytes with autoexec disabled, inspect12actions/130curves each, bounded scene/asset domains, all11originals and saved opening. New action fakeuser=true and zero active-action/NLA references, rawusers separately reported; original users/ref counts/fakeusers unchanged. Probe only in-memory assignment/pose/reset; no copy/patch/save of reopened file. Finally retain all12actions/IDs, restore opening exactly, clear all evaluated meshes and verify authoring inventories and source/candidate hashes unchanged.",
+    "For all45 logical rows reuse frozen85 grid bytes/47aliases. Fresh B0original/B1persistedcopy/B2original state resets and frame/subframe/fps/base/actualseconds readbacks, all6832vertices/Muzzle, digests and clocks exactly reproduce frozen85, allowing only disclosed action labels/persistence metadata. All45 B2 digests/Muzzle exactB0;12near-key source/saved-frame side inequalities remain strict; report measured44actualclockgroups and04/05collision without merging either logical weight. Frozen times are comparison controls, never replacement inputs.",
+    "Native uses unchanged sourceGLB/r170, one parse and45fresh owned SkeletonUtils rigs/mixers/actions, one setTime(measuredB0seconds) per row, LoopOnce/clamp. Exact frozen85 clocks/digests/Muzzle/correspondence, including endpoint paused=true/enabled=true/cached effectiveTimeScale1. No corrective zero update, forced endpoint cache/time, sampler replacement or manual quaternion normalization. Stop/uncache in finally.",
+    "Reduce fresh complete arrays for all45rows/four effects B0-N/B1-N/B1-B0/B2-B0. Preserve finite counts, Kahan sumSquares/maxEuclidean/RMS/maxabscomponent, deterministic primitive/local/global witnesses, fixed3934, Muzzle and unfloored algebra, lossless inclusive exact-tie ranges and row/axis ties. Separate maximum per-row RMS from pooledRMS with307440pairs/effect and equal logical weights (collision twice); nonuniform sample statistic, not time integral or independent clocks. Exact frozen85 metrics and controls required, no tolerance repair or excluded row.",
+    "Each subprocess <=180s and overall <=540s (Worker420s stricter bound acceptable); failures/timeouts/nonfinite/missing controls/cleanup mismatch are explicit NEEDS_WORK with null quality summary. Freeze compact reports/scripts/closed SHA inventory and full streams external. Fresh independent artifact/runtime review after Worker freeze plus parent read-only reproduction on the same candidate remain required; shared Worker helpers are disclosed."
+  ],
+  "preservation": {
+    "record": "preservation.json",
+    "sha256": "fe5c8d52cf929589df48b0d31895a932e4ec2c2275562be30a6b28b80a1530af",
+    "all3656ProtectedHashesExact": true,
+    "afterPlanCommitRequired": 3657
+  },
+  "notApproved": [
+    "fullRNA/fullcurve/C1",
+    "generalnonzero tangents or isolatedchannel cause",
+    "historical importer identity/cause",
+    "art/contact/aim/PBR/neutral",
+    "GLBroundtrip/export/runtime/performance",
+    "human/art/G1"
+  ],
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "candidateModelArt": "DRAFT",
+  "compactPacketFiles": [
+    "method-review.json",
+    "static_audit.py",
+    "static-audit.json",
+    "preservation.json",
+    "SHA256SUMS"
+  ],
+  "scratchOnlyNotVendored": [
+    "read-only-baseline.json"
+  ]
+}

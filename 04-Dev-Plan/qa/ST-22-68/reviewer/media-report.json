@@ -1,0 +1,331 @@
+{
+  "status": "PASS",
+  "targetCommit": "afa36f27017df4fc88b0b66c0b7162180ab53641",
+  "groupCount": 6,
+  "metrics": {
+    "frameRowsPerVariant": 81,
+    "pcSamplesPerVariant": 79,
+    "touchRowsPerVariant": 2,
+    "maxLocalResidual": 8.635334125539629e-8,
+    "maxWorldResidual": 4.401361365369283e-7,
+    "maxNativeResidual": 2.9099840870294713e-8,
+    "maxFxWorldResidual": 8.044105936910739e-8,
+    "maxProtectedPairResidual": 0,
+    "maxOutsideBridgePairResidual": 0,
+    "maxVisibleWorldBoundsResidual": 4.698409132586345e-8,
+    "liveRowsChecked": 148,
+    "sourceJointCount": 14,
+    "retainedPngs": 9,
+    "cutJumpM": 0,
+    "controlCutJumpM": 0.5303383643549041
+  },
+  "inputHashes": {
+    "recipe": "b4df65d292e9984aaf5df665ffa8e31c6715983acf63b66a70459ca8ec4d06f6",
+    "helper": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+    "baselineHelper": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9",
+    "weightHelper": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "model": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "fit": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "three": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "loader": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "skeleton": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991"
+  },
+  "groups": [
+    {
+      "name": "01 retained source integrity and exact input-hash mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "02 raw 14-node/source sampler FK, independent schedule, clocks/actions/arm/FX and selected skin+FX bounds",
+      "status": "PASS"
+    },
+    {
+      "name": "03 paired protected transforms and native outside bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "04 exact cuts, paused carry and independent advancing source FX",
+      "status": "PASS"
+    },
+    {
+      "name": "05 retained PC/touch UI receipts",
+      "status": "PASS"
+    },
+    {
+      "name": "06 all three MP4 codec/dimensions/rate/count and retained PNG encoded correspondence",
+      "status": "PASS"
+    }
+  ],
+  "retainedIntegrity": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-cut.png",
+      "sha256": "909f8421ebea11bdea9c44e3c423d649e6d3951ff383b4f7528d82d85b0168a8",
+      "pinnedGitBlob": "cd107d44caea82f17cd2af493a8da583e2efafae",
+      "actualGitBlob": "cd107d44caea82f17cd2af493a8da583e2efafae",
+      "bytes": 91707
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-disposed.png",
+      "sha256": "98942e07648128152369483d551e55e20949b9d705de94292b2a0e9ea9c176d7",
+      "pinnedGitBlob": "784d128be293c140eeefdbc885df4ddf91bf7983",
+      "actualGitBlob": "784d128be293c140eeefdbc885df4ddf91bf7983",
+      "bytes": 75876
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-paused-carry.png",
+      "sha256": "34304a477d6a6a635edae1fba1f48a002d6d3e806b9ee9cc9c8cc3e1e2c7dec2",
+      "pinnedGitBlob": "f3fccf58d0bfbefaabdce12e4eecccb5b272ac8b",
+      "actualGitBlob": "f3fccf58d0bfbefaabdce12e4eecccb5b272ac8b",
+      "bytes": 93453
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-post-bridge.png",
+      "sha256": "4d41fec6e843bae154a9c6c732ecbb316db6327ec85fedc0a7d253d7a144ee83",
+      "pinnedGitBlob": "863283ab08e6d4101b4a7fd24e57ca98fb86a78c",
+      "actualGitBlob": "863283ab08e6d4101b4a7fd24e57ca98fb86a78c",
+      "bytes": 93754
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-retry.png",
+      "sha256": "5c1cba34302237f49d19bfc5e1372cf1e5a92c9f102611f3b04ffad523058888",
+      "pinnedGitBlob": "00e3846c3eae0206383358e084bf68b19d0fddd7",
+      "actualGitBlob": "00e3846c3eae0206383358e084bf68b19d0fddd7",
+      "bytes": 92251
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/render-report.json",
+      "sha256": "1a143463261cb0e6001a33b29076645dc6614e39a994cafcc47cd102b4a66801",
+      "pinnedGitBlob": "c4950368b214c5b8694d760b677ef4678f7e7f73",
+      "actualGitBlob": "c4950368b214c5b8694d760b677ef4678f7e7f73",
+      "bytes": 1619878
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/single-rig-preview.mp4",
+      "sha256": "884d1a6a5a81d72212b9559cc85abf0ab05baeef5dcc150d227c6b334d70100d",
+      "pinnedGitBlob": "849d0cfb2f7dd16603dada4c2ed5fd5db8416fe5",
+      "actualGitBlob": "849d0cfb2f7dd16603dada4c2ed5fd5db8416fe5",
+      "bytes": 183710
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/touch-cut.png",
+      "sha256": "6ce08bac4e6dc716446841745aa0dbb1452f41995b55ed7a8b2acf6f02b84b16",
+      "pinnedGitBlob": "11ded003ca437f1674bff1eed9801eb3d4d31182",
+      "actualGitBlob": "11ded003ca437f1674bff1eed9801eb3d4d31182",
+      "bytes": 237736
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/touch-retry.png",
+      "sha256": "7e25d74a7fdac5a2202384cb763dc9028d4be8aa75faa30d4fa9eab42948bd5d",
+      "pinnedGitBlob": "3b228672ad44a1c73cb2d3b545ab79a445ec2152",
+      "actualGitBlob": "3b228672ad44a1c73cb2d3b545ab79a445ec2152",
+      "bytes": 239996
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/compare.mp4",
+      "sha256": "dbd34cf99c9972ac592f861e190c5298d20378f8c9f4d569b54ec6aeec4c0968",
+      "pinnedGitBlob": "4021c61bd84267134c59aaff2d704efd047e7b76",
+      "actualGitBlob": "4021c61bd84267134c59aaff2d704efd047e7b76",
+      "bytes": 367532
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/pc-cut.png",
+      "sha256": "d23fc99c78db11e4ccc60d278313f1efe20f3f41d8f96297fa9b7693bf197f1b",
+      "pinnedGitBlob": "8434982e64a210d51ab0a79bacff4c23198def8f",
+      "actualGitBlob": "8434982e64a210d51ab0a79bacff4c23198def8f",
+      "bytes": 91683
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/pc-post-bridge.png",
+      "sha256": "0af3e7c78e902ada7074fe34ddcd1a20b311b9ab3389a54a97a0f5ac945a9512",
+      "pinnedGitBlob": "159a8959fdcd6e08d706dfb042a268bc2507cdf7",
+      "actualGitBlob": "159a8959fdcd6e08d706dfb042a268bc2507cdf7",
+      "bytes": 93433
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/render-report.json",
+      "sha256": "3ffc005c448855b16dfc1c0f2195a5aeaafdc8e91c96691ebc0c281666425e05",
+      "pinnedGitBlob": "a78e29c0137aabcdd3b58ab6f957e9ad0fd09c1a",
+      "actualGitBlob": "a78e29c0137aabcdd3b58ab6f957e9ad0fd09c1a",
+      "bytes": 1549044
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/single-rig-preview.mp4",
+      "sha256": "6f2794074e5dd20577e8b2fbd625a358e3a0132c776e17006a5ca949db0916c8",
+      "pinnedGitBlob": "b2783ebeb302ae632f53c000c0fc2610c017957f",
+      "actualGitBlob": "b2783ebeb302ae632f53c000c0fc2610c017957f",
+      "bytes": 181945
+    }
+  ],
+  "encoded": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/single-rig-preview.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79"
+    },
+    {
+      "png": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-cut.png",
+      "movieFrame": 27,
+      "rmse": 2.1879492759530597,
+      "meanAbsoluteError": 1.6152940538194445,
+      "maxChannelError": 71
+    },
+    {
+      "png": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-paused-carry.png",
+      "movieFrame": 29,
+      "rmse": 2.1564960049325674,
+      "meanAbsoluteError": 1.609671585648148,
+      "maxChannelError": 87
+    },
+    {
+      "png": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-post-bridge.png",
+      "movieFrame": 36,
+      "rmse": 2.1548957715101977,
+      "meanAbsoluteError": 1.6119568624614198,
+      "maxChannelError": 70
+    },
+    {
+      "png": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-retry.png",
+      "movieFrame": 54,
+      "rmse": 2.1503675744053647,
+      "meanAbsoluteError": 1.6093297887731481,
+      "maxChannelError": 77
+    },
+    {
+      "png": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-disposed.png",
+      "movieFrame": 72,
+      "rmse": 1.8370716962199567,
+      "meanAbsoluteError": 1.5081669560185185,
+      "maxChannelError": 53
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/single-rig-preview.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79"
+    },
+    {
+      "png": "04-Dev-Plan/qa/ST-22-67/media/control/pc-cut.png",
+      "movieFrame": 27,
+      "rmse": 2.1849021445743837,
+      "meanAbsoluteError": 1.6155412085262346,
+      "maxChannelError": 63
+    },
+    {
+      "png": "04-Dev-Plan/qa/ST-22-67/media/control/pc-post-bridge.png",
+      "movieFrame": 36,
+      "rmse": 2.1472021209710253,
+      "meanAbsoluteError": 1.6101695119598765,
+      "maxChannelError": 80
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/compare.mp4",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79"
+    },
+    {
+      "stackedFrame": 27,
+      "half": "control",
+      "rmse": 0.8574726418943185,
+      "meanAbsoluteError": 0.22623999324845678,
+      "maxChannelError": 36
+    },
+    {
+      "stackedFrame": 27,
+      "half": "candidate",
+      "rmse": 0.890207287792679,
+      "meanAbsoluteError": 0.22943371431327161,
+      "maxChannelError": 39
+    },
+    {
+      "stackedFrame": 29,
+      "half": "control",
+      "rmse": 0.83483335771075,
+      "meanAbsoluteError": 0.22738052179783952,
+      "maxChannelError": 35
+    },
+    {
+      "stackedFrame": 29,
+      "half": "candidate",
+      "rmse": 0.8651806559993307,
+      "meanAbsoluteError": 0.2312282986111111,
+      "maxChannelError": 28
+    },
+    {
+      "stackedFrame": 36,
+      "half": "control",
+      "rmse": 0.8246652045847319,
+      "meanAbsoluteError": 0.2268657166280864,
+      "maxChannelError": 27
+    },
+    {
+      "stackedFrame": 36,
+      "half": "candidate",
+      "rmse": 0.863304358560328,
+      "meanAbsoluteError": 0.23130184220679012,
+      "maxChannelError": 46
+    },
+    {
+      "stackedFrame": 54,
+      "half": "control",
+      "rmse": 0.8607515630420435,
+      "meanAbsoluteError": 0.22824134355709877,
+      "maxChannelError": 29
+    },
+    {
+      "stackedFrame": 54,
+      "half": "candidate",
+      "rmse": 0.8647412422730646,
+      "meanAbsoluteError": 0.22735038097993826,
+      "maxChannelError": 27
+    },
+    {
+      "stackedFrame": 72,
+      "half": "control",
+      "rmse": 0.6102118146341775,
+      "meanAbsoluteError": 0.15823206018518518,
+      "maxChannelError": 43
+    },
+    {
+      "stackedFrame": 72,
+      "half": "candidate",
+      "rmse": 0.618445569827698,
+      "meanAbsoluteError": 0.15931592399691358,
+      "maxChannelError": 28
+    }
+  ],
+  "visualReview": {
+    "status": "PERFORMED_BY_INDEPENDENT_REVIEWER",
+    "images": [
+      "candidate/pc-cut.png",
+      "candidate/pc-paused-carry.png",
+      "candidate/pc-post-bridge.png",
+      "candidate/pc-retry.png",
+      "candidate/pc-disposed.png",
+      "candidate/touch-cut.png",
+      "candidate/touch-retry.png",
+      "control/pc-cut.png",
+      "control/pc-post-bridge.png"
+    ],
+    "observations": [
+      "At .90 candidate holds extended outgoing arm while control returns toward Run; both same body/leg pose.",
+      "At paused .9667 candidate cyan burst is visible at gun/muzzle; bridge .04/weight.210, source FX .0467.",
+      "At1.20 source target arm matches control and cyan burst remains; reset1.80 returns Run arm with burst hidden; dispose2.40 removes character and dims controls.",
+      "Touch landscape retained cut/retry show full character and readable controls/stats; no content clipped in these two stills.",
+      "Historical overlays intentionally say independent review pending; those frames and reports are frozen, superseded only by this review record."
+    ]
+  },
+  "limits": [
+    "This review validates retained source-linked rows, nine PNGs and selected encoded frames only; no browser recapture, full playback/C1 judgement, device performance, gameplay integration, human art/G1 approval.",
+    "Control/candidate movies were captured separately. The hstack proves encoded side-by-side correspondence, not four simultaneous live mixers.",
+    "UI receipts are retained controlled Step1/30 clicks/touch simulation, not actual game controllers or human playtest.",
+    "Analytic oracle checks finite sampled pose and source weights; quintic blend alone does not establish velocity/C1/C2 continuity."
+  ]
+}

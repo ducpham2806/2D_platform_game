@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "parentReportSha256": "334ecf156fee4e5c13f7e81a715a96b96ed6c6bb9c3838f6e8457732cd32e935",
+  "inputHashes": {
+    "helper": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9",
+    "weightHelper": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "model": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "fit": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "three": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "loader": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "skeleton": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+    "recipe": "4abdef595c066b8e89e371568890594a2cb34dcdd7b25daa2114453b7ae85db5",
+    "renderer": "9d7bcae3a32b9b44fae8528fd168b70e924fe9dfd1cad41ccc63193568eeaeb3"
+  },
+  "scope": "Independent full native Run, source Shoot quaternion tracks and source FX replay of captured browser data; not helper as oracle, no motion/art/G1 acceptance.",
+  "checks": [
+    {
+      "name": "Parent capture completed with no browser errors/warnings and all inputs pinned",
+      "status": "PASS"
+    },
+    {
+      "name": "All browser rows: independent Run+Shoot-track arms, all raw bones/Muzzle, action clocks/weights, animated FX, fitted mount and skinned projection bounds",
+      "status": "PASS"
+    },
+    {
+      "name": "Real PC/touch explicit Step traces freeze character/shot while active source FX expires, reset and dispose",
+      "status": "PASS"
+    },
+    {
+      "name": "Independent H264 frame/PTS count:79 at960x576/30fps",
+      "status": "PASS"
+    },
+    {
+      "name": "Seven PC stills match raw capture files and selected encoded frames; two touch captures retained",
+      "status": "PASS"
+    }
+  ],
+  "raw": {
+    "rows": 81,
+    "characterNodes": 1036,
+    "sampledVertices": 508428,
+    "maxNodeResidual": 1.9984014443252818e-15,
+    "maxMountResidual": 8.881784197001252e-16,
+    "maxReceiptResidual": 0,
+    "maxBoundsResidual": 1.2993078835066285e-15
+  },
+  "ui": [
+    {
+      "mode": "pc",
+      "heldClock": 0.06666666666666667,
+      "burstBefore": 0.03333333333333333,
+      "burstHeld": 0.06666666666666667
+    },
+    {
+      "mode": "touch",
+      "heldClock": 0.06666666666666667,
+      "burstBefore": 0.03333333333333333,
+      "burstHeld": 0.06666666666666667
+    }
+  ],
+  "encoded": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 576,
+    "r_frame_rate": "30/1",
+    "nb_read_frames": "79",
+    "ptsCount": 79,
+    "sha256": "b19f36e7a170c7aee8e6a9a9c6644b793880545909e7d7f327f6a12c32492f7d"
+  },
+  "media": [
+    {
+      "file": "pc-base-run.png",
+      "sha256": "11d6c9baf19b08d815f437c04d79a3f7015ceb58cf53a98cc70a3b37e22cef67",
+      "frame": 0,
+      "encodedSsim": 0.99819
+    },
+    {
+      "file": "pc-paused-burst.png",
+      "sha256": "872aa31a2045b9145dcf81dba2898d50d987e9e7ceb38d2941bbce618181b84a",
+      "frame": 17,
+      "encodedSsim": 0.998352
+    },
+    {
+      "file": "pc-paused-expired.png",
+      "sha256": "4a89b6718be5fe6454f8a72eab836da03578516ce48d12a5428a6505a27e7e51",
+      "frame": 22,
+      "encodedSsim": 0.998414
+    },
+    {
+      "file": "pc-retrigger.png",
+      "sha256": "5fd1215b315cb20c46f7507ae9a25138ed8d77c0426844ebeb92edeba3b3913e",
+      "frame": 33,
+      "encodedSsim": 0.997793
+    },
+    {
+      "file": "pc-returned-run.png",
+      "sha256": "90d4206c5c756849cd58d9eee9ba811449860f2998116c6b8422e835ff31c69e",
+      "frame": 46,
+      "encodedSsim": 0.998177
+    },
+    {
+      "file": "pc-retry.png",
+      "sha256": "39d7aaf271663b76cbcd7949314aabdb5b30331c7946457aef58df19bca12383",
+      "frame": 54,
+      "encodedSsim": 0.998181
+    },
+    {
+      "file": "pc-disposed.png",
+      "sha256": "98629561f5a57988cc6632e64d785a3a54f5fa3ef0c7daaad3bb7d540a6a13f4",
+      "frame": 72,
+      "encodedSsim": 0.998831
+    },
+    {
+      "file": "touch-paused-burst.png",
+      "sha256": "07c3a96ce17d6b6bdb14d8a6688ec7839507ce07be5322a0a57e367ecb559595"
+    },
+    {
+      "file": "touch-retry.png",
+      "sha256": "f4e1959a9c3dde568fcef103aa862edf6aea72a05f7040818d89e1df73bf6e64"
+    }
+  ],
+  "limits": [
+    "Fixed-root native Run + two quaternion mask only; no retiming/carry/taper equivalence.",
+    "Explicit Shoot retrigger resets beta to0 and can hard-jump Muzzle; no C0/natural-motion/gameplay policy claim.",
+    "FX uses full source~.20s versus runtime cue.09s; no fireevent hookup.",
+    "No GPU/GC/BFcache/performance/human/art/contact/G1 acceptance."
+  ]
+}

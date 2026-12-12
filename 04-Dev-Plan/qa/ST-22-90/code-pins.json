@@ -1,0 +1,49 @@
+{
+  "baseCommit": "4988f5b72da969ce241d31bab1f94d02e8e43141",
+  "predeclarationCommit": "818046461f97a303a10538829b0f4e301a0ad982",
+  "node": "v24.22.3",
+  "threeInstalled": "0.170.0",
+  "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "files": [
+    {
+      "path": "game/scripts/asset-animation-check-lib.mjs",
+      "bytes": 7911,
+      "sha256": "59c2031e76dc7a6a3819259bf59f469c6a504b51a7e4e2cabe211e63c539e823"
+    },
+    {
+      "path": "game/scripts/asset-animation-check.mjs",
+      "bytes": 2629,
+      "sha256": "72f2ee1f409c1717d6ff5d1fe4f6868142a6d2e83e881d4897be7a23e6731e99"
+    },
+    {
+      "path": "game/scripts/asset-animation-check.test.mjs",
+      "bytes": 11393,
+      "sha256": "86abf0c34fd6656e5196d3d7642b3c72441668fc9991d41bfd18bdc6cca5deab"
+    },
+    {
+      "path": "game/scripts/asset-check-lib.mjs",
+      "bytes": 16573,
+      "sha256": "236a251934ac2df8cf56cd2df4258d3fcc414613aa1e00ba4fbf6e69d4d434e6"
+    },
+    {
+      "path": "game/package.json",
+      "bytes": 1601,
+      "sha256": "7a1b1d87952078c9a93d3c3e9d3744d914b520efbf40b2c50f27940bb9476b58"
+    },
+    {
+      "path": "05-Assets/prototype-3d/manifest.json",
+      "bytes": 10945,
+      "sha256": "15383e5580fc3a672072f6aec2e24331067479ff30cbbe31d39c29e0dbf8948d"
+    },
+    {
+      "path": ".ohmygame/upstream.json",
+      "bytes": 214,
+      "sha256": "7bca70553867d7db82c5d2d553eaecac241fcb5542e56a230344deed4d8338eb"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-90/plan.md",
+      "bytes": 5090,
+      "sha256": "5d327aad4197ddd9b6196485b086f87cb4614d5758295ebef5ffd5f20cf23896"
+    }
+  ]
+}

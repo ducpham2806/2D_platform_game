@@ -1,0 +1,117 @@
+{
+  "scope": "Side-by-side local WebGL asset-space comparison, planeY0; no gameplay acceptance.",
+  "sourceSha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "candidateSha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f",
+  "errors": [],
+  "samples": [
+    {
+      "id": "pose-activation-detail",
+      "name": "Pose_Check",
+      "time": 0.55,
+      "side": "L",
+      "full": false,
+      "data": [
+        {
+          "minY": -0.0022868564586410347,
+          "vertices": 300
+        },
+        {
+          "minY": 0.0001643320300222452,
+          "vertices": 300
+        }
+      ],
+      "image": "pose-activation-detail.png"
+    },
+    {
+      "id": "jump-activation-detail",
+      "name": "Jump",
+      "time": 0.008333333333333333,
+      "side": "R",
+      "full": false,
+      "data": [
+        {
+          "minY": -0.0035911034296283954,
+          "vertices": 300
+        },
+        {
+          "minY": 0.0001757412124484747,
+          "vertices": 300
+        }
+      ],
+      "image": "jump-activation-detail.png"
+    },
+    {
+      "id": "pose-left-detail",
+      "name": "Pose_Check",
+      "time": 1.3,
+      "side": "L",
+      "full": false,
+      "data": [
+        {
+          "minY": -0.01397354167133058,
+          "vertices": 300
+        },
+        {
+          "minY": 0.00019324214864688619,
+          "vertices": 300
+        }
+      ],
+      "image": "pose-left-detail.png"
+    },
+    {
+      "id": "jump-right-detail",
+      "name": "Jump",
+      "time": 0.016666666666666666,
+      "side": "R",
+      "full": false,
+      "data": [
+        {
+          "minY": -0.0050406175764120455,
+          "vertices": 300
+        },
+        {
+          "minY": 0.000182105642801713,
+          "vertices": 300
+        }
+      ],
+      "image": "jump-right-detail.png"
+    },
+    {
+      "id": "pose-fullbody",
+      "name": "Pose_Check",
+      "time": 1.3,
+      "side": "L",
+      "full": true,
+      "data": [
+        {
+          "minY": -0.01397354167133058,
+          "vertices": 300
+        },
+        {
+          "minY": 0.00019324214864688619,
+          "vertices": 300
+        }
+      ],
+      "image": "pose-fullbody.png"
+    },
+    {
+      "id": "jump-fullbody",
+      "name": "Jump",
+      "time": 0.016666666666666666,
+      "side": "R",
+      "full": true,
+      "data": [
+        {
+          "minY": -0.0050406175764120455,
+          "vertices": 300
+        },
+        {
+          "minY": 0.000182105642801713,
+          "vertices": 300
+        }
+      ],
+      "image": "jump-fullbody.png"
+    }
+  ],
+  "status": "PASS_RENDER_ONLY"
+}

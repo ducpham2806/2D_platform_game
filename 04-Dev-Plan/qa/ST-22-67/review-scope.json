@@ -1,0 +1,48 @@
+{
+  "status": "DRAFT_SELF_VERIFIED_INDEPENDENT_REVIEW_PENDING",
+  "selfCoreGroups": 15,
+  "selfPairedMedia": {
+    "status": "SELF_VERIFIED_INDEPENDENT_REVIEW_PENDING",
+    "independentReview": "NOT_VERIFIED_AGENT_WORKSPACE_CREDIT_ERROR",
+    "pairedRows": 81,
+    "liveRows": 74,
+    "protectedTransformMaxResidual": 0,
+    "outsideBridgeNativeMaxResidual": 0,
+    "cutWallTime": 0.9,
+    "controlCutJumpM": 0.5303383643549041,
+    "candidateCutJumpM": 0,
+    "pausedCarryFrames": [
+      29,
+      30,
+      31
+    ],
+    "encoded": [
+      {
+        "width": 960,
+        "height": 576,
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "79"
+      },
+      {
+        "width": 960,
+        "height": 576,
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "79"
+      }
+    ],
+    "reportSha256": {
+      "candidate": "1a143463261cb0e6001a33b29076645dc6614e39a994cafcc47cd102b4a66801",
+      "control": "3ffc005c448855b16dfc1c0f2195a5aeaafdc8e91c96691ebc0c281666425e05"
+    },
+    "limits": [
+      "Same-author audit using frozen66 baseline; no independent reviewer",
+      "Sampled pose continuity only; no C1/velocity/contact/aim/art/G1 approval",
+      "Rendered with explicit time steps and SwiftShader, no hardware performance claim"
+    ]
+  },
+  "independentReview": "NOT_VERIFIED_AGENT_WORKSPACE_CREDIT_ERROR",
+  "baseCommit": "abd1798e2fe1b3bb5cade4421c9658d2f508d365",
+  "sourceRuntimeChanged": false,
+  "canvasMedia": 98,
+  "reviewOnly": true
+}

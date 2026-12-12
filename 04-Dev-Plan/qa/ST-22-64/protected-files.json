@@ -1,0 +1,170 @@
+{
+  "baseCommit": "a67243e8af6e46e288ba68a9758550f8c564f2a5",
+  "files": [
+    {
+      "path": "03-Data/adplacements.json",
+      "sha256": "71bb14f17eaca14ebdeab4bd882cac002adb0c91feef460d8efcb90aaa2f3dd4",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/audio.json",
+      "sha256": "e7cbcbf5fcf2ae198ec8f5bc34e623d6659f19c08cd3a7485160c85cd22c4034",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/bosses.json",
+      "sha256": "d2ed74644677af41c091a9685e18c8c591a2aa5a0c061fc5b67f2ad5ac130f16",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/controls.json",
+      "sha256": "75bf423a0ce3663532f7b96b0a360219b2a6e81b32a76cd8ce2d273ea8e5c4cc",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/dialogue_wardens.json",
+      "sha256": "e29eae86e556f23f527f3e3a6192a9064f04875286aa7b9d2fc4719b9cd78f49",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/difficulties.json",
+      "sha256": "627a9c3784c2ddd3ebc5474e11480415af062baf764920070ab8699f7c669c48",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/economy.json",
+      "sha256": "bbed62164b9ee838616474ad2e5798c5c089f2712c234dfd16b9b8c82898b150",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/endgame.json",
+      "sha256": "864f651a27d1f18a4664ccf6faeeed99db4de2737352b77a5cada8da991e96b0",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/enemies.json",
+      "sha256": "f2999aa65fe81baa10136e42c0987d96320f052da0fb8867b04811ee1734850c",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/liveops.json",
+      "sha256": "11d678e5ab256f97a7e94134fa3733fed5b2405b8f4680b99321c293ef801395",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/modules.json",
+      "sha256": "d59d40babe02fb1d688822765cd19ff49b15d180440196700be4631e3f61e4e8",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/monetization.json",
+      "sha256": "0a1b3d90378f4a81ad9f16f6f98e90d797e9bf080ec10f9d4af83be3f8445405",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/player.json",
+      "sha256": "a998f6bbc23c2bc48ca72d20862dcbecdf4d1a33e9bef2666dbfb427a3d3398e",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/prototype3d.json",
+      "sha256": "3823d68030797fa05769653bb4593dba2d07df91db592bd5aa93e1defd01308d",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/shop.json",
+      "sha256": "16abf988bb76155c54077c676e7d1d7a29d71d2f7f99e9c2c195018fb5bf934b",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/skills.json",
+      "sha256": "afca5d61c10da162afabc6bf8099600a2134b4fd7463f3f3b398638193452188",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/stages.json",
+      "sha256": "eda9df4262f8f2368232497d43e9e4baffd815d184d008835abed1e96aed7ed9",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/telemetry.json",
+      "sha256": "b8a50756ad3d52f8b1ef7985f374696642dd0099230f40ffd869aa68b0373042",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/thorna-arena.json",
+      "sha256": "2135451ec48d59c4b6303959928d252f41c3885672c3e23aca39dde62b4715d9",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/tutorial.json",
+      "sha256": "3e3b6b8a731bff2975be89b1b9f837b63aeaeb78b9f6c736ff76e68b86100502",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/ui.json",
+      "sha256": "3cb3e96417ec0eab8a0c88d318e1960bb1fa97b558ac5eb9ebf194ed18939c30",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "03-Data/weapons.json",
+      "sha256": "81368251a3c7037c495f6c8f7e1a0dba3d259eeb131a339a70fb7f024c7d8407",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/kai.glb",
+      "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/terrain-kit.glb",
+      "sha256": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/thorna.glb",
+      "sha256": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/verdant-kit.glb",
+      "sha256": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/verdant-scenery.glb",
+      "sha256": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/core/prototype3d-config.ts",
+      "sha256": "8c9d7374146abbdddbd168d3453fc669600e2eafed2dfaaa52aa74e26f3bafe5",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/logic/prototype3d/geometry.ts",
+      "sha256": "223aea11a56c010a786f655bf07c3b24b13de52479c13c44e26dd8e040a3c03c",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/logic/prototype3d/room.ts",
+      "sha256": "ada8f1eda6a4bd0b4a5150918ffb00bcc60db03a597f4be60e509a7935fbdb9c",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/logic/prototype3d/thorna-room.ts",
+      "sha256": "b42e86794a64b5bd027c62927ac73d30a58429951bb105076a0fc497dc6e745c",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/prototype3d/input.ts",
+      "sha256": "001e3a73ac3567e265ba30e43704fde053b647af54175b3649dcdbfcb310eef3",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/prototype3d/ohmygame-playtest.ts",
+      "sha256": "d0b72684eae35009b344b9720b9b75131bbe991bac78d40da5fb189b775d7829",
+      "unchangedFromBase": true
+    }
+  ]
+}

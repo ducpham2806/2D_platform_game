@@ -1,0 +1,12 @@
+ST-22-77 evidence packet — DRAFT AI observations, no human art approval
+Base:ff92f5219bb42062430d76031bb73011802044d6
+Six original PNGs under art-review-packet/captures opened; PC1280x800CSS/DPR1, fullpage, manualfixtureframe0, Runphase0.12,zoom1,guideshidden,FXoff. Bothbridgevariants samepose expected.
+Capturer reused frozen76; source76/model/helper/clip/FX/runtime unchanged. No neutralpose/proportion/palette/topology/motion/aim/art/G1 proof.
+1ed7c61ab593197f9350164833dcd02bf0231ca45c4208cd08ed591651b631ee  05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/run-capture.mjs
+446a1bef71e8147e5a156286a45415b10960fa7c2377bc86b61fda7605da41d1  05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/read-glb-inventory.mjs
+6b094b86e8a038991f69af927431132cc0d30893cb43c65c9da8ce31311224bf  05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/capture-report.json
+566ee5f5d27c26ec3f736c0d194e62bf0899168f45eaed299b4bb0f44700d637  05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/glb-inventory.json
+f9f9c2b9b085a4f8c4e4d4b39785770b9c7651b0cfe4d081a925f7a39213a1a9  05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/input-pins.json
+c6ada194107ac1b643db5c03ee3ddab2fdba7097eedfd94ded27ad8f37d45a7a  05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/findings.json
+d8b72288cf7aa2970a0667d1e4806ae2b6aff579160e4f0537777483974e713a  05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/README.md
+Source/model/concept pins:05-Assets/prototype-3d/review/kai-unit-k/art-review-packet/input-pins.json. Reviewer has independent stamp.

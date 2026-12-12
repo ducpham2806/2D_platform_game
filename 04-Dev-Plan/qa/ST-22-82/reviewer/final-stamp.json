@@ -1,0 +1,20 @@
+{
+  "status": "PASS_ONE_CASE_NATIVE_CLOCK_SUBSTITUTION_CORRECTNESS",
+  "reviewer": "clock_reviewer82",
+  "workerShaListSha256": "2738273b7ca33bd74263133a14aec5415315016864f4d371bdc5e6e5ac145d70",
+  "workerManifestSha256": "b1e6bbd8af59189cb31efc5126a6fb8cb7c7b1f3c65ae2a6a8e12e898e5e1c3e",
+  "workerFiles": 9,
+  "workerBytes": 30584,
+  "auditSha256": "cbec17f2e4b821251b5b6ce9fe76ac05ba4f9afc8c0ade7c450e3cbdfce7cf72",
+  "openFindings": [],
+  "blockers": [],
+  "independentAllVertexPairsPerComparison": 6832,
+  "comparisons": 3,
+  "ownNativePointPairs": 10,
+  "sourcePathsProtected": 94,
+  "diagnosticArt": "DRAFT",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "generalClockBoundOrCauseIsolation": false,
+  "fullCurveRuntimeAcceptance": false
+}

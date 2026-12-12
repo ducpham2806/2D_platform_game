@@ -1,0 +1,84 @@
+{
+  "status": "EXIT0_FIVE_STABLE_OUTPUTS_BYTE_EXACT",
+  "command": [
+    "python3",
+    "/workspace/work/unit-k-shoot85-worker/package/run.py",
+    "/workspace/work/2D_platform_game",
+    "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-results",
+    "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-transient"
+  ],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exitCode": 0,
+  "backendCommands": [
+    {
+      "name": "bpy",
+      "argv": [
+        "blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "/workspace/work/unit-k-shoot85-worker/package/bpy_probe.py",
+        "--",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-results/bpy.json",
+        "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-transient"
+      ],
+      "exitCode": 0,
+      "timedOut": false,
+      "timeoutBoundSeconds": 180,
+      "externalLog": "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-transient/bpy.log"
+    },
+    {
+      "name": "native",
+      "argv": [
+        "node",
+        "/workspace/work/unit-k-shoot85-worker/package/native.mjs",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-results/native.json",
+        "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-transient",
+        "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-results/bpy.json"
+      ],
+      "exitCode": 0,
+      "timedOut": false,
+      "timeoutBoundSeconds": 180,
+      "externalLog": "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-transient/native.log"
+    }
+  ],
+  "stableFiles": {
+    "report.json": {
+      "sha256": "858ffb4dd023c6499a119442de6b88cd4d87613ba7d2853545fd5e62b91c14b3",
+      "frozenSha256": "858ffb4dd023c6499a119442de6b88cd4d87613ba7d2853545fd5e62b91c14b3",
+      "byteExact": true
+    },
+    "native.json": {
+      "sha256": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583",
+      "frozenSha256": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583",
+      "byteExact": true
+    },
+    "bpy.json": {
+      "sha256": "fc0bc9f045aca80bd8bc7f5665d98bcbc6052278b67deb16107c9158f4b8d505",
+      "frozenSha256": "fc0bc9f045aca80bd8bc7f5665d98bcbc6052278b67deb16107c9158f4b8d505",
+      "byteExact": true
+    },
+    "pins.json": {
+      "sha256": "efe6b4514985dfd81eb2bb8010a790234220496eb2e8920c4c7c6fd1e4d136a1",
+      "frozenSha256": "efe6b4514985dfd81eb2bb8010a790234220496eb2e8920c4c7c6fd1e4d136a1",
+      "byteExact": true
+    },
+    "preservation.json": {
+      "sha256": "bc1cddeff6bb59e768e30b94c5605729329cdc066f3cdf360f4c2347d319ef07",
+      "frozenSha256": "bc1cddeff6bb59e768e30b94c5605729329cdc066f3cdf360f4c2347d319ef07",
+      "byteExact": true
+    }
+  },
+  "frozenWorkerFiles": 21,
+  "frozenWorkerBytes": 1256837,
+  "frozenWorkerSHA256SUMS": "0f6914627d2738ded0b155c87dbce60da716b1f371c52b4cd06273a8842bddfe",
+  "interpretation": "This is frozen shared Worker reproduction, not the independent reducer or selected probes.",
+  "rawStreamsExternalOnly": "/workspace/work/unit-k-shoot85-runtime-reviewer/worker-transient"
+}

@@ -31,7 +31,7 @@
 
 - Đợt [OWR 02/12](owr/2026-12-02-assets-3d.md): bộ bảo trì Verdant ST-22-32 và smoke 3D ST-21-02 đã qua kiểm độc lập. Kai phải thân gọn/giáp xanh; [đang tìm model đúng](qa/kai-provenance-2026-12-02.md), bản chỉnh giáp sáng đã loại.
 
-## Đợt gần nhất
+## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Land Arm.L](qa/ST-22-100/README.md)
 
 - [ST-12-03a](stories/ST-12-03a-station-audio.md): chín âm hành động/mục tiêu Trạm phản lực; [ST-21-02b](stories/ST-21-02b-route-3d.md): hồi quy trọn tuyến PC/cảm ứng và retry đã đạt. [Bàn giao OWR](owr/2026-12-02-station-audio-route.md); chưa thay nghiệm thu G1/máy thật.
 
@@ -43,7 +43,7 @@
 
 ## Việc đang chờ
 
-1. Tìm worktree/nhánh/file nguồn chứa đúng Kai thân gọn, giáp xanh theo [ST-22-31](stories/ST-22-31-kai-silhouette.md). Các worktree chưa đồng bộ trên máy chủ dự án hiện chưa truy cập được.
+1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn/concept DRAFT. [ST91](qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST99](qa/ST-22-99/README.md) kiểm GLB Jump nháp tại 90 thời điểm, gốc Muzzle giữ nguyên. [ST100](qa/ST-22-100/README.md) thử Land Arm.L khóa 31–38 trong bộ nhớ. Tiếp theo kiểm mesh và Muzzle. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
 2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).

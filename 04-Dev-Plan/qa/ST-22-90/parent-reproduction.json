@@ -1,0 +1,45 @@
+{
+  "status": "PASS_ROOT_READONLY_CLI_REPRODUCTION_NOT_INDEPENDENT_REVIEW",
+  "runs": 2,
+  "stableJsonFiles": 6,
+  "files": [
+    {
+      "path": "bad88-sign.json",
+      "bytes": 6415,
+      "sha256": "049fc3e5536d0d1f4d4b7eaf239b40a19a7d754b9000da4c77b5e5ebc659113a",
+      "byteIdentical": true
+    },
+    {
+      "path": "commands.json",
+      "bytes": 3232,
+      "sha256": "36af7be96bb5ead373fa8fd11fd063bd9265620791f33fcf9eb60ff3ced104a4",
+      "byteIdentical": true
+    },
+    {
+      "path": "fixed89-kai.json",
+      "bytes": 6406,
+      "sha256": "f8a3513f496c466f3d7cc78a8dfacbe35df03f4ecfac849226f592492fe0c6c9",
+      "byteIdentical": true
+    },
+    {
+      "path": "fixed89-sign.json",
+      "bytes": 5582,
+      "sha256": "aea68d70220ebb2643913031bf120c76502acbee869b784e8ee237701af1e244",
+      "byteIdentical": true
+    },
+    {
+      "path": "original11-kai.json",
+      "bytes": 50843,
+      "sha256": "57a10ef060b3126d791a4f481ca1bf4421309d2c2207e6d5a310aea21becd22d",
+      "byteIdentical": true
+    },
+    {
+      "path": "shipped-kai.json",
+      "bytes": 26958,
+      "sha256": "e926059c01671318d5aee4a72c8c7b554ceb2e7e07c91137ed79531415d29cff",
+      "byteIdentical": true
+    }
+  ],
+  "readonlySourcesUnchanged": true,
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED"
+}

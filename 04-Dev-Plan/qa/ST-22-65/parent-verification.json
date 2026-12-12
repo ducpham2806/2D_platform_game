@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "workerChecks": 22,
+  "parentChecks": 22,
+  "allFieldsExceptPerLoadSignaturesEqual": true,
+  "sourceSignaturesStableWithinBothRuns": true,
+  "wholeAuditByteExact": false,
+  "reason": "Imported node UUIDs and geometry/material UUID JSON are included in per-load source signatures; these differ across GLTFLoader parses. Source file hashes, check results and numerical samples match."
+}

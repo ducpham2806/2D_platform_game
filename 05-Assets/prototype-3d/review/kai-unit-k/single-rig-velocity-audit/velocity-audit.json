@@ -1,0 +1,5612 @@
+{
+  "status": "PASS_DIAGNOSTIC_EXECUTION",
+  "motionStatus": "NOT_ASSESSED_FINITE_BRANCH_MEASUREMENTS_ONLY",
+  "reviewedCommit": "e618fd45fad28d4b12114a1739991434fb410658",
+  "engine": "Three r170 / Node24",
+  "recipeSha256": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24",
+  "mathSha256": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+  "inputHashes": {
+    "helper": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+    "recipe": "b4df65d292e9984aaf5df665ffa8e31c6715983acf63b66a70459ca8ec4d06f6",
+    "model": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "fit": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "weight": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "three": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "loader": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "clone": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+    "runtime-kai": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "runtime-terrain-kit": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "runtime-thorna": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "runtime-verdant-kit": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "runtime-verdant-scenery": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "scenarios": [
+    {
+      "id": "default",
+      "shootTimesSeconds": [
+        0.17,
+        0.42
+      ]
+    },
+    {
+      "id": "early",
+      "shootTimesSeconds": [
+        0.17,
+        0.2
+      ]
+    },
+    {
+      "id": "mid",
+      "shootTimesSeconds": [
+        0.17,
+        0.3
+      ]
+    },
+    {
+      "id": "late",
+      "shootTimesSeconds": [
+        0.17,
+        0.72
+      ]
+    },
+    {
+      "id": "shifted",
+      "shootTimesSeconds": [
+        0.05,
+        0.3
+      ]
+    },
+    {
+      "id": "run-loop",
+      "shootTimesSeconds": [
+        0.48,
+        0.73
+      ]
+    },
+    {
+      "id": "rapid",
+      "shootTimesSeconds": [
+        0.3,
+        0.34,
+        0.38
+      ]
+    },
+    {
+      "id": "recursive",
+      "shootTimesSeconds": [
+        0.3,
+        0.38,
+        0.46
+      ]
+    },
+    {
+      "id": "equal-time",
+      "shootTimesSeconds": [
+        0.3,
+        0.55,
+        0.55
+      ]
+    },
+    {
+      "id": "gap",
+      "shootTimesSeconds": [
+        0.17,
+        0.9
+      ]
+    }
+  ],
+  "seams": [
+    {
+      "id": "default-cut-1",
+      "scenario": "default",
+      "kind": "cut",
+      "timeSeconds": 0.42,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.17,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "default-bridge-end-1",
+      "scenario": "default",
+      "kind": "bridge-end",
+      "timeSeconds": 0.54,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.42,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "early-cut-1",
+      "scenario": "early",
+      "kind": "cut",
+      "timeSeconds": 0.2,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.17,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "early-bridge-end-1",
+      "scenario": "early",
+      "kind": "bridge-end",
+      "timeSeconds": 0.32,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.2,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "mid-cut-1",
+      "scenario": "mid",
+      "kind": "cut",
+      "timeSeconds": 0.3,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.17,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "mid-bridge-end-1",
+      "scenario": "mid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.42,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "late-cut-1",
+      "scenario": "late",
+      "kind": "cut",
+      "timeSeconds": 0.72,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.17,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "late-bridge-end-1",
+      "scenario": "late",
+      "kind": "bridge-end",
+      "timeSeconds": 0.84,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.72,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "shifted-cut-1",
+      "scenario": "shifted",
+      "kind": "cut",
+      "timeSeconds": 0.3,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.05,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "shifted-bridge-end-1",
+      "scenario": "shifted",
+      "kind": "bridge-end",
+      "timeSeconds": 0.42,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "run-loop-cut-1",
+      "scenario": "run-loop",
+      "kind": "cut",
+      "timeSeconds": 0.73,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.48,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "run-loop-bridge-end-1",
+      "scenario": "run-loop",
+      "kind": "bridge-end",
+      "timeSeconds": 0.85,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.73,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "rapid-cut-1",
+      "scenario": "rapid",
+      "kind": "cut",
+      "timeSeconds": 0.34,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": 0.38
+    },
+    {
+      "id": "rapid-cut-2",
+      "scenario": "rapid",
+      "kind": "cut",
+      "timeSeconds": 0.38,
+      "eventIndex": 2,
+      "leftLastIndex": 1,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.34,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "rapid-bridge-end-2",
+      "scenario": "rapid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5,
+      "eventIndex": 2,
+      "leftLastIndex": 2,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.38,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "recursive-cut-1",
+      "scenario": "recursive",
+      "kind": "cut",
+      "timeSeconds": 0.38,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": 0.46
+    },
+    {
+      "id": "recursive-cut-2",
+      "scenario": "recursive",
+      "kind": "cut",
+      "timeSeconds": 0.46,
+      "eventIndex": 2,
+      "leftLastIndex": 1,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.38,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "recursive-bridge-end-2",
+      "scenario": "recursive",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5800000000000001,
+      "eventIndex": 2,
+      "leftLastIndex": 2,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.46,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "equal-time-bridge-end-2",
+      "scenario": "equal-time",
+      "kind": "bridge-end",
+      "timeSeconds": 0.67,
+      "eventIndex": 2,
+      "leftLastIndex": 2,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.55,
+      "nextCommandSeconds": null
+    }
+  ],
+  "skipped": [
+    {
+      "scenario": "default",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "early",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "mid",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "late",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "shifted",
+      "kind": "trigger",
+      "timeSeconds": 0.05,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "run-loop",
+      "kind": "trigger",
+      "timeSeconds": 0.48,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "rapid",
+      "kind": "trigger",
+      "timeSeconds": 0.3,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "rapid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.46,
+      "eventIndex": 1,
+      "reason": "Replaced by next explicit trigger at or before nominal end"
+    },
+    {
+      "scenario": "recursive",
+      "kind": "trigger",
+      "timeSeconds": 0.3,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "recursive",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5,
+      "eventIndex": 1,
+      "reason": "Replaced by next explicit trigger at or before nominal end"
+    },
+    {
+      "scenario": "equal-time",
+      "kind": "trigger",
+      "timeSeconds": 0.3,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "id": "equal-time-cut-1",
+      "scenario": "equal-time",
+      "kind": "cut",
+      "timeSeconds": 0.55,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": 0.55,
+      "reason": "Equal-time internal seam lacks a positive displayed left or right branch"
+    },
+    {
+      "scenario": "equal-time",
+      "kind": "bridge-end",
+      "timeSeconds": 0.67,
+      "eventIndex": 1,
+      "reason": "Replaced by next explicit trigger at or before nominal end"
+    },
+    {
+      "id": "equal-time-cut-2",
+      "scenario": "equal-time",
+      "kind": "cut",
+      "timeSeconds": 0.55,
+      "eventIndex": 2,
+      "leftLastIndex": 1,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.55,
+      "nextCommandSeconds": null,
+      "reason": "Equal-time internal seam lacks a positive displayed left or right branch"
+    },
+    {
+      "scenario": "gap",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "gap",
+      "kind": "trigger",
+      "timeSeconds": 0.9,
+      "eventIndex": 1,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    }
+  ],
+  "triggerReceipts": [
+    {
+      "scenario": "default",
+      "eventIndex": 0,
+      "timeSeconds": 0.17,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "default",
+      "eventIndex": 1,
+      "timeSeconds": 0.42,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "early",
+      "eventIndex": 0,
+      "timeSeconds": 0.17,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "early",
+      "eventIndex": 1,
+      "timeSeconds": 0.2,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "mid",
+      "eventIndex": 0,
+      "timeSeconds": 0.17,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "mid",
+      "eventIndex": 1,
+      "timeSeconds": 0.3,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "late",
+      "eventIndex": 0,
+      "timeSeconds": 0.17,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "late",
+      "eventIndex": 1,
+      "timeSeconds": 0.72,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "shifted",
+      "eventIndex": 0,
+      "timeSeconds": 0.05,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "shifted",
+      "eventIndex": 1,
+      "timeSeconds": 0.3,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "run-loop",
+      "eventIndex": 0,
+      "timeSeconds": 0.48,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "run-loop",
+      "eventIndex": 1,
+      "timeSeconds": 0.73,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "rapid",
+      "eventIndex": 0,
+      "timeSeconds": 0.3,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "rapid",
+      "eventIndex": 1,
+      "timeSeconds": 0.34,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "rapid",
+      "eventIndex": 2,
+      "timeSeconds": 0.38,
+      "beforeShotActive": true,
+      "beforeCarryActive": true,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 3,
+      "carryCount": 2
+    },
+    {
+      "scenario": "recursive",
+      "eventIndex": 0,
+      "timeSeconds": 0.3,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "recursive",
+      "eventIndex": 1,
+      "timeSeconds": 0.38,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "recursive",
+      "eventIndex": 2,
+      "timeSeconds": 0.46,
+      "beforeShotActive": true,
+      "beforeCarryActive": true,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 3,
+      "carryCount": 2
+    },
+    {
+      "scenario": "equal-time",
+      "eventIndex": 0,
+      "timeSeconds": 0.3,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "equal-time",
+      "eventIndex": 1,
+      "timeSeconds": 0.55,
+      "beforeShotActive": true,
+      "beforeCarryActive": false,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 1
+    },
+    {
+      "scenario": "equal-time",
+      "eventIndex": 2,
+      "timeSeconds": 0.55,
+      "beforeShotActive": true,
+      "beforeCarryActive": true,
+      "afterCarryActive": true,
+      "jumpM": 0,
+      "shotCount": 3,
+      "carryCount": 2
+    },
+    {
+      "scenario": "gap",
+      "eventIndex": 0,
+      "timeSeconds": 0.17,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 1,
+      "carryCount": 0
+    },
+    {
+      "scenario": "gap",
+      "eventIndex": 1,
+      "timeSeconds": 0.9,
+      "beforeShotActive": false,
+      "beforeCarryActive": false,
+      "afterCarryActive": false,
+      "jumpM": 0,
+      "shotCount": 2,
+      "carryCount": 0
+    }
+  ],
+  "stepsSeconds": [
+    0.004166666666666667,
+    0.0010416666666666667,
+    0.00026041666666666666,
+    0.00006510416666666667
+  ],
+  "sourceKeysAssetSeconds": {
+    "Run": [
+      0,
+      0.01666666753590107,
+      0.03333333507180214,
+      0.05000000074505806,
+      0.06666667014360428,
+      0.0833333358168602,
+      0.10000000149011612,
+      0.11666666716337204,
+      0.13333334028720856,
+      0.15000000596046448,
+      0.1666666716337204,
+      0.18333333730697632,
+      0.20000000298023224,
+      0.21666666865348816,
+      0.23333333432674408,
+      0.25,
+      0.2666666805744171,
+      0.28333333134651184,
+      0.30000001192092896,
+      0.3166666626930237,
+      0.3333333432674408,
+      0.3499999940395355,
+      0.36666667461395264,
+      0.38333332538604736,
+      0.4000000059604645,
+      0.4166666567325592,
+      0.4333333373069763,
+      0.44999998807907104,
+      0.46666666865348816,
+      0.4833333194255829,
+      0.5,
+      0.5166666507720947,
+      0.5333333611488342,
+      0.550000011920929,
+      0.5666666626930237,
+      0.5833333134651184,
+      0.6000000238418579
+    ],
+    "Shoot": [
+      0,
+      0.12999999523162842,
+      0.18000000715255737,
+      0.19499999284744263,
+      0.25,
+      0.3100000023841858,
+      0.3799999952316284,
+      0.6000000238418579
+    ]
+  },
+  "sourceDurationsSeconds": {
+    "Run": 0.6000000238418579,
+    "Shoot": 0.6000000238418579,
+    "burst": 0.20000000298023224
+  },
+  "units": {
+    "marker": "m/s",
+    "angular": "rad/s",
+    "markerSpace": "world",
+    "angularSpace": "spatial-parent-frame"
+  },
+  "counts": {
+    "scenarios": 10,
+    "triggerReceipts": 23,
+    "seams": 19,
+    "stencils": 76,
+    "poseRows": 456,
+    "metricRows": 456,
+    "sessions": 502
+  },
+  "protectedMarkerMaxResidualM": 9.992007221626409e-16,
+  "summary": [
+    {
+      "seamId": "default-cut-1",
+      "scenario": "default",
+      "kind": "cut",
+      "timeSeconds": 0.42,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.0350726876372713,
+          "rightSpeed": 1.0350426356645488,
+          "velocityGap": 0.00003216150985975833,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.035198258540336,
+          "rightSpeed": 1.0351982585385766,
+          "velocityGap": 1.7788641738797946e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.2127569279476917,
+          "rightSpeed": 3.2127569278268506,
+          "velocityGap": 1.2316564752041136e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344687014977,
+          "rightSpeed": 1.9594344686913425,
+          "velocityGap": 1.0512191016065873e-11,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.000002667744425347115,
+          "rightSpeed": 0.000050979754724267,
+          "velocityGap": 0.000048590965126052835,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.000004446006863491696,
+          "rightSpeed": 0.00001778147128276706,
+          "velocityGap": 0.000013728240122950804,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07503730270690208,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.007953993645157285,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0005110955904259883,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.00003216150985975833,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "default-bridge-end-1",
+      "scenario": "default",
+      "kind": "bridge-end",
+      "timeSeconds": 0.54,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.8990104036347983,
+          "rightSpeed": 1.8990085604175024,
+          "velocityGap": 0.0000021301334000582367,
+          "nativeRunVelocityGap": 1.2397192345943387e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.22390745072655832,
+          "rightSpeed": 0.2239074507279899,
+          "velocityGap": 2.6760013966283515e-12,
+          "nativeRunVelocityGap": 2.5582660799061212e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.703300469455743,
+          "rightSpeed": 4.70330046663309,
+          "velocityGap": 7.10750471641684e-9,
+          "nativeRunVelocityGap": 7.1079057773246e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.8005891652050865,
+          "rightSpeed": 4.800589165112822,
+          "velocityGap": 3.5774977188806507e-10,
+          "nativeRunVelocityGap": 3.412116254510693e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 0,
+          "leftSpeed": 2.177078904215733,
+          "rightSpeed": 2.1770771608387918,
+          "velocityGap": 0.0000018153014133217708,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 1.2716645326499347,
+          "rightSpeed": 1.2716620663988372,
+          "velocityGap": 0.0000024668481993621433,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07818001746032531,
+          "nativeRunGap": 0.10201518450671299,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005997542777385484,
+          "nativeRunGap": 1.9440056087333605e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00003469459443908111,
+          "nativeRunGap": 2.973242309929451e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021301334000582367,
+          "nativeRunGap": 1.2397192345943387e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "early-cut-1",
+      "scenario": "early",
+      "kind": "cut",
+      "timeSeconds": 0.2,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 6.020063105298955,
+          "rightSpeed": 0.7196550710925473,
+          "velocityGap": 5.659780803453577,
+          "nativeRunVelocityGap": 1.5465693491492846e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.7696509432767668,
+          "rightSpeed": 0.769650943268395,
+          "velocityGap": 8.530779831705398e-12,
+          "nativeRunVelocityGap": 8.52755359968707e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 5.100450731663952,
+          "rightSpeed": 5.100450731361549,
+          "velocityGap": 1.5954308130337447e-9,
+          "nativeRunVelocityGap": 1.5786726251165916e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.1029407989449,
+          "rightSpeed": 4.102940800628839,
+          "velocityGap": 3.3570999304473196e-9,
+          "nativeRunVelocityGap": 3.3562942298441482e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 5.20417042793042e-17,
+          "leftSpeed": 7.865688949814344,
+          "rightSpeed": 0.000006919746342222127,
+          "velocityGap": 7.8656822512655244,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 1.2143064331837651e-17,
+          "leftSpeed": 7.506633316852447,
+          "rightSpeed": 0.000006745472039348401,
+          "velocityGap": 7.506626618463898,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 6.010253127080303,
+          "nativeRunGap": 0.10477240445363545,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 5.674190880732735,
+          "nativeRunGap": 6.391685341191442e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 5.660592080362644,
+          "nativeRunGap": 1.226195850415734e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 5.659780803453577,
+          "nativeRunGap": 1.5465693491492846e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "early-bridge-end-1",
+      "scenario": "early",
+      "kind": "bridge-end",
+      "timeSeconds": 0.32,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.5714465824315407,
+          "rightSpeed": 2.5714625905780406,
+          "velocityGap": 0.000018331781826764273,
+          "nativeRunVelocityGap": 4.937285334041267e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9794981671086634,
+          "rightSpeed": 0.979498167106957,
+          "velocityGap": 1.7071750391623668e-12,
+          "nativeRunVelocityGap": 1.705510719937414e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.600013250431663,
+          "rightSpeed": 3.600013250505412,
+          "velocityGap": 3.0989776269530804e-10,
+          "nativeRunVelocityGap": 3.1031762877089663e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.355041053726292,
+          "rightSpeed": 6.355041053401751,
+          "velocityGap": 3.891787495171708e-9,
+          "nativeRunVelocityGap": 3.892063166241837e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770529206554916,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.0000249327606455611,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716513249167223,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000011459214619282595,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.05304240618789133,
+          "nativeRunGap": 0.020212419557099875,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.004460640092138066,
+          "nativeRunGap": 1.8307624327006404e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0002904257660884231,
+          "nativeRunGap": 2.8619508474939627e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000018331781826764273,
+          "nativeRunGap": 4.937285334041267e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "mid-cut-1",
+      "scenario": "mid",
+      "kind": "cut",
+      "timeSeconds": 0.3,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.1100157794240708,
+          "rightSpeed": 1.1100212249096937,
+          "velocityGap": 0.000018120836016547754,
+          "nativeRunVelocityGap": 2.787139543786649e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9214613985296266,
+          "rightSpeed": 0.9214613985279209,
+          "velocityGap": 1.706135029904003e-12,
+          "nativeRunVelocityGap": 5.9685589803848416e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.953476970511281,
+          "rightSpeed": 3.9534769706372574,
+          "velocityGap": 4.569073336207266e-10,
+          "nativeRunVelocityGap": 4.5600863586135396e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.755740286687025,
+          "rightSpeed": 6.755740288127828,
+          "velocityGap": 8.991602095611856e-9,
+          "nativeRunVelocityGap": 9.008592307414585e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 5.551115123125785e-17,
+          "leftSpeed": 0.000003992466475274402,
+          "rightSpeed": 0.000033082312722407,
+          "velocityGap": 0.000029331927401071683,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 0.000002335717277219132,
+          "rightSpeed": 0.000011552427786967185,
+          "velocityGap": 0.000009874534243740271,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.04825755973936827,
+          "nativeRunGap": 0.03879090046878288,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.00429884562064657,
+          "nativeRunGap": 1.6001723478372033e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00027474822307472406,
+          "nativeRunGap": 2.5003077874746725e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000018120836016547754,
+          "nativeRunGap": 2.787139543786649e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "mid-bridge-end-1",
+      "scenario": "mid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.42,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.9311084098365842,
+          "rightSpeed": 0.9311079760903559,
+          "velocityGap": 4.7616011610167254e-7,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351982585402688,
+          "rightSpeed": 1.0351982585385766,
+          "velocityGap": 1.705510719937414e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.212756927924747,
+          "rightSpeed": 3.2127569278268506,
+          "velocityGap": 1.2409802659726352e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344686842302,
+          "rightSpeed": 1.9594344686913425,
+          "velocityGap": 8.737075716532785e-12,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770777271384048,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 5.662958266256387e-7,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716623980317021,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 3.3162876388962994e-7,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.15785179227490462,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0001967821623673417,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.000008437342216922693,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 4.7616011610167254e-7,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "late-cut-1",
+      "scenario": "late",
+      "kind": "cut",
+      "timeSeconds": 0.72,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.718092491561127,
+          "rightSpeed": 1.0202153233244369,
+          "velocityGap": 2.8861674870159093,
+          "nativeRunVelocityGap": 1.370224141509328e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351973330020412,
+          "rightSpeed": 1.03519733300711,
+          "velocityGap": 5.115977085941192e-12,
+          "nativeRunVelocityGap": 5.115977085941192e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 1.959423888808055,
+          "rightSpeed": 1.9594238888195592,
+          "velocityGap": 1.1599270118619635e-11,
+          "nativeRunVelocityGap": 1.1599270118619635e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.212746795017899,
+          "rightSpeed": 3.2127467948854274,
+          "velocityGap": 1.2149719813756631e-9,
+          "nativeRunVelocityGap": 1.2149719813756631e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 8.673617379884035e-19,
+          "leftSpeed": 4.800812350273594,
+          "rightSpeed": 0.000008947253025979237,
+          "velocityGap": 4.800820726535127,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 4.528281073855906,
+          "rightSpeed": 0.000009282126777781732,
+          "velocityGap": 4.52829022676016,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 3.006199910153286,
+          "nativeRunGap": 0.14100262707573344,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 2.8898397905782955,
+          "nativeRunGap": 2.0298742631578384e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 2.8863994877248396,
+          "nativeRunGap": 3.1599058753049163e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 2.8861674870159093,
+          "nativeRunGap": 1.370224141509328e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "late-bridge-end-1",
+      "scenario": "late",
+      "kind": "bridge-end",
+      "timeSeconds": 0.84,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.6115375843025825,
+          "rightSpeed": 1.6115577420680967,
+          "velocityGap": 0.000021241474926595967,
+          "nativeRunVelocityGap": 3.042483924695342e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.22390730058570535,
+          "rightSpeed": 0.22390730058703526,
+          "velocityGap": 1.706135029904003e-12,
+          "nativeRunVelocityGap": 1.706135029904003e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.800589787359842,
+          "rightSpeed": 4.800589787288256,
+          "velocityGap": 3.7016323776141843e-10,
+          "nativeRunVelocityGap": 3.7016323776141843e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.703299063745673,
+          "rightSpeed": 4.7032990609454055,
+          "velocityGap": 7.0875135318665896e-9,
+          "nativeRunVelocityGap": 7.0875135318665896e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.177050366238845,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.00002697636650718971,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716485920202625,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000013646134624199164,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.056491819364913105,
+          "nativeRunGap": 0.07790557744112624,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0051766069794183306,
+          "nativeRunGap": 1.7941265774290774e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0003366181611824344,
+          "nativeRunGap": 2.7892792899358436e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000021241474926595967,
+          "nativeRunGap": 3.042483924695342e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "shifted-cut-1",
+      "scenario": "shifted",
+      "kind": "cut",
+      "timeSeconds": 0.3,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.1097890465379316,
+          "rightSpeed": 1.1097953417996933,
+          "velocityGap": 0.000019519460232317186,
+          "nativeRunVelocityGap": 2.787139543786649e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9214613985253648,
+          "rightSpeed": 0.9214613985313259,
+          "velocityGap": 5.9685589803848416e-12,
+          "nativeRunVelocityGap": 5.9685589803848416e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.9534769705028587,
+          "rightSpeed": 3.953476970635562,
+          "velocityGap": 4.5600863586135396e-10,
+          "nativeRunVelocityGap": 4.5600863586135396e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.755740286674921,
+          "rightSpeed": 6.755740288129668,
+          "velocityGap": 9.008592307414585e-9,
+          "nativeRunVelocityGap": 9.008592307414585e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.0000026677410147377613,
+          "rightSpeed": 0.00003412436341881803,
+          "velocityGap": 0.000031974847624907304,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.0000044460057288758,
+          "rightSpeed": 0.000013291167654949231,
+          "velocityGap": 0.000009849073090560756,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.05373769336761072,
+          "nativeRunGap": 0.03879090046878288,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.004871471417229767,
+          "nativeRunGap": 1.6001723478372033e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00031073824543985796,
+          "nativeRunGap": 2.5003077874746725e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000019519460232317186,
+          "nativeRunGap": 2.787139543786649e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "shifted-bridge-end-1",
+      "scenario": "shifted",
+      "kind": "bridge-end",
+      "timeSeconds": 0.42,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.9311097361033563,
+          "rightSpeed": 0.9311079760884501,
+          "velocityGap": 0.0000021299887815685236,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.035198258538629,
+          "rightSpeed": 1.0351982585402817,
+          "velocityGap": 1.7239872586632754e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.2127569279473343,
+          "rightSpeed": 3.2127569278286323,
+          "velocityGap": 1.2314269849908889e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344686999436,
+          "rightSpeed": 1.9594344686962952,
+          "velocityGap": 4.496674629392811e-12,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770789042103917,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.0000018152923895098323,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716645326474523,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.0000024668416259258794,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.1631730672091663,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005993219345973628,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00003468654409280461,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021299887815685236,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "run-loop-cut-1",
+      "scenario": "run-loop",
+      "kind": "cut",
+      "timeSeconds": 0.73,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.9980175322547903,
+          "rightSpeed": 0.21393613790981822,
+          "velocityGap": 0.8048722033025593,
+          "nativeRunVelocityGap": 0.7170350046940066,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351973330045812,
+          "rightSpeed": 0.3033700094490166,
+          "velocityGap": 0.7680156391469664,
+          "nativeRunVelocityGap": 0.7680156391469664,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 1.950862893040105,
+          "rightSpeed": 2.2256574436155594,
+          "velocityGap": 0.712421391394065,
+          "nativeRunVelocityGap": 0.712421391394065,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.230702632507706,
+          "rightSpeed": 2.7716132310441086,
+          "velocityGap": 0.4784106677247243,
+          "nativeRunVelocityGap": 0.4784106677247243,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.000002667744425347115,
+          "rightSpeed": 0.000026222782822986576,
+          "velocityGap": 0.000024364845611188343,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.0000044460062294374924,
+          "rightSpeed": 0.000011445223174636098,
+          "velocityGap": 0.000008692139536346201,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.8327499712732483,
+          "nativeRunGap": 0.7174303335608369,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.8072663794698518,
+          "nativeRunGap": 0.717404901963126,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.8053265732742454,
+          "nativeRunGap": 0.7173306014026771,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.8048722033025593,
+          "nativeRunGap": 0.7170350046940066,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "run-loop-bridge-end-1",
+      "scenario": "run-loop",
+      "kind": "bridge-end",
+      "timeSeconds": 0.85,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.8919824426596894,
+          "rightSpeed": 1.8919803219038915,
+          "velocityGap": 0.000002130063187334812,
+          "nativeRunVelocityGap": 8.942682099218627e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.21149151436938016,
+          "rightSpeed": 0.21149151437009744,
+          "velocityGap": 8.543149943144392e-13,
+          "nativeRunVelocityGap": 8.543149943144392e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.565868482203899,
+          "rightSpeed": 4.5658684822654925,
+          "velocityGap": 2.7350293461760157e-10,
+          "nativeRunVelocityGap": 2.7350293461760157e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.759659335906033,
+          "rightSpeed": 5.759659308608711,
+          "velocityGap": 7.652222951482334e-8,
+          "nativeRunVelocityGap": 7.652222951482334e-8,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770789042108016,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000001815291309666021,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.271664532649472,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000002466843598976157,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07706865476430141,
+          "nativeRunGap": 0.07545826272922787,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005995687854326732,
+          "nativeRunGap": 4.298339887684938e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.000034690441949662286,
+          "nativeRunGap": 6.684362318920518e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000002130063187334812,
+          "nativeRunGap": 8.942682099218627e-12,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "rapid-cut-1",
+      "scenario": "rapid",
+      "kind": "cut",
+      "timeSeconds": 0.34,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 6.674655362161346,
+          "rightSpeed": 1.0688362761862737,
+          "velocityGap": 6.941105952892904,
+          "nativeRunVelocityGap": 4.9411491290768786e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9204420884227517,
+          "rightSpeed": 0.9204420884253084,
+          "velocityGap": 2.5585089000282873e-12,
+          "nativeRunVelocityGap": 2.5585089000282873e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.269426815203281,
+          "rightSpeed": 3.269426815255087,
+          "velocityGap": 3.4508295636603904e-10,
+          "nativeRunVelocityGap": 3.4508295636603904e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.267759902137106,
+          "rightSpeed": 5.267759900816953,
+          "velocityGap": 2.324946784928002e-9,
+          "nativeRunVelocityGap": 2.324946784928002e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.4528309111305756e-17,
+          "leftSpeed": 11.873305663735295,
+          "rightSpeed": 0.000012575939751890674,
+          "velocityGap": 11.873293479215834,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 3.469446951953616e-18,
+          "leftSpeed": 3.7165142203015864,
+          "rightSpeed": 0.000006407024295156469,
+          "velocityGap": 3.7165094480872707,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 7.072348812157665,
+          "nativeRunGap": 0.23328799141242948,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 6.95353939082655,
+          "nativeRunGap": 1.84254027297383e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 6.941877724100024,
+          "nativeRunGap": 2.881456900696336e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 6.941105952892904,
+          "nativeRunGap": 4.9411491290768786e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "rapid-cut-2",
+      "scenario": "rapid",
+      "kind": "cut",
+      "timeSeconds": 0.38,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.169996837438468,
+          "rightSpeed": 1.4909781389542813,
+          "velocityGap": 3.582537413309041,
+          "nativeRunVelocityGap": 2.971449040853479,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.478365503787678,
+          "rightSpeed": 1.4696536905361732,
+          "velocityGap": 2.942688252580559,
+          "nativeRunVelocityGap": 2.942688252580559,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.225683501472319,
+          "rightSpeed": 3.7815508098926163,
+          "velocityGap": 0.7017137352828233,
+          "nativeRunVelocityGap": 0.7017137352828233,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 2.357224367999417,
+          "rightSpeed": 2.7537665647145295,
+          "velocityGap": 0.3996719566003755,
+          "nativeRunVelocityGap": 0.3996719566003755,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.3852447794681104e-17,
+          "leftSpeed": 2.7991476290022277,
+          "rightSpeed": 0.000017538103698530828,
+          "velocityGap": 2.7991302106005715,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 1.2143064331837647e-17,
+          "leftSpeed": 0.7975898180743876,
+          "rightSpeed": 0.00000554368620208351,
+          "velocityGap": 0.7975852225774975,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 3.5008705907271236,
+          "nativeRunGap": 2.971451918150351,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 3.578173711172093,
+          "nativeRunGap": 2.971449420692698,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 3.582296706571899,
+          "nativeRunGap": 2.971449066130895,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 3.582537413309041,
+          "nativeRunGap": 2.971449040853479,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "rapid-bridge-end-2",
+      "scenario": "rapid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.4411281956074187,
+          "rightSpeed": 1.4411482505042996,
+          "velocityGap": 0.000022168037475967417,
+          "nativeRunVelocityGap": 1.6235396194869295e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.7696515453805017,
+          "rightSpeed": 0.769651545384656,
+          "velocityGap": 4.263261618727853e-12,
+          "nativeRunVelocityGap": 4.263261618727853e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.102944196748669,
+          "rightSpeed": 4.1029441984437724,
+          "velocityGap": 3.35348609292426e-9,
+          "nativeRunVelocityGap": 3.35348609292426e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.100447141019279,
+          "rightSpeed": 5.100447140720551,
+          "velocityGap": 1.6092667115324778e-9,
+          "nativeRunVelocityGap": 1.6092667115324778e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770492485639554,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000027997534311674725,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716483360006918,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.00001381066893269243,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07456986548541761,
+          "nativeRunGap": 0.10653142832569863,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.005404215953855013,
+          "nativeRunGap": 1.0515873199193132e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0003513222377573685,
+          "nativeRunGap": 1.3449226873336283e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000022168037475967417,
+          "nativeRunGap": 1.6235396194869295e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "recursive-cut-1",
+      "scenario": "recursive",
+      "kind": "cut",
+      "timeSeconds": 0.38,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 7.154646769716422,
+          "rightSpeed": 1.5047316890727476,
+          "velocityGap": 8.542524843905232,
+          "nativeRunVelocityGap": 2.971449040853479,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.478365503787678,
+          "rightSpeed": 1.4696536905361732,
+          "velocityGap": 2.942688252580559,
+          "nativeRunVelocityGap": 2.942688252580559,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.225683501472319,
+          "rightSpeed": 3.7815508098926163,
+          "velocityGap": 0.7017137352828233,
+          "nativeRunVelocityGap": 0.7017137352828233,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 2.357224367999417,
+          "rightSpeed": 2.7537665647145295,
+          "velocityGap": 0.3996719566003755,
+          "nativeRunVelocityGap": 0.3996719566003755,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.3877787807814454e-17,
+          "leftSpeed": 7.429119582496693,
+          "rightSpeed": 0.00003466813653270902,
+          "velocityGap": 7.429086547865215,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.0816681711721682e-17,
+          "leftSpeed": 4.272054850439802,
+          "rightSpeed": 0.000009481820937302578,
+          "velocityGap": 4.272048332167274,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 8.490086259962943,
+          "nativeRunGap": 2.971451918150351,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 8.538821101615316,
+          "nativeRunGap": 2.971449420692698,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 8.542301128133932,
+          "nativeRunGap": 2.971449066130895,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 8.542524843905232,
+          "nativeRunGap": 2.971449040853479,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "recursive-cut-2",
+      "scenario": "recursive",
+      "kind": "cut",
+      "timeSeconds": 0.46,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 5.224433463419844,
+          "rightSpeed": 0.43520095417411225,
+          "velocityGap": 5.002395275965164,
+          "nativeRunVelocityGap": 1.8534442908837483e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.4356941610093466,
+          "rightSpeed": 0.4356941610036893,
+          "velocityGap": 5.984485725012648e-12,
+          "nativeRunVelocityGap": 5.975588834376673e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 2.575204807957863,
+          "rightSpeed": 2.5752048079520553,
+          "velocityGap": 1.0908710182849425e-10,
+          "nativeRunVelocityGap": 1.0922010307339121e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.0190749084320982,
+          "rightSpeed": 3.0190749084142117,
+          "velocityGap": 7.350254655406729e-11,
+          "nativeRunVelocityGap": 7.14346746458369e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.3877787807814454e-17,
+          "leftSpeed": 5.869934417908406,
+          "rightSpeed": 0.000041892590582555826,
+          "velocityGap": 5.869894026530323,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.0816681711721682e-17,
+          "leftSpeed": 3.375458026205578,
+          "rightSpeed": 0.000011072137536038953,
+          "velocityGap": 3.3754491969779283,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 5.018498739056188,
+          "nativeRunGap": 0.1152482307896054,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 4.9993076060424935,
+          "nativeRunGap": 1.026134444059918e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 5.002207716137299,
+          "nativeRunGap": 2.044504345993003e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 5.002395275965164,
+          "nativeRunGap": 1.8534442908837483e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "recursive-bridge-end-2",
+      "scenario": "recursive",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5800000000000001,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.435389076162819,
+          "rightSpeed": 2.652409531325917,
+          "velocityGap": 0.2482735672393175,
+          "nativeRunVelocityGap": 0.37817855978045445,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.5001954613887761,
+          "rightSpeed": 0.7538497852178295,
+          "velocityGap": 0.26178282415075915,
+          "nativeRunVelocityGap": 0.2617828241574789,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 7.0932742385761856,
+          "rightSpeed": 6.274898185329927,
+          "velocityGap": 4.816810954066843,
+          "nativeRunVelocityGap": 4.816810954058836,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.518958625296647,
+          "rightSpeed": 4.208970229591318,
+          "velocityGap": 0.47721435392156275,
+          "nativeRunVelocityGap": 0.4772143539125546,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 0,
+          "leftSpeed": 2.1770668603906467,
+          "rightSpeed": 2.1770771608387918,
+          "velocityGap": 0.00001030044814428949,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 1.2716561047706023,
+          "rightSpeed": 1.2716620663988372,
+          "velocityGap": 0.0000059616282348854505,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.2692831870674431,
+          "nativeRunGap": 0.3784397317558093,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.25024502941762583,
+          "nativeRunGap": 0.3783882517990814,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.24849774582692769,
+          "nativeRunGap": 0.37834435328293725,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.2482735672393175,
+          "nativeRunGap": 0.37817855978045445,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "equal-time-bridge-end-2",
+      "scenario": "equal-time",
+      "kind": "bridge-end",
+      "timeSeconds": 0.67,
+      "finest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 3.2800751474462815,
+          "rightSpeed": 3.2800730722140927,
+          "velocityGap": 0.0000021302001776618835,
+          "nativeRunVelocityGap": 2.3100398921333292e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.4783668255520332,
+          "rightSpeed": 1.4783668255520392,
+          "velocityGap": 1.199040866595169e-13,
+          "nativeRunVelocityGap": 1.199040866595169e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.3555862957239224,
+          "rightSpeed": 3.355586291584702,
+          "velocityGap": 5.805707112982777e-9,
+          "nativeRunVelocityGap": 5.805707112982777e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.197976057855661,
+          "rightSpeed": 4.197976057874814,
+          "velocityGap": 7.548853643769541e-11,
+          "nativeRunVelocityGap": 7.548853643769541e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770789042108016,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000001815291309666021,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.271664532649472,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000002466843598976157,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "muzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.3609978405470144,
+          "nativeRunGap": 0.3393205501205636,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005999808736749166,
+          "nativeRunGap": 1.126831042801111e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00003469883519534803,
+          "nativeRunGap": 1.7556667394181334e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021302001776618835,
+          "nativeRunGap": 2.3100398921333292e-11,
+          "jump": 0
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "seamId": "default-cut-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 5.551115123125783e-17
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.0066666388511657515
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "default-cut-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 5.551115123125783e-17
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "default-cut-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 5.551115123125783e-17
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "default-cut-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 5.551115123125783e-17
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "default-bridge-end-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666693985462158
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0.006666693985462158
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.006666693985462158
+      }
+    },
+    {
+      "seamId": "default-bridge-end-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666693985462158
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666693985462158
+      }
+    },
+    {
+      "seamId": "default-bridge-end-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666693985462158
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666693985462158
+      }
+    },
+    {
+      "seamId": "default-bridge-end-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666693985462158
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666693985462158
+      }
+    },
+    {
+      "seamId": "early-cut-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.003333337306976325
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+      }
+    },
+    {
+      "seamId": "early-cut-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+      }
+    },
+    {
+      "seamId": "early-cut-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+      }
+    },
+    {
+      "seamId": "early-cut-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+      }
+    },
+    {
+      "seamId": "early-bridge-end-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.006666662693023684
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.006666662693023684
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666662693023684
+      }
+    },
+    {
+      "seamId": "early-bridge-end-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666662693023684
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666662693023684
+      }
+    },
+    {
+      "seamId": "early-bridge-end-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666662693023684
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666662693023684
+      }
+    },
+    {
+      "seamId": "early-bridge-end-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666662693023684
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666662693023684
+      }
+    },
+    {
+      "seamId": "mid-cut-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": -4.768371530960991e-9
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.0033333432674407804
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": -4.768371530960991e-9
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 4.768371530960991e-9
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      }
+    },
+    {
+      "seamId": "mid-cut-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": -4.768371530960991e-9
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": -4.768371530960991e-9
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 4.768371530960991e-9
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      }
+    },
+    {
+      "seamId": "mid-cut-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": -4.768371530960991e-9
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": -4.768371530960991e-9
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 4.768371530960991e-9
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      }
+    },
+    {
+      "seamId": "mid-cut-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": -4.768371530960991e-9
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": -4.768371530960991e-9
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 4.768371530960991e-9
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      }
+    },
+    {
+      "seamId": "mid-bridge-end-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.0066666388511657515
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "mid-bridge-end-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "mid-bridge-end-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "mid-bridge-end-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "late-cut-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.006666641831397979
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.006666641831397979
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666641831397979
+      }
+    },
+    {
+      "seamId": "late-cut-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666641831397979
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666641831397979
+      }
+    },
+    {
+      "seamId": "late-cut-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666641831397979
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666641831397979
+      }
+    },
+    {
+      "seamId": "late-cut-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666641831397979
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666641831397979
+      }
+    },
+    {
+      "seamId": "late-bridge-end-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666698455810582
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0.006666698455810582
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.006666698455810582
+      }
+    },
+    {
+      "seamId": "late-bridge-end-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666698455810582
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666698455810582
+      }
+    },
+    {
+      "seamId": "late-bridge-end-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666698455810582
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666698455810582
+      }
+    },
+    {
+      "seamId": "late-bridge-end-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666698455810582
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666698455810582
+      }
+    },
+    {
+      "seamId": "shifted-cut-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.0033333432674407804
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      }
+    },
+    {
+      "seamId": "shifted-cut-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      }
+    },
+    {
+      "seamId": "shifted-cut-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      }
+    },
+    {
+      "seamId": "shifted-cut-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333432674407804
+      }
+    },
+    {
+      "seamId": "shifted-bridge-end-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.0066666388511657515
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "shifted-bridge-end-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "shifted-bridge-end-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "shifted-bridge-end-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0066666388511657515
+      }
+    },
+    {
+      "seamId": "run-loop-cut-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 2.384185793236071e-8
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 2.384185793236071e-8
+      }
+    },
+    {
+      "seamId": "run-loop-cut-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 2.384185793236071e-8
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 2.384185793236071e-8
+      }
+    },
+    {
+      "seamId": "run-loop-cut-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 2.384185793236071e-8
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 2.384185793236071e-8
+      }
+    },
+    {
+      "seamId": "run-loop-cut-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 2.384185793236071e-8
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.384185793236071e-8
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 2.384185793236071e-8
+      }
+    },
+    {
+      "seamId": "run-loop-bridge-end-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.0033333015441894265
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.0033333015441894265
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333015441894265
+      }
+    },
+    {
+      "seamId": "run-loop-bridge-end-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333015441894265
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333015441894265
+      }
+    },
+    {
+      "seamId": "run-loop-bridge-end-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333015441894265
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333015441894265
+      }
+    },
+    {
+      "seamId": "run-loop-bridge-end-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333015441894265
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333015441894265
+      }
+    },
+    {
+      "seamId": "rapid-cut-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0.006666668653488139
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+      }
+    },
+    {
+      "seamId": "rapid-cut-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+      }
+    },
+    {
+      "seamId": "rapid-cut-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+      }
+    },
+    {
+      "seamId": "rapid-cut-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+      }
+    },
+    {
+      "seamId": "rapid-cut-2",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": true,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Run-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Run-key",
+          "Shoot-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      }
+    },
+    {
+      "seamId": "rapid-cut-2",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": true,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Run-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Run-key",
+          "Shoot-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      }
+    },
+    {
+      "seamId": "rapid-cut-2",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": true,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Run-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Run-key",
+          "Shoot-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      }
+    },
+    {
+      "seamId": "rapid-cut-2",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": true,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Run-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Run-key",
+          "Shoot-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      }
+    },
+    {
+      "seamId": "rapid-bridge-end-2",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.0033333086222410158
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.0033333086222410158
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333086222410158
+      }
+    },
+    {
+      "seamId": "rapid-bridge-end-2",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333086222410158
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333086222410158
+      }
+    },
+    {
+      "seamId": "rapid-bridge-end-2",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333086222410158
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333086222410158
+      }
+    },
+    {
+      "seamId": "rapid-bridge-end-2",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333086222410158
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333086222410158
+      }
+    },
+    {
+      "seamId": "recursive-cut-1",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Run-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Run-key",
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      }
+    },
+    {
+      "seamId": "recursive-cut-1",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Run-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Run-key",
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      }
+    },
+    {
+      "seamId": "recursive-cut-1",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Run-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Run-key",
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      }
+    },
+    {
+      "seamId": "recursive-cut-1",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "Run-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Run-key",
+          "Shoot-key",
+          "trigger-1"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-1",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.016666650772094727
+      }
+    },
+    {
+      "seamId": "recursive-cut-2",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": true,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 0.0033333134651183927
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+      }
+    },
+    {
+      "seamId": "recursive-cut-2",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": true,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+      }
+    },
+    {
+      "seamId": "recursive-cut-2",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": true,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+      }
+    },
+    {
+      "seamId": "recursive-cut-2",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": true,
+      "newAnchorCarryActive": true,
+      "leftBoundaries": {
+        "anchor": [
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "Shoot-key",
+          "trigger-2"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Shoot-key",
+            "deltaSeconds": 0
+          },
+          {
+            "label": "trigger-2",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+      }
+    },
+    {
+      "seamId": "recursive-bridge-end-2",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          },
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 2.5331973962927634e-8
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          },
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 2.5331973962927634e-8
+      }
+    },
+    {
+      "seamId": "recursive-bridge-end-2",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          },
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 2.5331973962927634e-8
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          },
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 2.5331973962927634e-8
+      }
+    },
+    {
+      "seamId": "recursive-bridge-end-2",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          },
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 2.5331973962927634e-8
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          },
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 2.5331973962927634e-8
+      }
+    },
+    {
+      "seamId": "recursive-bridge-end-2",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          },
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 2.5331973962927634e-8
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          },
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": 2.5331973962927634e-8
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 2.5331973962927634e-8
+      }
+    },
+    {
+      "seamId": "equal-time-bridge-end-2",
+      "h": 0.004166666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [
+          {
+            "label": "Run-key",
+            "deltaSeconds": -0.006666638851165807
+          }
+        ],
+        "nearestNonAnchorDistanceSeconds": 0.006666638851165807
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666638851165807
+      }
+    },
+    {
+      "seamId": "equal-time-bridge-end-2",
+      "h": 0.0010416666666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666638851165807
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666638851165807
+      }
+    },
+    {
+      "seamId": "equal-time-bridge-end-2",
+      "h": 0.00026041666666666666,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666638851165807
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666638851165807
+      }
+    },
+    {
+      "seamId": "equal-time-bridge-end-2",
+      "h": 0.00006510416666666667,
+      "oldAnchorCarryActive": false,
+      "newAnchorCarryActive": false,
+      "leftBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666638851165807
+      },
+      "rightBoundaries": {
+        "anchor": [
+          "carry-nominal-end"
+        ],
+        "nearAnchor": [
+          {
+            "label": "carry-nominal-end",
+            "deltaSeconds": 0
+          }
+        ],
+        "crossings": [],
+        "nearestNonAnchorDistanceSeconds": 0.006666638851165807
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "01 frozen inputs and separate external output validated",
+      "status": "PASS"
+    },
+    {
+      "name": "02 pure branch/quaternion math fixtures, antipodes, multiplication order and raw immutability",
+      "status": "PASS"
+    },
+    {
+      "name": "03 recipe command order and actual carried cuts recorded separately from skipped nonvisible seams",
+      "status": "PASS"
+    },
+    {
+      "name": "04 bounded six-slot stencils with positive explicit-command branch intervals",
+      "status": "PASS"
+    },
+    {
+      "name": "05 sampled cut pose preservation is separate from branch velocity estimates",
+      "status": "PASS"
+    },
+    {
+      "name": "06 protected body and feet positions against independent full Run mixer",
+      "status": "PASS"
+    },
+    {
+      "name": "07 each derivative has six explicit raw row IDs and unit/space labels",
+      "status": "PASS"
+    },
+    {
+      "name": "08 raw Float32 key, exact/near-anchor and side-specific crossing annotations",
+      "status": "PASS"
+    },
+    {
+      "name": "09 pause during active carry preserves authored/actual state while FX advances/expires",
+      "status": "PASS"
+    },
+    {
+      "name": "10 every diagnostic replay retired owned action caches and roots",
+      "status": "PASS"
+    },
+    {
+      "name": "11 unchanged loaded source transforms/parents/geometry/animation arrays",
+      "status": "PASS"
+    },
+    {
+      "name": "12 unchanged source/helper/runtime file bytes",
+      "status": "PASS"
+    }
+  ],
+  "groupCount": 12,
+  "raw": {
+    "velocity-poses.csv.gz": {
+      "sha256": "67705176522670e5702b248c2655ab37d525c9c6c09a472658f8c3098cac2525",
+      "uncompressedSha256": "850bf06276526b9eb869612ef7d7e029bcc416c25c7cb158aa8827755250d3c7",
+      "rows": 456
+    },
+    "velocity-metrics.csv.gz": {
+      "sha256": "6992446c56dbf1f666dedf3c888c2a23710ac9489e567670a4437d9da434b44d",
+      "uncompressedSha256": "7c4486ee80b18a22883f1943fa7162c8fe2c3ef8bc435f083d00f129043ad908",
+      "rows": 456
+    }
+  },
+  "sourceObjectProtection": "Before/after TRS/matrix/parent/geometry/animation snapshot hashes equal within this process; UUIDs intentionally not retained",
+  "limits": [
+    "Read-only finite branch diagnostic of unchanged ST67, no new motion or game policy",
+    "No C1/C2/globalC0/natural motion/aim/contact/art/runtime/performance/G1 acceptance",
+    "Exact and near raw Float32 key flags accompany the full h-series",
+    "Internal equal-time cuts lack a positive displayed branch and are skipped, retained as receipts"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "pinnedRepoInputs": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/raw.py": "11a42aa384e599efaca100b7ef0d2ad17e7c72bdebce58b71197cd1fae3b5bee",
+    "04-Dev-Plan/qa/ST-22-82/worker/results/summary.json": "3feba9320d9ba9417408376253365be5eb233c5abeceb1fd3fd3f0c7895f4e8d",
+    "04-Dev-Plan/qa/ST-22-83/plan.md": "0b87e448077242ef8bfe57c553b891c2fd5aa857de72c356a9195f0b3d08f649"
+  },
+  "predeclarationCommit": "d5a8477331e71d3bd2f656e50c33e99e67ab7318",
+  "sourceCodeSha256": {
+    "run.py": "15a801d46d2352ddbcd1d59636fb37769aa86296edd0eb94d807dd86d9b0af2e",
+    "native.mjs": "a95cba343ad8e97a32530ab34c08e1838ef5776ba0527cbdd6ac7de55a944ef7",
+    "bpy_probe.py": "4625e2cbdfb79981380b9051db380bc124bf6f3d4d02992f34d508683722735d"
+  },
+  "actualTools": {
+    "node": "v24.22.3",
+    "three": "170",
+    "blender": "4.3.2",
+    "importer": [
+      4,
+      3,
+      47
+    ],
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "sharedRawDecoder": "04-Dev-Plan/qa/ST-22-81/reviewer/raw.py",
+  "newIndependentReviewCode": false,
+  "rawSnapshots": "native.json and bpy.json are compact matrices/raw basis values; onevertex+Muzzle only, no full coordinate streams",
+  "noNetworkInstallProviderJob": true
+}

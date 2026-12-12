@@ -1,0 +1,1140 @@
+{
+  "status": "PASS_FINITE_MASKED_SINGLE_RIG_REVIEW",
+  "threeRevision": "170",
+  "scope": "Finite one-character-mixer masked Shoot study; native Run body/feet oracle. No controller/art/contact/G1 acceptance.",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "vfxSha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+  "weightHelperSha256": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+  "helperSha256": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9",
+  "recipeSha256": "4abdef595c066b8e89e371568890594a2cb34dcdd7b25daa2114453b7ae85db5",
+  "checks": [
+    {
+      "name": "Construction owns one cloned character hierarchy and exactly two mixers",
+      "status": "PASS"
+    },
+    {
+      "name": "Derived tracks are exact deep-cloned 37/2/2 Run body/Run arm/Shoot arm partitions",
+      "status": "PASS"
+    },
+    {
+      "name": "Initial split Run exactly matches native full Run at configured phase",
+      "status": "PASS"
+    },
+    {
+      "name": "Run base clocks remain synchronized before and during Shoot",
+      "status": "PASS"
+    },
+    {
+      "name": "Only two local quaternions use Shoot while protected body/feet/skin stay on native Run",
+      "status": "PASS"
+    },
+    {
+      "name": "Fitted MuzzleBurst is explicit and retains source duration/axis/offset",
+      "status": "PASS"
+    },
+    {
+      "name": "Pause freezes all character clocks/weights/pose while an active effect advances and expires",
+      "status": "PASS"
+    },
+    {
+      "name": "Resume continues the retained base and Shoot clocks without a new burst",
+      "status": "PASS"
+    },
+    {
+      "name": "Early explicit retrigger reuses resources and records a hard-cut Muzzle jump without C0 claim",
+      "status": "PASS"
+    },
+    {
+      "name": "Shoot endpoint returns the two arm rotations to moving Run without stopping the base",
+      "status": "PASS"
+    },
+    {
+      "name": "Near-end age0.6 bounds frozen-envelope roundoff without snapping shot time or disturbing Run",
+      "status": "PASS"
+    },
+    {
+      "name": "One hundred inspect reads and nested writes neither tick nor mutate live state",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid delta/options reject before mutating diagnostics or raw pose",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset retains both actual mixers/globalclocks and resets Run phase, shot and cue",
+      "status": "PASS"
+    },
+    {
+      "name": "Twenty reset/retrigger cycles retain one rig and two mixer identities",
+      "status": "PASS"
+    },
+    {
+      "name": "Configuration and missing source contracts reject before any clone",
+      "status": "PASS"
+    },
+    {
+      "name": "Rejected source or parented character clone keeps the unowned source parent",
+      "status": "PASS"
+    },
+    {
+      "name": "Rejected source/empty fitted mount clone leaves source parent and clears owned character bindings",
+      "status": "PASS"
+    },
+    {
+      "name": "Post-character effect construction fault clears both partial roots and actual mixer bindings",
+      "status": "PASS"
+    },
+    {
+      "name": "Dispose stops/uncaches both retained mixers, detaches owned roots and is terminal/idempotent",
+      "status": "PASS"
+    },
+    {
+      "name": "Source GLB bytes and imported TRS/tracks/geometry/materials remain unchanged",
+      "status": "PASS"
+    }
+  ],
+  "samples": {
+    "initial": {
+      "state": "active",
+      "baseClip": "Run",
+      "paused": false,
+      "characterMixerTime": 0,
+      "effectMixerTime": 0,
+      "shot": {
+        "active": false,
+        "ageSeconds": 0,
+        "weight": 0,
+        "durationSeconds": 0.6000000238418579,
+        "triggerCount": 0
+      },
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 0
+      },
+      "actions": [
+        {
+          "clip": "Run.body",
+          "time": 0.12,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Run.arm",
+          "time": 0.12,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Shoot.arm",
+          "time": 0,
+          "effectiveWeight": 0,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.4651534546910481,
+          0.6643238925642068,
+          0.11510408639328194
+        ],
+        "Pelvis": [
+          0.016128168172805168,
+          0.7665677411789082,
+          0
+        ],
+        "FootL": [
+          0.218608530597317,
+          0.5605115974962418,
+          0.1763147547417847
+        ],
+        "FootR": [
+          -0.20125784194194163,
+          0.15584015187527922,
+          -0.20951270275879808
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9385014855254111,
+        -0.19054069353520314,
+        0.2879389315216659,
+        0,
+        -0.27534735563955703,
+        -0.9161848978950622,
+        0.2911852948269678,
+        0,
+        0.208322532894342,
+        -0.35256097053639657,
+        -0.9123060765630022,
+        0,
+        -0.4651534546910481,
+        0.6643238925642068,
+        0.11510408639328194,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7323515209512678,
+          -0.22454571404804569,
+          -0.013991899436299082,
+          0,
+          0.07820362739351683,
+          0.20939721097664005,
+          0.732797725201781,
+          0,
+          -0.21095193416509608,
+          -0.7019170064617101,
+          0.22308582135413363,
+          0,
+          -0.4657041628273279,
+          0.6624914780983566,
+          0.11568647118014065,
+          1
+        ],
+        "forwardOffsetM": 0.002000048565906869,
+        "lateralOffsetM": 1.3745443136096642e-17,
+        "axisDot": 0.9999999999999976
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1,
+        "characterActionCount": 3
+      }
+    },
+    "fullOverlay": {
+      "state": "active",
+      "baseClip": "Run",
+      "paused": false,
+      "characterMixerTime": 0.35,
+      "effectMixerTime": 0.35,
+      "shot": {
+        "active": true,
+        "ageSeconds": 0.18,
+        "weight": 1,
+        "durationSeconds": 0.6000000238418579,
+        "triggerCount": 1
+      },
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 0
+      },
+      "actions": [
+        {
+          "clip": "Run.body",
+          "time": 0.47000000000000003,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Run.arm",
+          "time": 0.47000000000000003,
+          "effectiveWeight": 0,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Shoot.arm",
+          "time": 0.18,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.338736796827498,
+          0.9778552765927234,
+          0.6077017916562225
+        ],
+        "Pelvis": [
+          -0.016588342507460743,
+          0.8097116109889453,
+          0
+        ],
+        "FootL": [
+          0.20114589612373415,
+          0.21894189922171434,
+          -0.3757576990997334
+        ],
+        "FootR": [
+          -0.21334724629758905,
+          0.4400509247648,
+          0.44946366077881494
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9919511236882324,
+        0.11778210323517296,
+        0.046475230498193534,
+        0,
+        -0.016499175243882544,
+        -0.2436798150718564,
+        0.9697152177987858,
+        0,
+        0.1255401540572234,
+        -0.9626770781547833,
+        -0.23977519670138642,
+        0,
+        -0.338736796827498,
+        0.9778552765927234,
+        0.6077017916562225,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7509196799842194,
+          -0.14985313141051904,
+          -0.024879934315445502,
+          0,
+          0.1513776528083206,
+          0.727767805179001,
+          0.1854565496384036,
+          0,
+          -0.012640510975190958,
+          -0.18669053500581617,
+          0.7429281735997203,
+          0,
+          -0.33876979598242946,
+          0.9773679050815806,
+          0.6096412693718365,
+          1
+        ],
+        "forwardOffsetM": 0.0020000484352792783,
+        "lateralOffsetM": 2.6472135197152718e-17,
+        "axisDot": 0.9999999999999974
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1,
+        "characterActionCount": 3
+      }
+    },
+    "protected": {
+      "localScalars": 232,
+      "worldScalars": 336,
+      "skin": {
+        "checked": 6216,
+        "skipped": 616,
+        "maxGapM": 0
+      }
+    },
+    "paused": {
+      "state": "active",
+      "baseClip": "Run",
+      "paused": true,
+      "characterMixerTime": 0.38999999999999996,
+      "effectMixerTime": 0.73,
+      "shot": {
+        "active": true,
+        "ageSeconds": 0.22,
+        "weight": 1,
+        "durationSeconds": 0.6000000238418579,
+        "triggerCount": 1
+      },
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0.20000000298023224,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 1
+      },
+      "actions": [
+        {
+          "clip": "Run.body",
+          "time": 0.51,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Run.arm",
+          "time": 0.51,
+          "effectiveWeight": 0,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Shoot.arm",
+          "time": 0.22,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.35383575944104345,
+          0.9981743183498477,
+          0.6023272544945684
+        ],
+        "Pelvis": [
+          -0.01370262685764359,
+          0.8165044406308064,
+          0
+        ],
+        "FootL": [
+          0.20233139182440837,
+          0.3236572530011792,
+          -0.4736943126236898
+        ],
+        "FootR": [
+          -0.20802755275850626,
+          0.3251389885605846,
+          0.5036932306859769
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9904391289878033,
+        0.11511368722256504,
+        0.07601824409354398,
+        0,
+        -0.04967010595234572,
+        -0.21651198450646206,
+        0.9750154448309784,
+        0,
+        0.12869646698257653,
+        -0.9694694602719867,
+        -0.20872425678808773,
+        0,
+        -0.35383575944104345,
+        0.9981743183498477,
+        0.6023272544945684,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7505935739265581,
+          -0.1534513005325105,
+          0.0041621946259521175,
+          0,
+          0.14871627099212237,
+          0.7320471301763247,
+          0.1701345702044334,
+          0,
+          -0.03805376506902085,
+          -0.16587643786854767,
+          0.7469888396475336,
+          0,
+          -0.3539351020746936,
+          0.9977412838244467,
+          0.6042773329226678,
+          1
+        ],
+        "forwardOffsetM": 0.0020000484331107334,
+        "lateralOffsetM": 3.5320665331542224e-17,
+        "axisDot": 0.9999999999999977
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1,
+        "characterActionCount": 3
+      }
+    },
+    "retrigger": {
+      "before": {
+        "state": "active",
+        "baseClip": "Run",
+        "paused": false,
+        "characterMixerTime": 0.41999999999999993,
+        "effectMixerTime": 0.76,
+        "shot": {
+          "active": true,
+          "ageSeconds": 0.25,
+          "weight": 1,
+          "durationSeconds": 0.6000000238418579,
+          "triggerCount": 1
+        },
+        "burst": {
+          "visible": false,
+          "timeSeconds": 0.20000000298023224,
+          "durationSeconds": 0.20000000298023224,
+          "triggerCount": 1
+        },
+        "actions": [
+          {
+            "clip": "Run.body",
+            "time": 0.54,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run.arm",
+            "time": 0.54,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Shoot.arm",
+            "time": 0.25,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          }
+        ],
+        "markers": {
+          "Muzzle": [
+            -0.36017232558831025,
+            0.9706874790506645,
+            0.6017369310091777
+          ],
+          "Pelvis": [
+            -0.009956438425580893,
+            0.7704961996653434,
+            0
+          ],
+          "FootL": [
+            0.20434966746692432,
+            0.42865947784548936,
+            -0.495892221259154
+          ],
+          "FootR": [
+            -0.20446281721549897,
+            0.26009796736770524,
+            0.4918835038676267
+          ]
+        },
+        "characterRootMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "muzzleWorldMatrix": [
+          0.9890698823824124,
+          0.1162633833299368,
+          0.0906818451287758,
+          0,
+          -0.06918090783764581,
+          -0.17719342816480294,
+          0.981741395899926,
+          0,
+          0.13020878919417195,
+          -0.977284479837705,
+          -0.16721348207275288,
+          0,
+          -0.36017232558831025,
+          0.9706874790506645,
+          0.6017369310091777,
+          1
+        ],
+        "effect": {
+          "mountWorldMatrix": [
+            0.7499691630142652,
+            -0.15452728574398514,
+            0.024958226985620252,
+            0,
+            0.14728344290208345,
+            0.7380024766221722,
+            0.14358005964550496,
+            0,
+            -0.053001581000136695,
+            -0.13575330190669374,
+            0.7521417966009332,
+            0,
+            -0.36031069077701133,
+            0.9703330835549859,
+            0.6037004616673495,
+            1
+          ],
+          "forwardOffsetM": 0.0020000484340090634,
+          "lateralOffsetM": 2.6245363751160338e-17,
+          "axisDot": 0.9999999999999974
+        },
+        "resources": {
+          "characterRigCount": 1,
+          "characterMixerCount": 1,
+          "effectMixerCount": 1,
+          "totalMixerCount": 2,
+          "mountCount": 1,
+          "rootChildCount": 1,
+          "characterActionCount": 3
+        }
+      },
+      "after": {
+        "state": "active",
+        "baseClip": "Run",
+        "paused": false,
+        "characterMixerTime": 0.41999999999999993,
+        "effectMixerTime": 0.76,
+        "shot": {
+          "active": true,
+          "ageSeconds": 0,
+          "weight": 0,
+          "durationSeconds": 0.6000000238418579,
+          "triggerCount": 2
+        },
+        "burst": {
+          "visible": false,
+          "timeSeconds": 0.20000000298023224,
+          "durationSeconds": 0.20000000298023224,
+          "triggerCount": 1
+        },
+        "actions": [
+          {
+            "clip": "Run.body",
+            "time": 0.54,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run.arm",
+            "time": 0.54,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Shoot.arm",
+            "time": 0,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          }
+        ],
+        "markers": {
+          "Muzzle": [
+            -0.5082657403995317,
+            0.6862264589760751,
+            -0.025817226973065318
+          ],
+          "Pelvis": [
+            -0.009956438425580893,
+            0.7704961996653434,
+            0
+          ],
+          "FootL": [
+            0.20434966746692432,
+            0.42865947784548936,
+            -0.495892221259154
+          ],
+          "FootR": [
+            -0.20446281721549897,
+            0.26009796736770524,
+            0.4918835038676267
+          ]
+        },
+        "characterRootMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "muzzleWorldMatrix": [
+          0.9083992548024468,
+          -0.28632174611009076,
+          0.30468059590066743,
+          0,
+          -0.3187998227532065,
+          -0.945813244176035,
+          0.06167372147654834,
+          0,
+          0.2705123552469126,
+          -0.15315634588276028,
+          -0.9504557005223258,
+          0,
+          -0.5082657403995317,
+          0.6862264589760751,
+          -0.025817226973065318,
+          1
+        ],
+        "effect": {
+          "mountWorldMatrix": [
+            0.7257003976016972,
+            -0.24533570019969636,
+            -0.011163733800496484,
+            0,
+            0.025689600067941187,
+            0.04119745556160072,
+            0.7645902708460098,
+            0,
+            -0.24424218142550744,
+            -0.7246161689164875,
+            0.047250054539845966,
+            0,
+            -0.5089033555886333,
+            0.6843347863730856,
+            -0.025693876523111288,
+            1
+          ],
+          "forwardOffsetM": 0.002000048424358292,
+          "lateralOffsetM": 6.7438769586428774e-18,
+          "axisDot": 0.9999999999999976
+        },
+        "resources": {
+          "characterRigCount": 1,
+          "characterMixerCount": 1,
+          "effectMixerCount": 1,
+          "totalMixerCount": 2,
+          "mountCount": 1,
+          "rootChildCount": 1,
+          "characterActionCount": 3
+        }
+      },
+      "muzzleJumpM": 0.7047509862732555,
+      "continuityStatus": "NOT_C0_OR_GAME_POLICY_ACCEPTANCE"
+    },
+    "nearEndRange": {
+      "receipt": {
+        "state": "active",
+        "baseClip": "Run",
+        "paused": false,
+        "characterMixerTime": 0.6,
+        "effectMixerTime": 0.6,
+        "shot": {
+          "active": true,
+          "ageSeconds": 0.6,
+          "weight": 0,
+          "durationSeconds": 0.6000000238418579,
+          "triggerCount": 1
+        },
+        "burst": {
+          "visible": false,
+          "timeSeconds": 0,
+          "durationSeconds": 0.20000000298023224,
+          "triggerCount": 0
+        },
+        "actions": [
+          {
+            "clip": "Run.body",
+            "time": 0.11999997615814206,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Run.arm",
+            "time": 0.11999997615814206,
+            "effectiveWeight": 1,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          },
+          {
+            "clip": "Shoot.arm",
+            "time": 0.6,
+            "effectiveWeight": 0,
+            "enabled": true,
+            "paused": false,
+            "running": true
+          }
+        ],
+        "markers": {
+          "Muzzle": [
+            -0.4651534601616852,
+            0.664323867714383,
+            0.11510401770926901
+          ],
+          "Pelvis": [
+            0.016128167075664546,
+            0.7665677192369592,
+            0
+          ],
+          "FootL": [
+            0.2186085297158319,
+            0.5605116620570934,
+            0.1763146071802751
+          ],
+          "FootR": [
+            -0.20125784055242918,
+            0.15584013189118007,
+            -0.20951261065390972
+          ]
+        },
+        "characterRootMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "muzzleWorldMatrix": [
+          0.9385014732203547,
+          -0.1905407280521384,
+          0.287938948787418,
+          0,
+          -0.2753473722622022,
+          -0.9161849257292292,
+          0.2911851915317292,
+          0,
+          0.20832256635845076,
+          -0.35256087955092713,
+          -0.9123061040831126,
+          0,
+          -0.4651534601616852,
+          0.664323867714383,
+          0.11510401770926901,
+          1
+        ],
+        "effect": {
+          "mountWorldMatrix": [
+            0.7323515201987963,
+            -0.22454571686411806,
+            -0.013991893628730823,
+            0,
+            0.07820360008770288,
+            0.2093971364755915,
+            0.7327977494047049,
+            0,
+            -0.210951946900206,
+            -0.7019170277863032,
+            0.2230857422165226,
+            0,
+            -0.46570416833121114,
+            0.6624914531928632,
+            0.11568640228953221,
+            1
+          ],
+          "forwardOffsetM": 0.002000048565907272,
+          "lateralOffsetM": 3.9485357062158174e-17,
+          "axisDot": 0.9999999999999974
+        },
+        "resources": {
+          "characterRigCount": 1,
+          "characterMixerCount": 1,
+          "effectMixerCount": 1,
+          "totalMixerCount": 2,
+          "mountCount": 1,
+          "rootChildCount": 1,
+          "characterActionCount": 3
+        }
+      },
+      "frozenWeight": -1.1102230246251565e-15
+    },
+    "reset": {
+      "state": "active",
+      "baseClip": "Run",
+      "paused": false,
+      "characterMixerTime": 1.080000023841858,
+      "effectMixerTime": 1.420000023841858,
+      "shot": {
+        "active": false,
+        "ageSeconds": 0,
+        "weight": 0,
+        "durationSeconds": 0.6000000238418579,
+        "triggerCount": 0
+      },
+      "burst": {
+        "visible": false,
+        "timeSeconds": 0,
+        "durationSeconds": 0.20000000298023224,
+        "triggerCount": 0
+      },
+      "actions": [
+        {
+          "clip": "Run.body",
+          "time": 0.12,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Run.arm",
+          "time": 0.12,
+          "effectiveWeight": 1,
+          "enabled": true,
+          "paused": false,
+          "running": true
+        },
+        {
+          "clip": "Shoot.arm",
+          "time": 0,
+          "effectiveWeight": 0,
+          "enabled": true,
+          "paused": false,
+          "running": false
+        }
+      ],
+      "markers": {
+        "Muzzle": [
+          -0.4651534546910481,
+          0.6643238925642068,
+          0.11510408639328194
+        ],
+        "Pelvis": [
+          0.016128168172805168,
+          0.7665677411789082,
+          0
+        ],
+        "FootL": [
+          0.218608530597317,
+          0.5605115974962418,
+          0.1763147547417847
+        ],
+        "FootR": [
+          -0.20125784194194163,
+          0.15584015187527922,
+          -0.20951270275879808
+        ]
+      },
+      "characterRootMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "muzzleWorldMatrix": [
+        0.9385014855254111,
+        -0.19054069353520314,
+        0.2879389315216659,
+        0,
+        -0.27534735563955703,
+        -0.9161848978950622,
+        0.2911852948269678,
+        0,
+        0.208322532894342,
+        -0.35256097053639657,
+        -0.9123060765630022,
+        0,
+        -0.4651534546910481,
+        0.6643238925642068,
+        0.11510408639328194,
+        1
+      ],
+      "effect": {
+        "mountWorldMatrix": [
+          0.7323515209512678,
+          -0.22454571404804569,
+          -0.013991899436299082,
+          0,
+          0.07820362739351683,
+          0.20939721097664005,
+          0.732797725201781,
+          0,
+          -0.21095193416509608,
+          -0.7019170064617101,
+          0.22308582135413363,
+          0,
+          -0.4657041628273279,
+          0.6624914780983566,
+          0.11568647118014065,
+          1
+        ],
+        "forwardOffsetM": 0.002000048565906869,
+        "lateralOffsetM": 1.3745443136096642e-17,
+        "axisDot": 0.9999999999999976
+      },
+      "resources": {
+        "characterRigCount": 1,
+        "characterMixerCount": 1,
+        "effectMixerCount": 1,
+        "totalMixerCount": 2,
+        "mountCount": 1,
+        "rootChildCount": 1,
+        "characterActionCount": 3
+      }
+    },
+    "disposed": {
+      "receipt": {
+        "state": "disposed",
+        "baseClip": "Run",
+        "paused": false,
+        "characterMixerTime": null,
+        "effectMixerTime": null,
+        "shot": {
+          "active": false,
+          "ageSeconds": 0,
+          "weight": 0,
+          "durationSeconds": 0.6000000238418579,
+          "triggerCount": 0
+        },
+        "burst": {
+          "visible": false,
+          "timeSeconds": 0,
+          "durationSeconds": 0.20000000298023224,
+          "triggerCount": 0
+        },
+        "actions": [],
+        "markers": null,
+        "characterRootMatrix": null,
+        "muzzleWorldMatrix": null,
+        "effect": null,
+        "resources": {
+          "characterRigCount": 0,
+          "characterMixerCount": 0,
+          "effectMixerCount": 0,
+          "totalMixerCount": 0,
+          "mountCount": 0,
+          "rootChildCount": 0,
+          "characterActionCount": 0
+        }
+      },
+      "characterCache": {
+        "actions": {
+          "total": 0,
+          "inUse": 0
+        },
+        "bindings": {
+          "total": 0,
+          "inUse": 0
+        },
+        "controls": {
+          "total": 0,
+          "inUse": 0
+        }
+      },
+      "effectCache": {
+        "actions": {
+          "total": 0,
+          "inUse": 0
+        },
+        "bindings": {
+          "total": 0,
+          "inUse": 0
+        },
+        "controls": {
+          "total": 0,
+          "inUse": 0
+        }
+      }
+    }
+  },
+  "sourceSignatures": {
+    "before": [
+      "bbe35b3d9b88a3aebf87035e1c737262428201411fb58f33f3044020ff6936a2",
+      "4fab57d9b18196b42dd43c8c8fd5e93c0f1233677b16d6dac43eb24242924026"
+    ],
+    "after": [
+      "bbe35b3d9b88a3aebf87035e1c737262428201411fb58f33f3044020ff6936a2",
+      "4fab57d9b18196b42dd43c8c8fd5e93c0f1233677b16d6dac43eb24242924026"
+    ]
+  }
+}

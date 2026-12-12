@@ -1,0 +1,46 @@
+{
+  "status": "PASS_EVIDENCE_SCOPE_NO_ART_APPROVAL",
+  "baseCommit": "ff92f5219bb42062430d76031bb73011802044d6",
+  "engine": "Three.js0.170.0/Vite8.3.5",
+  "nativeOhMyGame": {
+    "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+    "project": "PASS",
+    "preview": "PASS",
+    "canvas": "PASS",
+    "boards": 3,
+    "assets": 122,
+    "motionNodes": 181
+  },
+  "workerSelfGroups": 6,
+  "freshReviewerEvidencePASS": 9,
+  "technical": 8,
+  "visualChallenge": 1,
+  "needsWorkUnresolved": 0,
+  "closedS3": 1,
+  "outsideScopesNotVerified": 2,
+  "findings": {
+    "DRAFT": 6,
+    "NOT_VERIFIED": 2,
+    "humanArtApprovals": 0
+  },
+  "filePins": 47,
+  "gitBlobPins": 1,
+  "parentCaptureOutputs": 8,
+  "parentReviewerOutputs": 4,
+  "game": {
+    "tests": 895,
+    "files": 78,
+    "lint": "PASS",
+    "format": "PASS",
+    "build": "PASS",
+    "assets": "PASS",
+    "docsWarnings": 0
+  },
+  "frozenOldFiles": 519,
+  "protectedGitRoots": 6,
+  "artAccepted": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "providerJobOrPurchase": false,
+  "published": false,
+  "ci": "NOT_ASSERTED"
+}

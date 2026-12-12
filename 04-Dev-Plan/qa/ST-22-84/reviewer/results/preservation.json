@@ -1,0 +1,728 @@
+{
+  "criticalFiles": 177,
+  "inventoryBeforeSha256": "99b46ee1b4f3ea4812b1f82974a5e61576c74215b7d5348b4497ccdc8a7e6ff2",
+  "inventoryAfterSha256": "99b46ee1b4f3ea4812b1f82974a5e61576c74215b7d5348b4497ccdc8a7e6ff2",
+  "unchanged": true,
+  "protectedScope": [
+    "source GLB/blend",
+    "all old QA81/82/83 files",
+    "immutable QA84 plan/method/static proof",
+    "all 13 frozen Worker files"
+  ],
+  "frozenWorker": {
+    "files": 13,
+    "bytes": 428080,
+    "shaList": "e96d406d0622cfdb8751688d046883291ff8b95c64bdc1938b794ddd2aea7b30",
+    "manifest": "295b0b6dbe1fc70c91b7eb80b64a945f6fc31cf8acaba51cf880b9a4fb28ca0f"
+  },
+  "fileInventory": {
+    "repo/04-Dev-Plan/qa/ST-22-81/README.md": {
+      "bytes": 10127,
+      "sha256": "929cd27a20dca42250bc2449756890ee7a5903043614d3da29a1c449b7262801"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/SHA256SUMS": {
+      "bytes": 4797,
+      "sha256": "3434fbc24f583b30b5c44393a6c8465ed9fc38d442b0e2c05668a1a7d7586468"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/audit-integration.py": {
+      "bytes": 5892,
+      "sha256": "e274d6723afc0bb77b96924d22b8f1c008205407dad47d21a4c286b3a0994b63"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/canvas-append.json": {
+      "bytes": 305,
+      "sha256": "49670927e2fa0e8d637c8d42875ac531410acd6fc363398481c88e223ab531ef"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/checks/assets-check.txt": {
+      "bytes": 4557,
+      "sha256": "ca4622313af926a7e071e5933e3c7784e79e2c5f7f97e4da1b27beff086f8a25"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/checks/build.txt": {
+      "bytes": 1617,
+      "sha256": "3baeacf114f7f2377d22e440b8941956a153eb74e8477c9c07f1f0c4b5337f89"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/checks/format-check.txt": {
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/checks/lint.txt": {
+      "bytes": 250,
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/checks/test.txt": {
+      "bytes": 1100,
+      "sha256": "9e977af50927d69fbb4aac01495fe1b00efa2dae25118ea1dc0a9fc00582b7ae"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/docs-check.txt": {
+      "bytes": 101,
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/environment-episode.json": {
+      "bytes": 666,
+      "sha256": "5493077f0eb878839a1199b2d761dcb57e2bb743b68ef48fb3cfde4dc031ced9"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/final-format-check.txt": {
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/game-checks.json": {
+      "bytes": 614,
+      "sha256": "ef0be0310483ae0c36529f72fa0de22a316f1882125be9d7bf8ebef9d87ea677"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/handoff.json": {
+      "bytes": 1239,
+      "sha256": "58c7a22ebd863730e852e39eab5031558e69c255b663497247f02ee21a42224f"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/integration-audit.json": {
+      "bytes": 650,
+      "sha256": "64d7a37445e16819b4f649c617be468d12564b869ed9218f60524349e6bf8157"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/manifest.json": {
+      "bytes": 17286,
+      "sha256": "b171893e8b2489bb604c378cfaf608c1082301c46d56373dc7c53e17761534be"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/measurement-plan.json": {
+      "bytes": 12897,
+      "sha256": "358cb7d4e6281c0ea1dfe84cda82bee74110404cf0eaf27aa675ca44659564c4"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/parent-reproduction.json": {
+      "bytes": 1421,
+      "sha256": "36f607487f577c77bd79e0ea70bf02f8087ed77dac7299b174c433d2d35f64ae"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/parent-reviewer-reproduction.json": {
+      "bytes": 2447,
+      "sha256": "44a77f91d8f36c1355e0ee775f18b27e865596e22f58a66c797b6f2aaad023b1"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/parent-reviewer-run.log": {
+      "bytes": 134,
+      "sha256": "0c3d898eaf6b8449ce6f27985a05421b72bbf57661e770c911d641ceb3bd8a07"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/parent-run.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/parent-visual-review.json": {
+      "bytes": 725,
+      "sha256": "dde18e3d932a58d48e85073f4e742b73455db0fe708640533f4100ec7a8b22b4"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/plan-review.json": {
+      "bytes": 1362,
+      "sha256": "28931fe9b46b290755273112f3676375e9b21c0a06ed6ab2dc79323bcbc0e14f"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/predeclaration.md": {
+      "bytes": 813,
+      "sha256": "785fd7aaed52aeeaa97129319d967fecce82b246695d17daeaa5c99894c5e31a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/protected-files.json": {
+      "bytes": 127074,
+      "sha256": "ff7c0bc6d51e12417725ffbd8c64a77e494bb348bb4c5a4fdb42642caa456d83"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/provider-status.json": {
+      "bytes": 505,
+      "sha256": "46624366ccf6067c26f485b9c2b0abbc7b94aab23ca75c6503eb82d83872da6a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/review-scope.json": {
+      "bytes": 1997,
+      "sha256": "4c3efc8dc089ef57b8d420fcbf1915c90de658a64d25f1a01e240aa9adbca33f"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/README.md": {
+      "bytes": 5618,
+      "sha256": "53984199a8deed670ace1ed166e1f2b4725729472e24c5f6c9a03d1276a1f0ca"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/SHA256SUMS": {
+      "bytes": 1941,
+      "sha256": "382ef15df1139c6923ac2ec7347b550f012618c89cd8ebd41a6c77b6b2aaaa21"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/__pycache__/raw.cpython-312.pyc": {
+      "bytes": 4761,
+      "sha256": "ad4777ceb0afb962bff454e24c6118642bdd25100232232b41f48b00b02e83db"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/audit.py": {
+      "bytes": 28057,
+      "sha256": "1013ff570b794c75ba64736866059d9dc4b83153b5f09d2983b9413a43f49f51"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/final-stamp.json": {
+      "bytes": 1702,
+      "sha256": "146e91841f90670de4d144179f81285ddfabe633868b640588d26057a6af7ece"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/manifest.json": {
+      "bytes": 3672,
+      "sha256": "438e2d1ea38f6a512b2e3cb86819069b23cf048ca189d955198a424254f8c763"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/plot-visual-receipt.json": {
+      "bytes": 1730,
+      "sha256": "6d43b4c6631e73a102fb43157e526aee1b9c51298590d207fdb2e62665d2d12d"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/raw.py": {
+      "bytes": 1808,
+      "sha256": "11a42aa384e599efaca100b7ef0d2ad17e7c72bdebce58b71197cd1fae3b5bee"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/reproduce.py": {
+      "bytes": 501,
+      "sha256": "4a35cabb5f5e5a3df430bc85e8cdae1174946a002efcc7278b9d326c0887f1e0"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/coverage-audit.json": {
+      "bytes": 4912,
+      "sha256": "ca1546447b9c1df87368baf0ab61085bf2a932311d4835bbe6cbe8fed64f5e3a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/findings.json": {
+      "bytes": 1905,
+      "sha256": "7371692720520e7d5d25ed5e1c8e7693962e2e0224352ffe844ecf92a652c2b9"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/input-pins.json": {
+      "bytes": 1393,
+      "sha256": "8570a57e0cef767272128ca02a6aef46c31ea621c0a507103f664bf4be7ce9e6"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/metrics-audit.json": {
+      "bytes": 79492,
+      "sha256": "5aeea29fb95e20a74c874840b3a030f6065cd12bf58fe4238d72767e50d851dd"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/plot-data-audit.json": {
+      "bytes": 861,
+      "sha256": "d462743c7a7daab9dc74e2eea1fe46d4442a563d19470617780cbab98e90ea7f"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/preservation-audit.json": {
+      "bytes": 18215,
+      "sha256": "ff4c43f6ebcdaf552bdaa3ad467ec745fbac5a86f92115e0cb08e0d06cc48358"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/provenance-audit.json": {
+      "bytes": 12429,
+      "sha256": "f6cc68a4628882b0af9b1ed89c2f1c4d4ab068e7fd9d7f38f7802bcd8a8b7061"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/reproduction-audit.json": {
+      "bytes": 1616,
+      "sha256": "bb31b3c1631b0233cd4e44dd3b35061f80d4b36759a2f1d812dd934e9a2208e8"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/selected-backend-audit.json": {
+      "bytes": 41253,
+      "sha256": "6f17506365e9f1e4de5caa9ba7058a8038ddd17c6806f195e69ddbde03644cd8"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/results/technical-conclusion.json": {
+      "bytes": 1199,
+      "sha256": "b11474ac90b44ee11390e20ced4f9cedeb0cc35c2adf2da3ded46d9501d57f20"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/review-execution.json": {
+      "bytes": 2734,
+      "sha256": "d554d8661f06280c7ec1ea82b43f4b6b49879c046dc793562f6cdddaad0b8d3b"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/revision-comparison.json": {
+      "bytes": 2325,
+      "sha256": "d1b8903863c31efae318b7d55ceefc788b0f0a6938eb76c41632907c83a0ee49"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/selected-bpy.py": {
+      "bytes": 8377,
+      "sha256": "9be805294c30502fe602aa27aebbe5ded2ab10fc4dbf0a678fc401f5be8cfd55"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/selected-native.mjs": {
+      "bytes": 3659,
+      "sha256": "5d2d1d32151e322abbec3a28dad409ef643911af8487abad31b635364bb74bd4"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/reviewer/source-review.md": {
+      "bytes": 7717,
+      "sha256": "39dd87ba3995f9704463f606c58d9d813e61d3e2fdc4f42cb5322668f30e2b27"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/stamp.txt": {
+      "bytes": 1422,
+      "sha256": "4d5cf74e0daa4e57f9d60d9edeed20869a177d8aa8161db4eed70a1580f9a6e2"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/studio-check.txt": {
+      "bytes": 659,
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/validation-summary.json": {
+      "bytes": 2571,
+      "sha256": "a90065bc7416844aa13d10b1149356bb75c8944924ea30991698a7268aebb4c2"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-81/whitespace-review.json": {
+      "bytes": 13071,
+      "sha256": "2cf08491e95c9d03932a279afd3a60b259c00904619957ca09d5450fef5b9cdc"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/README.md": {
+      "bytes": 6725,
+      "sha256": "31bfc9e4248f960efee21be5dc82a2397ed21c3ffa39c0f496d37a4addaf0998"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/SHA256SUMS": {
+      "bytes": 3741,
+      "sha256": "dbe551417ea9b5e37869a08ced4f5403e94cd2d75d6936fbcf27db46a424d2c4"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/audit-integration.py": {
+      "bytes": 2575,
+      "sha256": "f6224b31e6289bf35d103f46cc7cc6e6ea41ce8f1de9f0db8df7630e54a7034c"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/checks/assets-check.txt": {
+      "bytes": 4766,
+      "sha256": "e84a3a1bb5241c934cbceb79c792ee8689ac16319a6bdc049208b59c666dbe42"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/checks/build.txt": {
+      "bytes": 1617,
+      "sha256": "31410ee5b8a8764cb354d6c12301cf515025d5d12abe0971beb334e0718ddf0f"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/checks/format-check.txt": {
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/checks/lint.txt": {
+      "bytes": 250,
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/checks/test.txt": {
+      "bytes": 1101,
+      "sha256": "2ad80dc7a5e4c76edeb9aab98b7adda3b37a62169eaee222d5d45e0dda29b711"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/docs-check.txt": {
+      "bytes": 101,
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/final-format-check.txt": {
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/game-checks.json": {
+      "bytes": 522,
+      "sha256": "4ec970dae56f95f277a8138e3887dfc11dfa7b9d830878d524f640b0852a145b"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/handoff.json": {
+      "bytes": 826,
+      "sha256": "02285745f742f8fe1764d20e9c62cff8ad476cc693a49c6b2bb63102cf4ce9c9"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/integration-audit.json": {
+      "bytes": 379,
+      "sha256": "9637e9788239750ee7ed8a274f578271465cd86173061b755bbc7fb240f581d7"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/manifest.json": {
+      "bytes": 6901,
+      "sha256": "15f857ff9db6de8bc0a53734d357f38721e0e764e2dbfef01cadb5380c64eef9"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/parent-reproduction.json": {
+      "bytes": 846,
+      "sha256": "177ca3d100c96ec27adcea8d395bad7e22fee2c9b9f365f27972c9f70cd601c7"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/parent-reviewer-reproduction.json": {
+      "bytes": 482,
+      "sha256": "f9fd79d28f9ef739348ffe63a707596de84d2fc155b75d77c3140040b5e59821"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/parent-reviewer-run.log": {
+      "bytes": 93,
+      "sha256": "703a4a2bbe56c90b19a88d8b6197c439031146216154913255b5f81e496d442a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/parent-run.log": {
+      "bytes": 243,
+      "sha256": "524605eaabdf234bb04920b79cd8e3e145fd3b8d25d0b1cd34ef81072c13fe8c"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/plan.md": {
+      "bytes": 2253,
+      "sha256": "b8dd146c51cd080540f69c655f427ae6c3afc323aa8c323d77b1ec285b498dfb"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/protected-files.json": {
+      "bytes": 570711,
+      "sha256": "5d1fb753d09fc538603ba360f4ef9ae29c18b50a40562dabc823b4a3b8ff37c8"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/provider-status.json": {
+      "bytes": 245,
+      "sha256": "7dd86842927aeed68fb976cad3350201dd22ddeae6ac73f3951d93d3abde5c9b"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/review-scope.json": {
+      "bytes": 1438,
+      "sha256": "09e55f29318a96dc1ff0acff8aa54e02b0eba9278dbfad65a6ca9e117212cf10"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/README.md": {
+      "bytes": 3789,
+      "sha256": "3024161d78c028321a5757d72f365e239b9bc6852c56ebd837e26a1f58164737"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/SHA256SUMS": {
+      "bytes": 646,
+      "sha256": "33ef7b654b860e3fca69db1d6c6e528dc67605a5e9b2fb762255186ea879f3df"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/audit.py": {
+      "bytes": 9826,
+      "sha256": "7df6d5cb0e82fc0e7c306c89e23962c7b89dc5893a462c5ed75cc6f87424a696"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/execution.json": {
+      "bytes": 1412,
+      "sha256": "ed0be2347e46fb764269bca97a080fc56777c8fba14e7822a9bdff372dcd4d5a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/final-stamp.json": {
+      "bytes": 757,
+      "sha256": "e7427d04052aec4e004d537dcda331f9d51abbe8261cdcba17f5928742d82a97"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/manifest.json": {
+      "bytes": 1237,
+      "sha256": "e65696cf705be4d1a944794089ff33e6dfc04bd4aafaeb3cefd68c9564c1463c"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/native-probe.mjs": {
+      "bytes": 2401,
+      "sha256": "84c75fdea4873407f0b77e572d645282f4f3ad59327b73bf8b8c68afce50bc19"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/results/audit.json": {
+      "bytes": 2806,
+      "sha256": "cbec17f2e4b821251b5b6ce9fe76ac05ba4f9afc8c0ade7c450e3cbdfce7cf72"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/reviewer/source-review.md": {
+      "bytes": 2772,
+      "sha256": "5bed5e0d236791df391ce4a917883933dd453333195ffe6f9026e595fb4acaec"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/stamp.txt": {
+      "bytes": 983,
+      "sha256": "0fd7845e87cd1505ced78a3e29bd15ce7dcc87420d429f56b573829ca9f266a6"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/studio-check.txt": {
+      "bytes": 659,
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/validation-summary.json": {
+      "bytes": 1751,
+      "sha256": "76221a2434aeae15274f8321f0a664fd17b522bce04dcc5e4cf6ec6f1692ce4e"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/whitespace-review.json": {
+      "bytes": 303,
+      "sha256": "26f32411b764ae20e990cc05b9f8c1bef68e6d63db66516ba81ceffdd1e57576"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/README.md": {
+      "bytes": 5034,
+      "sha256": "ebd9c3cb0340e9459d143e1a12d0277d75c17bbbfc761fb0c0d6a7a3c9175540"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/SHA256SUMS": {
+      "bytes": 674,
+      "sha256": "2738273b7ca33bd74263133a14aec5415315016864f4d371bdc5e6e5ac145d70"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/implementation-history.json": {
+      "bytes": 1233,
+      "sha256": "d9da74ad2694122ed071a0ff1540e2229cdfd5c6dcdd242c30c0becaf68369e9"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/manifest.json": {
+      "bytes": 1303,
+      "sha256": "b1e6bbd8af59189cb31efc5126a6fb8cb7c7b1f3c65ae2a6a8e12e898e5e1c3e"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/results/commands.json": {
+      "bytes": 1072,
+      "sha256": "665d4f462b13a1491d0445a8f1989d8a6bf0c6a95448c8dd49d8c20c403fff04"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/results/pins.json": {
+      "bytes": 2324,
+      "sha256": "2b04daa580f5373198ef9510b6aa5a85ddf0e9dc1f63182a57d96f0058f1f656"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/results/preservation.json": {
+      "bytes": 938,
+      "sha256": "087fa738845e9a3db203fbe5acc36484428348f4c7b0775995f4638d2f1cad50"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/results/summary.json": {
+      "bytes": 6697,
+      "sha256": "3feba9320d9ba9417408376253365be5eb233c5abeceb1fd3fd3f0c7895f4e8d"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-82/worker/run.py": {
+      "bytes": 11309,
+      "sha256": "e5cd4b3222d9659a73504399b0d8d9c6347e47999117ead626cff8d2a73a09d6"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/README.md": {
+      "bytes": 9042,
+      "sha256": "578613865ec82cdd2a7876c92d956dde14ace7e2c4581dbc39a4b67043f86ab2"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/SHA256SUMS": {
+      "bytes": 4835,
+      "sha256": "e6cb2e28c6623e3f54a76d4dd6e20b927b532efe9ac7f8e62d34a87bec1daacf"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/audit-integration.py": {
+      "bytes": 2665,
+      "sha256": "80a51d63e5d2e7067a681522dd1e99a62bd3bf4e9d4bbb9e9b179bc5f0ff0e34"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/checks/assets-check.txt": {
+      "bytes": 4766,
+      "sha256": "e84a3a1bb5241c934cbceb79c792ee8689ac16319a6bdc049208b59c666dbe42"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/checks/build.txt": {
+      "bytes": 1826,
+      "sha256": "af3f36a120664d97525adebbb9d4a75933dbb1d6348ae9950f545a9c55934d27"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/checks/format-check.txt": {
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/checks/lint.txt": {
+      "bytes": 250,
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/checks/test.txt": {
+      "bytes": 1101,
+      "sha256": "47c00b64dcd78ade02011fcd96c83fb6d2ef5d90ce6a4b0239c3cad2fcf389fb"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/docs-check.txt": {
+      "bytes": 101,
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/final-format-check.txt": {
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/game-checks.json": {
+      "bytes": 523,
+      "sha256": "6dd32079754e025c5fbb4af9ee7628df7a1f498db14b0bd02e200ed75fc4489b"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/handoff.json": {
+      "bytes": 1153,
+      "sha256": "c44d1d90f55d9bf37d7898e2e250f8bb6b945047b7f816bd875bd3288c0581f2"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/integration-audit.json": {
+      "bytes": 419,
+      "sha256": "0355ee577885f38b89bce0643c253fea7e66bf266e7a9830f3f6caf0e6f09b66"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/manifest.json": {
+      "bytes": 8918,
+      "sha256": "549c27735dc75e43b4262a356a226899b3356301d0fee7e4fe66a3b8bf620caa"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/method-review/SHA256SUMS": {
+      "bytes": 85,
+      "sha256": "6699b639cfce26ac0ea866807bde335b7873c5fd6c3ab97c982c5e6f961abbf1"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/method-review/method-review.json": {
+      "bytes": 7513,
+      "sha256": "c857b66fbd8e5124922c9ac85eff56e1cd2b866df63942a69821a674b3abf693"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/parent-reproduction.json": {
+      "bytes": 1124,
+      "sha256": "3469c7e0e341c540feb4e9181b7b5497fe6d3c14815a309d06f4bb812b3c594d"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/parent-reviewer-reproduction.json": {
+      "bytes": 860,
+      "sha256": "ec241e9683ba4b148d357afc2cf7635ac57016d4a929746f58f43d47cb7b3216"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/parent-reviewer-run.log": {
+      "bytes": 142,
+      "sha256": "63b1d7acad21247fe2ab24a7da69e08e089dcade16da1a7349cd27253b98fd72"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/parent-run.log": {
+      "bytes": 289,
+      "sha256": "3c309e9ac1db3d1aca29b2106a565ba4ba447fcc5f09b540dfcae235ffcf1f48"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/plan.md": {
+      "bytes": 4317,
+      "sha256": "0b87e448077242ef8bfe57c553b891c2fd5aa857de72c356a9195f0b3d08f649"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/protected-files.json": {
+      "bytes": 577817,
+      "sha256": "0d0b3296527a2f93677751b48b26b8159ad28068ce7aa53ba626ede5ae07f6e2"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/provider-status.json": {
+      "bytes": 235,
+      "sha256": "601cd49e8080101cd2c5d192a56b8413bfee10e510dec936f654aaf8656ad321"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/review-scope.json": {
+      "bytes": 2413,
+      "sha256": "9e87fc20f3890b560ce2b33c8d61764652cc2c9924d76ac99767575f3e882d9e"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/README.md": {
+      "bytes": 3108,
+      "sha256": "b0173d61f1eef98f9275d51ace4a6da739d40ebdec83fd0b8b9feb4c9d279b41"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/SHA256SUMS": {
+      "bytes": 1144,
+      "sha256": "c13e38adb13017f9c457a6c0039e69e3933dfcd5bbadee094b55c311d1fe4e46"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/actual-commands.json": {
+      "bytes": 2935,
+      "sha256": "e511f39b58d9ec0c42add270a065a7e5193b6367c81787193753f27f868e1ab1"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/audit.py": {
+      "bytes": 24306,
+      "sha256": "fcd306efea3204b320cce50f0a276b9566dde3fad3fd19976d28608406c86e86"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/final-stamp.json": {
+      "bytes": 1590,
+      "sha256": "53da444129bbc1139e8bbd25e5933037247954f8c2e645f8aede9f0eaacb3a2a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/findings.md": {
+      "bytes": 4027,
+      "sha256": "44facc69b516016048ec03898f9ebb0d713b810d5524875f1a6f70dd81f3d6d8"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/manifest.json": {
+      "bytes": 2301,
+      "sha256": "eee82448533bbb61072dcec2652664d5b5555828ec66ed84f22af50aa52ba576"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/probe-bpy.py": {
+      "bytes": 4171,
+      "sha256": "654684d538c6af7b3d15ceca726e01edbb45f5f1d3986df6bc2da631483a968a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/probe-native.mjs": {
+      "bytes": 3824,
+      "sha256": "ad876b9ac86ffc340d0b77de39a3bbaf99984af8044d2c3be8dfae3e56a0b459"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/results/audit.json": {
+      "bytes": 66518,
+      "sha256": "c2c0b0dd4047418000ff280250dee0de89f54a45e71738dac1f6f1507049bb7e"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/results/bpy.json": {
+      "bytes": 12480,
+      "sha256": "f22be22232855d0e1670fef1947f9739d5599e28c117f8dd605b3302ad467057"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/results/native.json": {
+      "bytes": 7076,
+      "sha256": "8fd2895dfd64dbe71e7d9096a2a61ed5ced47d318c61a6e732c136e1ae9e657d"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/review.py": {
+      "bytes": 1869,
+      "sha256": "f9325ee1b3e3e059327bceb7a3c7fd0e2a5d7bff4d140d35ef5e593709a181e1"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/source-method-review.md": {
+      "bytes": 3139,
+      "sha256": "58e6a9ddf560577bd1ece40a8e961f3526bf20ae99894101311f7c86a025d311"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/reviewer/source-pins.json": {
+      "bytes": 14468,
+      "sha256": "ac6ec1e0d6cbb407441b984c76e241056d8c9c53a0b7fa7297d7eac1f15b6a5e"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/stamp.txt": {
+      "bytes": 1588,
+      "sha256": "f33d16d0f13653e198cbbfafb44e1d48bd145cfcc7c24688ae0ff159aa16f6c8"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/studio-check.txt": {
+      "bytes": 659,
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/validation-summary.json": {
+      "bytes": 2726,
+      "sha256": "52f34d5ee8351c6dfa4cc34ad25092f67204a23de2817e829a25d91c642e141b"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/whitespace-review.json": {
+      "bytes": 306,
+      "sha256": "cef416f96fa16c745f0babf3c89844d846576dfbd00690f47fe060d3c1130552"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/README.md": {
+      "bytes": 6936,
+      "sha256": "c3e67c631ca470fe186c0403c6f1ed428c6a0b53f23ec927e57e2f26ba8f9b1e"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/SHA256SUMS": {
+      "bytes": 998,
+      "sha256": "7b982f8a3dc0f1a8c478a8d3c1ab689c9f84f39e1d62b7c59a24b7f34328c8ee"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/bpy_probe.py": {
+      "bytes": 6349,
+      "sha256": "4625e2cbdfb79981380b9051db380bc124bf6f3d4d02992f34d508683722735d"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/implementation-history.json": {
+      "bytes": 1399,
+      "sha256": "df47f0633166bd3910990ef78836c0eaa888fe00cd8cc8c87e3c70ae2c7299e9"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/manifest.json": {
+      "bytes": 2149,
+      "sha256": "79ea1adb9fc02da57427b488f469c084fbfe542ce97208c5f338025f5c226e69"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/native.mjs": {
+      "bytes": 4108,
+      "sha256": "a95cba343ad8e97a32530ab34c08e1838ef5776ba0527cbdd6ac7de55a944ef7"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/results/bpy.json": {
+      "bytes": 63461,
+      "sha256": "f9f4a7956816c94bf8e88589424f98671bb71bfe5acdff3875c2235cb4de582b"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/results/commands.json": {
+      "bytes": 843,
+      "sha256": "bc3d9318f85d0bc4d0ac0e7af562d670937028d638c59aa7ff48fb8de2e30518"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/results/native.json": {
+      "bytes": 36792,
+      "sha256": "839c9a4861d26611d36504bc4dba0544f6c53854dc5a4532b35f13f8b65eb98e"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/results/pins.json": {
+      "bytes": 1526,
+      "sha256": "9038e945de6b6001aa912bca0b9d9a71f13c2b9cefa9714c8bd6c567a23a547d"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/results/preservation.json": {
+      "bytes": 771,
+      "sha256": "410037d2a70d875fef07041e84c23d071b144305d1fecb5eb0247549edc5c343"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/results/report.json": {
+      "bytes": 127782,
+      "sha256": "cea7c7fa1ec7679bc3d5137131b61532ba002785e8831be0d8d97887034a627a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-83/worker/run.py": {
+      "bytes": 15842,
+      "sha256": "15a801d46d2352ddbcd1d59636fb37769aa86296edd0eb94d807dd86d9b0af2e"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-84/method-review/SHA256SUMS": {
+      "bytes": 85,
+      "sha256": "8803ac81634e53992898bdcd8325afe65b084f9e0b6b37c313e0109521e742b5"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-84/method-review/method-review.json": {
+      "bytes": 9310,
+      "sha256": "d58c2b1823e6d18d5122125d85c26532d79a486f70d3dbcc4f4c8888a88dd608"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-84/plan.md": {
+      "bytes": 5537,
+      "sha256": "95b204c5ea866cf17227f361383785c81768fbe66cafea4b875dabba18a5466a"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-84/static-preflight/SHA256SUMS": {
+      "bytes": 252,
+      "sha256": "a2c9644f2c865f353b86035e57c6f234c51ed5cfe0db8922b2c36977705afe86"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-84/static-preflight/method-proposal.md": {
+      "bytes": 6994,
+      "sha256": "85826e2109370e28ebb69f3212b39318ed23f399b7e636d1eed4a20559558a76"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-84/static-preflight/preflight.py": {
+      "bytes": 6483,
+      "sha256": "87dcfaaff93a510f623b1470516a4a1e6010d0f5aeb5bdf19bbd0c5e3db39fbd"
+    },
+    "repo/04-Dev-Plan/qa/ST-22-84/static-preflight/static-preflight.json": {
+      "bytes": 18637,
+      "sha256": "b76b6dfd3375106112a5d3f74bd9a0dbbdac3a8bed135ad2945251fabacdd2e2"
+    },
+    "repo/05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend": {
+      "bytes": 627357,
+      "sha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad"
+    },
+    "repo/05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": {
+      "bytes": 891460,
+      "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+    },
+    "worker/README.md": {
+      "bytes": 7133,
+      "sha256": "5a141f1e0a6885b24832ae866767d1cc3b6191caa36f56faf561432d8d86fe11"
+    },
+    "worker/SHA256SUMS": {
+      "bytes": 998,
+      "sha256": "e96d406d0622cfdb8751688d046883291ff8b95c64bdc1938b794ddd2aea7b30"
+    },
+    "worker/bpy_probe.py": {
+      "bytes": 13342,
+      "sha256": "c46e390f40a5827cd4a49845c95665e3633cbca6abf52fcd28a68b05cdad02b2"
+    },
+    "worker/implementation-history.json": {
+      "bytes": 1199,
+      "sha256": "a8650119d5858f48c6314da3bb122dd95de23a8b4987f6758763324809f5f11a"
+    },
+    "worker/manifest.json": {
+      "bytes": 2157,
+      "sha256": "295b0b6dbe1fc70c91b7eb80b64a945f6fc31cf8acaba51cf880b9a4fb28ca0f"
+    },
+    "worker/native.mjs": {
+      "bytes": 3576,
+      "sha256": "75f5ce744486766ddc1e10d2651785b406cbf6b82ea745a0d34267a36a410a48"
+    },
+    "worker/results/bpy.json": {
+      "bytes": 246501,
+      "sha256": "8d6794ddf5e6767bfbd6f9a9e54d6a3f8f48ec307bd8ee1229e41f39e9df8928"
+    },
+    "worker/results/commands.json": {
+      "bytes": 983,
+      "sha256": "8bfd851816606d623e0ea40472a204b9007866a53f8be70b26e11e25a3c53527"
+    },
+    "worker/results/native.json": {
+      "bytes": 4136,
+      "sha256": "79689af3782940989e4959d22b389597ab9480976c92eb3d51d133383b74ba5e"
+    },
+    "worker/results/pins.json": {
+      "bytes": 15288,
+      "sha256": "f16b7a077ea986c725f74660899f52173819c3cf0d5e72cc05433182eaec3922"
+    },
+    "worker/results/preservation.json": {
+      "bytes": 771,
+      "sha256": "784af9e8355a46cb32ae70472968ef3fd1bb47b81f684d5daa73f8cf8f396377"
+    },
+    "worker/results/report.json": {
+      "bytes": 119024,
+      "sha256": "f9aaac8d0cd316ef059986455ebf79bba5bf3376ab2efef41e24750bd40c5412"
+    },
+    "worker/run.py": {
+      "bytes": 12972,
+      "sha256": "10799de1cba7ca63d55ee4b050704bb57be7d2539334628286d30fce1d09f07e"
+    }
+  }
+}

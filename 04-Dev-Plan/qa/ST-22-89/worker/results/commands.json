@@ -1,0 +1,56 @@
+[
+  {
+    "name": "bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-88/worker/export_bpy.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-glb-roundtrip-study/Unit-K-Shoot-Roundtrip-draft.glb",
+      "/workspace/work/unit-k-sign89/readonly1-results/source",
+      "/workspace/work/unit-k-sign89/readonly1-transient/source",
+      "READONLY"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "backendBudgetSeconds": 180
+  },
+  {
+    "name": "baseline",
+    "argv": [
+      "node",
+      "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-88/worker/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-glb-roundtrip-study/Unit-K-Shoot-Roundtrip-draft.glb",
+      "/workspace/work/unit-k-sign89/readonly1-results/baseline/bpy.json",
+      "/workspace/work/unit-k-sign89/readonly1-transient/source/topology.json",
+      "/workspace/work/unit-k-sign89/readonly1-results/baseline/native.json",
+      "/workspace/work/unit-k-sign89/readonly1-transient/baseline"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "backendBudgetSeconds": 180
+  },
+  {
+    "name": "counterfactual",
+    "argv": [
+      "node",
+      "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-88/worker/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-sign89/artifact1/Unit-K-Shoot-SignContinuity-draft.glb",
+      "/workspace/work/unit-k-sign89/readonly1-results/counterfactual/bpy.json",
+      "/workspace/work/unit-k-sign89/readonly1-transient/source/topology.json",
+      "/workspace/work/unit-k-sign89/readonly1-results/counterfactual/native.json",
+      "/workspace/work/unit-k-sign89/readonly1-transient/counterfactual"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "backendBudgetSeconds": 180
+  }
+]

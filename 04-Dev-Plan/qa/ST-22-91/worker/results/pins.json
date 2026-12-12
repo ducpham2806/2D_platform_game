@@ -1,0 +1,32 @@
+{
+  "baseCommit": "5121bd4f789f91832d2ae55f2289f6f0a0d509b1",
+  "predeclarationCommit": "f39dd86dd2aba43cf873276ef8693f6ebaa80a8a",
+  "codeAndSettingsSha256": {
+    "run.py": "d79eb4d807b2ac3fea56cd95065a68ff5cf76f4eb719aad03b4d93b90ebc0183",
+    "export_bpy.py": "54b7db1de10e3eb568b389259a8ebe0317062ae0a32352111b9f2a68bbbb4504",
+    "native.mjs": "061710969a6b0eb59cf615317fd2f4fee58c828c424d3cfd33a22eace437f43f",
+    "reduce.py": "e734cbb7202a89ff57617ce3163715d77bf580b633ab756de4b778301d408cfa",
+    "sign_guard.mjs": "6afd682756314ccb9e74f99fc6320f0a9e5821e4c3b0e0f4eaa857373b2d7d9c",
+    "settings.json": "b9034626c4ec4242c990feca0c1ca17769caa47b6e77f9e438a7ee614c7596e8"
+  },
+  "rawSha256": "27cb377fd7d0f976e5ace8f17da3c378b04bdb4b9430ffe3def1220aa8bea0fb",
+  "guardedSha256": "fb11fe45e1f27654719b76360c079c16296992657a2cb22e56d42a035d94d930",
+  "candidateSourceSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "blender": "4.3.2",
+  "exporter": [
+    4,
+    3,
+    47
+  ],
+  "embeddedPython": "3.13.5",
+  "orchestratorPython": "3.12.14",
+  "node": "v24.22.3",
+  "three": "170",
+  "budgetsSeconds": {
+    "backend": 180,
+    "overall": 540
+  },
+  "sharedSourceSnapshotHelpers": "Frozen86",
+  "numericalMethod": "Adapted88rowcount/clipmetadataonly",
+  "rawFullArraysTopologyExternalOnly": true
+}

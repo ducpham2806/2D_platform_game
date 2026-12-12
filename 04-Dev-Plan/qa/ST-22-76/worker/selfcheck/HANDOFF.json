@@ -1,0 +1,24 @@
+{
+  "story": "ST-22-76",
+  "sameAuthor": true,
+  "status": "13_SELF_CHECK_GROUPS_PASS",
+  "independentReview": "NOT_VERIFIED_BY_THIS_WORKER",
+  "files": {
+    "run-selfcheck.mjs": "dc5573173b706ef1885fcdb95f7528b243d13556342c2a3bfaa29fa7f2d9ce9e",
+    "measure-frame0.mjs": "0f5fea6e706ef1eedd927c5647c376244b7ea53ba31467d5c1d7134eccf145b6",
+    "visual-review.json": "b45a940bb48808e55214220198b0266490e8f5669cc504bd5ac47b4c9a7eae63",
+    "final1/selfcheck-report.json": "c3337b461af3335b6378c55065caf471074181a8ef80da65d6b6784d4e17c80d",
+    "final1/camera-combinations.json": "7bef9974afdd40d11fea4b171e01a05436128ae70fccef9c1de9ba7a4e4e6ed9",
+    "final1/projections.json": "d8574cc9a8ae2145a364758433a7c50cba03f9ce79e4faf90f6bd432a4e9d128",
+    "final1/measurement/framing-measurements.json": "034e609d4cf3e6ab25d7a2252c610beb3156b42b2cc349dbe9208c0fcc242097",
+    "final1/pc-helmet-detail-frame0.png": "e3c2f8d6a626e8af98b87a97ca594a65d2bd7dcb81ea9efa686b449a0ea4d747",
+    "final1/pc-cannon-detail-frame0.png": "2e74db30c5a8779ad858e6144865e1584278de2157e6ab45a8891d49a10aa1af",
+    "final1/touch-back-frame13.png": "12c7ec8cf018c75c45c0efd49d0bd27612af7ef2c4e2109fae64f1c6cef81a16",
+    "final1/observation.json": "47a97b64d79d40e4a4ed86f0b701b7c65f54859d4319c75f93aba0008829071e",
+    "final1/touch-observation.json": "cc7248db69135c6062ab0e33e0c91371c97c950b2c49203fc74946f3f0a37c1b",
+    "final1/touch-layout.json": "d329593af07dd9b7961c8cc5326cbd3b63fe8384dd4341d763b8a569f1ad31a1"
+  },
+  "source": "../package/SHA256SUMS",
+  "serverBrowserClosed": true,
+  "note": "No productfixafterSourceReady;allcheckscompletedagainstfrozen9files"
+}

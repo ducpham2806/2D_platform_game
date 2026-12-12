@@ -1,0 +1,24 @@
+{
+  "productDefects": [
+    {
+      "severity": "S3_DOCUMENT_LINK",
+      "status": "FIXED_AND_RECHECKED",
+      "file": "README.md",
+      "observed": "QA77link had4parent traversals, resolvedinto05-Assets/04-Dev-Plan andENOENT",
+      "before": "../../../../04-Dev-Plan/qa/ST-22-77/README.md",
+      "after": "../../../../../04-Dev-Plan/qa/ST-22-77/README.md",
+      "beforeReadmeSha256": "f86635ad11cb12f8057dd72efeafc97697e62fa03b795534038d1967a2225580",
+      "afterReadmeSha256": "d8b72288cf7aa2970a0667d1e4806ae2b6aff579160e4f0537777483974e713a",
+      "fixOwner": "Parent coordinatedWorker; Reviewer didnoteditpacket",
+      "scope": "README/DELIVERABLES/SHAonly;findings/scripts/6PNGunchanged"
+    }
+  ],
+  "harnessCorrections": [
+    {
+      "kind": "BUFFER_LIMIT_NOT_PRODUCT_DEFECT",
+      "observed": "gitshow conceptPNG exceeded execFileSync default1MiB; first attemptedreplacement missed multilineoptions",
+      "change": "maxBuffer32MiB forGitblob reads;finalrun4 checks24trackedsourceblobs atff92"
+    }
+  ],
+  "finalUnresolvedProductDefects": 0
+}

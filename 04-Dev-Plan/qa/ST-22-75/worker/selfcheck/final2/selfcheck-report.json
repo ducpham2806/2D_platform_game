@@ -1,0 +1,185 @@
+{
+  "status": "PASS_SAME_AUTHOR_SELF_CHECK",
+  "independentReview": "NOT_VERIFIED_BY_THIS_RUN",
+  "checks": [
+    {
+      "id": "build",
+      "status": "PASS",
+      "detail": "Existing Vite8.3.5/Three0.170.0;10frozen input pins;static output"
+    },
+    {
+      "id": "existing-output",
+      "status": "PASS",
+      "detail": "Guard rejected"
+    },
+    {
+      "id": "repo-output",
+      "status": "PASS",
+      "detail": "Guard rejected"
+    },
+    {
+      "id": "bad-source",
+      "status": "PASS",
+      "detail": "Helper SHA mismatch rejects before output"
+    },
+    {
+      "id": "boot",
+      "status": "PASS",
+      "detail": "2panels;4mixers;source unchanged;materials isolated;guides hidden"
+    },
+    {
+      "id": "frozen74-parity",
+      "status": "PASS",
+      "detail": "79frames ×2variants: exact receipt,observer,14node local/worldTRS andcharacterMatrix where live"
+    },
+    {
+      "id": "fixture-dispose",
+      "status": "PASS",
+      "detail": "Atframe78 resources0,aimnull,guideshidden"
+    },
+    {
+      "id": "fixture-pauseFX",
+      "status": "PASS",
+      "detail": "Character clock held;FX clock advances and expires"
+    },
+    {
+      "id": "guide-purity",
+      "status": "PASS",
+      "detail": "Toggle leaves both receipt/raw states exact"
+    },
+    {
+      "id": "buttons-step-restart",
+      "status": "PASS",
+      "detail": "Real DOMclicks ±1frame andrestart"
+    },
+    {
+      "id": "slider",
+      "status": "PASS",
+      "detail": "Real rangeinput seeks deterministically"
+    },
+    {
+      "id": "transport-pause",
+      "status": "PASS",
+      "detail": "DOMplay advances exact frames;Stop freezes both timeline/states"
+    },
+    {
+      "id": "scenarios-lifecycle",
+      "status": "PASS",
+      "detail": "22switches across11scenarios;retiredresources0;live4bounded;sourceunchanged"
+    },
+    {
+      "id": "panel-isolation",
+      "status": "PASS",
+      "detail": {
+        "otherPanelUnchanged": true,
+        "sourceUnchanged": true,
+        "materialIsolation": true,
+        "restoredFrame": 27
+      }
+    },
+    {
+      "id": "download-note",
+      "status": "PASS",
+      "detail": "Unicode/XSStext preserved as text;boundsource/frame;DRAFTnotapproval;noHTMLimage"
+    },
+    {
+      "id": "pc-layout",
+      "status": "PASS",
+      "detail": {
+        "overflow": false,
+        "buttons": [
+          {
+            "id": "scenario",
+            "height": 44,
+            "width": 298
+          },
+          {
+            "id": "play",
+            "height": 44,
+            "width": 58.03125
+          },
+          {
+            "id": "previous",
+            "height": 44,
+            "width": 89.875
+          },
+          {
+            "id": "next",
+            "height": 44,
+            "width": 89.703125
+          },
+          {
+            "id": "restart",
+            "height": 44,
+            "width": 72.8125
+          },
+          {
+            "id": "",
+            "height": 44,
+            "width": 115.453125
+          },
+          {
+            "id": "frame",
+            "height": 44,
+            "width": 996
+          },
+          {
+            "id": "export",
+            "height": 58,
+            "width": 144.828125
+          }
+        ],
+        "cameras": [
+          {
+            "fov": 40,
+            "position": [
+              3.8,
+              2.3,
+              5.8
+            ],
+            "quaternion": [
+              -0.14144021774854365,
+              0.314102252713176,
+              0.0473835380052271,
+              0.9375975895712723
+            ]
+          },
+          {
+            "fov": 40,
+            "position": [
+              3.8,
+              2.3,
+              5.8
+            ],
+            "quaternion": [
+              -0.14144021774854365,
+              0.314102252713176,
+              0.0473835380052271,
+              0.9375975895712723
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "touch-layout-input",
+      "status": "PASS",
+      "detail": "EmulatedPixel7landscape915x412;taps,selector,slider,guide;nohorizontaloverflow;targets>=44CSSpx"
+    },
+    {
+      "id": "normal-debug-off",
+      "status": "PASS",
+      "detail": "Debug API absent without?debug=1"
+    },
+    {
+      "id": "errors-network",
+      "status": "PASS",
+      "detail": "No pageerrors/consoleerrors in3contexts;all observedPCrequests localstatic"
+    }
+  ],
+  "notVerified": [
+    "Human art/motion/aim acceptance",
+    "Realdevice/performance/G1",
+    "Profile winner/C1/runtime promotion"
+  ]
+}

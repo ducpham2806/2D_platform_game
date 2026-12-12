@@ -1,0 +1,312 @@
+{
+  "story": "ST-22-78",
+  "status": "VERIFIED_TECHNICAL_EVIDENCE_ART_DRAFT",
+  "baseCommit": "bad781e42cdb0638db3b184e72ce10e656d49937",
+  "sourcePackageRelative": "../../../05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review",
+  "counts": {
+    "sourceFiles": 17,
+    "sourceBytes": 540698,
+    "qaPayloadFiles": 40,
+    "reviewerBundleFiles": 15,
+    "technicalPASS": 9,
+    "visualDraftGroups": 3,
+    "captureCount": 6,
+    "humanArtApprovals": 0,
+    "protectedFiles": 582,
+    "protectedGitRoots": 6,
+    "parentCaptureExactOutputs": 9,
+    "parentReviewerExactOutputs": 9
+  },
+  "sourceFiles": [
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/DELIVERABLES.json",
+      "bytes": 2647,
+      "sha256": "21902ee474d4270ae873e3ff183306905d7fc2a8cd376575437bc40353cc08a3"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/README.md",
+      "bytes": 6160,
+      "sha256": "325ebd3075d627d7ddfc2314276dcd0bd800d6d74006f0e82bfa9924ad8d6f08"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/SHA256SUMS",
+      "bytes": 1381,
+      "sha256": "b7b033b8a9a63a20a887e09cff45237cc85d7af5a282d39deac5e77adc0cc3dc"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/capture-report.json",
+      "bytes": 6689,
+      "sha256": "18e26e505b65e72194883871df4e173d7f523d8a69c2438e06dc1e535386a09d"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/capture.mjs",
+      "bytes": 14551,
+      "sha256": "6a9395c6ecd60518edbf64fe19730eed5743707f3939fc69557a51c3d1f7132f"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/back-z-minus.png",
+      "bytes": 80283,
+      "sha256": "423c0fa383659167b1733c1ac86b22f6553459848c4e34b4ec5466635032d89f"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/front-z-plus.png",
+      "bytes": 69735,
+      "sha256": "37e98ada8849952f9b5d1cbf44ea7c4b2a423e6a5c889b8ee88f3b0285cec823"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/left-hand-front-oblique.png",
+      "bytes": 75340,
+      "sha256": "afd6c6152158ff9ef455e2ba2d9d5b82d6d5228059df14f7a76d4be4da628bbc"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/left-hand-rear-oblique.png",
+      "bytes": 69273,
+      "sha256": "319ca5290f025ca4ed906beb3fd03f04019e7f49bb332c33ed3a2a09da8eaa3a"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/side-x-minus.png",
+      "bytes": 76208,
+      "sha256": "b570a330ab6be9f39b85fe50ee8ae38924b713cbf4bcb42f3c20058e8d38ad87"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/captures/side-x-plus.png",
+      "bytes": 54332,
+      "sha256": "1d747954a9090bbe3fe522d611680e0458c187394eed52befdaa26efa35f1003"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/followup.json",
+      "bytes": 9958,
+      "sha256": "1ba247be26da800ab342380644f055e5628c3137c23ae4b7cb4222c6d8ab4bb3"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/followup.md",
+      "bytes": 4194,
+      "sha256": "26466e3be3027d247446ad3f3294d56962b29d96bf28f20efb6cb80194a5f96e"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/framing-report.json",
+      "bytes": 17607,
+      "sha256": "0d952d8fccebbc74e85c0c67ff390846e0239199727a91ce1560230a72d7c683"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/input-pins.json",
+      "bytes": 5696,
+      "sha256": "88c81236a34f391fbaa89ca492f06688f256855f38cabe98b9ef0f7fb8d81b18"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/pose-report.json",
+      "bytes": 36240,
+      "sha256": "71f549bde79b257236dfad48ba4a141d68b8ad0dc4fac368a79d4c2265582955"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/probe.mjs",
+      "bytes": 10404,
+      "sha256": "952430827d7d987150c78bea72c531b37dd2eaff4dad60d549b3e6cf266d24fe"
+    }
+  ],
+  "qaFiles": [
+    {
+      "path": "README.md",
+      "bytes": 6060,
+      "sha256": "5d1cbf6817673562dfcff8e96dc3b7d31509887decf97e64e40971a7598f95e7"
+    },
+    {
+      "path": "audit-integration.py",
+      "bytes": 3756,
+      "sha256": "66a36f167cbc7452a9de9c2ab99dfdc2a0ee401219aa0a428b62cfcc65304481"
+    },
+    {
+      "path": "canvas-append.json",
+      "bytes": 403,
+      "sha256": "ebb34892d38c3cccf3e7decf9ac619e5653d9ae61613659874737dcdc551db49"
+    },
+    {
+      "path": "checks/assets-check.txt",
+      "bytes": 4766,
+      "sha256": "e84a3a1bb5241c934cbceb79c792ee8689ac16319a6bdc049208b59c666dbe42"
+    },
+    {
+      "path": "checks/build.txt",
+      "bytes": 1617,
+      "sha256": "fad274ea8c4dd7686962ddc56dc6528bca71c9aa31df771f38c885c487712ec9"
+    },
+    {
+      "path": "checks/format-check.txt",
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "checks/lint.txt",
+      "bytes": 250,
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    {
+      "path": "checks/test.txt",
+      "bytes": 1101,
+      "sha256": "961dfcd4503cc52d77201edb7564a7d85727fcc2c83b270bc4bf6a2e80e50054"
+    },
+    {
+      "path": "docs-check.txt",
+      "bytes": 101,
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "final-format-check.txt",
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "game-checks.json",
+      "bytes": 611,
+      "sha256": "6eddc1c8522ad42bcd260c537ba2b166ec0aafd99fe3e516a7758de0fdaee798"
+    },
+    {
+      "path": "handoff.json",
+      "bytes": 1223,
+      "sha256": "0aa3bc94580ce347ed5181ae2601e1d010dc825666dbba6dc199f7c9eedfc6c2"
+    },
+    {
+      "path": "integration-audit.json",
+      "bytes": 572,
+      "sha256": "13e6ac0dfe892fbc945ddc7229ff582d14f7d391e4ef1557a2037d14ea7fe81b"
+    },
+    {
+      "path": "parent-capture-reproduction.json",
+      "bytes": 1811,
+      "sha256": "99fa85f60fd1c81b95ddfe1dea143c3dd2465245cf59ecb7e9a768fbd8fac26f"
+    },
+    {
+      "path": "parent-reviewer-reproduction.json",
+      "bytes": 1956,
+      "sha256": "eca48d973743b45849df262a6c98bee86e8d7499c74d10e1f54b1de559c18582"
+    },
+    {
+      "path": "parent-visual-review.json",
+      "bytes": 1181,
+      "sha256": "1d06a2d75a7a2f72f88ed70d6d40c980b5b80e8f84d68e3d13d0aa1dca61c654"
+    },
+    {
+      "path": "protected-files.json",
+      "bytes": 98016,
+      "sha256": "eab7a33f68ac3276f67706d8055323ce14368847bcde7a6738849cab57944fe1"
+    },
+    {
+      "path": "provider-status.json",
+      "bytes": 397,
+      "sha256": "43c4009a4290b28d1ed40047b2624eee297f8d037d8bc420827cabfcb8b8aa66"
+    },
+    {
+      "path": "review-scope.json",
+      "bytes": 1137,
+      "sha256": "4bf9ccd2fb6c652695f4e56f72e4af5c02e497d2a267803684a6365a616e8ace"
+    },
+    {
+      "path": "reviewer/README.md",
+      "bytes": 3326,
+      "sha256": "8a6facbf132affddeac0dc8a4bc8b9804339e2b97803294d0f775613348981bd"
+    },
+    {
+      "path": "reviewer/REVIEW-STAMP.json",
+      "bytes": 901,
+      "sha256": "047ec557df2a82364bce8d5e5ac46ee79cf9d61791d597900670fedfffbc8e97"
+    },
+    {
+      "path": "reviewer/SHA256SUMS",
+      "bytes": 1245,
+      "sha256": "7639a743d123ff36bdc390b8c623b5aed0f505a64e7f36e55ee68a2ccd8ae16e"
+    },
+    {
+      "path": "reviewer/captures/front-z-plus.png",
+      "bytes": 69735,
+      "sha256": "37e98ada8849952f9b5d1cbf44ea7c4b2a423e6a5c889b8ee88f3b0285cec823"
+    },
+    {
+      "path": "reviewer/captures/left-hand-front-oblique.png",
+      "bytes": 75340,
+      "sha256": "afd6c6152158ff9ef455e2ba2d9d5b82d6d5228059df14f7a76d4be4da628bbc"
+    },
+    {
+      "path": "reviewer/captures/left-hand-rear-oblique.png",
+      "bytes": 69273,
+      "sha256": "319ca5290f025ca4ed906beb3fd03f04019e7f49bb332c33ed3a2a09da8eaa3a"
+    },
+    {
+      "path": "reviewer/fresh-browser-report.json",
+      "bytes": 8960,
+      "sha256": "5601f64d41839ed0a7e81db7abad6cc144cb42537bf6c86a2d3f177576b5cac2"
+    },
+    {
+      "path": "reviewer/guard-and-link-report.json",
+      "bytes": 2553,
+      "sha256": "1599ee19c4f42a739cd1e6497d0ff09779846611f23b122af8a6422779735a78"
+    },
+    {
+      "path": "reviewer/independent-framing.json",
+      "bytes": 12210,
+      "sha256": "2d61f4bfbbd33cb79575134b73a1e8421e4927fd605c875cb678b74887b65098"
+    },
+    {
+      "path": "reviewer/independent-pose.json",
+      "bytes": 22237,
+      "sha256": "0b28622215dd2f12f3928c67706718442c07dceaaa5edb009b6800e94d59fb9b"
+    },
+    {
+      "path": "reviewer/input-pins.json",
+      "bytes": 7133,
+      "sha256": "38f4d8bc41763fbc724dffa27023fcd6e9a480aa7c5c349aa63e6f384c51ba91"
+    },
+    {
+      "path": "reviewer/review-idle-hand.mjs",
+      "bytes": 27013,
+      "sha256": "d994583ca02bd56ff19608c8ee4b0ee665b4992c5756dc5072001ad8f4467600"
+    },
+    {
+      "path": "reviewer/review-notes.md",
+      "bytes": 2646,
+      "sha256": "8c3a0a4d22a59bd0fa1158d140003739d57e9e5edec7f8b9242390859e50e50b"
+    },
+    {
+      "path": "reviewer/technical-review.json",
+      "bytes": 2049,
+      "sha256": "81facd7f5e29cba8fb556f40fe91259e1ac5d09f1199ca6ba02687bc28f8cdca"
+    },
+    {
+      "path": "reviewer/visual-review.json",
+      "bytes": 7264,
+      "sha256": "3d7b3e8bd0b03374d013418120414c9768dbf0187ace1f0e932eb49f7babfedd"
+    },
+    {
+      "path": "stamp.txt",
+      "bytes": 2405,
+      "sha256": "f5ccda12cc8092aafd8176d20074a17040e98da5263fa255545bca32340e474c"
+    },
+    {
+      "path": "studio-check.txt",
+      "bytes": 659,
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "validation-summary.json",
+      "bytes": 1633,
+      "sha256": "196ce750a99866df8ceab7f639c61baeb3af0824be7710ff8e76b4d57303f58a"
+    },
+    {
+      "path": "whitespace-review.json",
+      "bytes": 388,
+      "sha256": "73a2309e26a0d6b1cb89d4b290f70c0303ade8c880202248e4cd5aaddf9c16f8"
+    },
+    {
+      "path": "worker/supplemental-guards.json",
+      "bytes": 1078,
+      "sha256": "a8fb00a98f263fb3397858206abdeb4a3f6d9a4f7d5024bda5279538e6909e89"
+    },
+    {
+      "path": "worker/supplemental-repeat.json",
+      "bytes": 1693,
+      "sha256": "2eb6eb3fae508627b98e421d86ab2c8390604cf4a69fdeeffa3a89a04cd1af96"
+    }
+  ],
+  "g1": "OPEN_NOT_ACCEPTED",
+  "runtimeChanged": false,
+  "providerJobOrPurchase": false
+}

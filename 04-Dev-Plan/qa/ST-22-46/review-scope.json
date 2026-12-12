@@ -1,0 +1,7 @@
+{
+  "baseCommit": "dbb53bd085f7dbd286f088675fa586f47f02b291",
+  "scope": "Independent source-preservation review plus duplicate-target guard follow-up. Artifact GLB unchanged.",
+  "assemblerSha256": "649a47c12f9ff624176b96e2d25539e22ed48fd7f297dfef3fd7114d4983925e",
+  "librarySha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "pathAdaptation": "foot-source-check.mjs accepts repo/report arguments instead of Cloud-specific paths; numeric checks unchanged."
+}

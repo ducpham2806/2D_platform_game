@@ -1,0 +1,35 @@
+{
+  "schema": "ST85_REVIEW_IMPLEMENTATION_HISTORY_V1",
+  "preFreezeOnly": true,
+  "entries": [
+    {
+      "event": "Own grid audit development",
+      "observed": "Own phase arithmetic initially used duration*n/34 and then a midpoint alias field named segmentOrdinal. Audit rejected before posed-stream reduction.",
+      "resolution": "Matched the predeclared arithmetic duration*(n/34) and documented alias field segment. This is an auditor error correction; immutable grid/policy/Worker/raw data never changed.",
+      "backendEvaluations": 0
+    },
+    {
+      "event": "Own selected Bpy probe first execution",
+      "observed": "Seven fixed existing rows passed; 21 Bpy states, original/copy/rollback, source-key mapping and cleanup.",
+      "resolution": "Before freeze, added own source ordinal weights/material triangle and importer pin checks; repeated exactly the same seven roles once via final portable runner. No extra time, policy or grid selected.",
+      "firstOutputSha256": "09540038d2037afd69fb457f210038fcc9e879222d717c4bf6acde8f17b1f42f",
+      "backendEvaluations": 21
+    },
+    {
+      "event": "Portable path validation",
+      "observed": "An initial portable runner invocation from the scratch parent directory rejected its child output paths before creating outputs or launching subprocesses.",
+      "resolution": "Placed code in a separate package child; results/transients are sibling directories outside package. Validation remained strict.",
+      "backendEvaluations": 0
+    },
+    {
+      "event": "Final bounded portable execution",
+      "observed": "Independent audit, own Bpy and own native subprocesses exit0. Own seven-row N/B0/B1/B2 full digests, selected coordinates, Muzzle/clocks and64stored handles exact to fresh Worker capture.",
+      "backendEvaluations": {
+        "Bpy": 21,
+        "native": 7
+      },
+      "additionalTimesOrPolicySearch": false
+    }
+  ],
+  "workerCaptureProvenance": "Worker source scalar arrays come from its capture metadata/code pins. Worker component_witnesses.py is a shared Worker reducer, not independent. The disclosed Worker completeness reduction came from the same captured streams with no new backend measurement; reviewer math is independently written."
+}

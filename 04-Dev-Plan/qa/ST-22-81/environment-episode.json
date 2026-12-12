@@ -1,0 +1,13 @@
+{
+  "status": "RECOVERED_BEFORE_IMPLEMENTATION",
+  "initialVerifiedLocalHead": "02d4b9ee7cfe472818fff00e346d5f84d9d43e5d",
+  "symptom": "exec-server transport disconnected; recovery timed out after45s",
+  "controlPlaneObserved": "running/connected whileactualexecfailed",
+  "rootCause": "NOT_VERIFIED",
+  "independentWorkDuringOutage": "GitHubread-only source/doc inspection and plan-onlyreview",
+  "remoteGitWritesDuringOutage": 0,
+  "localWritesDuringOutage": 0,
+  "recoveryVerifiedBy": "gitstatusclean/revparse02d4 viaactualexec",
+  "predeclarationCommitBeforeImplementation": "a488c2565917f2602ba4b883c03de1b38e469a32",
+  "inputPlanFilesRemainImmutable": true
+}

@@ -1,0 +1,198 @@
+{
+  "status": "SELF_VERIFIED_INDEPENDENT_REVIEW_NOT_VERIFIED",
+  "baseCommit": "cb18289e0908a8d075a84998b1623ae421a4f365",
+  "groupCount": 9,
+  "groups": [
+    "01 capture/helper/observer/recipe/model/dependency input hashes match retained source",
+    "02 capture81rows/74live, one character+FX mixer, UI text bounds/touch targets and zero browser errors",
+    "03 raw GLB topology + direct TRS FK rederive actual/native and angle/socket/tip for all148live rows",
+    "04 rendered Float32 line buffers/markers/colors/dashes/depth mode and projected guide/actor bounds",
+    "05 manual source-age annotations remain distinct from actual FX; sampled cuts jump0",
+    "06 exact frozen70 receipt/pose/effect parity and paired protected body/native matrices",
+    "07 paused guide/pose stability, FX expiry, UI retry clock/mixer reuse and hidden null disposed guide",
+    "08 H26479frames/30fps dimensions +8still-to-encoded and4hstack-half comparisons (lossy, MAE<5/255 correspondence check only)",
+    "09 frozen182files and6runtime/data/package/script roots unchanged"
+  ],
+  "sourceCaptureJsonSha256": {
+    "candidate": "90da49a139f2645d70f2774fb59925543c0ffd7174ed13822b6720418b94cce3",
+    "control": "d20848c0f30ff0ee269c08ed0c800e4bb51c8e48485bb6faced8f3301a8e538f"
+  },
+  "auditScriptSha256": "489f082359c9727cf70fb09dcf9eb69121736accd606f5f9af0bbeda053fac76",
+  "sourceGlbSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "rawGlbMuzzleChain": [
+    "Unit-K",
+    "Unit-K_Rig",
+    "Pelvis",
+    "Spine",
+    "ArmR",
+    "ForearmR",
+    "Muzzle"
+  ],
+  "stats": {
+    "actualFkResidual": 4.440892098500626e-16,
+    "nativeFkResidual": 4.440892098500626e-16,
+    "metricResidual": 1.294103713078698e-15,
+    "drawnFloat32EndpointResidualM": 1.0635447322826508e-07,
+    "markerEndpointResidualM": 7.771561172376096e-16,
+    "maxGuideAbsNdcXY": 0.48057795751850735,
+    "maxBodyAbsNdcXY": 0.6396951698965464,
+    "frozen70PoseResidual": 0.0,
+    "pairedProtectedResidual": 0.0
+  },
+  "captureChecks": [
+    {
+      "variant": "candidate",
+      "rows": 81,
+      "liveRows": 74,
+      "frozen70ReceiptAndPoseParity": "EXACT",
+      "cutJumpsM": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxSampledAngleDegrees": 66.291145057261
+    },
+    {
+      "variant": "control",
+      "rows": 81,
+      "liveRows": 74,
+      "frozen70ReceiptAndPoseParity": "EXACT",
+      "cutJumpsM": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxSampledAngleDegrees": 55.442578953990754
+    }
+  ],
+  "encoded": [
+    {
+      "variant": "candidate",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79",
+      "sha256": "92854d43d60d82217a91d661c260bcd4646df816bc86350f16701eabd5b9c7a9"
+    },
+    {
+      "variant": "control",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79",
+      "sha256": "1b023c6e5b40f473d37d1217deabab42ca8c9cb1f5b236b65ea11d55949fb8e5"
+    },
+    {
+      "variant": "compare",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 576,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "79",
+      "sha256": "c7ce11728a7e1cc8320aefc1fcc87547162b3628a4eceb972d16a79f9483c95a"
+    }
+  ],
+  "encodedComparisons": [
+    {
+      "kind": "still-to-encoded",
+      "variant": "candidate",
+      "frame": 11,
+      "meanAbsByteError": 1.5811541521990742,
+      "p99AbsByteError": 7.0,
+      "pngSha256": "40fdc70e5aa2f62a0d06d901b670464a69fb9bcab2f1700de921bc0b7b604615"
+    },
+    {
+      "kind": "still-to-encoded",
+      "variant": "candidate",
+      "frame": 13,
+      "meanAbsByteError": 1.5496600115740742,
+      "p99AbsByteError": 7.0,
+      "pngSha256": "100a4bbd9556d3f1e6ee29b235965c8ff0d09ea77165a12516c7df3f621d3aec"
+    },
+    {
+      "kind": "still-to-encoded",
+      "variant": "candidate",
+      "frame": 23,
+      "meanAbsByteError": 1.578542751736111,
+      "p99AbsByteError": 7.0,
+      "pngSha256": "8d0b8d3f71acaa90419e8e295e4863d692033cb592ea125bc7cf154db755dff3"
+    },
+    {
+      "kind": "still-to-encoded",
+      "variant": "candidate",
+      "frame": 34,
+      "meanAbsByteError": 1.5581211419753087,
+      "p99AbsByteError": 7.0,
+      "pngSha256": "1d9398d5847d59256a2de9093fd645e163872661103bc1370460be5caca607a5"
+    },
+    {
+      "kind": "still-to-encoded",
+      "variant": "candidate",
+      "frame": 54,
+      "meanAbsByteError": 1.5572814187885802,
+      "p99AbsByteError": 7.0,
+      "pngSha256": "53270140fcd067d230a8a8b286057eac83bad17cb42e448d293b550187092cd8"
+    },
+    {
+      "kind": "still-to-encoded",
+      "variant": "candidate",
+      "frame": 72,
+      "meanAbsByteError": 1.4712088879243828,
+      "p99AbsByteError": 6.0,
+      "pngSha256": "6773fa3f405f8a2e658f169bc0abd2548ea5ddf67556fda13bb52e3b96678d6a"
+    },
+    {
+      "kind": "still-to-encoded",
+      "variant": "control",
+      "frame": 11,
+      "meanAbsByteError": 1.5785759066358025,
+      "p99AbsByteError": 7.0,
+      "pngSha256": "5f9fa76c11feb455d54ef4deb6dc0e609ef1327a0687fc30a045a55fd2114c37"
+    },
+    {
+      "kind": "still-to-encoded",
+      "variant": "control",
+      "frame": 23,
+      "meanAbsByteError": 1.5804241415895062,
+      "p99AbsByteError": 7.0,
+      "pngSha256": "0a9d98fd8ae389dc6a711556f5f6f9e96ac04b29988ab795f2827a6969019471"
+    },
+    {
+      "kind": "hstack-half-to-source-encoded",
+      "variant": "control",
+      "frame": 13,
+      "meanAbsByteError": 0.1618139949845679
+    },
+    {
+      "kind": "hstack-half-to-source-encoded",
+      "variant": "candidate",
+      "frame": 13,
+      "meanAbsByteError": 0.17388298128858024
+    },
+    {
+      "kind": "hstack-half-to-source-encoded",
+      "variant": "control",
+      "frame": 23,
+      "meanAbsByteError": 0.1846119068287037
+    },
+    {
+      "kind": "hstack-half-to-source-encoded",
+      "variant": "candidate",
+      "frame": 23,
+      "meanAbsByteError": 0.18502845293209877
+    }
+  ],
+  "old70Parity": "Exact actor/bone/effect/clock/action receipts; camera/projection intentionally different, not pixel/art parity",
+  "independentReview": "NOT_VERIFIED_AGENT_CREDIT",
+  "limits": [
+    "same-author audit, no fresh peer review",
+    "finite30fps PC +two touch captures, not71 dense maxima or continuous bounds",
+    "guide2m is not range/target/miss/hit; depthTest false overlay",
+    "no target/contact/C1/art/runtime/performance/G1 acceptance",
+    "no source/run/controller change or paid generation"
+  ]
+}

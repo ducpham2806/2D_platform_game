@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic scratch copies only; original sources untouched. Independent agent review pending.",
+  "cases": [
+    {
+      "fixture": "changed-bind",
+      "rejected": true,
+      "expectedDiagnostic": "Inverse bind matrices",
+      "outputCreated": false
+    },
+    {
+      "fixture": "changed-default",
+      "rejected": true,
+      "expectedDiagnostic": "Default transforms",
+      "outputCreated": false
+    },
+    {
+      "fixture": "changed-joint-name",
+      "rejected": true,
+      "expectedDiagnostic": "ForeignJoint",
+      "outputCreated": false
+    }
+  ]
+}

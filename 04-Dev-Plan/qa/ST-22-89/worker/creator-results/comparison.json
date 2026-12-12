@@ -1,0 +1,63 @@
+{
+  "status": "MEASURED_SINGLE_SIGN_COUNTERFACTUAL_DRAFT",
+  "baseCommit": "be2e7d93a61a36c058b9229d3fd7ad86e6b30e5c",
+  "predeclarationCommit": "8d5d068271dabcf26947f764cc6ae083fe991b99",
+  "sourceSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "candidateSha256": "6134a5ea96409051258977dab243c29a1d17f698e96eb3addf56df3256f12f5d",
+  "baselineExactFrozen88": true,
+  "source45BpyExact86": true,
+  "coveragePerVariant": {
+    "logicalRows": 45,
+    "sourceAliases": 47,
+    "actualBpyClockGroups": 44,
+    "clockCollisions": [
+      [
+        "Shoot85::04",
+        "Shoot85::05"
+      ]
+    ],
+    "exportedVerticesPerRow": 6995,
+    "coveredSourceVertexIds": 6832,
+    "vertexPairs": 314775,
+    "muzzlePairs": 45,
+    "freshNativeRigs": 45,
+    "sourceBpy45Exact86": true
+  },
+  "baseline": {
+    "maxDistanceMeters": 1.3417195655072174,
+    "exactMaxDistanceRows": [
+      "Shoot85::03"
+    ],
+    "maximumPerRowRmsMeters": 0.1827258739854006,
+    "exactMaximumPerRowRmsRows": [
+      "Shoot85::40"
+    ],
+    "pooledRmsMeters": 0.04739541820203438,
+    "pooledSumSquared": 707.0871616869327,
+    "pooledDenominator": 314775,
+    "maxAbsoluteComponentMeters": 0.9944776701188912,
+    "maximumMuzzleNormMeters": 1.2617067481364757,
+    "maxDuplicateSourceIdComponentGap": 0.0
+  },
+  "counterfactual": {
+    "maxDistanceMeters": 3.574656037943821e-07,
+    "exactMaxDistanceRows": [
+      "Shoot85::22"
+    ],
+    "maximumPerRowRmsMeters": 1.072509487672298e-07,
+    "exactMaximumPerRowRmsRows": [
+      "Shoot85::22"
+    ],
+    "pooledRmsMeters": 9.107962830697913e-08,
+    "pooledSumSquared": 2.6112156009434837e-09,
+    "pooledDenominator": 314775,
+    "maxAbsoluteComponentMeters": 3.266912846910941e-07,
+    "maximumMuzzleNormMeters": 3.307548318441571e-07,
+    "maxDuplicateSourceIdComponentGap": 0.0
+  },
+  "vertexMaxReductionMeters": 1.3417192080416136,
+  "noPoseQualityThresholdOrFullcurveApproval": true,
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

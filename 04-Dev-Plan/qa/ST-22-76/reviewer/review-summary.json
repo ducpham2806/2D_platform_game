@@ -1,0 +1,33 @@
+{
+  "story": "ST-22-76",
+  "status": "PASS_FINITE_TECHNICAL_AND_VISUAL_REVIEW",
+  "counts": {
+    "PASS": 18,
+    "technicalRuntimeBuildGroups": 17,
+    "visualObservationGroups": 1,
+    "NEEDS_WORK": 0,
+    "NOT_VERIFIED": 2
+  },
+  "inputPins": 39,
+  "technicalReportSha256": "d11ed68b6f4c5c3d32948b82150ea335a913a12832a20588d14aa8e4c5dc9413",
+  "visualReportSha256": "dac7e64c3a79f2c5bcdc6098744335fe3e2490163d62b73fc760f46452d9f24a",
+  "independentRunner": "review-inspection.mjs",
+  "sourceVersion": {
+    "app.mjs": "da1f53238e511fb582e40146274748e159449d20215e47c5c06b98669251e34d",
+    "build-review-room.mjs": "d81e4ce9906aed7dd744b19385f5f09bed9421f19af67eb58874c09236213a94",
+    "index.html": "a1ffaa1779cb02d1b22ee3ca49329fa82bf9259d8417123cdce583a0508183c6",
+    "style.css": "3f49298e261fb9b61ca3290b516bbef81ca161877a7d413ada6b2e1508f8ac87",
+    "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+    "README.md": "9747695e21ef2c6e28529eeeb48fb121341b991d1339de7788f7ae6b94367060",
+    "DELIVERABLES.json": "4a9fe41e8c6fda0716e7fdf8db0bc06e91d45a762f12a4f1cbb0652edb208193",
+    "SHA256SUMS": "265ed73ad2786d79c102eb495fb5a1befc6ba4a08f09c93ebf710044f1586f16",
+    "inspection-views.json": "4201d5cf51c136c49dfd7fc3ab94b501a24ce588a7d19e79af58581c33d66fbb"
+  },
+  "scope": "Standalone inspection camera aid only; no model/motion/profile/runtime/G1 acceptance",
+  "geometry": "Independent originalGLB scene + frozen/captured boneTRS + ownThreecamera; 6832body/1012Helmet/180ForearmR vertices, 30frustumcases; sharedengine not independent engine arithmetic oracle",
+  "resourceMeaning": "2 active rendered owned character rigs +2FX mounts;4live mixers. Source GLTFs,4templates(including skeleton copies),2renderers and12guideprimitives retained; no total-memory-rig/GPU/GC/fullpage-shutdown/performance claim",
+  "notVerified": [
+    "Art/naturalness/contact/target/profile/C1/runtime/performance/human/G1acceptance",
+    "Realphone/browserplatform coverage and provider/login/credits/jobs"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "candidateSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "tool": "Blender 4.3.2",
+  "clip": "Land",
+  "timeSeconds": 0.3,
+  "fps": 60,
+  "frame": 18,
+  "actionRange": [
+    0.0,
+    36.0
+  ],
+  "views": [
+    {
+      "file": "plant-front.png",
+      "camera": [
+        0,
+        -4,
+        1.0
+      ]
+    },
+    {
+      "file": "plant-right.png",
+      "camera": [
+        -4,
+        0,
+        1.0
+      ]
+    },
+    {
+      "file": "plant-rear.png",
+      "camera": [
+        0,
+        4,
+        1.0
+      ]
+    },
+    {
+      "file": "plant-threequarter.png",
+      "camera": [
+        -3,
+        -4,
+        2.1
+      ]
+    }
+  ],
+  "purpose": "Supplemental finite geometry/silhouette stills, no floor or physics; authoritative animation audit uses Three r170 and original GLB bytes"
+}

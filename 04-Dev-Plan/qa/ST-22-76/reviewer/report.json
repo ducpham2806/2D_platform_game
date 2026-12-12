@@ -1,0 +1,172 @@
+{
+  "story": "ST-22-76",
+  "status": "PASS_FINITE_TECHNICAL_REVIEW",
+  "baseCommit": "79582abda3b6587b998021101fed5fe0a5c09623",
+  "productSource": {
+    "app.mjs": "da1f53238e511fb582e40146274748e159449d20215e47c5c06b98669251e34d",
+    "build-review-room.mjs": "d81e4ce9906aed7dd744b19385f5f09bed9421f19af67eb58874c09236213a94",
+    "index.html": "a1ffaa1779cb02d1b22ee3ca49329fa82bf9259d8417123cdce583a0508183c6",
+    "style.css": "3f49298e261fb9b61ca3290b516bbef81ca161877a7d413ada6b2e1508f8ac87",
+    "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+    "README.md": "9747695e21ef2c6e28529eeeb48fb121341b991d1339de7788f7ae6b94367060",
+    "DELIVERABLES.json": "4a9fe41e8c6fda0716e7fdf8db0bc06e91d45a762f12a4f1cbb0652edb208193",
+    "SHA256SUMS": "265ed73ad2786d79c102eb495fb5a1befc6ba4a08f09c93ebf710044f1586f16",
+    "inspection-views.json": "4201d5cf51c136c49dfd7fc3ab94b501a24ce588a7d19e79af58581c33d66fbb"
+  },
+  "groups": [
+    {
+      "id": "source-build-provenance",
+      "status": "PASS",
+      "detail": "9 source files inventory/checksums;10 frozen input pins+8 parent75source pins; unchanged model/FX/concept bytes; Three r170 MIT license; own static build"
+    },
+    {
+      "id": "build-output-guards",
+      "status": "PASS",
+      "detail": [
+        "existing-output",
+        "repo-output",
+        "filesystem-root",
+        "symlink-output",
+        "tampered-input",
+        "nonfinite-view-config"
+      ]
+    },
+    {
+      "id": "independent-source-framing-anchors",
+      "status": "PASS",
+      "detail": {
+        "meshes": 6,
+        "bodyVertices": 6832,
+        "helmetVertices": 1012,
+        "cannonVertices": 180,
+        "maxWorldMatrixResidual": 0,
+        "maxMeasurementResidual": 5.551115123125783e-16,
+        "sourcePose": "frozen74 control frame0, sourceGLB independent load"
+      }
+    },
+    {
+      "id": "boot-two-live-sessions",
+      "status": "PASS",
+      "detail": "PC1280x800;2 rigs/4 mixers;coupled camera;11 scenarios;guides hidden;no external request"
+    },
+    {
+      "id": "frozen74-manual-parity",
+      "status": "PASS",
+      "detail": {
+        "rows": 158,
+        "framesPerVariant": 79,
+        "exact": "receipt,14 raw bones/socket nodes,character/mount matrix+visibility,observer DTO",
+        "different": "viewport and guide rendering layout deliberately new"
+      }
+    },
+    {
+      "id": "default-camera-exact75",
+      "status": "PASS",
+      "detail": "Actual camera fov/position/quaternion exactly matches pinned75 captured camera; original fixed target/up/near/far retained"
+    },
+    {
+      "id": "camera-only-coupling-zoom-reset-copy",
+      "status": "PASS",
+      "detail": {
+        "cameraCases": 21,
+        "zoomRange": [
+          0.75,
+          1.5
+        ],
+        "invalidInputsRejected": 6,
+        "motionAndWorldGuidesInvariant": true,
+        "pairedCamerasExact": true,
+        "keyboardZoom": 1.05,
+        "resetExact75": true,
+        "viewDtoCopied": true,
+        "fixedTargetsThroughFrames": [
+          0,
+          13,
+          23,
+          54,
+          72
+        ]
+      }
+    },
+    {
+      "id": "independent-fullbody-projection",
+      "status": "PASS",
+      "detail": {
+        "views": 5,
+        "selectedFrames": [
+          0,
+          13,
+          23
+        ],
+        "panels": 2,
+        "cases": 30,
+        "allBodyVerticesInsideAtZoom1": true,
+        "maxProjectionResidual": 0,
+        "maxWorldMatrixResidual": 0,
+        "limitation": "Sampled frustum only, no all-frame/zoom or occlusion guarantee"
+      }
+    },
+    {
+      "id": "live-view-controls-keep-playing",
+      "status": "PASS",
+      "detail": "Actual view/zoom DOM changes during play keep transport active, frame nondecreasing, scenario and retired-session count unchanged; naturally elapsed time is not claimed invariant"
+    },
+    {
+      "id": "fixture-pause-reset-dispose",
+      "status": "PASS",
+      "detail": "Character pauses while FX advances/expires;reset preserves global clock but clears shot/carry;dispose has0 owned rigs/mixers and null observer"
+    },
+    {
+      "id": "pc-transport-ui",
+      "status": "PASS",
+      "detail": "Actual click play/pause/restart/±1,range input and keyboard ArrowRight;view pause holds frame and both clocks"
+    },
+    {
+      "id": "guides-and-copied-dtos",
+      "status": "PASS",
+      "detail": "Toggle only visibility;drawnFloat32 buffers exact endpoints fromobserver;copied snapshot/provenance mutation does not reach session"
+    },
+    {
+      "id": "lifecycle-isolation-and-profiles",
+      "status": "PASS",
+      "detail": "25 actual selector changes+backseeks across10profiles;<=4live mixers2rigs;last2retired receipts0resources;FX manual only;equal-time3shoots;leftFX advancement leaves right/source unchanged"
+    },
+    {
+      "id": "local-draft-export",
+      "status": "PASS",
+      "detail": "Real browserdownload;Unicode/HTML note remains plain text;frame/scenario/source pins copied;DRAFT status;no approval;no automatic note persistence"
+    },
+    {
+      "id": "touch-landscape-ui",
+      "status": "PASS",
+      "detail": "EmulatedPixel7landscape915x412;taps±1/guide/export+scenario/view/zoomkeyboard/reset;viewmetadata inJSON;stage200CSSpx;allbuttons/select/range/summary>=44px;nohorizontaloverflow;scroll to notes supported"
+    },
+    {
+      "id": "static-prefix-normal-mode-network",
+      "status": "PASS",
+      "detail": "Static/site works under/room/prefix;normalURL hasno debugAPI;conceptloads;allobservedrequests localGET;0console/pageerrors"
+    },
+    {
+      "id": "post-run-source-immutability",
+      "status": "PASS",
+      "detail": "Product9files+all10frozeninput+8parent75source bytes unchanged after own build/tests;browser and server closed"
+    }
+  ],
+  "counts": {
+    "PASS": 17,
+    "NEEDS_WORK": 0,
+    "NOT_VERIFIED": 2
+  },
+  "notVerified": [
+    "Art/naturalness/contact/target/profile/C1/runtime/performance/human/G1acceptance",
+    "Realphone/browserplatform coverage and provider/login/credits/jobs"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "limits": [
+    "Independent review applies to standalone room only,notgame/runtime acceptance",
+    "No provider job,balance or purchase action",
+    "Guide2m remains diagnostic;no target/range/hit meaning",
+    "Resource claims owned helper DTO/materialidentity/sourcefingerprint,notGPU/GC/performance"
+  ]
+}
