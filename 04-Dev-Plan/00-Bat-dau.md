@@ -31,7 +31,7 @@
 
 - Đợt [OWR 02/12](owr/2026-12-02-assets-3d.md): bộ bảo trì Verdant ST-22-32 và smoke 3D ST-21-02 đã qua kiểm độc lập. Kai phải thân gọn/giáp xanh; [đang tìm model đúng](qa/kai-provenance-2026-12-02.md), bản chỉnh giáp sáng đã loại.
 
-## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Khớp đùi phải](qa/ST-22-93/README.md)
+## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Tiếp tuyến Jump](qa/ST-22-94/README.md)
 
 - [ST-12-03a](stories/ST-12-03a-station-audio.md): chín âm hành động/mục tiêu Trạm phản lực; [ST-21-02b](stories/ST-21-02b-route-3d.md): hồi quy trọn tuyến PC/cảm ứng và retry đã đạt. [Bàn giao OWR](owr/2026-12-02-station-audio-route.md); chưa thay nghiệm thu G1/máy thật.
 
@@ -43,7 +43,7 @@
 
 ## Việc đang chờ
 
-1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn/concept DRAFT. [ST91](qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST92](qa/ST-22-92/README.md) đo thêm 25 mẫu trong 5 khoảng. Bản đổi dấu vẫn lệch tối đa 13,76 mm ở Jump. [ST93](qa/ST-22-93/README.md) cô lập sai lệch Jump ở Thigh.R bằng thử nghiệm trong bộ nhớ. Tiếp theo kiểm tra tiếp tuyến khóa 11–12. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
+1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn/concept DRAFT. [ST91](qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST92](qa/ST-22-92/README.md) đo thêm 25 mẫu trong 5 khoảng. Bản đổi dấu vẫn lệch tối đa 13,76 mm ở Jump. [ST93](qa/ST-22-93/README.md) cô lập sai lệch Jump ở Thigh.R bằng thử nghiệm trong bộ nhớ. [ST94](qa/ST-22-94/README.md) thử hai tiếp tuyến trong bộ nhớ, giảm cực đại từ 16,363 xuống 0,107 mm trên 7 mẫu mới. Tiếp theo thử riêng từng tiếp tuyến và kiểm tra hai phía khóa. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
 2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).
