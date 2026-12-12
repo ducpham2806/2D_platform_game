@@ -25,6 +25,15 @@ Mẫu:
 
 ---
 
+## 2026-12-12 · ST-22-99 · GLB nháp Jump Thigh.R
+
+- Nền sạch 88f5304, chốt kế hoạch dcae7c5 trên feat/ohmygame-studio-integration.
+- [QA99](qa/ST-22-99/README.md) kiểm 6.995 đỉnh trên 90 thời điểm Jump. Hai lượt thử và lượt đọc GLB riêng cho báo cáo trùng byte.
+- Trên 25 mẫu mới trong vùng sửa, cực đại 16,44 → 0,2092 mm. Gốc Muzzle giữ nguyên cả 90 mẫu. Đổi ảnh sang trực giao để so cùng góc.
+- Đạt 895 test game, 15 animation, 17 asset, lint, build, assets-check. Đã thêm hai tham chiếu OhMyGame.
+- OWR tuần tự, tự review. Catalog 43110 từ chối kết nối, chưa xác minh credit. Không gửi job. Hợp đồng runtime, art và G1 mở.
+- Tiếp theo kiểm Land Arm.L khóa 38–39, giữ nguyên các bản nháp. Chờ review độc lập.
+
 ## 2026-12-12 · ST-22-98 · Đối chiếu toàn kênh Jump Thigh.R
 
 - Bắt đầu sạch tại `3f25c75` trên nhánh `feat/ohmygame-studio-integration`. [Kế hoạch](qa/ST-22-98/plan.md) chốt ở `2a3677d`.
@@ -42,12 +51,3 @@ Mẫu:
 - Hai lượt JSON trùng từng byte. Python kiểm lại độ dài quaternion, 90 góc và 12 bước nhảy. OWR tuần tự, tra Graphify và tự review. Chưa xác nhận credit review độc lập. Catalog 43110 không kết nối được.
 - Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
 - Tiếp theo đối chiếu hướng tiếp tuyến toàn kênh Jump Thigh.R với các khóa đã đổi dấu ST91 trước khi thử sửa đồng bộ.
-
-## 2026-12-12 · ST-22-96 · Vận tốc Blender và tiếp tuyến chung của Jump
-
-- Bắt đầu sạch tại `5cf6194` trên nhánh `feat/ohmygame-studio-integration`. [Kế hoạch](qa/ST-22-96/plan.md) chốt ở `89543bb` và `1d1998f` trước khi đo.
-- [Kết quả](qa/ST-22-96/README.md) đo hai phía khóa 11 và 12, chênh lệch lớn nhất 0,00271 rad/s. Tiếp tuyến chung trong bộ nhớ loại bỏ bước nhảy vận tốc ở hai khóa.
-- Trên 15 mẫu mới, cả 5 mẫu giữa hai khóa tốt hơn nhưng 8 mẫu bên cạnh xấu hơn. Cực đại khoảng 10–11 tăng từ 12,111 lên 13,951 mm. Giữ nguyên GLB nháp, runtime và G1.
-- Hai lượt JSON trùng từng byte, 26 đối chứng khớp ST95. Python kiểm lại vận tốc và tiếp tuyến. OWR tuần tự, tra Graphify và tự review. Chưa xác nhận credit review độc lập. Catalog 43110 không kết nối được.
-- Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
-- Tiếp theo so out10 với Blender và đo độ dài quaternion trước chuẩn hóa trên khoảng 10–11.
