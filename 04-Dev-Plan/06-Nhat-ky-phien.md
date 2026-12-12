@@ -25,6 +25,17 @@ Mẫu:
 
 ---
 
+## 2026-12-12 · ST-22-92 · Đo giữa các khóa của Unit-K
+
+- Bắt đầu từ nhánh sạch `feat/ohmygame-studio-integration` tại `8f39ecb`. Chốt [kế hoạch](qa/ST-22-92/plan.md) ở `4b0010f`.
+- Đo 25 mẫu mới trong năm khoảng đổi dấu của Jump, Land và Pose_Check. Dùng hai GLB ST91 nguyên trạng, không xuất lại.
+- [Kết quả](qa/ST-22-92/README.md) cho thấy sai số đỉnh lớn nhất trên tập mới giảm từ 1,735 m xuống 13,76 mm. Mức 0,581 µm chỉ đúng với tập cũ.
+- Hai lượt Blender và Three r170 cho JSON giống từng byte. Cảnh báo enum hiển thị của Blender vẫn còn. Không đổi runtime hay VFX.
+- Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB hiện hành và OhMyGame project, preview, canvas.
+- OWR tuần tự, tự kiểm tra. Review độc lập chờ xác nhận credit. Catalog cổng 43110 không kết nối được. Không gửi job hoặc mua gói.
+- Hai GLB vẫn là bản nháp. Chưa duyệt art, hợp đồng runtime hay G1.
+- Tiếp theo so góc quay cục bộ Thigh.R và khớp cha của Jump quanh khóa 11–12, ưu tiên thời điểm 95,75 ms.
+
 ## 2026-12-12: Lượt giờ · ST-22-91 full action bundle study
 
 - Nhánh `feat/ohmygame-studio-integration` bắt đầu sạch tại `5121bd4`. Kế hoạch `f39dd86` được chốt trước khi xuất. PR #18 vẫn là bản nháp.
@@ -56,20 +67,3 @@ Mẫu:
 - **File chính:**3scripts/package/README/policy/QA90/Story90/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký; không dependency hoặc engine upgrade.
 - **Chặn:**agent credit; localmodelcatalog/provider login/credit/jobs NOT_VERIFIED, không activation/uncertain retry/refill/mua gói. Model/art DRAFT,0human approvals/G1 mở.
 - **Tiếp:**review độc lập frozen89/preflight khi có credit; predeclare full Kai bundle/export sign policy riêng, rồi full asset contract/hai phòng/art/G1 trước runtime.
-
-## 2026-12-12: Lượt giờ · ST-22-89 Shoot sign-only counterfactual
-
-- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `be2e7d9`; Git sạch/fetch0:0/root-only; plan `8d5d068` trước asset write, PR18 DRAFT.
-- **OWR:** serial root method/implementation/self-QA theo router; independent review NOT_VERIFIED vì credit chưa có bằng chứng phục hồi. Không retry/thay agent/refill/purchase.
-- **Đã làm:** một GLB copy6134a5ea…/446136bytes từ frozen88, chỉ72byte sign-bit XOR0x80 ở Arm.R CUBICSPLINE keys1..6/all in-value-out tuples; zero tangents giữ numerical0.
-- **Bảo toàn byte:** JSON/header/length/keytimes/otherchannels/mesh/rig/material/skin/weights/ID dữ liệu nguyên; không normalize/resample/fitting/retime/export/SaveAs/overwrite nguồn.
-- **Kiểm hữu hạn:**45logicalrows/44actualclocks,314775pairs/variant; source86B1 và baseline88 full numeric rows/summary exact, collision04/05 giữ.
-- **Kết quả:**vertex max1,341719566m→0,357465604µm; max-rowRMS0,107250949µm (row22), pooledRMS0,091079628µm; Muzzle max1,261706748m→0,330754832µm.
-- **Diễn giải:**controlled sign contribution ở r170/grid này; chưa exporter historical root mechanism/fullcurve/C1/target aim/contact/PBR/performance hoặc production quality proof.
-- **Tái lập:**creator CLI thành công, hai readonly runs/10JSON byteexact,9exact creator/lifecycle khác đúng1write→0;0failedcalls/0export/sourceSaves,90freshnative rigs/run.
-- **Ảnh:**hai actual r170/installed Chromium tại baseline worst row03 và explicit84clock; root technical observations DRAFT, chưa human/art approval hoặc worst counter row22 capture.
-- **Nguồn/Git:**3881othertrackedpaths gồm immutableplan giữ; candidate/old QA88/assets/animation/VFX/runtime nguyên; asset mới Shoot-only/debugID DRAFT,0human/art approvals/G1 mở.
-- **Canvas:**append2file refs/3boards/128assets/207motionnodes;oldnodes/assets/jobs/index/edges/layout giữ;ST86 archive nguyên nội dung.
-- **Kiểm tra:**895tests/78files,lint/build/original5GLBgate đạt; format/docs0cảnhbáo/native OhMyGame project-preview-canvas đạt; không CI/gameplay playtest mới/G1 acceptance.
-- **File chính:**QA89/Story89/sign-only GLB/provenance/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký. Không sửa artifact88 hoặc ghi đè lịch sử NEEDS WORK.
-- **Chặn/tiếp:**review độc lập do agent credit; provider login/credit/jobs NOT_VERIFIED, không generation/uncertain retry/mua gói. Review frozen89/chốt export sign policy/fullKai bundle riêng, asset contract/hai phòng/art/G1 trước runtime.
