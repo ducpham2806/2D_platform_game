@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-13 · ST-22-102 · Pose_Check Thigh.L
+
+- Nền sạch e7a64da trên feat/ohmygame-studio-integration. Kế hoạch dcecb8d.
+- [QA102](qa/ST-22-102/README.md) thử chín cặp tiếp tuyến khóa 65–68 và 167–171 trong bộ nhớ. Cực đại góc trên 900 mẫu giảm từ 0,094320° xuống 0,000027°.
+- 55 mẫu cải thiện, 845 giữ nguyên. Hai báo cáo trùng byte. Python kiểm chéo tiếp tuyến, vận tốc và Hermite đạt.
+- OWR tự review, chưa có review độc lập. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, không đổi GLB hay G1.
+- Tiếp theo kiểm mesh và Muzzle với trialValues ST102 trên GLB ST101 tại mẫu mới, gồm khoảng 64–65 và 166–167.
+
 ## 2026-12-13 · ST-22-101 · GLB nháp Land Arm.L
 
 - Nền sạch 8ca53ad, kế hoạch 808d5a9, nhánh feat/ohmygame-studio-integration.
@@ -40,12 +48,3 @@ Mẫu:
 - Cả 45 mẫu trong vùng giảm sai số, 595 ngoài vùng giữ nguyên. Hai lượt mỗi chế độ trùng byte. Kiểm chéo Hermite và vận tốc đạt.
 - OWR tự review. OhMyGame catalog 43110 từ chối kết nối, chưa xác minh credit. Không gửi job. G1 mở.
 - Tiếp theo kiểm mesh và Muzzle trên nền ST99 với trialValues từ direction.json. Chưa lưu GLB Land.
-
-## 2026-12-12 · ST-22-99 · GLB nháp Jump Thigh.R
-
-- Nền sạch 88f5304, chốt kế hoạch dcae7c5 trên feat/ohmygame-studio-integration.
-- [QA99](qa/ST-22-99/README.md) kiểm 6.995 đỉnh trên 90 thời điểm Jump. Hai lượt thử và lượt đọc GLB riêng cho báo cáo trùng byte.
-- Trên 25 mẫu mới trong vùng sửa, cực đại 16,44 → 0,2092 mm. Gốc Muzzle giữ nguyên cả 90 mẫu. Đổi ảnh sang trực giao để so cùng góc.
-- Đạt 895 test game, 15 animation, 17 asset, lint, build, assets-check. Đã thêm hai tham chiếu OhMyGame.
-- OWR tuần tự, tự review. Catalog 43110 từ chối kết nối, chưa xác minh credit. Không gửi job. Hợp đồng runtime, art và G1 mở.
-- Tiếp theo kiểm Land Arm.L khóa 38–39, giữ nguyên các bản nháp. Chờ review độc lập.
