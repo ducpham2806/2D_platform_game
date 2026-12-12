@@ -1,0 +1,28 @@
+{
+  "status": "DRAFT_DIAGNOSTIC_ONLY",
+  "base": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/jump-thigh-study/Unit-K-Jump-Thigh-draft.glb",
+    "sha256": "090cb5d8d63c6b529be877ed068d9a8bfd8bd80cc4957b14f58781b1352d083a",
+    "bytes": 818980
+  },
+  "source": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend",
+    "sha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+    "bytes": 3942552
+  },
+  "trial": {
+    "path": "04-Dev-Plan/qa/ST-22-100/direction.json",
+    "sha256": "41c70bd984692d79fa88d8a4e90ef259bac2152e8609bcce21de64692bf3dcb2",
+    "bytes": 464405
+  },
+  "patch": {
+    "path": "04-Dev-Plan/qa/ST-22-101/draft.py",
+    "sha256": "9730d3e83d739d15b4796e8ee6ca52ecb606d3ac1a00f2bdb295c02c39ec3a0b",
+    "bytes": 2696
+  },
+  "output": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/land-arm-study/Unit-K-Land-Arm-draft.glb",
+    "sha256": "7302d1b3fce8cbb60ccefdfa6ca12c105d2e59e390e9ca5b8817f6a15de5307f",
+    "bytes": 818980
+  }
+}
