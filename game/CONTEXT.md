@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST92](../04-Dev-Plan/qa/ST-22-92/README.md) đo thêm 25 mẫu trong 5 khoảng. Bản đổi dấu vẫn lệch tối đa 13,76 mm ở Jump. Tiếp theo kiểm tra Thigh.R và khớp cha quanh khóa 11–12. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST92](../04-Dev-Plan/qa/ST-22-92/README.md) đo thêm 25 mẫu trong 5 khoảng. Bản đổi dấu vẫn lệch tối đa 13,76 mm ở Jump. [ST93](../04-Dev-Plan/qa/ST-22-93/README.md) cô lập sai lệch Jump ở Thigh.R bằng thử nghiệm trong bộ nhớ. Tiếp theo kiểm tra tiếp tuyến khóa 11–12. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

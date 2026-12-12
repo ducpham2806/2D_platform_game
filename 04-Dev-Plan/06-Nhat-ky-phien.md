@@ -25,6 +25,16 @@ Mẫu:
 
 ---
 
+## 2026-12-12 · ST-22-93 · Cô lập sai lệch Jump của Unit-K
+
+- Bắt đầu từ nhánh sạch `feat/ohmygame-studio-integration` tại `1652d7d`. Kế hoạch chốt ở `555a24c`.
+- [Báo cáo và mã đo](qa/ST-22-93/README.md) so góc quay cục bộ Thigh.R và Pelvis tại năm thời điểm giữa khóa 11–12.
+- Ở 95,75 ms, Thigh.R lệch 0,9981° trên bản đổi dấu. Thay riêng góc này trong bộ nhớ làm sai số đỉnh lớn nhất giảm từ 13,75957 xuống 0,06144 mm. Thay Pelvis vẫn lệch 13,75959 mm.
+- Hai lượt độc lập về tiến trình cho JSON giống từng byte. Cả 10 đối chứng khớp ST92. Hai GLB nháp, nguồn và runtime nguyên trạng. G1 còn mở.
+- Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
+- OWR tuần tự theo Game Studio Agent, tra đồ thị Graphify đã xuất rồi đối chiếu nguồn. Tự kiểm tra, chờ xác nhận credit cho review độc lập. Catalog cổng 43110 không kết nối được. Không gửi job hoặc mua gói.
+- Tiếp theo đối chiếu giá trị và tiếp tuyến quaternion Thigh.R ở hai khóa với Blender, kiểm tra nội suy trên mẫu mới trước khi sửa asset.
+
 ## 2026-12-12 · ST-22-92 · Đo giữa các khóa của Unit-K
 
 - Bắt đầu từ nhánh sạch `feat/ohmygame-studio-integration` tại `8f39ecb`. Chốt [kế hoạch](qa/ST-22-92/plan.md) ở `4b0010f`.
@@ -50,20 +60,3 @@ Mẫu:
 - OWR thực hiện tuần tự và tự kiểm tra. Review độc lập ST-22-89 đến 91 còn chờ xác nhận credit. Catalog cục bộ không kết nối được. Không gửi job hay mua gói.
 - [Hồ sơ QA](qa/ST-22-91/README.md) và [hai GLB nháp](../05-Assets/prototype-3d/review/kai-unit-k/full-animation-bundle-study/README.md) lưu kết quả và giới hạn.
 - Tiếp theo, chốt mẫu giữa và sát biên cho năm khoảng còn thiếu, rồi đo chỉ đọc. Còn phải kiểm rig, socket, controller, VFX, hai phòng, art và G1 trước khi tích hợp.
-
-## 2026-12-12: Lượt giờ · ST-22-90 animation export preflight
-
-- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `4988f5b`; Git sạch/fetch0:0/root-only; plan `8180464` trước implementation, PR18 DRAFT.
-- **Mục tiêu/OWR:** công cụ kiểm export chỉ đọc; serial root method/implementation/self-QA. Independent review89/90 NOT_VERIFIED do agent credit, không retry/thay agent/refill/purchase.
-- **Đã làm:** CLI `assets:animation-check FILE [--require-kai-clips]`, lib/test và npm commands; stdout JSON/exit0/1/2, không --out hoặc sửa asset.
-- **Data/policy:** reused protected GLB parser; shape/count/type/time/refs/duplicate bindings/nonzero keys. Chỉ CUBIC rotation middle values dot<0 được báo; không nhầm tangent/signed-zero/LINEAR/STEP, không auto-normalize/repair.
-- **Tên clip:** optional đọc7Kai names từ manifest, cho clip phụ; norm deviation báo số/không tolerance. PASS hẹp không là full rig/socket/Khronos/quality contract.
-- **Regression thật:** ST88→2Arm.R findings; ST89 sign PASS nhưng thiếu6clip khi yêu cầu Kai names; original11/shippedKai PASS hẹp, không hồi tố art/parity approval.
-- **Tái lập:**2freshCLI passes/5realcases/6JSON byteexact, input hash nguyên;15Node tests mới và existing asset tests đạt. Root không là reviewer độc lập.
-- **Lỗi setup:**lần tạo/launch test đầu sai cwd/testfile chưa có; initialcanvas check trước QAREADME tồn tại. Sửa đường dẫn/hoàn tất README, final15tests/nativecheck đạt; logs giữ, không product/source asset mutation.
-- **Bảo toàn:**3948othertrackedpaths gồm immutableplan, oldQA89/candidate/source/productionGLB/manifest/lock/runtime/VFX giữ;0export/sourceSave/provider generation.
-- **Canvas:**append2QA/policy refs,3boards/128assets/209motionnodes; oldnodes/assets/jobs/index/edges/layout giữ, ST87 archive nguyên nội dung.
-- **Kiểm tra:**895tests/78files,15animation tests,existingasset tests,lint/build/5GLBgate đạt; format/docs0cảnhbáo/native OhMyGame project-preview-canvas cuối đều đạt; không CI/newgameplay/UI/visual playtest/G1 acceptance.
-- **File chính:**3scripts/package/README/policy/QA90/Story90/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký; không dependency hoặc engine upgrade.
-- **Chặn:**agent credit; localmodelcatalog/provider login/credit/jobs NOT_VERIFIED, không activation/uncertain retry/refill/mua gói. Model/art DRAFT,0human approvals/G1 mở.
-- **Tiếp:**review độc lập frozen89/preflight khi có credit; predeclare full Kai bundle/export sign policy riêng, rồi full asset contract/hai phòng/art/G1 trước runtime.
