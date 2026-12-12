@@ -25,6 +25,15 @@ Mẫu:
 
 ---
 
+## 2026-12-12 · ST-22-98 · Đối chiếu toàn kênh Jump Thigh.R
+
+- Bắt đầu sạch tại `3f25c75` trên nhánh `feat/ohmygame-studio-integration`. [Kế hoạch](qa/ST-22-98/plan.md) chốt ở `2a3677d`.
+- [Kết quả](qa/ST-22-98/README.md) so 29 khóa. Trong 11 khóa đổi dấu, chỉ khóa 8–11 có cả hai tiếp tuyến ngược hướng với Blender và đủ điều kiện thử.
+- Thử đồng bộ trong bộ nhớ giảm sai số góc lớn nhất từ 1,207398° xuống 0,008808° trên 140 mẫu. Cả 25 mẫu chịu tác động cải thiện, 115 mẫu khác giữ nguyên. Không thêm bước nhảy vận tốc. GLB nháp và runtime giữ nguyên, G1 mở.
+- Hai lượt JSON trùng từng byte. Python kiểm 280 góc và 54 độ nhảy. OWR tuần tự, tra Graphify và tự review. Chưa xác nhận credit review độc lập. Catalog 43110 không kết nối được.
+- Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
+- Tiếp theo dùng trialValues ST98 để kiểm toàn mesh và Muzzle ở khoảng 7–12, hai khoảng kề và mẫu hồi quy trước khi tạo GLB nháp mới.
+
 ## 2026-12-12 · ST-22-97 · Hướng tiếp tuyến Jump tại khóa 10–11
 
 - Bắt đầu sạch tại `e5e87fd` trên nhánh `feat/ohmygame-studio-integration`. [Kế hoạch](qa/ST-22-97/plan.md) chốt ở `73fffd1`.
@@ -42,12 +51,3 @@ Mẫu:
 - Hai lượt JSON trùng từng byte, 26 đối chứng khớp ST95. Python kiểm lại vận tốc và tiếp tuyến. OWR tuần tự, tra Graphify và tự review. Chưa xác nhận credit review độc lập. Catalog 43110 không kết nối được.
 - Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
 - Tiếp theo so out10 với Blender và đo độ dài quaternion trước chuẩn hóa trên khoảng 10–11.
-
-## 2026-12-12 · ST-22-95 · Kiểm tra độ liên tục của Jump
-
-- Bắt đầu sạch tại `236ab3e` trên nhánh `feat/ohmygame-studio-integration`. Chốt [kế hoạch](qa/ST-22-95/plan.md) ở `f0eeac2`.
-- [Kết quả](qa/ST-22-95/README.md) so 5 cấu hình tại 26 thời điểm. Thay riêng out11 giảm cực đại trên 8 mẫu mới trong khoảng từ 16,729 xuống 0,124 mm nhưng gây bước nhảy vận tốc góc 17,34 rad/s tại khóa 11.
-- Thay cả hai giảm còn 0,103 mm nhưng vẫn gây bước nhảy. Sáu mẫu ngoài khoảng không đổi. Giữ nguyên GLB nháp và runtime, G1 mở.
-- Hai lượt cho JSON giống từng byte. Python đọc GLB xác nhận cả 10 bước nhảy. OWR tuần tự, tra Graphify và tự review. Chưa xác nhận credit review độc lập. Catalog 43110 không kết nối được.
-- Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
-- Tiếp theo đo vận tốc Blender hai phía khóa 11 và 12. Nếu nguồn trơn, thử đạo hàm chung trên cả ba khoảng từ khóa 10 đến 13.

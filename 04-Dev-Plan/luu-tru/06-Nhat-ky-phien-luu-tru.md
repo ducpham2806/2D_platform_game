@@ -4,6 +4,15 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-12 · ST-22-95 · Kiểm tra độ liên tục của Jump
+
+- Bắt đầu sạch tại `236ab3e` trên nhánh `feat/ohmygame-studio-integration`. Chốt [kế hoạch](qa/ST-22-95/plan.md) ở `f0eeac2`.
+- [Kết quả](qa/ST-22-95/README.md) so 5 cấu hình tại 26 thời điểm. Thay riêng out11 giảm cực đại trên 8 mẫu mới trong khoảng từ 16,729 xuống 0,124 mm nhưng gây bước nhảy vận tốc góc 17,34 rad/s tại khóa 11.
+- Thay cả hai giảm còn 0,103 mm nhưng vẫn gây bước nhảy. Sáu mẫu ngoài khoảng không đổi. Giữ nguyên GLB nháp và runtime, G1 mở.
+- Hai lượt cho JSON giống từng byte. Python đọc GLB xác nhận cả 10 bước nhảy. OWR tuần tự, tra Graphify và tự review. Chưa xác nhận credit review độc lập. Catalog 43110 không kết nối được.
+- Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
+- Tiếp theo đo vận tốc Blender hai phía khóa 11 và 12. Nếu nguồn trơn, thử đạo hàm chung trên cả ba khoảng từ khóa 10 đến 13.
+
 ## 2026-12-12 · ST-22-94 · Tiếp tuyến Jump của Unit-K
 
 - Bắt đầu sạch tại `eb0fdf8` trên nhánh `feat/ohmygame-studio-integration`. Chốt [kế hoạch](qa/ST-22-94/plan.md) trước khi đo ở `bd7d9b8`.
