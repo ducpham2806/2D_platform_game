@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST88](../04-Dev-Plan/qa/ST-22-88/README.md): một Shoot-only GLB chẩn đoán, ID/weights/triangles đạt; parity NEEDS WORK (vertex max1,342m/Muzzle1,262m), cách ly. Hai readonly runs/5JSON trùng byte; nguồn/runtime nguyên. Arm.R có sign discontinuity, chưa cô lập nguyên nhân. OWR serial root, independent review NOT_VERIFIED do agent credit. Tiếp theo predeclare sign-continuity trên bản sao b097c109…; asset contract/hai phòng/art/G1 còn mở. FinalfullcreateCLI86 chưa rerun.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST89](../04-Dev-Plan/qa/ST-22-89/README.md): sign-only GLB copy6134a5ea… khác72byte với88, vertex max1,342m→0,357µm/Muzzle0,331µm trên45rows/44clocks; baseline/source exact, hai readonly runs/10JSON byteexact. Không re-export/đổi nguồn/runtime; chỉ bounded contribution, chưa exporter root mechanism/fullcurve/art/G1. OWR serial root/independent review NOT_VERIFIED do credit. Tiếp theo review frozen89/export sign policy/fullKai riêng, asset contract/hai phòng trước runtime. FinalfullcreateCLI86 chưa rerun.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

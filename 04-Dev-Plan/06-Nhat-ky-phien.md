@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-12: Lượt giờ · ST-22-89 Shoot sign-only counterfactual
+
+- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `be2e7d9`; Git sạch/fetch0:0/root-only; plan `8d5d068` trước asset write, PR18 DRAFT.
+- **OWR:** serial root method/implementation/self-QA theo router; independent review NOT_VERIFIED vì credit chưa có bằng chứng phục hồi. Không retry/thay agent/refill/purchase.
+- **Đã làm:** một GLB copy6134a5ea…/446136bytes từ frozen88, chỉ72byte sign-bit XOR0x80 ở Arm.R CUBICSPLINE keys1..6/all in-value-out tuples; zero tangents giữ numerical0.
+- **Bảo toàn byte:** JSON/header/length/keytimes/otherchannels/mesh/rig/material/skin/weights/ID dữ liệu nguyên; không normalize/resample/fitting/retime/export/SaveAs/overwrite nguồn.
+- **Kiểm hữu hạn:**45logicalrows/44actualclocks,314775pairs/variant; source86B1 và baseline88 full numeric rows/summary exact, collision04/05 giữ.
+- **Kết quả:**vertex max1,341719566m→0,357465604µm; max-rowRMS0,107250949µm (row22), pooledRMS0,091079628µm; Muzzle max1,261706748m→0,330754832µm.
+- **Diễn giải:**controlled sign contribution ở r170/grid này; chưa exporter historical root mechanism/fullcurve/C1/target aim/contact/PBR/performance hoặc production quality proof.
+- **Tái lập:**creator CLI thành công, hai readonly runs/10JSON byteexact,9exact creator/lifecycle khác đúng1write→0;0failedcalls/0export/sourceSaves,90freshnative rigs/run.
+- **Ảnh:**hai actual r170/installed Chromium tại baseline worst row03 và explicit84clock; root technical observations DRAFT, chưa human/art approval hoặc worst counter row22 capture.
+- **Nguồn/Git:**3881othertrackedpaths gồm immutableplan giữ; candidate/old QA88/assets/animation/VFX/runtime nguyên; asset mới Shoot-only/debugID DRAFT,0human/art approvals/G1 mở.
+- **Canvas:**append2file refs/3boards/128assets/207motionnodes;oldnodes/assets/jobs/index/edges/layout giữ;ST86 archive nguyên nội dung.
+- **Kiểm tra:**895tests/78files,lint/build/original5GLBgate đạt; format/docs0cảnhbáo/native OhMyGame project-preview-canvas đạt; không CI/gameplay playtest mới/G1 acceptance.
+- **File chính:**QA89/Story89/sign-only GLB/provenance/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký. Không sửa artifact88 hoặc ghi đè lịch sử NEEDS WORK.
+- **Chặn/tiếp:**review độc lập do agent credit; provider login/credit/jobs NOT_VERIFIED, không generation/uncertain retry/mua gói. Review frozen89/chốt export sign policy/fullKai bundle riêng, asset contract/hai phòng/art/G1 trước runtime.
+
 ## 2026-12-12: Lượt giờ · ST-22-88 Shoot GLB diagnostic
 
 - **Nhánh/nền:** `feat/ohmygame-studio-integration`, `35b4adb`; Git sạch/fetch0:0, root-only; plan `0ac0fab` trước export, PR18 DRAFT.
@@ -58,20 +75,3 @@ Mẫu:
 - **File chính:**QA87/preflight/clipmap/settings/README/Story87/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký; ST84archive nguyên nộidung.
 - **Provider:**catalogcurl7/HTTP000,Tripo login/credit/jobs NOT_VERIFIED; khôngactivation/generation/uncertainjobretry/refill/purchase.
 - **Tiếp:**reviewđộc lập mapping/options/correspondence trướcpredeclare mộtShootGLBnháp/roundtrip; candidate/model/art DRAFT,0humanapprovals,G1 mở.
-
-## 2026-12-11: Lượt giờ · ST-22-86 persisted Shoot candidate
-
-- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `b80c65a`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.
-- **Mục tiêu:** Save As một .blend DRAFT riêng bằng policy84/85, fresh reopen/fixed-grid parity trước export.
-- **OWR:** root; candidate_worker86 external-only; candidate_method86 method-only; fresh reviewer sau freeze, write sets tách.
-- **Predeclare:** plan commit `57f8705`/method-only READY_WITH_REQUIREMENTS trước build; source GLB/blend và QA85/grid giữ nguyên.
-- **Candidate:** original11actions nguyên + một action `Unit-K.Shoot.ZeroTangent.DRAFT` fakeuser, không assignment/NLAref; saved reference frame0/noactiveaction/NLAmuted.
-- **Policy:** giữ nguyên8curves/64handles FREE, co/122others/metadata nguyên; không fitting/retime/normalize/GLBexport/runtime promotion.
-- **Kết quả:** onecandidate SaveAs3.942.552bytes/SHA8dc90067…, freshreadonly135Bpy/45native states exact85/45rows/44clocks;12actions/source-minus-new inventory/fakeuser/metadata/45rollback exact; chưa export/art/G1.
-- **Review/tái lập:** freshcandidate_reviewer86 PASS boundedsource-minus-new/7ownbackendprobes/180rawstreams;744numeric/5767exactchecks,17oneULP(max6,94e−18)reductions; parent5Worker+5ReviewerJSONbyteexact; finalfullcreateCLI vẫnNOT_VERIFIED; root không là independent reviewer thứhai.
-- **Bảo toàn:** 3657othertrackedfiles gồm immutableplan; source/model/runtime cũ không đổi; candidate là bản sao DRAFT riêng.
-- **Canvas:** chỉ append2file references(candidate+QA), không sửa oldnodes/assets/jobs/index/edges/layout/viewport.
-- **Kiểm tra:**895tests/78files,lint/build/assets đạt; format/docs0warnings/nativeOhMyGameproject-preview-canvas đạt; không CI/art/human/G1 hoặc gameplay/UI playtest mới.
-- **File chính:**QA86/Story86/candidatefolder/start/plan/CONTEXT/canonicaldoc/sourceindex/canvas/nhật ký; ST83archive nguyên nội dung.
-- **Chặn:**catalogcurl7/HTTP000,Tripo login/credit/jobs NOT_VERIFIED; không activation/generation/uncertainjobretry/refill/purchase.
-- **Tiếp:** Tiếp theo chốt clip mapping và export GLB nháp riêng, kiểm roundtrip/asset contract/hai phòng trước runtime.; candidate/model/art DRAFT,0human/artapprovals,G1 mở; export/hai phòng/assetcontract trước runtime.

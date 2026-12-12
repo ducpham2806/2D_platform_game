@@ -4,6 +4,22 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-86 persisted Shoot candidate
+
+- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `b80c65a`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.
+- **Mục tiêu:** Save As một .blend DRAFT riêng bằng policy84/85, fresh reopen/fixed-grid parity trước export.
+- **OWR:** root; candidate_worker86 external-only; candidate_method86 method-only; fresh reviewer sau freeze, write sets tách.
+- **Predeclare:** plan commit `57f8705`/method-only READY_WITH_REQUIREMENTS trước build; source GLB/blend và QA85/grid giữ nguyên.
+- **Candidate:** original11actions nguyên + một action `Unit-K.Shoot.ZeroTangent.DRAFT` fakeuser, không assignment/NLAref; saved reference frame0/noactiveaction/NLAmuted.
+- **Policy:** giữ nguyên8curves/64handles FREE, co/122others/metadata nguyên; không fitting/retime/normalize/GLBexport/runtime promotion.
+- **Kết quả:** onecandidate SaveAs3.942.552bytes/SHA8dc90067…, freshreadonly135Bpy/45native states exact85/45rows/44clocks;12actions/source-minus-new inventory/fakeuser/metadata/45rollback exact; chưa export/art/G1.
+- **Review/tái lập:** freshcandidate_reviewer86 PASS boundedsource-minus-new/7ownbackendprobes/180rawstreams;744numeric/5767exactchecks,17oneULP(max6,94e−18)reductions; parent5Worker+5ReviewerJSONbyteexact; finalfullcreateCLI vẫnNOT_VERIFIED; root không là independent reviewer thứhai.
+- **Bảo toàn:** 3657othertrackedfiles gồm immutableplan; source/model/runtime cũ không đổi; candidate là bản sao DRAFT riêng.
+- **Canvas:** chỉ append2file references(candidate+QA), không sửa oldnodes/assets/jobs/index/edges/layout/viewport.
+- **Kiểm tra:**895tests/78files,lint/build/assets đạt; format/docs0warnings/nativeOhMyGameproject-preview-canvas đạt; không CI/art/human/G1 hoặc gameplay/UI playtest mới.
+- **File chính:**QA86/Story86/candidatefolder/start/plan/CONTEXT/canonicaldoc/sourceindex/canvas/nhật ký; ST83archive nguyên nội dung.
+- **Chặn:**catalogcurl7/HTTP000,Tripo login/credit/jobs NOT_VERIFIED; không activation/generation/uncertainjobretry/refill/purchase.
+- **Tiếp:** Tiếp theo chốt clip mapping và export GLB nháp riêng, kiểm roundtrip/asset contract/hai phòng trước runtime.; candidate/model/art DRAFT,0human/artapprovals,G1 mở; export/hai phòng/assetcontract trước runtime.
 ## 2026-12-11: Lượt giờ · ST-22-85 fixed finite Shoot sweep
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `6db35ef`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.

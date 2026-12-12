@@ -1,0 +1,20 @@
+{
+  "task": "ST-22-89",
+  "status": "DRAFT_BOUNDED_SIGN_COUNTERFACTUAL_NOT_RUNTIME_ACCEPTED",
+  "sha256": "6134a5ea96409051258977dab243c29a1d17f698e96eb3addf56df3256f12f5d",
+  "bytes": 446136,
+  "sourceGLBSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "predeclarationCommit": "8d5d068271dabcf26947f764cc6ae083fe991b99",
+  "differingBytes": 72,
+  "signBitsOnly": true,
+  "exclusiveAssetWrites": 1,
+  "blenderExportsSourceSaves": 0,
+  "clipNames": [
+    "Shoot"
+  ],
+  "diagnosticAttributeRetained": true,
+  "fullKaiRuntimeProfileAccepted": false,
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

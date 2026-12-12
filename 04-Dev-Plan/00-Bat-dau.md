@@ -31,7 +31,7 @@
 
 - Đợt [OWR 02/12](owr/2026-12-02-assets-3d.md): bộ bảo trì Verdant ST-22-32 và smoke 3D ST-21-02 đã qua kiểm độc lập. Kai phải thân gọn/giáp xanh; [đang tìm model đúng](qa/kai-provenance-2026-12-02.md), bản chỉnh giáp sáng đã loại.
 
-## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Shoot GLB diagnostic](qa/ST-22-88/README.md)
+## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Shoot sign counterfactual](qa/ST-22-89/README.md)
 
 - [ST-12-03a](stories/ST-12-03a-station-audio.md): chín âm hành động/mục tiêu Trạm phản lực; [ST-21-02b](stories/ST-21-02b-route-3d.md): hồi quy trọn tuyến PC/cảm ứng và retry đã đạt. [Bàn giao OWR](owr/2026-12-02-station-audio-route.md); chưa thay nghiệm thu G1/máy thật.
 
@@ -43,7 +43,7 @@
 
 ## Việc đang chờ
 
-1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn/concept DRAFT. [ST88](qa/ST-22-88/README.md) export một Shoot GLB riêng: ID/weights/triangles đạt nhưng parity NEEDS WORK (vertex max1,342m/Muzzle1,262m); đã cách ly, hai readonly runs/5JSON trùng byte. OWR serial root, independent review NOT_VERIFIED do agent credit. Tiếp theo predeclare thử sign-continuity trên bản sao GLB b097c109…; không re-export/đổi nguồn/runtime. Asset contract/hai phòng và art/G1 còn mở.
+1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn/concept DRAFT. [ST89](qa/ST-22-89/README.md) chỉ đổi72byte dấu trên bản sao GLB88: vertex max1,342m→0,357µm/Muzzle0,331µm trên45mẫu/44clocks; baseline/source exact, hai readonly runs/10JSON trùng byte. Không export lại, nguồn/runtime giữ. Review độc lập NOT_VERIFIED do agent credit; tiếp theo review frozen89 và chốt export sign policy/full Kai bundle riêng, asset contract/hai phòng/art/G1 còn mở.
 2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).
