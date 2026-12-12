@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST99](../04-Dev-Plan/qa/ST-22-99/README.md) kiểm GLB Jump nháp tại 90 thời điểm, gốc Muzzle giữ nguyên. Tiếp theo kiểm Land Arm.L khóa 38–39. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST99](../04-Dev-Plan/qa/ST-22-99/README.md) kiểm GLB Jump nháp tại 90 thời điểm, gốc Muzzle giữ nguyên. [ST100](../04-Dev-Plan/qa/ST-22-100/README.md) thử Land Arm.L khóa 31–38 trong bộ nhớ. Tiếp theo kiểm mesh và Muzzle. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
