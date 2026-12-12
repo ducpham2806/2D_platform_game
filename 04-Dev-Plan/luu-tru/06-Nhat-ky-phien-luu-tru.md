@@ -4,6 +4,23 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-85 fixed finite Shoot sweep
+
+- **Nhánh / nền:** `feat/ohmygame-studio-integration`, `6db35ef`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.
+- **Mục tiêu:** kiểm nguyên policy84 trên fixed Shoot samples/keys/segments trước candidate; không source repair/export.
+- **Predeclare:** plan+grid commit `ba52b37` trước poserun, immutable; method-only review riêng, không runtime approval.
+- **OWR:** root điều phối; shoot_sweep_worker85; shoot_sweep_method85 plan-only; fresh runtime reviewer sau freeze, write sets tách.
+- **Grid:**47aliases/45logicalrequested rows,19phase+8keys+7midsegments+12near-key+control84; dedupF64requested only,44actualgroups đã readback; collision04/05 giữ logicalweight.
+- **Policy/controls:** onecopy patchonce,8curves/64co/122others/original11actions giữ; B0/B1/B2 mỗirow reset, Nativefreshperrow/endpointclampcache; B2allcoords/Muzzle exactB0 bắtbuộc.
+- **Kết quả:** max baseline40,157683mm→residual0,355298µm; maxrowRMS0,114898µm(row25), pooledRMS0,108300µm;45rollbackexact/control84exact.
+- **Coverage/summary:** actualclocks/collisions/12sides phải ghi; maxrowRMS táchpooledRMS307440logicalpairs/effect, không timeintegral/independentclock estimate/fullcurveproof.
+- **Reviewer:** freshshoot_sweep_runtime85 PASS hữuhạn: ownrawdecoder/all180streams,744numeric/5700exactchecks;17oneULP(max6,94e−18)reductiondifferences, ties/digests/controls exact;7ownbackendprobes; parent5reviewreportsbyteexact.
+- **Parent:** 5stableJSONbyteexact, cảhai backendexit0; không tính root là reviewer độc lập thứ hai.
+- **Bảo toàn:**3577othertrackedfiles gồm plan+grid; tám docs/canvas paths được phép cập nhật, nguồn/model/animation/VFX/runtime nguyên.
+- **Canvas:** chỉ append một QAfile,3boards/128assets/200motionnodes, oldnodes/assets/edges/layout/index/jobs nguyên.
+- **Kiểm tra:**895tests/78files,lint/format/build/assets đạt; docs0cảnhbáo/native OhMyGameproject-preview-canvas đạt, không CI/art/human/G1 hoặc gameplay/UI playtest mới.
+- **File chính:**QA85/Story85/start/plan/CONTEXT/canonicaldoc/sourceindex/canvas/nhật ký; ST82 archive nguyên nội dung.
+- **Chặn/tiếp:**catalogcurl7/HTTP000,Tripo login/credit/jobs chưa xác minh; không activation/generation/refill/purchase/uncertainjobretry. Tiếp theo Save As một candidate .blend DRAFT riêng với policy đã giữ nguyên, rồi reopen và kiểm parity trên fixed grid trước export; nguồn gốc giữ nguyên, asset gate/hai phòng trước runtime.; diagnostic/art DRAFT,G1 mở,candidate qua assetgate/hai phòng.
 ## 2026-12-11: Lượt giờ · ST-22-84 zero-tangent handle counterfactual
 
 - **Nhánh / nền:** `feat/ohmygame-studio-integration`, `3a28185`; Git sạch/fetch0:0, không agent cũ đang chạy; PR #18 DRAFT.

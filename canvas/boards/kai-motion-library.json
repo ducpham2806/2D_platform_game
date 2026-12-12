@@ -1893,6 +1893,25 @@
       "data": {
         "path": "04-Dev-Plan/qa/ST-22-87/README.md"
       }
+    },
+    {
+      "id": "unit-k-roundtrip88-qa",
+      "type": "file",
+      "title": "ST88 · Shoot GLB parity · NEEDS WORK",
+      "description": "45 logical rows/44 clocks; max vertex 1.342m, Muzzle1.262m. Two root readonly runs/five JSON exact, actual r170 stills. Independent review NOT_VERIFIED; DRAFT/G1 open.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-88/README.md"
+      }
+    },
+    {
+      "id": "unit-k-roundtrip88-artifact",
+      "type": "file",
+      "title": "Shoot-only GLB diagnostic · quarantined DRAFT",
+      "description": "One export from candidate86; debug vertex IDs retained. Structural/source controls passed, pose/Muzzle parity failed. No production/runtime/art approval.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-glb-roundtrip-study",
+        "directory": true
+      }
     }
   ],
   "edges": []

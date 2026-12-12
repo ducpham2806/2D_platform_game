@@ -1,0 +1,90 @@
+{
+  "task": "ST-22-88",
+  "baseCommit": "35b4adbe0d9a57b4c25d9f88e7787b1454e073db",
+  "predeclarationCommit": "0ac0fabc7b762d40314cf3371d9c7bf32156e707",
+  "status": "NEEDS_WORK_POSE_AND_MUZZLE_PARITY_DIAGNOSTIC_QUARANTINED",
+  "boundedExportAndMeasurement": "COMPLETED",
+  "structuralSourceControls": "PASS",
+  "actualExports": 1,
+  "sourceBlendSaves": 0,
+  "artifactSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "artifactBytes": 446136,
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "coverage": {
+    "logicalRows": 45,
+    "sourceAliases": 47,
+    "actualBpyClockGroups": 44,
+    "clockCollisions": [
+      [
+        "Shoot85::04",
+        "Shoot85::05"
+      ]
+    ],
+    "exportedVerticesPerRow": 6995,
+    "coveredSourceVertexIds": 6832,
+    "vertexPairs": 314775,
+    "muzzlePairs": 45,
+    "freshNativeRigs": 45,
+    "sourceBpy45Exact86": true
+  },
+  "summary": {
+    "maxDistanceMeters": 1.3417195655072174,
+    "exactMaxDistanceRows": [
+      "Shoot85::03"
+    ],
+    "maximumPerRowRmsMeters": 0.1827258739854006,
+    "exactMaximumPerRowRmsRows": [
+      "Shoot85::40"
+    ],
+    "pooledRmsMeters": 0.04739541820203438,
+    "pooledSumSquared": 707.0871616869327,
+    "pooledDenominator": 314775,
+    "maxAbsoluteComponentMeters": 0.9944776701188912,
+    "maximumMuzzleNormMeters": 1.2617067481364757,
+    "maxDuplicateSourceIdComponentGap": 0.0
+  },
+  "samplers": {
+    "STEP": 37,
+    "CUBICSPLINE": 2
+  },
+  "source45BpyExact86": true,
+  "sourceFullBoundedAuthoring12ActionsIdsRefsOpeningCleanup": "PASS",
+  "creatorSelectionRestored": "PerformedButNotSeparatelyReadbackAsserted;rawreportBooleanNotRetrospectiveProof",
+  "finalReadonlySelectionReadbackAsserted": true,
+  "creatorFullFinalCLI": "NOT_RERUN_AFTER_READONLY_FIX",
+  "rootReadonlyReproductions": 2,
+  "stableReportsByteExact": 5,
+  "creatorMetricReportExactReadonly": true,
+  "rawQuaternionSignObservation": "Arm.R segments0/6 negative adjacent dots; not isolated cause",
+  "counterfactualOrCorrectionReexport": false,
+  "OWR": "SERIAL_ROOT_METHOD_IMPLEMENTATION_SELF_QA_NOT_INDEPENDENT",
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "completedIndependentReviewers": 0,
+  "rootIsIndependentReviewer": false,
+  "technicalActualR170Stills": 2,
+  "protectedOtherTrackedFiles": 3793,
+  "canvas": {
+    "boards": 3,
+    "assets": 128,
+    "motionNodes": 205,
+    "appendedFileRefs": 2
+  },
+  "runtimeProductionFullKaiProfile": "NOT_ACCEPTED_NO_CONSUMER_CHANGE",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "next": "Predeclare a separate sign-continuity counterfactual on a copy of exact b097c109... and obtain independent review when credit is available; full Kai contract/two-room/art/G1 before runtime.",
+  "providerAndAgent": {
+    "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+    "readOnlyCurlExitCode": 7,
+    "httpStatus": "000",
+    "providerToolCallable": false,
+    "TripoLoginCreditsJobs": "NOT_VERIFIED",
+    "agentCreditRestoredEvidence": false,
+    "agentRetryReplacementProviderActivationGenerationUncertainJobRetryRefillPurchase": false,
+    "blockersAreSeparate": [
+      "local model3D catalog unavailable",
+      "workspace-agent credit blocks independent review"
+    ],
+    "independentLocalWorkCompleted": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "guardedOtherTrackedFiles": 3793,
+  "beforeDigest": "f20693d5010628cee186a08d66fb1da5f78ec77ee7880b26274b4adfb45059dc",
+  "afterDigest": "f20693d5010628cee186a08d66fb1da5f78ec77ee7880b26274b4adfb45059dc",
+  "unchanged": true,
+  "changedFiles": [],
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "assetSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "assetCreated": true,
+  "blendSaved": false,
+  "independentReview": "NOT_VERIFIED"
+}

@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn nháp/concept. [ST87](../04-Dev-Plan/qa/ST-22-87/README.md) kiểm11clipmappings/19exporterRNAoptions bằng2readonlyruns/5JSONbyteexact; chưaGLBexport/roundtrip. Worker bịworkspaceagentcreditblock; independentreview NOT_VERIFIED, khôngretry/refill. Candidate86/nguồn/runtime giữ, DRAFT/G1mở. Tiếp theo reviewmap/options/correspondence vàpredeclareShootGLBnháp/roundtrip,assetgate/hai phòng trước runtime. FinalfullcreateCLI86 vẫnchưa rerun.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST88](../04-Dev-Plan/qa/ST-22-88/README.md): một Shoot-only GLB chẩn đoán, ID/weights/triangles đạt; parity NEEDS WORK (vertex max1,342m/Muzzle1,262m), cách ly. Hai readonly runs/5JSON trùng byte; nguồn/runtime nguyên. Arm.R có sign discontinuity, chưa cô lập nguyên nhân. OWR serial root, independent review NOT_VERIFIED do agent credit. Tiếp theo predeclare sign-continuity trên bản sao b097c109…; asset contract/hai phòng/art/G1 còn mở. FinalfullcreateCLI86 chưa rerun.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
