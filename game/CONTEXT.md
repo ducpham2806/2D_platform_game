@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST96](../04-Dev-Plan/qa/ST-22-96/README.md) thử tiếp tuyến chung cho Jump, hết bước nhảy vận tốc tại khóa 11 và 12 nhưng 8/15 mẫu mới xấu hơn. Giữ nguyên GLB. Tiếp theo so out10 với Blender và đo độ dài quaternion trước chuẩn hóa. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST97](../04-Dev-Plan/qa/ST-22-97/README.md) thấy hai tiếp tuyến Jump 10–11 gần như ngược hướng so với Blender. Giữ nguyên GLB vì thử nghiệm tạo bước nhảy vận tốc. Tiếp theo kiểm hướng tiếp tuyến toàn kênh Thigh.R và đối chiếu các khóa đổi dấu. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

@@ -25,6 +25,15 @@ Mẫu:
 
 ---
 
+## 2026-12-12 · ST-22-97 · Hướng tiếp tuyến Jump tại khóa 10–11
+
+- Bắt đầu sạch tại `e5e87fd` trên nhánh `feat/ohmygame-studio-integration`. [Kế hoạch](qa/ST-22-97/plan.md) chốt ở `73fffd1`.
+- [Kết quả](qa/ST-22-97/README.md) cho thấy cả out10 và in11 sau phép chiếu đều gần như ngược hướng so với Blender. Chỉ bỏ thành phần dọc vẫn lệch tới 11,484 mm trên 10 mẫu mới.
+- Thay cả hai trong bộ nhớ giảm cực đại từ 12,374 xuống 0,124 mm nhưng tạo bước nhảy vận tốc ở hai khóa. Giữ nguyên GLB nháp, runtime và G1.
+- Hai lượt JSON trùng từng byte. Python kiểm lại độ dài quaternion, 90 góc và 12 bước nhảy. OWR tuần tự, tra Graphify và tự review. Chưa xác nhận credit review độc lập. Catalog 43110 không kết nối được.
+- Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
+- Tiếp theo đối chiếu hướng tiếp tuyến toàn kênh Jump Thigh.R với các khóa đã đổi dấu ST91 trước khi thử sửa đồng bộ.
+
 ## 2026-12-12 · ST-22-96 · Vận tốc Blender và tiếp tuyến chung của Jump
 
 - Bắt đầu sạch tại `5cf6194` trên nhánh `feat/ohmygame-studio-integration`. [Kế hoạch](qa/ST-22-96/plan.md) chốt ở `89543bb` và `1d1998f` trước khi đo.
@@ -42,13 +51,3 @@ Mẫu:
 - Hai lượt cho JSON giống từng byte. Python đọc GLB xác nhận cả 10 bước nhảy. OWR tuần tự, tra Graphify và tự review. Chưa xác nhận credit review độc lập. Catalog 43110 không kết nối được.
 - Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
 - Tiếp theo đo vận tốc Blender hai phía khóa 11 và 12. Nếu nguồn trơn, thử đạo hàm chung trên cả ba khoảng từ khóa 10 đến 13.
-
-## 2026-12-12 · ST-22-94 · Tiếp tuyến Jump của Unit-K
-
-- Bắt đầu sạch tại `eb0fdf8` trên nhánh `feat/ohmygame-studio-integration`. Chốt [kế hoạch](qa/ST-22-94/plan.md) trước khi đo ở `bd7d9b8`.
-- Tiếp tuyến ra khóa 11 của Thigh.R trên bản đổi dấu gần như ngược hướng với ước lượng Blender sau phép chiếu.
-- [Thử nghiệm](qa/ST-22-94/README.md) thay hai tiếp tuyến trong bộ nhớ giảm sai số đỉnh lớn nhất trên 7 mẫu mới từ 16,363 xuống 0,107 mm. Cả 5 mẫu cũ cũng cải thiện.
-- Hai lượt cho JSON giống từng byte. Kiểm lại 24 góc bằng Hermite và 5 đối chứng ST93. Không ghi GLB hoặc thay runtime. G1 mở.
-- Đạt 895 kiểm thử game, 15 animation, 17 asset, lint, build, kiểm tra GLB và OhMyGame project, preview, canvas.
-- OWR tuần tự, tra Graphify rồi kiểm mã nguồn. Tự review, chưa xác nhận credit cho review độc lập. Catalog 43110 không kết nối được. Không gửi job hoặc mua gói.
-- Tiếp theo thử riêng từng tiếp tuyến, đo hai phía khóa 11–12 và kiểm tra tính liên tục trước khi sửa asset.
