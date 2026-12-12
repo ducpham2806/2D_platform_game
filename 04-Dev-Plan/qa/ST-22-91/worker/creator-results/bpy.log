@@ -1,0 +1,12 @@
+WARN (bpy.rna): ./source/blender/python/intern/bpy_rna.cc:1367 pyrna_enum_to_py: current value '0' matches no enum in 'View3DShading', '(null)', 'wireframe_color_type'
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+03:12:40 | INFO: Starting glTF 2.0 export
+03:12:40 | INFO: Extracting primitive: Elbow joint.002
+03:12:40 | INFO: Primitives created: 6
+03:12:40 | INFO: Finished glTF 2.0 export in 0.5018179416656494 s
+WARN (bpy.rna): ./source/blender/python/intern/bpy_rna.cc:1367 pyrna_enum_to_py: current value '0' matches no enum in 'View3DShading', '(null)', 'wireframe_color_type'
+
+Blender 4.3.2
+Read blend: "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend"
+
+Blender quit

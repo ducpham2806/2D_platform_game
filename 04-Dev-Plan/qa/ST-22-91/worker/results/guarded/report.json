@@ -1,0 +1,7113 @@
+{
+  "status": "MEASURED_FULL_BUNDLE_DIAGNOSTIC_DRAFT_STRUCTURAL_SOURCE_CONTROLS_PASS",
+  "baseCommit": "5121bd4f789f91832d2ae55f2289f6f0a0d509b1",
+  "predeclarationCommit": "f39dd86dd2aba43cf873276ef8693f6ebaa80a8a",
+  "assetSha256": "fb11fe45e1f27654719b76360c079c16296992657a2cb22e56d42a035d94d930",
+  "coordinateConvention": "Native world C(x,y,z)=(x,-z,y), fixed only; no fitting",
+  "coverage": {
+    "logicalRows": 75,
+    "sourceAliases": 77,
+    "actualBpyClockGroups": 74,
+    "clockCollisions": [
+      [
+        "Shoot85::04",
+        "Shoot85::05"
+      ]
+    ],
+    "exportedVerticesPerRow": 6995,
+    "coveredSourceVertexIds": 6832,
+    "vertexPairs": 524625,
+    "muzzlePairs": 75,
+    "freshNativeRigs": 75,
+    "sourceShoot45BpyExact86": true
+  },
+  "samplerCounts": {
+    "STEP": 282,
+    "LINEAR": 92,
+    "CUBICSPLINE": 55
+  },
+  "clipDurations": {
+    "AirLand": 0.30000001192092896,
+    "Dash": 0.20000000298023224,
+    "DashToFall": 0.21666665375232697,
+    "DashToIdle": 0.2666666805744171,
+    "Fall": 0.800000011920929,
+    "Idle": 1.2000000476837158,
+    "Jump": 0.23333333432674408,
+    "Land": 0.6000000238418579,
+    "Pose_Check": 1.5,
+    "Run": 0.6000000238418579,
+    "Shoot": 0.6000000238418579
+  },
+  "summary": {
+    "maxDistanceMeters": 5.811584294973445e-07,
+    "exactMaxDistanceRows": [
+      "Full91::Jump::end"
+    ],
+    "maximumPerRowRmsMeters": 2.120567950654695e-07,
+    "exactMaximumPerRowRmsRows": [
+      "Full91::Jump::end"
+    ],
+    "pooledRmsMeters": 1.1210481783829932e-07,
+    "pooledSumSquared": 6.593219537024634e-09,
+    "pooledDenominator": 524625,
+    "maxAbsoluteComponentMeters": 5.405733101149224e-07,
+    "maximumMuzzleNormMeters": 6.304871093782708e-07,
+    "maxDuplicateSourceIdComponentGap": 0.0
+  },
+  "rows": [
+    {
+      "rowId": "Full91::Pose_Check::zero",
+      "clipName": "Pose_Check",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 1.5,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.579203609192325e-08,
+      "sumSquaredDistances": 5.148511283030104e-11,
+      "maxAbsoluteComponentMeters": 2.1084812795724162e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Pose_Check::half",
+      "clipName": "Pose_Check",
+      "requestedSeconds": 0.75,
+      "actualBpySeconds": 0.75,
+      "nativeClock": {
+        "inputSeconds": 0.75,
+        "mixerTime": 0.75,
+        "actionTime": 0.75,
+        "duration": 1.5,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.5892083390046405e-07,
+      "rmsMeters": 1.1308090106954953e-07,
+      "sumSquaredDistances": 8.944709485597524e-11,
+      "maxAbsoluteComponentMeters": 2.496625679526687e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 6792,
+        "primitive": 4,
+        "primitiveLocalOrdinal": 288,
+        "sourceBpyVertexId": 6633,
+        "nativeC": [
+          -0.3943680472339987,
+          -0.11625748425635762,
+          1.1896212213422555
+        ],
+        "sourceBpy": [
+          -0.3943680226802826,
+          -0.11625754833221436,
+          1.1896209716796875
+        ],
+        "delta": [
+          -2.4553716115871538e-08,
+          6.407585673162686e-08,
+          2.496625679526687e-07
+        ],
+        "exactTies": {
+          "count": 1,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              6792,
+              6792
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 6792,
+        "sourceBpyVertexId": 6633,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 1,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              6792,
+              6792
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.46120052201609246,
+          -0.3838285126784287,
+          0.9863358517549596
+        ],
+        "sourceBpy": [
+          -0.4612005054950714,
+          -0.3838287591934204,
+          0.9863355159759521
+        ],
+        "delta": [
+          -1.6521021051207896e-08,
+          2.4651499169747737e-07,
+          3.3577900748760214e-07
+        ],
+        "normMeters": 4.168814305501517e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Pose_Check::end",
+      "clipName": "Pose_Check",
+      "requestedSeconds": 1.5,
+      "actualBpySeconds": 1.5,
+      "nativeClock": {
+        "inputSeconds": 1.5,
+        "mixerTime": 1.5,
+        "actionTime": 1.5,
+        "duration": 1.5,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.665055846123728e-08,
+      "sumSquaredDistances": 5.252069337510187e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Run::zero",
+      "clipName": "Run",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 4.68331526457955e-07,
+      "rmsMeters": 1.72509049453185e-07,
+      "sumSquaredDistances": 2.0816680814197383e-10,
+      "maxAbsoluteComponentMeters": 4.529424569021945e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 1333,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 1333,
+        "sourceBpyVertexId": 1331,
+        "nativeC": [
+          0.21568702752074212,
+          0.5893015095579583,
+          0.5862477435340001
+        ],
+        "sourceBpy": [
+          0.21568657457828522,
+          0.5893015265464783,
+          0.5862478613853455
+        ],
+        "delta": [
+          4.529424569021945e-07,
+          -1.6988519924154843e-08,
+          -1.1785134534925135e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              1333,
+              1335
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 1333,
+        "sourceBpyVertexId": 1331,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [
+            [
+              1333,
+              1335
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4870811783402291,
+          0.08246618624524409,
+          0.6943972020212069
+        ],
+        "sourceBpy": [
+          -0.4870810806751251,
+          0.0824662521481514,
+          0.6943970918655396
+        ],
+        "delta": [
+          -9.766510400410766e-08,
+          -6.590290731189885e-08,
+          1.1015566736549687e-07
+        ],
+        "normMeters": 1.612945652681202e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Run::half",
+      "clipName": "Run",
+      "requestedSeconds": 0.30000001192092896,
+      "actualBpySeconds": 0.30000001192092896,
+      "nativeClock": {
+        "inputSeconds": 0.30000001192092896,
+        "mixerTime": 0.30000001192092896,
+        "actionTime": 0.30000001192092896,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 5.531040782972739e-07,
+      "rmsMeters": 1.6641203119767798e-07,
+      "sumSquaredDistances": 1.9371228407072197e-10,
+      "maxAbsoluteComponentMeters": 5.405733101149224e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 698,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 698,
+        "sourceBpyVertexId": 698,
+        "nativeC": [
+          -0.27622914727420733,
+          0.5726747536092162,
+          0.55992933114178
+        ],
+        "sourceBpy": [
+          -0.2762286067008972,
+          0.5726746916770935,
+          0.5599294304847717
+        ],
+        "delta": [
+          -5.405733101149224e-07,
+          6.193212265248604e-08,
+          -9.934299172176253e-08
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              698,
+              700
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 698,
+        "sourceBpyVertexId": 698,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [
+            [
+              698,
+              700
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4179094181059109,
+          -0.46253347306588155,
+          0.7798189317512545
+        ],
+        "sourceBpy": [
+          -0.4179094433784485,
+          -0.4625335931777954,
+          0.7798187136650085
+        ],
+        "delta": [
+          2.5272537562681663e-08,
+          1.201119138594109e-07,
+          2.1808624595109904e-07
+        ],
+        "normMeters": 2.502542380837355e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Run::end",
+      "clipName": "Run",
+      "requestedSeconds": 0.6000000238418579,
+      "actualBpySeconds": 0.6000000238418579,
+      "nativeClock": {
+        "inputSeconds": 0.6000000238418579,
+        "mixerTime": 0.6000000238418579,
+        "actionTime": 0.6000000238418579,
+        "duration": 0.6000000238418579,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 4.6433120081391786e-07,
+      "rmsMeters": 1.7927086665447124e-07,
+      "sumSquaredDistances": 2.248056151991612e-10,
+      "maxAbsoluteComponentMeters": 4.493828847929038e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 1333,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 1333,
+        "sourceBpyVertexId": 1331,
+        "nativeC": [
+          0.21568703311001874,
+          0.5893015733624224,
+          0.5862477647413983
+        ],
+        "sourceBpy": [
+          0.2156865894794464,
+          0.5893017053604126,
+          0.5862478017807007
+        ],
+        "delta": [
+          4.43630572333209e-07,
+          -1.3199799020480185e-07,
+          -3.70393024029525e-08
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              1333,
+              1335
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 1330,
+        "sourceBpyVertexId": 1328,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [
+            [
+              1330,
+              1332
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4870813415997426,
+          0.08246628722900969,
+          0.6943972564416204
+        ],
+        "sourceBpy": [
+          -0.48708125948905945,
+          0.08246639370918274,
+          0.6943970918655396
+        ],
+        "delta": [
+          -8.211068314167846e-08,
+          -1.0648017305381341e-07,
+          1.6457608087439013e-07
+        ],
+        "normMeters": 2.125217116803292e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Jump::zero",
+      "clipName": "Jump",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.23333333432674408,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.6193559022413044e-07,
+      "rmsMeters": 9.156316221465771e-08,
+      "sumSquaredDistances": 5.864476965986033e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.14445716700518388,
+          -0.18586997990748044,
+          -3.6570757933661504e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.8813645583093397e-07,
+          -3.283163663159172e-08,
+          -1.7926798668342805e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Jump::half",
+      "clipName": "Jump",
+      "requestedSeconds": 0.11666666467984517,
+      "actualBpySeconds": 0.11666666467984517,
+      "nativeClock": {
+        "inputSeconds": 0.11666666467984517,
+        "mixerTime": 0.11666666467984517,
+        "actionTime": 0.11666666467984517,
+        "duration": 0.23333333432674408,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.4212840211719424e-07,
+      "rmsMeters": 1.5012252536198567e-07,
+      "sumSquaredDistances": 1.576447244843149e-10,
+      "maxAbsoluteComponentMeters": 2.852009612919204e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 1318,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 1318,
+        "sourceBpyVertexId": 1316,
+        "nativeC": [
+          0.15579124395983032,
+          -0.35616980571395873,
+          0.2106545596985168
+        ],
+        "sourceBpy": [
+          0.15579141676425934,
+          -0.35617008805274963,
+          0.21065464615821838
+        ],
+        "delta": [
+          -1.728044290161268e-07,
+          2.823387909023367e-07,
+          -8.645970159260052e-08
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              1318,
+              1320
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 1348,
+        "sourceBpyVertexId": 1346,
+        "axisIndex": 1
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [
+            [
+              1348,
+              1351
+            ]
+          ],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.5032398725060148,
+          -0.1935646401683243,
+          0.7880492225347038
+        ],
+        "sourceBpy": [
+          -0.5032398104667664,
+          -0.19356463849544525,
+          0.7880488634109497
+        ],
+        "delta": [
+          -6.203924840519903e-08,
+          -1.672879057501575e-09,
+          3.5912375406788044e-07
+        ],
+        "normMeters": 3.6444689270568693e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Jump::end",
+      "clipName": "Jump",
+      "requestedSeconds": 0.23333332935969034,
+      "actualBpySeconds": 0.23333332935969034,
+      "nativeClock": {
+        "inputSeconds": 0.23333332935969034,
+        "mixerTime": 0.23333332935969034,
+        "actionTime": 0.23333332935969034,
+        "duration": 0.23333333432674408,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 5.811584294973445e-07,
+      "rmsMeters": 2.120567950654695e-07,
+      "sumSquaredDistances": 3.1455174991240256e-10,
+      "maxAbsoluteComponentMeters": 5.186818397007187e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 5673,
+        "primitive": 2,
+        "primitiveLocalOrdinal": 1659,
+        "sourceBpyVertexId": 5585,
+        "nativeC": [
+          0.37089938260564626,
+          -0.11122780308571523,
+          1.1844717712476307
+        ],
+        "sourceBpy": [
+          0.3708997964859009,
+          -0.11122786998748779,
+          1.1844713687896729
+        ],
+        "delta": [
+          -4.1388025462385514e-07,
+          6.690177256629681e-08,
+          4.024579578487675e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              5673,
+              5675
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 4008,
+        "sourceBpyVertexId": 3952,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              4008,
+              4008
+            ],
+            [
+              6755,
+              6756
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.5256647524951075,
+          -0.19417452731934523,
+          0.805258000578692
+        ],
+        "sourceBpy": [
+          -0.5256646871566772,
+          -0.1941746175289154,
+          0.8052573800086975
+        ],
+        "delta": [
+          -6.53384302218285e-08,
+          9.020957017491504e-08,
+          6.205699945027732e-07
+        ],
+        "normMeters": 6.304871093782708e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Dash::zero",
+      "clipName": "Dash",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.20000000298023224,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.665055846123728e-08,
+      "sumSquaredDistances": 5.252069337510187e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Dash::half",
+      "clipName": "Dash",
+      "requestedSeconds": 0.10000000397364299,
+      "actualBpySeconds": 0.10000000397364299,
+      "nativeClock": {
+        "inputSeconds": 0.10000000397364299,
+        "mixerTime": 0.10000000397364299,
+        "actionTime": 0.10000000397364299,
+        "duration": 0.20000000298023224,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 4.079412111353171e-07,
+      "rmsMeters": 1.7820140700586868e-07,
+      "sumSquaredDistances": 2.2213141150480453e-10,
+      "maxAbsoluteComponentMeters": 3.8603274118975683e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 680,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 680,
+        "sourceBpyVertexId": 680,
+        "nativeC": [
+          -0.08069840213330495,
+          0.3071478605514405,
+          -3.709595773476737e-07
+        ],
+        "sourceBpy": [
+          -0.08069878816604614,
+          0.3071478009223938,
+          -2.5331974029541016e-07
+        ],
+        "delta": [
+          3.8603274118975683e-07,
+          5.962904670031577e-08,
+          -1.1763983705226355e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              680,
+              682
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 680,
+        "sourceBpyVertexId": 680,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [
+            [
+              680,
+              682
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.21519892366878512,
+          -0.058932516428849446,
+          0.594037154706996
+        ],
+        "sourceBpy": [
+          -0.21519866585731506,
+          -0.05893237143754959,
+          0.5940369367599487
+        ],
+        "delta": [
+          -2.578114700613199e-07,
+          -1.4499129985523496e-07,
+          2.1794704729849457e-07
+        ],
+        "normMeters": 3.6741005233256987e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Dash::end",
+      "clipName": "Dash",
+      "requestedSeconds": 0.20000000794728598,
+      "actualBpySeconds": 0.20000000794728598,
+      "nativeClock": {
+        "inputSeconds": 0.20000000794728598,
+        "mixerTime": 0.20000000794728598,
+        "actionTime": 0.20000000298023224,
+        "duration": 0.20000000298023224,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 4.181338949307616e-07,
+      "rmsMeters": 1.773292388735054e-07,
+      "sumSquaredDistances": 2.199623844213999e-10,
+      "maxAbsoluteComponentMeters": 3.632867007774543e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 680,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 680,
+        "sourceBpyVertexId": 680,
+        "nativeC": [
+          -0.0806983941943458,
+          0.30714787902060636,
+          -3.4287350533790395e-07
+        ],
+        "sourceBpy": [
+          -0.08069874346256256,
+          0.3071478009223938,
+          -1.2665987014770508e-07
+        ],
+        "delta": [
+          3.49268216764953e-07,
+          7.809821256365979e-08,
+          -2.1621363519019887e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              680,
+              682
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 4807,
+        "sourceBpyVertexId": 4736,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [
+            [
+              4807,
+              4809
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.215199019419752,
+          -0.05893242574496524,
+          0.5940370290746565
+        ],
+        "sourceBpy": [
+          -0.21519875526428223,
+          -0.05893221125006676,
+          0.5940368175506592
+        ],
+        "delta": [
+          -2.64155469775762e-07,
+          -2.1449489848168746e-07,
+          2.1152399731771965e-07
+        ],
+        "normMeters": 4.0066017412314587e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::DashToIdle::zero",
+      "clipName": "DashToIdle",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.2666666805744171,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 4.181338949307616e-07,
+      "rmsMeters": 1.773292388735054e-07,
+      "sumSquaredDistances": 2.199623844213999e-10,
+      "maxAbsoluteComponentMeters": 3.632867007774543e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 680,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 680,
+        "sourceBpyVertexId": 680,
+        "nativeC": [
+          -0.0806983941943458,
+          0.30714787902060636,
+          -3.4287350533790395e-07
+        ],
+        "sourceBpy": [
+          -0.08069874346256256,
+          0.3071478009223938,
+          -1.2665987014770508e-07
+        ],
+        "delta": [
+          3.49268216764953e-07,
+          7.809821256365979e-08,
+          -2.1621363519019887e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              680,
+              682
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 4807,
+        "sourceBpyVertexId": 4736,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [
+            [
+              4807,
+              4809
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.215199019419752,
+          -0.05893242574496524,
+          0.5940370290746565
+        ],
+        "sourceBpy": [
+          -0.21519875526428223,
+          -0.05893221125006676,
+          0.5940368175506592
+        ],
+        "delta": [
+          -2.64155469775762e-07,
+          -2.1449489848168746e-07,
+          2.1152399731771965e-07
+        ],
+        "normMeters": 4.0066017412314587e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::DashToIdle::half",
+      "clipName": "DashToIdle",
+      "requestedSeconds": 0.1333333452542623,
+      "actualBpySeconds": 0.1333333452542623,
+      "nativeClock": {
+        "inputSeconds": 0.1333333452542623,
+        "mixerTime": 0.1333333452542623,
+        "actionTime": 0.1333333452542623,
+        "duration": 0.2666666805744171,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.602824535875158e-07,
+      "rmsMeters": 1.079684247201754e-07,
+      "sumSquaredDistances": 8.154197925221049e-11,
+      "maxAbsoluteComponentMeters": 2.525123794505646e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 4785,
+        "primitive": 2,
+        "primitiveLocalOrdinal": 771,
+        "sourceBpyVertexId": 4715,
+        "nativeC": [
+          -0.17358206635988724,
+          -0.10101623206908439,
+          0.034515364139153064
+        ],
+        "sourceBpy": [
+          -0.17358224093914032,
+          -0.10101627558469772,
+          0.03451555222272873
+        ],
+        "delta": [
+          1.7457925308161926e-07,
+          4.351561333493237e-08,
+          -1.8808357566540979e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              4785,
+              4787
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 6792,
+        "sourceBpyVertexId": 6633,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 1,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              6792,
+              6792
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3652279804837523,
+          -0.2637183617636756,
+          0.7304826140842091
+        ],
+        "sourceBpy": [
+          -0.3652278780937195,
+          -0.2637183666229248,
+          0.730482280254364
+        ],
+        "delta": [
+          -1.0239003284118198e-07,
+          4.859249225219742e-09,
+          3.338298451005528e-07
+        ],
+        "normMeters": 3.492129674111633e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::DashToIdle::end",
+      "clipName": "DashToIdle",
+      "requestedSeconds": 0.2666666905085246,
+      "actualBpySeconds": 0.2666666905085246,
+      "nativeClock": {
+        "inputSeconds": 0.2666666905085246,
+        "mixerTime": 0.2666666905085246,
+        "actionTime": 0.2666666805744171,
+        "duration": 0.2666666805744171,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.665055846123728e-08,
+      "sumSquaredDistances": 5.252069337510187e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Idle::zero",
+      "clipName": "Idle",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 1.2000000476837158,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.665055846123728e-08,
+      "sumSquaredDistances": 5.252069337510187e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Idle::half",
+      "clipName": "Idle",
+      "requestedSeconds": 0.6000000238418579,
+      "actualBpySeconds": 0.6000000238418579,
+      "nativeClock": {
+        "inputSeconds": 0.6000000238418579,
+        "mixerTime": 0.6000000238418579,
+        "actionTime": 0.6000000238418579,
+        "duration": 1.2000000476837158,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.7039290913721906e-07,
+      "rmsMeters": 1.106799348193186e-07,
+      "sumSquaredDistances": 8.568908556140226e-11,
+      "maxAbsoluteComponentMeters": 2.6203861236417936e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 5508,
+        "primitive": 2,
+        "primitiveLocalOrdinal": 1494,
+        "sourceBpyVertexId": 5422,
+        "nativeC": [
+          0.2973077822510493,
+          -0.07345628428664833,
+          1.3870353462530136
+        ],
+        "sourceBpy": [
+          0.2973077595233917,
+          -0.07345634698867798,
+          1.387035608291626
+        ],
+        "delta": [
+          2.2727657589260986e-08,
+          6.270202965175109e-08,
+          -2.6203861236417936e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              5508,
+              5511
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5508,
+        "sourceBpyVertexId": 5422,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              5508,
+              5511
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4172518949223234,
+          -0.20031498044699497,
+          0.7510811231218466
+        ],
+        "sourceBpy": [
+          -0.4172517955303192,
+          -0.20031499862670898,
+          0.7510810494422913
+        ],
+        "delta": [
+          -9.939200418251914e-08,
+          1.8179714011967718e-08,
+          7.367955534576254e-08
+        ],
+        "normMeters": 1.250517867642207e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Idle::end",
+      "clipName": "Idle",
+      "requestedSeconds": 1.2000000476837158,
+      "actualBpySeconds": 1.2000000476837158,
+      "nativeClock": {
+        "inputSeconds": 1.2000000476837158,
+        "mixerTime": 1.2000000476837158,
+        "actionTime": 1.2000000476837158,
+        "duration": 1.2000000476837158,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.665055846123728e-08,
+      "sumSquaredDistances": 5.252069337510187e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::DashToFall::zero",
+      "clipName": "DashToFall",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.21666665375232697,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 4.181338949307616e-07,
+      "rmsMeters": 1.773292388735054e-07,
+      "sumSquaredDistances": 2.199623844213999e-10,
+      "maxAbsoluteComponentMeters": 3.632867007774543e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 680,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 680,
+        "sourceBpyVertexId": 680,
+        "nativeC": [
+          -0.0806983941943458,
+          0.30714787902060636,
+          -3.4287350533790395e-07
+        ],
+        "sourceBpy": [
+          -0.08069874346256256,
+          0.3071478009223938,
+          -1.2665987014770508e-07
+        ],
+        "delta": [
+          3.49268216764953e-07,
+          7.809821256365979e-08,
+          -2.1621363519019887e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              680,
+              682
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 4807,
+        "sourceBpyVertexId": 4736,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [
+            [
+              4807,
+              4809
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.215199019419752,
+          -0.05893242574496524,
+          0.5940370290746565
+        ],
+        "sourceBpy": [
+          -0.21519875526428223,
+          -0.05893221125006676,
+          0.5940368175506592
+        ],
+        "delta": [
+          -2.64155469775762e-07,
+          -2.1449489848168746e-07,
+          2.1152399731771965e-07
+        ],
+        "normMeters": 4.0066017412314587e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::DashToFall::half",
+      "clipName": "DashToFall",
+      "requestedSeconds": 0.10833332935969035,
+      "actualBpySeconds": 0.10833332935969035,
+      "nativeClock": {
+        "inputSeconds": 0.10833332935969035,
+        "mixerTime": 0.10833332935969035,
+        "actionTime": 0.10833332935969035,
+        "duration": 0.21666665375232697,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.447575336686701e-07,
+      "rmsMeters": 1.4301471433880035e-07,
+      "sumSquaredDistances": 1.430701935792736e-10,
+      "maxAbsoluteComponentMeters": 2.9033565140945683e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 1330,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 1330,
+        "sourceBpyVertexId": 1328,
+        "nativeC": [
+          0.23077229995048879,
+          0.012085559417764402,
+          0.23781443409469524
+        ],
+        "sourceBpy": [
+          0.23077256977558136,
+          0.012085720896720886,
+          0.23781457543373108
+        ],
+        "delta": [
+          -2.698250925747825e-07,
+          -1.6147895648410682e-07,
+          -1.4133903583624097e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              1330,
+              1332
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 1324,
+        "sourceBpyVertexId": 1322,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [
+            [
+              1324,
+              1326
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.20985913494247474,
+          -0.23936785584752512,
+          0.8398921750133677
+        ],
+        "sourceBpy": [
+          -0.20985892415046692,
+          -0.23936781287193298,
+          0.8398919105529785
+        ],
+        "delta": [
+          -2.1079200782092578e-07,
+          -4.297559214050395e-08,
+          2.6446038914329506e-07
+        ],
+        "normMeters": 3.4090976739722087e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::DashToFall::end",
+      "clipName": "DashToFall",
+      "requestedSeconds": 0.2166666587193807,
+      "actualBpySeconds": 0.2166666587193807,
+      "nativeClock": {
+        "inputSeconds": 0.2166666587193807,
+        "mixerTime": 0.2166666587193807,
+        "actionTime": 0.21666665375232697,
+        "duration": 0.21666665375232697,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 4.65029851998368e-07,
+      "rmsMeters": 1.786066864363862e-07,
+      "sumSquaredDistances": 2.2314293733630015e-10,
+      "maxAbsoluteComponentMeters": 4.2536816348935635e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 692,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 692,
+        "sourceBpyVertexId": 692,
+        "nativeC": [
+          -0.053799638708962816,
+          0.13713873165399723,
+          0.009245872743811704
+        ],
+        "sourceBpy": [
+          -0.0537998229265213,
+          0.13713869452476501,
+          0.009246298111975193
+        ],
+        "delta": [
+          1.842175584854111e-07,
+          3.71292322165484e-08,
+          -4.2536816348935635e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              692,
+              694
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 692,
+        "sourceBpyVertexId": 692,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              692,
+              694
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.22064819069263492,
+          -0.20662483182651897,
+          0.7321809443905775
+        ],
+        "sourceBpy": [
+          -0.22064794600009918,
+          -0.2066248506307602,
+          0.7321805357933044
+        ],
+        "delta": [
+          -2.446925357335594e-07,
+          1.8804241219694262e-08,
+          4.0859727301612025e-07
+        ],
+        "normMeters": 4.7663378819359587e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::AirLand::zero",
+      "clipName": "AirLand",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.30000001192092896,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 4.65029851998368e-07,
+      "rmsMeters": 1.786066864363862e-07,
+      "sumSquaredDistances": 2.2314293733630015e-10,
+      "maxAbsoluteComponentMeters": 4.2536816348935635e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 692,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 692,
+        "sourceBpyVertexId": 692,
+        "nativeC": [
+          -0.053799638708962816,
+          0.13713873165399723,
+          0.009245872743811704
+        ],
+        "sourceBpy": [
+          -0.0537998229265213,
+          0.13713869452476501,
+          0.009246298111975193
+        ],
+        "delta": [
+          1.842175584854111e-07,
+          3.71292322165484e-08,
+          -4.2536816348935635e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              692,
+              694
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 692,
+        "sourceBpyVertexId": 692,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              692,
+              694
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.22064819069263492,
+          -0.20662483182651897,
+          0.7321809443905775
+        ],
+        "sourceBpy": [
+          -0.22064794600009918,
+          -0.2066248506307602,
+          0.7321805357933044
+        ],
+        "delta": [
+          -2.446925357335594e-07,
+          1.8804241219694262e-08,
+          4.0859727301612025e-07
+        ],
+        "normMeters": 4.7663378819359587e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::AirLand::half",
+      "clipName": "AirLand",
+      "requestedSeconds": 0.15000000596046448,
+      "actualBpySeconds": 0.15000000596046448,
+      "nativeClock": {
+        "inputSeconds": 0.15000000596046448,
+        "mixerTime": 0.15000000596046448,
+        "actionTime": 0.15000000596046448,
+        "duration": 0.30000001192092896,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.9894002149720064e-07,
+      "rmsMeters": 1.3551499134917946e-07,
+      "sumSquaredDistances": 1.2845836859817543e-10,
+      "maxAbsoluteComponentMeters": 2.988599261399827e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 6186,
+        "primitive": 3,
+        "primitiveLocalOrdinal": 382,
+        "sourceBpyVertexId": 6058,
+        "nativeC": [
+          -0.00017193965457472545,
+          -0.0471142450569971,
+          1.625126778242735
+        ],
+        "sourceBpy": [
+          -0.00017193937674164772,
+          -0.047114238142967224,
+          1.6251270771026611
+        ],
+        "delta": [
+          -2.7783307772477617e-10,
+          -6.91402987640366e-09,
+          -2.988599261399827e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              6186,
+              6188
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 6186,
+        "sourceBpyVertexId": 6058,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              6186,
+              6188
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.31564021934558967,
+          -0.11844814477828386,
+          0.6518757627839681
+        ],
+        "sourceBpy": [
+          -0.31564003229141235,
+          -0.11844810843467712,
+          0.6518756747245789
+        ],
+        "delta": [
+          -1.8705417731412766e-07,
+          -3.6343606735211864e-08,
+          8.805938922495926e-08
+        ],
+        "normMeters": 2.0991564742024762e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::AirLand::end",
+      "clipName": "AirLand",
+      "requestedSeconds": 0.30000001192092896,
+      "actualBpySeconds": 0.30000001192092896,
+      "nativeClock": {
+        "inputSeconds": 0.30000001192092896,
+        "mixerTime": 0.30000001192092896,
+        "actionTime": 0.30000001192092896,
+        "duration": 0.30000001192092896,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.665055846123728e-08,
+      "sumSquaredDistances": 5.252069337510187e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::00",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.732286951730131e-08,
+      "sumSquaredDistances": 5.333885836744574e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883525809788,
+          -0.20797094769488605,
+          0.7495289283077837
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -8.406253093617977e-08,
+          2.9134642753891882e-08,
+          2.818386675151885e-07
+        ],
+        "normMeters": 2.955475782721456e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::01",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.017647059524760526,
+      "actualBpySeconds": 0.01764705901344617,
+      "nativeClock": {
+        "inputSeconds": 0.01764705901344617,
+        "mixerTime": 0.01764705901344617,
+        "actionTime": 0.01764705901344617,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.692904899462112e-08,
+      "sumSquaredDistances": 5.2858833615969127e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4111509161151514,
+          -0.23501257996553968,
+          0.7611309697188628
+        ],
+        "sourceBpy": [
+          -0.41115081310272217,
+          -0.23501262068748474,
+          0.7611306309700012
+        ],
+        "delta": [
+          -1.0301242925336851e-07,
+          4.072194506599125e-08,
+          3.38748861627991e-07
+        ],
+        "normMeters": 3.5639953513563633e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::02",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.052941178574281586,
+      "actualBpySeconds": 0.05294117828210195,
+      "nativeClock": {
+        "inputSeconds": 0.05294117828210195,
+        "mixerTime": 0.05294117828210195,
+        "actionTime": 0.05294117828210195,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.598246428682832e-08,
+      "sumSquaredDistances": 5.171392423302578e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.39147461871096445,
+          -0.3885872211403757,
+          0.859123390059576
+        ],
+        "sourceBpy": [
+          -0.39147454500198364,
+          -0.38858741521835327,
+          0.8591232299804688
+        ],
+        "delta": [
+          -7.37089808078295e-08,
+          1.940779775777557e-07,
+          1.600791073030905e-07
+        ],
+        "normMeters": 2.6215376371006994e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::03",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.06499999761581421,
+      "actualBpySeconds": 0.06499999761581421,
+      "nativeClock": {
+        "inputSeconds": 0.06499999761581421,
+        "mixerTime": 0.06499999761581421,
+        "actionTime": 0.06499999761581421,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.503629817065978e-08,
+      "sumSquaredDistances": 5.058204818595264e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3775026115661453,
+          -0.4454490910074687,
+          0.9148616862920819
+        ],
+        "sourceBpy": [
+          -0.37750259041786194,
+          -0.44544926285743713,
+          0.9148614406585693
+        ],
+        "delta": [
+          -2.1148283346761332e-08,
+          1.71849968422233e-07,
+          2.456335125300413e-07
+        ],
+        "normMeters": 3.0052534670653544e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::04",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.08823529762380264,
+      "actualBpySeconds": 0.08823529879252116,
+      "nativeClock": {
+        "inputSeconds": 0.08823529879252116,
+        "mixerTime": 0.08823529879252116,
+        "actionTime": 0.08823529879252116,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.612618114157771e-08,
+      "sumSquaredDistances": 5.188694495083283e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3447922007711245,
+          -0.5283414597323195,
+          1.0340484013304687
+        ],
+        "sourceBpy": [
+          -0.3447921574115753,
+          -0.5283416509628296,
+          1.034048080444336
+        ],
+        "delta": [
+          -4.335954917333851e-08,
+          1.912305100937317e-07,
+          3.208861327763657e-07
+        ],
+        "normMeters": 3.7605460867192595e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::05",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.08823529879252116,
+      "actualBpySeconds": 0.08823529879252116,
+      "nativeClock": {
+        "inputSeconds": 0.08823529879252116,
+        "mixerTime": 0.08823529879252116,
+        "actionTime": 0.08823529879252116,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.612618114157771e-08,
+      "sumSquaredDistances": 5.188694495083283e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3447922007711245,
+          -0.5283414597323195,
+          1.0340484013304687
+        ],
+        "sourceBpy": [
+          -0.3447921574115753,
+          -0.5283416509628296,
+          1.034048080444336
+        ],
+        "delta": [
+          -4.335954917333851e-08,
+          1.912305100937317e-07,
+          3.208861327763657e-07
+        ],
+        "normMeters": 3.7605460867192595e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::06",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.12352941667332368,
+      "actualBpySeconds": 0.12352941433588664,
+      "nativeClock": {
+        "inputSeconds": 0.12352941433588664,
+        "mixerTime": 0.12352941433588664,
+        "actionTime": 0.12352941433588664,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.478929912651733e-07,
+      "rmsMeters": 9.396401918696513e-08,
+      "sumSquaredDistances": 6.176051212786962e-11,
+      "maxAbsoluteComponentMeters": 2.270307519758319e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3360,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1170,
+        "sourceBpyVertexId": 3304,
+        "nativeC": [
+          -0.3275343518920676,
+          0.04172892206601131,
+          1.2923159485425928
+        ],
+        "sourceBpy": [
+          -0.32753443717956543,
+          0.041728973388671875,
+          1.2923157215118408
+        ],
+        "delta": [
+          8.528749784186829e-08,
+          -5.132266056584456e-08,
+          2.270307519758319e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3360,
+              3363
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3360,
+        "sourceBpyVertexId": 3304,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3360,
+              3363
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3097990274314883,
+          -0.5745515674818416,
+          1.1542081791861214
+        ],
+        "sourceBpy": [
+          -0.3097989857196808,
+          -0.5745518207550049,
+          1.1542079448699951
+        ],
+        "delta": [
+          -4.171180750800474e-08,
+          2.5327316333090266e-07,
+          2.3431612627966558e-07
+        ],
+        "normMeters": 3.4755030885317184e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::07",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.12995116709498689,
+      "actualBpySeconds": 0.12995116909344992,
+      "nativeClock": {
+        "inputSeconds": 0.12995116909344992,
+        "mixerTime": 0.12995116909344992,
+        "actionTime": 0.12995116909344992,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2223445126063376e-07,
+      "rmsMeters": 8.942439589920383e-08,
+      "sumSquaredDistances": 5.5937074460653116e-11,
+      "maxAbsoluteComponentMeters": 2.1530423044424651e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3965,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1775,
+        "sourceBpyVertexId": 3909,
+        "nativeC": [
+          -0.2098322101230276,
+          -0.22848874694658494,
+          1.2475063496294303
+        ],
+        "sourceBpy": [
+          -0.20983213186264038,
+          -0.2284887433052063,
+          1.2475061416625977
+        ],
+        "delta": [
+          -7.826038722624773e-08,
+          -3.6413786430600226e-09,
+          2.0796683264379112e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3965,
+              3966
+            ],
+            [
+              5773,
+              5774
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3929,
+        "sourceBpyVertexId": 3873,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3929,
+              3931
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3086956340228654,
+          -0.5754883893757865,
+          1.1579348987970597
+        ],
+        "sourceBpy": [
+          -0.30869555473327637,
+          -0.5754886269569397,
+          1.1579346656799316
+        ],
+        "delta": [
+          -7.928958900560445e-08,
+          2.3758115319516548e-07,
+          2.3311712804563456e-07
+        ],
+        "normMeters": 3.421625909804681e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::08",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.12999999523162842,
+      "actualBpySeconds": 0.12999999523162842,
+      "nativeClock": {
+        "inputSeconds": 0.12999999523162842,
+        "mixerTime": 0.12999999523162842,
+        "actionTime": 0.12999999523162842,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::09",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.13004882336826995,
+      "actualBpySeconds": 0.13004882136980692,
+      "nativeClock": {
+        "inputSeconds": 0.13004882136980692,
+        "mixerTime": 0.13004882136980692,
+        "actionTime": 0.13004882136980692,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836904277e-08,
+      "sumSquaredDistances": 5.7041078942393436e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3086955690145302,
+          -0.5754884437223992,
+          1.1579351182860385
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822100925712e-07,
+          2.428391853159795e-07,
+          2.1418752771396043e-07
+        ],
+        "normMeters": 3.399976678290775e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::10",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.1550000011920929,
+      "actualBpySeconds": 0.1550000011920929,
+      "nativeClock": {
+        "inputSeconds": 0.1550000011920929,
+        "mixerTime": 0.1550000011920929,
+        "actionTime": 0.1550000011920929,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::11",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.15882353572284474,
+      "actualBpySeconds": 0.1588235298792521,
+      "nativeClock": {
+        "inputSeconds": 0.1588235298792521,
+        "mixerTime": 0.1588235298792521,
+        "actionTime": 0.1588235298792521,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::12",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.1799853587290272,
+      "actualBpySeconds": 0.17998536427815756,
+      "nativeClock": {
+        "inputSeconds": 0.17998536427815756,
+        "mixerTime": 0.17998536427815756,
+        "actionTime": 0.17998536427815756,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::13",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.18000000715255737,
+      "actualBpySeconds": 0.18000000715255737,
+      "nativeClock": {
+        "inputSeconds": 0.18000000715255737,
+        "mixerTime": 0.18000000715255737,
+        "actionTime": 0.18000000715255737,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::14",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.18001465557608753,
+      "actualBpySeconds": 0.18001465002695718,
+      "nativeClock": {
+        "inputSeconds": 0.18001465002695718,
+        "mixerTime": 0.18001465002695718,
+        "actionTime": 0.18001465002695718,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.03025483806721e-08,
+      "sumSquaredDistances": 5.7041078957085166e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.575488443722399,
+          1.1579351182860385
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391854270018e-07,
+          2.1418752771396043e-07
+        ],
+        "normMeters": 3.3999766792530296e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::15",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.1875,
+      "actualBpySeconds": 0.1875,
+      "nativeClock": {
+        "inputSeconds": 0.1875,
+        "mixerTime": 0.1875,
+        "actionTime": 0.1875,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::16",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.1941176547723658,
+      "actualBpySeconds": 0.19411766529083252,
+      "nativeClock": {
+        "inputSeconds": 0.19411766529083252,
+        "mixerTime": 0.19411766529083252,
+        "actionTime": 0.19411766529083252,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::17",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.19498534442391247,
+      "actualBpySeconds": 0.19498534997304282,
+      "nativeClock": {
+        "inputSeconds": 0.19498534997304282,
+        "mixerTime": 0.19498534997304282,
+        "actionTime": 0.19498534997304282,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::18",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.19499999284744263,
+      "actualBpySeconds": 0.19499999284744263,
+      "nativeClock": {
+        "inputSeconds": 0.19499999284744263,
+        "mixerTime": 0.19499999284744263,
+        "actionTime": 0.19499999284744263,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::19",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.1950146412709728,
+      "actualBpySeconds": 0.19501463572184244,
+      "nativeClock": {
+        "inputSeconds": 0.19501463572184244,
+        "mixerTime": 0.19501463572184244,
+        "actionTime": 0.19501463572184244,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.987985843283882e-08,
+      "sumSquaredDistances": 5.6508330718590506e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901452966,
+          -0.5754884447079085,
+          1.1579351254665988
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822045414561e-07,
+          2.418536759751788e-07,
+          2.2136808808248531e-07
+        ],
+        "normMeters": 3.4387247354935126e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::20",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.2224999964237213,
+      "actualBpySeconds": 0.22250000635782877,
+      "nativeClock": {
+        "inputSeconds": 0.22250000635782877,
+        "mixerTime": 0.22250000635782877,
+        "actionTime": 0.22250000635782877,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.443726359164863e-07,
+      "rmsMeters": 9.197230248010618e-08,
+      "sumSquaredDistances": 5.917003644232756e-11,
+      "maxAbsoluteComponentMeters": 2.415913222808541e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3404,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1214,
+        "sourceBpyVertexId": 3348,
+        "nativeC": [
+          -0.32394556436250155,
+          0.03811388704547203,
+          1.3782071909890035
+        ],
+        "sourceBpy": [
+          -0.32394564151763916,
+          0.038113951683044434,
+          1.3782069683074951
+        ],
+        "delta": [
+          7.715513761219484e-08,
+          -6.463757240560142e-08,
+          2.2268150834392486e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3404,
+              3407
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3944,
+        "sourceBpyVertexId": 3888,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3944,
+              3946
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.308695568358001,
+          -0.5775330596096695,
+          1.1748353437812316
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5775333642959595,
+          1.1748350858688354
+        ],
+        "delta": [
+          -1.0303169178937921e-07,
+          3.046862899758196e-07,
+          2.5791239610661876e-07
+        ],
+        "normMeters": 4.1227183856973333e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::21",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.22941177382188682,
+      "actualBpySeconds": 0.229411780834198,
+      "nativeClock": {
+        "inputSeconds": 0.229411780834198,
+        "mixerTime": 0.229411780834198,
+        "actionTime": 0.229411780834198,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.37960989707375e-07,
+      "rmsMeters": 1.0328319326903271e-07,
+      "sumSquaredDistances": 7.461858899287931e-11,
+      "maxAbsoluteComponentMeters": 3.266912846910941e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 838,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 838,
+        "sourceBpyVertexId": 838,
+        "nativeC": [
+          -0.31659385852933986,
+          -0.0014274686891576627,
+          1.3232927013021856
+        ],
+        "sourceBpy": [
+          -0.3165939450263977,
+          -0.00142747163772583,
+          1.3232923746109009
+        ],
+        "delta": [
+          8.649705784957717e-08,
+          2.9485681674046305e-09,
+          3.266912846910941e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              838,
+              841
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 838,
+        "sourceBpyVertexId": 838,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              838,
+              841
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.308695568317026,
+          -0.5781496381140476,
+          1.181076786680193
+        ],
+        "sourceBpy": [
+          -0.30869540572166443,
+          -0.5781499147415161,
+          1.1810765266418457
+        ],
+        "delta": [
+          -1.625953615636e-07,
+          2.7662746848733377e-07,
+          2.6003834729948494e-07
+        ],
+        "normMeters": 4.1301325643368423e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::22",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.24994628905551508,
+      "actualBpySeconds": 0.24994629621505737,
+      "nativeClock": {
+        "inputSeconds": 0.24994629621505737,
+        "mixerTime": 0.24994629621505737,
+        "actionTime": 0.24994629621505737,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.574656037943821e-07,
+      "rmsMeters": 1.072509487672298e-07,
+      "sumSquaredDistances": 8.04618482502393e-11,
+      "maxAbsoluteComponentMeters": 3.254030371824257e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 856,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 856,
+        "sourceBpyVertexId": 856,
+        "nativeC": [
+          -0.16193874546435816,
+          0.03172695079562793,
+          1.3832837005130934
+        ],
+        "sourceBpy": [
+          -0.1619388312101364,
+          0.03172707557678223,
+          1.3832833766937256
+        ],
+        "delta": [
+          8.574577825548602e-08,
+          -1.2478115429814807e-07,
+          3.238193677645995e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              856,
+              858
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 877,
+        "sourceBpyVertexId": 877,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              877,
+              879
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556849602453,
+          -0.5790313952163001,
+          1.1917472952275217
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5790317058563232,
+          1.1917470693588257
+        ],
+        "delta": [
+          -1.0316971532642327e-07,
+          3.106400231489559e-07,
+          2.2586869596885606e-07
+        ],
+        "normMeters": 3.976906862892198e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::23",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.25,
+      "actualBpySeconds": 0.25,
+      "nativeClock": {
+        "inputSeconds": 0.25,
+        "mixerTime": 0.25,
+        "actionTime": 0.25,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.176310065611616e-07,
+      "rmsMeters": 9.831611605073803e-08,
+      "sumSquaredDistances": 6.761408043373881e-11,
+      "maxAbsoluteComponentMeters": 2.85623181550676e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3400,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1210,
+        "sourceBpyVertexId": 3344,
+        "nativeC": [
+          -0.3068100021056651,
+          0.07563675570078654,
+          1.351609873292554
+        ],
+        "sourceBpy": [
+          -0.3068101406097412,
+          0.07563674449920654,
+          1.3516095876693726
+        ],
+        "delta": [
+          1.3850407609705684e-07,
+          1.120157999690008e-08,
+          2.85623181550676e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3400,
+              3403
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3400,
+        "sourceBpyVertexId": 3344,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3400,
+              3403
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556849602753,
+          -0.579031402221325,
+          1.1917473919034713
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5790317058563232,
+          1.1917471885681152
+        ],
+        "delta": [
+          -1.0316971832402544e-07,
+          3.0363499825547535e-07,
+          2.0333535610816966e-07
+        ],
+        "normMeters": 3.797149852037676e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::24",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.2500537109444849,
+      "actualBpySeconds": 0.2500537037849426,
+      "nativeClock": {
+        "inputSeconds": 0.2500537037849426,
+        "mixerTime": 0.2500537037849426,
+        "actionTime": 0.2500537037849426,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.7997137638798535e-07,
+      "rmsMeters": 9.462211030122023e-08,
+      "sumSquaredDistances": 6.262863958620473e-11,
+      "maxAbsoluteComponentMeters": 2.500814182404554e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3990,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1800,
+        "sourceBpyVertexId": 3934,
+        "nativeC": [
+          -0.39751717244314433,
+          -0.584557769086156,
+          1.1127209643823144
+        ],
+        "sourceBpy": [
+          -0.3975170850753784,
+          -0.5845578908920288,
+          1.1127207279205322
+        ],
+        "delta": [
+          -8.73677659107841e-08,
+          1.2180587283250333e-07,
+          2.3646178215486202e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3990,
+              3992
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3932,
+        "sourceBpyVertexId": 3876,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3932,
+              3934
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3086955684960251,
+          -0.5790313963348385,
+          1.1917473106643952
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5790317058563232,
+          1.1917470693588257
+        ],
+        "delta": [
+          -1.0316971588153478e-07,
+          3.095214847759209e-07,
+          2.413055695260624e-07
+        ],
+        "normMeters": 4.058028064186651e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::25",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.2647058928714079,
+      "actualBpySeconds": 0.2647058963775635,
+      "nativeClock": {
+        "inputSeconds": 0.2647058963775635,
+        "mixerTime": 0.2647058963775635,
+        "actionTime": 0.2647058963775635,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.24084753076614e-07,
+      "rmsMeters": 9.05775757880105e-08,
+      "sumSquaredDistances": 5.738905916325133e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 974,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 974,
+        "sourceBpyVertexId": 972,
+        "nativeC": [
+          -0.3490874198674806,
+          -0.17703137291870275,
+          1.2054541612495568
+        ],
+        "sourceBpy": [
+          -0.34908753633499146,
+          -0.17703133821487427,
+          1.2054543495178223
+        ],
+        "delta": [
+          1.1646751085780949e-07,
+          -3.470382847758913e-08,
+          -1.8826826542195363e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              974,
+              977
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.308695568371407,
+          -0.5786370938017273,
+          1.1866476948363822
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5786373615264893,
+          1.1866474151611328
+        ],
+        "delta": [
+          -1.0304509778791271e-07,
+          2.6772476191538885e-07,
+          2.796752494038657e-07
+        ],
+        "normMeters": 4.006408434619299e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::26",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.2800000011920929,
+      "actualBpySeconds": 0.2800000111262004,
+      "nativeClock": {
+        "inputSeconds": 0.2800000111262004,
+        "mixerTime": 0.2800000111262004,
+        "actionTime": 0.2800000111262004,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.5622545554874885e-07,
+      "rmsMeters": 9.172561392277291e-08,
+      "sumSquaredDistances": 5.885304980531959e-11,
+      "maxAbsoluteComponentMeters": 2.37754988141603e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3431,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1241,
+        "sourceBpyVertexId": 3375,
+        "nativeC": [
+          -0.2416235224976415,
+          0.10202771208679917,
+          1.3648566000978226
+        ],
+        "sourceBpy": [
+          -0.24162359535694122,
+          0.1020277738571167,
+          1.3648563623428345
+        ],
+        "delta": [
+          7.285929973233074e-08,
+          -6.177031752763185e-08,
+          2.37754988141603e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3431,
+              3433
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3431,
+        "sourceBpyVertexId": 3375,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3431,
+              3433
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556835800127,
+          -0.5775330577698959,
+          1.1748353262194005
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5775333642959595,
+          1.174835205078125
+        ],
+        "delta": [
+          -1.0303169206693497e-07,
+          3.0652606353154255e-07,
+          1.21141275455372e-07
+        ],
+        "normMeters": 3.453244355867005e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::27",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.30000001192092896,
+      "actualBpySeconds": 0.30000001192092896,
+      "nativeClock": {
+        "inputSeconds": 0.30000001192092896,
+        "mixerTime": 0.30000001192092896,
+        "actionTime": 0.30000001192092896,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.660317388666184e-07,
+      "rmsMeters": 9.573328407595183e-08,
+      "sumSquaredDistances": 6.41082074513684e-11,
+      "maxAbsoluteComponentMeters": 2.3294365458781385e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3384,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1194,
+        "sourceBpyVertexId": 3328,
+        "nativeC": [
+          -0.17029362475527174,
+          0.03523600654975734,
+          1.3934463148904566
+        ],
+        "sourceBpy": [
+          -0.17029376327991486,
+          0.03523600101470947,
+          1.3934460878372192
+        ],
+        "delta": [
+          1.385246431173659e-07,
+          5.535047864491105e-09,
+          2.2705323732274962e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3384,
+              3387
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3396,
+        "sourceBpyVertexId": 3340,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3396,
+              3399
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556886671545,
+          -0.5758258157372403,
+          1.1604372700980459
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5758260488510132,
+          1.160436987876892
+        ],
+        "delta": [
+          -1.0354040624882543e-07,
+          2.3311377284063184e-07,
+          2.822211537800712e-07
+        ],
+        "normMeters": 3.8040955095149764e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::28",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.3099414086318575,
+      "actualBpySeconds": 0.3099414110183716,
+      "nativeClock": {
+        "inputSeconds": 0.3099414110183716,
+        "mixerTime": 0.3099414110183716,
+        "actionTime": 0.3099414110183716,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.71663321613509e-07,
+      "rmsMeters": 9.335442607363613e-08,
+      "sumSquaredDistances": 6.096176682842826e-11,
+      "maxAbsoluteComponentMeters": 2.6589016188793835e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3929,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1739,
+        "sourceBpyVertexId": 3873,
+        "nativeC": [
+          -0.27499969993125495,
+          -0.14848882793683016,
+          1.0703816688595222
+        ],
+        "sourceBpy": [
+          -0.2749996781349182,
+          -0.1484888792037964,
+          1.0703814029693604
+        ],
+        "delta": [
+          -2.1796336735491195e-08,
+          5.126696622781424e-08,
+          2.6589016188793835e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3929,
+              3931
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3929,
+        "sourceBpyVertexId": 3873,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3929,
+              3931
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3086955690145242,
+          -0.575488456974729,
+          1.157935214844455
+        ],
+        "sourceBpy": [
+          -0.3086954355239868,
+          -0.5754887461662292,
+          1.1579351425170898
+        ],
+        "delta": [
+          -1.334905374017481e-07,
+          2.8919150030226604e-07,
+          7.232736520812466e-08
+        ],
+        "normMeters": 3.2662316999997486e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::29",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.3100000023841858,
+      "actualBpySeconds": 0.3100000023841858,
+      "nativeClock": {
+        "inputSeconds": 0.3100000023841858,
+        "mixerTime": 0.3100000023841858,
+        "actionTime": 0.3100000023841858,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::30",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.3100585961365141,
+      "actualBpySeconds": 0.31005859375,
+      "nativeClock": {
+        "inputSeconds": 0.31005859375,
+        "mixerTime": 0.31005859375,
+        "actionTime": 0.31005859375,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836252318e-08,
+      "sumSquaredDistances": 5.704107893415704e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::31",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.33529413097045,
+      "actualBpySeconds": 0.33529412746429443,
+      "nativeClock": {
+        "inputSeconds": 0.33529412746429443,
+        "mixerTime": 0.33529412746429443,
+        "actionTime": 0.33529412746429443,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254835982918e-08,
+      "sumSquaredDistances": 5.704107893075361e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3086955690145302,
+          -0.5754884437223994,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822100925712e-07,
+          2.4283918509393487e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.3999766753060397e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::32",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.3449999988079071,
+      "actualBpySeconds": 0.3449999888737996,
+      "nativeClock": {
+        "inputSeconds": 0.3449999888737996,
+        "mixerTime": 0.3449999888737996,
+        "actionTime": 0.3449999888737996,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::33",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.3705882500199711,
+      "actualBpySeconds": 0.3705882628758748,
+      "nativeClock": {
+        "inputSeconds": 0.3705882628758748,
+        "mixerTime": 0.3705882628758748,
+        "actionTime": 0.3705882628758748,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::34",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.37993163586361334,
+      "actualBpySeconds": 0.37993164857228595,
+      "nativeClock": {
+        "inputSeconds": 0.37993164857228595,
+        "mixerTime": 0.37993164857228595,
+        "actionTime": 0.37993164857228595,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::35",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.3799999952316284,
+      "actualBpySeconds": 0.3799999952316284,
+      "nativeClock": {
+        "inputSeconds": 0.3799999952316284,
+        "mixerTime": 0.3799999952316284,
+        "actionTime": 0.3799999952316284,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 9.030254836186903e-08,
+      "sumSquaredDistances": 5.704107893333063e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.30869556901453027,
+          -0.5754884437223993,
+          1.1579351182860382
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.0368822106476827e-07,
+          2.428391852049572e-07,
+          2.1418752749191583e-07
+        ],
+        "normMeters": 3.399976676268294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::36",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.3800683545996435,
+      "actualBpySeconds": 0.3800683418909709,
+      "nativeClock": {
+        "inputSeconds": 0.3800683418909709,
+        "mixerTime": 0.3800683418909709,
+        "actionTime": 0.3800683418909709,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.688427860172281e-07,
+      "rmsMeters": 9.199522216419642e-08,
+      "sumSquaredDistances": 5.919953070277379e-11,
+      "maxAbsoluteComponentMeters": 2.4019703581679153e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3356,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1166,
+        "sourceBpyVertexId": 3300,
+        "nativeC": [
+          -0.2801631917139157,
+          0.06942976832746639,
+          1.2763508576057883
+        ],
+        "sourceBpy": [
+          -0.2801632881164551,
+          0.06942969560623169,
+          1.2763506174087524
+        ],
+        "delta": [
+          9.640253939569021e-08,
+          7.272123470070113e-08,
+          2.4019703581679153e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3356,
+              3359
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3356,
+        "sourceBpyVertexId": 3300,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3356,
+              3359
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.308695613493926,
+          -0.5754884065378781,
+          1.157934968109341
+        ],
+        "sourceBpy": [
+          -0.3086954653263092,
+          -0.5754886865615845,
+          1.1579349040985107
+        ],
+        "delta": [
+          -1.481676167869317e-07,
+          2.800237063338429e-07,
+          6.401083019191844e-08
+        ],
+        "normMeters": 3.2320938283892676e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::37",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.40588236906949215,
+      "actualBpySeconds": 0.4058823585510254,
+      "nativeClock": {
+        "inputSeconds": 0.4058823585510254,
+        "mixerTime": 0.4058823585510254,
+        "actionTime": 0.4058823585510254,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.3712818699404133e-07,
+      "rmsMeters": 9.154758892990016e-08,
+      "sumSquaredDistances": 5.862482246695146e-11,
+      "maxAbsoluteComponentMeters": 2.2540520894231975e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3412,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1222,
+        "sourceBpyVertexId": 3356,
+        "nativeC": [
+          -0.27516788902776723,
+          -0.026240399915988144,
+          1.4261097777886318
+        ],
+        "sourceBpy": [
+          -0.27516794204711914,
+          -0.02624034881591797,
+          1.4261095523834229
+        ],
+        "delta": [
+          5.30193519088229e-08,
+          -5.110007017528062e-08,
+          2.2540520894231975e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3412,
+              3415
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3412,
+        "sourceBpyVertexId": 3356,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3412,
+              3415
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.31455548034727443,
+          -0.5701795767067376,
+          1.1381113690200693
+        ],
+        "sourceBpy": [
+          -0.3145553767681122,
+          -0.57017982006073,
+          1.1381111145019531
+        ],
+        "delta": [
+          -1.0357916224723596e-07,
+          2.433539924018291e-07,
+          2.545181161384136e-07
+        ],
+        "normMeters": 3.6705487316257727e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::38",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.4411764881190132,
+      "actualBpySeconds": 0.4411764939626058,
+      "nativeClock": {
+        "inputSeconds": 0.4411764939626058,
+        "mixerTime": 0.4411764939626058,
+        "actionTime": 0.4411764939626058,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.576088969122721e-08,
+      "sumSquaredDistances": 5.144773675341274e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.337032459195818,
+          -0.5416141022232623,
+          1.0611171493828926
+        ],
+        "sourceBpy": [
+          -0.33703237771987915,
+          -0.5416143536567688,
+          1.0611169338226318
+        ],
+        "delta": [
+          -8.147593882901205e-08,
+          2.514335064596196e-07,
+          2.1556026075231216e-07
+        ],
+        "normMeters": 3.4106210987773666e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::39",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.4764706071685342,
+      "actualBpySeconds": 0.47647058963775635,
+      "nativeClock": {
+        "inputSeconds": 0.47647058963775635,
+        "mixerTime": 0.47647058963775635,
+        "actionTime": 0.47647058963775635,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.7585381722246796e-07,
+      "rmsMeters": 9.147687543629327e-08,
+      "sumSquaredDistances": 5.853429108341186e-11,
+      "maxAbsoluteComponentMeters": 2.3475712640497193e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3958,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1768,
+        "sourceBpyVertexId": 3902,
+        "nativeC": [
+          -0.23386626533583194,
+          -0.13484992249977978,
+          1.005029913101853
+        ],
+        "sourceBpy": [
+          -0.23386621475219727,
+          -0.13484978675842285,
+          1.0050296783447266
+        ],
+        "delta": [
+          -5.058363466980964e-08,
+          -1.357413569325061e-07,
+          2.3475712640497193e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3958,
+              3961
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3958,
+        "sourceBpyVertexId": 3902,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3958,
+              3961
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.36667906043932785,
+          -0.478773182688381,
+          0.9555185797085564
+        ],
+        "sourceBpy": [
+          -0.36667898297309875,
+          -0.4787733554840088,
+          0.955518364906311
+        ],
+        "delta": [
+          -7.746622909809986e-08,
+          1.7279562780636581e-07,
+          2.148022453241083e-07
+        ],
+        "normMeters": 2.863552867260421e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::40",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.49000000953674316,
+      "actualBpySeconds": 0.49000000953674316,
+      "nativeClock": {
+        "inputSeconds": 0.49000000953674316,
+        "mixerTime": 0.49000000953674316,
+        "actionTime": 0.49000000953674316,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.805836654420002e-08,
+      "sumSquaredDistances": 5.424116004943663e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.3775026115661453,
+          -0.4454490910074687,
+          0.9148616862920819
+        ],
+        "sourceBpy": [
+          -0.37750256061553955,
+          -0.44544926285743713,
+          0.9148614406585693
+        ],
+        "delta": [
+          -5.0950605734456644e-08,
+          1.71849968422233e-07,
+          2.456335125300413e-07
+        ],
+        "normMeters": 3.040792632674521e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::41",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.5117647262180552,
+      "actualBpySeconds": 0.5117647250493368,
+      "nativeClock": {
+        "inputSeconds": 0.5117647250493368,
+        "mixerTime": 0.5117647250493368,
+        "actionTime": 0.5117647250493368,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.463052155990339e-07,
+      "rmsMeters": 9.048281781308596e-08,
+      "sumSquaredDistances": 5.726904653417575e-11,
+      "maxAbsoluteComponentMeters": 2.4613889992863847e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3971,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1781,
+        "sourceBpyVertexId": 3915,
+        "nativeC": [
+          -0.45268178302940953,
+          -0.05893682213270196,
+          1.0249946194604331
+        ],
+        "sourceBpy": [
+          -0.4526817798614502,
+          -0.05893683061003685,
+          1.0249943733215332
+        ],
+        "delta": [
+          -3.1679593393008076e-09,
+          8.477334889622767e-09,
+          2.4613889992863847e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3971,
+              3973
+            ],
+            [
+              5779,
+              5779
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3971,
+        "sourceBpyVertexId": 3915,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3971,
+              3973
+            ],
+            [
+              5779,
+              5779
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.39227768520269946,
+          -0.3846382103836536,
+          0.8557502898890537
+        ],
+        "sourceBpy": [
+          -0.3922775685787201,
+          -0.38463830947875977,
+          0.8557499647140503
+        ],
+        "delta": [
+          -1.1662397936262892e-07,
+          9.909510617633899e-08,
+          3.25175003368372e-07
+        ],
+        "normMeters": 3.593880569052004e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::42",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.5470588452675763,
+      "actualBpySeconds": 0.5470588604609171,
+      "nativeClock": {
+        "inputSeconds": 0.5470588604609171,
+        "mixerTime": 0.5470588604609171,
+        "actionTime": 0.5470588604609171,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.246611197538987e-07,
+      "rmsMeters": 9.800271246883101e-08,
+      "sumSquaredDistances": 6.718369890048232e-11,
+      "maxAbsoluteComponentMeters": 2.89697026367719e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 3428,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1238,
+        "sourceBpyVertexId": 3372,
+        "nativeC": [
+          -0.19558390675089657,
+          0.06344934658065769,
+          1.4129126584714404
+        ],
+        "sourceBpy": [
+          -0.1955840289592743,
+          0.063449427485466,
+          1.412912368774414
+        ],
+        "delta": [
+          1.2220837772303206e-07,
+          -8.0904808311133e-08,
+          2.89697026367719e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              3428,
+              3430
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 3428,
+        "sourceBpyVertexId": 3372,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              3428,
+              3430
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.40705350108421473,
+          -0.28495990016982364,
+          0.7865056760397453
+        ],
+        "sourceBpy": [
+          -0.4070534110069275,
+          -0.2849600613117218,
+          0.786505401134491
+        ],
+        "delta": [
+          -9.007728724030883e-08,
+          1.611418981584123e-07,
+          2.749052543382646e-07
+        ],
+        "normMeters": 3.311397407159932e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::43",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.5823529643170974,
+      "actualBpySeconds": 0.5823529561360677,
+      "nativeClock": {
+        "inputSeconds": 0.5823529561360677,
+        "mixerTime": 0.5823529561360677,
+        "actionTime": 0.5823529561360677,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.718982739795664e-08,
+      "sumSquaredDistances": 5.3176451681789865e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4121238715384548,
+          -0.2178507848353017,
+          0.7536035864386544
+        ],
+        "sourceBpy": [
+          -0.41212373971939087,
+          -0.21785083413124084,
+          0.7536032199859619
+        ],
+        "delta": [
+          -1.3181906394210685e-07,
+          4.9295939136273503e-08,
+          3.664526925239997e-07
+        ],
+        "normMeters": 3.9254799845622634e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Shoot85::44",
+      "clipName": "Shoot",
+      "requestedSeconds": 0.6000000238418579,
+      "actualBpySeconds": 0.6000000238418579,
+      "nativeClock": {
+        "inputSeconds": 0.6000000238418579,
+        "mixerTime": 0.6000000238418579,
+        "actionTime": 0.6000000238418579,
+        "duration": 0.6000000238418579,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.665055846123728e-08,
+      "sumSquaredDistances": 5.252069337510187e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Fall::zero",
+      "clipName": "Fall",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.800000011920929,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.5191152021929475e-07,
+      "rmsMeters": 1.2953185599023763e-07,
+      "sumSquaredDistances": 1.1736561950534825e-10,
+      "maxAbsoluteComponentMeters": 3.4448682906251804e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 4008,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1818,
+        "sourceBpyVertexId": 3952,
+        "nativeC": [
+          -0.46571326207230657,
+          -0.15910369534864163,
+          0.7570720779615605
+        ],
+        "sourceBpy": [
+          -0.4657132029533386,
+          -0.15910373628139496,
+          0.7570717334747314
+        ],
+        "delta": [
+          -5.9118967943305734e-08,
+          4.0932753325728655e-08,
+          3.4448682906251804e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              4008,
+              4008
+            ],
+            [
+              6755,
+              6756
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 4008,
+        "sourceBpyVertexId": 3952,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              4008,
+              4008
+            ],
+            [
+              6755,
+              6756
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.5256647210684198,
+          -0.19417452745362007,
+          0.8052578177932719
+        ],
+        "sourceBpy": [
+          -0.5256646871566772,
+          -0.1941746175289154,
+          0.8052573800086975
+        ],
+        "delta": [
+          -3.391174252520557e-08,
+          9.00752953336692e-08,
+          4.377845743697151e-07
+        ],
+        "normMeters": 4.482397780949568e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Fall::half",
+      "clipName": "Fall",
+      "requestedSeconds": 0.40000001589457196,
+      "actualBpySeconds": 0.40000001589457196,
+      "nativeClock": {
+        "inputSeconds": 0.40000001589457196,
+        "mixerTime": 0.40000001589457196,
+        "actionTime": 0.40000001589457196,
+        "duration": 0.800000011920929,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.389088743441502e-07,
+      "rmsMeters": 1.3203931568280389e-07,
+      "sumSquaredDistances": 1.2195349429745207e-10,
+      "maxAbsoluteComponentMeters": 3.166075668303847e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 5696,
+        "primitive": 2,
+        "primitiveLocalOrdinal": 1682,
+        "sourceBpyVertexId": 5608,
+        "nativeC": [
+          0.45803445054297054,
+          -0.23228954358429016,
+          1.0941079390325914
+        ],
+        "sourceBpy": [
+          0.45803457498550415,
+          -0.23228949308395386,
+          1.0941076278686523
+        ],
+        "delta": [
+          -1.2444253361110214e-07,
+          -5.050033630160655e-08,
+          3.1116393905961104e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              5696,
+              5699
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5585,
+        "sourceBpyVertexId": 5497,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              5585,
+              5587
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.5380828086942238,
+          -0.20400827899605894,
+          0.8150754570177492
+        ],
+        "sourceBpy": [
+          -0.5380827188491821,
+          -0.20400835573673248,
+          0.8150750994682312
+        ],
+        "delta": [
+          -8.984504162867779e-08,
+          7.674067353802272e-08,
+          3.575495179930499e-07
+        ],
+        "normMeters": 3.765672852192428e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Fall::end",
+      "clipName": "Fall",
+      "requestedSeconds": 0.8000000317891439,
+      "actualBpySeconds": 0.8000000317891439,
+      "nativeClock": {
+        "inputSeconds": 0.8000000317891439,
+        "mixerTime": 0.8000000317891439,
+        "actionTime": 0.800000011920929,
+        "duration": 0.800000011920929,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.3697383558252856e-07,
+      "rmsMeters": 1.1653583044462484e-07,
+      "sumSquaredDistances": 9.499629544304136e-11,
+      "maxAbsoluteComponentMeters": 3.292005481547733e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 4008,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1818,
+        "sourceBpyVertexId": 3952,
+        "nativeC": [
+          -0.46571326505953725,
+          -0.1591036999332856,
+          0.7570720626752796
+        ],
+        "sourceBpy": [
+          -0.4657132029533386,
+          -0.15910373628139496,
+          0.7570717334747314
+        ],
+        "delta": [
+          -6.210619862834221e-08,
+          3.6348109355710534e-08,
+          3.292005481547733e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              4008,
+              4008
+            ],
+            [
+              6755,
+              6756
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 4008,
+        "sourceBpyVertexId": 3952,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              4008,
+              4008
+            ],
+            [
+              6755,
+              6756
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.5256647237555054,
+          -0.19417453234689575,
+          0.8052578033267039
+        ],
+        "sourceBpy": [
+          -0.5256646871566772,
+          -0.1941746175289154,
+          0.8052573800086975
+        ],
+        "delta": [
+          -3.659882819029292e-08,
+          8.518201966012384e-08,
+          4.2331800642614326e-07
+        ],
+        "normMeters": 4.333515723553851e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Land::zero",
+      "clipName": "Land",
+      "requestedSeconds": 0.0,
+      "actualBpySeconds": 0.0,
+      "nativeClock": {
+        "inputSeconds": 0,
+        "mixerTime": 0,
+        "actionTime": 0,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 3.584610840515908e-07,
+      "rmsMeters": 1.2871771003344304e-07,
+      "sumSquaredDistances": 1.158949008893934e-10,
+      "maxAbsoluteComponentMeters": 3.4692095896016184e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 4008,
+        "primitive": 1,
+        "primitiveLocalOrdinal": 1818,
+        "sourceBpyVertexId": 3952,
+        "nativeC": [
+          -0.46571326790604695,
+          -0.1591036736607698,
+          0.7570720803956904
+        ],
+        "sourceBpy": [
+          -0.4657132029533386,
+          -0.15910373628139496,
+          0.7570717334747314
+        ],
+        "delta": [
+          -6.495270832296285e-08,
+          6.262062515749456e-08,
+          3.4692095896016184e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              4008,
+              4008
+            ],
+            [
+              6755,
+              6756
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 4008,
+        "sourceBpyVertexId": 3952,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 3,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              4008,
+              4008
+            ],
+            [
+              6755,
+              6756
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.5256647269605519,
+          -0.1941745068673097,
+          0.8052578189726257
+        ],
+        "sourceBpy": [
+          -0.5256646871566772,
+          -0.1941746175289154,
+          0.8052573800086975
+        ],
+        "delta": [
+          -3.9803874640753634e-08,
+          1.1066160571227002e-07,
+          4.389639282065261e-07
+        ],
+        "normMeters": 4.5444435267889394e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Land::half",
+      "clipName": "Land",
+      "requestedSeconds": 0.30000001192092896,
+      "actualBpySeconds": 0.30000001192092896,
+      "nativeClock": {
+        "inputSeconds": 0.30000001192092896,
+        "mixerTime": 0.30000001192092896,
+        "actionTime": 0.30000001192092896,
+        "duration": 0.6000000238418579,
+        "paused": false,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.920056433581353e-07,
+      "rmsMeters": 1.1874164308750342e-07,
+      "sumSquaredDistances": 9.862654673282475e-11,
+      "maxAbsoluteComponentMeters": 2.69455687540443e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 734,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 734,
+        "sourceBpyVertexId": 734,
+        "nativeC": [
+          -0.26906919697441845,
+          0.081723778858261,
+          0.03500010724913469
+        ],
+        "sourceBpy": [
+          -0.26906895637512207,
+          0.08172376453876495,
+          0.0350002720952034
+        ],
+        "delta": [
+          -2.405992963749881e-07,
+          1.4319496047243696e-08,
+          -1.6484606871203233e-07
+        ],
+        "exactTies": {
+          "count": 4,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              734,
+              737
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 6469,
+        "sourceBpyVertexId": 6328,
+        "axisIndex": 2
+      },
+      "componentTies": {
+        "count": 5,
+        "rangesByAxis": {
+          "0": [],
+          "1": [],
+          "2": [
+            [
+              6469,
+              6473
+            ]
+          ]
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.47463462374599447,
+          -0.19760229997307244,
+          0.7486350270918691
+        ],
+        "sourceBpy": [
+          -0.47463464736938477,
+          -0.1976023018360138,
+          0.7486346960067749
+        ],
+        "delta": [
+          2.3623390299487568e-08,
+          1.862941356733927e-09,
+          3.310850942295218e-07
+        ],
+        "normMeters": 3.3193203331512294e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    },
+    {
+      "rowId": "Full91::Land::end",
+      "clipName": "Land",
+      "requestedSeconds": 0.6000000238418579,
+      "actualBpySeconds": 0.6000000238418579,
+      "nativeClock": {
+        "inputSeconds": 0.6000000238418579,
+        "mixerTime": 0.6000000238418579,
+        "actionTime": 0.6000000238418579,
+        "duration": 0.6000000238418579,
+        "paused": true,
+        "enabled": true,
+        "rawTimeScale": 1,
+        "cachedEffectiveTimeScale": 1,
+        "weight": 1,
+        "loop": 2200,
+        "clamp": true,
+        "oneSetTimeUpdate": true
+      },
+      "validExportedVertexPairs": 6995,
+      "maxDistanceMeters": 2.2167866722985022e-07,
+      "rmsMeters": 8.665055846123728e-08,
+      "sumSquaredDistances": 5.252069337510187e-11,
+      "maxAbsoluteComponentMeters": 2.142552393280539e-07,
+      "witness": {
+        "nativeGlobalOrdinal": 683,
+        "primitive": 0,
+        "primitiveLocalOrdinal": 683,
+        "sourceBpyVertexId": 683,
+        "nativeC": [
+          -0.1444571621082955,
+          -0.1858699803220332,
+          -2.90238679469709e-07
+        ],
+        "sourceBpy": [
+          -0.1444573551416397,
+          -0.1858699470758438,
+          -1.86439592653187e-07
+        ],
+        "delta": [
+          1.9303334419795704e-07,
+          -3.324618938482793e-08,
+          -1.0379908681652201e-07
+        ],
+        "exactTies": {
+          "count": 3,
+          "inclusiveNativeOrdinalRanges": [
+            [
+              683,
+              685
+            ]
+          ]
+        }
+      },
+      "componentWitness": {
+        "nativeGlobalOrdinal": 5367,
+        "sourceBpyVertexId": 5282,
+        "axisIndex": 0
+      },
+      "componentTies": {
+        "count": 4,
+        "rangesByAxis": {
+          "0": [
+            [
+              5367,
+              5370
+            ]
+          ],
+          "1": [],
+          "2": []
+        }
+      },
+      "muzzle": {
+        "nativeC": [
+          -0.4125883613540608,
+          -0.20797098630067318,
+          0.7495288420702675
+        ],
+        "sourceBpy": [
+          -0.4125882685184479,
+          -0.2079709768295288,
+          0.7495286464691162
+        ],
+        "delta": [
+          -9.283561291928422e-08,
+          -9.471144368777829e-09,
+          1.9560115127603694e-07
+        ],
+        "normMeters": 2.167209357267186e-07
+      },
+      "maximumDuplicateSourceIdCoordinateComponentGap": 0.0
+    }
+  ],
+  "poseParityAcceptance": "NOT_ESTABLISHED_NO_ART_OR_POSE_THRESHOLD",
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "profile": "Eleven clips with custom ID; not full runtime Kai acceptance",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "limits": [
+    "Finite nonuniform logical-grid statistic; collision counted twice; not time integration or75independent clip-clocks; Shoot45vsother3 sample weighting.",
+    "No fullcurve/C1/targetaim/socketdirection/PBR/contact/performance/runtime/art/human acceptance.",
+    "RebuiltGLBbyteidentitynotclaimed; readonlyverificationusesexactfrozenasset."
+  ],
+  "perClip": {
+    "Pose_Check": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 2.5892083390046405e-07,
+      "maximumPerRowRmsMeters": 1.1308090106954953e-07,
+      "pooledRmsMeters": 9.601368465856557e-08,
+      "pooledSumSquared": 1.9345290106137815e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 4.168814305501517e-07
+    },
+    "Run": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 5.531040782972739e-07,
+      "maximumPerRowRmsMeters": 1.7927086665447124e-07,
+      "pooledRmsMeters": 1.728104741247123e-07,
+      "pooledSumSquared": 6.26684707411857e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 2.502542380837355e-07
+    },
+    "Jump": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 5.811584294973445e-07,
+      "maximumPerRowRmsMeters": 2.120567950654695e-07,
+      "pooledRmsMeters": 1.5904786452432728e-07,
+      "pooledSumSquared": 5.308412440565778e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 6.304871093782708e-07
+    },
+    "Dash": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 4.181338949307616e-07,
+      "maximumPerRowRmsMeters": 1.7820140700586868e-07,
+      "pooledRmsMeters": 1.5352493793080472e-07,
+      "pooledSumSquared": 4.946144893013063e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 4.0066017412314587e-07
+    },
+    "DashToIdle": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 4.181338949307616e-07,
+      "maximumPerRowRmsMeters": 1.773292388735054e-07,
+      "pooledRmsMeters": 1.2988605131377941e-07,
+      "pooledSumSquared": 3.5402505704871225e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 4.0066017412314587e-07
+    },
+    "Idle": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 2.7039290913721906e-07,
+      "maximumPerRowRmsMeters": 1.106799348193186e-07,
+      "pooledRmsMeters": 9.533569904098047e-08,
+      "pooledSumSquared": 1.90730472311606e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 2.167209357267186e-07
+    },
+    "DashToFall": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 4.65029851998368e-07,
+      "maximumPerRowRmsMeters": 1.786066864363862e-07,
+      "pooledRmsMeters": 1.6713189992403303e-07,
+      "pooledSumSquared": 5.861755153369736e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 4.7663378819359587e-07
+    },
+    "AirLand": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 4.65029851998368e-07,
+      "maximumPerRowRmsMeters": 1.786066864363862e-07,
+      "pooledRmsMeters": 1.3877197195615315e-07,
+      "pooledSumSquared": 4.0412199930957743e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 4.7663378819359587e-07
+    },
+    "Shoot": {
+      "logicalRows": 45,
+      "maxDistanceMeters": 3.574656037943821e-07,
+      "maximumPerRowRmsMeters": 1.072509487672298e-07,
+      "pooledRmsMeters": 9.107962830697913e-08,
+      "pooledSumSquared": 2.6112156009434837e-09,
+      "pooledDenominator": 314775,
+      "maximumMuzzleNormMeters": 4.1301325643368423e-07
+    },
+    "Fall": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 3.5191152021929475e-07,
+      "maximumPerRowRmsMeters": 1.3203931568280389e-07,
+      "pooledRmsMeters": 1.2621870223237807e-07,
+      "pooledSumSquared": 3.3431540924584167e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 4.482397780949568e-07
+    },
+    "Land": {
+      "logicalRows": 3,
+      "maxDistanceMeters": 3.584610840515908e-07,
+      "maximumPerRowRmsMeters": 1.2871771003344304e-07,
+      "pooledRmsMeters": 1.1280683484171498e-07,
+      "pooledSumSquared": 2.6704214099732004e-10,
+      "pooledDenominator": 20985,
+      "maximumMuzzleNormMeters": 4.5444435267889394e-07
+    }
+  },
+  "task": "ST-22-91",
+  "role": "guarded"
+}

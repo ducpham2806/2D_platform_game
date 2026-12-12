@@ -1949,6 +1949,25 @@
       "data": {
         "path": "05-Assets/prototype-3d/review/kai-unit-k/export-animation-policy/README.md"
       }
+    },
+    {
+      "id": "unit-k-full91-qa",
+      "type": "file",
+      "title": "ST91 · full action bundle · finite QA/DRAFT",
+      "description": "One export/11clips;75rows/74clip-clocks,guarded vertex max0.581µm. Two readonly runs/ten reports exact. Five new sign-boundary interiors NOT_VERIFIED; no independent/art/runtime approval.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-91/README.md"
+      }
+    },
+    {
+      "id": "unit-k-full91-artifact",
+      "type": "file",
+      "title": "Unit-K full action bundle study · raw+guarded DRAFT",
+      "description": "Raw27cb377f…/guardfb11fe45…,818980bytes each. Eleven named clips,13joints/6materials/debug IDs. Experimental sign guard, no production consumer/G1 acceptance.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/full-animation-bundle-study",
+        "directory": true
+      }
     }
   ],
   "edges": []

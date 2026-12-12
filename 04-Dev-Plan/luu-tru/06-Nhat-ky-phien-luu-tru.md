@@ -4,6 +4,22 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-12: Lượt giờ · ST-22-88 Shoot GLB diagnostic
+
+- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `35b4adb`; Git sạch/fetch0:0, root-only; plan `0ac0fab` trước export, PR18 DRAFT.
+- **Mục tiêu/OWR:** một GLB Shoot-only chẩn đoán riêng; serial method/implementation/self-QA trong root. Independent review NOT_VERIFIED vì workspace-agent credit, không retry/thay agent/refill/purchase.
+- **Đã làm:** probe memory-only vertex ID6832/triangles3626 và rollback; một actual export446136bytes/SHA b097c109…, không SaveAs/overwrite nguồn.
+- **Cấu trúc đạt:**6995 exported corners phủ đủ6832 IDs,3626triangles/13joints/6materials/weights exact; 37STEP+2CUBICSPLINE, chỉ Shoot.
+- **Parity NEEDS WORK:**45logicalrows/44actualclocks, vertex max1,341719566m (row03), max-row RMS0,182725874m (row40), pooledRMS0,047395418m/314775pairs; Muzzle max1,261706748m.
+- **Bảo toàn:**45source Bpy rows/clocks/Muzzle exact86; full authoring/12actions/IDs/refs cleanup đạt;3793oldtrackedpaths giữ, nguồn/runtime không đổi.
+- **Tái lập:**hai root readonly runs/5JSON trùng byte, creator metric report exact; tự kiểm không là review độc lập. Hai ảnh actual r170/Chromium chỉ technical visibility.
+- **Lỗi harness:**hai readonly calls lỗi settings NameError sau cleanup; sửa report init và thêm selection readback assertion. Creator code/raw receipts giữ nguyên, không claim full creator rerun/selection assertion hồi tố.
+- **Quan sát:**Arm.R raw quaternion adjacent dots âm ở segments0/6, tangents vẫn0; chưa cô lập nguyên nhân. Không flip/normalize/tune flags/re-export.
+- **Artifact:**cách ly DRAFT NEEDS WORK trong shoot-glb-roundtrip-study; không fullKai/runtime/art acceptance,0human approvals/G1 mở.
+- **Canvas:**chỉ append2file refs,3boards/128assets/205motionnodes; oldnodes/assets/jobs/index/edges/layout giữ; ST85 archive nguyên nội dung.
+- **Kiểm tra:**895tests/78files,lint/build/original5GLBgate đạt; format/docs0cảnhbáo/native OhMyGame project-preview-canvas đạt. Không CI/gameplay playtest mới/human/art/G1 acceptance.
+- **File chính:**QA88/Story88/GLB diagnostic/provenance/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký.
+- **Chặn/tiếp:**agent credit; provider login/credit/jobs NOT_VERIFIED, không generation/uncertain retry/mua gói. Predeclare sign-continuity counterfactual trên bản sao frozen b097c109…; review độc lập/full asset contract/hai phòng trước runtime.
 ## 2026-12-11: Lượt giờ · ST-22-87 clip mapping/export preflight
 
 - **Nhánh/nền:** `feat/ohmygame-studio-integration`, `344e8e2`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.

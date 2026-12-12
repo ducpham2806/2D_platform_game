@@ -1,0 +1,10 @@
+{
+  "status": "PASS_DRAFT_INTEGRATION",
+  "protectedFiles": 3995,
+  "signBits": 2520,
+  "checks": 9,
+  "openIntervals": 5,
+  "independentReview": "NOT_VERIFIED",
+  "runtimeEligible": false,
+  "G1": "OPEN"
+}

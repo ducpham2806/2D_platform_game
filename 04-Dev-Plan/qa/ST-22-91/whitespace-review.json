@@ -1,0 +1,11 @@
+{
+  "exactRawOutputExceptions": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-91/checks/build.txt",
+      "lines": [
+        27
+      ],
+      "sha256": "51c5be4e1dd8780a2c5bb10a2618fb19926a735abd4f1914f8034603de8edaa9"
+    }
+  ]
+}

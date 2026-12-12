@@ -25,6 +25,21 @@ Mẫu:
 
 ---
 
+## 2026-12-12: Lượt giờ · ST-22-91 full action bundle study
+
+- Nhánh `feat/ohmygame-studio-integration` bắt đầu sạch tại `5121bd4`. Kế hoạch `f39dd86` được chốt trước khi xuất. PR #18 vẫn là bản nháp.
+- Em kiểm tra bộ lọc trong bộ nhớ, giữ 11 bản sao và loại 12 action nguồn. Dữ liệu trở về trạng thái ban đầu sau khi dọn.
+- Blender xuất một GLB đủ 11 clip, dùng Shoot ZeroTangent. Em tạo thêm một bản thử đổi dấu quaternion. Không lưu lại nguồn hoặc xuất lần hai.
+- Hai bản giữ 6.995 đỉnh xuất tương ứng 6.832 ID nguồn, 3.626 tam giác, 13 khớp và 6 vật liệu. Bản thử đổi 2.520 bit dấu trên 210 khóa của 4 kênh.
+- Trên 75 dòng ở 74 thời điểm phân theo clip, sai số đỉnh lớn nhất giảm từ 1,342 m xuống 0,581 µm. Sai số vị trí Muzzle lớn nhất của bản thử là 0,630 µm.
+- Shoot có 45 dòng. Mỗi clip khác chỉ đo đầu, giữa và cuối. Năm khoảng đổi dấu trong Jump, Land và Pose_Check chưa được đo bên trong.
+- Hai lượt chỉ đọc khớp 10 báo cáo. Ba ảnh Three r170 cho thấy tư thế Shoot, Run và Land. Cả hai GLB vẫn là bản nháp.
+- Canvas thêm 2 tham chiếu, tổng cộng 211 nút trên 3 bảng và 128 asset. Giữ nguyên runtime, VFX, nguồn và 3.995 tệp được bảo vệ. Đã lưu trữ nguyên mục ST-22-88.
+- Đạt 895 kiểm thử game, 15 kiểm thử animation, 17 kiểm thử asset, lint, format, build, kiểm tra 5 GLB hiện hành, tài liệu và bộ kiểm tra OhMyGame.
+- OWR thực hiện tuần tự và tự kiểm tra. Review độc lập ST-22-89 đến 91 còn chờ xác nhận credit. Catalog cục bộ không kết nối được. Không gửi job hay mua gói.
+- [Hồ sơ QA](qa/ST-22-91/README.md) và [hai GLB nháp](../05-Assets/prototype-3d/review/kai-unit-k/full-animation-bundle-study/README.md) lưu kết quả và giới hạn.
+- Tiếp theo, chốt mẫu giữa và sát biên cho năm khoảng còn thiếu, rồi đo chỉ đọc. Còn phải kiểm rig, socket, controller, VFX, hai phòng, art và G1 trước khi tích hợp.
+
 ## 2026-12-12: Lượt giờ · ST-22-90 animation export preflight
 
 - **Nhánh/nền:** `feat/ohmygame-studio-integration`, `4988f5b`; Git sạch/fetch0:0/root-only; plan `8180464` trước implementation, PR18 DRAFT.
@@ -58,20 +73,3 @@ Mẫu:
 - **Kiểm tra:**895tests/78files,lint/build/original5GLBgate đạt; format/docs0cảnhbáo/native OhMyGame project-preview-canvas đạt; không CI/gameplay playtest mới/G1 acceptance.
 - **File chính:**QA89/Story89/sign-only GLB/provenance/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký. Không sửa artifact88 hoặc ghi đè lịch sử NEEDS WORK.
 - **Chặn/tiếp:**review độc lập do agent credit; provider login/credit/jobs NOT_VERIFIED, không generation/uncertain retry/mua gói. Review frozen89/chốt export sign policy/fullKai bundle riêng, asset contract/hai phòng/art/G1 trước runtime.
-
-## 2026-12-12: Lượt giờ · ST-22-88 Shoot GLB diagnostic
-
-- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `35b4adb`; Git sạch/fetch0:0, root-only; plan `0ac0fab` trước export, PR18 DRAFT.
-- **Mục tiêu/OWR:** một GLB Shoot-only chẩn đoán riêng; serial method/implementation/self-QA trong root. Independent review NOT_VERIFIED vì workspace-agent credit, không retry/thay agent/refill/purchase.
-- **Đã làm:** probe memory-only vertex ID6832/triangles3626 và rollback; một actual export446136bytes/SHA b097c109…, không SaveAs/overwrite nguồn.
-- **Cấu trúc đạt:**6995 exported corners phủ đủ6832 IDs,3626triangles/13joints/6materials/weights exact; 37STEP+2CUBICSPLINE, chỉ Shoot.
-- **Parity NEEDS WORK:**45logicalrows/44actualclocks, vertex max1,341719566m (row03), max-row RMS0,182725874m (row40), pooledRMS0,047395418m/314775pairs; Muzzle max1,261706748m.
-- **Bảo toàn:**45source Bpy rows/clocks/Muzzle exact86; full authoring/12actions/IDs/refs cleanup đạt;3793oldtrackedpaths giữ, nguồn/runtime không đổi.
-- **Tái lập:**hai root readonly runs/5JSON trùng byte, creator metric report exact; tự kiểm không là review độc lập. Hai ảnh actual r170/Chromium chỉ technical visibility.
-- **Lỗi harness:**hai readonly calls lỗi settings NameError sau cleanup; sửa report init và thêm selection readback assertion. Creator code/raw receipts giữ nguyên, không claim full creator rerun/selection assertion hồi tố.
-- **Quan sát:**Arm.R raw quaternion adjacent dots âm ở segments0/6, tangents vẫn0; chưa cô lập nguyên nhân. Không flip/normalize/tune flags/re-export.
-- **Artifact:**cách ly DRAFT NEEDS WORK trong shoot-glb-roundtrip-study; không fullKai/runtime/art acceptance,0human approvals/G1 mở.
-- **Canvas:**chỉ append2file refs,3boards/128assets/205motionnodes; oldnodes/assets/jobs/index/edges/layout giữ; ST85 archive nguyên nội dung.
-- **Kiểm tra:**895tests/78files,lint/build/original5GLBgate đạt; format/docs0cảnhbáo/native OhMyGame project-preview-canvas đạt. Không CI/gameplay playtest mới/human/art/G1 acceptance.
-- **File chính:**QA88/Story88/GLB diagnostic/provenance/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký.
-- **Chặn/tiếp:**agent credit; provider login/credit/jobs NOT_VERIFIED, không generation/uncertain retry/mua gói. Predeclare sign-continuity counterfactual trên bản sao frozen b097c109…; review độc lập/full asset contract/hai phòng trước runtime.

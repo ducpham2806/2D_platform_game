@@ -1,0 +1,6 @@
+WARN (bpy.rna): ./source/blender/python/intern/bpy_rna.cc:1367 pyrna_enum_to_py: current value '0' matches no enum in 'View3DShading', '(null)', 'wireframe_color_type'
+WARN (bpy.rna): ./source/blender/python/intern/bpy_rna.cc:1367 pyrna_enum_to_py: current value '0' matches no enum in 'View3DShading', '(null)', 'wireframe_color_type'
+Blender 4.3.2
+Read blend: "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend"
+
+Blender quit
