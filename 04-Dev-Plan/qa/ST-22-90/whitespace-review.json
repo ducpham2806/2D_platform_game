@@ -1,0 +1,20 @@
+{
+  "status": "PRESERVE_EXACT_RAW_VITE_AND_NATIVE_ERROR_OUTPUTS",
+  "exactExceptions": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-90/checks/build.txt",
+      "sha256": "16d681ae1ead0c1d234a09f6f46cc0b88b20ce3ae0ba8cda4d77afead7aebea4",
+      "lines": [
+        27
+      ]
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-90/history/initial-studio-check.txt",
+      "sha256": "3535c5fc0be0fbf4592ff33c773912a700876f7adee534233c9f88aed64cbb7c",
+      "lines": [
+        9
+      ]
+    }
+  ],
+  "allOtherAuthoredDiffCheckRequired": true
+}

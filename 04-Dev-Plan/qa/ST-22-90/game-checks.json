@@ -1,0 +1,110 @@
+{
+  "gameTests": 895,
+  "gameTestFiles": 78,
+  "newAnimationNodeTests": 15,
+  "existingAssetNodeTests": 17,
+  "finalChecks": [
+    {
+      "name": "test",
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "log": "checks/test.txt"
+    },
+    {
+      "name": "animation-test",
+      "argv": [
+        "npm",
+        "run",
+        "assets:animation-test"
+      ],
+      "exitCode": 0,
+      "log": "checks/animation-test.txt"
+    },
+    {
+      "name": "assets-test",
+      "argv": [
+        "npm",
+        "run",
+        "assets-test"
+      ],
+      "exitCode": 0,
+      "log": "checks/assets-test.txt"
+    },
+    {
+      "name": "lint",
+      "argv": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "log": "checks/lint.txt"
+    },
+    {
+      "name": "build",
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "log": "checks/build.txt"
+    },
+    {
+      "name": "assets-check",
+      "argv": [
+        "npm",
+        "run",
+        "assets-check"
+      ],
+      "exitCode": 0,
+      "log": "checks/assets-check.txt"
+    },
+    {
+      "name": "format",
+      "argv": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "exitCode": 0,
+      "log": "checks/format.txt"
+    },
+    {
+      "name": "docs",
+      "argv": [
+        "npm",
+        "run",
+        "docs-check"
+      ],
+      "exitCode": 0,
+      "log": "checks/docs.txt"
+    },
+    {
+      "name": "studio",
+      "argv": [
+        "npm",
+        "run",
+        "studio:check",
+        "--",
+        "/workspace/work/ohmygame"
+      ],
+      "exitCode": 0,
+      "log": "checks/studio.txt"
+    }
+  ],
+  "allFinalExitCodes": 0,
+  "initialStudioFailure": {
+    "exitCode": 1,
+    "log": "history/initial-studio-check.txt",
+    "cause": "QA file reference existed before README creation; final native validator passes"
+  },
+  "initialTestSetupFailure": "history/initial-test-launch.txt; incorrect cwd/file creation path before valid tests",
+  "docsWarnings": 0,
+  "nativePinnedOhMyGame": "PASS_PROJECT_PREVIEW_CANVAS",
+  "existingFiveGLBAssetGate": "PASS_UNCHANGED_NOT_NEW_DIAGNOSTIC_ACCEPTANCE",
+  "CIPlaytestVisualApproval": "NOT_ASSERTED_NO_PLAYER_FLOW_CHANGE"
+}

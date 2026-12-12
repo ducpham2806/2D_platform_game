@@ -1931,6 +1931,24 @@
         "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-sign-continuity-study",
         "directory": true
       }
+    },
+    {
+      "id": "unit-k-animation90-qa",
+      "type": "file",
+      "title": "ST90 · read-only animation preflight · QA",
+      "description": "15Node tests; ST88 two CUBIC sign findings, ST89 sign clear but six Kai names missing. Five actual GLB cases/two runs/sixJSON exact. Root self-QA, independent review NOT_VERIFIED.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-90/README.md"
+      }
+    },
+    {
+      "id": "unit-k-animation90-policy",
+      "type": "file",
+      "title": "Kai animation export preflight policy · DRAFT",
+      "description": "CLI stdout-only: CUBIC key sign/shape/time and optional manifest clip-name coverage. No repair/export/runtime/art/G1 approval.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/export-animation-policy/README.md"
+      }
     }
   ],
   "edges": []

@@ -25,6 +25,23 @@ Mẫu:
 
 ---
 
+## 2026-12-12: Lượt giờ · ST-22-90 animation export preflight
+
+- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `4988f5b`; Git sạch/fetch0:0/root-only; plan `8180464` trước implementation, PR18 DRAFT.
+- **Mục tiêu/OWR:** công cụ kiểm export chỉ đọc; serial root method/implementation/self-QA. Independent review89/90 NOT_VERIFIED do agent credit, không retry/thay agent/refill/purchase.
+- **Đã làm:** CLI `assets:animation-check FILE [--require-kai-clips]`, lib/test và npm commands; stdout JSON/exit0/1/2, không --out hoặc sửa asset.
+- **Data/policy:** reused protected GLB parser; shape/count/type/time/refs/duplicate bindings/nonzero keys. Chỉ CUBIC rotation middle values dot<0 được báo; không nhầm tangent/signed-zero/LINEAR/STEP, không auto-normalize/repair.
+- **Tên clip:** optional đọc7Kai names từ manifest, cho clip phụ; norm deviation báo số/không tolerance. PASS hẹp không là full rig/socket/Khronos/quality contract.
+- **Regression thật:** ST88→2Arm.R findings; ST89 sign PASS nhưng thiếu6clip khi yêu cầu Kai names; original11/shippedKai PASS hẹp, không hồi tố art/parity approval.
+- **Tái lập:**2freshCLI passes/5realcases/6JSON byteexact, input hash nguyên;15Node tests mới và existing asset tests đạt. Root không là reviewer độc lập.
+- **Lỗi setup:**lần tạo/launch test đầu sai cwd/testfile chưa có; initialcanvas check trước QAREADME tồn tại. Sửa đường dẫn/hoàn tất README, final15tests/nativecheck đạt; logs giữ, không product/source asset mutation.
+- **Bảo toàn:**3948othertrackedpaths gồm immutableplan, oldQA89/candidate/source/productionGLB/manifest/lock/runtime/VFX giữ;0export/sourceSave/provider generation.
+- **Canvas:**append2QA/policy refs,3boards/128assets/209motionnodes; oldnodes/assets/jobs/index/edges/layout giữ, ST87 archive nguyên nội dung.
+- **Kiểm tra:**895tests/78files,15animation tests,existingasset tests,lint/build/5GLBgate đạt; format/docs0cảnhbáo/native OhMyGame project-preview-canvas cuối đều đạt; không CI/newgameplay/UI/visual playtest/G1 acceptance.
+- **File chính:**3scripts/package/README/policy/QA90/Story90/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký; không dependency hoặc engine upgrade.
+- **Chặn:**agent credit; localmodelcatalog/provider login/credit/jobs NOT_VERIFIED, không activation/uncertain retry/refill/mua gói. Model/art DRAFT,0human approvals/G1 mở.
+- **Tiếp:**review độc lập frozen89/preflight khi có credit; predeclare full Kai bundle/export sign policy riêng, rồi full asset contract/hai phòng/art/G1 trước runtime.
+
 ## 2026-12-12: Lượt giờ · ST-22-89 Shoot sign-only counterfactual
 
 - **Nhánh/nền:** `feat/ohmygame-studio-integration`, `be2e7d9`; Git sạch/fetch0:0/root-only; plan `8d5d068` trước asset write, PR18 DRAFT.
@@ -58,20 +75,3 @@ Mẫu:
 - **Kiểm tra:**895tests/78files,lint/build/original5GLBgate đạt; format/docs0cảnhbáo/native OhMyGame project-preview-canvas đạt. Không CI/gameplay playtest mới/human/art/G1 acceptance.
 - **File chính:**QA88/Story88/GLB diagnostic/provenance/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký.
 - **Chặn/tiếp:**agent credit; provider login/credit/jobs NOT_VERIFIED, không generation/uncertain retry/mua gói. Predeclare sign-continuity counterfactual trên bản sao frozen b097c109…; review độc lập/full asset contract/hai phòng trước runtime.
-
-## 2026-12-11: Lượt giờ · ST-22-87 clip mapping/export preflight
-
-- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `344e8e2`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.
-- **Mục tiêu:** chuẩn bị clipmap/exportGLB từ candidate86; thu hẹp về readonlypreflight khi Worker bịcreditblock.
-- **OWR/chặn:** export_worker87 lỗi “Your workspace is out of credits. Ask your workspace owner to refill in order to continue.”; dir trống/khônghandoff. Khôngretry/thayagent/refill/purchase; independentreview NOT_VERIFIED.
-- **Đã làm:** explicit11clipmaprows, selectedShoot→persistedDraftAction; originalShoot không chọn/không sửa,10mappingrows cho fullbundle tươnglai.
-- **Preflight:**19proposedRNAoptions được kiểm type/enum bằng actualBlender4.3.2/exporter4.3.47; ACTIVE_ACTIONS/mergednameShoot chưaápdụng, newaction vẫnunassigned.
-- **Kết quả:**2freshreadonlyruns/5JSONbyteexact;12action fingerprints/context/fakeuser/rawusers1/zeroRefs exact86;3751othertrackedfiles/sourcecandidate/glb nguyên.
-- **Self-review:**rootASTboundary/sourcepreservation/staticcodechecks+tái lập; không gọi root làindependentreviewer, không artifact/export/parityapproval.
-- **Lỗi harness:**StringProperty.is_array vàdynamicexport_format enumcallback; sửa metadatareadout trướcfreeze, khôngsource/action/frame/export mutation.
-- **Chưa làm:**0export/SaveAs/pose/actionassignment; vertexcorrespondence,interpolation,roundtrip/fullKaiassetcontract/hai phòng chờ review/predeclare riêng.
-- **Canvas:**append1QAfilenode,3boards/128assets/203motionnodes;oldnodes/assets/jobs/index/edges/layout/viewport nguyên.
-- **Kiểm tra:**895tests/78files,lint/build/assets đạt; format/docs0warnings/nativeOhMyGameproject-preview-canvas đạt; không CI/newgameplayUIplaytest/human/art/G1.
-- **File chính:**QA87/preflight/clipmap/settings/README/Story87/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký; ST84archive nguyên nộidung.
-- **Provider:**catalogcurl7/HTTP000,Tripo login/credit/jobs NOT_VERIFIED; khôngactivation/generation/uncertainjobretry/refill/purchase.
-- **Tiếp:**reviewđộc lập mapping/options/correspondence trướcpredeclare mộtShootGLBnháp/roundtrip; candidate/model/art DRAFT,0humanapprovals,G1 mở.

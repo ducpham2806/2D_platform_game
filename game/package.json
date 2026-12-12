@@ -26,7 +26,9 @@
     "route": "node scripts/route-check.mjs",
     "assets-check": "node scripts/asset-check.mjs",
     "assets-test": "node --test scripts/asset-check.test.mjs",
-    "studio:check": "node scripts/ohmygame-check.mjs"
+    "studio:check": "node scripts/ohmygame-check.mjs",
+    "assets:animation-check": "node scripts/asset-animation-check.mjs",
+    "assets:animation-test": "node --test scripts/asset-animation-check.test.mjs"
   },
   "dependencies": {
     "three": "^0.170.0"

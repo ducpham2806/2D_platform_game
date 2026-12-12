@@ -4,6 +4,22 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-11: Lượt giờ · ST-22-87 clip mapping/export preflight
+
+- **Nhánh/nền:** `feat/ohmygame-studio-integration`, `344e8e2`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.
+- **Mục tiêu:** chuẩn bị clipmap/exportGLB từ candidate86; thu hẹp về readonlypreflight khi Worker bịcreditblock.
+- **OWR/chặn:** export_worker87 lỗi “Your workspace is out of credits. Ask your workspace owner to refill in order to continue.”; dir trống/khônghandoff. Khôngretry/thayagent/refill/purchase; independentreview NOT_VERIFIED.
+- **Đã làm:** explicit11clipmaprows, selectedShoot→persistedDraftAction; originalShoot không chọn/không sửa,10mappingrows cho fullbundle tươnglai.
+- **Preflight:**19proposedRNAoptions được kiểm type/enum bằng actualBlender4.3.2/exporter4.3.47; ACTIVE_ACTIONS/mergednameShoot chưaápdụng, newaction vẫnunassigned.
+- **Kết quả:**2freshreadonlyruns/5JSONbyteexact;12action fingerprints/context/fakeuser/rawusers1/zeroRefs exact86;3751othertrackedfiles/sourcecandidate/glb nguyên.
+- **Self-review:**rootASTboundary/sourcepreservation/staticcodechecks+tái lập; không gọi root làindependentreviewer, không artifact/export/parityapproval.
+- **Lỗi harness:**StringProperty.is_array vàdynamicexport_format enumcallback; sửa metadatareadout trướcfreeze, khôngsource/action/frame/export mutation.
+- **Chưa làm:**0export/SaveAs/pose/actionassignment; vertexcorrespondence,interpolation,roundtrip/fullKaiassetcontract/hai phòng chờ review/predeclare riêng.
+- **Canvas:**append1QAfilenode,3boards/128assets/203motionnodes;oldnodes/assets/jobs/index/edges/layout/viewport nguyên.
+- **Kiểm tra:**895tests/78files,lint/build/assets đạt; format/docs0warnings/nativeOhMyGameproject-preview-canvas đạt; không CI/newgameplayUIplaytest/human/art/G1.
+- **File chính:**QA87/preflight/clipmap/settings/README/Story87/start/plan/CONTEXT/canonical/sourceindex/canvas/nhật ký; ST84archive nguyên nộidung.
+- **Provider:**catalogcurl7/HTTP000,Tripo login/credit/jobs NOT_VERIFIED; khôngactivation/generation/uncertainjobretry/refill/purchase.
+- **Tiếp:**reviewđộc lập mapping/options/correspondence trướcpredeclare mộtShootGLBnháp/roundtrip; candidate/model/art DRAFT,0humanapprovals,G1 mở.
 ## 2026-12-11: Lượt giờ · ST-22-86 persisted Shoot candidate
 
 - **Nhánh/nền:** `feat/ohmygame-studio-integration`, `b80c65a`; Git sạch/fetch0:0, root-only trước phân công; PR18 DRAFT.

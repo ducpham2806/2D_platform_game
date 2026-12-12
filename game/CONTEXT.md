@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST89](../04-Dev-Plan/qa/ST-22-89/README.md): sign-only GLB copy6134a5ea… khác72byte với88, vertex max1,342m→0,357µm/Muzzle0,331µm trên45rows/44clocks; baseline/source exact, hai readonly runs/10JSON byteexact. Không re-export/đổi nguồn/runtime; chỉ bounded contribution, chưa exporter root mechanism/fullcurve/art/G1. OWR serial root/independent review NOT_VERIFIED do credit. Tiếp theo review frozen89/export sign policy/fullKai riêng, asset contract/hai phòng trước runtime. FinalfullcreateCLI86 chưa rerun.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST90](../04-Dev-Plan/qa/ST-22-90/README.md) thêm `assets:animation-check`/`assets:animation-test`: chỉ đọc CUBIC rotation sign/shape/time và optional Kai clip names từ manifest. ST88 báo2đoạn, ST89 sign PASS nhưng thiếu6clip; original11/shippedKai PASS hẹp.15Node tests,hai lượt6JSON exact; nguồn/runtime giữ,không export/repair. OWR serial root/independent review89/90 NOT_VERIFIED do credit. Tiếp theo review frozen89/preflight rồi fullKai bundle/sign policy riêng, asset/two-room/art/G1. FinalfullcreateCLI86 chưa rerun.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).

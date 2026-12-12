@@ -1,0 +1,106 @@
+[
+  {
+    "name": "test",
+    "argv": [
+      "npm",
+      "test"
+    ],
+    "exitCode": 0,
+    "log": "checks/test.txt"
+  },
+  {
+    "name": "animation-test",
+    "argv": [
+      "npm",
+      "run",
+      "assets:animation-test"
+    ],
+    "exitCode": 0,
+    "log": "checks/animation-test.txt"
+  },
+  {
+    "name": "assets-test",
+    "argv": [
+      "npm",
+      "run",
+      "assets-test"
+    ],
+    "exitCode": 0,
+    "log": "checks/assets-test.txt"
+  },
+  {
+    "name": "lint",
+    "argv": [
+      "npm",
+      "run",
+      "lint"
+    ],
+    "exitCode": 0,
+    "log": "checks/lint.txt"
+  },
+  {
+    "name": "build",
+    "argv": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "exitCode": 0,
+    "log": "checks/build.txt"
+  },
+  {
+    "name": "assets-check",
+    "argv": [
+      "npm",
+      "run",
+      "assets-check"
+    ],
+    "exitCode": 0,
+    "log": "checks/assets-check.txt"
+  },
+  {
+    "name": "format",
+    "argv": [
+      "npm",
+      "run",
+      "format:check"
+    ],
+    "exitCode": 0,
+    "log": "checks/format.txt"
+  },
+  {
+    "name": "docs",
+    "argv": [
+      "npm",
+      "run",
+      "docs-check"
+    ],
+    "exitCode": 0,
+    "log": "checks/docs.txt"
+  },
+  {
+    "name": "studio-initial",
+    "argv": [
+      "npm",
+      "run",
+      "studio:check",
+      "--",
+      "/workspace/work/ohmygame"
+    ],
+    "exitCode": 1,
+    "log": "history/initial-studio-check.txt",
+    "reason": "QA README file reference added before README creation; completed before final validator"
+  },
+  {
+    "name": "studio",
+    "argv": [
+      "npm",
+      "run",
+      "studio:check",
+      "--",
+      "/workspace/work/ohmygame"
+    ],
+    "exitCode": 0,
+    "log": "checks/studio.txt"
+  }
+]

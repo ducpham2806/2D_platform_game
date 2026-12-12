@@ -51,6 +51,8 @@ Kiểm trọn tuyến bằng lệnh riêng `npm run route -- all`: bàn phím v�
 
 Kiểm hợp đồng năm model prototype bằng `npm run assets-check` (thêm `-- --out <report.json>` để lưu JSON); `npm run assets-test` kiểm các fixture lỗi. Cổng đọc manifest/GLB trực tiếp, không cần build hoặc Blender; CI chạy trước build. Đây là kiểm kỹ thuật theo hợp đồng nội bộ, không duyệt tạo hình, topology hay thay glTF Validator. [ST-22-33](../04-Dev-Plan/stories/ST-22-33-asset-contract.md).
 
+Preflight hoạt ảnh chỉ đọc bằng `npm run assets:animation-check -- FILE.glb` (thêm `--require-kai-clips` để kiểm các tên clip Kai trong manifest). `npm run assets:animation-test` kiểm ca lỗi và hồi quy ST88/ST89. Công cụ báo CUBICSPLINE rotation adjacent dot âm để review, không tự sửa asset; PASS không nghiệm thu pose/rig/art hoặc full runtime contract. [Quy tắc, exit code và phạm vi](../05-Assets/prototype-3d/review/kai-unit-k/export-animation-policy/README.md).
+
 `dist/index.html` là trang chơi duy nhất. GitHub Pages và các site đặt dưới thư mục con mở trực tiếp từ gốc site.
 
 ## Dữ liệu và asset

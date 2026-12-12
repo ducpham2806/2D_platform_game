@@ -1,0 +1,32 @@
+
+> cyber-vanguard@0.1.0 assets:animation-test
+> node --test scripts/asset-animation-check.test.mjs
+
+✔ CUBIC antipodal keys report exact node/key/time witness without changing input (2.957001ms)
+✔ LINEAR/STEP antipodal values are not CUBIC policy findings (0.529769ms)
+✔ middle value tuples are checked, not nonzero tangent signs or signed zero (0.413067ms)
+✔ accessor offsets/strides and single-key clips are handled (0.61898ms)
+✔ nonunit norm deviation is reported without a tolerance or normalization (0.282416ms)
+✔ zero quaternion and nonfinite key/tangent values fail (0.80224ms)
+✔ duplicate/decreasing/negative/nonfinite time input fails (0.468699ms)
+✔ wrong key count/type and normalized input/output fail (0.653321ms)
+✔ invalid references, duplicate target, unsupported path/interpolation fail (0.939882ms)
+✔ unnamed/duplicate/empty clips, sparse data and malformed GLB fail (0.750144ms)
+✔ required names are a subset check, distinct from the runtime contract (0.384446ms)
+✔ real88 flags Arm.R pairs0/1 and6/7, real89 clears them but misses six Kai names (19.243354ms)
+✔ original11clip and shipped Kai cover actual manifest names without rig/quality acceptance (15.221716ms)
+✔ CLI is cwd-independent, JSON stdout only, no input changes or new files (71.664953ms)
+✔ usage/read failures are NOT_VERIFIED exit2, and no output path is accepted (0.326671ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 179.699379
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
