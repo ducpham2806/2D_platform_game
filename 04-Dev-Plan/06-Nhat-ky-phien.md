@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-13 · ST-22-107 · Phối hợp chân phải Run
+
+- Nền sạch a096d7a trên feat/ohmygame-studio-integration. Kế hoạch 266c6a4.
+- [QA107](qa/ST-22-107/README.md) thử ba khớp ở khóa 24 trong bộ nhớ. Chênh vận tốc đế giảm 26,4% tại 24 nhưng tăng ở 23 và 25. Cực đại cả đoạn giảm 6,3%.
+- Lưới 2.305 và 4.609 mẫu giữ nguyên tiếp đất. Python kiểm lại quaternion, cực đại và RMS. Chưa ghi GLB.
+- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối, không gửi job. G1 mở.
+- Tiếp theo so hình ảnh và chuyển động toàn thân quanh khóa 23–25 với ST103 bằng thông số phối hợp đã lưu.
+
 ## 2026-12-13 · ST-22-106 · Tiếp xúc chân Run
 
 - Nền sạch ea3f091 trên feat/ohmygame-studio-integration. Kế hoạch b1654d1.
@@ -40,11 +48,3 @@ Mẫu:
 - Shin.R khi Run chênh 24,9113 rad/s ở biên và 26,2719 rad/s tại khóa 24. Python kiểm lại 13 kênh quay. Hai báo cáo trùng byte.
 - OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, không sửa GLB, G1 còn mở.
 - Tiếp theo kiểm tiếp xúc bàn chân và tư thế Run quanh biên và khóa 24 trước khi thử chỉnh.
-
-## 2026-12-13 · ST-22-104 · Hồi quy 11 clip Unit-K
-
-- Nền sạch 4da23f1 trên feat/ohmygame-studio-integration. Chốt kế hoạch 1f98e3d.
-- [QA104](qa/ST-22-104/README.md) kiểm 402 mẫu ở 60 Hz, phát lại 517 mẫu cũ trên ST103. Chỉ 10 mẫu khác ST91 trong vùng sửa.
-- 13 điểm nối giữ độ lệch cũ. Cả 26 lần so với rig mới khớp. Hai báo cáo trùng byte, phép thử sai bước thời gian bị phát hiện.
-- OWR tự review. Catalog OhMyGame cổng 43110 từ chối kết nối. Không gửi job. GLB vẫn nháp, G1 mở.
-- Tiếp theo kiểm LoopRepeat và vận tốc khi Idle, Run, Fall qua biên vòng lặp.

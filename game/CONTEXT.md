@@ -103,7 +103,7 @@ OhMyGame dùng `ohmygame.json` và `.ohmygame/settings.json` ở gốc repo, ch�
 
 ## Phạm vi đã kiểm
 
-[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST101](../04-Dev-Plan/qa/ST-22-101/README.md) kiểm GLB nháp ở 177 mẫu Land. [ST103](../04-Dev-Plan/qa/ST-22-103/README.md) kiểm 250 mẫu Pose_Check trên GLB nháp. [ST104](../04-Dev-Plan/qa/ST-22-104/README.md) kiểm 11 clip và 13 điểm nối. [ST105](../04-Dev-Plan/qa/ST-22-105/README.md) phát hiện chênh vận tốc Shin.R. [ST106](../04-Dev-Plan/qa/ST-22-106/README.md) loại thử nghiệm Shin.R. Tiếp theo thử phối hợp chân phải quanh khóa 24. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
+[Thư viện review](../05-Assets/prototype-3d/review/kai-unit-k/README.md) giữ nguồn/concept DRAFT. [ST91](../04-Dev-Plan/qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST103](../04-Dev-Plan/qa/ST-22-103/README.md) kiểm 250 mẫu Pose_Check trên GLB nháp. [ST104](../04-Dev-Plan/qa/ST-22-104/README.md) kiểm 11 clip và 13 điểm nối. [ST105](../04-Dev-Plan/qa/ST-22-105/README.md) phát hiện chênh vận tốc Shin.R. [ST106](../04-Dev-Plan/qa/ST-22-106/README.md) loại thử nghiệm Shin.R. [ST107](../04-Dev-Plan/qa/ST-22-107/README.md) thử phối hợp chân phải. Tiếp theo so toàn thân Run ở khóa 23–25. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
 
 - **Trạm phản lực:** đã chạy trọn tuyến bằng bàn phím và cảm ứng mô phỏng. [Kết quả ST-22-06](../04-Dev-Plan/qa/ST-22-06/README.md).
 - **Đo thiết bị thật:** đã làm biểu mẫu và đường nhận cục bộ. Tạm hoãn lượt đo. [ST-22-07](../04-Dev-Plan/qa/ST-22-07/README.md).
