@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-13 · ST-22-105 · Vận tốc qua biên vòng lặp
+
+- Nền sạch 7d77763 trên feat/ohmygame-studio-integration. Kế hoạch 8e27446.
+- [QA105](qa/ST-22-105/README.md) kiểm Idle, Run, Fall. 18 lần LoopRepeat đúng pha, sự kiện, vị trí đỉnh và gốc Muzzle.
+- Shin.R khi Run chênh 24,9113 rad/s ở biên và 26,2719 rad/s tại khóa 24. Python kiểm lại 13 kênh quay. Hai báo cáo trùng byte.
+- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, không sửa GLB, G1 còn mở.
+- Tiếp theo kiểm tiếp xúc bàn chân và tư thế Run quanh biên và khóa 24 trước khi thử chỉnh.
+
 ## 2026-12-13 · ST-22-104 · Hồi quy 11 clip Unit-K
 
 - Nền sạch 4da23f1 trên feat/ohmygame-studio-integration. Chốt kế hoạch 1f98e3d.

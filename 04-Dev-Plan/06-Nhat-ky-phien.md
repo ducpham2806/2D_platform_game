@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-13 · ST-22-108 · Run toàn thân và ảnh đối chiếu
+
+- Nền sạch e4c5ab5 trên feat/ohmygame-studio-integration. Kế hoạch 7140fb1.
+- [QA108](qa/ST-22-108/README.md) đối chiếu 6.995 đỉnh và 10 tư thế ST103 với ST107. Chênh vận tốc cực đại giảm 10,5%, RMS giảm 6,0% nhưng tăng ở khóa 23 và 25.
+- Hai lưới cùng kết luận. Chênh tọa độ trình duyệt và Node dưới 10⁻⁹ m. Cánh tay che một phần chân phải. Chưa ghi GLB.
+- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job. G1 mở.
+- Tiếp theo thử phân bổ điều chỉnh trên 23–25, kiểm cả 22 và 26 cùng tiếp đất.
+
 ## 2026-12-13 · ST-22-107 · Phối hợp chân phải Run
 
 - Nền sạch a096d7a trên feat/ohmygame-studio-integration. Kế hoạch 266c6a4.
@@ -40,11 +48,3 @@ Mẫu:
 - Loại thử nghiệm Shin.R 25% vì chân phải xuyên mặt phẳng sâu hơn (4,54 → 15,95 mm), dịch 30,58 mm khi tiếp đất và chênh vận tốc đế tăng.
 - OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job. GLB giữ nguyên, G1 mở.
 - Tiếp theo giữ tư thế tiếp đất và thử phối hợp ba khớp chân phải trong pha trên không quanh khóa 24.
-
-## 2026-12-13 · ST-22-105 · Vận tốc qua biên vòng lặp
-
-- Nền sạch 7d77763 trên feat/ohmygame-studio-integration. Kế hoạch 8e27446.
-- [QA105](qa/ST-22-105/README.md) kiểm Idle, Run, Fall. 18 lần LoopRepeat đúng pha, sự kiện, vị trí đỉnh và gốc Muzzle.
-- Shin.R khi Run chênh 24,9113 rad/s ở biên và 26,2719 rad/s tại khóa 24. Python kiểm lại 13 kênh quay. Hai báo cáo trùng byte.
-- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, không sửa GLB, G1 còn mở.
-- Tiếp theo kiểm tiếp xúc bàn chân và tư thế Run quanh biên và khóa 24 trước khi thử chỉnh.

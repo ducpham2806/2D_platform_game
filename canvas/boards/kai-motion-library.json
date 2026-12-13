@@ -2025,6 +2025,15 @@
         "path": "05-Assets/prototype-3d/review/kai-unit-k/pose-thigh-study",
         "directory": true
       }
+    },
+    {
+      "id": "unit-k-run108-qa",
+      "type": "file",
+      "title": "ST108 · Run · DRAFT",
+      "description": "So sánh 10 tư thế. Chênh vận tốc cực đại toàn thân giảm 10,5% nhưng tăng tại khóa 23 và 25. Chưa ghi GLB.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-108/README.md"
+      }
     }
   ],
   "edges": []
