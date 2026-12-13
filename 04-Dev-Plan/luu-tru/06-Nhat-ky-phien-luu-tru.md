@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-13 · ST-22-108 · Run toàn thân và ảnh đối chiếu
+
+- Nền sạch e4c5ab5 trên feat/ohmygame-studio-integration. Kế hoạch 7140fb1.
+- [QA108](qa/ST-22-108/README.md) đối chiếu 6.995 đỉnh và 10 tư thế ST103 với ST107. Chênh vận tốc cực đại giảm 10,5%, RMS giảm 6,0% nhưng tăng ở khóa 23 và 25.
+- Hai lưới cùng kết luận. Chênh tọa độ trình duyệt và Node dưới 10⁻⁹ m. Cánh tay che một phần chân phải. Chưa ghi GLB.
+- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job. G1 mở.
+- Tiếp theo thử phân bổ điều chỉnh trên 23–25, kiểm cả 22 và 26 cùng tiếp đất.
+
 ## 2026-12-13 · ST-22-107 · Phối hợp chân phải Run
 
 - Nền sạch a096d7a trên feat/ohmygame-studio-integration. Kế hoạch 266c6a4.
