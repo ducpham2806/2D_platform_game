@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-14 · ST-22-112 · IK hai khớp cho Run
+
+- Nền sạch 8d634fc trên feat/ohmygame-studio-integration. Kế hoạch 2ec4608.
+- [QA112](qa/ST-22-112/README.md) hết xuyên tại 4.609 mẫu, giữ tiếp đất và chiều dài chân trong dung sai 0,001 mm.
+- Chưa tích hợp. Chênh vận tốc chân phải ở biên tăng trên lưới 64, giảm trên lưới 128 nhưng 143 đỉnh toàn thân vẫn tăng.
+- OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
+- Tiếp theo thử khớp vận tốc mục tiêu cổ chân qua biên, kiểm từng đỉnh và trượt chân.
+
 ## 2026-12-14 · ST-22-111 · Thử chống xuyên sàn Run
 
 - Nền sạch c50a5fa trên feat/ohmygame-studio-integration. Kế hoạch 4f74bb7.
@@ -40,11 +48,3 @@ Mẫu:
 - Đã xem 10 tư thế WebGL khóa 22–26. Tọa độ CPU Chromium và Node trùng nhau. Reviewer OWR độc lập đọc mã, chưa duyệt art.
 - OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
 - Tiếp theo đo xuyên sàn theo pha chống chân và thử hiệu chỉnh trong bộ nhớ, kiểm lại biên vòng lặp.
-
-## 2026-12-14 · ST-22-109 · Phân bổ chuyển động chân Run
-
-- Nền sạch a2b624f trên feat/ohmygame-studio-integration. Kế hoạch 65770bc.
-- [QA109](qa/ST-22-109/README.md) so ba bản thử với ST103 và ST107. Chọn 12,5/25/12,5% trong bộ nhớ. Cực đại toàn thân giảm 4,3% và đế giảm 12,4% so với ST107. Cả hai tăng ở khóa 22 và 26.
-- Báo cáo trùng byte. Python kiểm lại đối chứng, RMS, cực đại và lựa chọn. Chưa ghi GLB.
-- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối, không gửi job. G1 mở.
-- Tiếp theo phát lại cả Run với thông số đã chọn, kiểm tiếp đất và so hình ảnh khóa 22–26.

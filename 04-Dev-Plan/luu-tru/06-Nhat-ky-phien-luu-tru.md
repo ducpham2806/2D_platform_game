@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-14 · ST-22-109 · Phân bổ chuyển động chân Run
+
+- Nền sạch a2b624f trên feat/ohmygame-studio-integration. Kế hoạch 65770bc.
+- [QA109](qa/ST-22-109/README.md) so ba bản thử với ST103 và ST107. Chọn 12,5/25/12,5% trong bộ nhớ. Cực đại toàn thân giảm 4,3% và đế giảm 12,4% so với ST107. Cả hai tăng ở khóa 22 và 26.
+- Báo cáo trùng byte. Python kiểm lại đối chứng, RMS, cực đại và lựa chọn. Chưa ghi GLB.
+- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối, không gửi job. G1 mở.
+- Tiếp theo phát lại cả Run với thông số đã chọn, kiểm tiếp đất và so hình ảnh khóa 22–26.
+
 ## 2026-12-13 · ST-22-108 · Run toàn thân và ảnh đối chiếu
 
 - Nền sạch e4c5ab5 trên feat/ohmygame-studio-integration. Kế hoạch 7140fb1.
