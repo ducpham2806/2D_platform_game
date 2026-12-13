@@ -1,0 +1,149 @@
+<!doctype html><meta charset="utf-8" />
+<style>
+  body {
+    margin: 0;
+    background: #0c1421;
+    color: #eaf5ff;
+    font: 18px Arial;
+  }
+  header,
+  footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 36px;
+  }
+  header {
+    height: 80px;
+    font-size: 25px;
+  }
+  strong {
+    color: #5ee6de;
+  }
+  small {
+    color: #f3c576;
+    font: 16px monospace;
+  }
+  main {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 0 30px;
+    gap: 10px;
+  }
+  section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background: #142234;
+    border-radius: 9px;
+    overflow: hidden;
+  }
+  h3 {
+    margin: 14px;
+    font: 20px monospace;
+  }
+  span {
+    color: #c1cbd8;
+    font: 16px monospace;
+    padding: 7px 0;
+    border-top: 1px solid #324457;
+    width: 90%;
+    text-align: center;
+  }
+  footer {
+    height: 61px;
+    font: 17px monospace;
+    color: #b6c8dc;
+  }
+  canvas {
+    display: block;
+  }
+</style>
+<header>
+  <b>UNIT-K　 /　 RUN　 <strong>22 → 26</strong></b
+  ><small>ST110　 ·　 POSE REVIEW　 /　 DRAFT</small>
+</header>
+<main></main>
+<footer>
+  <b>ST103　 Original　　 <strong>ST109　 Distributed trial</strong></b
+  >Right leg　 ·　 Peak vertex displacement in mm
+</footer>
+<script type="importmap">
+  { "imports": { "three": "/build/three.module.js" } }
+</script>
+<script type="module">
+  import * as T from "three";
+  import { GLTFLoader } from "/examples/jsm/loaders/GLTFLoader.js";
+  import { clone } from "/examples/jsm/utils/SkeletonUtils.js";
+  window.renderSheet = async (report) => {
+    const gltf = await new GLTFLoader().loadAsync("/asset.glb");
+    const renderer = new T.WebGLRenderer({
+      antialias: true,
+      preserveDrawingBuffer: true,
+    });
+    renderer.setSize(300, 318);
+    renderer.setClearColor(0x142234);
+    const camera = new T.OrthographicCamera(
+      -0.94,
+      0.94,
+      0.9964,
+      -0.9964,
+      0.01,
+      30,
+    );
+    camera.position.set(-5, 1.15, 3.1);
+    camera.lookAt(0, 0.85, 0);
+    const scene = new T.Scene();
+    scene.add(new T.HemisphereLight(0xe1efff, 0x354465, 2.2));
+    const light = new T.DirectionalLight(0xfff6e3, 2.4);
+    light.position.set(-4, 5, 2);
+    scene.add(light);
+    const rim = new T.DirectionalLight(0x70ccff, 2);
+    rim.position.set(2, 3, -2);
+    scene.add(rim);
+    const frames = [];
+    for (const p of report.grids[1].poses) {
+      const col = document.createElement("section");
+      document.querySelector("main").append(col);
+      col.innerHTML = "<h3>KEY " + p.key.toFixed(1) + "</h3>";
+      for (const trial of [false, true]) {
+        const root = clone(gltf.scene),
+          clip = gltf.animations.find((c) => c.name === "Run").clone();
+        if (trial)
+          for (const [name, q] of Object.entries(report.values))
+            clip.tracks
+              .find((t) => t.name === name + ".quaternion")
+              .values.set(q.flat(), 23 * 4);
+        const mixer = new T.AnimationMixer(root);
+        mixer.clipAction(clip).play();
+        mixer.setTime(p.t);
+        scene.add(root);
+        root.updateMatrixWorld(true);
+        const xyz = [],
+          v = new T.Vector3();
+        root.traverse((m) => {
+          if (m.isSkinnedMesh) {
+            m.skeleton.update();
+            for (let i = 0; i < m.geometry.attributes.position.count; i++) {
+              m.getVertexPosition(i, v).applyMatrix4(m.matrixWorld);
+              xyz.push(v.x, v.y, v.z);
+            }
+          }
+        });
+        frames.push(xyz);
+        renderer.render(scene, camera);
+        const canvas = document.createElement("canvas");
+        canvas.width = 300;
+        canvas.height = 318;
+        canvas.getContext("2d").drawImage(renderer.domElement, 0, 0);
+        const label = document.createElement("span");
+        label.innerHTML = trial
+          ? "<strong>ST109　 Δ " + p.peak.toFixed(2) + " mm</strong>"
+          : "ST103　 BASE";
+        col.append(label, canvas);
+        scene.remove(root);
+      }
+    }
+    return frames;
+  };
+</script>
