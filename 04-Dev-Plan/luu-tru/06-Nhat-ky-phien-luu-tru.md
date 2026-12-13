@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-13 · ST-22-102 · Pose_Check Thigh.L
+
+- Nền sạch e7a64da trên feat/ohmygame-studio-integration. Kế hoạch dcecb8d.
+- [QA102](qa/ST-22-102/README.md) thử chín cặp tiếp tuyến khóa 65–68 và 167–171 trong bộ nhớ. Cực đại góc trên 900 mẫu giảm từ 0,094320° xuống 0,000027°.
+- 55 mẫu cải thiện, 845 giữ nguyên. Hai báo cáo trùng byte. Python kiểm chéo tiếp tuyến, vận tốc và Hermite đạt.
+- OWR tự review, chưa có review độc lập. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, không đổi GLB hay G1.
+- Tiếp theo kiểm mesh và Muzzle với trialValues ST102 trên GLB ST101 tại mẫu mới, gồm khoảng 64–65 và 166–167.
+
 ## 2026-12-13 · ST-22-101 · GLB nháp Land Arm.L
 
 - Nền sạch 8ca53ad, kế hoạch 808d5a9, nhánh feat/ohmygame-studio-integration.

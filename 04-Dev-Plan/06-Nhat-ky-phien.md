@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-13 · ST-22-105 · Vận tốc qua biên vòng lặp
+
+- Nền sạch 7d77763 trên feat/ohmygame-studio-integration. Kế hoạch 8e27446.
+- [QA105](qa/ST-22-105/README.md) kiểm Idle, Run, Fall. 18 lần LoopRepeat đúng pha, sự kiện, vị trí đỉnh và gốc Muzzle.
+- Shin.R khi Run chênh 24,9113 rad/s ở biên và 26,2719 rad/s tại khóa 24. Python kiểm lại 13 kênh quay. Hai báo cáo trùng byte.
+- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, không sửa GLB, G1 còn mở.
+- Tiếp theo kiểm tiếp xúc bàn chân và tư thế Run quanh biên và khóa 24 trước khi thử chỉnh.
+
 ## 2026-12-13 · ST-22-104 · Hồi quy 11 clip Unit-K
 
 - Nền sạch 4da23f1 trên feat/ohmygame-studio-integration. Chốt kế hoạch 1f98e3d.
@@ -40,11 +48,3 @@ Mẫu:
 - Hai báo cáo thử và báo cáo đọc GLB trùng byte. Kiểm 18 tiếp tuyến, preflight và hai ảnh trực giao đạt. Đã thêm tham chiếu OhMyGame.
 - OWR tự review. Catalog cổng 43110 từ chối kết nối. Không gửi job. Hợp đồng runtime, art và G1 còn mở.
 - Tiếp theo kiểm hồi quy 11 clip và các điểm chuyển trên GLB ST103, giữ nguyên các bản cũ.
-
-## 2026-12-13 · ST-22-102 · Pose_Check Thigh.L
-
-- Nền sạch e7a64da trên feat/ohmygame-studio-integration. Kế hoạch dcecb8d.
-- [QA102](qa/ST-22-102/README.md) thử chín cặp tiếp tuyến khóa 65–68 và 167–171 trong bộ nhớ. Cực đại góc trên 900 mẫu giảm từ 0,094320° xuống 0,000027°.
-- 55 mẫu cải thiện, 845 giữ nguyên. Hai báo cáo trùng byte. Python kiểm chéo tiếp tuyến, vận tốc và Hermite đạt.
-- OWR tự review, chưa có review độc lập. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, không đổi GLB hay G1.
-- Tiếp theo kiểm mesh và Muzzle với trialValues ST102 trên GLB ST101 tại mẫu mới, gồm khoảng 64–65 và 166–167.
