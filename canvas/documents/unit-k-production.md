@@ -250,3 +250,5 @@ Bản V2 sửa số dòng chỉ dẫn importer (LOW, navigation only); generator
 [ST99 · Jump Thigh.R](../../05-Assets/prototype-3d/review/kai-unit-k/jump-thigh-study/README.md) giữ riêng GLB nháp đã kiểm 90 thời điểm Jump. Chưa duyệt runtime, art hoặc G1.
 
 [ST101 · Land Arm.L](../../05-Assets/prototype-3d/review/kai-unit-k/land-arm-study/README.md) kế thừa Jump ST99, đã kiểm 177 thời điểm Land. GLB chỉ dùng để review.
+
+[ST103 · Pose_Check Thigh.L](../../05-Assets/prototype-3d/review/kai-unit-k/pose-thigh-study/README.md) kế thừa Jump và Land, đã kiểm 250 thời điểm Pose_Check. GLB chỉ dùng để review.

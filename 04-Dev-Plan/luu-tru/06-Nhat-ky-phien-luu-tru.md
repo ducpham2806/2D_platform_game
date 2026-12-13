@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-13 · ST-22-100 · Land Arm.L
+
+- Nền sạch c77d40c trên feat/ohmygame-studio-integration. Chốt phép đầu ở 87a6656 và phép bổ sung ở 5480b2f.
+- [QA100](qa/ST-22-100/README.md) cho thấy điều kiện đổi dấu của Jump bỏ sót khóa 31–38. Thử riêng hướng tiếp tuyến trong bộ nhớ.
+- Cả 45 mẫu trong vùng giảm sai số, 595 ngoài vùng giữ nguyên. Hai lượt mỗi chế độ trùng byte. Kiểm chéo Hermite và vận tốc đạt.
+- OWR tự review. OhMyGame catalog 43110 từ chối kết nối, chưa xác minh credit. Không gửi job. G1 mở.
+- Tiếp theo kiểm mesh và Muzzle trên nền ST99 với trialValues từ direction.json. Chưa lưu GLB Land.
+
 ## 2026-12-12 · ST-22-99 · GLB nháp Jump Thigh.R
 
 - Nền sạch 88f5304, chốt kế hoạch dcae7c5 trên feat/ohmygame-studio-integration.

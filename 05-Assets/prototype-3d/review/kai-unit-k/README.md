@@ -134,3 +134,5 @@ GLB được đối chiếu phần đầu GLB 2, JSON, mesh/nút và dữ liệu
 [ST99 · Jump Thigh.R](jump-thigh-study/README.md) giữ riêng GLB nháp đã kiểm 90 thời điểm Jump. Chưa duyệt runtime, art hoặc G1.
 
 [ST101 · Land Arm.L](land-arm-study/README.md) kế thừa Jump ST99, đã kiểm 177 thời điểm Land. GLB chỉ dùng để review.
+
+[ST103 · Pose_Check Thigh.L](pose-thigh-study/README.md) kế thừa Jump và Land, đã kiểm 250 thời điểm Pose_Check. GLB chỉ dùng để review.

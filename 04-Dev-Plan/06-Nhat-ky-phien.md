@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-13 · ST-22-103 · GLB nháp Pose_Check
+
+- Nền sạch 762d4ea trên feat/ohmygame-studio-integration. Kế hoạch 13d398f.
+- [QA103](qa/ST-22-103/README.md) kiểm 250 thời điểm. Cực đại giảm từ 1,414249 xuống 0,003884 mm trên toàn tập. Gốc Muzzle giữ nguyên.
+- Hai báo cáo thử và báo cáo đọc GLB trùng byte. Kiểm 18 tiếp tuyến, preflight và hai ảnh trực giao đạt. Đã thêm tham chiếu OhMyGame.
+- OWR tự review. Catalog cổng 43110 từ chối kết nối. Không gửi job. Hợp đồng runtime, art và G1 còn mở.
+- Tiếp theo kiểm hồi quy 11 clip và các điểm chuyển trên GLB ST103, giữ nguyên các bản cũ.
+
 ## 2026-12-13 · ST-22-102 · Pose_Check Thigh.L
 
 - Nền sạch e7a64da trên feat/ohmygame-studio-integration. Kế hoạch dcecb8d.
@@ -40,11 +48,3 @@ Mẫu:
 - Chuẩn hóa dấu số 0 khi so JSON. Hai lượt thử và lượt đọc GLB nháp trùng báo cáo. Kiểm byte và preflight đạt. Cập nhật canvas OhMyGame.
 - OWR tự review, chưa có review độc lập. Catalog 43110 từ chối kết nối, không gửi job. Runtime, art và G1 mở.
 - Tiếp theo kiểm Pose_Check Thigh.L tại 68–69 và 171–172 trên bản sao, giữ các GLB cũ.
-
-## 2026-12-13 · ST-22-100 · Land Arm.L
-
-- Nền sạch c77d40c trên feat/ohmygame-studio-integration. Chốt phép đầu ở 87a6656 và phép bổ sung ở 5480b2f.
-- [QA100](qa/ST-22-100/README.md) cho thấy điều kiện đổi dấu của Jump bỏ sót khóa 31–38. Thử riêng hướng tiếp tuyến trong bộ nhớ.
-- Cả 45 mẫu trong vùng giảm sai số, 595 ngoài vùng giữ nguyên. Hai lượt mỗi chế độ trùng byte. Kiểm chéo Hermite và vận tốc đạt.
-- OWR tự review. OhMyGame catalog 43110 từ chối kết nối, chưa xác minh credit. Không gửi job. G1 mở.
-- Tiếp theo kiểm mesh và Muzzle trên nền ST99 với trialValues từ direction.json. Chưa lưu GLB Land.

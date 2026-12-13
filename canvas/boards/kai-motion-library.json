@@ -2006,6 +2006,25 @@
         "path": "05-Assets/prototype-3d/review/kai-unit-k/land-arm-study",
         "directory": true
       }
+    },
+    {
+      "id": "unit-k-pose103-qa",
+      "type": "file",
+      "title": "ST103 · Pose_Check · QA",
+      "description": "250 thời điểm, 65 mẫu giảm sai số đỉnh, 185 mẫu giữ nguyên. Có ảnh đối chiếu cả hai vùng.",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-103/README.md"
+      }
+    },
+    {
+      "id": "unit-k-pose103-artifact",
+      "type": "file",
+      "title": "ST103 · Unit-K Pose_Check · DRAFT",
+      "description": "Bản nghiên cứu Thigh.L kế thừa Jump và Land. Chưa duyệt art, runtime hoặc G1.",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/pose-thigh-study",
+        "directory": true
+      }
     }
   ],
   "edges": []
