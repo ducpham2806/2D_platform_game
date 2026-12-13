@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-13 · ST-22-106 · Tiếp xúc chân Run
+
+- Nền sạch ea3f091 trên feat/ohmygame-studio-integration. Kế hoạch b1654d1.
+- [QA106](qa/ST-22-106/README.md) kiểm 2.305 mẫu mỗi bản. 302 đỉnh mỗi chân ứng với 300 ID nguồn. Hai lượt khớp byte.
+- Loại thử nghiệm Shin.R 25% vì chân phải xuyên mặt phẳng sâu hơn (4,54 → 15,95 mm), dịch 30,58 mm khi tiếp đất và chênh vận tốc đế tăng.
+- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job. GLB giữ nguyên, G1 mở.
+- Tiếp theo giữ tư thế tiếp đất và thử phối hợp ba khớp chân phải trong pha trên không quanh khóa 24.
+
 ## 2026-12-13 · ST-22-105 · Vận tốc qua biên vòng lặp
 
 - Nền sạch 7d77763 trên feat/ohmygame-studio-integration. Kế hoạch 8e27446.

@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-14 · ST-22-109 · Phân bổ chuyển động chân Run
+
+- Nền sạch a2b624f trên feat/ohmygame-studio-integration. Kế hoạch 65770bc.
+- [QA109](qa/ST-22-109/README.md) so ba bản thử với ST103 và ST107. Chọn 12,5/25/12,5% trong bộ nhớ. Cực đại toàn thân giảm 4,3% và đế giảm 12,4% so với ST107. Cả hai tăng ở khóa 22 và 26.
+- Báo cáo trùng byte. Python kiểm lại đối chứng, RMS, cực đại và lựa chọn. Chưa ghi GLB.
+- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối, không gửi job. G1 mở.
+- Tiếp theo phát lại cả Run với thông số đã chọn, kiểm tiếp đất và so hình ảnh khóa 22–26.
+
 ## 2026-12-13 · ST-22-108 · Run toàn thân và ảnh đối chiếu
 
 - Nền sạch e4c5ab5 trên feat/ohmygame-studio-integration. Kế hoạch 7140fb1.
@@ -40,11 +48,3 @@ Mẫu:
 - Lưới 2.305 và 4.609 mẫu giữ nguyên tiếp đất. Python kiểm lại quaternion, cực đại và RMS. Chưa ghi GLB.
 - OWR tự review. Catalog OhMyGame 43110 từ chối kết nối, không gửi job. G1 mở.
 - Tiếp theo so hình ảnh và chuyển động toàn thân quanh khóa 23–25 với ST103 bằng thông số phối hợp đã lưu.
-
-## 2026-12-13 · ST-22-106 · Tiếp xúc chân Run
-
-- Nền sạch ea3f091 trên feat/ohmygame-studio-integration. Kế hoạch b1654d1.
-- [QA106](qa/ST-22-106/README.md) kiểm 2.305 mẫu mỗi bản. 302 đỉnh mỗi chân ứng với 300 ID nguồn. Hai lượt khớp byte.
-- Loại thử nghiệm Shin.R 25% vì chân phải xuyên mặt phẳng sâu hơn (4,54 → 15,95 mm), dịch 30,58 mm khi tiếp đất và chênh vận tốc đế tăng.
-- OWR tự review. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job. GLB giữ nguyên, G1 mở.
-- Tiếp theo giữ tư thế tiếp đất và thử phối hợp ba khớp chân phải trong pha trên không quanh khóa 24.
