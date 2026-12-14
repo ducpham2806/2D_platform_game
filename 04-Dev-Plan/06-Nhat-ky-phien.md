@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-15 · ST-22-119 · Tách vận tốc bàn chân phải
+
+- Nền sạch 97694ce trên feat/ohmygame-studio-integration. Kế hoạch 8dddfc6.
+- [QA119](qa/ST-22-119/README.md) tách dịch tâm cổ chân, xoay và phần dư trên 302 đỉnh. Đối chiếu 48 trường hợp với ST118 đạt.
+- Bản bù toàn phần, mẫu trong 2048 bước, chênh vận tốc Y tâm trước IK là −1465,73 mm/s. IK chỉ cộng 1,99 mm/s theo Y ở phép đo này.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
+- Tiếp theo thử giữ cao độ cổ chân gốc trong lúc chỉnh hai khớp và bù hướng bàn chân. Đo lại cả chu kỳ, tiếp đất và vận tốc từng đỉnh.
+
 ## 2026-12-15 · ST-22-118 · Bù hướng bàn chân phải
 
 - Nền sạch 3535b3f trên feat/ohmygame-studio-integration. Kế hoạch 1608e7d.
@@ -40,11 +48,3 @@ Mẫu:
 - Tái hiện sai lệch ép IK khi chân trên không của ST116. Đối chứng không chỉnh khớp ST112. Worker viết kiểm tra và Reviewer độc lập đọc mã.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Giữ GLB và G1 mở.
 - Tiếp theo thử bù hướng bàn chân trong hệ thế giới sau chỉnh hai khớp, trước IK. Đo lại tiếp đất và chênh vận tốc bàn chân.
-
-## 2026-12-14 · ST-22-116 · Độ nhạy điểm nối Run
-
-- Nền sạch 033f13b trên feat/ohmygame-studio-integration. Kế hoạch 3f29609.
-- [QA116](qa/ST-22-116/README.md) xác nhận trên 11 phép đo tuyến tính quanh ST112, mọi hướng X/Z/gối khác 0 đều tăng chênh vận tốc tại ít nhất một đỉnh.
-- Loại phép đo mẫu trong 64 bước do ép IK khi chân trên không làm lệch đối chứng 0,26949 mm/s. Reviewer độc lập kiểm lại, Worker viết tìm tổ hợp lồi.
-- OhMyGame 43110 từ chối kết nối, không gửi job. Giữ GLB và G1 mở.
-- Tiếp theo thử làm mượt trực tiếp vận tốc xoay đùi và cẳng chân qua điểm nối trước IK. Kiểm riêng sai số khi bật IK trên không, rồi kiểm tiếp đất.

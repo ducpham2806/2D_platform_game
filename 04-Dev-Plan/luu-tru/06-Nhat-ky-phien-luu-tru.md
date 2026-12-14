@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-14 · ST-22-116 · Độ nhạy điểm nối Run
+
+- Nền sạch 033f13b trên feat/ohmygame-studio-integration. Kế hoạch 3f29609.
+- [QA116](qa/ST-22-116/README.md) xác nhận trên 11 phép đo tuyến tính quanh ST112, mọi hướng X/Z/gối khác 0 đều tăng chênh vận tốc tại ít nhất một đỉnh.
+- Loại phép đo mẫu trong 64 bước do ép IK khi chân trên không làm lệch đối chứng 0,26949 mm/s. Reviewer độc lập kiểm lại, Worker viết tìm tổ hợp lồi.
+- OhMyGame 43110 từ chối kết nối, không gửi job. Giữ GLB và G1 mở.
+- Tiếp theo thử làm mượt trực tiếp vận tốc xoay đùi và cẳng chân qua điểm nối trước IK. Kiểm riêng sai số khi bật IK trên không, rồi kiểm tiếp đất.
+
 ## 2026-12-14 · ST-22-115 · Hướng gập gối phải
 
 - Nền sạch bb41a91 trên feat/ohmygame-studio-integration. Kế hoạch fc5d9e3.
