@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-14 · ST-22-113 · Khớp vận tốc cổ chân Run
+
+- Nền sạch 75bce11 trên feat/ohmygame-studio-integration. Kế hoạch e3f9895.
+- [QA113](qa/ST-22-113/README.md) dùng mẫu trong để giảm độ nhạy của phép đo nền. Khớp vận tốc cổ chân phải trong bộ nhớ, đối chiếu với ST112.
+- Loại bản thử vì xuyên 0,0058 mm, chân phải chạm sớm một mẫu và 73 đỉnh tăng chênh vận tốc ở bước 1/2048.
+- Worker viết phép đo, Reviewer độc lập đọc mã. Đã lọc từng đỉnh tiếp đất. OhMyGame 43110 từ chối kết nối. Không gửi job. G1 mở.
+- Tiếp theo thử chỉ khớp XZ, giữ mục tiêu Y của ST112, đối chiếu tiếp đất và vận tốc từng đỉnh.
+
 ## 2026-12-14 · ST-22-112 · IK hai khớp cho Run
 
 - Nền sạch 8d634fc trên feat/ohmygame-studio-integration. Kế hoạch 2ec4608.
@@ -40,11 +48,3 @@ Mẫu:
 - Loại bản thử vì chênh vận tốc chân phải ở biên tăng từ 617 lên 1.492 mm/s. Reviewer độc lập lưu ý cực đại toàn thân che hồi quy. Đã đo từng chân và đỉnh.
 - OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
 - Tiếp theo thử IK hai khớp giữ chiều dài chân với mục tiêu nâng trơn qua biên, so lại cùng chỉ số.
-
-## 2026-12-14 · ST-22-110 · Kiểm cả chu kỳ Run
-
-- Nền sạch d06aa5a trên feat/ohmygame-studio-integration. Kế hoạch a42a64a.
-- [QA110](qa/ST-22-110/README.md) phát lại ST109 trong bộ nhớ trên 2.305 và 4.609 mẫu. Cùng tiếp đất với ST103. Xuyên sàn gốc 4,54 mm còn nguyên.
-- Đã xem 10 tư thế WebGL khóa 22–26. Tọa độ CPU Chromium và Node trùng nhau. Reviewer OWR độc lập đọc mã, chưa duyệt art.
-- OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
-- Tiếp theo đo xuyên sàn theo pha chống chân và thử hiệu chỉnh trong bộ nhớ, kiểm lại biên vòng lặp.

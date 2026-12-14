@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-14 · ST-22-110 · Kiểm cả chu kỳ Run
+
+- Nền sạch d06aa5a trên feat/ohmygame-studio-integration. Kế hoạch a42a64a.
+- [QA110](qa/ST-22-110/README.md) phát lại ST109 trong bộ nhớ trên 2.305 và 4.609 mẫu. Cùng tiếp đất với ST103. Xuyên sàn gốc 4,54 mm còn nguyên.
+- Đã xem 10 tư thế WebGL khóa 22–26. Tọa độ CPU Chromium và Node trùng nhau. Reviewer OWR độc lập đọc mã, chưa duyệt art.
+- OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
+- Tiếp theo đo xuyên sàn theo pha chống chân và thử hiệu chỉnh trong bộ nhớ, kiểm lại biên vòng lặp.
+
 ## 2026-12-14 · ST-22-109 · Phân bổ chuyển động chân Run
 
 - Nền sạch a2b624f trên feat/ohmygame-studio-integration. Kế hoạch 65770bc.
