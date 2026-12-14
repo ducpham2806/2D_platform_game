@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-14 · ST-22-114 · Khớp vận tốc ngang cổ chân Run
+
+- Nền sạch b8f98c8 trên feat/ohmygame-studio-integration. Kế hoạch f2557a0.
+- [QA114](qa/ST-22-114/README.md) thử XZ, X và Z. Cùng tiếp đất và không xuyên ở 4.609 mẫu.
+- Chưa tích hợp. Ở 2048 bước, mẫu trong XZ tăng chênh vận tốc tại 39 đỉnh đùi và 142 đỉnh cẳng chân phải.
+- Worker kiểm đối chứng Python, Reviewer độc lập đọc mã. Catalog OhMyGame 43110 từ chối kết nối, không gửi job. GLB và G1 giữ nguyên.
+- Tiếp theo thử điều chỉnh hướng gập gối đồng thời với XZ để giảm chênh vận tốc tại đùi và cẳng chân phải.
+
 ## 2026-12-14 · ST-22-113 · Khớp vận tốc cổ chân Run
 
 - Nền sạch 75bce11 trên feat/ohmygame-studio-integration. Kế hoạch e3f9895.
