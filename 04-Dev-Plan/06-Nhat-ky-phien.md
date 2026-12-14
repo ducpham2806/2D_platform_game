@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-14 · ST-22-114 · Khớp vận tốc ngang cổ chân Run
+
+- Nền sạch b8f98c8 trên feat/ohmygame-studio-integration. Kế hoạch f2557a0.
+- [QA114](qa/ST-22-114/README.md) thử XZ, X và Z. Cùng tiếp đất và không xuyên ở 4.609 mẫu.
+- Chưa tích hợp. Ở 2048 bước, mẫu trong XZ tăng chênh vận tốc tại 39 đỉnh đùi và 142 đỉnh cẳng chân phải.
+- Worker kiểm đối chứng Python, Reviewer độc lập đọc mã. Catalog OhMyGame 43110 từ chối kết nối, không gửi job. GLB và G1 giữ nguyên.
+- Tiếp theo thử điều chỉnh hướng gập gối đồng thời với XZ để giảm chênh vận tốc tại đùi và cẳng chân phải.
+
 ## 2026-12-14 · ST-22-113 · Khớp vận tốc cổ chân Run
 
 - Nền sạch 75bce11 trên feat/ohmygame-studio-integration. Kế hoạch e3f9895.
@@ -40,11 +48,3 @@ Mẫu:
 - Chưa tích hợp. Chênh vận tốc chân phải ở biên tăng trên lưới 64, giảm trên lưới 128 nhưng 143 đỉnh toàn thân vẫn tăng.
 - OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
 - Tiếp theo thử khớp vận tốc mục tiêu cổ chân qua biên, kiểm từng đỉnh và trượt chân.
-
-## 2026-12-14 · ST-22-111 · Thử chống xuyên sàn Run
-
-- Nền sạch c50a5fa trên feat/ohmygame-studio-integration. Kế hoạch 4f74bb7.
-- [QA111](qa/ST-22-111/README.md) nâng riêng Foot trong bộ nhớ. Hết xuyên ở 4.609 mẫu, giữ thời điểm tiếp đất nhưng thay đổi chiều dài cẳng chân tới 4,43 mm.
-- Loại bản thử vì chênh vận tốc chân phải ở biên tăng từ 617 lên 1.492 mm/s. Reviewer độc lập lưu ý cực đại toàn thân che hồi quy. Đã đo từng chân và đỉnh.
-- OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
-- Tiếp theo thử IK hai khớp giữ chiều dài chân với mục tiêu nâng trơn qua biên, so lại cùng chỉ số.
