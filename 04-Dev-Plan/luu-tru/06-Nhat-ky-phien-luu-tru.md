@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-14 · ST-22-113 · Khớp vận tốc cổ chân Run
+
+- Nền sạch 75bce11 trên feat/ohmygame-studio-integration. Kế hoạch e3f9895.
+- [QA113](qa/ST-22-113/README.md) dùng mẫu trong để giảm độ nhạy của phép đo nền. Khớp vận tốc cổ chân phải trong bộ nhớ, đối chiếu với ST112.
+- Loại bản thử vì xuyên 0,0058 mm, chân phải chạm sớm một mẫu và 73 đỉnh tăng chênh vận tốc ở bước 1/2048.
+- Worker viết phép đo, Reviewer độc lập đọc mã. Đã lọc từng đỉnh tiếp đất. OhMyGame 43110 từ chối kết nối. Không gửi job. G1 mở.
+- Tiếp theo thử chỉ khớp XZ, giữ mục tiêu Y của ST112, đối chiếu tiếp đất và vận tốc từng đỉnh.
+
 ## 2026-12-14 · ST-22-112 · IK hai khớp cho Run
 
 - Nền sạch 8d634fc trên feat/ohmygame-studio-integration. Kế hoạch 2ec4608.
