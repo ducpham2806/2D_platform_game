@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-15 · ST-22-118 · Bù hướng bàn chân phải
+
+- Nền sạch 3535b3f trên feat/ohmygame-studio-integration. Kế hoạch 1608e7d.
+- [QA118](qa/ST-22-118/README.md) bù hướng thế giới 50% và 100% sau chỉnh hai khớp. Không xuyên ở 4.609 mẫu nhưng chân phải chạm sớm lần lượt một và hai mẫu.
+- Bù 100% đạt dung sai góc. Chênh vận tốc bàn chân ở lưới 2048 phía trong giảm từ 3366 xuống 1628 mm/s, vẫn cao hơn 613 mm/s của ST112. Chưa tích hợp.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
+- Tiếp theo đo riêng chuyển động tâm cổ chân và chuyển động do xoay bàn chân qua biên, xác định thành phần gây sai lệch trước khi chỉnh tiếp.
+
 ## 2026-12-15 · ST-22-117 · Xoay chân phải trước IK
 
 - Nền sạch 4178349 trên feat/ohmygame-studio-integration. Kế hoạch 32f53dd.
@@ -40,11 +48,3 @@ Mẫu:
 - Loại phép đo mẫu trong 64 bước do ép IK khi chân trên không làm lệch đối chứng 0,26949 mm/s. Reviewer độc lập kiểm lại, Worker viết tìm tổ hợp lồi.
 - OhMyGame 43110 từ chối kết nối, không gửi job. Giữ GLB và G1 mở.
 - Tiếp theo thử làm mượt trực tiếp vận tốc xoay đùi và cẳng chân qua điểm nối trước IK. Kiểm riêng sai số khi bật IK trên không, rồi kiểm tiếp đất.
-
-## 2026-12-14 · ST-22-115 · Hướng gập gối phải
-
-- Nền sạch bb41a91 trên feat/ohmygame-studio-integration. Kế hoạch fc5d9e3.
-- [QA115](qa/ST-22-115/README.md) thử tám tốc độ xoay gối cùng XZ. Giữ tiếp đất và không xuyên trên 4.609 mẫu. Chưa bản nào đạt vận tốc từng đỉnh.
-- Mức −1 rad/s đứng đầu theo cực đại của 12 phép đo, nhưng ở 2048 bước phía trong có 184 đỉnh tăng, so với 181 của XZ.
-- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. OhMyGame 43110 từ chối kết nối, không gửi job. GLB và G1 giữ nguyên.
-- Tiếp theo kiểm tra độ nhạy từng đỉnh theo X, Z và góc gối để tìm hướng điều chỉnh khả thi trước khi thử thêm.

@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-14 · ST-22-115 · Hướng gập gối phải
+
+- Nền sạch bb41a91 trên feat/ohmygame-studio-integration. Kế hoạch fc5d9e3.
+- [QA115](qa/ST-22-115/README.md) thử tám tốc độ xoay gối cùng XZ. Giữ tiếp đất và không xuyên trên 4.609 mẫu. Chưa bản nào đạt vận tốc từng đỉnh.
+- Mức −1 rad/s đứng đầu theo cực đại của 12 phép đo, nhưng ở 2048 bước phía trong có 184 đỉnh tăng, so với 181 của XZ.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. OhMyGame 43110 từ chối kết nối, không gửi job. GLB và G1 giữ nguyên.
+- Tiếp theo kiểm tra độ nhạy từng đỉnh theo X, Z và góc gối để tìm hướng điều chỉnh khả thi trước khi thử thêm.
+
 ## 2026-12-14 · ST-22-114 · Khớp vận tốc ngang cổ chân Run
 
 - Nền sạch b8f98c8 trên feat/ohmygame-studio-integration. Kế hoạch f2557a0.
