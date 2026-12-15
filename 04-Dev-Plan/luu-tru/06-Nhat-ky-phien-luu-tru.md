@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-15 · ST-22-117 · Xoay chân phải trước IK
+
+- Nền sạch 4178349 trên feat/ohmygame-studio-integration. Kế hoạch 32f53dd.
+- [QA117](qa/ST-22-117/README.md) thử đùi, cẳng chân và cả hai. Chỉ bản phối hợp giữ tiếp đất trên 4.609 mẫu. Không bản nào đạt vận tốc từng đỉnh.
+- Tái hiện sai lệch ép IK khi chân trên không của ST116. Đối chứng không chỉnh khớp ST112. Worker viết kiểm tra và Reviewer độc lập đọc mã.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Giữ GLB và G1 mở.
+- Tiếp theo thử bù hướng bàn chân trong hệ thế giới sau chỉnh hai khớp, trước IK. Đo lại tiếp đất và chênh vận tốc bàn chân.
+
 ## 2026-12-14 · ST-22-116 · Độ nhạy điểm nối Run
 
 - Nền sạch 033f13b trên feat/ohmygame-studio-integration. Kế hoạch 3f29609.
