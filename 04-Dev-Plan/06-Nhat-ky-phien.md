@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-16 · ST-22-126 · Phân bổ biên độ hai khớp
+
+- Nền sạch 706ec69 trên feat/ohmygame-studio-integration. Kế hoạch 5e41954.
+- [QA126](qa/ST-22-126/README.md) thử 9 tỷ lệ. Hai bản qua sàng lọc giữ tiếp đất nhưng vẫn bị chặn ở 12 phép đo. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra, Reviewer độc lập đọc mã. Bổ sung phần dư góc ngoài vùng chỉnh và đo dịch XZ. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo kiểm bảy đỉnh mới và thử tỷ lệ trung gian giữa k=10 và k=25.
+
 ## 2026-12-16 · ST-22-125 · Đối chiếu vector ở điểm nối Run
 
 - Nền sạch 0c146bb trên feat/ohmygame-studio-integration. Kế hoạch bb83707.
@@ -38,10 +45,3 @@ Mẫu:
 - [QA124](qa/ST-22-124/README.md) tái tạo chính xác ST112 ở 0%. Mức 25% giữ tiếp đất nhưng cả 12 phép đo chặn tích hợp. Giữ GLB, runtime và G1 mở.
 - Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Đã bổ sung kiểm tra tổng sai số IK. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo so chỉ số và hướng thay đổi vận tốc của 164 đỉnh vượt ngưỡng trong hai phép đo 2048 bước.
-
-## 2026-12-16 · ST-22-123 · Đối chứng Run ở 0%
-
-- Nền sạch bfdbfb4 trên feat/ohmygame-studio-integration. Kế hoạch d420afa.
-- [QA123](qa/ST-22-123/README.md) kiểm bù hướng và giữ Y riêng rồi kết hợp. Ở 2048 bước, q0 tăng tối đa 29,977 mm/s khi dùng điểm nối và 0,001398 mm/s với mẫu trong. Giữ tiếp đất. Không thay GLB, runtime hay G1.
-- Worker viết kiểm tra Python, Reviewer độc lập đọc mã đo. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử dùng chênh lệch xoay so với nghiệm 0% để tái tạo ST112 ở biên độ 0 trước khi thử 25%.
