@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-16 · ST-22-122 · Giảm biên độ chỉnh hai khớp
+
+- Nền sạch 9e86bb8 trên feat/ohmygame-studio-integration. Kế hoạch 558c8d6.
+- [QA122](qa/ST-22-122/README.md) thử 25%, 50%, 75%. Mẫu trong 2048 bước ở 25% còn 164 đỉnh xấu hơn ST112 so với 180 ở 100%. Giữ tiếp đất nhưng cả ba bản bị chặn. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử 0% có giữ Y và bù hướng để tách ảnh hưởng của giải IK.
+
 ## 2026-12-16 · ST-22-121 · Tách chỉnh đùi và cẳng chân
 
 - Nền sạch 713e1e0 trên feat/ohmygame-studio-integration. Kế hoạch 6c6615f.
@@ -40,11 +47,3 @@ Mẫu:
 - Hai lần đo trùng byte, đối chứng ST118 đạt. Cả 12 phép đo chặn tích hợp. Giữ GLB, runtime và G1 mở.
 - Worker viết kiểm tra Python, Reviewer độc lập đọc mã IK. OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo thử chỉnh riêng đùi và cẳng chân khi giữ Y, so các nhóm đỉnh tăng chênh vận tốc.
-
-## 2026-12-15 · ST-22-119 · Tách vận tốc bàn chân phải
-
-- Nền sạch 97694ce trên feat/ohmygame-studio-integration. Kế hoạch 8dddfc6.
-- [QA119](qa/ST-22-119/README.md) tách dịch tâm cổ chân, xoay và phần dư trên 302 đỉnh. Đối chiếu 48 trường hợp với ST118 đạt.
-- Bản bù toàn phần, mẫu trong 2048 bước, chênh vận tốc Y tâm trước IK là −1465,73 mm/s. IK chỉ cộng 1,99 mm/s theo Y ở phép đo này.
-- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
-- Tiếp theo thử giữ cao độ cổ chân gốc trong lúc chỉnh hai khớp và bù hướng bàn chân. Đo lại cả chu kỳ, tiếp đất và vận tốc từng đỉnh.

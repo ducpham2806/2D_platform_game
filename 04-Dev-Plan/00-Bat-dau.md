@@ -31,7 +31,7 @@
 
 - Đợt [OWR 02/12](owr/2026-12-02-assets-3d.md): bộ bảo trì Verdant ST-22-32 và smoke 3D ST-21-02 đã qua kiểm độc lập. Kai phải thân gọn/giáp xanh; [đang tìm model đúng](qa/kai-provenance-2026-12-02.md), bản chỉnh giáp sáng đã loại.
 
-## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Thử Run](qa/ST-22-121/README.md)
+## Đợt gần nhất · [OhMyGame](qa/ST-21-02c/README.md) · [VFX fit](qa/ST-22-45/README.md) · [Thử Run](qa/ST-22-122/README.md)
 
 - [ST-12-03a](stories/ST-12-03a-station-audio.md): chín âm hành động/mục tiêu Trạm phản lực; [ST-21-02b](stories/ST-21-02b-route-3d.md): hồi quy trọn tuyến PC/cảm ứng và retry đã đạt. [Bàn giao OWR](owr/2026-12-02-station-audio-route.md); chưa thay nghiệm thu G1/máy thật.
 
@@ -43,7 +43,7 @@
 
 ## Việc đang chờ
 
-1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn/concept DRAFT. [ST91](qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST103](qa/ST-22-103/README.md) kiểm Pose_Check. [ST104](qa/ST-22-104/README.md) kiểm 11 clip. [ST106](qa/ST-22-106/README.md) loại thử nghiệm Shin.R. [ST107](qa/ST-22-107/README.md) thử chân phải. [ST108](qa/ST-22-108/README.md) so toàn thân. [ST109](qa/ST-22-109/README.md) chọn 12,5/25/12,5%. [ST110](qa/ST-22-110/README.md) giữ tiếp đất. [ST111](qa/ST-22-111/README.md) loại nâng chân. [ST112](qa/ST-22-112/README.md) kiểm IK. [ST113](qa/ST-22-113/README.md) loại XYZ. [ST114](qa/ST-22-114/README.md) giữ tiếp đất. [ST115](qa/ST-22-115/README.md) thử xoay gối. [ST116](qa/ST-22-116/README.md) đo độ nhạy. [ST117](qa/ST-22-117/README.md) thử xoay trước IK. [ST118](qa/ST-22-118/README.md) bù hướng chân. [ST119](qa/ST-22-119/README.md) tách vận tốc. [ST120](qa/ST-22-120/README.md) giữ Y. [ST121](qa/ST-22-121/README.md) loại chỉnh riêng từng khớp. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
+1. Kai: [canvas Unit-K](../canvas/documents/unit-k-production.md) giữ nguồn/concept DRAFT. [ST91](qa/ST-22-91/README.md) có hai GLB nháp đủ 11 clip. [ST103](qa/ST-22-103/README.md) kiểm Pose_Check. [ST104](qa/ST-22-104/README.md) kiểm 11 clip. [ST106](qa/ST-22-106/README.md) loại thử nghiệm Shin.R. [ST107](qa/ST-22-107/README.md) thử chân phải. [ST108](qa/ST-22-108/README.md) so toàn thân. [ST109](qa/ST-22-109/README.md) chọn 12,5/25/12,5%. [ST110](qa/ST-22-110/README.md) giữ tiếp đất. [ST111](qa/ST-22-111/README.md) loại nâng chân. [ST112](qa/ST-22-112/README.md) kiểm IK. [ST113](qa/ST-22-113/README.md) loại XYZ. [ST114](qa/ST-22-114/README.md) giữ tiếp đất. [ST115](qa/ST-22-115/README.md) thử xoay gối. [ST116](qa/ST-22-116/README.md) đo độ nhạy. [ST117](qa/ST-22-117/README.md) thử xoay trước IK. [ST118](qa/ST-22-118/README.md) bù hướng chân. [ST119](qa/ST-22-119/README.md) tách vận tốc. [ST120](qa/ST-22-120/README.md) giữ Y. [ST121](qa/ST-22-121/README.md) loại chỉnh riêng. [ST122](qa/ST-22-122/README.md) giảm biên độ, chưa đạt. Chờ review độc lập, hợp đồng asset, hai phòng, art và G1.
 2. Lượt đo trên điện thoại thật tạm hoãn theo yêu cầu. [Trạm phản lực](qa/ST-22-07/README.md), [Thorna](qa/ST-22-08/do-lan.md).
 3. Ghi kết quả chơi thử ở [cổng G1](05-Cong-Prototype.md). G2 và MVP theo [kế hoạch](01-Ke-hoach-lam-viec.md) và [cổng MVP](08-Cong-MVP.md).
 4. Chốt kênh gửi đo lường MVP trong [ADR-002](adr/ADR-002-do-luong-mvp.md).

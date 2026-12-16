@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-15 · ST-22-119 · Tách vận tốc bàn chân phải
+
+- Nền sạch 97694ce trên feat/ohmygame-studio-integration. Kế hoạch 8dddfc6.
+- [QA119](qa/ST-22-119/README.md) tách dịch tâm cổ chân, xoay và phần dư trên 302 đỉnh. Đối chiếu 48 trường hợp với ST118 đạt.
+- Bản bù toàn phần, mẫu trong 2048 bước, chênh vận tốc Y tâm trước IK là −1465,73 mm/s. IK chỉ cộng 1,99 mm/s theo Y ở phép đo này.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
+- Tiếp theo thử giữ cao độ cổ chân gốc trong lúc chỉnh hai khớp và bù hướng bàn chân. Đo lại cả chu kỳ, tiếp đất và vận tốc từng đỉnh.
+
 ## 2026-12-15 · ST-22-118 · Bù hướng bàn chân phải
 
 - Nền sạch 3535b3f trên feat/ohmygame-studio-integration. Kế hoạch 1608e7d.
