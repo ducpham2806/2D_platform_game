@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-16 · ST-22-124 · Bù xoay theo nghiệm 0%
+
+- Nền sạch 008f567 trên feat/ohmygame-studio-integration. Kế hoạch 3970894.
+- [QA124](qa/ST-22-124/README.md) tái tạo chính xác ST112 ở 0%. Mức 25% giữ tiếp đất nhưng cả 12 phép đo chặn tích hợp. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Đã bổ sung kiểm tra tổng sai số IK. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo so chỉ số và hướng thay đổi vận tốc của 164 đỉnh vượt ngưỡng trong hai phép đo 2048 bước.
+
 ## 2026-12-16 · ST-22-123 · Đối chứng Run ở 0%
 
 - Nền sạch bfdbfb4 trên feat/ohmygame-studio-integration. Kế hoạch d420afa.
@@ -38,11 +45,3 @@ Mẫu:
 - [QA122](qa/ST-22-122/README.md) thử 25%, 50%, 75%. Mẫu trong 2048 bước ở 25% còn 164 đỉnh xấu hơn ST112 so với 180 ở 100%. Giữ tiếp đất nhưng cả ba bản bị chặn. Giữ GLB, runtime và G1 mở.
 - Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử 0% có giữ Y và bù hướng để tách ảnh hưởng của giải IK.
-
-## 2026-12-16 · ST-22-121 · Tách chỉnh đùi và cẳng chân
-
-- Nền sạch 713e1e0 trên feat/ohmygame-studio-integration. Kế hoạch 6c6615f.
-- [QA121](qa/ST-22-121/README.md) thử riêng từng khớp trước IK. Ở mẫu trong 2048 bước, chỉnh đùi có 1.222 đỉnh xấu hơn ST112, chỉnh cẳng chân có 896, phối hợp ST120 có 180.
-- Giữ tiếp đất nhưng cả hai bản thử đều bị chặn ở 12 phép đo. Giữ nguyên GLB, runtime và G1 mở.
-- Worker viết kiểm tra Python, Reviewer độc lập đọc mã đo. Bổ sung đếm phần giao theo nhóm xương. 895 test game và 32 test asset đạt, lint và build đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử giảm đồng thời biên độ hai khớp khi giữ Y, đo lại từng đỉnh.
