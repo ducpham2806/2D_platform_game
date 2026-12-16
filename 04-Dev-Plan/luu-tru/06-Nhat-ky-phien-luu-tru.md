@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-16 · ST-22-120 · Giữ cao độ cổ chân phải
+
+- Nền sạch 55eef56 trên feat/ohmygame-studio-integration. Kế hoạch bbdf280.
+- [QA120](qa/ST-22-120/README.md) giữ đúng tiếp đất. Mẫu trong 2048 bước giảm đỉnh chênh vận tốc bàn chân phải từ 612,54 xuống 503,47 mm/s nhưng 180 đỉnh đùi và cẳng chân xấu hơn ST112.
+- Hai lần đo trùng byte, đối chứng ST118 đạt. Cả 12 phép đo chặn tích hợp. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã IK. OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử chỉnh riêng đùi và cẳng chân khi giữ Y, so các nhóm đỉnh tăng chênh vận tốc.
+
 ## 2026-12-15 · ST-22-119 · Tách vận tốc bàn chân phải
 
 - Nền sạch 97694ce trên feat/ohmygame-studio-integration. Kế hoạch 8dddfc6.
