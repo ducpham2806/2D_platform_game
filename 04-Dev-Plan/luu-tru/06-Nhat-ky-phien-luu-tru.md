@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-16 · ST-22-125 · Đối chiếu vector ở điểm nối Run
+
+- Nền sạch 0c146bb trên feat/ohmygame-studio-integration. Kế hoạch bb83707.
+- [QA125](qa/ST-22-125/README.md) xác nhận trùng 164 đỉnh ở 2048 bước. 153 đỉnh có tích vô hướng dương trong cả hai phép đo. Đã sửa thứ tự lấy mẫu LoopOnce của công cụ mới. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra CSV, Reviewer độc lập đọc mã. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử tỷ lệ chỉnh đùi và cẳng chân khác nhau quanh 25%, kiểm hướng ở 153 đỉnh và đo toàn lưới.
+
 ## 2026-12-16 · ST-22-124 · Bù xoay theo nghiệm 0%
 
 - Nền sạch 008f567 trên feat/ohmygame-studio-integration. Kế hoạch 3970894.
