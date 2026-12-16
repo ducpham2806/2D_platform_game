@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-15 · ST-22-118 · Bù hướng bàn chân phải
+
+- Nền sạch 3535b3f trên feat/ohmygame-studio-integration. Kế hoạch 1608e7d.
+- [QA118](qa/ST-22-118/README.md) bù hướng thế giới 50% và 100% sau chỉnh hai khớp. Không xuyên ở 4.609 mẫu nhưng chân phải chạm sớm lần lượt một và hai mẫu.
+- Bù 100% đạt dung sai góc. Chênh vận tốc bàn chân ở lưới 2048 phía trong giảm từ 3366 xuống 1628 mm/s, vẫn cao hơn 613 mm/s của ST112. Chưa tích hợp.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
+- Tiếp theo đo riêng chuyển động tâm cổ chân và chuyển động do xoay bàn chân qua biên, xác định thành phần gây sai lệch trước khi chỉnh tiếp.
+
 ## 2026-12-15 · ST-22-117 · Xoay chân phải trước IK
 
 - Nền sạch 4178349 trên feat/ohmygame-studio-integration. Kế hoạch 32f53dd.

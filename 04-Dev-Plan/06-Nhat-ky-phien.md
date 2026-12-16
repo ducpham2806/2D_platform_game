@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-16 · ST-22-121 · Tách chỉnh đùi và cẳng chân
+
+- Nền sạch 713e1e0 trên feat/ohmygame-studio-integration. Kế hoạch 6c6615f.
+- [QA121](qa/ST-22-121/README.md) thử riêng từng khớp trước IK. Ở mẫu trong 2048 bước, chỉnh đùi có 1.222 đỉnh xấu hơn ST112, chỉnh cẳng chân có 896, phối hợp ST120 có 180.
+- Giữ tiếp đất nhưng cả hai bản thử đều bị chặn ở 12 phép đo. Giữ nguyên GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã đo. Bổ sung đếm phần giao theo nhóm xương. 895 test game và 32 test asset đạt, lint và build đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử giảm đồng thời biên độ hai khớp khi giữ Y, đo lại từng đỉnh.
+
 ## 2026-12-16 · ST-22-120 · Giữ cao độ cổ chân phải
 
 - Nền sạch 55eef56 trên feat/ohmygame-studio-integration. Kế hoạch bbdf280.
@@ -40,11 +48,3 @@ Mẫu:
 - Bản bù toàn phần, mẫu trong 2048 bước, chênh vận tốc Y tâm trước IK là −1465,73 mm/s. IK chỉ cộng 1,99 mm/s theo Y ở phép đo này.
 - Worker viết kiểm tra Python, Reviewer độc lập đọc mã. OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
 - Tiếp theo thử giữ cao độ cổ chân gốc trong lúc chỉnh hai khớp và bù hướng bàn chân. Đo lại cả chu kỳ, tiếp đất và vận tốc từng đỉnh.
-
-## 2026-12-15 · ST-22-118 · Bù hướng bàn chân phải
-
-- Nền sạch 3535b3f trên feat/ohmygame-studio-integration. Kế hoạch 1608e7d.
-- [QA118](qa/ST-22-118/README.md) bù hướng thế giới 50% và 100% sau chỉnh hai khớp. Không xuyên ở 4.609 mẫu nhưng chân phải chạm sớm lần lượt một và hai mẫu.
-- Bù 100% đạt dung sai góc. Chênh vận tốc bàn chân ở lưới 2048 phía trong giảm từ 3366 xuống 1628 mm/s, vẫn cao hơn 613 mm/s của ST112. Chưa tích hợp.
-- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Catalog OhMyGame 43110 từ chối kết nối. Không gửi job, giữ GLB và G1 mở.
-- Tiếp theo đo riêng chuyển động tâm cổ chân và chuyển động do xoay bàn chân qua biên, xác định thành phần gây sai lệch trước khi chỉnh tiếp.
