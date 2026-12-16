@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-16 · ST-22-126 · Phân bổ biên độ hai khớp
+
+- Nền sạch 706ec69 trên feat/ohmygame-studio-integration. Kế hoạch 5e41954.
+- [QA126](qa/ST-22-126/README.md) thử 9 tỷ lệ. Hai bản qua sàng lọc giữ tiếp đất nhưng vẫn bị chặn ở 12 phép đo. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra, Reviewer độc lập đọc mã. Bổ sung phần dư góc ngoài vùng chỉnh và đo dịch XZ. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo kiểm bảy đỉnh mới và thử tỷ lệ trung gian giữa k=10 và k=25.
+
 ## 2026-12-16 · ST-22-125 · Đối chiếu vector ở điểm nối Run
 
 - Nền sạch 0c146bb trên feat/ohmygame-studio-integration. Kế hoạch bb83707.
