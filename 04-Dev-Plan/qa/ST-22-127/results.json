@@ -1,0 +1,2385 @@
+[
+  {
+    "k": 0,
+    "thigh": 0.25,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 203,
+        "maxIncrease": 62.26655281775405
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 769,
+        "maxIncrease": 115.52039689009234
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 65.01956618879228
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 171,
+        "maxIncrease": 44.498496967144604
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 65.75829959754867
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 166,
+        "maxIncrease": 63.69731760287482
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 65.64354846936942
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 65.77627555643642
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 65.56716018540351
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 65.68797551167938
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 65.46835686284658
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 65.64091193299328
+      }
+    ],
+    "shin": 0.25,
+    "endpoint": {
+      "body": 4450.404447605671,
+      "right": 595.4570367868051,
+      "ankle": 477.2722148177177,
+      "worse": 164,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 65.46835686284658,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    },
+    "interior": {
+      "body": 4446.313764571632,
+      "right": 549.9223789952691,
+      "ankle": 439.13199825902393,
+      "worse": 164,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 65.64091193299328,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    }
+  },
+  {
+    "k": 10,
+    "thigh": 0.251,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 191,
+        "maxIncrease": 52.67209327626753
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 765,
+        "maxIncrease": 98.4131733350996
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 56.71596472925478
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 168,
+        "maxIncrease": 39.15697415372534
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 57.41811938938497
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 55.51702244814328
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 57.32876088194473
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 57.42696686059162
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 57.26683167632723
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 57.36373450644521
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 57.186181852463164
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 57.325738190313814
+      }
+    ],
+    "shin": 0.249,
+    "endpoint": {
+      "body": 4469.816618640956,
+      "right": 603.2659354792886,
+      "ankle": 491.3489697381654,
+      "worse": 160,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 57.18618185246328,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    },
+    "interior": {
+      "body": 4465.700910317323,
+      "right": 557.2115090937731,
+      "ankle": 453.23248932521835,
+      "worse": 160,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 57.325738190313814,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    }
+  },
+  {
+    "k": 11,
+    "thigh": 0.2511,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 191,
+        "maxIncrease": 51.71518334040255
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 96.70255101825478
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 55.88591825489141
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 168,
+        "maxIncrease": 38.62649478541135
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 56.58439627367261
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 54.69948073981061
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 56.49761757825968
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 56.59231454678866
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 56.43715583159985
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 56.53163135667489
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 56.358348392999915
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 56.49455538537825
+      }
+    ],
+    "shin": 0.2489,
+    "endpoint": {
+      "body": 4471.758223335649,
+      "right": 604.065027735248,
+      "ankle": 492.7636479431283,
+      "worse": 160,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 56.35834839300003,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    },
+    "interior": {
+      "body": 4467.640024505306,
+      "right": 557.9608958209495,
+      "ankle": 454.6500391514596,
+      "worse": 160,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 56.494555385378135,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    }
+  },
+  {
+    "k": 12,
+    "thigh": 0.2512,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 191,
+        "maxIncrease": 50.75875670685812
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 94.99194681971403
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 55.055929767832936
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 168,
+        "maxIncrease": 38.096691013427574
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 55.750727586842004
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 53.88202923704182
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 55.66653616925532
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 55.75771364663592
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 55.6075458210687
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 55.69958752988998
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 55.53058593437595
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 55.66343433176962
+      }
+    ],
+    "shin": 0.2488,
+    "endpoint": {
+      "body": 4473.699899040218,
+      "right": 604.8673778364039,
+      "ankle": 494.1795558995178,
+      "worse": 160,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 55.53058593437606,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    },
+    "interior": {
+      "body": 4469.579210091674,
+      "right": 558.713945582783,
+      "ankle": 456.0689016422363,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.03222157463028452
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.03222157463028452
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.03222157463028452
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.03222157463028452
+        }
+      ],
+      "maxIncrease": 55.66343433176962,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    }
+  },
+  {
+    "k": 13,
+    "thigh": 0.2513,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 191,
+        "maxIncrease": 49.80281921634875
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 93.28136080591685
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 54.2259995068315
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 168,
+        "maxIncrease": 37.56756478447272
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 54.91711353967696
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 53.06466830972772
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 54.835516867814476
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 54.92316437174611
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 54.778001801277924
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 54.86760320619726
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 54.702894713082514
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 54.832374551675
+      }
+    ],
+    "shin": 0.2487,
+    "endpoint": {
+      "body": 4475.6416453497695,
+      "right": 605.6729730071905,
+      "ankle": 495.59668308596156,
+      "worse": 160,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 54.702894713082514,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    },
+    "interior": {
+      "body": 4471.518465594501,
+      "right": 559.4706426598009,
+      "ankle": 457.48906467944397,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.1846317462773186
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.1846317462773186
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.1846317462773186
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.1846317462773186
+        }
+      ],
+      "maxIncrease": 54.83237455167489,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    }
+  },
+  {
+    "k": 14,
+    "thigh": 0.2514,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 191,
+        "maxIncrease": 48.847376788430324
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 91.57079298018107
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 53.396127728747615
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 168,
+        "maxIncrease": 37.039118056638415
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 54.083554300057926
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 52.247398439628114
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 54.00455989052921
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 54.088666838455765
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 53.94852423392183
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 54.03567833460045
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 53.875274711720635
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 54.00137749275757
+      }
+    ],
+    "shin": 0.2486,
+    "endpoint": {
+      "body": 4477.583461077969,
+      "right": 606.4817992980901,
+      "ankle": 497.0150186406385,
+      "worse": 160,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 53.87527471172075,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    },
+    "interior": {
+      "body": 4473.457794729736,
+      "right": 560.2309748909265,
+      "ankle": 458.91051686184517,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.3374498246676012
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.3374498246676012
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.3374498246676012
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.3374498246676012
+        }
+      ],
+      "maxIncrease": 54.00137749275768,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    }
+  },
+  {
+    "k": 15,
+    "thigh": 0.2515,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 183,
+        "maxIncrease": 47.892435441693436
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 89.86024335230832
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 52.56631466475358
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 36.51135283310242
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 53.25005014342389
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 51.430219917393515
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 53.173665465184854
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 53.2542214303769
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 53.119113219230144
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 53.20381335821446
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 53.0477263960787
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 53.17044274379714
+      }
+    ],
+    "shin": 0.2485,
+    "endpoint": {
+      "body": 4479.525347210199,
+      "right": 607.2938448964416,
+      "ankle": 498.43455279012716,
+      "worse": 160,
+      "newWorse": 0,
+      "newVertices": [],
+      "maxIncrease": 53.0477263960787,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    },
+    "interior": {
+      "body": 4475.3971952576585,
+      "right": 560.9949246218392,
+      "ankle": 460.33324518738283,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.49067357405101575
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.49067357405101575
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.49067357405101575
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.49067357405101575
+        }
+      ],
+      "maxIncrease": 53.17044274379714,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    }
+  },
+  {
+    "k": 16,
+    "thigh": 0.2516,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 179,
+        "maxIncrease": 46.93800129198965
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 88.20370456873025
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 51.736560575506815
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 35.98427107460151
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 52.41660122999497
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 50.61313319683211
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 52.342833831340954
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 52.419828206287434
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 52.289768999850935
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 52.372008473722644
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 52.220249886016745
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 52.33957062069544
+      }
+    ],
+    "shin": 0.2484,
+    "endpoint": {
+      "body": 4481.467302514643,
+      "right": 608.1090958674955,
+      "ankle": 499.85527475263336,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.0979589080916412
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.0979589080916412
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.0979589080916412
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.0979589080916412
+        }
+      ],
+      "maxIncrease": 52.22024988601686,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    },
+    "interior": {
+      "body": 4477.336667196701,
+      "right": 561.7624794264664,
+      "ankle": 461.75723875431436,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.6443038547326978
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.6443038547326978
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.6443038547326978
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.6443038547326978
+        }
+      ],
+      "maxIncrease": 52.33957062069544,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    }
+  },
+  {
+    "k": 17,
+    "thigh": 0.2517,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 179,
+        "maxIncrease": 45.98408053975524
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 86.55094610212745
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 50.90686570228729
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 35.45787473936804
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 51.58320776296307
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 49.79613866617615
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 51.51206525918644
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 51.58548731026394
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 51.46049184778133
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 51.540263910482736
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 51.39284560263775
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 51.50876139038223
+      }
+    ],
+    "shin": 0.2483,
+    "endpoint": {
+      "body": 4483.409327889369,
+      "right": 608.9275401195599,
+      "ankle": 501.27717484786626,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.2625165318816016
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.2625165318816016
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.2625165318816016
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.2625165318816016
+        }
+      ],
+      "maxIncrease": 51.39284560263786,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    },
+    "interior": {
+      "body": 4479.276211585875,
+      "right": 562.5336232762409,
+      "ankle": 463.18248554281416,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.7983404016683835
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.7983404016683835
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.7983404016683835
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.7983404016683835
+        }
+      ],
+      "maxIncrease": 51.50876139038223,
+      "positive": 149,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    }
+  },
+  {
+    "k": 18,
+    "thigh": 0.2518,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 179,
+        "maxIncrease": 45.030679501050514
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 84.89820640365542
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 50.077230284958546
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 34.93216587642286
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 50.74987000566966
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 48.97923666508268
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 50.681359913094866
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 50.75119911464992
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 50.63128195735999
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 50.708579942293
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 50.565513794728986
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 164,
+        "maxIncrease": 50.67801486260487
+      }
+    ],
+    "shin": 0.2482,
+    "endpoint": {
+      "body": 4485.3514233063415,
+      "right": 609.7491646397732,
+      "ankle": 502.7002430170325,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.42747693642968443
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.42747693642968443
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.42747693642968443
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.42747693642968443
+        }
+      ],
+      "maxIncrease": 50.5655137947291,
+      "positive": 153,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    },
+    "interior": {
+      "body": 4481.215826812905,
+      "right": 563.3083418857607,
+      "ankle": 464.6089743477418,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.9527825786026369
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.9527825786026369
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.9527825786026369
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.9527825786026369
+        }
+      ],
+      "maxIncrease": 50.678014862604755,
+      "positive": 149,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    }
+  },
+  {
+    "k": 19,
+    "thigh": 0.2519,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 179,
+        "maxIncrease": 44.07780457823037
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 762,
+        "maxIncrease": 83.24548547498216
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 49.24765459986861
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 34.407146404380626
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 49.916588109616555
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 48.16242769884616
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 49.850718076601424
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 49.9169637250053
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 49.80213968088083
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 49.87695669518564
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 49.73825471963971
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 49.847331939419746
+      }
+    ],
+    "shin": 0.2481,
+    "endpoint": {
+      "body": 4487.293588619527,
+      "right": 610.5739565125567,
+      "ankle": 504.12446934195407,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.5928399615443141
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.5928399615443141
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.5928399615443141
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.5928399615443141
+        }
+      ],
+      "maxIncrease": 49.738254719639826,
+      "positive": 149,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    },
+    "interior": {
+      "body": 4483.155513477971,
+      "right": 564.0866201226993,
+      "ankle": 466.0366930815502,
+      "worse": 160,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.1076307699388508
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.1076307699388508
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.1076307699388508
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.1076307699388508
+        }
+      ],
+      "maxIncrease": 49.84733193941963,
+      "positive": 149,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    }
+  },
+  {
+    "k": 20,
+    "thigh": 0.252,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 187,
+        "maxIncrease": 43.125462280536624
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 759,
+        "maxIncrease": 81.592783310296
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 48.41813888294007
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 33.88281836517075
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 49.08336230269367
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 47.34571211498064
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 49.020139961823475
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 49.082781277423805
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 48.973065204054706
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 49.04539432233935
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 164,
+        "maxIncrease": 48.9110684866356
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 49.016712676194174
+      }
+    ],
+    "shin": 0.248,
+    "endpoint": {
+      "body": 4489.235822312943,
+      "right": 611.4019029578097,
+      "ankle": 505.54984386218314,
+      "worse": 164,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.7586050153925044
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.7586050153925044
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.7586050153925044
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.7586050153925044
+        }
+      ],
+      "maxIncrease": 48.91106848663571,
+      "positive": 145,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 126
+      }
+    },
+    "interior": {
+      "body": 4485.095272237584,
+      "right": 564.8684431838576,
+      "ankle": 467.46563083202136,
+      "worse": 160,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.262884859649148
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.262884859649148
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.262884859649148
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.262884859649148
+        }
+      ],
+      "maxIncrease": 49.016712676194174,
+      "positive": 149,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    }
+  },
+  {
+    "k": 21,
+    "thigh": 0.2521,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 187,
+        "maxIncrease": 42.17365922294201
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 759,
+        "maxIncrease": 79.94009992288011
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 47.58868339418643
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 33.35918376242563
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 48.25019282610424
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 46.529090350592014
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 48.1896257804857
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 48.24865212689633
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 48.144058657349206
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 48.21389336762377
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 48.08395564915736
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 48.18615647267143
+      }
+    ],
+    "shin": 0.2479,
+    "endpoint": {
+      "body": 4491.178126488358,
+      "right": 612.2329911493501,
+      "ankle": 506.97635715343347,
+      "worse": 160,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 0.9247727359422697
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 0.9247727359422697
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 0.9247727359422697
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 0.9247727359422697
+        }
+      ],
+      "maxIncrease": 48.083955649157474,
+      "positive": 145,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    },
+    "interior": {
+      "body": 4487.035099983776,
+      "right": 565.6537967242022,
+      "ankle": 468.895776581335,
+      "worse": 160,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.4185436412956278
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.4185436412956278
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.4185436412956278
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.4185436412956278
+        }
+      ],
+      "maxIncrease": 48.18615647267154,
+      "positive": 149,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    }
+  },
+  {
+    "k": 22,
+    "thigh": 0.2522,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 187,
+        "maxIncrease": 41.222402120237916
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 759,
+        "maxIncrease": 78.28743527604911
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 46.75928838535401
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 32.83624458462424
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 47.417079884496275
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 163,
+        "maxIncrease": 45.71256275261112
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 47.35917581078172
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 47.41457644353841
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 47.31512045390491
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 156,
+        "maxIncrease": 47.3824538134038
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 157,
+        "maxIncrease": 47.256916167838426
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 47.35566465100396
+      }
+    ],
+    "shin": 0.2478,
+    "endpoint": {
+      "body": 4493.120499489024,
+      "right": 613.0672080940061,
+      "ankle": 508.40399944293233,
+      "worse": 157,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.0913423152089763
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.0913423152089763
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.0913423152089763
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.0913423152089763
+        }
+      ],
+      "maxIncrease": 47.25691616783854,
+      "positive": 145,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 119
+      }
+    },
+    "interior": {
+      "body": 4488.975000485455,
+      "right": 566.4426660668272,
+      "ankle": 470.3271192223872,
+      "worse": 160,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.574608616332398
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.574608616332398
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.574608616332398
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.574608616332398
+        }
+      ],
+      "maxIncrease": 47.35566465100396,
+      "positive": 145,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    }
+  },
+  {
+    "k": 23,
+    "thigh": 0.2523,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 187,
+        "maxIncrease": 40.27169780347543
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 759,
+        "maxIncrease": 76.6347893855127
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 45.9299541161879
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 32.31400285543128
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 46.58402365933921
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 167,
+        "maxIncrease": 44.896129804523525
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 46.52879026735627
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 46.580554302203495
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 160,
+        "maxIncrease": 46.48625080075692
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 46.551075816271464
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 153,
+        "maxIncrease": 46.42995046157773
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 160,
+        "maxIncrease": 46.525236978051
+      }
+    ],
+    "shin": 0.2477,
+    "endpoint": {
+      "body": 4495.062942023825,
+      "right": 613.9045413426604,
+      "ankle": 509.832761412331,
+      "worse": 153,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.2583140934812036
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.2583140934812036
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.2583140934812036
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.2583140934812036
+        }
+      ],
+      "maxIncrease": 46.429950461577846,
+      "positive": 145,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 115
+      }
+    },
+    "interior": {
+      "body": 4490.914971100861,
+      "right": 567.2350372442642,
+      "ankle": 471.7596479416074,
+      "worse": 160,
+      "newWorse": 4,
+      "newVertices": [
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.731078998473322
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.731078998473322
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.731078998473322
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.731078998473322
+        }
+      ],
+      "maxIncrease": 46.525236978051,
+      "positive": 145,
+      "groups": {
+        "ThighR": 38,
+        "ShinR": 122
+      }
+    }
+  },
+  {
+    "k": 24,
+    "thigh": 0.2524,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 183,
+        "maxIncrease": 39.32155320880915
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 759,
+        "maxIncrease": 74.98216228594629
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 45.100680839922916
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 31.792460610158685
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 45.75102440547994
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 167,
+        "maxIncrease": 44.07979186846649
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 155,
+        "maxIncrease": 45.69846938815499
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 45.74658607610979
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 45.65744998616549
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 45.719759644478586
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 45.6030588981522
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 45.69487394707335
+      }
+    ],
+    "shin": 0.2476,
+    "endpoint": {
+      "body": 4497.0054534832625,
+      "right": 614.7449783341411,
+      "ankle": 511.26263352878595,
+      "worse": 156,
+      "newWorse": 7,
+      "newVertices": [
+        {
+          "id": 577,
+          "bone": "ThighR",
+          "increase": 0.0026771904249471845
+        },
+        {
+          "id": 578,
+          "bone": "ThighR",
+          "increase": 0.0026771904249471845
+        },
+        {
+          "id": 579,
+          "bone": "ThighR",
+          "increase": 0.0026771904249471845
+        },
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.4256878460093958
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.4256878460093958
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.4256878460093958
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.4256878460093958
+        }
+      ],
+      "maxIncrease": 45.6030588981522,
+      "positive": 145,
+      "groups": {
+        "ThighR": 41,
+        "ShinR": 115
+      }
+    },
+    "interior": {
+      "body": 4492.8550140541065,
+      "right": 568.0308933171507,
+      "ankle": 473.1933515898653,
+      "worse": 159,
+      "newWorse": 7,
+      "newVertices": [
+        {
+          "id": 577,
+          "bone": "ThighR",
+          "increase": 0.024018097029738783
+        },
+        {
+          "id": 578,
+          "bone": "ThighR",
+          "increase": 0.024018097029738783
+        },
+        {
+          "id": 579,
+          "bone": "ThighR",
+          "increase": 0.024018097029738783
+        },
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.8879547424132852
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.8879547424132852
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.8879547424132852
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.8879547424132852
+        }
+      ],
+      "maxIncrease": 45.69487394707323,
+      "positive": 145,
+      "groups": {
+        "ThighR": 41,
+        "ShinR": 118
+      }
+    }
+  },
+  {
+    "k": 25,
+    "thigh": 0.2525,
+    "rows": [
+      {
+        "n": 64,
+        "mode": "endpoint",
+        "worse": 183,
+        "maxIncrease": 38.37197537777868
+      },
+      {
+        "n": 64,
+        "mode": "interior",
+        "worse": 759,
+        "maxIncrease": 73.32955396553734
+      },
+      {
+        "n": 128,
+        "mode": "endpoint",
+        "worse": 163,
+        "maxIncrease": 44.27146882255022
+      },
+      {
+        "n": 128,
+        "mode": "interior",
+        "worse": 172,
+        "maxIncrease": 31.271619829197505
+      },
+      {
+        "n": 256,
+        "mode": "endpoint",
+        "worse": 159,
+        "maxIncrease": 44.91808233212873
+      },
+      {
+        "n": 256,
+        "mode": "interior",
+        "worse": 167,
+        "maxIncrease": 43.263549354359384
+      },
+      {
+        "n": 512,
+        "mode": "endpoint",
+        "worse": 155,
+        "maxIncrease": 44.86821343051861
+      },
+      {
+        "n": 512,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 44.91267186349057
+      },
+      {
+        "n": 1024,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 44.82871821977824
+      },
+      {
+        "n": 1024,
+        "mode": "interior",
+        "worse": 155,
+        "maxIncrease": 44.88850562504172
+      },
+      {
+        "n": 2048,
+        "mode": "endpoint",
+        "worse": 156,
+        "maxIncrease": 44.77624152515864
+      },
+      {
+        "n": 2048,
+        "mode": "interior",
+        "worse": 159,
+        "maxIncrease": 44.86457558563825
+      }
+    ],
+    "shin": 0.2475,
+    "endpoint": {
+      "body": 4498.9480338487565,
+      "right": 615.5885056000794,
+      "ankle": 512.6936064312579,
+      "worse": 156,
+      "newWorse": 7,
+      "newVertices": [
+        {
+          "id": 577,
+          "bone": "ThighR",
+          "increase": 0.061208481467474485
+        },
+        {
+          "id": 578,
+          "bone": "ThighR",
+          "increase": 0.061208481467474485
+        },
+        {
+          "id": 579,
+          "bone": "ThighR",
+          "increase": 0.061208481467474485
+        },
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 1.5934631865400206
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 1.5934631865400206
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 1.5934631865400206
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 1.5934631865400206
+        }
+      ],
+      "maxIncrease": 44.77624152515875,
+      "positive": 145,
+      "groups": {
+        "ThighR": 41,
+        "ShinR": 115
+      }
+    },
+    "interior": {
+      "body": 4494.795127915484,
+      "right": 568.8302226769431,
+      "ankle": 474.6282203468141,
+      "worse": 159,
+      "newWorse": 7,
+      "newVertices": [
+        {
+          "id": 577,
+          "bone": "ThighR",
+          "increase": 0.08213226582574862
+        },
+        {
+          "id": 578,
+          "bone": "ThighR",
+          "increase": 0.08213226582574862
+        },
+        {
+          "id": 579,
+          "bone": "ThighR",
+          "increase": 0.08213226582574862
+        },
+        {
+          "id": 3108,
+          "bone": "ShinR",
+          "increase": 2.04523610843853
+        },
+        {
+          "id": 3109,
+          "bone": "ShinR",
+          "increase": 2.04523610843853
+        },
+        {
+          "id": 3110,
+          "bone": "ShinR",
+          "increase": 2.04523610843853
+        },
+        {
+          "id": 3111,
+          "bone": "ShinR",
+          "increase": 2.04523610843853
+        }
+      ],
+      "maxIncrease": 44.864575585638136,
+      "positive": 145,
+      "groups": {
+        "ThighR": 41,
+        "ShinR": 118
+      }
+    }
+  }
+]

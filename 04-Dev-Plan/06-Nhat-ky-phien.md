@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-17 · ST-22-127 · Bảy đỉnh mới trong Run
+
+- Nền sạch 5224cf5 trên feat/ohmygame-studio-integration. Kế hoạch 50b15d3.
+- [QA127](qa/ST-22-127/README.md) đo 14 tỷ lệ trung gian và ba đối chứng. Bảy đỉnh mới tại k=25 thuộc hai nhóm trùng vị trí cục bộ. Không chọn được tỷ lệ theo kế hoạch. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập rà mã. Đã đối chiếu chỉ số và xương trong sources.json. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thay đổi tổng biên độ quanh k=11, theo dõi hai nhóm và toàn lưới.
+
 ## 2026-12-16 · ST-22-126 · Phân bổ biên độ hai khớp
 
 - Nền sạch 706ec69 trên feat/ohmygame-studio-integration. Kế hoạch 5e41954.
@@ -38,10 +45,3 @@ Mẫu:
 - [QA125](qa/ST-22-125/README.md) xác nhận trùng 164 đỉnh ở 2048 bước. 153 đỉnh có tích vô hướng dương trong cả hai phép đo. Đã sửa thứ tự lấy mẫu LoopOnce của công cụ mới. Giữ GLB, runtime và G1 mở.
 - Worker viết kiểm tra CSV, Reviewer độc lập đọc mã. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử tỷ lệ chỉnh đùi và cẳng chân khác nhau quanh 25%, kiểm hướng ở 153 đỉnh và đo toàn lưới.
-
-## 2026-12-16 · ST-22-124 · Bù xoay theo nghiệm 0%
-
-- Nền sạch 008f567 trên feat/ohmygame-studio-integration. Kế hoạch 3970894.
-- [QA124](qa/ST-22-124/README.md) tái tạo chính xác ST112 ở 0%. Mức 25% giữ tiếp đất nhưng cả 12 phép đo chặn tích hợp. Giữ GLB, runtime và G1 mở.
-- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Đã bổ sung kiểm tra tổng sai số IK. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo so chỉ số và hướng thay đổi vận tốc của 164 đỉnh vượt ngưỡng trong hai phép đo 2048 bước.

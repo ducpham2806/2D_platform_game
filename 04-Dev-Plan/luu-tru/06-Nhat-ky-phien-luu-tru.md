@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-16 · ST-22-124 · Bù xoay theo nghiệm 0%
+
+- Nền sạch 008f567 trên feat/ohmygame-studio-integration. Kế hoạch 3970894.
+- [QA124](qa/ST-22-124/README.md) tái tạo chính xác ST112 ở 0%. Mức 25% giữ tiếp đất nhưng cả 12 phép đo chặn tích hợp. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập đọc mã. Đã bổ sung kiểm tra tổng sai số IK. Hai lần đo trùng byte. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo so chỉ số và hướng thay đổi vận tốc của 164 đỉnh vượt ngưỡng trong hai phép đo 2048 bước.
+
 ## 2026-12-16 · ST-22-123 · Đối chứng Run ở 0%
 
 - Nền sạch bfdbfb4 trên feat/ohmygame-studio-integration. Kế hoạch d420afa.
