@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-17 · ST-22-133 · Đo riêng đùi và cẳng chân phải
+
+- Nền sạch 6401817 trên feat/ohmygame-studio-integration. Kế hoạch 88eb574.
+- [QA133](qa/ST-22-133/README.md) xác nhận hai tác động trái dấu tại đỉnh tăng mạnh nhất của từng phép đo. Cả 12 phép đo phối hợp vẫn chặn tích hợp. Giữ GLB, runtime và G1 mở.
+- Worker viết phép chiếu, Reviewer độc lập chạy lại trùng từng byte. 3 test vectơ, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo đo độ nhạy quanh trọng số ST128 trên từng đỉnh vượt ngưỡng.
+
 ## 2026-12-17 · ST-22-132 · Nối trơn cục bộ
 
 - Nền sạch a323b82 trên feat/ohmygame-studio-integration. Kế hoạch bc505b3.

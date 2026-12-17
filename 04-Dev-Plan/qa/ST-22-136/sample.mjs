@@ -1,0 +1,392 @@
+// ST124 pose evaluation, restricted to seam samples.
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import {
+  AnimationMixer,
+  LoopOnce,
+  Vector3,
+  Quaternion,
+  REVISION,
+  InterpolateLinear,
+} from "../../../game/node_modules/three/build/three.module.js";
+import { GLTFLoader } from "../../../game/node_modules/three/examples/jsm/loaders/GLTFLoader.js";
+import { clone } from "../../../game/node_modules/three/examples/jsm/utils/SkeletonUtils.js";
+
+const qa = new URL("../", import.meta.url);
+const assets = new URL("../../05-Assets/prototype-3d/review/kai-unit-k/", qa);
+const json = (url) => JSON.parse(readFileSync(url, "utf8"));
+const sha = (b) => createHash("sha256").update(b).digest("hex");
+const profile = json(new URL("pose-thigh-study/draft-profile.json", assets));
+async function load(path, hash) {
+  const b = readFileSync(new URL(path, assets));
+  assert.equal(sha(b), hash);
+  const { scene, animations } = await new GLTFLoader().parseAsync(
+    b.buffer.slice(b.byteOffset, b.byteOffset + b.length),
+    "",
+  );
+  const clips = new Map(animations.map((c) => [c.name, c]));
+  assert.equal(animations.length, 11);
+  assert.equal(clips.size, 11);
+  assert.deepEqual(
+    Object.fromEntries(animations.map((c) => [c.name, c.duration])),
+    profile.clips,
+  );
+  return { scene, clips, hash };
+}
+
+const draft = await load(
+  "pose-thigh-study/Unit-K-Pose-Thigh-draft.glb",
+  "aa68df68e2269f8790767116ae1cfdee1645e548798c3c5a4f64633fa5bd572d",
+);
+assert.equal(REVISION, "170");
+const run = draft.clips.get("Run");
+const bytes = readFileSync(new URL("ST-22-109/results.json", qa));
+assert.equal(
+  sha(bytes),
+  "3f1d0d5b3dff54dc90ea0c4fbf4cefb10f86d346b295497a86c3deeaef635b49",
+);
+const { source, results, selected } = JSON.parse(bytes);
+assert.equal(source, draft.hash);
+const { patch: values, weights, eligible, peakShiftMm } = results[2];
+assert(eligible);
+assert.deepEqual(weights, selected);
+const trial = run.clone();
+const times = run.tracks.find((t) => t.name === "ShinR.quaternion").times;
+assert.equal(times.at(-1), run.duration);
+for (const [name, patch] of Object.entries(values)) {
+  const track = trial.tracks.find((t) => t.name === name + ".quaternion");
+  assert.deepEqual(track.times, times);
+  assert.equal(track.getInterpolation(), InterpolateLinear);
+  track.values.set(patch.flat(), 23 * 4);
+}
+const vertices = 6995;
+function sampler(clip) {
+  const root = clone(draft.scene),
+    mixer = new AnimationMixer(root);
+  mixer.clipAction(clip).setLoop(LoopOnce, 1).play().clampWhenFinished = true;
+  const list = [],
+    v = new Vector3();
+  root.updateMatrixWorld(true);
+  root.traverse((m) => {
+    if (!m.isSkinnedMesh) return;
+    const {
+      skinIndex,
+      skinWeight,
+      _st88_source_vertex: ids,
+    } = m.geometry.attributes;
+    for (let i = 0; i < ids.count; i++) {
+      let dominant,
+        largest = 0;
+      let weight = 0,
+        leftWeight = 0;
+      for (let j = 0; j < 4; j++) {
+        const bone = m.skeleton.bones[skinIndex.getComponent(i, j)];
+        if (skinWeight.getComponent(i, j) > largest) {
+          largest = skinWeight.getComponent(i, j);
+          dominant = bone.name;
+        }
+        if (bone.name === "FootL") leftWeight += skinWeight.getComponent(i, j);
+        if (bone.name === "FootR") weight += skinWeight.getComponent(i, j);
+      }
+      list.push({
+        m,
+        i,
+        dominant,
+        weights: [leftWeight, weight],
+      });
+    }
+  });
+  assert.equal(list.length, vertices);
+  return {
+    list,
+    root,
+    mixer,
+    read() {
+      root.updateMatrixWorld(true);
+      root.traverse((m) => {
+        if (m.isSkinnedMesh) m.skeleton.update();
+      });
+      const xyz = new Float64Array(vertices * 3);
+      list.forEach(({ m, i }, k) =>
+        m
+          .getVertexPosition(i, v)
+          .applyMatrix4(m.matrixWorld)
+          .toArray(xyz, 3 * k),
+      );
+      assert(xyz.every(Number.isFinite));
+      return {
+        xyz,
+        mu: root.getObjectByName("Muzzle").getWorldPosition(v).toArray(),
+      };
+    },
+  };
+}
+const { root, mixer, read, list } = sampler(trial);
+const feet = ["FootL", "FootR"].map((name, s) => {
+  const bone = root.getObjectByName(name);
+  assert.equal(bone.children.length, 0);
+  const ids = list.flatMap(({ weights }, i) => (weights[s] >= 0.9 ? [i] : []));
+  assert.equal(ids.length, 302);
+  return { bone, ids };
+});
+// Clearance in mm. Zero slope at the floor on both sides.
+// Round the max(0.6, 0.02-y) corner over a 0.1 mm band.
+function clearance(y) {
+  if (y >= 1) return 0;
+  if (y > 0) return 0.6 * (1 - y * y * (3 - 2 * y));
+  const d = 0.02 - y - 0.6;
+  if (d <= -0.05) return 0.6;
+  if (d >= 0.05) return 0.02 - y;
+  return 0.6 + (d + 0.05) ** 2 / 0.2;
+}
+const pos = (b) => b.getWorldPosition(new Vector3());
+const rot = (b) => b.getWorldQuaternion(new Quaternion()).normalize();
+function aim(bone, child, target) {
+  const p = pos(bone);
+  const delta = new Quaternion().setFromUnitVectors(
+    pos(child).sub(p).normalize(),
+    target.clone().sub(p).normalize(),
+  );
+  const local = rot(bone.parent).invert().multiply(delta).multiply(rot(bone));
+  bone.quaternion.copy(local.normalize());
+}
+const peakLiftMm = [0, 0],
+  peakLengthChangeMm = [0, 0];
+const scales = { q0: 0, relative0: 0, q25: 0.25, relative25: 0.25 };
+const candidates = Object.keys(scales);
+const peakYErrorMm = Object.fromEntries(
+  ["locked", ...candidates].map((key) => [key, 0]),
+);
+let maxErrorMm = 0;
+function solve({ bone, ids }, s, xyz, force, lockedY) {
+  const lift = clearance(1000 * Math.min(...ids.map((i) => xyz[3 * i + 1])));
+  if (lockedY === undefined && !lift && !(s === 1 && force)) return;
+  peakLiftMm[s] = Math.max(peakLiftMm[s], lift);
+  const shin = bone.parent,
+    thigh = shin.parent;
+  const h = pos(thigh),
+    k = pos(shin),
+    a = pos(bone),
+    q = rot(bone);
+  const upper = h.distanceTo(k),
+    lower = k.distanceTo(a);
+  const target = a.clone();
+  // ST112 already applied clearance at this time. Do not add it twice.
+  target.y = lockedY ?? a.y + lift / 1000;
+
+  const axis = target.clone().sub(h),
+    length = axis.length();
+  assert(length > Math.abs(upper - lower) && length < upper + lower);
+  axis.normalize();
+  const bend = k.clone().sub(h).projectOnPlane(axis);
+  assert(bend.length() > 1e-6);
+  const along = (upper ** 2 - lower ** 2 + length ** 2) / (2 * length);
+  const knee = h
+    .clone()
+    .addScaledVector(axis, along)
+    .addScaledVector(bend.normalize(), Math.sqrt(upper ** 2 - along ** 2));
+  aim(thigh, shin, knee);
+  aim(shin, bone, target);
+  bone.quaternion.copy(rot(shin).invert().multiply(q).normalize());
+  const newK = pos(shin),
+    newA = pos(bone);
+  maxErrorMm = Math.max(maxErrorMm, 1000 * newA.distanceTo(target));
+  peakLengthChangeMm[s] = Math.max(
+    peakLengthChangeMm[s],
+    1000 * Math.abs(h.distanceTo(newK) - upper),
+    1000 * Math.abs(newK.distanceTo(newA) - lower),
+  );
+}
+const bones = feet.flatMap(({ bone }) => [
+  bone,
+  bone.parent,
+  bone.parent.parent,
+]);
+import { measure } from "../ST-22-113/metrics.mjs";
+const duration = run.duration;
+const step = [times[1], duration - times.at(-2)];
+const right = feet[1].ids;
+const frame = (t, data, bone) => ({
+  t,
+  xyz: data.xyz,
+  ankle: pos(bone).toArray(),
+});
+function ik(t, data, force = false, rightY) {
+  const saved = bones.map((b) => b.quaternion.clone());
+  feet.forEach((f, s) =>
+    solve(f, s, data.xyz, force, s === 1 ? rightY : undefined),
+  );
+  const result = read();
+  const f = frame(t, result, feet[1].bone);
+  f.post = rot(feet[1].bone);
+  f.local = bones.map((b) => b.quaternion.clone());
+  bones.forEach((b, i) => b.quaternion.copy(saved[i]));
+  root.updateMatrixWorld(true);
+  assert.deepEqual(data.mu, result.mu);
+  return f;
+}
+
+const at = (side, i, n) =>
+  side ? duration - (step[1] * i) / n : (step[0] * i) / n;
+
+// Body-frame rates for the two SLERP segments, in radians per second.
+function rate(q0, q1, dt) {
+  const q = q0.clone().invert().multiply(q1).normalize();
+  const v = new Vector3(q.x, q.y, q.z);
+  if (q.w < 0) v.negate();
+  return v
+    .clone()
+    .normalize()
+    .multiplyScalar((2 * Math.atan2(v.length(), Math.abs(q.w))) / dt);
+}
+const joints = ["ThighR", "ShinR"].map((name) => {
+  const track = trial.tracks.find((t) => t.name === name + ".quaternion");
+  assert.deepEqual(track.times, times);
+  assert.equal(track.getInterpolation(), InterpolateLinear);
+  const q = (i) => new Quaternion().fromArray(track.values, i * 4).normalize();
+  const last = times.length - 1;
+  const start = rate(q(0), q(1), step[0]),
+    end = rate(q(last - 1), q(last), step[1]);
+  const half = end.clone().sub(start).multiplyScalar(0.5);
+  return { name, bone: root.getObjectByName(name), start, end, half };
+});
+// The sweep overrides the default amplitude per joint. Foot compensation remains full.
+const amplitudes = { both: 1, locked: 1, zero: 0, ...scales };
+const angles = Object.fromEntries(
+  Object.keys(amplitudes).map((k) => [k, { pre: 0, post: 0 }]),
+);
+function angle(a, b) {
+  const q = a.clone().invert().multiply(b);
+  return 2 * Math.atan2(Math.hypot(q.x, q.y, q.z), Math.abs(q.w));
+}
+function smooth(t, key, factor, data, old, weights) {
+  const saved = joints.map((j) => j.bone.quaternion.clone());
+  const foot = feet[1].bone;
+  const local = foot.quaternion.clone();
+  const target = rot(foot);
+  for (const i of [0, 1]) {
+    const { bone, half } = joints[i];
+    const angle = half.length() * factor * (weights?.[i] ?? amplitudes[key]);
+    bone.quaternion.multiply(
+      new Quaternion().setFromAxisAngle(half.clone().normalize(), angle),
+    );
+  }
+  const lockHeight = Object.hasOwn(peakYErrorMm, key);
+  if (lockHeight) {
+    // Blend in world space, then express the desired orientation in the new parent frame.
+    const desired = rot(foot).slerp(target, 1);
+    foot.quaternion.copy(
+      rot(foot.parent).invert().multiply(desired).normalize(),
+    );
+  }
+  const stats = angles[key];
+  stats.pre = Math.max(stats.pre, angle(rot(foot), target));
+  const pre = joints.map((j) => j.bone.quaternion.clone().normalize());
+  const pose = read();
+  assert.deepEqual(data.mu, pose.mu);
+  const f = ik(t, pose, false, lockHeight ? old.ankle[1] : undefined);
+  if (lockHeight)
+    peakYErrorMm[key] = Math.max(
+      peakYErrorMm[key],
+      1000 * Math.abs(f.ankle[1] - old.ankle[1]),
+    );
+  stats.post = Math.max(stats.post, angle(f.post, target));
+  foot.quaternion.copy(local);
+  f.pre = pre;
+  joints.forEach(({ bone }, i) => bone.quaternion.copy(saved[i]));
+  root.updateMatrixWorld(true);
+  return f;
+}
+let peakRetargetErrorMm = 0;
+function relativePose(t, key, data, old, base, trial) {
+  const saved = bones.map((b) => b.quaternion.clone());
+  const foot = feet[1].bone;
+  const target = rot(foot);
+  const lengths = () => [
+    pos(foot).distanceTo(pos(foot.parent)),
+    pos(foot.parent).distanceTo(pos(foot.parent.parent)),
+  ];
+  const initial = lengths();
+  bones.forEach((bone, i) => {
+    const q = bone.quaternion.copy(old.local[i]);
+    const from = base.local[i],
+      to = trial.local[i];
+    // Preserve the original stored components for an identity delta.
+    if (i < 3 || from.equals(to)) return;
+    const delta = from.clone().normalize().invert().multiply(to).normalize();
+    q.multiply(delta);
+  });
+  const result = read();
+  assert.deepEqual(result.mu, data.mu);
+  const f = frame(t, result, foot);
+  f.pre = trial.pre;
+  f.post = rot(foot);
+  const raw = key === "relative0" ? "q0" : "q25";
+  angles[key].pre = angles[raw].pre;
+  angles[key].post = Math.max(angles[key].post, angle(f.post, target));
+  peakYErrorMm[key] = Math.max(
+    peakYErrorMm[key],
+    1000 * Math.abs(f.ankle[1] - old.ankle[1]),
+  );
+  peakRetargetErrorMm = Math.max(
+    peakRetargetErrorMm,
+    1000 * Math.hypot(...f.ankle.map((v, i) => v - trial.ankle[i])),
+  );
+  lengths().forEach((x, i) => {
+    peakLengthChangeMm[1] = Math.max(
+      peakLengthChangeMm[1],
+      1000 * Math.abs(x - initial[i]),
+    );
+  });
+  bones.forEach((b, i) => b.quaternion.copy(saved[i]));
+  root.updateMatrixWorld(true);
+  return f;
+}
+
+export function envelope(t, widths) {
+  const side = t > duration / 2 ? 1 : 0;
+  const dist = side ? duration - t : t;
+  const u = (widths[side] * dist) / step[side];
+  return u >= 1 ? 0 : dist * (1 - u) ** 2;
+}
+
+export { list, right };
+let previousTime = -Infinity;
+export function sample(t, trials) {
+  assert(t > previousTime, "LoopOnce samples must advance chronologically");
+  previousTime = t;
+  mixer.setTime(t);
+  const data = read(),
+    old = ik(t, data);
+  const poses = { old };
+  const bases = new Map();
+  for (const { k, thigh, shin, widths } of trials) {
+    const factor = envelope(t, widths);
+    if (!factor) {
+      angles.relative25.post = Math.max(
+        angles.relative25.post,
+        angle(old.post, rot(feet[1].bone)),
+      );
+      poses[k] = old;
+      continue;
+    }
+    if (!bases.has(factor))
+      bases.set(factor, smooth(t, "q0", factor, data, old));
+    const base = bases.get(factor);
+    const adjusted = smooth(t, "q25", factor, data, old, [thigh, shin]);
+    poses[k] = relativePose(t, "relative25", data, old, base, adjusted);
+  }
+  return poses;
+}
+export { at };
+export {
+  times,
+  duration,
+  feet,
+  peakYErrorMm,
+  peakLengthChangeMm,
+  maxErrorMm,
+  peakRetargetErrorMm,
+  angles,
+};

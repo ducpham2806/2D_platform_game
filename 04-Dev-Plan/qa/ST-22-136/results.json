@@ -1,0 +1,1573 @@
+{
+  "geometry": {
+    "old": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ]
+    },
+    "4-4": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.02890914502529892
+    },
+    "4-8": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.02890914502529892
+    },
+    "4-16": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.02890914502529892
+    },
+    "8-4": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.016454839641190898
+    },
+    "8-8": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.01345769377576987
+    },
+    "8-16": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.01345769377576987
+    },
+    "16-4": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.016454839641190898
+    },
+    "16-8": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.012098445234649825
+    },
+    "16-16": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.006477673305453751
+    },
+    "st135": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.008750476721901995
+    }
+  },
+  "bounds": {
+    "target": 0.00020705589776512587,
+    "length": 0.00010121189913947504,
+    "height": 1.7181922551401385e-8,
+    "angle": 0.000003190829380696995
+  },
+  "rows": [
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "4-4",
+      "ankle": 608.8411413997128,
+      "oldAnkle": 669.227797341448,
+      "worse": 191,
+      "maxIncrease": 43.22226307841947,
+      "added": 0,
+      "improved": 12
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "4-8",
+      "ankle": 609.4964169760632,
+      "oldAnkle": 669.227797341448,
+      "worse": 191,
+      "maxIncrease": 42.67171712217632,
+      "added": 0,
+      "improved": 60
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "4-16",
+      "ankle": 612.1885614252286,
+      "oldAnkle": 669.227797341448,
+      "worse": 183,
+      "maxIncrease": 40.449567173359554,
+      "added": 0,
+      "improved": 191
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "8-4",
+      "ankle": 609.3949488286237,
+      "oldAnkle": 669.227797341448,
+      "worse": 191,
+      "maxIncrease": 42.80702273444331,
+      "added": 0,
+      "improved": 8
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "8-8",
+      "ankle": 610.050785266307,
+      "oldAnkle": 669.227797341448,
+      "worse": 191,
+      "maxIncrease": 42.257560051698704,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "8-16",
+      "ankle": 612.7452079736767,
+      "oldAnkle": 669.227797341448,
+      "worse": 191,
+      "maxIncrease": 40.03973260455746,
+      "added": 0,
+      "improved": 191
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "16-4",
+      "ankle": 611.9631295061669,
+      "oldAnkle": 669.227797341448,
+      "worse": 191,
+      "maxIncrease": 40.74972500151412,
+      "added": 0,
+      "improved": 152
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "16-8",
+      "ankle": 612.6215740897209,
+      "oldAnkle": 669.227797341448,
+      "worse": 191,
+      "maxIncrease": 40.20486459830437,
+      "added": 0,
+      "improved": 183
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "16-16",
+      "ankle": 615.3266036563433,
+      "oldAnkle": 669.227797341448,
+      "worse": 191,
+      "maxIncrease": 38.00539818937142,
+      "added": 0,
+      "improved": 183
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "k": "st135",
+      "ankle": 630.2895521822126,
+      "oldAnkle": 669.227797341448,
+      "worse": 179,
+      "maxIncrease": 26.21284705891395,
+      "added": 0,
+      "improved": 191
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "4-4",
+      "ankle": 3944.1912453023656,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 92.43470681606595,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "4-8",
+      "ankle": 3944.7539636636816,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 86.74370248614196,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "4-16",
+      "ankle": 3947.148687915627,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 62.407112449900524,
+      "added": 0,
+      "improved": 756
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "8-4",
+      "ankle": 3944.6959469973326,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 86.2613838427651,
+      "added": 0,
+      "improved": 3
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "8-8",
+      "ankle": 3945.2643948122313,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 80.57117465948704,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "8-16",
+      "ankle": 3947.6827822222076,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 56.23781263060209,
+      "added": 0,
+      "improved": 762
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "16-4",
+      "ankle": 3947.095762476588,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 61.94548117249451,
+      "added": 0,
+      "improved": 762
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "16-8",
+      "ankle": 3947.6908207719844,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 56.25872817407526,
+      "added": 0,
+      "improved": 762
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "16-16",
+      "ankle": 3950.219203551671,
+      "oldAnkle": 3953.751744953755,
+      "worse": 765,
+      "maxIncrease": 31.939402982500724,
+      "added": 3,
+      "improved": 762
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "k": "st135",
+      "ankle": 3948.094093330686,
+      "oldAnkle": 3953.751744953755,
+      "worse": 762,
+      "maxIncrease": 52.21885155374457,
+      "added": 0,
+      "improved": 762
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "4-4",
+      "ankle": 437.85349961048644,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 46.909596004418404,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "4-8",
+      "ankle": 438.08167892534186,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 46.765876952139706,
+      "added": 0,
+      "improved": 80
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "4-16",
+      "ankle": 439.01281863948196,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 46.20231721809216,
+      "added": 0,
+      "improved": 163
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "8-4",
+      "ankle": 438.0390784326513,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 46.81479460985065,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "8-8",
+      "ankle": 438.2672578519994,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 46.671087657702174,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "8-16",
+      "ankle": 439.19839788188466,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 46.107575209139895,
+      "added": 0,
+      "improved": 163
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "16-4",
+      "ankle": 438.89900111101826,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 46.33361441620855,
+      "added": 0,
+      "improved": 143
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "16-8",
+      "ankle": 439.1271839774824,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 46.189955872713654,
+      "added": 0,
+      "improved": 159
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "16-16",
+      "ankle": 440.05833824770804,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 45.62663262382773,
+      "added": 0,
+      "improved": 163
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "k": "st135",
+      "ankle": 466.551212468919,
+      "oldAnkle": 518.9333891069538,
+      "worse": 163,
+      "maxIncrease": 30.17739186769313,
+      "added": 0,
+      "improved": 163
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "4-4",
+      "ankle": 780.9104898701746,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 33.15866940914037,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "4-8",
+      "ankle": 781.6117146118102,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 32.55661568507634,
+      "added": 0,
+      "improved": 12
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "4-16",
+      "ankle": 784.4965861027887,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 30.26328487620964,
+      "added": 0,
+      "improved": 168
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "8-4",
+      "ankle": 781.499070886817,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 32.75776097222132,
+      "added": 0,
+      "improved": 8
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "8-8",
+      "ankle": 782.2014584028232,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 32.156500964037434,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "8-16",
+      "ankle": 785.0910551383204,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 29.86644650465138,
+      "added": 0,
+      "improved": 168
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "16-4",
+      "ankle": 784.234437380387,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 30.73795020502081,
+      "added": 0,
+      "improved": 164
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "16-8",
+      "ankle": 784.9422194381893,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 30.13988615817817,
+      "added": 0,
+      "improved": 164
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "16-16",
+      "ankle": 787.8537546693879,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 27.863085412644807,
+      "added": 0,
+      "improved": 168
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "k": "st135",
+      "ankle": 797.9176469701079,
+      "oldAnkle": 828.6893188029816,
+      "worse": 168,
+      "maxIncrease": 20.5954211830811,
+      "added": 0,
+      "improved": 168
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "4-4",
+      "ankle": 462.1651384524945,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.33834143433842,
+      "added": 0,
+      "improved": 8
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "4-8",
+      "ankle": 462.2194969347452,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.30267966994211,
+      "added": 0,
+      "improved": 84
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "4-16",
+      "ankle": 462.4410556460161,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.16147048841208,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "8-4",
+      "ankle": 462.20848006183667,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.31504043119651,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "8-8",
+      "ankle": 462.26283908047196,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.27937930372843,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "8-16",
+      "ankle": 462.4843999694773,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.13817264243744,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "16-4",
+      "ankle": 462.40967263170944,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.1967232077817,
+      "added": 0,
+      "improved": 133
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "16-8",
+      "ankle": 462.46403431485606,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.1610646274886,
+      "added": 0,
+      "improved": 148
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "16-16",
+      "ankle": 462.68560606127056,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 47.01986804707792,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "k": "st135",
+      "ankle": 489.3838166619593,
+      "oldAnkle": 539.9486740044103,
+      "worse": 160,
+      "maxIncrease": 30.597174480048466,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "4-4",
+      "ankle": 435.55413596780335,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 45.975449129128606,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "4-8",
+      "ankle": 435.8682258258595,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 45.78136144379573,
+      "added": 0,
+      "improved": 80
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "4-16",
+      "ankle": 437.1494957590529,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 45.0199040617664,
+      "added": 0,
+      "improved": 163
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "8-4",
+      "ankle": 435.80875286619465,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 45.848646168816686,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "8-8",
+      "ankle": 436.1228424883362,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 45.654584076222704,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "8-16",
+      "ankle": 437.4041112608069,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 44.89322692274516,
+      "added": 0,
+      "improved": 163
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "16-4",
+      "ankle": 436.98855838783317,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 45.20282590338263,
+      "added": 0,
+      "improved": 126
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "16-8",
+      "ankle": 437.3026527309346,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 45.008867556321775,
+      "added": 0,
+      "improved": 159
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "16-16",
+      "ankle": 438.5839410682873,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 44.2479167968969,
+      "added": 0,
+      "improved": 163
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "k": "st135",
+      "ankle": 464.36172784909945,
+      "oldAnkle": 516.6641664081753,
+      "worse": 163,
+      "maxIncrease": 29.491188112883606,
+      "added": 0,
+      "improved": 163
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "4-4",
+      "ankle": 476.2939469495692,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.223793457006764,
+      "added": 0,
+      "improved": 8
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "4-8",
+      "ankle": 476.30726309998505,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.21500218405481,
+      "added": 0,
+      "improved": 80
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "4-16",
+      "ankle": 476.36151997222163,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.17994483350208,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "8-4",
+      "ankle": 476.3044538645857,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.21805890558744,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "8-8",
+      "ankle": 476.3177700601889,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.20926767079959,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "8-16",
+      "ankle": 476.3720271160825,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.17421047281596,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "16-4",
+      "ankle": 476.35329698556166,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.188894878058136,
+      "added": 0,
+      "improved": 129
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "16-8",
+      "ankle": 476.3666134015243,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.18010379651639,
+      "added": 0,
+      "improved": 141
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "16-16",
+      "ankle": 476.42087135529664,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 47.145047211428505,
+      "added": 0,
+      "improved": 148
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "k": "st135",
+      "ankle": 502.92718457005805,
+      "oldAnkle": 552.6703695108531,
+      "worse": 156,
+      "maxIncrease": 30.553615789570017,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "4-4",
+      "ankle": 453.5403104408239,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 47.36521601281402,
+      "added": 0,
+      "improved": 8
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "4-8",
+      "ankle": 453.6158228401079,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 47.31623148313997,
+      "added": 0,
+      "improved": 84
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "4-16",
+      "ankle": 453.9235700488929,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 47.12206050626514,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "8-4",
+      "ankle": 453.60044770754206,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 47.33328007802402,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "8-8",
+      "ankle": 453.67596093192935,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 47.28429676328426,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "8-16",
+      "ankle": 453.9837114871295,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 47.09013060100483,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "16-4",
+      "ankle": 453.8795449673699,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 47.17093404284117,
+      "added": 0,
+      "improved": 133
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "16-8",
+      "ankle": 453.9550623771853,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 47.12195557878897,
+      "added": 0,
+      "improved": 148
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "16-16",
+      "ankle": 454.26282998382203,
+      "oldAnkle": 531.9902183581938,
+      "worse": 160,
+      "maxIncrease": 46.92780864287079,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "k": "st135",
+      "ankle": 481.0382377189599,
+      "oldAnkle": 531.9902183581938,
+      "worse": 156,
+      "maxIncrease": 30.59899071523955,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "4-4",
+      "ankle": 488.1453694644387,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.16258125700665,
+      "added": 0,
+      "improved": 11
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "4-8",
+      "ankle": 488.14867609755515,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.16040130980855,
+      "added": 0,
+      "improved": 80
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "4-16",
+      "ankle": 488.1621482649407,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.151672405070485,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "8-4",
+      "ankle": 488.1479624243983,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.161158671522685,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "8-8",
+      "ankle": 488.1512690605397,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.15897872667745,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "8-16",
+      "ankle": 488.16474124021994,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.15024983140336,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "16-4",
+      "ankle": 488.1600327485181,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.15391746327418,
+      "added": 0,
+      "improved": 133
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "16-8",
+      "ankle": 488.16333939930445,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.15173752789417,
+      "added": 0,
+      "improved": 141
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "16-16",
+      "ankle": 488.1768116386459,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 47.1430086707162,
+      "added": 0,
+      "improved": 148
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "k": "st135",
+      "ankle": 514.5841799359666,
+      "oldAnkle": 564.0305103040305,
+      "worse": 156,
+      "maxIncrease": 30.520662147372946,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "4-4",
+      "ankle": 465.89263294839463,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.25751921147901,
+      "added": 0,
+      "improved": 12
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "4-8",
+      "ankle": 465.9110288880283,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.24543864583211,
+      "added": 0,
+      "improved": 84
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "4-16",
+      "ankle": 465.9859795314695,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.19722849576442,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "8-4",
+      "ankle": 465.90715325928454,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.249645458264695,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "8-8",
+      "ankle": 465.92554928021093,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.237564964523585,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "8-16",
+      "ankle": 466.0005002540259,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.18935510218148,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "16-4",
+      "ankle": 465.974608468082,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.20957491570459,
+      "added": 0,
+      "improved": 129
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "16-8",
+      "ankle": 465.99300488892817,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.19749471031457,
+      "added": 0,
+      "improved": 141
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "16-16",
+      "ankle": 466.0679574924027,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 47.14928600227563,
+      "added": 0,
+      "improved": 152
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "k": "st135",
+      "ankle": 492.6451727283184,
+      "oldAnkle": 542.577704266965,
+      "worse": 160,
+      "maxIncrease": 30.572364548492942,
+      "added": 0,
+      "improved": 160
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "4-4",
+      "ankle": 507.4108848979111,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.0935376862285,
+      "added": 0,
+      "improved": 11
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "4-8",
+      "ankle": 507.41170770390045,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.092995390802,
+      "added": 0,
+      "improved": 80
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "4-16",
+      "ankle": 507.4150595710236,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.09081921613972,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "8-4",
+      "ankle": 507.41152678947986,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.09318340446009,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "8-8",
+      "ankle": 507.41234959566395,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.09264110918059,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "8-16",
+      "ankle": 507.41570146357816,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.090464935112664,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "16-4",
+      "ankle": 507.4145205544549,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.09137983649771,
+      "added": 0,
+      "improved": 133
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "16-8",
+      "ankle": 507.41534336157315,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.090837541811766,
+      "added": 0,
+      "improved": 141
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "16-16",
+      "ankle": 507.41869523329217,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 47.08866137014081,
+      "added": 0,
+      "improved": 148
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "k": "st135",
+      "ankle": 533.7198286910713,
+      "oldAnkle": 582.9372063792414,
+      "worse": 156,
+      "maxIncrease": 30.476121125386726,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "4-4",
+      "ankle": 469.40957658361367,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.212234471892884,
+      "added": 0,
+      "improved": 8
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "4-8",
+      "ankle": 469.41414353229317,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.20923687107779,
+      "added": 0,
+      "improved": 80
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "4-16",
+      "ankle": 469.4327501753433,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.19722859828369,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "8-4",
+      "ankle": 469.4131654301525,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.21028013488785,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "8-8",
+      "ankle": 469.4177323843823,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.207282538480285,
+      "added": 0,
+      "improved": 0
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "8-16",
+      "ankle": 469.4363390499929,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.195274283422236,
+      "added": 0,
+      "improved": 156
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "16-4",
+      "ankle": 469.4298471122423,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.20032440153909,
+      "added": 0,
+      "improved": 133
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "16-8",
+      "ankle": 469.434414093661,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.19732682282904,
+      "added": 0,
+      "improved": 141
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "16-16",
+      "ankle": 469.45302087005587,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 47.18531863902888,
+      "added": 0,
+      "improved": 148
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "k": "st135",
+      "ankle": 495.95850777311995,
+      "oldAnkle": 545.6050783656098,
+      "worse": 156,
+      "maxIncrease": 30.55331716241028,
+      "added": 0,
+      "improved": 156
+    }
+  ]
+}

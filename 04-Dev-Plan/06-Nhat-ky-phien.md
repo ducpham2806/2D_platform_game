@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-18 · ST-22-136 · Thời lượng chỉnh hai đầu vòng Run
+
+- Nền sạch 1b6834d trên feat/ohmygame-studio-integration. Kế hoạch b883d72.
+- [QA136](qa/ST-22-136/README.md) cả 9 cặp giữ tiếp đất trên 4.609 mẫu. Năm cặp giảm cực đại đều làm chênh vận tốc cổ chân tăng. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập rà mã. 2 test thời lượng, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo dựng đoạn xem chậm so ST112, ST128 và 8-16 ở cùng góc máy.
+
 ## 2026-12-17 · ST-22-135 · Kiểm tra toàn vòng Run
 
 - Nền sạch 860a55a trên feat/ohmygame-studio-integration. Kế hoạch 13f22eb.
@@ -38,10 +45,3 @@ Mẫu:
 - [QA134](qa/ST-22-134/README.md) đo trực tiếp cả 2.551 lượt vượt ngưỡng đều giảm, không thêm lượt mới. Cả 12 phép đo vẫn chặn tích hợp. Giữ GLB, runtime và G1 mở.
 - Worker viết kiểm tra góc, Reviewer độc lập rà phép đo. 4 test góc, 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo tăng dần bước theo hướng đã đo và kiểm tra lại toàn vòng.
-
-## 2026-12-17 · ST-22-133 · Đo riêng đùi và cẳng chân phải
-
-- Nền sạch 6401817 trên feat/ohmygame-studio-integration. Kế hoạch 88eb574.
-- [QA133](qa/ST-22-133/README.md) xác nhận hai tác động trái dấu tại đỉnh tăng mạnh nhất của từng phép đo. Cả 12 phép đo phối hợp vẫn chặn tích hợp. Giữ GLB, runtime và G1 mở.
-- Worker viết phép chiếu, Reviewer độc lập chạy lại trùng từng byte. 3 test vectơ, 895 test game, 32 test asset, lint, build và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo đo độ nhạy quanh trọng số ST128 trên từng đỉnh vượt ngưỡng.
