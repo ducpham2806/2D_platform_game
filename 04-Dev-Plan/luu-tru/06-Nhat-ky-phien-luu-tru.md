@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-18 · ST-22-136 · Thời lượng chỉnh hai đầu vòng Run
+
+- Nền sạch 1b6834d trên feat/ohmygame-studio-integration. Kế hoạch b883d72.
+- [QA136](qa/ST-22-136/README.md) cả 9 cặp giữ tiếp đất trên 4.609 mẫu. Năm cặp giảm cực đại đều làm chênh vận tốc cổ chân tăng. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập rà mã. 2 test thời lượng, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo dựng đoạn xem chậm so ST112, ST128 và 8-16 ở cùng góc máy.
+
 ## 2026-12-17 · ST-22-135 · Kiểm tra toàn vòng Run
 
 - Nền sạch 860a55a trên feat/ohmygame-studio-integration. Kế hoạch 13f22eb.
