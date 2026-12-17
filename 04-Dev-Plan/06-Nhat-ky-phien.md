@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-18 · ST-22-138 · Chân phải qua năm lần nối vòng Run
+
+- Nền sạch da6cf5f trên feat/ohmygame-studio-integration. Kế hoạch bc45c1b.
+- [QA138](qa/ST-22-138/README.md) ba pha 60 Hz giả lập, lệch ST128 và 8-16 dưới 0,001 pixel ở chân phải. Chưa xác minh trong phòng chơi. Giữ GLB, runtime và G1 mở.
+- Worker viết phép đo bước, Reviewer độc lập rà tĩnh. 4 test bước, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo kiểm tra chuyển tiếp Idle → Run → Idle trên KaiActor.
+
 ## 2026-12-18 · ST-22-137 · Quay chậm Unit-K Run
 
 - Nền sạch 199c3ae trên feat/ohmygame-studio-integration. Kế hoạch 7badfb4.
@@ -38,10 +45,3 @@ Mẫu:
 - [QA136](qa/ST-22-136/README.md) cả 9 cặp giữ tiếp đất trên 4.609 mẫu. Năm cặp giảm cực đại đều làm chênh vận tốc cổ chân tăng. Giữ GLB, runtime và G1 mở.
 - Worker viết kiểm tra Python, Reviewer độc lập rà mã. 2 test thời lượng, 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo dựng đoạn xem chậm so ST112, ST128 và 8-16 ở cùng góc máy.
-
-## 2026-12-17 · ST-22-135 · Kiểm tra toàn vòng Run
-
-- Nền sạch 860a55a trên feat/ohmygame-studio-integration. Kế hoạch 13f22eb.
-- [QA135](qa/ST-22-135/README.md) bước 10,24 giảm 16 lượt vượt, giữ tiếp đất trên 4.609 mẫu nhưng cổ chân xấu hơn ST128. Cả 12 phép đo chặn tích hợp. Giữ GLB, runtime và G1 mở.
-- Worker viết bộ chọn, Reviewer độc lập rà tĩnh. Đã đối chiếu lại cổ chân giữa hai lần chạy. 2 test chọn bước, 895 test game, 32 test asset, lint, build và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử thời lượng hiệu chỉnh hai đầu vòng và so cổ chân với ST128.
