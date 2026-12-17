@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-17 · ST-22-131 · Thử nâng bàn chân phải bậc năm
+
+- Nền sạch 606decc trên feat/ohmygame-studio-integration. Kế hoạch f27a269.
+- [QA131](qa/ST-22-131/README.md) giữ tiếp đất nhưng tăng chênh vận tốc tới 1.917,51 mm/s so với ST112. Loại bản thử, giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập rà mã đo. Kiểm tra đường cong, 895 test game, 32 test asset, lint, build và studio:check đạt. Cả 12 phép đo chặn tích hợp.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử nối trơn cục bộ sát 1 mm và giữ phần còn lại của đường bậc ba.
+
 ## 2026-12-17 · ST-22-130 · Vận tốc nền trước và sau IK
 
 - Nền sạch ad69001 trên feat/ohmygame-studio-integration. Kế hoạch c88fa0f.

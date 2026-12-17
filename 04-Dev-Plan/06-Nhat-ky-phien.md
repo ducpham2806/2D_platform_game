@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-17 · ST-22-134 · Hướng giảm chung ở điểm nối Run
+
+- Nền sạch 327d5b0 trên feat/ohmygame-studio-integration. Kế hoạch 6603b32.
+- [QA134](qa/ST-22-134/README.md) đo trực tiếp cả 2.551 lượt vượt ngưỡng đều giảm, không thêm lượt mới. Cả 12 phép đo vẫn chặn tích hợp. Giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra góc, Reviewer độc lập rà phép đo. 4 test góc, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo tăng dần bước theo hướng đã đo và kiểm tra lại toàn vòng.
+
 ## 2026-12-17 · ST-22-133 · Đo riêng đùi và cẳng chân phải
 
 - Nền sạch 6401817 trên feat/ohmygame-studio-integration. Kế hoạch 88eb574.
@@ -38,10 +45,3 @@ Mẫu:
 - [QA132](qa/ST-22-132/README.md) giữ tiếp đất nhưng tăng chênh vận tốc tới 120,50 mm/s so với ST112. Loại bản thử, giữ GLB, runtime và G1 mở.
 - Worker viết kiểm tra đường cong, Reviewer độc lập rà mã đo. Kiểm tra đường cong, 895 test game, 32 test asset, lint, build và studio:check đạt. Cả 12 phép đo chặn tích hợp.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo giữ đường nâng gốc và đo hướng thay đổi vận tốc khi chỉnh riêng từng khớp.
-
-## 2026-12-17 · ST-22-131 · Thử nâng bàn chân phải bậc năm
-
-- Nền sạch 606decc trên feat/ohmygame-studio-integration. Kế hoạch f27a269.
-- [QA131](qa/ST-22-131/README.md) giữ tiếp đất nhưng tăng chênh vận tốc tới 1.917,51 mm/s so với ST112. Loại bản thử, giữ GLB, runtime và G1 mở.
-- Worker viết kiểm tra Python, Reviewer độc lập rà mã đo. Kiểm tra đường cong, 895 test game, 32 test asset, lint, build và studio:check đạt. Cả 12 phép đo chặn tích hợp.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử nối trơn cục bộ sát 1 mm và giữ phần còn lại của đường bậc ba.
