@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-18 · ST-22-137 · Quay chậm Unit-K Run
+
+- Nền sạch 199c3ae trên feat/ohmygame-studio-integration. Kế hoạch 7badfb4.
+- [Video QA137](qa/ST-22-137/README.md) 205 khung, chênh ST128 và 8-16 tối đa 14,65 µm trên tập mẫu. Không đủ để chọn bằng mắt. Giữ GLB, runtime và G1 mở.
+- Worker viết bộ vẽ, Reviewer độc lập giải mã và kiểm tra số đo. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo đo chân qua nhiều vòng ở tốc độ và góc máy gameplay.
+
 ## 2026-12-18 · ST-22-136 · Thời lượng chỉnh hai đầu vòng Run
 
 - Nền sạch 1b6834d trên feat/ohmygame-studio-integration. Kế hoạch b883d72.
@@ -38,10 +45,3 @@ Mẫu:
 - [QA135](qa/ST-22-135/README.md) bước 10,24 giảm 16 lượt vượt, giữ tiếp đất trên 4.609 mẫu nhưng cổ chân xấu hơn ST128. Cả 12 phép đo chặn tích hợp. Giữ GLB, runtime và G1 mở.
 - Worker viết bộ chọn, Reviewer độc lập rà tĩnh. Đã đối chiếu lại cổ chân giữa hai lần chạy. 2 test chọn bước, 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử thời lượng hiệu chỉnh hai đầu vòng và so cổ chân với ST128.
-
-## 2026-12-17 · ST-22-134 · Hướng giảm chung ở điểm nối Run
-
-- Nền sạch 327d5b0 trên feat/ohmygame-studio-integration. Kế hoạch 6603b32.
-- [QA134](qa/ST-22-134/README.md) đo trực tiếp cả 2.551 lượt vượt ngưỡng đều giảm, không thêm lượt mới. Cả 12 phép đo vẫn chặn tích hợp. Giữ GLB, runtime và G1 mở.
-- Worker viết kiểm tra góc, Reviewer độc lập rà phép đo. 4 test góc, 895 test game, 32 test asset, lint, build và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo tăng dần bước theo hướng đã đo và kiểm tra lại toàn vòng.
