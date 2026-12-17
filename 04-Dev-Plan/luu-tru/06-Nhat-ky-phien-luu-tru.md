@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-17 · ST-22-130 · Vận tốc nền trước và sau IK
+
+- Nền sạch ad69001 trên feat/ohmygame-studio-integration. Kế hoạch c88fa0f.
+- [QA130](qa/ST-22-130/README.md) ở 64 bước lấy mẫu trong, thay nền phía cuối giảm số đỉnh vượt ngưỡng từ 762 xuống 295. Riêng end3 không có độ nâng. Chỉ chẩn đoán, giữ GLB, runtime và G1 mở.
+- Worker viết kiểm tra Python, Reviewer độc lập rà mã đo. JSON và CSV trùng byte khi phát lại. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử đường nâng chân liên tục tới đạo hàm bậc hai tại biên 1 mm và đo lại tiếp đất cùng 12 phép đo điểm nối.
+
 ## 2026-12-17 · ST-22-129 · Tách ảnh hưởng bước đo Run
 
 - Nền sạch c2f9a20 trên feat/ohmygame-studio-integration. Kế hoạch ee98443.
