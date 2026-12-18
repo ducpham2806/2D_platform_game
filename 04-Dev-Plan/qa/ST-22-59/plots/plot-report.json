@@ -1,0 +1,874 @@
+{
+  "status": "PASS_PLOT_MAPPING_ONLY",
+  "auditSha256": "e7b587e9cae3693a9cb4452b19f3b25c0aeeb39b54a00b9b5cb19f149231aefc",
+  "metricGzipSha256": "88e4ea840cdccfba712cec81bcacc165ad386b5a85e0d33c21b742c52b8e61e5",
+  "metricRawSha256": "d494c93d3805b37e5be63d85ffd37ac8946b886e4d2a6ddb7fd3e60d2885e66f",
+  "metricRows": 4284,
+  "matplotlibVersion": "3.10.8",
+  "hSeconds": [
+    0.004166666666666667,
+    0.0020833333333333333,
+    0.0010416666666666667,
+    0.0005208333333333333,
+    0.00026041666666666666,
+    0.00013020833333333333,
+    6.510416666666667e-05
+  ],
+  "jsonCsvExactMeasures": 4284,
+  "figures": [
+    {
+      "stem": "default-seam-velocity",
+      "title": "UNIT-K · default replacement at 0.44 s · finite velocity audit",
+      "files": {
+        "png": {
+          "path": "default-seam-velocity.png",
+          "sha256": "ae73b833f96b03c01664caafbed7f7733b719b97bae121e19b2b5209e4433a2d"
+        },
+        "svg": {
+          "path": "default-seam-velocity.svg",
+          "sha256": "0f1a1bdbb7c14072fdac284b9f24d241ee14f70d40f3945210079d73638b8248"
+        }
+      },
+      "series": [
+        {
+          "profileId": "grid-18",
+          "seamId": "grid-18-cut-B",
+          "kind": "cut",
+          "time": 0.44,
+          "mode": "hard-restart",
+          "bridgeDurationSeconds": 0.12,
+          "muzzleJumpMm": 551.3691291459324,
+          "hMs": [
+            4.166666666666667,
+            2.0833333333333335,
+            1.0416666666666667,
+            0.5208333333333334,
+            0.2604166666666667,
+            0.13020833333333334,
+            0.06510416666666667
+          ],
+          "potentialBoundaryCrossings": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "velocityGaps": {
+            "Muzzle": [
+              0.6109560934950777,
+              0.7060440148388147,
+              0.7251387518539903,
+              0.7306490446680673,
+              0.7321177576539586,
+              0.7324962249227078,
+              0.7325922456315148
+            ],
+            "ArmR": [
+              0.4227057938901877,
+              0.5674604825914968,
+              0.6168911802228078,
+              0.6307261741070287,
+              0.6343760146273937,
+              0.6353128201491879,
+              0.6355500935313166
+            ],
+            "ForearmR": [
+              0.8839667333488216,
+              1.0796401723612052,
+              1.1272728829903214,
+              1.140885472784044,
+              1.1445011989846032,
+              1.145431605807723,
+              1.1456675086128698
+            ]
+          }
+        },
+        {
+          "profileId": "grid-19",
+          "seamId": "grid-19-cut-B",
+          "kind": "cut",
+          "time": 0.44,
+          "mode": "pose-carry",
+          "bridgeDurationSeconds": 0.06,
+          "muzzleJumpMm": 0,
+          "hMs": [
+            4.166666666666667,
+            2.0833333333333335,
+            1.0416666666666667,
+            0.5208333333333334,
+            0.2604166666666667,
+            0.13020833333333334,
+            0.06510416666666667
+          ],
+          "potentialBoundaryCrossings": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "velocityGaps": {
+            "Muzzle": [
+              0.4050015972939612,
+              0.15967211311943363,
+              0.2621228958015617,
+              0.2953664116239226,
+              0.30426124655264924,
+              0.30654772109470235,
+              0.3071266241386379
+            ],
+            "ArmR": [
+              0.7489832167493452,
+              0.13604271293337655,
+              0.17338804809234953,
+              0.21886282891643755,
+              0.23160513771231706,
+              0.23490739048518033,
+              0.23574516616624053
+            ],
+            "ForearmR": [
+              0.13264822422163175,
+              0.33288507831146913,
+              0.37702563232627867,
+              0.389120890961295,
+              0.3922812934314288,
+              0.3930884890059117,
+              0.39329241534073767
+            ]
+          }
+        },
+        {
+          "profileId": "grid-20",
+          "seamId": "grid-20-cut-B",
+          "kind": "cut",
+          "time": 0.44,
+          "mode": "pose-carry",
+          "bridgeDurationSeconds": 0.12,
+          "muzzleJumpMm": 0,
+          "hMs": [
+            4.166666666666667,
+            2.0833333333333335,
+            1.0416666666666667,
+            0.5208333333333334,
+            0.2604166666666667,
+            0.13020833333333334,
+            0.06510416666666667
+          ],
+          "potentialBoundaryCrossings": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "velocityGaps": {
+            "Muzzle": [
+              0.19183429044852873,
+              0.2875560601880943,
+              0.3021062676826007,
+              0.3059848676802898,
+              0.3069829922886155,
+              0.30723595815325727,
+              0.30729962123072246
+            ],
+            "ArmR": [
+              0.11058413869539058,
+              0.20599221574778795,
+              0.22799400985523363,
+              0.23396278997243147,
+              0.23550420698900693,
+              0.23589518201004842,
+              0.23599359487837826
+            ],
+            "ForearmR": [
+              0.31682171528022474,
+              0.38900791667797935,
+              0.3922201528630302,
+              0.39306809189790526,
+              0.3932866437588982,
+              0.39334213396562245,
+              0.39335611391612624
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "stem": "rapid-seam-velocity",
+      "title": "UNIT-K · rapid requests 0.24 / 0.28 / 0.32 s · finite velocity audit",
+      "files": {
+        "png": {
+          "path": "rapid-seam-velocity.png",
+          "sha256": "28446948182fbd07840bcdfc9977e91a85c4a3e2a987cb2a3cb1685b52390c95"
+        },
+        "svg": {
+          "path": "rapid-seam-velocity.svg",
+          "sha256": "e50c44d4a952534d4923e5933671699cd2e64e40b3d2b24fd68c69acd3be47b4"
+        }
+      },
+      "series": [
+        {
+          "profileId": "fixture-rapid-hard-restart",
+          "seamId": "fixture-rapid-hard-restart-cut-B",
+          "kind": "cut",
+          "time": 0.28,
+          "mode": "hard-restart",
+          "bridgeDurationSeconds": 0.12,
+          "muzzleJumpMm": 139.17934255688417,
+          "hMs": [
+            4.166666666666667,
+            2.0833333333333335,
+            1.0416666666666667,
+            0.5208333333333334,
+            0.2604166666666667,
+            0.13020833333333334,
+            0.06510416666666667
+          ],
+          "potentialBoundaryCrossings": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "velocityGaps": {
+            "Muzzle": [
+              8.482061077011384,
+              8.326865659653132,
+              8.284634204746364,
+              8.273618521269825,
+              8.270804604231351,
+              8.270093419569406,
+              8.26991464644298
+            ],
+            "ArmR": [
+              14.807904339683626,
+              14.380221535513469,
+              14.261436529117459,
+              14.23019326516315,
+              14.222183318574604,
+              14.220155519349591,
+              14.219645377033872
+            ],
+            "ForearmR": [
+              2.6545909947308926,
+              2.4093465812393013,
+              2.3429965857141495,
+              2.3257198722613923,
+              2.3213064524186047,
+              2.320190676388075,
+              2.3199101357691583
+            ]
+          }
+        },
+        {
+          "profileId": "fixture-rapid-hard-restart",
+          "seamId": "fixture-rapid-hard-restart-cut-C",
+          "kind": "cut",
+          "time": 0.32,
+          "mode": "hard-restart",
+          "bridgeDurationSeconds": 0.12,
+          "muzzleJumpMm": 136.57055393943062,
+          "hMs": [
+            4.166666666666667,
+            2.0833333333333335,
+            1.0416666666666667,
+            0.5208333333333334,
+            0.2604166666666667,
+            0.13020833333333334,
+            0.06510416666666667
+          ],
+          "potentialBoundaryCrossings": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "velocityGaps": {
+            "Muzzle": [
+              8.433856096683265,
+              8.282789290090284,
+              8.241610877977228,
+              8.23086017349301,
+              8.228112675176918,
+              8.227418115275057,
+              8.227243500625862
+            ],
+            "ArmR": [
+              14.506194143701524,
+              14.094593456163373,
+              13.98024288193152,
+              13.950157921026971,
+              13.942443616388507,
+              13.940490478988625,
+              13.939999095477726
+            ],
+            "ForearmR": [
+              2.382258910421139,
+              2.1657749948512808,
+              2.107955915820274,
+              2.0929608739621197,
+              2.0891340902891775,
+              2.0881668054450735,
+              2.087923603497141
+            ]
+          }
+        },
+        {
+          "profileId": "fixture-rapid-pose-carry",
+          "seamId": "fixture-rapid-pose-carry-cut-B",
+          "kind": "cut",
+          "time": 0.28,
+          "mode": "pose-carry",
+          "bridgeDurationSeconds": 0.12,
+          "muzzleJumpMm": 0,
+          "hMs": [
+            4.166666666666667,
+            2.0833333333333335,
+            1.0416666666666667,
+            0.5208333333333334,
+            0.2604166666666667,
+            0.13020833333333334,
+            0.06510416666666667
+          ],
+          "potentialBoundaryCrossings": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "velocityGaps": {
+            "Muzzle": [
+              8.436204136546852,
+              8.331289959719593,
+              8.300675848762486,
+              8.29259008818002,
+              8.290523965097513,
+              8.290002496291304,
+              8.289871554222689
+            ],
+            "ArmR": [
+              14.721875203949038,
+              14.534955870700461,
+              14.487264656129039,
+              14.475368109287851,
+              14.472408838412479,
+              14.471671689173547,
+              14.471487788954606
+            ],
+            "ForearmR": [
+              2.6205761592867756,
+              2.5569683218380495,
+              2.5470122880728403,
+              2.54527999810685,
+              2.5449426613110067,
+              2.5448703765320597,
+              2.5448538170424584
+            ]
+          }
+        },
+        {
+          "profileId": "fixture-rapid-pose-carry",
+          "seamId": "fixture-rapid-pose-carry-cut-C",
+          "kind": "cut",
+          "time": 0.32,
+          "mode": "pose-carry",
+          "bridgeDurationSeconds": 0.12,
+          "muzzleJumpMm": 0,
+          "hMs": [
+            4.166666666666667,
+            2.0833333333333335,
+            1.0416666666666667,
+            0.5208333333333334,
+            0.2604166666666667,
+            0.13020833333333334,
+            0.06510416666666667
+          ],
+          "potentialBoundaryCrossings": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "velocityGaps": {
+            "Muzzle": [
+              1.6530409659500096,
+              1.7172986252580649,
+              1.7311441505395482,
+              1.7342338139589655,
+              1.734954678821936,
+              1.7351281654461719,
+              1.7351706794121153
+            ],
+            "ArmR": [
+              2.915572417556625,
+              2.991911226887589,
+              3.0066918528542597,
+              3.009739864072905,
+              3.0104164710866494,
+              3.01057476081867,
+              3.010612967022886
+            ],
+            "ForearmR": [
+              0.5468935071570272,
+              0.5201579425475611,
+              0.512655062574735,
+              0.5106839073030385,
+              0.5101803926414524,
+              0.5100532887983282,
+              0.5100213685830696
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "stem": "grid-finest-velocity",
+      "title": "UNIT-K · 24 grid profiles · finest h = 1/15360 s (finite estimates)",
+      "files": {
+        "png": {
+          "path": "grid-finest-velocity.png",
+          "sha256": "ab3ae46d50bed804f6843e2bfc1675e1e278ac499f5b94f1679beb7e4ad92c35"
+        },
+        "svg": {
+          "path": "grid-finest-velocity.svg",
+          "sha256": "9263694619d357878dcd60098eeb09e1ac25c031ca0f68a3272e8878108e550c"
+        }
+      },
+      "series": [
+        {
+          "profileId": "grid-00",
+          "mode": "hard-restart",
+          "phase": 0,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-00-cut-B",
+          "bridgeEndSeamId": null,
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.6112126515207312,
+          "cutMaxLocalAngularGapRadps": 0.9644303105447919,
+          "bridgeEndMuzzleGapMps": null
+        },
+        {
+          "profileId": "grid-01",
+          "mode": "pose-carry",
+          "phase": 0,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.06,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-01-cut-B",
+          "bridgeEndSeamId": "grid-01-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.3071156413498275,
+          "cutMaxLocalAngularGapRadps": 0.39322620436936945,
+          "bridgeEndMuzzleGapMps": 2.798490671231561e-05
+        },
+        {
+          "profileId": "grid-02",
+          "mode": "pose-carry",
+          "phase": 0,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-02-cut-B",
+          "bridgeEndSeamId": "grid-02-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.30729825104293024,
+          "cutMaxLocalAngularGapRadps": 0.3933478173474147,
+          "bridgeEndMuzzleGapMps": 5.136703092718495e-07
+        },
+        {
+          "profileId": "grid-03",
+          "mode": "hard-restart",
+          "phase": 0,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-03-cut-B",
+          "bridgeEndSeamId": null,
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.001870971959316278,
+          "cutMaxLocalAngularGapRadps": 1.3645662599745417e-09,
+          "bridgeEndMuzzleGapMps": null
+        },
+        {
+          "profileId": "grid-04",
+          "mode": "pose-carry",
+          "phase": 0,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.06,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-04-cut-B",
+          "bridgeEndSeamId": "grid-04-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.0002205838844863081,
+          "cutMaxLocalAngularGapRadps": 0.00026395145336349866,
+          "bridgeEndMuzzleGapMps": 2.7483777815275083e-05
+        },
+        {
+          "profileId": "grid-05",
+          "mode": "pose-carry",
+          "phase": 0,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-05-cut-B",
+          "bridgeEndSeamId": "grid-05-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 2.7640538467932725e-05,
+          "cutMaxLocalAngularGapRadps": 3.3074757708569284e-05,
+          "bridgeEndMuzzleGapMps": 4.762562165783453e-07
+        },
+        {
+          "profileId": "grid-06",
+          "mode": "hard-restart",
+          "phase": 0,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-06-cut-B",
+          "bridgeEndSeamId": null,
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.7325922456315148,
+          "cutMaxLocalAngularGapRadps": 1.1456675086128698,
+          "bridgeEndMuzzleGapMps": null
+        },
+        {
+          "profileId": "grid-07",
+          "mode": "pose-carry",
+          "phase": 0,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.06,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-07-cut-B",
+          "bridgeEndSeamId": "grid-07-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.3071266241386379,
+          "cutMaxLocalAngularGapRadps": 0.39329241534073767,
+          "bridgeEndMuzzleGapMps": 4.14248585208301e-05
+        },
+        {
+          "profileId": "grid-08",
+          "mode": "pose-carry",
+          "phase": 0,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-08-cut-B",
+          "bridgeEndSeamId": "grid-08-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.30729962123072246,
+          "cutMaxLocalAngularGapRadps": 0.39335611391612624,
+          "bridgeEndMuzzleGapMps": 5.139491205981514e-07
+        },
+        {
+          "profileId": "grid-09",
+          "mode": "hard-restart",
+          "phase": 0,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-09-cut-B",
+          "bridgeEndSeamId": null,
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.1639228316707444,
+          "cutMaxLocalAngularGapRadps": 0.24804752690570278,
+          "bridgeEndMuzzleGapMps": null
+        },
+        {
+          "profileId": "grid-10",
+          "mode": "pose-carry",
+          "phase": 0,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.06,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-10-cut-B",
+          "bridgeEndSeamId": "grid-10-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.00022043800437218094,
+          "cutMaxLocalAngularGapRadps": 0.0002660117598466907,
+          "bridgeEndMuzzleGapMps": 2.7487999754410276e-05
+        },
+        {
+          "profileId": "grid-11",
+          "mode": "pose-carry",
+          "phase": 0,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-11-cut-B",
+          "bridgeEndSeamId": "grid-11-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 2.7622253183823388e-05,
+          "cutMaxLocalAngularGapRadps": 3.3332925300494895e-05,
+          "bridgeEndMuzzleGapMps": 4.762562165783453e-07
+        },
+        {
+          "profileId": "grid-12",
+          "mode": "hard-restart",
+          "phase": 0.6,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-12-cut-B",
+          "bridgeEndSeamId": null,
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.6112126515207312,
+          "cutMaxLocalAngularGapRadps": 0.9644303105447919,
+          "bridgeEndMuzzleGapMps": null
+        },
+        {
+          "profileId": "grid-13",
+          "mode": "pose-carry",
+          "phase": 0.6,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.06,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-13-cut-B",
+          "bridgeEndSeamId": "grid-13-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.3071156413498275,
+          "cutMaxLocalAngularGapRadps": 0.39322620436936945,
+          "bridgeEndMuzzleGapMps": 2.798490671231561e-05
+        },
+        {
+          "profileId": "grid-14",
+          "mode": "pose-carry",
+          "phase": 0.6,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-14-cut-B",
+          "bridgeEndSeamId": "grid-14-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.30729825104293024,
+          "cutMaxLocalAngularGapRadps": 0.3933478173474147,
+          "bridgeEndMuzzleGapMps": 5.136703092718495e-07
+        },
+        {
+          "profileId": "grid-15",
+          "mode": "hard-restart",
+          "phase": 0.6,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-15-cut-B",
+          "bridgeEndSeamId": null,
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.001870971959316278,
+          "cutMaxLocalAngularGapRadps": 1.3645662599745417e-09,
+          "bridgeEndMuzzleGapMps": null
+        },
+        {
+          "profileId": "grid-16",
+          "mode": "pose-carry",
+          "phase": 0.6,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.06,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-16-cut-B",
+          "bridgeEndSeamId": "grid-16-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.0002205838844863081,
+          "cutMaxLocalAngularGapRadps": 0.00026395145336349866,
+          "bridgeEndMuzzleGapMps": 2.7483777815275083e-05
+        },
+        {
+          "profileId": "grid-17",
+          "mode": "pose-carry",
+          "phase": 0.6,
+          "fade": 0.12,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-17-cut-B",
+          "bridgeEndSeamId": "grid-17-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 2.7640538467932725e-05,
+          "cutMaxLocalAngularGapRadps": 3.3074757708569284e-05,
+          "bridgeEndMuzzleGapMps": 4.762562165783453e-07
+        },
+        {
+          "profileId": "grid-18",
+          "mode": "hard-restart",
+          "phase": 0.6,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-18-cut-B",
+          "bridgeEndSeamId": null,
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.7325922456315148,
+          "cutMaxLocalAngularGapRadps": 1.1456675086128698,
+          "bridgeEndMuzzleGapMps": null
+        },
+        {
+          "profileId": "grid-19",
+          "mode": "pose-carry",
+          "phase": 0.6,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.06,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-19-cut-B",
+          "bridgeEndSeamId": "grid-19-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.3071266241386379,
+          "cutMaxLocalAngularGapRadps": 0.39329241534073767,
+          "bridgeEndMuzzleGapMps": 4.14248585208301e-05
+        },
+        {
+          "profileId": "grid-20",
+          "mode": "pose-carry",
+          "phase": 0.6,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.24,
+            0.44
+          ],
+          "cutSeamId": "grid-20-cut-B",
+          "bridgeEndSeamId": "grid-20-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.30729962123072246,
+          "cutMaxLocalAngularGapRadps": 0.39335611391612624,
+          "bridgeEndMuzzleGapMps": 5.139491205981514e-07
+        },
+        {
+          "profileId": "grid-21",
+          "mode": "hard-restart",
+          "phase": 0.6,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-21-cut-B",
+          "bridgeEndSeamId": null,
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.1639228316707444,
+          "cutMaxLocalAngularGapRadps": 0.24804752690570278,
+          "bridgeEndMuzzleGapMps": null
+        },
+        {
+          "profileId": "grid-22",
+          "mode": "pose-carry",
+          "phase": 0.6,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.06,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-22-cut-B",
+          "bridgeEndSeamId": "grid-22-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 0.00022043800437218094,
+          "cutMaxLocalAngularGapRadps": 0.0002660117598466907,
+          "bridgeEndMuzzleGapMps": 2.7487999754410276e-05
+        },
+        {
+          "profileId": "grid-23",
+          "mode": "pose-carry",
+          "phase": 0.6,
+          "fade": 0.36,
+          "bridgeDurationSeconds": 0.12,
+          "requestTimes": [
+            0.54,
+            0.72
+          ],
+          "cutSeamId": "grid-23-cut-B",
+          "bridgeEndSeamId": "grid-23-bridge-end-B",
+          "hSeconds": 6.510416666666667e-05,
+          "cutMuzzleGapMps": 2.7622253183823388e-05,
+          "cutMaxLocalAngularGapRadps": 3.3332925300494895e-05,
+          "bridgeEndMuzzleGapMps": 4.762562165783453e-07
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Discrete finite stencils connected for reading, no interpolated motion or C1 proof; black x marks potential key/boundary crossing including inactive keys",
+    "World marker m/s and spatial parent-frame angular rad/s are separate axes",
+    "Hard positional jump is not divided by h or presented as physical velocity",
+    "No new 3D render; ST58 motion referenced unchanged"
+  ]
+}

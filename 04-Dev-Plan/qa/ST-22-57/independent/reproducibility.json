@@ -1,0 +1,17 @@
+{
+  "status": "PASS_BYTE_EXACT_INDEPENDENT_REVIEW_REPRODUCTION",
+  "checks": [
+    {
+      "file": "review-report.json",
+      "byteExact": true,
+      "sha256": "37afdb6924ef630c8e5558bcffdddb4bae358fc5ae81be6d9cee6bb080515b07",
+      "bytes": 56781
+    },
+    {
+      "file": "review-report.csv.gz",
+      "byteExact": true,
+      "sha256": "cd8fcc8c1e8b2b9689fed1703311949e22ae8e55d207a382eaa9693d9449c9ab",
+      "bytes": 173586
+    }
+  ]
+}

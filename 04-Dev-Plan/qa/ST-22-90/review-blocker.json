@@ -1,0 +1,11 @@
+{
+  "status": "INDEPENDENT_REVIEW_89_90_NOT_VERIFIED",
+  "lastObservedErrorFrom87": "Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "restoredCreditEvidence": false,
+  "agentRetryReplacementRefillPurchase": false,
+  "completedIndependentReviewers": 0,
+  "OWR": "Serial root method/implementation/self-QA under router; root is not an independent reviewer",
+  "prior89ReviewRetrospectivelyApproved": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

@@ -1,0 +1,3635 @@
+{
+  "status": "PASS_TECHNICAL_DRAFT_REVIEW_ONLY",
+  "threeRevision": "170",
+  "assets": {
+    "source": {
+      "path": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/smooth-motion-study/Unit-K-Motion-Smooth-draft.glb",
+      "sha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9"
+    },
+    "candidate": {
+      "path": "/workspace/work/unit-k-shoot-study/candidate/Unit-K-Shoot-draft.glb",
+      "sha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a"
+    }
+  },
+  "checks": [
+    {
+      "ok": true,
+      "name": "Source declared binary prefix byte-exact"
+    },
+    {
+      "ok": true,
+      "name": "Static asset exact"
+    },
+    {
+      "ok": true,
+      "name": "Static scene exact"
+    },
+    {
+      "ok": true,
+      "name": "Static scenes exact"
+    },
+    {
+      "ok": true,
+      "name": "Static nodes exact"
+    },
+    {
+      "ok": true,
+      "name": "Static meshes exact"
+    },
+    {
+      "ok": true,
+      "name": "Static materials exact"
+    },
+    {
+      "ok": true,
+      "name": "Static textures exact"
+    },
+    {
+      "ok": true,
+      "name": "Static images exact"
+    },
+    {
+      "ok": true,
+      "name": "Static samplers exact"
+    },
+    {
+      "ok": true,
+      "name": "Static skins exact"
+    },
+    {
+      "ok": true,
+      "name": "Static extensionsUsed exact"
+    },
+    {
+      "ok": true,
+      "name": "Static extensionsRequired exact"
+    },
+    {
+      "ok": true,
+      "name": "Original bufferViews prefix exact"
+    },
+    {
+      "ok": true,
+      "name": "Original accessors prefix exact"
+    },
+    {
+      "ok": true,
+      "name": "Original eight animation JSON blocks/order byte-value exact, one clip appended"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Run sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand sampler payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Exactly 13 original joints and order retained"
+    },
+    {
+      "ok": true,
+      "name": "Inverse-bind payload exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh indices exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh indices exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh indices exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh indices exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh indices exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh attribute exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh indices exact"
+    },
+    {
+      "ok": true,
+      "name": "Exactly 3626 original triangles"
+    },
+    {
+      "ok": true,
+      "name": "Exact Fall/Land still absent and not renamed"
+    },
+    {
+      "ok": true,
+      "name": "Shoot has 39 unique TRS channels covering every original joint"
+    },
+    {
+      "ok": true,
+      "name": "Shoot duration is 0.60s within Float32 time precision",
+      "details": {
+        "duration": 0.6000000238418579
+      }
+    },
+    {
+      "ok": true,
+      "name": "Event lies in declared fire window",
+      "details": {
+        "fire": 0.18,
+        "fireStart": 0.13,
+        "fireEnd": 0.38
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pelvis translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pelvis rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pelvis rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pelvis scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Pelvis scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Spine translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Spine translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Spine translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Spine translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Spine translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Spine rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Spine rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Spine rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Spine rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Spine quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Spine rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Spine scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Spine scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Spine scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Spine scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Spine scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Helmet translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Helmet translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Helmet translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Helmet translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Helmet translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Helmet rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Helmet rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Helmet rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Helmet rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Helmet quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 2.572438151382528e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Helmet rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Helmet scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Helmet scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Helmet scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Helmet scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Helmet scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.R translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.R rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 3.0881572410379476e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.R moving quaternion uses CUBICSPLINE"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R rotation endpoints match normalized source Idle0"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R actual nonconstant authored motion",
+      "details": {
+        "maxAngleDeg": 40.105977513406394
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.R matching internal local quaternion derivatives",
+      "details": {
+        "maxTangentDiff": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.R zero endpoint local quaternion derivatives",
+      "details": {
+        "endpointTangentNorm": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.R positive whole-span Bezier projection norm lower bound",
+      "details": {
+        "minProjection": 0.9434437330557383,
+        "conservativeBound": 0.9434437330547383
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.R scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Arm.R scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 2.21176119641342e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R moving quaternion uses CUBICSPLINE"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R rotation endpoints match normalized source Idle0"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R actual nonconstant authored motion",
+      "details": {
+        "maxAngleDeg": 24.859568512103298
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R matching internal local quaternion derivatives",
+      "details": {
+        "maxTangentDiff": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R zero endpoint local quaternion derivatives",
+      "details": {
+        "endpointTangentNorm": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R positive whole-span Bezier projection norm lower bound",
+      "details": {
+        "minProjection": 0.9810223905383443,
+        "conservativeBound": 0.9810223905373443
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.R scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.L translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.L rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 3.0881572410379476e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.L rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm.L scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Arm.L scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 2.5192571806442743e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Forearm.L scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 3.487399813373315e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.R scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shin.R translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shin.R rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 8.418808761234686e-9
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shin.R rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shin.R scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Shin.R scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Foot.R translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Foot.R rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 1.623622480906306e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Foot.R rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Foot.R scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Foot.R scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 3.487399813373315e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Thigh.L scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shin.L translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shin.L rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 8.418808761234686e-9
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shin.L rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shin.L scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Shin.L scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Foot.L translation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L translation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L translation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L translation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L translation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Foot.L rotation finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L rotation full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L rotation sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L rotation all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L quaternion VALUES normalized; tangents excluded",
+      "details": {
+        "maxQuaternionNormError": 1.623622480906306e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Foot.L rotation every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Foot.L scale finite strictly increasing times"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L scale full duration coverage"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L scale sampler output count includes cubic tangent triplets"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L scale all output/tangent scalars finite"
+    },
+    {
+      "ok": true,
+      "name": "Foot.L scale every key frozen at source Idle0 raw value",
+      "details": {
+        "maxValueDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Actual Three Muzzle parent is ForearmR"
+    },
+    {
+      "ok": true,
+      "name": "Both feet contain 300 rigid foot vertices"
+    },
+    {
+      "ok": true,
+      "name": "Right arm versus protected body skin partition nonempty",
+      "details": {
+        "arm": 616,
+        "protected": 6216
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shoot endpoint skinned mesh within 1µm of source Idle0",
+      "details": {
+        "time": 0,
+        "gap": 8.557828963257252e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shoot endpoint skinned mesh within 1µm of source Idle0",
+      "details": {
+        "time": 0.6000000238418579,
+        "gap": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "All dense actual Three poses finite at 120Hz"
+    },
+    {
+      "ok": true,
+      "name": "Muzzle +Y world direction dot game +Z >= .995 throughout sampled fire window at 120Hz",
+      "details": {
+        "minDot": 0.9975640628785436,
+        "count": 45
+      }
+    },
+    {
+      "ok": true,
+      "name": "Muzzle aim dot+Z>=.995 over full visible flash at 120Hz",
+      "details": {
+        "minDot": 0.9975640628785436,
+        "count": 37
+      }
+    },
+    {
+      "ok": true,
+      "name": "Protected body/feet mesh frozen within 1µm at 120Hz",
+      "details": {
+        "maxGapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "All protected local rotations, translations and scales frozen at 120Hz",
+      "details": {
+        "maxRotationRad": 4.2146848510894035e-8,
+        "maxTranslationM": 0,
+        "maxScaleDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm/leg segment lengths unchanged within 1µm at 120Hz",
+      "details": {
+        "maxDeltaM": 6.143024666727115e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Actual raise/recoil/recover motion observed at 120Hz"
+    },
+    {
+      "ok": true,
+      "name": "All dense actual Three poses finite at 480Hz"
+    },
+    {
+      "ok": true,
+      "name": "Muzzle +Y world direction dot game +Z >= .995 throughout sampled fire window at 480Hz",
+      "details": {
+        "minDot": 0.9975640628785436,
+        "count": 134
+      }
+    },
+    {
+      "ok": true,
+      "name": "Muzzle aim dot+Z>=.995 over full visible flash at 480Hz",
+      "details": {
+        "minDot": 0.9975640628785436,
+        "count": 108
+      }
+    },
+    {
+      "ok": true,
+      "name": "Protected body/feet mesh frozen within 1µm at 480Hz",
+      "details": {
+        "maxGapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "All protected local rotations, translations and scales frozen at 480Hz",
+      "details": {
+        "maxRotationRad": 4.2146848510894035e-8,
+        "maxTranslationM": 0,
+        "maxScaleDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm/leg segment lengths unchanged within 1µm at 480Hz",
+      "details": {
+        "maxDeltaM": 6.143024666727115e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Actual raise/recoil/recover motion observed at 480Hz"
+    },
+    {
+      "ok": true,
+      "name": "All dense actual Three poses finite at 1920Hz"
+    },
+    {
+      "ok": true,
+      "name": "Muzzle +Y world direction dot game +Z >= .995 throughout sampled fire window at 1920Hz",
+      "details": {
+        "minDot": 0.9975640628785436,
+        "count": 494
+      }
+    },
+    {
+      "ok": true,
+      "name": "Muzzle aim dot+Z>=.995 over full visible flash at 1920Hz",
+      "details": {
+        "minDot": 0.9975640628785436,
+        "count": 396
+      }
+    },
+    {
+      "ok": true,
+      "name": "Protected body/feet mesh frozen within 1µm at 1920Hz",
+      "details": {
+        "maxGapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "All protected local rotations, translations and scales frozen at 1920Hz",
+      "details": {
+        "maxRotationRad": 4.2146848510894035e-8,
+        "maxTranslationM": 0,
+        "maxScaleDelta": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Arm/leg segment lengths unchanged within 1µm at 1920Hz",
+      "details": {
+        "maxDeltaM": 6.143024666727115e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Actual raise/recoil/recover motion observed at 1920Hz"
+    },
+    {
+      "ok": true,
+      "name": "Exact declared fire event muzzle aim passes",
+      "details": {
+        "time": 0.18,
+        "dot": 0.9999999999999938,
+        "position": [
+          -0.3086954517769273,
+          1.1579350303549527,
+          0.5754886619199279
+        ],
+        "forward": [
+          -1.3109979723828956e-8,
+          -1.1181268247017276e-7,
+          0.9999999999999938
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "name": "Actual Three track binding resolves all 39 Shoot TRS channels"
+    },
+    {
+      "ok": true,
+      "name": "Idle0_to_Shoot fade setup has no pose jump within 1µm",
+      "details": {
+        "direction": "Idle0_to_Shoot",
+        "fromClipStartTime": 0,
+        "rateHz": 480,
+        "duration": 0.6000000238418579,
+        "fadeDuration": 0.12,
+        "initialGapM": 0,
+        "afterZeroTimeSetupGapM": 0,
+        "maxProtectedGapM": 1.2177813555157423e-7,
+        "maxFrameVertexStepM": 0.01782326778871314,
+        "maxFootStepM": 1.1670167121312077e-7,
+        "minScale": 0.9999913573265075,
+        "maxScale": 1.0000001192092896,
+        "finalIdle0GapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Idle0_to_Shoot protected feet/body continuity at480Hz",
+      "details": {
+        "direction": "Idle0_to_Shoot",
+        "fromClipStartTime": 0,
+        "rateHz": 480,
+        "duration": 0.6000000238418579,
+        "fadeDuration": 0.12,
+        "initialGapM": 0,
+        "afterZeroTimeSetupGapM": 0,
+        "maxProtectedGapM": 1.2177813555157423e-7,
+        "maxFrameVertexStepM": 0.01782326778871314,
+        "maxFootStepM": 1.1670167121312077e-7,
+        "minScale": 0.9999913573265075,
+        "maxScale": 1.0000001192092896,
+        "finalIdle0GapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Idle0_to_Shoot final recovered Idle0 mesh within 1µm",
+      "details": {
+        "direction": "Idle0_to_Shoot",
+        "fromClipStartTime": 0,
+        "rateHz": 480,
+        "duration": 0.6000000238418579,
+        "fadeDuration": 0.12,
+        "initialGapM": 0,
+        "afterZeroTimeSetupGapM": 0,
+        "maxProtectedGapM": 1.2177813555157423e-7,
+        "maxFrameVertexStepM": 0.01782326778871314,
+        "maxFootStepM": 1.1670167121312077e-7,
+        "minScale": 0.9999913573265075,
+        "maxScale": 1.0000001192092896,
+        "finalIdle0GapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shoot_to_Idle0 fade setup has no pose jump within 1µm",
+      "details": {
+        "direction": "Shoot_to_Idle0",
+        "fromClipStartTime": 0.38,
+        "rateHz": 480,
+        "duration": 0.6000000238418579,
+        "fadeDuration": 0.12,
+        "initialGapM": 0.5901102802841616,
+        "afterZeroTimeSetupGapM": 0,
+        "maxProtectedGapM": 1.2177813549647468e-7,
+        "maxFrameVertexStepM": 0.013124547976621022,
+        "maxFootStepM": 1.1670167110209847e-7,
+        "minScale": 0.9999913573265075,
+        "maxScale": 1.0000001192092896,
+        "finalIdle0GapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shoot_to_Idle0 protected feet/body continuity at480Hz",
+      "details": {
+        "direction": "Shoot_to_Idle0",
+        "fromClipStartTime": 0.38,
+        "rateHz": 480,
+        "duration": 0.6000000238418579,
+        "fadeDuration": 0.12,
+        "initialGapM": 0.5901102802841616,
+        "afterZeroTimeSetupGapM": 0,
+        "maxProtectedGapM": 1.2177813549647468e-7,
+        "maxFrameVertexStepM": 0.013124547976621022,
+        "maxFootStepM": 1.1670167110209847e-7,
+        "minScale": 0.9999913573265075,
+        "maxScale": 1.0000001192092896,
+        "finalIdle0GapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Shoot_to_Idle0 final recovered Idle0 mesh within 1µm",
+      "details": {
+        "direction": "Shoot_to_Idle0",
+        "fromClipStartTime": 0.38,
+        "rateHz": 480,
+        "duration": 0.6000000238418579,
+        "fadeDuration": 0.12,
+        "initialGapM": 0.5901102802841616,
+        "afterZeroTimeSetupGapM": 0,
+        "maxProtectedGapM": 1.2177813549647468e-7,
+        "maxFrameVertexStepM": 0.013124547976621022,
+        "maxFootStepM": 1.1670167110209847e-7,
+        "minScale": 0.9999913573265075,
+        "maxScale": 1.0000001192092896,
+        "finalIdle0GapM": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Input file unchanged /workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/smooth-motion-study/Unit-K-Motion-Smooth-draft.glb"
+    },
+    {
+      "ok": true,
+      "name": "Input file unchanged /workspace/work/unit-k-shoot-study/candidate/Unit-K-Shoot-draft.glb"
+    }
+  ],
+  "errors": [],
+  "triangles": 3626,
+  "joints": 13,
+  "duration": 0.6000000238418579,
+  "event": {
+    "fireTime": 0.18,
+    "aimWindow": [
+      0.13,
+      0.38
+    ],
+    "visibleFlashWindow": [
+      0.18,
+      0.38
+    ],
+    "timingStatus": "Art preview proposal only, not gameplay rate/damage/cooldown tuning"
+  },
+  "channelReport": [
+    {
+      "name": "Pelvis",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Pelvis",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Pelvis",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Spine",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Spine",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Spine",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Helmet",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Helmet",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 2.572438151382528e-8,
+      "maxAngleDeg": 0.0000024148365394514667
+    },
+    {
+      "name": "Helmet",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Arm.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Arm.R",
+      "path": "rotation",
+      "interpolation": "CUBICSPLINE",
+      "keys": 8,
+      "moving": true,
+      "maxValueDelta": 0.34820710314564707,
+      "maxQuaternionNormError": 3.0881572410379476e-8,
+      "maxAngleDeg": 40.105977513406394
+    },
+    {
+      "name": "Arm.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Forearm.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Forearm.R",
+      "path": "rotation",
+      "interpolation": "CUBICSPLINE",
+      "keys": 8,
+      "moving": true,
+      "maxValueDelta": 0.2165154997787948,
+      "maxQuaternionNormError": 2.21176119641342e-8,
+      "maxAngleDeg": 24.859568512103298
+    },
+    {
+      "name": "Forearm.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Arm.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Arm.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 3.0881572410379476e-8,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Arm.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Forearm.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Forearm.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 2.5192571806442743e-8,
+      "maxAngleDeg": 0.0000017075472925031877
+    },
+    {
+      "name": "Forearm.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Thigh.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Thigh.R",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 3.487399813373315e-8,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Thigh.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Shin.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Shin.R",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 8.418808761234686e-9,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Shin.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Foot.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Foot.R",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 1.623622480906306e-8,
+      "maxAngleDeg": 0.0000017075472925031877
+    },
+    {
+      "name": "Foot.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Thigh.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Thigh.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 3.487399813373315e-8,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Thigh.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Shin.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Shin.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 8.418808761234686e-9,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Shin.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Foot.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    },
+    {
+      "name": "Foot.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 1.623622480906306e-8,
+      "maxAngleDeg": 0.0000017075472925031877
+    },
+    {
+      "name": "Foot.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "keys": 2,
+      "moving": false,
+      "maxValueDelta": 0,
+      "maxQuaternionNormError": 0,
+      "maxAngleDeg": 0
+    }
+  ],
+  "cubicProofs": {
+    "Arm.R": {
+      "maxTangentDiff": 0,
+      "endpointTangentNorm": 0,
+      "minimumBezierControlProjection": 0.9434437330557383,
+      "conservativeNormLowerBound": 0.9434437330547383,
+      "method": "Component-Hermite converted to Bezier. Every span control has positive projection on normalized start quaternion; convex-hull property bounds all intermediate raw norms away from zero. Equal shared tangents yield C1 after normalization.",
+      "scope": "Local authored quaternion curves; not game blend/art acceptance"
+    },
+    "Forearm.R": {
+      "maxTangentDiff": 0,
+      "endpointTangentNorm": 0,
+      "minimumBezierControlProjection": 0.9810223905383443,
+      "conservativeNormLowerBound": 0.9810223905373443,
+      "method": "Component-Hermite converted to Bezier. Every span control has positive projection on normalized start quaternion; convex-hull property bounds all intermediate raw norms away from zero. Equal shared tangents yield C1 after normalization.",
+      "scope": "Local authored quaternion curves; not game blend/art acceptance"
+    }
+  },
+  "endpoint": [
+    {
+      "time": 0,
+      "maxVertexGapM": 8.557828963257252e-8
+    },
+    {
+      "time": 0.6000000238418579,
+      "maxVertexGapM": 0
+    }
+  ],
+  "sampling": {
+    "120": {
+      "hz": 120,
+      "count": 92,
+      "maxBodyGapM": 0,
+      "maxLocalStaticDelta": 4.2146848510894035e-8,
+      "maxLocalTranslationDelta": 0,
+      "maxScaleDelta": 0,
+      "maxSegmentDeltaM": 6.143024666727115e-8,
+      "minFireAimDot": 0.9975640628785436,
+      "fireSamples": 45,
+      "minVisibleFlashAimDot": 0.9975640628785436,
+      "visibleFlashSamples": 37,
+      "maximumArmAngleDeg": 40.105977513406394,
+      "maximumForearmAngleDeg": 24.85956851210318,
+      "maxPostFireRecoilArmDeg": 1.49999743237869,
+      "maxPostFireRecoilForearmDeg": 2.499998851789178,
+      "maxMuzzleMoveM": 0.5865465012351264,
+      "minFootY": {
+        "L": -1.7251166519794255e-7,
+        "R": -1.7251166519794255e-7
+      },
+      "allFinite": true
+    },
+    "480": {
+      "hz": 480,
+      "count": 307,
+      "maxBodyGapM": 0,
+      "maxLocalStaticDelta": 4.2146848510894035e-8,
+      "maxLocalTranslationDelta": 0,
+      "maxScaleDelta": 0,
+      "maxSegmentDeltaM": 6.143024666727115e-8,
+      "minFireAimDot": 0.9975640628785436,
+      "fireSamples": 134,
+      "minVisibleFlashAimDot": 0.9975640628785436,
+      "visibleFlashSamples": 108,
+      "maximumArmAngleDeg": 40.105977513406394,
+      "maximumForearmAngleDeg": 24.85956851210318,
+      "maxPostFireRecoilArmDeg": 1.49999743237869,
+      "maxPostFireRecoilForearmDeg": 2.499998851789178,
+      "maxMuzzleMoveM": 0.5865465012351264,
+      "minFootY": {
+        "L": -1.7251166519794255e-7,
+        "R": -1.7251166519794255e-7
+      },
+      "allFinite": true
+    },
+    "1920": {
+      "hz": 1920,
+      "count": 1171,
+      "maxBodyGapM": 0,
+      "maxLocalStaticDelta": 4.2146848510894035e-8,
+      "maxLocalTranslationDelta": 0,
+      "maxScaleDelta": 0,
+      "maxSegmentDeltaM": 6.143024666727115e-8,
+      "minFireAimDot": 0.9975640628785436,
+      "fireSamples": 494,
+      "minVisibleFlashAimDot": 0.9975640628785436,
+      "visibleFlashSamples": 396,
+      "maximumArmAngleDeg": 40.105977513406394,
+      "maximumForearmAngleDeg": 24.85956851210318,
+      "maxPostFireRecoilArmDeg": 1.49999743237869,
+      "maxPostFireRecoilForearmDeg": 2.499998851789178,
+      "maxMuzzleMoveM": 0.5865465012351264,
+      "minFootY": {
+        "L": -1.7251166519794255e-7,
+        "R": -1.7251166519794255e-7
+      },
+      "allFinite": true
+    }
+  },
+  "firePose": {
+    "time": 0.18,
+    "muzzlePosition": [
+      -0.3086954517769273,
+      1.1579350303549527,
+      0.5754886619199279
+    ],
+    "muzzleForward": [
+      -1.3109979723828956e-8,
+      -1.1181268247017276e-7,
+      0.9999999999999938
+    ],
+    "dotPlusZ": 0.9999999999999938
+  },
+  "binding": [
+    {
+      "track": "Pelvis.position",
+      "node": "Pelvis",
+      "property": "position"
+    },
+    {
+      "track": "Pelvis.quaternion",
+      "node": "Pelvis",
+      "property": "quaternion"
+    },
+    {
+      "track": "Pelvis.scale",
+      "node": "Pelvis",
+      "property": "scale"
+    },
+    {
+      "track": "Spine.position",
+      "node": "Spine",
+      "property": "position"
+    },
+    {
+      "track": "Spine.quaternion",
+      "node": "Spine",
+      "property": "quaternion"
+    },
+    {
+      "track": "Spine.scale",
+      "node": "Spine",
+      "property": "scale"
+    },
+    {
+      "track": "Helmet.position",
+      "node": "Helmet",
+      "property": "position"
+    },
+    {
+      "track": "Helmet.quaternion",
+      "node": "Helmet",
+      "property": "quaternion"
+    },
+    {
+      "track": "Helmet.scale",
+      "node": "Helmet",
+      "property": "scale"
+    },
+    {
+      "track": "ArmR.position",
+      "node": "ArmR",
+      "property": "position"
+    },
+    {
+      "track": "ArmR.quaternion",
+      "node": "ArmR",
+      "property": "quaternion"
+    },
+    {
+      "track": "ArmR.scale",
+      "node": "ArmR",
+      "property": "scale"
+    },
+    {
+      "track": "ForearmR.position",
+      "node": "ForearmR",
+      "property": "position"
+    },
+    {
+      "track": "ForearmR.quaternion",
+      "node": "ForearmR",
+      "property": "quaternion"
+    },
+    {
+      "track": "ForearmR.scale",
+      "node": "ForearmR",
+      "property": "scale"
+    },
+    {
+      "track": "ArmL.position",
+      "node": "ArmL",
+      "property": "position"
+    },
+    {
+      "track": "ArmL.quaternion",
+      "node": "ArmL",
+      "property": "quaternion"
+    },
+    {
+      "track": "ArmL.scale",
+      "node": "ArmL",
+      "property": "scale"
+    },
+    {
+      "track": "ForearmL.position",
+      "node": "ForearmL",
+      "property": "position"
+    },
+    {
+      "track": "ForearmL.quaternion",
+      "node": "ForearmL",
+      "property": "quaternion"
+    },
+    {
+      "track": "ForearmL.scale",
+      "node": "ForearmL",
+      "property": "scale"
+    },
+    {
+      "track": "ThighR.position",
+      "node": "ThighR",
+      "property": "position"
+    },
+    {
+      "track": "ThighR.quaternion",
+      "node": "ThighR",
+      "property": "quaternion"
+    },
+    {
+      "track": "ThighR.scale",
+      "node": "ThighR",
+      "property": "scale"
+    },
+    {
+      "track": "ShinR.position",
+      "node": "ShinR",
+      "property": "position"
+    },
+    {
+      "track": "ShinR.quaternion",
+      "node": "ShinR",
+      "property": "quaternion"
+    },
+    {
+      "track": "ShinR.scale",
+      "node": "ShinR",
+      "property": "scale"
+    },
+    {
+      "track": "FootR.position",
+      "node": "FootR",
+      "property": "position"
+    },
+    {
+      "track": "FootR.quaternion",
+      "node": "FootR",
+      "property": "quaternion"
+    },
+    {
+      "track": "FootR.scale",
+      "node": "FootR",
+      "property": "scale"
+    },
+    {
+      "track": "ThighL.position",
+      "node": "ThighL",
+      "property": "position"
+    },
+    {
+      "track": "ThighL.quaternion",
+      "node": "ThighL",
+      "property": "quaternion"
+    },
+    {
+      "track": "ThighL.scale",
+      "node": "ThighL",
+      "property": "scale"
+    },
+    {
+      "track": "ShinL.position",
+      "node": "ShinL",
+      "property": "position"
+    },
+    {
+      "track": "ShinL.quaternion",
+      "node": "ShinL",
+      "property": "quaternion"
+    },
+    {
+      "track": "ShinL.scale",
+      "node": "ShinL",
+      "property": "scale"
+    },
+    {
+      "track": "FootL.position",
+      "node": "FootL",
+      "property": "position"
+    },
+    {
+      "track": "FootL.quaternion",
+      "node": "FootL",
+      "property": "quaternion"
+    },
+    {
+      "track": "FootL.scale",
+      "node": "FootL",
+      "property": "scale"
+    }
+  ],
+  "blends": [
+    {
+      "direction": "Idle0_to_Shoot",
+      "fromClipStartTime": 0,
+      "rateHz": 480,
+      "duration": 0.6000000238418579,
+      "fadeDuration": 0.12,
+      "initialGapM": 0,
+      "afterZeroTimeSetupGapM": 0,
+      "maxProtectedGapM": 1.2177813555157423e-7,
+      "maxFrameVertexStepM": 0.01782326778871314,
+      "maxFootStepM": 1.1670167121312077e-7,
+      "minScale": 0.9999913573265075,
+      "maxScale": 1.0000001192092896,
+      "finalIdle0GapM": 0
+    },
+    {
+      "direction": "Shoot_to_Idle0",
+      "fromClipStartTime": 0.38,
+      "rateHz": 480,
+      "duration": 0.6000000238418579,
+      "fadeDuration": 0.12,
+      "initialGapM": 0.5901102802841616,
+      "afterZeroTimeSetupGapM": 0,
+      "maxProtectedGapM": 1.2177813549647468e-7,
+      "maxFrameVertexStepM": 0.013124547976621022,
+      "maxFootStepM": 1.1670167110209847e-7,
+      "minScale": 0.9999913573265075,
+      "maxScale": 1.0000001192092896,
+      "finalIdle0GapM": 0
+    }
+  ],
+  "scope": {
+    "dense": "120/480/1920Hz plus all new clip keys, every key midpoint, exact event and fire-window endpoints",
+    "binary": "Every declared source BIN byte plus source bufferView/accessor metadata, static objects and original eight animation JSON+accessor payloads",
+    "blend": "Actual Three170 AnimationMixer uses source Idle0 frozen 39-track snapshot and authored Shoot, 0.12s crossfade. Outbound Shoot begins at .38s after the flash window. This asset-space diagnostic is not game blend acceptance."
+  },
+  "limits": [
+    "Finite dense motion sampling is not an analytic extrema proof; whole-span proof applies only to quaternion nonzero norm/C1",
+    "No invented artistic speed/joint-angle threshold; mechanical raise/aim/recoil/recover must also be inspected in views",
+    "Original source clip bytes are unchanged; previous source dips and exact Fall/Land absence remain",
+    "No anatomical limits/self-intersection, gameplay integration, runtime/G1 or art acceptance",
+    "No provider generation or new installations used"
+  ]
+}

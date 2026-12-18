@@ -1,0 +1,74 @@
+{
+  "story": "ST-22-83",
+  "status": "MEASURED_ONE_CASE_DEFAULT_REFERENCE_NORMALIZED_AFFINE_DRAFT",
+  "payloadFilesExcludingManifestAndShaList": 11,
+  "totalFilesIncludingManifestAndShaList": 13,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6936,
+      "sha256": "c3e67c631ca470fe186c0403c6f1ed428c6a0b53f23ec927e57e2f26ba8f9b1e"
+    },
+    {
+      "path": "bpy_probe.py",
+      "bytes": 6349,
+      "sha256": "4625e2cbdfb79981380b9051db380bc124bf6f3d4d02992f34d508683722735d"
+    },
+    {
+      "path": "implementation-history.json",
+      "bytes": 1399,
+      "sha256": "df47f0633166bd3910990ef78836c0eaa888fe00cd8cc8c87e3c70ae2c7299e9"
+    },
+    {
+      "path": "native.mjs",
+      "bytes": 4108,
+      "sha256": "a95cba343ad8e97a32530ab34c08e1838ef5776ba0527cbdd6ac7de55a944ef7"
+    },
+    {
+      "path": "results/bpy.json",
+      "bytes": 63461,
+      "sha256": "f9f4a7956816c94bf8e88589424f98671bb71bfe5acdff3875c2235cb4de582b"
+    },
+    {
+      "path": "results/commands.json",
+      "bytes": 843,
+      "sha256": "bc3d9318f85d0bc4d0ac0e7af562d670937028d638c59aa7ff48fb8de2e30518"
+    },
+    {
+      "path": "results/native.json",
+      "bytes": 36792,
+      "sha256": "839c9a4861d26611d36504bc4dba0544f6c53854dc5a4532b35f13f8b65eb98e"
+    },
+    {
+      "path": "results/pins.json",
+      "bytes": 1526,
+      "sha256": "9038e945de6b6001aa912bca0b9d9a71f13c2b9cefa9714c8bd6c567a23a547d"
+    },
+    {
+      "path": "results/preservation.json",
+      "bytes": 771,
+      "sha256": "410037d2a70d875fef07041e84c23d071b144305d1fecb5eb0247549edc5c343"
+    },
+    {
+      "path": "results/report.json",
+      "bytes": 127782,
+      "sha256": "cea7c7fa1ec7679bc3d5137131b61532ba002785e8831be0d8d97887034a627a"
+    },
+    {
+      "path": "run.py",
+      "bytes": 15842,
+      "sha256": "15a801d46d2352ddbcd1d59636fb37769aa86296edd0eb94d807dd86d9b0af2e"
+    }
+  ],
+  "primaryReport": "results/report.json",
+  "stableReports": [
+    "report.json",
+    "native.json",
+    "bpy.json",
+    "pins.json",
+    "preservation.json"
+  ],
+  "noFullCoordinateArraysOrSourceCopies": true,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

@@ -1,0 +1,15 @@
+ST-22-59 diagnostic evidence stamp
+Base commit: d03ac1b20aaf21e0338fb723b464c6bf43fd1a67
+New artifacts: numeric audit and scientific plots only. Unchanged ST58 motion referenced; no new 3D playback/render or C1/art/G1 acceptance.
+
+042d0d8793cf90a6d4484cf7ecd77475a88e3e4f6a42d5b44c854f4f9ed627c3  04-Dev-Plan/qa/ST-22-59/plot-velocity.py
+20ce7e432f3e17d391212872df72786fc381f0b123ea06acf4c2475218e4a6a9  05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/run-velocity-audit.mjs
+aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668  05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs
+74f7a59ca9c47382266a7e67056568b9aa50289dae95a7e8e32934d6255d8546  05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-scenarios.json
+c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971  05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb
+3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50  05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs
+77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef  05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs
+3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904  05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs
+ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503  05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs
+594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf  05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json
+19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f  05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb

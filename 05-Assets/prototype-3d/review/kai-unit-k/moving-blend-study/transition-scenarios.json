@@ -1,0 +1,27 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "sourceRelative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceClip": "Fall",
+  "targetClip": "Land",
+  "envelopes": ["linear", "quintic"],
+  "sourcePhasesSeconds": [0, 0.2, 0.4, 0.6],
+  "fadeDurationsSeconds": [0.06, 0.12, 0.18, 0.36],
+  "overspillDiagnosticSeconds": 0.36,
+  "plantTimeSeconds": 0.30000001192092896,
+  "sampleHz": 480,
+  "seamStepsSeconds": [0.008333333333333333, 0.0020833333333333333, 0.0005208333333333333],
+  "preview": {
+    "sourcePhaseSeconds": 0.4,
+    "fadeSeconds": 0.12,
+    "preRollSeconds": 0.1,
+    "postHoldSeconds": 0.2,
+    "envelopes": ["linear", "quintic"],
+    "displayOffset": [0, 0, 0],
+    "rootMode": "fixed",
+    "worldGravity": "none",
+    "scope": "Moving-source asset blend review; no gameplay/contact controller"
+  },
+  "policy": "Review-only presets. The 0.36s fade overlaps declared plant and is an advisory diagnostic; no runtime timing decision.",
+  "limits": ["No new GLB, runtime, state machine, provider or physics changes", "Quintic zero endpoint envelope derivatives do not establish world-space C1 under float/clip/mixer details", "Quintic peak envelope rate is1.875/fade versus linear1/fade; middle blend may be faster"]
+}

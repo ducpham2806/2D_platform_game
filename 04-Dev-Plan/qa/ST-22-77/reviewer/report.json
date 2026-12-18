@@ -1,0 +1,115 @@
+{
+  "story": "ST-22-77",
+  "status": "PASS_FINITE_EVIDENCE_TECHNICAL_REVIEW_NOT_ART_APPROVAL",
+  "baseCommit": "ff92f5219bb42062430d76031bb73011802044d6",
+  "groups": [
+    {
+      "id": "packet-and-source-pins",
+      "status": "PASS",
+      "detail": {
+        "packetFiles": 16,
+        "repoFiles": 30,
+        "packetScripts": 2,
+        "canonicalGitBase": "ff92f5219bb42062430d76031bb73011802044d6"
+      }
+    },
+    {
+      "id": "finding-schema-references-and-links",
+      "status": "PASS",
+      "detail": {
+        "records": 8,
+        "draftObservations": 6,
+        "notVerifiedRecords": 2,
+        "humanApprovals": 0,
+        "allRefsHashed": true,
+        "localMarkdownLinksExist": true
+      }
+    },
+    {
+      "id": "six-capture-metadata-and-frozen-pose",
+      "status": "PASS",
+      "detail": {
+        "views": 6,
+        "frame": 0,
+        "sourceRunPhase": 0.12,
+        "pairedCameras": true,
+        "exactFrozenPoseClockObserver": true,
+        "pngHeadersAndHashes": true
+      }
+    },
+    {
+      "id": "independent-binary-glb-inventory",
+      "status": "PASS",
+      "detail": {
+        "rawMeshes": 1,
+        "rawPrimitives": 6,
+        "vertices": 6832,
+        "triangles": 3626,
+        "joints": 13,
+        "clips": 11,
+        "runtimeNames": 7,
+        "materials": 6,
+        "images": 0,
+        "textures": 0,
+        "durationsAndMaterialFactorsExact": true
+      }
+    },
+    {
+      "id": "independent-gltfloader-units-and-names",
+      "status": "PASS",
+      "detail": {
+        "loadedSkinnedMeshes": 6,
+        "bones": 13,
+        "sanitizedMuzzleParent": "ForearmR",
+        "allClipNamesDurationsTracksExact": true,
+        "rawAndLoadedUnitsKeptDistinct": true
+      }
+    },
+    {
+      "id": "fresh-independent-three-view-build",
+      "status": "PASS",
+      "detail": {
+        "views": 3,
+        "actualUiSelector": true,
+        "exactFrozenPoseClockObserverCamera": true,
+        "sameEnvironmentPngByteMatches": 3
+      }
+    },
+    {
+      "id": "normal-mode-console-and-network",
+      "status": "PASS",
+      "detail": {
+        "normalDebugAbsent": true,
+        "consolePageErrors": 0,
+        "externalRequests": 0,
+        "allObservedRequestsLocal": true
+      }
+    },
+    {
+      "id": "post-run-source-and-packet-immutability",
+      "status": "PASS",
+      "detail": {
+        "packetFiles": 16,
+        "repoFiles": 30,
+        "browserServerClosed": true
+      }
+    }
+  ],
+  "counts": {
+    "PASS": 8,
+    "NEEDS_WORK": 0,
+    "NOT_VERIFIED": 2
+  },
+  "notVerified": [
+    "Human art/mesh/skin/animation quality/naturalness/contact/target/profile/runtime/performance/G1 acceptance",
+    "Realphone/browsercoverage and provider/login/credit/job status"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "limits": [
+    "Technical source/capture/inventory verification does not approve the8 draft findings as final art decisions",
+    "Visual observation record is separate;6 DRAFT observations+2 NOT_VERIFIED records remain in packet",
+    "No Worker capture or inventory runner used as independent acceptance oracle",
+    "Three selected images reproduce exactly only in current pinned environment;different raster/GPU can differ"
+  ]
+}

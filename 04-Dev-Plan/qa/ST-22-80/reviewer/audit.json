@@ -1,0 +1,74 @@
+{
+  "schema": "ST80_REVIEWER_CODE_AUDIT_V1",
+  "reviewer": "fresh studio_qa reviewer80",
+  "status": "PASS_FINITE_REVIEW_METHOD",
+  "reviewedScripts": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-79/reviewer-partial/run_review.py",
+      "sha256": "f33eb4a042e15d7facdba3e7a99b2dc36124d3a1d5cf00b36d6b0d7688403a85"
+    },
+    {
+      "path": "dcc-review-handoff/inspect_dcc.py",
+      "sha256": "b32baa4ae5999937cafc85bacc3281e7789a6fe993d6b7704578c9e2e6ae3b8e"
+    },
+    {
+      "path": "dcc-review-handoff/dcc_common.py",
+      "sha256": "945ad23e968f65dfa7ca5fa7a8b68f636b2790fea46de3ac429367c487f4bf26"
+    }
+  ],
+  "findings": [
+    {
+      "id": "A01",
+      "type": "Verified",
+      "observation": "Runner output is fresh and outside repo/packet; its six guard cases exercise Worker rejections with temporary external fixtures. Autoexec is disabled; Python bytecode writes are disabled. No save_mainfile, GLB export, network, install or provider operation occurs in the review path."
+    },
+    {
+      "id": "A02",
+      "type": "Verified",
+      "observation": "Raw GLB POSITION/time/animation/extras parsing in the runner is separate from Worker snapshot helpers; bpy inventory checks inspect the saved file. T16 deliberately reuses the Worker inspector and proves exact saved-report reproducibility, not an independent content oracle."
+    },
+    {
+      "id": "A03",
+      "type": "Limit",
+      "observation": "The raw reader supports this pinned GLB layout and non-sparse accessor types; ordinal coordinate comparison assumes import vertex order is retained. The measured residual and counts support this asset only, not a generic glTF conformance claim."
+    },
+    {
+      "id": "A04",
+      "type": "Limit",
+      "observation": "The exact residual equality is an environment/source regression assertion; the 10um bound was selected after measurement. It is neither a predeclared acceptance limit nor art approval. Static coordinates do not establish local bone/socket axes or skin/motion/PBR equivalence."
+    },
+    {
+      "id": "A05",
+      "type": "Limit",
+      "observation": "11 names/130 component Fcurves/frame ranges/interpolation labels/extras are inventory/metadata checks. They do not compare full curve values or tangents, event dispatch, C0/C1, contact or aim. Two changed-pose samples (Run midpoint and Dash endpoint) plus exact RAM reset establish finite selection/evaluation/reset only; Shoot endpoint need not differ from reference."
+    },
+    {
+      "id": "A06",
+      "type": "Limit",
+      "observation": "T15 tests positive camera depth and x/y frustum inclusion for6832 evaluated model points at reference display, not all poses/occlusion/anatomical segmentation or an explicit near/far clipping test. Actual images were separately opened. The frozen hand framing heuristic624/624 is Worker evidence, not independently recomputed by this runner."
+    },
+    {
+      "id": "A07",
+      "type": "Verified",
+      "observation": "T02 labels the Three project version/runtime stability but does not launch the game; reviewer separately read exact0.170.0 from package-lock and audited review write scope. No game smoke, performance or runtime integration approval is claimed."
+    },
+    {
+      "id": "A08",
+      "type": "Verified",
+      "observation": "A small independently authored bpy script selects the model by its armature modifier, separates linked custom-shape helper, reads saved action/NLA/opening/source metadata and Muzzle attachment directly without Worker/runner helper imports. It corroborates overlapping assertions and adds zero automated pass groups."
+    },
+    {
+      "id": "A09",
+      "type": "Limit",
+      "observation": "Outer Workbench render log has two EGL_BAD_MATCH context-probe lines despite exit0; nested Worker inspector records zero such lines. Nested count must not be reported as a clean overall render log, GPU verification or performance measurement."
+    }
+  ],
+  "counting": {
+    "portableCliGroups": 18,
+    "ownAudit": "One reviewer method assessment, not additional automated groups.",
+    "ownCorroboration": "One fresh bpy execution supporting overlapping evidence, zero additive groups.",
+    "visual": "One separate DRAFT receipt covering three actually opened images."
+  },
+  "productDefectsFoundInFiniteReviewedScope": 0,
+  "unresolvedMethodBlockers": 0
+}

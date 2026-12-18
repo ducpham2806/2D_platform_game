@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "/workspace/work/unit-k-vfx-fit/draft-fit-fullbody.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 960,
+      "height": 720,
+      "bytes": 698336,
+      "color_count": 12732,
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "problems": []
+    },
+    {
+      "path": "/workspace/work/unit-k-vfx-fit/draft-fit-muzzle-closeup.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 960,
+      "height": 720,
+      "bytes": 729148,
+      "color_count": 12551,
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "problems": []
+    },
+    {
+      "path": "/workspace/work/unit-k-vfx-fit/draft-fit-dash-side.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 960,
+      "height": 720,
+      "bytes": 694630,
+      "color_count": 12960,
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "problems": []
+    }
+  ]
+}

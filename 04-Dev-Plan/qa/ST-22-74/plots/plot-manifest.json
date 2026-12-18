@@ -1,0 +1,4202 @@
+{
+  "status": "PARENT_PLOT_LINEAGE_SELF_CHECKED",
+  "reportSha256": "99cc8cd4d2a19f5e06bf426176de88626e88b3816a44519525c4b5ed5ea5071b",
+  "rawGzipSha256": "6da2e2da978219f1e427357ef0db9d6e76a9338cc5e7119270e77c433856fe2e",
+  "rawCsvSha256": "7e23d3379a8ea3adbae2fdafdac29dd64634c547518e6a7003c57a305029cd0b",
+  "scriptSha256": "5e7bc9c807eda6f6022058134b2d5ca5dcabff356bf59198af94759bc7ca43e3",
+  "combinedRows": 19693,
+  "series": [
+    {
+      "name": "rapid-native-angle-control70",
+      "records": [
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:0"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:1"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:2"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:3"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:4"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:5"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:6"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:7"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:8"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:9"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:10"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:11"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:12"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:13"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:14"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:15"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:16"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:17"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:18"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:19"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:20"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:21"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:22"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:23"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:24"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:25"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:26"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:27"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:28"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:29"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:30"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:31"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:32"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:33"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:34"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:35"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:36"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:37"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:38"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:39"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:40"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:41"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:42"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:43"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:44"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:45"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:46"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:47"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:48"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:49"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:50"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:51"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:52"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:53"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:54"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:55"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:56"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:57"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:58"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:59"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:60"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:61"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:62"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:63"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:64"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:65"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:66"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:67"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:68"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:69"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:70"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:71"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:72"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:73"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:74"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:75"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:76"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:77"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:78"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:79"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:80"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:81"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:82"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:83"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:84"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:85"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:86"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:87"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:88"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:89"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:90"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:91"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:92"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:93"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:94"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:95"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:96"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:97"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:98"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:99"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:100"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:101"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:102"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:103"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:104"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:105"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:106"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:107"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:108"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:109"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:110"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:111"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:112"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:113"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:114"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:115"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:116"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:117"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:118"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:119"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:120"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:121"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:122"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:123"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:124"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:125"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:126"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:127"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:128"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:129"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:130"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:131"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:132"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:133"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:134"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:135"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:136"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:137"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:138"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:139"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:140"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:141"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:142"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:143"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:144"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:145"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:146"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:147"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:148"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:149"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:150"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:151"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:152"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:153"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:154"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:155"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:156"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:157"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:158"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:159"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:160"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:161"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:162"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:163"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:164"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:165"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:166"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:167"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:168"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:169"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:170"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:171"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:172"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:173"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:174"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:175"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:176"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:177"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:178"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:179"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:180"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:181"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:182"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:183"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:184"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:185"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:186"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:187"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:188"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:189"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:190"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:191"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:192"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:193"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:194"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:195"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:196"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:197"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:198"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:199"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:200"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:201"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:202"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:203"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:204"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:205"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:206"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:207"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:208"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:209"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:210"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:211"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:212"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:213"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:214"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:215"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:216"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:217"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:218"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:219"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:220"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:221"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:222"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:223"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:224"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:225"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:226"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:227"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:228"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:229"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:230"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:231"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:232"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:233"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:234"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:235"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:236"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:237"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:238"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:239"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:240"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:241"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:242"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:243"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:244"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:245"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:246"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:247"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:248"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:249"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:250"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:251"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:252"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:253"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:254"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:255"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:256"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:257"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:258"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:259"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:260"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:261"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:262"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:263"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:264"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:265"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:266"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:267"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:268"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:269"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:270"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:271"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:272"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:273"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:274"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:275"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:276"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:277"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:278"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:279"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:280"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:281"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:282"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:283"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:284"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:285"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:286"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:287"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:288"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:289"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:290"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:291"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:292"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:293"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:294"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:295"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:296"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:297"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:298"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:299"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:300"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:301"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:302"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:303"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:304"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:305"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:306"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:307"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:308"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:309"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:310"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:311"
+        }
+      ],
+      "fields": [
+        "time_s",
+        "angle_rad"
+      ],
+      "aggregation": "retained order, no interpolation/resampling"
+    },
+    {
+      "name": "rapid-native-angle-short74",
+      "records": [
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:0"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:1"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:2"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:3"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:4"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:5"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:6"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:7"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:8"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:9"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:10"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:11"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:12"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:13"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:14"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:15"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:16"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:17"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:18"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:19"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:20"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:21"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:22"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:23"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:24"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:25"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:26"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:27"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:28"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:29"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:30"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:31"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:32"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:33"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:34"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:35"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:36"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:37"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:38"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:39"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:40"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:41"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:42"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:43"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:44"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:45"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:46"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:47"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:48"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:49"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:50"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:51"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:52"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:53"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:54"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:55"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:56"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:57"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:58"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:59"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:60"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:61"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:62"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:63"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:64"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:65"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:66"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:67"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:68"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:69"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:70"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:71"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:72"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:73"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:74"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:75"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:76"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:77"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:78"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:79"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:80"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:81"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:82"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:83"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:84"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:85"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:86"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:87"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:88"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:89"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:90"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:91"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:92"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:93"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:94"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:95"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:96"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:97"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:98"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:99"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:100"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:101"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:102"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:103"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:104"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:105"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:106"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:107"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:108"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:109"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:110"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:111"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:112"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:113"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:114"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:115"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:116"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:117"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:118"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:119"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:120"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:121"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:122"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:123"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:124"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:125"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:126"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:127"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:128"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:129"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:130"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:131"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:132"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:133"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:134"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:135"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:136"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:137"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:138"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:139"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:140"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:141"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:142"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:143"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:144"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:145"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:146"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:147"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:148"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:149"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:150"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:151"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:152"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:153"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:154"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:155"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:156"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:157"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:158"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:159"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:160"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:161"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:162"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:163"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:164"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:165"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:166"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:167"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:168"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:169"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:170"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:171"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:172"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:173"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:174"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:175"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:176"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:177"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:178"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:179"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:180"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:181"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:182"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:183"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:184"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:185"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:186"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:187"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:188"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:189"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:190"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:191"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:192"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:193"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:194"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:195"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:196"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:197"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:198"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:199"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:200"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:201"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:202"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:203"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:204"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:205"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:206"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:207"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:208"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:209"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:210"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:211"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:212"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:213"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:214"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:215"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:216"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:217"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:218"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:219"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:220"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:221"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:222"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:223"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:224"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:225"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:226"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:227"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:228"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:229"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:230"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:231"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:232"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:233"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:234"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:235"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:236"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:237"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:238"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:239"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:240"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:241"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:242"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:243"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:244"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:245"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:246"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:247"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:248"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:249"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:250"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:251"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:252"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:253"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:254"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:255"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:256"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:257"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:258"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:259"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:260"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:261"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:262"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:263"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:264"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:265"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:266"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:267"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:268"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:269"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:270"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:271"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:272"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:273"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:274"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:275"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:276"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:277"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:278"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:279"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:280"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:281"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:282"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:283"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:284"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:285"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:286"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:287"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:288"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:289"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:290"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:291"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:292"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:293"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:294"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:295"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:296"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:297"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:298"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:299"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:300"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:301"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:302"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:303"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:304"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:305"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:306"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:307"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:308"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:309"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:310"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:311"
+        }
+      ],
+      "fields": [
+        "time_s",
+        "angle_rad"
+      ],
+      "aggregation": "retained order, no interpolation/resampling"
+    },
+    {
+      "name": "rapid-cut-finite-gap-control70",
+      "records": [
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.004166666666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.0010416666666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.00026041666666666666:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.00006510416666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.000016276041666666666:marker:Muzzle"
+        }
+      ],
+      "fields": [
+        "h_s",
+        "control_gap",
+        "holdout"
+      ],
+      "aggregation": "one-sided finite velocity gap at19seam protocol;selected rapid.34,4primaryh +declaredholdout"
+    },
+    {
+      "name": "rapid-cut-finite-gap-short74",
+      "records": [
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.004166666666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.0010416666666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.00026041666666666666:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.00006510416666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.000016276041666666666:marker:Muzzle"
+        }
+      ],
+      "fields": [
+        "h_s",
+        "short_gap",
+        "holdout"
+      ],
+      "aggregation": "one-sided finite velocity gap at19seam protocol;selected rapid.34,4primaryh +declaredholdout"
+    },
+    {
+      "name": "rapid-cut-native-run-baseline",
+      "records": [
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.004166666666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.0010416666666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.00026041666666666666:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.00006510416666666667:marker:Muzzle"
+        },
+        {
+          "record_type": "branch-pair",
+          "variant": "paired",
+          "population": "unpaused-branch",
+          "record_id": "rapid-cut-1@0.000016276041666666666:marker:Muzzle"
+        }
+      ],
+      "fields": [
+        "h_s",
+        "control_native_run_gap",
+        "short_native_run_gap"
+      ],
+      "aggregation": "retained order, no interpolation/resampling"
+    },
+    {
+      "name": "profile-max-angle-control70",
+      "records": [
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "default:123"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "early:60"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "mid:94"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "late:192"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "shifted:97"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "run-loop:204"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:109"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "recursive:133"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "equal-time:150"
+        },
+        {
+          "record_type": "trace",
+          "variant": "control70",
+          "population": "unpaused-shoot-stream",
+          "record_id": "gap:0"
+        }
+      ],
+      "fields": [
+        "angle_rad"
+      ],
+      "aggregation": "maximum perprofile over declared population;IDs are individual maximum witnesses"
+    },
+    {
+      "name": "profile-max-angle-short74",
+      "records": [
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "default:122"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "early:59"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "mid:92"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "late:192"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "shifted:95"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "run-loop:194"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "rapid:108"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "recursive:133"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "equal-time:150"
+        },
+        {
+          "record_type": "trace",
+          "variant": "short74",
+          "population": "unpaused-shoot-stream",
+          "record_id": "gap:0"
+        }
+      ],
+      "fields": [
+        "angle_rad"
+      ],
+      "aggregation": "maximum perprofile over declared population;IDs are individual maximum witnesses"
+    },
+    {
+      "name": "profile-max-rate-control70",
+      "records": [
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "default:51->52"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "early:78->82"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "mid:51->52"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "late:222->224"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "shifted:31->32"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "run-loop:129->130"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "rapid:138->142"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "recursive:87->88"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "equal-time:87->88"
+        },
+        {
+          "record_type": "rate",
+          "variant": "control70",
+          "population": "unpaused-fixed-grid",
+          "record_id": "gap:254->255"
+        }
+      ],
+      "fields": [
+        "socket_rate_m_s",
+        "delta_t_s",
+        "from_sample_id",
+        "to_sample_id"
+      ],
+      "aggregation": "maximum perprofile over declared population;IDs are individual maximum witnesses"
+    },
+    {
+      "name": "profile-max-rate-short74",
+      "records": [
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "default:127->128"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "early:74->75"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "mid:96->97"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "late:214->215"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "shifted:99->100"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "run-loop:129->130"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "rapid:130->131"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "recursive:107->108"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "equal-time:160->161"
+        },
+        {
+          "record_type": "rate",
+          "variant": "short74",
+          "population": "unpaused-fixed-grid",
+          "record_id": "gap:254->255"
+        }
+      ],
+      "fields": [
+        "socket_rate_m_s",
+        "delta_t_s",
+        "from_sample_id",
+        "to_sample_id"
+      ],
+      "aggregation": "maximum perprofile over declared population;IDs are individual maximum witnesses"
+    },
+    {
+      "name": "max-paired-unpaused-socket-deviation",
+      "records": [
+        {
+          "record_type": "trajectory",
+          "variant": "paired",
+          "population": "unpaused-shoot-stream",
+          "record_id": "default:132"
+        }
+      ],
+      "fields": [
+        "Muzzle_deviation_m",
+        "time_s",
+        "scenario"
+      ],
+      "aggregation": "maximum retained paired socket separation between configs;not native-target error"
+    }
+  ],
+  "outputs": {
+    "short-bridge-tradeoff.png": "c4a68e94524f576faa98e1ef7e79d7feccd9ca6c9d8d5bb138b15b0b4966db51",
+    "short-bridge-tradeoff.svg": "9389ddb62d78f762b6a12275e6fc6a11c77e622afc716991ef4fd8ce4edfc5ad"
+  },
+  "noNewAnimationSamples": true,
+  "limits": "Maxima not necessarily simultaneous; finite branchh andfixed1/240 rates have different populations. No scalar score/winner/continuous bound/target/art/G1 acceptance."
+}

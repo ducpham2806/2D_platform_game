@@ -1,0 +1,30 @@
+{
+  "status": "PASS_SAME_ENVIRONMENT_REPRODUCTION",
+  "exitCode": 0,
+  "subprocessExitCodes": [
+    0,
+    0
+  ],
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 PACKAGE/run.py REPO NEW_RESULTS NEW_TRANSIENT",
+  "stableReports": [
+    {
+      "file": "summary.json",
+      "byteIdentical": true,
+      "sha256": "3feba9320d9ba9417408376253365be5eb233c5abeceb1fd3fd3f0c7895f4e8d"
+    },
+    {
+      "file": "pins.json",
+      "byteIdentical": true,
+      "sha256": "2b04daa580f5373198ef9510b6aa5a85ddf0e9dc1f63182a57d96f0058f1f656"
+    },
+    {
+      "file": "preservation.json",
+      "byteIdentical": true,
+      "sha256": "087fa738845e9a3db203fbe5acc36484428348f4c7b0775995f4638d2f1cad50"
+    }
+  ],
+  "rawCoordinatesExternalOnly": true,
+  "parentIsAdditionalIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

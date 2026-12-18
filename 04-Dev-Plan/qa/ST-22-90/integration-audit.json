@@ -1,0 +1,34 @@
+{
+  "status": "PASS_ROOT_SCOPE_INTEGRATION_NOT_MODEL_OR_INDEPENDENT_REVIEW_APPROVAL",
+  "baseCommit": "4988f5b72da969ce241d31bab1f94d02e8e43141",
+  "protectedOtherTrackedFiles": 3948,
+  "oldQA88QA89SourceCandidateProductionAssetsManifestLockRuntimeControllerVfxPreserved": true,
+  "cases": {
+    "files": 7,
+    "bytes": 99934,
+    "shaList": "172ea51842aec60957705291780c7f19db8e340a5aecda40ebefa28eac0d9725"
+  },
+  "policy": {
+    "files": 2,
+    "bytes": 4273,
+    "shaList": "40e7302fa1577f1af9fc054901caba8516a3b5ba643d87c10012886856123401"
+  },
+  "codePinsAndActualNodeThreeVersionsExact": true,
+  "onlyTwoNewNpmCommands": true,
+  "gameReadmeOnlyOneUsageParagraph": true,
+  "oldMotionNodes": 207,
+  "newMotionNodes": 209,
+  "canvasOnlyTwoFileRefsAppended": true,
+  "oldCanvasNodesAssetsJobsIndexEdgesLayoutViewportPreserved": true,
+  "sourceIndexCanonicalAppendOnly": true,
+  "journalEntries": 3,
+  "ST87ArchivedUnchanged": true,
+  "contextBytes": 20194,
+  "startLines": 60,
+  "localMarkdownLinksChecked": 22,
+  "productGLBExportSourceSaveWrites": 0,
+  "independentReview89And90": "NOT_VERIFIED",
+  "rootIsIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

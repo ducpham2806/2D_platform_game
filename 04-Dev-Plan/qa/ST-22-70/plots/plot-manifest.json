@@ -1,0 +1,1639 @@
+{
+  "purpose": "Finite comparison and trajectory trade-off; no C1/art/G1 acceptance",
+  "inputs": {
+    "velocity-carry-metrics.csv.gz": "7f25db3fbefc5f99aac292a5827a6cbb7ab66370c69e8077a04c62d170c486c3",
+    "velocity-carry-trajectories.csv.gz": "7676dc5aebfeff4126e89035b7bb71954b138164beaf430e01f381c4aed4e1a8"
+  },
+  "rateSeries": [
+    {
+      "seam": "early-cut-1",
+      "variant": "control67",
+      "h_ms": [
+        0.06510416666666667,
+        0.2604166666666667,
+        1.0416666666666667,
+        4.166666666666667
+      ],
+      "gap_mps": [
+        5.659780803453577,
+        5.660592080362644,
+        5.674190880732735,
+        6.010253127080303
+      ],
+      "native_run_gap_mps": [
+        1.5465693491492846e-11,
+        1.226195850415734e-11,
+        6.391685341191442e-10,
+        0.10477240445363545
+      ],
+      "pose_row_ids": [
+        [
+          "early-cut-1@0.00006510416666666667:minus2",
+          "early-cut-1@0.00006510416666666667:minus1",
+          "early-cut-1@0.00006510416666666667:old-anchor",
+          "early-cut-1@0.00006510416666666667:new-anchor",
+          "early-cut-1@0.00006510416666666667:plus1",
+          "early-cut-1@0.00006510416666666667:plus2"
+        ],
+        [
+          "early-cut-1@0.00026041666666666666:minus2",
+          "early-cut-1@0.00026041666666666666:minus1",
+          "early-cut-1@0.00026041666666666666:old-anchor",
+          "early-cut-1@0.00026041666666666666:new-anchor",
+          "early-cut-1@0.00026041666666666666:plus1",
+          "early-cut-1@0.00026041666666666666:plus2"
+        ],
+        [
+          "early-cut-1@0.0010416666666666667:minus2",
+          "early-cut-1@0.0010416666666666667:minus1",
+          "early-cut-1@0.0010416666666666667:old-anchor",
+          "early-cut-1@0.0010416666666666667:new-anchor",
+          "early-cut-1@0.0010416666666666667:plus1",
+          "early-cut-1@0.0010416666666666667:plus2"
+        ],
+        [
+          "early-cut-1@0.004166666666666667:minus2",
+          "early-cut-1@0.004166666666666667:minus1",
+          "early-cut-1@0.004166666666666667:old-anchor",
+          "early-cut-1@0.004166666666666667:new-anchor",
+          "early-cut-1@0.004166666666666667:plus1",
+          "early-cut-1@0.004166666666666667:plus2"
+        ]
+      ],
+      "boundaries": [
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [
+              {
+                "label": "Run-key",
+                "deltaSeconds": -0.003333337306976325
+              }
+            ],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          }
+        }
+      ]
+    },
+    {
+      "seam": "early-cut-1",
+      "variant": "candidate70",
+      "h_ms": [
+        0.06510416666666667,
+        0.2604166666666667,
+        1.0416666666666667,
+        4.166666666666667
+      ],
+      "gap_mps": [
+        9.799613742636342e-06,
+        0.0008679335203801712,
+        0.015307775966421366,
+        0.3744621239697195
+      ],
+      "native_run_gap_mps": [
+        1.5465693491492846e-11,
+        1.226195850415734e-11,
+        6.391685341191442e-10,
+        0.10477240445363545
+      ],
+      "pose_row_ids": [
+        [
+          "early-cut-1@0.00006510416666666667:minus2",
+          "early-cut-1@0.00006510416666666667:minus1",
+          "early-cut-1@0.00006510416666666667:old-anchor",
+          "early-cut-1@0.00006510416666666667:new-anchor",
+          "early-cut-1@0.00006510416666666667:plus1",
+          "early-cut-1@0.00006510416666666667:plus2"
+        ],
+        [
+          "early-cut-1@0.00026041666666666666:minus2",
+          "early-cut-1@0.00026041666666666666:minus1",
+          "early-cut-1@0.00026041666666666666:old-anchor",
+          "early-cut-1@0.00026041666666666666:new-anchor",
+          "early-cut-1@0.00026041666666666666:plus1",
+          "early-cut-1@0.00026041666666666666:plus2"
+        ],
+        [
+          "early-cut-1@0.0010416666666666667:minus2",
+          "early-cut-1@0.0010416666666666667:minus1",
+          "early-cut-1@0.0010416666666666667:old-anchor",
+          "early-cut-1@0.0010416666666666667:new-anchor",
+          "early-cut-1@0.0010416666666666667:plus1",
+          "early-cut-1@0.0010416666666666667:plus2"
+        ],
+        [
+          "early-cut-1@0.004166666666666667:minus2",
+          "early-cut-1@0.004166666666666667:minus1",
+          "early-cut-1@0.004166666666666667:old-anchor",
+          "early-cut-1@0.004166666666666667:new-anchor",
+          "early-cut-1@0.004166666666666667:plus1",
+          "early-cut-1@0.004166666666666667:plus2"
+        ]
+      ],
+      "boundaries": [
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [
+              {
+                "label": "Run-key",
+                "deltaSeconds": -0.003333337306976325
+              }
+            ],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.003333337306976325
+          }
+        }
+      ]
+    },
+    {
+      "seam": "rapid-cut-1",
+      "variant": "control67",
+      "h_ms": [
+        0.06510416666666667,
+        0.2604166666666667,
+        1.0416666666666667,
+        4.166666666666667
+      ],
+      "gap_mps": [
+        6.941105952892904,
+        6.941877724100024,
+        6.95353939082655,
+        7.072348812157665
+      ],
+      "native_run_gap_mps": [
+        4.9411491290768786e-11,
+        2.881456900696336e-09,
+        1.84254027297383e-07,
+        0.23328799141242948
+      ],
+      "pose_row_ids": [
+        [
+          "rapid-cut-1@0.00006510416666666667:minus2",
+          "rapid-cut-1@0.00006510416666666667:minus1",
+          "rapid-cut-1@0.00006510416666666667:old-anchor",
+          "rapid-cut-1@0.00006510416666666667:new-anchor",
+          "rapid-cut-1@0.00006510416666666667:plus1",
+          "rapid-cut-1@0.00006510416666666667:plus2"
+        ],
+        [
+          "rapid-cut-1@0.00026041666666666666:minus2",
+          "rapid-cut-1@0.00026041666666666666:minus1",
+          "rapid-cut-1@0.00026041666666666666:old-anchor",
+          "rapid-cut-1@0.00026041666666666666:new-anchor",
+          "rapid-cut-1@0.00026041666666666666:plus1",
+          "rapid-cut-1@0.00026041666666666666:plus2"
+        ],
+        [
+          "rapid-cut-1@0.0010416666666666667:minus2",
+          "rapid-cut-1@0.0010416666666666667:minus1",
+          "rapid-cut-1@0.0010416666666666667:old-anchor",
+          "rapid-cut-1@0.0010416666666666667:new-anchor",
+          "rapid-cut-1@0.0010416666666666667:plus1",
+          "rapid-cut-1@0.0010416666666666667:plus2"
+        ],
+        [
+          "rapid-cut-1@0.004166666666666667:minus2",
+          "rapid-cut-1@0.004166666666666667:minus1",
+          "rapid-cut-1@0.004166666666666667:old-anchor",
+          "rapid-cut-1@0.004166666666666667:new-anchor",
+          "rapid-cut-1@0.004166666666666667:plus1",
+          "rapid-cut-1@0.004166666666666667:plus2"
+        ]
+      ],
+      "boundaries": [
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [
+              {
+                "label": "Run-key",
+                "deltaSeconds": 0.006666668653488139
+              }
+            ],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          }
+        }
+      ]
+    },
+    {
+      "seam": "rapid-cut-1",
+      "variant": "candidate70",
+      "h_ms": [
+        0.06510416666666667,
+        0.2604166666666667,
+        1.0416666666666667,
+        4.166666666666667
+      ],
+      "gap_mps": [
+        2.043714826224765e-05,
+        0.0008793972883799607,
+        0.01405638879615206,
+        0.3495959632022148
+      ],
+      "native_run_gap_mps": [
+        4.9411491290768786e-11,
+        2.881456900696336e-09,
+        1.84254027297383e-07,
+        0.23328799141242948
+      ],
+      "pose_row_ids": [
+        [
+          "rapid-cut-1@0.00006510416666666667:minus2",
+          "rapid-cut-1@0.00006510416666666667:minus1",
+          "rapid-cut-1@0.00006510416666666667:old-anchor",
+          "rapid-cut-1@0.00006510416666666667:new-anchor",
+          "rapid-cut-1@0.00006510416666666667:plus1",
+          "rapid-cut-1@0.00006510416666666667:plus2"
+        ],
+        [
+          "rapid-cut-1@0.00026041666666666666:minus2",
+          "rapid-cut-1@0.00026041666666666666:minus1",
+          "rapid-cut-1@0.00026041666666666666:old-anchor",
+          "rapid-cut-1@0.00026041666666666666:new-anchor",
+          "rapid-cut-1@0.00026041666666666666:plus1",
+          "rapid-cut-1@0.00026041666666666666:plus2"
+        ],
+        [
+          "rapid-cut-1@0.0010416666666666667:minus2",
+          "rapid-cut-1@0.0010416666666666667:minus1",
+          "rapid-cut-1@0.0010416666666666667:old-anchor",
+          "rapid-cut-1@0.0010416666666666667:new-anchor",
+          "rapid-cut-1@0.0010416666666666667:plus1",
+          "rapid-cut-1@0.0010416666666666667:plus2"
+        ],
+        [
+          "rapid-cut-1@0.004166666666666667:minus2",
+          "rapid-cut-1@0.004166666666666667:minus1",
+          "rapid-cut-1@0.004166666666666667:old-anchor",
+          "rapid-cut-1@0.004166666666666667:new-anchor",
+          "rapid-cut-1@0.004166666666666667:plus1",
+          "rapid-cut-1@0.004166666666666667:plus2"
+        ]
+      ],
+      "boundaries": [
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-1"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-1",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [
+              {
+                "label": "Run-key",
+                "deltaSeconds": 0.006666668653488139
+              }
+            ],
+            "nearestNonAnchorDistanceSeconds": 0.006666668653488139
+          }
+        }
+      ]
+    },
+    {
+      "seam": "recursive-cut-2",
+      "variant": "control67",
+      "h_ms": [
+        0.06510416666666667,
+        0.2604166666666667,
+        1.0416666666666667,
+        4.166666666666667
+      ],
+      "gap_mps": [
+        5.002395275965164,
+        5.002207716137299,
+        4.9993076060424935,
+        5.018498739056188
+      ],
+      "native_run_gap_mps": [
+        1.8534442908837483e-11,
+        2.044504345993003e-11,
+        1.026134444059918e-09,
+        0.1152482307896054
+      ],
+      "pose_row_ids": [
+        [
+          "recursive-cut-2@0.00006510416666666667:minus2",
+          "recursive-cut-2@0.00006510416666666667:minus1",
+          "recursive-cut-2@0.00006510416666666667:old-anchor",
+          "recursive-cut-2@0.00006510416666666667:new-anchor",
+          "recursive-cut-2@0.00006510416666666667:plus1",
+          "recursive-cut-2@0.00006510416666666667:plus2"
+        ],
+        [
+          "recursive-cut-2@0.00026041666666666666:minus2",
+          "recursive-cut-2@0.00026041666666666666:minus1",
+          "recursive-cut-2@0.00026041666666666666:old-anchor",
+          "recursive-cut-2@0.00026041666666666666:new-anchor",
+          "recursive-cut-2@0.00026041666666666666:plus1",
+          "recursive-cut-2@0.00026041666666666666:plus2"
+        ],
+        [
+          "recursive-cut-2@0.0010416666666666667:minus2",
+          "recursive-cut-2@0.0010416666666666667:minus1",
+          "recursive-cut-2@0.0010416666666666667:old-anchor",
+          "recursive-cut-2@0.0010416666666666667:new-anchor",
+          "recursive-cut-2@0.0010416666666666667:plus1",
+          "recursive-cut-2@0.0010416666666666667:plus2"
+        ],
+        [
+          "recursive-cut-2@0.004166666666666667:minus2",
+          "recursive-cut-2@0.004166666666666667:minus1",
+          "recursive-cut-2@0.004166666666666667:old-anchor",
+          "recursive-cut-2@0.004166666666666667:new-anchor",
+          "recursive-cut-2@0.004166666666666667:plus1",
+          "recursive-cut-2@0.004166666666666667:plus2"
+        ]
+      ],
+      "boundaries": [
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [
+              {
+                "label": "Run-key",
+                "deltaSeconds": 0.0033333134651183927
+              }
+            ],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          }
+        }
+      ]
+    },
+    {
+      "seam": "recursive-cut-2",
+      "variant": "candidate70",
+      "h_ms": [
+        0.06510416666666667,
+        0.2604166666666667,
+        1.0416666666666667,
+        4.166666666666667
+      ],
+      "gap_mps": [
+        2.7993541657554812e-05,
+        0.000301349485300184,
+        0.0046757068492793786,
+        0.02635381341109919
+      ],
+      "native_run_gap_mps": [
+        1.8534442908837483e-11,
+        2.044504345993003e-11,
+        1.026134444059918e-09,
+        0.1152482307896054
+      ],
+      "pose_row_ids": [
+        [
+          "recursive-cut-2@0.00006510416666666667:minus2",
+          "recursive-cut-2@0.00006510416666666667:minus1",
+          "recursive-cut-2@0.00006510416666666667:old-anchor",
+          "recursive-cut-2@0.00006510416666666667:new-anchor",
+          "recursive-cut-2@0.00006510416666666667:plus1",
+          "recursive-cut-2@0.00006510416666666667:plus2"
+        ],
+        [
+          "recursive-cut-2@0.00026041666666666666:minus2",
+          "recursive-cut-2@0.00026041666666666666:minus1",
+          "recursive-cut-2@0.00026041666666666666:old-anchor",
+          "recursive-cut-2@0.00026041666666666666:new-anchor",
+          "recursive-cut-2@0.00026041666666666666:plus1",
+          "recursive-cut-2@0.00026041666666666666:plus2"
+        ],
+        [
+          "recursive-cut-2@0.0010416666666666667:minus2",
+          "recursive-cut-2@0.0010416666666666667:minus1",
+          "recursive-cut-2@0.0010416666666666667:old-anchor",
+          "recursive-cut-2@0.0010416666666666667:new-anchor",
+          "recursive-cut-2@0.0010416666666666667:plus1",
+          "recursive-cut-2@0.0010416666666666667:plus2"
+        ],
+        [
+          "recursive-cut-2@0.004166666666666667:minus2",
+          "recursive-cut-2@0.004166666666666667:minus1",
+          "recursive-cut-2@0.004166666666666667:old-anchor",
+          "recursive-cut-2@0.004166666666666667:new-anchor",
+          "recursive-cut-2@0.004166666666666667:plus1",
+          "recursive-cut-2@0.004166666666666667:plus2"
+        ]
+      ],
+      "boundaries": [
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          }
+        },
+        {
+          "left_boundaries": {
+            "anchor": [
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          },
+          "right_boundaries": {
+            "anchor": [
+              "Shoot-key",
+              "trigger-2"
+            ],
+            "nearAnchor": [
+              {
+                "label": "Shoot-key",
+                "deltaSeconds": 0
+              },
+              {
+                "label": "trigger-2",
+                "deltaSeconds": 0
+              }
+            ],
+            "crossings": [
+              {
+                "label": "Run-key",
+                "deltaSeconds": 0.0033333134651183927
+              }
+            ],
+            "nearestNonAnchorDistanceSeconds": 0.0033333134651183927
+          }
+        }
+      ]
+    }
+  ],
+  "trajectorySeries": [
+    {
+      "scenario": "early",
+      "start_s": 0.2,
+      "elapsed_ms": [
+        0.0,
+        10.000000000000009,
+        19.99999999999999,
+        30.0,
+        40.00000000000001,
+        49.999999999999986,
+        60.0,
+        70.0,
+        80.00000000000001,
+        90.00000000000003,
+        100.00000000000003,
+        109.99999999999999,
+        120.0
+      ],
+      "deviation_mm": [
+        0.0,
+        49.87682660651776,
+        85.34876347168935,
+        104.88041746584457,
+        108.69545996645729,
+        99.16979731548516,
+        80.37281859388057,
+        57.38393313579792,
+        35.09291261543199,
+        17.2593499973824,
+        5.865813696334569,
+        0.8334257789091357,
+        0.0
+      ],
+      "rows": [
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.2",
+          "offset_s": "0"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.21000000000000002",
+          "offset_s": "0.01"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.22",
+          "offset_s": "0.02"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.23",
+          "offset_s": "0.03"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.24000000000000002",
+          "offset_s": "0.04"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.25",
+          "offset_s": "0.05"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.26",
+          "offset_s": "0.06"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.27",
+          "offset_s": "0.07"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.28",
+          "offset_s": "0.08"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.29000000000000004",
+          "offset_s": "0.09"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.30000000000000004",
+          "offset_s": "0.1"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.31",
+          "offset_s": "0.11"
+        },
+        {
+          "scenario": "early",
+          "event_index": "1",
+          "time_s": "0.32",
+          "offset_s": "0.12"
+        }
+      ]
+    },
+    {
+      "scenario": "rapid",
+      "start_s": 0.34,
+      "elapsed_ms": [
+        0.0,
+        10.000000000000009,
+        20.000000000000018,
+        29.99999999999997,
+        39.99999999999998,
+        39.99999999999998,
+        49.999999999999986,
+        60.0,
+        70.0,
+        79.99999999999996,
+        89.99999999999997,
+        99.99999999999997,
+        109.99999999999999,
+        120.0,
+        129.99999999999994,
+        139.99999999999997,
+        149.99999999999997,
+        159.99999999999997
+      ],
+      "deviation_mm": [
+        0.0,
+        60.77353843721175,
+        103.58670060797408,
+        127.03150080982017,
+        131.38093057720377,
+        131.38093057720377,
+        141.70479698175455,
+        145.5766084053868,
+        141.09478387294627,
+        127.97950916523773,
+        107.61406892246836,
+        82.90538692629505,
+        57.36378950804629,
+        34.41347643365627,
+        16.74007590675582,
+        5.656492664309358,
+        0.801341114848291,
+        0.0
+      ],
+      "rows": [
+        {
+          "scenario": "rapid",
+          "event_index": "1",
+          "time_s": "0.34",
+          "offset_s": "0"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "1",
+          "time_s": "0.35000000000000003",
+          "offset_s": "0.01"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "1",
+          "time_s": "0.36000000000000004",
+          "offset_s": "0.02"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "1",
+          "time_s": "0.37",
+          "offset_s": "0.03"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "1",
+          "time_s": "0.38",
+          "offset_s": "0.03999999999999998"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.38",
+          "offset_s": "0"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.39",
+          "offset_s": "0.01"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.4",
+          "offset_s": "0.02"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.41000000000000003",
+          "offset_s": "0.03"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.42",
+          "offset_s": "0.04"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.43",
+          "offset_s": "0.05"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.44",
+          "offset_s": "0.06"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.45",
+          "offset_s": "0.07"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.46",
+          "offset_s": "0.08"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.47",
+          "offset_s": "0.09"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.48",
+          "offset_s": "0.1"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.49",
+          "offset_s": "0.11"
+        },
+        {
+          "scenario": "rapid",
+          "event_index": "2",
+          "time_s": "0.5",
+          "offset_s": "0.12"
+        }
+      ]
+    },
+    {
+      "scenario": "recursive",
+      "start_s": 0.38,
+      "elapsed_ms": [
+        0.0,
+        10.000000000000009,
+        20.000000000000018,
+        30.00000000000003,
+        39.99999999999998,
+        49.999999999999986,
+        60.0,
+        70.0,
+        80.00000000000001,
+        80.00000000000001,
+        90.00000000000003,
+        100.00000000000003,
+        109.99999999999999,
+        120.0,
+        130.0,
+        140.0,
+        150.00000000000003,
+        160.00000000000003,
+        170.00000000000003,
+        180.00000000000006,
+        190.00000000000006,
+        200.00000000000006
+      ],
+      "deviation_mm": [
+        0.0,
+        55.377087431563346,
+        94.38865821783612,
+        115.87606340803069,
+        120.14802311279638,
+        109.7263275347119,
+        89.1340453753079,
+        63.886522945658676,
+        39.28649632923998,
+        39.28649632923998,
+        62.95226179292838,
+        78.67845200290624,
+        85.4230111169434,
+        83.1895513193314,
+        73.32430375583004,
+        58.34023011767054,
+        41.31654837290472,
+        25.24156632338404,
+        12.46096756116577,
+        4.258611404340624,
+        0.607816925870842,
+        0.0
+      ],
+      "rows": [
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.38",
+          "offset_s": "0"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.39",
+          "offset_s": "0.01"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.4",
+          "offset_s": "0.02"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.41000000000000003",
+          "offset_s": "0.03"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.42",
+          "offset_s": "0.04"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.43",
+          "offset_s": "0.05"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.44",
+          "offset_s": "0.06"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.45",
+          "offset_s": "0.07"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "1",
+          "time_s": "0.46",
+          "offset_s": "0.08000000000000002"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.46",
+          "offset_s": "0"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.47000000000000003",
+          "offset_s": "0.01"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.48000000000000004",
+          "offset_s": "0.02"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.49",
+          "offset_s": "0.03"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.5",
+          "offset_s": "0.04"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.51",
+          "offset_s": "0.05"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.52",
+          "offset_s": "0.06"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.53",
+          "offset_s": "0.07"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.54",
+          "offset_s": "0.08"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.55",
+          "offset_s": "0.09"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.56",
+          "offset_s": "0.1"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.5700000000000001",
+          "offset_s": "0.11"
+        },
+        {
+          "scenario": "recursive",
+          "event_index": "2",
+          "time_s": "0.5800000000000001",
+          "offset_s": "0.12000000000000005"
+        }
+      ]
+    }
+  ],
+  "outputs": {
+    "png": "e18892fd73fbb770a0403d7d8d208ef389215e0d6be7a138a6a2c50431b56a41",
+    "svg": "455fc6e6cc6748377886ad00ea55f31ec5b26dd18d74504e2a9ccd8d548d33c6"
+  }
+}

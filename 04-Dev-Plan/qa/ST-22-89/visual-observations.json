@@ -1,0 +1,18 @@
+{
+  "status": "ROOT_TECHNICAL_OBSERVATION_DRAFT_NO_ART_APPROVAL",
+  "actualInspectedFiles": [
+    "captures/baseline-worst-row03.png",
+    "captures/explicit84-clock.png"
+  ],
+  "scene": "Unchanged88 baseline left, sign-only copy right; actual r170, translated side-by-side with perspective differences. No Blender source rendered in this viewer.",
+  "observations": [
+    "Both full characters fit within the two stills.",
+    "At baseline worst row03, left arm/cannon is visibly raised behind/above the head while right cannon is down/forward of the torso.",
+    "At explicit84clock, the cannon orientation differs between left baseline and right sign-only copy. Numerical candidate parity comes from full vertex/Muzzle measurements, not images."
+  ],
+  "worstCounterfactualRow22NotCaptured": true,
+  "technicalOnly": true,
+  "independentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

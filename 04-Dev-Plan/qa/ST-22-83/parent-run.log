@@ -1,0 +1,1 @@
+{"status": "MEASURED_ONE_CASE_DEFAULT_REFERENCE_NORMALIZED_AFFINE_DRAFT", "joints": 13, "rankWitnesses": {"world_linearFrobenius": "Forearm.R", "world_translationComponentNorm": "Forearm.R", "local_linearFrobenius": "Arm.R", "local_translationComponentNorm": "Forearm.R"}, "guards": 3458}

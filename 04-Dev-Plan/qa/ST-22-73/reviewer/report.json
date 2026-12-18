@@ -1,0 +1,385 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "reviewer": "Fresh independent studio_qa; Orchestrator was prior71/72 author, not this reviewer",
+  "testedBaseCommit": "6e9060fc9be5d43554b0ebcc72e4d54eaa2ae31d",
+  "observedHead": "6e9060fc9be5d43554b0ebcc72e4d54eaa2ae31d",
+  "engine": "Three.js r170",
+  "environment": {
+    "platform": "Linux headless Chromium + SwiftShader; installed Node/Three/Playwright/ffmpeg/Python NumPy/Pillow only",
+    "chromium": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)",
+    "node": "v24.22.3"
+  },
+  "authorization": "One bounded read-only independent review; no provider/balance/refill/purchase/install/new-agent/commit/merge/source changes",
+  "findings": [
+    {
+      "status": "PASS",
+      "severity": "none-blocking",
+      "summary": "No blocking discrepancy found in frozen ST71/72 diagnostic scope."
+    },
+    {
+      "status": "PASS",
+      "severity": "scope-limit",
+      "summary": "Independent mathematical raw GLB71 native oracle is approximate near tiny weights: matrix residual8.666619777386586e-8, quaternion component residual2.4667657361199247e-8; detailed witness retained. Do not report cache identity as raw GLB exactness."
+    },
+    {
+      "status": "PASS",
+      "severity": "lifecycle-limit",
+      "summary": "Dispose hides six guide primitives and returns null aim/guide DTO, retaining CPU geometry/materials/coordinates; no GPU or GC conclusion."
+    }
+  ],
+  "groupCounts": {
+    "PASS": 20,
+    "NEEDS WORK": 0,
+    "NOT VERIFIED": 2
+  },
+  "groups": [
+    {
+      "category": "independent_raw",
+      "name": "71 rows, metrics, 22 summaries and direct raw GLB native oracle",
+      "status": "PASS",
+      "detail": {
+        "rows": 7688,
+        "liveRows": 7586,
+        "maxResidual": 8.666619777386586e-08,
+        "nativeOracle": "direct GLB binary sampler + independently composed FK, no helper66/cache source"
+      }
+    },
+    {
+      "category": "independent_raw",
+      "name": "71 independent cue ledger, double ties and same-time command order",
+      "status": "PASS",
+      "detail": {
+        "count": 322,
+        "statusCounts": {
+          "REACHABLE_ANNOTATION_ONLY": 188,
+          "SUPERSEDED_BEFORE_CUE": 132,
+          "TIE_NOT_DISPATCHED": 2
+        },
+        "tieCounts": {
+          "NEAR_EQUAL_DOUBLE": 2
+        }
+      }
+    },
+    {
+      "category": "independent_raw",
+      "name": "71 manual burst, authored pause, FX expiry, reset and dispose semantics",
+      "status": "PASS",
+      "detail": [
+        {
+          "variant": "pose67",
+          "sample_id": 112,
+          "time_s": 0.4,
+          "shot_age_s": 0.020000000000000018,
+          "angle_rad": 0.28992270893325806,
+          "source_flash_age_annotation": false,
+          "actual_fx_visible": true
+        },
+        {
+          "variant": "velocity70",
+          "sample_id": 112,
+          "time_s": 0.4,
+          "shot_age_s": 0.020000000000000018,
+          "angle_rad": 0.5124457332565212,
+          "source_flash_age_annotation": false,
+          "actual_fx_visible": true
+        }
+      ]
+    },
+    {
+      "category": "independent_raw",
+      "name": "72 raw GLB native, local actual FK, rendered Float32 buffers, markers, style, NDC and frozen70 parity",
+      "status": "PASS",
+      "detail": {
+        "rows": 162,
+        "liveRows": 148,
+        "maxResiduals": {
+          "nativeRawGLB": 8.881784197001252e-16,
+          "nativeQuaternionRawGLB": 2.220446049250313e-16,
+          "actualRawFK": 3.3306690738754696e-16,
+          "metrics": 4.440892098500626e-16,
+          "float32Buffers": 0.0,
+          "bufferEndpointM": 1.0635447322826508e-07,
+          "markersM": 0.0,
+          "NDC": 4.440892098500626e-16
+        },
+        "checks": [
+          {
+            "variant": "candidate",
+            "rows": 81,
+            "liveRows": 74,
+            "maxSampledAngleDegrees": 66.291145057261
+          },
+          {
+            "variant": "control",
+            "rows": 81,
+            "liveRows": 74,
+            "maxSampledAngleDegrees": 55.442578953990754
+          }
+        ]
+      }
+    },
+    {
+      "category": "independent_raw",
+      "name": "71 plot lineage and maximum witnesses",
+      "status": "PASS",
+      "detail": {
+        "series": 12,
+        "outputs": 4,
+        "derivation": "independently reselected live rows and exact wall/kind/event witnesses"
+      }
+    },
+    {
+      "category": "independent_raw",
+      "name": "72 encoded media stream/frame/still/hstack correspondence",
+      "status": "PASS",
+      "detail": {
+        "streams": 3,
+        "retainedPNG": 11,
+        "lossyComparisons": 12,
+        "maxMAE": 1.5811541521990742
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "metric fixtures affine/nonuniform/+Y and degenerate/revision rejection",
+      "status": "PASS",
+      "detail": {
+        "angle": 1.5707963267948963,
+        "forward": [
+          -1,
+          2.220446049250313e-16,
+          0
+        ]
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "pose67 no source updates/clone/rig/mixer allocation, output deep copies",
+      "status": "PASS",
+      "detail": {
+        "observations": 18
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "pose67 current cache/external affine chain FK and dirty/stale/static rejection",
+      "status": "PASS",
+      "detail": {
+        "currentNativeChange": 0.4954183988593437,
+        "externalScale": [
+          0.8,
+          1.4,
+          2
+        ]
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "pose67 paused character/source clocks separate from manual FX, reset/dispose",
+      "status": "PASS",
+      "detail": {
+        "nativeReferenceRetriggerMatrixJump": 0.873495704921448
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "velocity70 no source updates/clone/rig/mixer allocation, output deep copies",
+      "status": "PASS",
+      "detail": {
+        "observations": 18
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "velocity70 current cache/external affine chain FK and dirty/stale/static rejection",
+      "status": "PASS",
+      "detail": {
+        "currentNativeChange": 0.4954183988593437,
+        "externalScale": [
+          0.8,
+          1.4,
+          2
+        ]
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "velocity70 paused character/source clocks separate from manual FX, reset/dispose",
+      "status": "PASS",
+      "detail": {
+        "nativeReferenceRetriggerMatrixJump": 0.873495704921448
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "actual GLB source TRS/geometry/tracks remain byte-equivalent in memory",
+      "status": "PASS",
+      "detail": {
+        "assets": 2
+      }
+    },
+    {
+      "category": "observer_probe",
+      "name": "72 dispose debug lifecycle source inspection",
+      "status": "PASS",
+      "detail": "Dispose hides six guide primitives and nulls DTO; retains previous CPU Float32 coordinates/meshes/materials. No renderer geometry disposal or GPU/GC claim."
+    },
+    {
+      "category": "instrumented_render",
+      "name": "actual WebGL Float32 buffer/markers/style/visibility, source/manualFX text and disposed retention",
+      "status": "PASS"
+    },
+    {
+      "category": "instrumented_render",
+      "name": "fresh PC button pause/step/manualFX-expiry/retry/dispose",
+      "status": "PASS"
+    },
+    {
+      "category": "supplemental_shared_cli",
+      "name": "Frozen CLI output bytes reproduce all three retained outputs",
+      "status": "PASS"
+    },
+    {
+      "category": "supplemental_shared_cli",
+      "name": "Output guards reject root/repo/child/ancestor/symlink/hardlink destinations",
+      "status": "PASS"
+    },
+    {
+      "category": "visual",
+      "name": "Visual review of two71 plots, retained72 PC/touch/paused/postbridge/disposed, decoded compare23 and fresh Chromium13/23/72",
+      "status": "PASS",
+      "method": "Images opened and judged directly, not inferred from pixel counters.",
+      "openedInputs": [
+        {
+          "path": "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.png",
+          "sha256": "27116109e27066a3b4241c4aeaf4c79e282706444fbbd15da483f388e8fea52f"
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.png",
+          "sha256": "38629171b7e49dbe3b72695a8399f7b78bf609328b9d85edd2b4543c1d48cf80"
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-paused-carry.png",
+          "sha256": "100a4bbd9556d3f1e6ee29b235965c8ff0d09ea77165a12516c7df3f621d3aec"
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-cut.png",
+          "sha256": "6ba1a20119418b1bdfb6993b905c4448a83375741974b6c54097409623ce80f8"
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/control/pc-early-carry.png",
+          "sha256": "5f9fa76c11feb455d54ef4deb6dc0e609ef1327a0687fc30a045a55fd2114c37"
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-post-bridge.png",
+          "sha256": "1d9398d5847d59256a2de9093fd645e163872661103bc1370460be5caca607a5"
+        },
+        {
+          "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-disposed.png",
+          "sha256": "6773fa3f405f8a2e658f169bc0abd2548ea5ddf67556fda13bb52e3b96678d6a"
+        }
+      ],
+      "openedOwn": [
+        "raw/decoded-compare-23.png",
+        "render/live-candidate-13.png",
+        "render/live-candidate-23.png",
+        "render/live-candidate-72.png"
+      ],
+      "observations": [
+        "Distinct cyan solid and amber dashed guides/markers visible in paused carry and cut; overlay can cross floor because depthTest is off.",
+        "At postbridge zero gap coincident amber/cyan guides overlap; four endpoints are not visually separable when geometrically coincident.",
+        "Actor and guide endpoints fit stage; sidebar text and action buttons are legible in checked PC and landscape-touch rasters; no observed overlap/cropping.",
+        "Disposed image contains floor/UI only; no actor/guide; text geometry values are -- and rig/mixer counts are0.",
+        "Plots show source AGE separate from manualFX, gray character pauses and finite-sample limits. Frozen NOT VERIFIED/credit labels record historical capture status."
+      ]
+    }
+  ],
+  "notVerified": [
+    {
+      "name": "Whole-game/controller/performance/device/human/G1 and art acceptance",
+      "status": "NOT VERIFIED",
+      "reason": "Outside bounded review; independent root checks do not become this reviewer claims."
+    },
+    {
+      "name": "Continuous C1/C2, target/range/miss/hit/contact or policy/profile selection",
+      "status": "NOT VERIFIED",
+      "reason": "Finite diagnostic samples only;2m is not gameplay range, source cues annotate only."
+    }
+  ],
+  "commands": [
+    "python3 review_raw.py REPO FRESH_EXTERNAL/raw",
+    "node probe_observer.mjs REPO FRESH_EXTERNAL/observer",
+    "node probe_render.mjs REPO FRESH_EXTERNAL/render",
+    "node reproduce_cli.mjs REPO FRESH_EXTERNAL/cli"
+  ],
+  "inputHashes": {
+    "04-Dev-Plan/qa/ST-22-70/media/candidate/render-report.json": "df64a143967eab3afd1d6da7daa7717a91979d718ea7454efe1c63377f95de40",
+    "04-Dev-Plan/qa/ST-22-70/media/control/render-report.json": "1795aa83b6760c15e0112399dd095f16752490008a9db8f185d4dfda3bb495c0",
+    "04-Dev-Plan/qa/ST-22-71/plot-aim-cue.py": "7a4f95e4a9b6571e5d4c593735c1ef81408fe93c365e9ab24aff762bfad1caaf",
+    "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.png": "27116109e27066a3b4241c4aeaf4c79e282706444fbbd15da483f388e8fea52f",
+    "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.svg": "1621333683c6caa92997c49f4cf280420726d26cedfd2cbe85f3ce495cd5745f",
+    "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.png": "38629171b7e49dbe3b72695a8399f7b78bf609328b9d85edd2b4543c1d48cf80",
+    "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.svg": "1fbfb26f6fd3f299b15714f5108e034870aac812e9fc1de4369fce5d911ce7f1",
+    "04-Dev-Plan/qa/ST-22-71/plots/plot-manifest.json": "be7514c71619a4c8fee1510dd7d2186e4384a960f51983eefbd23950cc52cbbf",
+    "04-Dev-Plan/qa/ST-22-72/audit-media.py": "489f082359c9727cf70fb09dcf9eb69121736accd606f5f9af0bbeda053fac76",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-cut.png": "8d0b8d3f71acaa90419e8e295e4863d692033cb592ea125bc7cf154db755dff3",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-disposed.png": "6773fa3f405f8a2e658f169bc0abd2548ea5ddf67556fda13bb52e3b96678d6a",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-early-carry.png": "40fdc70e5aa2f62a0d06d901b670464a69fb9bcab2f1700de921bc0b7b604615",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-paused-carry.png": "100a4bbd9556d3f1e6ee29b235965c8ff0d09ea77165a12516c7df3f621d3aec",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-post-bridge.png": "1d9398d5847d59256a2de9093fd645e163872661103bc1370460be5caca607a5",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-retry.png": "53270140fcd067d230a8a8b286057eac83bad17cb42e448d293b550187092cd8",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/render-report.json.gz": "fb4beb941370f20296f6861567dd7bc47660f2933e72b8fe7c253d6dcb68ec36",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/single-rig-preview.mp4": "92854d43d60d82217a91d661c260bcd4646df816bc86350f16701eabd5b9c7a9",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-cut.png": "6ba1a20119418b1bdfb6993b905c4448a83375741974b6c54097409623ce80f8",
+    "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-retry.png": "2077180c37c3ece2cc59c7e2519e8644d728ee95d0edabd4797b5ba64144c15c",
+    "04-Dev-Plan/qa/ST-22-72/media/compare-cut.png": "82bb80141f1517788576392ddfcd5c71d16f9b98bf3601c73fa4519a6754ec4b",
+    "04-Dev-Plan/qa/ST-22-72/media/compare.mp4": "c7ce11728a7e1cc8320aefc1fcc87547162b3628a4eceb972d16a79f9483c95a",
+    "04-Dev-Plan/qa/ST-22-72/media/control/pc-cut.png": "0a9d98fd8ae389dc6a711556f5f6f9e96ac04b29988ab795f2827a6969019471",
+    "04-Dev-Plan/qa/ST-22-72/media/control/pc-early-carry.png": "5f9fa76c11feb455d54ef4deb6dc0e609ef1327a0687fc30a045a55fd2114c37",
+    "04-Dev-Plan/qa/ST-22-72/media/control/render-report.json.gz": "b599b073a7f498f82f89a197b5ce824d6abec1b225f1aba2f79aa9388429f49a",
+    "04-Dev-Plan/qa/ST-22-72/media/control/single-rig-preview.mp4": "1b023c6e5b40f473d37d1217deabab42ca8c9cb1f5b236b65ea11d55949fb8e5",
+    "04-Dev-Plan/qa/ST-22-72/render-aim-guide.mjs": "bc5be9c7f491a7ca5d9eb181be1a2c45aa6e13b0d6b5265fa944909cb1b13b2d",
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-audit.json": "da0bed03ed19667e49c394f864971f2b8ffa4a634be087c6c81e2d0742938cb3",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-ledger.csv": "b6d68de1d2c3c4b781579248cc224004517f463c55f89d5e5ad6df25719c4591",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-trace.csv.gz": "ffdced68cca2c1149534c7b40cbccded8aeb25bca84c7e4a6a620f9b7852cec7",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/run-single-rig-aim-cue.mjs": "aa66938ea2d78eaabdde60b8c26e2b427cf61ca66338660ebe0d63a562ec08cb",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-session.mjs": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "game/node_modules/three/build/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "game/node_modules/three/examples/jsm/loaders/GLTFLoader.js": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "game/node_modules/three/examples/jsm/utils/SkeletonUtils.js": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991"
+  },
+  "evidence": {
+    "raw": "raw/raw-report.json",
+    "observer": "observer/observer-report.json",
+    "render": "render/render-probe-report.json",
+    "CLI": "cli/cli-report.json",
+    "visual": "visual-review.json"
+  },
+  "clockSemantics": "Observer sourceClock contains copied global authored characterMixerTime plus shot/carry ages from current receipt. Character pause holds all three; separate real FX clock keeps advancing. Reset retains global mixers while resetting local Run phase and counters. It is not source animation absolute wall time or source cue dispatch clock.",
+  "sharedCodeLimits": [
+    "Native oracle in Python parses glTF JSON+binary and independently samples STEP/LINEAR/CUBICSPLINE tracks and composes FK; no frozen66/native cache oracle.",
+    "Own observer FK uses Three matrices and live helper cache to probe transforms/purity; it is not an independent animation evaluator.",
+    "Fresh Chromium probe executes frozen client with read-only internal instrumentation; independent row/GLB/camera/math/media checks complement it.",
+    "CLI output reproduction runs same-author CLI and is explicitly supplemental."
+  ],
+  "finiteSampleMaxima": {
+    "denseRapid71Degrees": {
+      "pose67": 17.62194498461461,
+      "velocity70": 30.194022820275286
+    },
+    "mediaManual72Degrees": {
+      "control": 55.442578953990754,
+      "candidate": 66.291145057261
+    },
+    "note": "Different scenarios and finite240Hz/30fps grids; do not substitute media maxima for dense maxima."
+  }
+}

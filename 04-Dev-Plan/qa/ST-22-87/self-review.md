@@ -1,0 +1,7 @@
+# Root self-review · no independent approval
+
+PASS in the bounded read-only preparation scope. Reviewed actual installed RNA and source anchors, eleven unique source clip names and valid candidate action bindings, strict frozen12action fingerprints/reference/fakeuser/ref controls, proposal property types/enums and the explicit unassigned state of the future Shoot action. The dynamic export_format enum uses the installed pure callback; unresolved rawdefault remains disclosed.
+
+The inspector AST has no direct export/save/copy/action rename/selection/frame mutation calls or action/name/fakeuser/frame setters. Code writes only report files in new external output directories. Two fresh final Blender runs produced five byte-identical reports; source3751fileguard/candidate/source hashes unchanged. This does not independently verify another author's implementation; the action serializer is shared86code, and root authored/integrated/reproduced the new tool.
+
+No actual GLB is created. Source-side CUBICSPLINE branches, option support or a successful build do not prove exported interpolation, vertex correspondence, axes/material/socket behavior or parity. Those remain open. Shoot-only proposal does not satisfy the full runtime Kai profile. Agentcredit blocker has not been bypassed by another spawn/retry/refill/purchase. Independentreview/export/roundtrip remain NOT_VERIFIED/NOT_RUN; model/art DRAFT,G1OPEN.

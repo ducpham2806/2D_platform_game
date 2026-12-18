@@ -1,0 +1,22 @@
+{
+  "status": "PASS_BYTE_EXACT",
+  "baseCommit": "d03ac1b20aaf21e0338fb723b464c6bf43fd1a67",
+  "files": {
+    "velocity-audit.json": {
+      "byteExact": true,
+      "sha256": "e7b587e9cae3693a9cb4452b19f3b25c0aeeb39b54a00b9b5cb19f149231aefc"
+    },
+    "velocity-poses.csv.gz": {
+      "byteExact": true,
+      "sha256": "8a19230880717baa3a9fc7b545d0c3ac40168d792e9eec7b6f3d059fc562d9f3"
+    },
+    "velocity-metrics.csv.gz": {
+      "byteExact": true,
+      "sha256": "88e4ea840cdccfba712cec81bcacc165ad386b5a85e0d33c21b742c52b8e61e5"
+    },
+    "velocity-events.csv": {
+      "byteExact": true,
+      "sha256": "9f40a8c34b317c36376a2b92d6afe74aa4ed7500a5fa03cef2e8743f19481d71"
+    }
+  }
+}

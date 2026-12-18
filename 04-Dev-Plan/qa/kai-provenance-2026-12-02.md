@@ -1,5 +1,11 @@
 # Tìm nguồn Kai · 02/12/2026
 
+## Bổ sung 03/12/2026
+
+GitHub main `953ec98` chứa gói bàn giao Kai / Unit-K từ `24592fa`. [Concept 1536 × 1024](https://github.com/ducpham2806/2D_platform_game/blob/953ec98bafef82ec091e3401f871c9e769a226f4/05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png) có toàn thân trước/sau, cận mũ và pháo tay. [Ảnh đối chiếu mesh v1](https://github.com/ducpham2806/2D_platform_game/blob/953ec98bafef82ec091e3401f871c9e769a226f4/05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-v1-doi-chieu.jpg) cho thấy bản dựng trước/sau. Hai ảnh khớp SHA-256 trong gói. [Hồ sơ nguồn](https://github.com/ducpham2806/2D_platform_game/blob/953ec98bafef82ec091e3401f871c9e769a226f4/05-Assets/prototype-3d/review/kai-unit-k/README.md) ghi thêm Blender/GLB model, rig và từng hoạt ảnh riêng.
+
+Mẫu Unit-K có giáp trắng sứ/xanh dầu và kính cyan. Tờ concept navy của mẫu đích ST-22-31 vẫn chưa có trong các nguồn đã rà. Sprite và prompt ở bảng lịch sử bên dưới dùng để đối chiếu nhận diện navy. Kai runtime tại `953ec98` còn cùng blob `6a585e5…` như `49c4385`. Số lượng GLB và nhánh ghi ở bảng dưới mô tả đợt rà ngày 02/12, trước khi gói Unit-K được nhập.
+
 ## Mục tiêu được chủ dự án sửa lại
 
 “model KAI đúng nhất, thân gọn, giáp xanh”. Bản cải tiến từ model giáp sáng do Worker vừa dựng đã bị loại trước khi commit. Các file Kai runtime hiện vẫn là bản prototype cũ của main; chưa khôi phục được model đúng.

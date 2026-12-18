@@ -1,0 +1,54 @@
+{
+  "status": "PASS_MEDIA_STRUCTURE_AND_TIMELINE",
+  "videos": [
+    {
+      "video": "pose-temporal-comparison.mp4",
+      "sha256": "c2359fc9402ca148e19dc3f37975b2e9e5d326f063c57a99fe5f04a7b421f45f",
+      "decodedFrames": 212,
+      "durationS": 3.533333,
+      "timelineSegments": 2,
+      "allFrameTimesMatchDeclaredRate": true,
+      "width": 960,
+      "height": 540,
+      "fps": "60/1",
+      "codec": "h264"
+    },
+    {
+      "video": "jump-temporal-comparison.mp4",
+      "sha256": "96ba403b649a3ca4b70398e6fc9515a40a10041abb8ff5899ed39cae73289d8d",
+      "decodedFrames": 146,
+      "durationS": 2.433333,
+      "timelineSegments": 2,
+      "allFrameTimesMatchDeclaredRate": true,
+      "width": 960,
+      "height": 540,
+      "fps": "60/1",
+      "codec": "h264"
+    }
+  ],
+  "decodedFrameCrosscheck": {
+    "video": "jump-temporal-comparison.mp4",
+    "frame": 77,
+    "sourceTimeS": 0.016666666666666666,
+    "view": "side",
+    "rate": 0.25,
+    "reference": "sequence/jump-takeoff-06.png",
+    "method": "Luma SSIM over rendered scene crop excluding captions/rate overlay. Encoded frame matches separately rendered declared time more closely than both adjacent sequence timestamps; lossy encode is not pixel-equal.",
+    "crop": "960x380 at0,80",
+    "ssim": 0.986397,
+    "adjacentReferenceScores": [
+      {
+        "reference": "sequence/jump-takeoff-05.png",
+        "ssim": 0.883776
+      },
+      {
+        "reference": "sequence/jump-takeoff-07.png",
+        "ssim": 0.844883
+      }
+    ]
+  },
+  "limits": [
+    "Frame mapping validated against timeline plus one decoded scene cross-check. This does not prove every encoded pixel or constitute continuous-video human review.",
+    "Contact sheets and individual frames are sampled visual evidence."
+  ]
+}

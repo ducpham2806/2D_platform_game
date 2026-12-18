@@ -1,0 +1,26 @@
+{
+  "baseCommit": "fc3cea07eedba8d3dc5c6c69c271f5974e5e64bb",
+  "commands": [
+    "npm test",
+    "npm run lint",
+    "npm run format:check",
+    "npm run build",
+    "npm run docs-check",
+    "npm run assets-check"
+  ],
+  "result": "PASS",
+  "tests": 890,
+  "testFiles": 77,
+  "postIntegration": [
+    "npm run format:check",
+    "npm run docs-check",
+    "npm run studio:check -- /workspace/work/ohmygame",
+    "public MCP open_project/get_project/canvas_check"
+  ],
+  "runtimeAssetContract": "PASS:five runtime GLBs unchanged",
+  "knownWarnings": [
+    "Vite native config loader extension imports",
+    "Bundle exceeds700kB"
+  ],
+  "initialLogSha256": "ab3d04e28d291b1092d5efe2f575ac01e14f6ac5b25821c2dbc88692df501092"
+}

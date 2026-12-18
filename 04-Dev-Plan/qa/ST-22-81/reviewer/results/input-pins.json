@@ -1,0 +1,26 @@
+{
+  "baseline": "02d4b9ee7cfe472818fff00e346d5f84d9d43e5d",
+  "predeclarationCommit": "a488c2565917f2602ba4b883c03de1b38e469a32",
+  "baselineIsAncestorOfPredeclaration": true,
+  "workerPackageAbsentAtPredeclarationCommit": true,
+  "predeclarationFiles": {
+    "measurement-plan.json": "358cb7d4e6281c0ea1dfe84cda82bee74110404cf0eaf27aa675ca44659564c4",
+    "plan-review.json": "28931fe9b46b290755273112f3676375e9b21c0a06ed6ab2dc79323bcbc0e14f",
+    "predeclaration.md": "785fd7aaed52aeeaa97129319d967fecce82b246695d17daeaa5c99894c5e31a"
+  },
+  "glb": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+  },
+  "blend": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend",
+    "sha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad"
+  },
+  "packetShaList": "0a06ca023fa235d95da63b8262387987d80caf98827d7caf04b0107475014d47",
+  "workerPackageShaList": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba",
+  "workerManifest": "a3a8c4dae7e686ce6bc82a88a7bace0266f7bef189a4529ba97fed7d7b86f5a9",
+  "workerFiles": 37,
+  "workerBytes": 7898259,
+  "protectedInventoryCount": 132,
+  "protectedInventoryDigest": "98ef193cf11e47c78040dd60d812426c620ddd8c8eb07525c396793ceaf9bafa"
+}

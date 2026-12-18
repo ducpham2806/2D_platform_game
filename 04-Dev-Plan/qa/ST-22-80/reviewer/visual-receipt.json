@@ -1,0 +1,124 @@
+{
+  "schema": "ST80_FRESH_REVIEWER_ACTUAL_VISUAL_RECEIPT_V1",
+  "reviewer": "fresh studio_qa reviewer80",
+  "observedAtUtc": "2026-12-11T13:01:23.106543+00:00",
+  "status": "DRAFT_OBSERVATIONS_RECORDED_NO_ART_APPROVAL",
+  "inspectionMethod": "All three original local PNG files opened through tools.view_image and visually inspected in this review. PIL only read/decoded for metadata/pixel comparison; no image edit or substitute thumbnail.",
+  "images": [
+    {
+      "label": "frozen-front",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-front-DRAFT.png",
+      "sha256": "e0b9152ee7cc0fac5a3b683cfae298334801f39f0afbfd12c3347efb4081765b",
+      "bytes": 1026332,
+      "dimensions": [
+        1280,
+        800
+      ],
+      "decodedRgbaSha256": "674a80d7cca1a50010fb66df223f581d63f5113ee4b72343e6fda2b93502028c",
+      "pngMetadata": {
+        "exif": {
+          "bytes": 60,
+          "sha256": "ef20c4551ea0c7d272c9de4d00ade2c06509d5af8331658d5249b996efdaa7bb"
+        },
+        "dpi": [
+          71.9836,
+          71.9836
+        ],
+        "File": "<untitled>",
+        "Date": "2026/12/11 10:14:44",
+        "Time": "00:00:00:00",
+        "Frame": "00",
+        "Camera": "DRAFT Front - imported reference",
+        "Scene": "Scene",
+        "RenderTime": "00:01.71"
+      },
+      "actuallyOpenedViaViewImage": true
+    },
+    {
+      "label": "frozen-left-hand",
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-left-hand-DRAFT.png",
+      "sha256": "a047afe1b6397a0fab33397fb94db9f99876809ce1711bcf6be028c6d4538fdf",
+      "bytes": 1084184,
+      "dimensions": [
+        1280,
+        800
+      ],
+      "decodedRgbaSha256": "eb3a63a5e268b86f2fe360b916bb2928d077dacaac4d0b6cbe6b8414b1ca05f8",
+      "pngMetadata": {
+        "exif": {
+          "bytes": 60,
+          "sha256": "ef20c4551ea0c7d272c9de4d00ade2c06509d5af8331658d5249b996efdaa7bb"
+        },
+        "dpi": [
+          71.9836,
+          71.9836
+        ],
+        "File": "<untitled>",
+        "Date": "2026/12/11 10:14:46",
+        "Time": "00:00:00:00",
+        "Frame": "00",
+        "Camera": "DRAFT Left hand - imported reference",
+        "Scene": "Scene",
+        "RenderTime": "00:01.35"
+      },
+      "actuallyOpenedViaViewImage": true
+    },
+    {
+      "label": "fresh-front",
+      "path": "run/fresh-saved-reference-DRAFT.png",
+      "sha256": "bbbaa57765c57818b190486ede0c57afec6d37e27990bc7efc6482c77059e31c",
+      "bytes": 1026444,
+      "dimensions": [
+        1280,
+        800
+      ],
+      "decodedRgbaSha256": "674a80d7cca1a50010fb66df223f581d63f5113ee4b72343e6fda2b93502028c",
+      "pngMetadata": {
+        "exif": {
+          "bytes": 60,
+          "sha256": "ef20c4551ea0c7d272c9de4d00ade2c06509d5af8331658d5249b996efdaa7bb"
+        },
+        "dpi": [
+          71.9836,
+          71.9836
+        ],
+        "File": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend",
+        "Date": "2026/12/11 12:58:27",
+        "Time": "00:00:00:00",
+        "Frame": "00",
+        "Camera": "DRAFT Front - imported reference",
+        "Scene": "Scene",
+        "RenderTime": "00:04.60"
+      },
+      "actuallyOpenedViaViewImage": true
+    }
+  ],
+  "observations": [
+    {
+      "image": "frozen-front",
+      "observation": "Full figure visible on dark blue-gray background, including helmet top and both feet/soles with margins. White armor panels, cyan accents, teal torso/leg masses and the large forearm cannon are visible. Small dark hand and bright wrist cuff appear on image right; shadow obscures detail beneath the cuff and among lower blocks. No visible frame-edge clipping of head or feet in this still."
+    },
+    {
+      "image": "frozen-left-hand",
+      "observation": "Close crop shows the bright cuff crossing the upper edge, the dark central hand mass, tapered dark blocks below it and a side projection. Strong dark shading lies under the cuff and between the blocks; surfaces remain partially occluded. Adjacent body/leg mass is cut by the left edge; upper forearm/body/head/feet are outside this intended close crop. It is useful evidence of visible blocks/cuff, not proof of every hand surface."
+    },
+    {
+      "image": "fresh-front",
+      "observation": "Fresh saved-camera reference display shows the same full figure arrangement, helmet and both feet with margins, visible cannon and small dark hand/cuff. Its visible framing/shading matches the frozen front for this review; same-environment decoded RGBA comparison is recorded separately."
+    }
+  ],
+  "visualReceiptGroups": 1,
+  "imagesActuallyOpened": 3,
+  "automatedPassGroupsAdded": 0,
+  "notInferred": [
+    "Finger count",
+    "Palm versus dorsal orientation",
+    "Hand anatomy, topology or skin quality",
+    "Anatomical neutral/T-pose/bind pose",
+    "Concept fidelity, proportions, palette acceptance or art quality",
+    "PBR/game lighting equivalence, all-pose visibility or animation quality"
+  ],
+  "humanApprovals": 0,
+  "artApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

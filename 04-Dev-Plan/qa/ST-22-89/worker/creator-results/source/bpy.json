@@ -1,0 +1,1289 @@
+{
+  "blender": "4.3.2",
+  "embeddedPython": "3.13.5",
+  "gltfVersion": [
+    4,
+    3,
+    47
+  ],
+  "mode": "READONLY",
+  "status": "PASS_SOURCE_BPY_AND_CLEANUP",
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "sourceCanonicalDigest": "1accae94e15b92d4c86763fa224eea1cf23c706796738091dff5b3e7307cfefc",
+  "rows": [
+    {
+      "rowId": "Shoot85::00",
+      "clock": {
+        "requestedSeconds": 0.0,
+        "actualFrameCurrent": 0,
+        "actualFrameSubframe": 0.0,
+        "actualFrame": 0.0,
+        "actualSeconds": 0.0,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "da84061a2a22c5ca7b371e051c664b4f18646baf5cb1481e5a1da8e5c4589ee5",
+      "muzzleOrigin": [
+        -0.4125882685184479,
+        -0.2079709768295288,
+        0.7495286464691162
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::endpoint-0",
+          "n": 0,
+          "d": 1
+        },
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 0
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::01",
+      "clock": {
+        "requestedSeconds": 0.017647059524760526,
+        "actualFrameCurrent": 0,
+        "actualFrameSubframe": 0.42352941632270813,
+        "actualFrame": 0.42352941632270813,
+        "actualSeconds": 0.01764705901344617,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "63edeaccb37cced0847393b39785e20ea5320e6601f24522ebd8ffc2f7ed9489",
+      "muzzleOrigin": [
+        -0.41115081310272217,
+        -0.23501262068748474,
+        0.7611306309700012
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-00",
+          "n": 1,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::02",
+      "clock": {
+        "requestedSeconds": 0.052941178574281586,
+        "actualFrameCurrent": 1,
+        "actualFrameSubframe": 0.2705882787704468,
+        "actualFrame": 1.2705882787704468,
+        "actualSeconds": 0.05294117828210195,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "cea41c6405f486acd7e1eabb3734708c28d3ebbaec4d6a167e180dc20a4643cc",
+      "muzzleOrigin": [
+        -0.39147454500198364,
+        -0.38858741521835327,
+        0.8591232299804688
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-01",
+          "n": 3,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::03",
+      "clock": {
+        "requestedSeconds": 0.06499999761581421,
+        "actualFrameCurrent": 1,
+        "actualFrameSubframe": 0.559999942779541,
+        "actualFrame": 1.559999942779541,
+        "actualSeconds": 0.06499999761581421,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "1a50261a46f930d865ddedcd97ad4aa78ced61d129a409f765e396477bc21499",
+      "muzzleOrigin": [
+        -0.37750259041786194,
+        -0.44544926285743713,
+        0.9148614406585693
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 0
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::04",
+      "clock": {
+        "requestedSeconds": 0.08823529762380264,
+        "actualFrameCurrent": 2,
+        "actualFrameSubframe": 0.11764717102050781,
+        "actualFrame": 2.117647171020508,
+        "actualSeconds": 0.08823529879252116,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "e39b3ad140949163ba971a96b3344c04bd59b8a0d7a1d862d2eb112945c5b468",
+      "muzzleOrigin": [
+        -0.3447921574115753,
+        -0.5283416509628296,
+        1.034048080444336
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-02",
+          "n": 5,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::05",
+      "clock": {
+        "requestedSeconds": 0.08823529879252116,
+        "actualFrameCurrent": 2,
+        "actualFrameSubframe": 0.11764717102050781,
+        "actualFrame": 2.117647171020508,
+        "actualSeconds": 0.08823529879252116,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "e39b3ad140949163ba971a96b3344c04bd59b8a0d7a1d862d2eb112945c5b468",
+      "muzzleOrigin": [
+        -0.3447921574115753,
+        -0.5283416509628296,
+        1.034048080444336
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST84_actual_time_control",
+          "id": "Shoot::ST84-actual-clock"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::06",
+      "clock": {
+        "requestedSeconds": 0.12352941667332368,
+        "actualFrameCurrent": 2,
+        "actualFrameSubframe": 0.9647059440612793,
+        "actualFrame": 2.9647059440612793,
+        "actualSeconds": 0.12352941433588664,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "dd722b52a20c6c61cef34e6ef94491dd37306c97df325a58f6c7f507cd17d61c",
+      "muzzleOrigin": [
+        -0.3097989857196808,
+        -0.5745518207550049,
+        1.1542079448699951
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-03",
+          "n": 7,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::07",
+      "clock": {
+        "requestedSeconds": 0.12995116709498689,
+        "actualFrameCurrent": 3,
+        "actualFrameSubframe": 0.11882805824279785,
+        "actualFrame": 3.118828058242798,
+        "actualSeconds": 0.12995116909344992,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "a6050442f246e8c988f99f86941d384605d28ec50be8570ee81c43ae4d054928",
+      "muzzleOrigin": [
+        -0.30869555473327637,
+        -0.5754886269569397,
+        1.1579346656799316
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 1,
+          "side": "minus",
+          "epsilonSeconds": 4.882813664153218e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::08",
+      "clock": {
+        "requestedSeconds": 0.12999999523162842,
+        "actualFrameCurrent": 3,
+        "actualFrameSubframe": 0.11999988555908203,
+        "actualFrame": 3.119999885559082,
+        "actualSeconds": 0.12999999523162842,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 1
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::09",
+      "clock": {
+        "requestedSeconds": 0.13004882336826995,
+        "actualFrameCurrent": 3,
+        "actualFrameSubframe": 0.12117171287536621,
+        "actualFrame": 3.121171712875366,
+        "actualSeconds": 0.13004882136980692,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 1,
+          "side": "plus",
+          "epsilonSeconds": 4.882813664153218e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::10",
+      "clock": {
+        "requestedSeconds": 0.1550000011920929,
+        "actualFrameCurrent": 3,
+        "actualFrameSubframe": 0.7200000286102295,
+        "actualFrame": 3.7200000286102295,
+        "actualSeconds": 0.1550000011920929,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 1
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::11",
+      "clock": {
+        "requestedSeconds": 0.15882353572284474,
+        "actualFrameCurrent": 3,
+        "actualFrameSubframe": 0.8117647171020508,
+        "actualFrame": 3.811764717102051,
+        "actualSeconds": 0.1588235298792521,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-04",
+          "n": 9,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::12",
+      "clock": {
+        "requestedSeconds": 0.1799853587290272,
+        "actualFrameCurrent": 4,
+        "actualFrameSubframe": 0.31964874267578125,
+        "actualFrame": 4.319648742675781,
+        "actualSeconds": 0.17998536427815756,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 2,
+          "side": "minus",
+          "epsilonSeconds": 1.464842353016138e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::13",
+      "clock": {
+        "requestedSeconds": 0.18000000715255737,
+        "actualFrameCurrent": 4,
+        "actualFrameSubframe": 0.32000017166137695,
+        "actualFrame": 4.320000171661377,
+        "actualSeconds": 0.18000000715255737,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 2
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::14",
+      "clock": {
+        "requestedSeconds": 0.18001465557608753,
+        "actualFrameCurrent": 4,
+        "actualFrameSubframe": 0.32035160064697266,
+        "actualFrame": 4.320351600646973,
+        "actualSeconds": 0.18001465002695718,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 2,
+          "side": "plus",
+          "epsilonSeconds": 1.464842353016138e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::15",
+      "clock": {
+        "requestedSeconds": 0.1875,
+        "actualFrameCurrent": 4,
+        "actualFrameSubframe": 0.5,
+        "actualFrame": 4.5,
+        "actualSeconds": 0.1875,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 2
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::16",
+      "clock": {
+        "requestedSeconds": 0.1941176547723658,
+        "actualFrameCurrent": 4,
+        "actualFrameSubframe": 0.6588239669799805,
+        "actualFrame": 4.6588239669799805,
+        "actualSeconds": 0.19411766529083252,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-05",
+          "n": 11,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::17",
+      "clock": {
+        "requestedSeconds": 0.19498534442391247,
+        "actualFrameCurrent": 4,
+        "actualFrameSubframe": 0.6796483993530273,
+        "actualFrame": 4.679648399353027,
+        "actualSeconds": 0.19498534997304282,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 3,
+          "side": "minus",
+          "epsilonSeconds": 1.464842353016138e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::18",
+      "clock": {
+        "requestedSeconds": 0.19499999284744263,
+        "actualFrameCurrent": 4,
+        "actualFrameSubframe": 0.679999828338623,
+        "actualFrame": 4.679999828338623,
+        "actualSeconds": 0.19499999284744263,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 3
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::19",
+      "clock": {
+        "requestedSeconds": 0.1950146412709728,
+        "actualFrameCurrent": 4,
+        "actualFrameSubframe": 0.6803512573242188,
+        "actualFrame": 4.680351257324219,
+        "actualSeconds": 0.19501463572184244,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "70c4995439a579194dfccd050fef8ba439b820e2bd83d46f1a061bd2f172f6cf",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 3,
+          "side": "plus",
+          "epsilonSeconds": 1.464842353016138e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::20",
+      "clock": {
+        "requestedSeconds": 0.2224999964237213,
+        "actualFrameCurrent": 5,
+        "actualFrameSubframe": 0.3400001525878906,
+        "actualFrame": 5.340000152587891,
+        "actualSeconds": 0.22250000635782877,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "9f0dd65c9a8a7058e2e7a12c2ffa3fa1f323ba81eae1653414ca2f748fca3f94",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5775333642959595,
+        1.1748350858688354
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 3
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::21",
+      "clock": {
+        "requestedSeconds": 0.22941177382188682,
+        "actualFrameCurrent": 5,
+        "actualFrameSubframe": 0.505882740020752,
+        "actualFrame": 5.505882740020752,
+        "actualSeconds": 0.229411780834198,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "8c523022c5e397ebb81fd46cf50e3527cfda59fad22720cf830f1e7520adac0c",
+      "muzzleOrigin": [
+        -0.30869540572166443,
+        -0.5781499147415161,
+        1.1810765266418457
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-06",
+          "n": 13,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::22",
+      "clock": {
+        "requestedSeconds": 0.24994628905551508,
+        "actualFrameCurrent": 5,
+        "actualFrameSubframe": 0.998711109161377,
+        "actualFrame": 5.998711109161377,
+        "actualSeconds": 0.24994629621505737,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "6fb1940d7ee630b4311af73228fa3f8f9f852034817b5cd7571dc07674962041",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5790317058563232,
+        1.1917470693588257
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 4,
+          "side": "minus",
+          "epsilonSeconds": 5.371094448491931e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::23",
+      "clock": {
+        "requestedSeconds": 0.25,
+        "actualFrameCurrent": 6,
+        "actualFrameSubframe": 0.0,
+        "actualFrame": 6.0,
+        "actualSeconds": 0.25,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "52b6cc7a4539ac6a12906b76bb89c14f12bb5c61bed117e652314e628f586657",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5790317058563232,
+        1.1917471885681152
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 4
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::24",
+      "clock": {
+        "requestedSeconds": 0.2500537109444849,
+        "actualFrameCurrent": 6,
+        "actualFrameSubframe": 0.0012888908386230469,
+        "actualFrame": 6.001288890838623,
+        "actualSeconds": 0.2500537037849426,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "4fb57c5feefe7a0100027056261878062dff2bda615536bd9215aeecdd6bede3",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5790317058563232,
+        1.1917470693588257
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 4,
+          "side": "plus",
+          "epsilonSeconds": 5.371094448491931e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::25",
+      "clock": {
+        "requestedSeconds": 0.2647058928714079,
+        "actualFrameCurrent": 6,
+        "actualFrameSubframe": 0.35294151306152344,
+        "actualFrame": 6.352941513061523,
+        "actualSeconds": 0.2647058963775635,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "6e330dce2b2265fee1495977e6868b701829e15755462d138a5de918de670127",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5786373615264893,
+        1.1866474151611328
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-07",
+          "n": 15,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::26",
+      "clock": {
+        "requestedSeconds": 0.2800000011920929,
+        "actualFrameCurrent": 6,
+        "actualFrameSubframe": 0.7200002670288086,
+        "actualFrame": 6.720000267028809,
+        "actualSeconds": 0.2800000111262004,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "d9147c0cbef18c7731e801ebc3cea826da976f4b0d888b5de014300bb44dfc47",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5775333642959595,
+        1.174835205078125
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 4
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::27",
+      "clock": {
+        "requestedSeconds": 0.30000001192092896,
+        "actualFrameCurrent": 7,
+        "actualFrameSubframe": 0.20000028610229492,
+        "actualFrame": 7.200000286102295,
+        "actualSeconds": 0.30000001192092896,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "8c4a875890b8ab9c0c1acdf0ff9c8dbbb774151b73b8e4c1a49f27b441a55098",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5758260488510132,
+        1.160436987876892
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-08",
+          "n": 17,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::28",
+      "clock": {
+        "requestedSeconds": 0.3099414086318575,
+        "actualFrameCurrent": 7,
+        "actualFrameSubframe": 0.43859386444091797,
+        "actualFrame": 7.438593864440918,
+        "actualSeconds": 0.3099414110183716,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "053e12e1a6889de38ec453e96dbebc1f31a2e4ab6462b28f9c31ce940943833c",
+      "muzzleOrigin": [
+        -0.3086954355239868,
+        -0.5754887461662292,
+        1.1579351425170898
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 5,
+          "side": "minus",
+          "epsilonSeconds": 5.8593752328306437e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::29",
+      "clock": {
+        "requestedSeconds": 0.3100000023841858,
+        "actualFrameCurrent": 7,
+        "actualFrameSubframe": 0.440000057220459,
+        "actualFrame": 7.440000057220459,
+        "actualSeconds": 0.3100000023841858,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 5
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::30",
+      "clock": {
+        "requestedSeconds": 0.3100585961365141,
+        "actualFrameCurrent": 7,
+        "actualFrameSubframe": 0.44140625,
+        "actualFrame": 7.44140625,
+        "actualSeconds": 0.31005859375,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 5,
+          "side": "plus",
+          "epsilonSeconds": 5.8593752328306437e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::31",
+      "clock": {
+        "requestedSeconds": 0.33529413097045,
+        "actualFrameCurrent": 8,
+        "actualFrameSubframe": 0.047059059143066406,
+        "actualFrame": 8.047059059143066,
+        "actualSeconds": 0.33529412746429443,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-09",
+          "n": 19,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::32",
+      "clock": {
+        "requestedSeconds": 0.3449999988079071,
+        "actualFrameCurrent": 8,
+        "actualFrameSubframe": 0.2799997329711914,
+        "actualFrame": 8.279999732971191,
+        "actualSeconds": 0.3449999888737996,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 5
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::33",
+      "clock": {
+        "requestedSeconds": 0.3705882500199711,
+        "actualFrameCurrent": 8,
+        "actualFrameSubframe": 0.8941183090209961,
+        "actualFrame": 8.894118309020996,
+        "actualSeconds": 0.3705882628758748,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-10",
+          "n": 21,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::34",
+      "clock": {
+        "requestedSeconds": 0.37993163586361334,
+        "actualFrameCurrent": 9,
+        "actualFrameSubframe": 0.11835956573486328,
+        "actualFrame": 9.118359565734863,
+        "actualSeconds": 0.37993164857228595,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 6,
+          "side": "minus",
+          "epsilonSeconds": 6.835936801508069e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::35",
+      "clock": {
+        "requestedSeconds": 0.3799999952316284,
+        "actualFrameCurrent": 9,
+        "actualFrameSubframe": 0.11999988555908203,
+        "actualFrame": 9.119999885559082,
+        "actualSeconds": 0.3799999952316284,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "466ace6c8ece6e04854b50b288cb095d328d3d1ef0f1e93adcfb2ee061d3c68b",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 6
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::36",
+      "clock": {
+        "requestedSeconds": 0.3800683545996435,
+        "actualFrameCurrent": 9,
+        "actualFrameSubframe": 0.12164020538330078,
+        "actualFrame": 9.1216402053833,
+        "actualSeconds": 0.3800683418909709,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "4cf455bf219e826c36580de2d016d695a326f6c4db50cb450be0d7e947c2d3b8",
+      "muzzleOrigin": [
+        -0.3086954653263092,
+        -0.5754886865615845,
+        1.1579349040985107
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "internal_key_offset",
+          "keyOrdinal": 6,
+          "side": "plus",
+          "epsilonSeconds": 6.835936801508069e-05,
+          "epsilonRule": "min(adjacent source delta seconds)/1024"
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::37",
+      "clock": {
+        "requestedSeconds": 0.40588236906949215,
+        "actualFrameCurrent": 9,
+        "actualFrameSubframe": 0.7411766052246094,
+        "actualFrame": 9.74117660522461,
+        "actualSeconds": 0.4058823585510254,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "21856ebd33d141c31512490d8487f321fb0276277ccff54e22917b5a5e706166",
+      "muzzleOrigin": [
+        -0.3145553767681122,
+        -0.57017982006073,
+        1.1381111145019531
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-11",
+          "n": 23,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::38",
+      "clock": {
+        "requestedSeconds": 0.4411764881190132,
+        "actualFrameCurrent": 10,
+        "actualFrameSubframe": 0.5882358551025391,
+        "actualFrame": 10.588235855102539,
+        "actualSeconds": 0.4411764939626058,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "03b074a05e063e4804e618b66f8af5637a8413ba3f435b996614fa8118f0baaf",
+      "muzzleOrigin": [
+        -0.33703237771987915,
+        -0.5416143536567688,
+        1.0611169338226318
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-12",
+          "n": 25,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::39",
+      "clock": {
+        "requestedSeconds": 0.4764706071685342,
+        "actualFrameCurrent": 11,
+        "actualFrameSubframe": 0.43529415130615234,
+        "actualFrame": 11.435294151306152,
+        "actualSeconds": 0.47647058963775635,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "76c8c413212da0882cb7e462886e7c19f98e6276ec825211cbc6c8e89edc694e",
+      "muzzleOrigin": [
+        -0.36667898297309875,
+        -0.4787733554840088,
+        0.955518364906311
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-13",
+          "n": 27,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::40",
+      "clock": {
+        "requestedSeconds": 0.49000000953674316,
+        "actualFrameCurrent": 11,
+        "actualFrameSubframe": 0.7600002288818359,
+        "actualFrame": 11.760000228881836,
+        "actualSeconds": 0.49000000953674316,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "e0b4d45e37a26e59a995ddb01d39541b94d076d7b1670e0239b4e8c04ff296c0",
+      "muzzleOrigin": [
+        -0.37750256061553955,
+        -0.44544926285743713,
+        0.9148614406585693
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "source_segment_midpoint",
+          "segment": 6
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::41",
+      "clock": {
+        "requestedSeconds": 0.5117647262180552,
+        "actualFrameCurrent": 12,
+        "actualFrameSubframe": 0.28235340118408203,
+        "actualFrame": 12.282353401184082,
+        "actualSeconds": 0.5117647250493368,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "e0cb4452d8f4f52c6029e8fff518d8c8dfc149e5e3ea6fdd525ac86413be4d61",
+      "muzzleOrigin": [
+        -0.3922775685787201,
+        -0.38463830947875977,
+        0.8557499647140503
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-14",
+          "n": 29,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::42",
+      "clock": {
+        "requestedSeconds": 0.5470588452675763,
+        "actualFrameCurrent": 13,
+        "actualFrameSubframe": 0.12941265106201172,
+        "actualFrame": 13.129412651062012,
+        "actualSeconds": 0.5470588604609171,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "d3a15810b787cece47f0d30a416e1bff4c0b80e92bd643fcc78ff22d1ca7f5e4",
+      "muzzleOrigin": [
+        -0.4070534110069275,
+        -0.2849600613117218,
+        0.786505401134491
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-15",
+          "n": 31,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::43",
+      "clock": {
+        "requestedSeconds": 0.5823529643170974,
+        "actualFrameCurrent": 13,
+        "actualFrameSubframe": 0.976470947265625,
+        "actualFrame": 13.976470947265625,
+        "actualSeconds": 0.5823529561360677,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "404c0b6ebc5f7fa46a11e297347a417bf22c271ee24283e853110b7105b832fb",
+      "muzzleOrigin": [
+        -0.41212373971939087,
+        -0.21785083413124084,
+        0.7536032199859619
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::mid-16",
+          "n": 33,
+          "d": 34
+        }
+      ]
+    },
+    {
+      "rowId": "Shoot85::44",
+      "clock": {
+        "requestedSeconds": 0.6000000238418579,
+        "actualFrameCurrent": 14,
+        "actualFrameSubframe": 0.40000057220458984,
+        "actualFrame": 14.40000057220459,
+        "actualSeconds": 0.6000000238418579,
+        "fps": 24,
+        "fpsBase": 1.0
+      },
+      "coordinateF64Sha256": "da84061a2a22c5ca7b371e051c664b4f18646baf5cb1481e5a1da8e5c4589ee5",
+      "muzzleOrigin": [
+        -0.4125882685184479,
+        -0.2079709768295288,
+        0.7495286464691162
+      ],
+      "frozen86B1Exact": true,
+      "categoryAliases": [
+        {
+          "category": "ST81_phase",
+          "id": "Shoot::endpoint-1",
+          "n": 1,
+          "d": 1
+        },
+        {
+          "category": "source_cubic_key",
+          "keyOrdinal": 7
+        }
+      ]
+    }
+  ],
+  "sourceLogicalRows": 45,
+  "sourceVertices": 6832,
+  "sourceTriangles": 3626,
+  "sourceBoneNames": [
+    "Pelvis",
+    "Spine",
+    "Helmet",
+    "Arm.R",
+    "Forearm.R",
+    "Arm.L",
+    "Forearm.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L"
+  ],
+  "sourceMaterialNames": [
+    "Graphite | flexible joint",
+    "Petrol | enamel",
+    "Porcelain | warm satin",
+    "Ice | optical core",
+    "Recess | carbon",
+    "Amber | latch"
+  ],
+  "exportInvocations": 0,
+  "actualSettings": {
+    "export_format": "GLB",
+    "use_selection": true,
+    "export_cameras": false,
+    "export_lights": false,
+    "export_yup": true,
+    "export_apply": false,
+    "export_extras": true,
+    "export_skins": true,
+    "export_def_bones": false,
+    "export_all_influences": false,
+    "export_animations": true,
+    "export_animation_mode": "ACTIVE_ACTIONS",
+    "export_nla_strips_merged_animation_name": "Shoot",
+    "export_force_sampling": false,
+    "export_frame_range": false,
+    "export_frame_step": 1,
+    "export_optimize_animation_size": false,
+    "export_attributes": true,
+    "export_materials": "EXPORT",
+    "export_armature_object_remove": false,
+    "export_leaf_bone": false,
+    "export_use_gltfpack": false,
+    "export_draco_mesh_compression_enable": false,
+    "export_rest_position_armature": true,
+    "export_optimize_animation_keep_anim_armature": true,
+    "export_optimize_animation_keep_anim_object": true,
+    "export_anim_single_armature": false,
+    "will_save_settings": false
+  },
+  "exportedSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "exportedBytes": 446136,
+  "source45B1Exact86": true,
+  "openingAuthoringAll12ActionsIdsRefsRestoredExact": true,
+  "selectedAndActiveObjectRestoredExact": true,
+  "ownedMeshRemoved": true,
+  "evaluatedMeshesCleared": 45,
+  "blendSaved": false,
+  "historicalRNAWarningRetained": true,
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED"
+}

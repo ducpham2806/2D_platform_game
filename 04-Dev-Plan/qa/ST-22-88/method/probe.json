@@ -1,0 +1,28 @@
+{
+  "status": "PASS_TEMPORARY_VERTEX_ID_AND_ROLLBACK",
+  "sourceVertices": 6832,
+  "sourceTriangles": 3626,
+  "sourceMaterials": [
+    "Graphite | flexible joint",
+    "Petrol | enamel",
+    "Porcelain | warm satin",
+    "Ice | optical core",
+    "Recess | carbon",
+    "Amber | latch"
+  ],
+  "attribute": {
+    "name": "_ST88_SOURCE_VERTEX",
+    "domain": "POINT",
+    "dataType": "FLOAT",
+    "count": 6832,
+    "float32Sha256": "ccc45f2af9360f1233bb17502b2cec9c4348adcb818137810371d59e48a44dbe",
+    "allIntegerIdsUniqueAndComplete": true
+  },
+  "triangleMultisetDigest": "d878474cc9eb6a542eb87809c77eef703308292a833e671ea4a04aeecf12bcb7",
+  "jointNamedWeightsDigest": "eeb4c3cbce7936b737b63789d79143cac4f4cb2371b247e054ec4e9ae11358a8",
+  "originalMeshAttributeAbsent": true,
+  "exportInvocations": 0,
+  "saved": false,
+  "phase": "Memory-only method probe; not independent review",
+  "fullAuthoringOpeningIdsRestoredExact": true
+}

@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "01 full second run byte-identical in all3 outputs",
+      "status": "PASS",
+      "hashes": {
+        "velocity-audit.json": "69d34ea063d188afa177408db535c3ff585d639b89e74fb347348ae0b00e89c3",
+        "velocity-poses.csv.gz": "67705176522670e5702b248c2655ab37d525c9c6c09a472658f8c3098cac2525",
+        "velocity-metrics.csv.gz": "6992446c56dbf1f666dedf3c888c2a23710ac9489e567670a4437d9da434b44d"
+      }
+    },
+    {
+      "name": "02 repository and filesystem-root output rejected before writes",
+      "status": "PASS"
+    },
+    {
+      "name": "03 symlink output ancestor",
+      "status": "PASS",
+      "exitCode": 1,
+      "expectedError": "Symlink ancestry forbidden"
+    },
+    {
+      "name": "04 dangling output symlink",
+      "status": "PASS",
+      "exitCode": 1,
+      "expectedError": "Unsafe existing output target"
+    },
+    {
+      "name": "05 existing output hardlink",
+      "status": "PASS",
+      "exitCode": 1,
+      "expectedError": "Unsafe existing output target"
+    },
+    {
+      "name": "06 changed recipe rejected",
+      "status": "PASS",
+      "exitCode": 1,
+      "expectedError": "Changed diagnostic recipe"
+    },
+    {
+      "name": "07 changed math rejected",
+      "status": "PASS",
+      "exitCode": 1,
+      "expectedError": "AssertionError"
+    },
+    {
+      "name": "08 changed frozen helper rejected",
+      "status": "PASS",
+      "exitCode": 1,
+      "expectedError": "AssertionError"
+    }
+  ],
+  "groupCount": 8,
+  "aggregateExecutionAndVerificationGroups": 20,
+  "note": "These are guard/repro checks, not motion acceptance. Scratch fixtures are excluded from DELIVERABLES."
+}

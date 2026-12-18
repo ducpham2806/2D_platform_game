@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "method": "Actual read-only V1/V2 closed inventory, sampler source diff, and parsed preflight comparison",
+  "v1Files": 36,
+  "v2Files": 37,
+  "v1ShaList": "5ad42351dc5fe0d76dc699a352b13fb1351002f2553ea99e21e42b0b2c1095ce",
+  "v2ShaList": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba",
+  "added": [
+    "provenance-fix.json"
+  ],
+  "removed": [],
+  "changed": {
+    "README.md": {
+      "v1": "ef74e74e4d971fd55871607c436b272aa826b6dc1a2528f7e2a4e5a104906c98",
+      "v2": "00126aec0fcccfaf3cb1072ea980414c6eea8ad1cec1004d1f0bfe33097699ad"
+    },
+    "SHA256SUMS": {
+      "v1": "5ad42351dc5fe0d76dc699a352b13fb1351002f2553ea99e21e42b0b2c1095ce",
+      "v2": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba"
+    },
+    "blender_sample.py": {
+      "v1": "43afef954729912839ae47d6a32796f298ba7208d208c04582a9649180791890",
+      "v2": "06c76c70e3f1e7378f6e5053cd5ce5f9a6b8a2765b66f75f46579c51e108db4e"
+    },
+    "implementation-history.json": {
+      "v1": "3268953133b2ec1ed9f535b0f66c0a2c80f3d61a8a63a80c6421051b0e058bf1",
+      "v2": "deb05051e959bd7a95d80c168689b1fa8d425e1708c1ad889f532b63783f2ea1"
+    },
+    "manifest.json": {
+      "v1": "5c4480ae6607aa9e82475e6634d64a5640922836efbacb6d9942676c7a789764",
+      "v2": "a3a8c4dae7e686ce6bc82a88a7bace0266f7bef189a4529ba97fed7d7b86f5a9"
+    },
+    "results/blender-preflight.json": {
+      "v1": "3fdc476def0c6d353ec72a8820d03f8826222c5a4f95057d5f8c242f659d5dc1",
+      "v2": "98dd4dae8218d4147928a323272b94db7e9fd218844b3685fc868fefdc993aaf"
+    }
+  },
+  "allOtherCommonFilesByteIdentical": true,
+  "preflightOnlyLinesFieldChanged": true,
+  "sourceDiffScope": "Adds unique statement source_line resolver and importer_lines; replaces hardcoded locator dict only; sampling/grid/clock/deformation/reducer unchanged",
+  "oldLocators": {
+    "primitiveLoop": 164,
+    "uniqueIndices": 197,
+    "concatenate": 200,
+    "mergeGuard": 285,
+    "bindPose": 305,
+    "verticesAdd": 319,
+    "meshValidate": 502
+  },
+  "correctedLocators": {
+    "primitiveLoop": 161,
+    "uniqueIndices": 193,
+    "concatenate": 196,
+    "mergeGuard": 285,
+    "bindPose": 305,
+    "verticesAdd": 318,
+    "meshValidate": 502
+  },
+  "reviewer": "import_diagnostic_reviewer81 independent studio_qa",
+  "noNewMeasurementGrid": true
+}

@@ -1,0 +1,33 @@
+{
+  "story": "ST-22-77",
+  "status": "PASS_FINITE_EVIDENCE_REVIEW_ART_REMAINS_DRAFT",
+  "counts": {
+    "PASS": 9,
+    "technicalGroups": 8,
+    "visualDraftObservationGroup": 1,
+    "NEEDS_WORK": 0,
+    "NOT_VERIFIED": 2,
+    "closedS3DocumentationDefects": 1
+  },
+  "packetFiles": 16,
+  "filePins": 47,
+  "canonicalGitBlobPins": 1,
+  "runner": "review-art-packet.mjs",
+  "technicalReportSha256": "28575ad6130fbd39c8336fa3543e77919ff722f2e9565da478bedb95c1d6c86d",
+  "findingReviewSha256": "6a9f650b47689771e412513f613cfcbe072631a92a3552a67e3a86b3faf52c43",
+  "visualReviewSha256": "b3b2198814b44018df588150d99be0d81f377977b9ced987c929280d1e2809d1",
+  "sourceFindingsSha256": "c6ada194107ac1b643db5c03ee3ddab2fdba7097eedfd94ded27ad8f37d45a7a",
+  "findingStatusesPreserved": {
+    "DRAFT_OBSERVATION_NOT_APPROVAL": 6,
+    "NOT_VERIFIED": 2,
+    "humanArtApprovals": 0
+  },
+  "parentCanReproduce": [
+    "report.json",
+    "input-pins.json",
+    "independent-inventory.json",
+    "fresh-selected-snapshots.json"
+  ],
+  "scope": "Evidenceauthenticity/traceability/inventory andboundedvisibleclaims;noassetquality/profile/runtime/G1approval",
+  "browserServerClosed": true
+}

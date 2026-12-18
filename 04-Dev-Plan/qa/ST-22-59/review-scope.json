@@ -1,0 +1,37 @@
+{
+  "implementationStatus": "PASS_FINITE_DIAGNOSTIC",
+  "motionQualityStatus": "VELOCITY_MISMATCH_OBSERVED_NOT_C1_ACCEPTED",
+  "coreChecks": 91,
+  "profiles": 34,
+  "gridProfiles": 24,
+  "fixtureProfiles": 10,
+  "seams": 51,
+  "cutSeams": 32,
+  "bridgeEndSeams": 19,
+  "hCount": 7,
+  "poseRows": 4284,
+  "metricRows": 4284,
+  "eventRows": 72,
+  "maxProtectedMarkerGapM": 0,
+  "maxCandidateCutMarkerGapM": 0,
+  "maxHardCutMuzzleGapM": 0.5591588340556585,
+  "maxNativeAimFireMarkerGapM": 0,
+  "defaultCarryMuzzleVelocityGapMps": 0.30729962123072246,
+  "rapidCarryMuzzleVelocityGapsMps": [
+    8.289871554222689,
+    1.7351706794121153
+  ],
+  "finestHSeconds": 6.510416666666667e-05,
+  "sourceMotionChanged": false,
+  "new3DRender": false,
+  "sourceHelperSha256": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+  "auditSha256": "e7b587e9cae3693a9cb4452b19f3b25c0aeeb39b54a00b9b5cb19f149231aefc",
+  "coreReportSha256": "7b269b11162bfa28592f5292494a2db07224eef8e42e80278f0989482cda04e2",
+  "plotScriptSha256": "042d0d8793cf90a6d4484cf7ecd77475a88e3e4f6a42d5b44c854f4f9ed627c3",
+  "limits": [
+    "World marker velocity and local parent-frame angular velocity only, no full-skin velocity",
+    "Finite stencils with boundary flags, no universal C1 or natural-motion proof",
+    "Actual adapter continuation anchor may be hidden; flash_semantics marks nominal metadata, not live effects",
+    "ST58 movie reused unchanged by hash reference; no new motion, GLB, runtime, provider job or G1 acceptance"
+  ]
+}

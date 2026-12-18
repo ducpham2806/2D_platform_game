@@ -1,0 +1,1465 @@
+[
+  {
+    "row": 0,
+    "column": 0,
+    "rowId": "Pose_Check::start",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 1,
+    "rowId": "Pose_Check::mid-00",
+    "maxVertexDistanceMillimeters": 0.0003107094900632541,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 2,
+    "rowId": "Pose_Check::mid-01",
+    "maxVertexDistanceMillimeters": 0.0009097497526605972,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 3,
+    "rowId": "Pose_Check::mid-02",
+    "maxVertexDistanceMillimeters": 0.0014530090951341559,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 4,
+    "rowId": "Pose_Check::mid-03",
+    "maxVertexDistanceMillimeters": 0.0006448972455272714,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 5,
+    "rowId": "Pose_Check::mid-04",
+    "maxVertexDistanceMillimeters": 0.0003518941235537554,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 6,
+    "rowId": "Pose_Check::mid-05",
+    "maxVertexDistanceMillimeters": 0.00663504096266095,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 7,
+    "rowId": "Pose_Check::mid-06",
+    "maxVertexDistanceMillimeters": 0.04176145970549192,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 8,
+    "rowId": "Pose_Check::mid-07",
+    "maxVertexDistanceMillimeters": 0.07479786403698406,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 9,
+    "rowId": "Pose_Check::mid-08",
+    "maxVertexDistanceMillimeters": 0.0004120708825049628,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 10,
+    "rowId": "Pose_Check::mid-09",
+    "maxVertexDistanceMillimeters": 0.02211445821076457,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 11,
+    "rowId": "Pose_Check::mid-10",
+    "maxVertexDistanceMillimeters": 0.038526259236512095,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 12,
+    "rowId": "Pose_Check::mid-11",
+    "maxVertexDistanceMillimeters": 0.03683011166890996,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 13,
+    "rowId": "Pose_Check::mid-12",
+    "maxVertexDistanceMillimeters": 0.020853097095556727,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 14,
+    "rowId": "Pose_Check::mid-13",
+    "maxVertexDistanceMillimeters": 0.013528740982321926,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 15,
+    "rowId": "Pose_Check::mid-14",
+    "maxVertexDistanceMillimeters": 0.009875090423893897,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 16,
+    "rowId": "Pose_Check::mid-15",
+    "maxVertexDistanceMillimeters": 0.028925059626939253,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 17,
+    "rowId": "Pose_Check::mid-16",
+    "maxVertexDistanceMillimeters": 0.029716638799743386,
+    "status": "MEASURED"
+  },
+  {
+    "row": 0,
+    "column": 18,
+    "rowId": "Pose_Check::end",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 0,
+    "rowId": "Run::start",
+    "maxVertexDistanceMillimeters": 0.0004312876991523566,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 1,
+    "rowId": "Run::mid-00",
+    "maxVertexDistanceMillimeters": 0.030113744842603048,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 2,
+    "rowId": "Run::mid-01",
+    "maxVertexDistanceMillimeters": 0.0399504817267883,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 3,
+    "rowId": "Run::mid-02",
+    "maxVertexDistanceMillimeters": 0.44175826843269966,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 4,
+    "rowId": "Run::mid-03",
+    "maxVertexDistanceMillimeters": 0.03273653629868711,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 5,
+    "rowId": "Run::mid-04",
+    "maxVertexDistanceMillimeters": 0.01910758455093575,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 6,
+    "rowId": "Run::mid-05",
+    "maxVertexDistanceMillimeters": 0.09576510385510832,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 7,
+    "rowId": "Run::mid-06",
+    "maxVertexDistanceMillimeters": 0.04815814374724238,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 8,
+    "rowId": "Run::mid-07",
+    "maxVertexDistanceMillimeters": 0.006332547072305285,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 9,
+    "rowId": "Run::mid-08",
+    "maxVertexDistanceMillimeters": 0.0005351126739202041,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 10,
+    "rowId": "Run::mid-09",
+    "maxVertexDistanceMillimeters": 0.020346308077151612,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 11,
+    "rowId": "Run::mid-10",
+    "maxVertexDistanceMillimeters": 0.2854802463121967,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 12,
+    "rowId": "Run::mid-11",
+    "maxVertexDistanceMillimeters": 0.03961278511320336,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 13,
+    "rowId": "Run::mid-12",
+    "maxVertexDistanceMillimeters": 0.017650971820694715,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 14,
+    "rowId": "Run::mid-13",
+    "maxVertexDistanceMillimeters": 0.033417643684617734,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 15,
+    "rowId": "Run::mid-14",
+    "maxVertexDistanceMillimeters": 0.12611225687588917,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 16,
+    "rowId": "Run::mid-15",
+    "maxVertexDistanceMillimeters": 0.015984334874694254,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 17,
+    "rowId": "Run::mid-16",
+    "maxVertexDistanceMillimeters": 0.0033541987480067946,
+    "status": "MEASURED"
+  },
+  {
+    "row": 1,
+    "column": 18,
+    "rowId": "Run::end",
+    "maxVertexDistanceMillimeters": 0.00048525389025711775,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 0,
+    "rowId": "Jump::start",
+    "maxVertexDistanceMillimeters": 0.00025162553848496794,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 1,
+    "rowId": "Jump::mid-00",
+    "maxVertexDistanceMillimeters": 0.7438249110344107,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 2,
+    "rowId": "Jump::mid-01",
+    "maxVertexDistanceMillimeters": 1.8568599813004238,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 3,
+    "rowId": "Jump::mid-02",
+    "maxVertexDistanceMillimeters": 0.2602055265672597,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 4,
+    "rowId": "Jump::mid-03",
+    "maxVertexDistanceMillimeters": 0.1993474396571213,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 5,
+    "rowId": "Jump::mid-04",
+    "maxVertexDistanceMillimeters": 0.46038456368507713,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 6,
+    "rowId": "Jump::mid-05",
+    "maxVertexDistanceMillimeters": 0.1549984483561149,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 7,
+    "rowId": "Jump::mid-06",
+    "maxVertexDistanceMillimeters": 0.4788854339376599,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 8,
+    "rowId": "Jump::mid-07",
+    "maxVertexDistanceMillimeters": 0.04825261655879709,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 9,
+    "rowId": "Jump::mid-08",
+    "maxVertexDistanceMillimeters": 0.0003880701267403749,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 10,
+    "rowId": "Jump::mid-09",
+    "maxVertexDistanceMillimeters": 0.20068509369064655,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 11,
+    "rowId": "Jump::mid-10",
+    "maxVertexDistanceMillimeters": 0.19409089898822918,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 12,
+    "rowId": "Jump::mid-11",
+    "maxVertexDistanceMillimeters": 0.0663486639950754,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 13,
+    "rowId": "Jump::mid-12",
+    "maxVertexDistanceMillimeters": 0.21622834415722525,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 14,
+    "rowId": "Jump::mid-13",
+    "maxVertexDistanceMillimeters": 0.0036765979339088103,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 15,
+    "rowId": "Jump::mid-14",
+    "maxVertexDistanceMillimeters": 0.04232390990991338,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 16,
+    "rowId": "Jump::mid-15",
+    "maxVertexDistanceMillimeters": 0.17803581328475557,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 17,
+    "rowId": "Jump::mid-16",
+    "maxVertexDistanceMillimeters": 0.010158056623467733,
+    "status": "MEASURED"
+  },
+  {
+    "row": 2,
+    "column": 18,
+    "rowId": "Jump::end",
+    "maxVertexDistanceMillimeters": 0.00039602933671257297,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 0,
+    "rowId": "Dash::start",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 1,
+    "rowId": "Dash::mid-00",
+    "maxVertexDistanceMillimeters": 0.05336773151452013,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 2,
+    "rowId": "Dash::mid-01",
+    "maxVertexDistanceMillimeters": 0.09878480130139425,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 3,
+    "rowId": "Dash::mid-02",
+    "maxVertexDistanceMillimeters": 0.20963345866919714,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 4,
+    "rowId": "Dash::mid-03",
+    "maxVertexDistanceMillimeters": 0.003552668186823337,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 5,
+    "rowId": "Dash::mid-04",
+    "maxVertexDistanceMillimeters": 0.006071334955295076,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 6,
+    "rowId": "Dash::mid-05",
+    "maxVertexDistanceMillimeters": 0.005125887451409503,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 7,
+    "rowId": "Dash::mid-06",
+    "maxVertexDistanceMillimeters": 0.0005886009153005204,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 8,
+    "rowId": "Dash::mid-07",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 9,
+    "rowId": "Dash::mid-08",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 10,
+    "rowId": "Dash::mid-09",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 11,
+    "rowId": "Dash::mid-10",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 12,
+    "rowId": "Dash::mid-11",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 13,
+    "rowId": "Dash::mid-12",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 14,
+    "rowId": "Dash::mid-13",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 15,
+    "rowId": "Dash::mid-14",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 16,
+    "rowId": "Dash::mid-15",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 17,
+    "rowId": "Dash::mid-16",
+    "maxVertexDistanceMillimeters": 0.0004768167660700408,
+    "status": "MEASURED"
+  },
+  {
+    "row": 3,
+    "column": 18,
+    "rowId": "Dash::end",
+    "maxVertexDistanceMillimeters": 0.00045314616741084433,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 0,
+    "rowId": "DashToIdle::start",
+    "maxVertexDistanceMillimeters": 0.00045314616741084433,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 1,
+    "rowId": "DashToIdle::mid-00",
+    "maxVertexDistanceMillimeters": 0.0003680265858220573,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 2,
+    "rowId": "DashToIdle::mid-01",
+    "maxVertexDistanceMillimeters": 0.0030181629142476546,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 3,
+    "rowId": "DashToIdle::mid-02",
+    "maxVertexDistanceMillimeters": 0.009166488887178961,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 4,
+    "rowId": "DashToIdle::mid-03",
+    "maxVertexDistanceMillimeters": 0.00859717141611383,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 5,
+    "rowId": "DashToIdle::mid-04",
+    "maxVertexDistanceMillimeters": 0.003018065661340482,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 6,
+    "rowId": "DashToIdle::mid-05",
+    "maxVertexDistanceMillimeters": 0.001680392959749789,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 7,
+    "rowId": "DashToIdle::mid-06",
+    "maxVertexDistanceMillimeters": 0.0013489593527036302,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 8,
+    "rowId": "DashToIdle::mid-07",
+    "maxVertexDistanceMillimeters": 0.000828074108607731,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 9,
+    "rowId": "DashToIdle::mid-08",
+    "maxVertexDistanceMillimeters": 0.00037419213986080227,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 10,
+    "rowId": "DashToIdle::mid-09",
+    "maxVertexDistanceMillimeters": 0.0007479875083515638,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 11,
+    "rowId": "DashToIdle::mid-10",
+    "maxVertexDistanceMillimeters": 0.0009551520399057232,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 12,
+    "rowId": "DashToIdle::mid-11",
+    "maxVertexDistanceMillimeters": 0.0007257677151756772,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 13,
+    "rowId": "DashToIdle::mid-12",
+    "maxVertexDistanceMillimeters": 0.0005625923318176918,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 14,
+    "rowId": "DashToIdle::mid-13",
+    "maxVertexDistanceMillimeters": 0.00041460824569511157,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 15,
+    "rowId": "DashToIdle::mid-14",
+    "maxVertexDistanceMillimeters": 0.00028228691185149874,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 16,
+    "rowId": "DashToIdle::mid-15",
+    "maxVertexDistanceMillimeters": 0.0004083436877447992,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 17,
+    "rowId": "DashToIdle::mid-16",
+    "maxVertexDistanceMillimeters": 0.000476519853359498,
+    "status": "MEASURED"
+  },
+  {
+    "row": 4,
+    "column": 18,
+    "rowId": "DashToIdle::end",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 0,
+    "rowId": "Idle::start",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 1,
+    "rowId": "Idle::mid-00",
+    "maxVertexDistanceMillimeters": 0.0006055515822035012,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 2,
+    "rowId": "Idle::mid-01",
+    "maxVertexDistanceMillimeters": 0.0003425605825552812,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 3,
+    "rowId": "Idle::mid-02",
+    "maxVertexDistanceMillimeters": 0.00031918344319285406,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 4,
+    "rowId": "Idle::mid-03",
+    "maxVertexDistanceMillimeters": 0.0005364394610547802,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 5,
+    "rowId": "Idle::mid-04",
+    "maxVertexDistanceMillimeters": 0.00035862344259339696,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 6,
+    "rowId": "Idle::mid-05",
+    "maxVertexDistanceMillimeters": 0.0005929792522173144,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 7,
+    "rowId": "Idle::mid-06",
+    "maxVertexDistanceMillimeters": 0.0005553574382301933,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 8,
+    "rowId": "Idle::mid-07",
+    "maxVertexDistanceMillimeters": 0.0005887651854139746,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 9,
+    "rowId": "Idle::mid-08",
+    "maxVertexDistanceMillimeters": 0.0005515701203690829,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 10,
+    "rowId": "Idle::mid-09",
+    "maxVertexDistanceMillimeters": 0.0005887824653527159,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 11,
+    "rowId": "Idle::mid-10",
+    "maxVertexDistanceMillimeters": 0.0005559874254537434,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 12,
+    "rowId": "Idle::mid-11",
+    "maxVertexDistanceMillimeters": 0.0004793887487314181,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 13,
+    "rowId": "Idle::mid-12",
+    "maxVertexDistanceMillimeters": 0.0005134452089401665,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 14,
+    "rowId": "Idle::mid-13",
+    "maxVertexDistanceMillimeters": 0.0005313703821728213,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 15,
+    "rowId": "Idle::mid-14",
+    "maxVertexDistanceMillimeters": 0.0003219790689109022,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 16,
+    "rowId": "Idle::mid-15",
+    "maxVertexDistanceMillimeters": 0.00045548785294081474,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 17,
+    "rowId": "Idle::mid-16",
+    "maxVertexDistanceMillimeters": 0.0006054864302463756,
+    "status": "MEASURED"
+  },
+  {
+    "row": 5,
+    "column": 18,
+    "rowId": "Idle::end",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 0,
+    "rowId": "DashToFall::start",
+    "maxVertexDistanceMillimeters": 0.00045314616741084433,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 1,
+    "rowId": "DashToFall::mid-00",
+    "maxVertexDistanceMillimeters": 0.0005785977447079378,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 2,
+    "rowId": "DashToFall::mid-01",
+    "maxVertexDistanceMillimeters": 0.00986239598246558,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 3,
+    "rowId": "DashToFall::mid-02",
+    "maxVertexDistanceMillimeters": 0.007316557224119919,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 4,
+    "rowId": "DashToFall::mid-03",
+    "maxVertexDistanceMillimeters": 0.015070391181959512,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 5,
+    "rowId": "DashToFall::mid-04",
+    "maxVertexDistanceMillimeters": 0.0033145157195834203,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 6,
+    "rowId": "DashToFall::mid-05",
+    "maxVertexDistanceMillimeters": 0.00107680723832593,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 7,
+    "rowId": "DashToFall::mid-06",
+    "maxVertexDistanceMillimeters": 0.00047944258804548135,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 8,
+    "rowId": "DashToFall::mid-07",
+    "maxVertexDistanceMillimeters": 0.0005307264369782739,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 9,
+    "rowId": "DashToFall::mid-08",
+    "maxVertexDistanceMillimeters": 0.00041921022068685285,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 10,
+    "rowId": "DashToFall::mid-09",
+    "maxVertexDistanceMillimeters": 0.008457011193437102,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 11,
+    "rowId": "DashToFall::mid-10",
+    "maxVertexDistanceMillimeters": 0.0024530248316879623,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 12,
+    "rowId": "DashToFall::mid-11",
+    "maxVertexDistanceMillimeters": 0.008549577791704325,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 13,
+    "rowId": "DashToFall::mid-12",
+    "maxVertexDistanceMillimeters": 0.0011544895581904384,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 14,
+    "rowId": "DashToFall::mid-13",
+    "maxVertexDistanceMillimeters": 0.00030296012467561067,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 15,
+    "rowId": "DashToFall::mid-14",
+    "maxVertexDistanceMillimeters": 0.000368555167750121,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 16,
+    "rowId": "DashToFall::mid-15",
+    "maxVertexDistanceMillimeters": 0.000368555167750121,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 17,
+    "rowId": "DashToFall::mid-16",
+    "maxVertexDistanceMillimeters": 0.000368555167750121,
+    "status": "MEASURED"
+  },
+  {
+    "row": 6,
+    "column": 18,
+    "rowId": "DashToFall::end",
+    "maxVertexDistanceMillimeters": 0.000380147578184779,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 0,
+    "rowId": "AirLand::start",
+    "maxVertexDistanceMillimeters": 0.000380147578184779,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 1,
+    "rowId": "AirLand::mid-00",
+    "maxVertexDistanceMillimeters": 0.0002871074959800288,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 2,
+    "rowId": "AirLand::mid-01",
+    "maxVertexDistanceMillimeters": 0.006983463282431662,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 3,
+    "rowId": "AirLand::mid-02",
+    "maxVertexDistanceMillimeters": 0.011330743925779752,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 4,
+    "rowId": "AirLand::mid-03",
+    "maxVertexDistanceMillimeters": 0.0011666950596667881,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 5,
+    "rowId": "AirLand::mid-04",
+    "maxVertexDistanceMillimeters": 0.0003647433864191161,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 6,
+    "rowId": "AirLand::mid-05",
+    "maxVertexDistanceMillimeters": 0.0007449817891563741,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 7,
+    "rowId": "AirLand::mid-06",
+    "maxVertexDistanceMillimeters": 0.0017936854284198145,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 8,
+    "rowId": "AirLand::mid-07",
+    "maxVertexDistanceMillimeters": 0.002037307895815708,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 9,
+    "rowId": "AirLand::mid-08",
+    "maxVertexDistanceMillimeters": 0.0004300813593621204,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 10,
+    "rowId": "AirLand::mid-09",
+    "maxVertexDistanceMillimeters": 0.001422360386227255,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 11,
+    "rowId": "AirLand::mid-10",
+    "maxVertexDistanceMillimeters": 0.0015106902234704042,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 12,
+    "rowId": "AirLand::mid-11",
+    "maxVertexDistanceMillimeters": 0.0011032242983173154,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 13,
+    "rowId": "AirLand::mid-12",
+    "maxVertexDistanceMillimeters": 0.000467420956916111,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 14,
+    "rowId": "AirLand::mid-13",
+    "maxVertexDistanceMillimeters": 0.00039784809831691333,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 15,
+    "rowId": "AirLand::mid-14",
+    "maxVertexDistanceMillimeters": 0.00048636884114424935,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 16,
+    "rowId": "AirLand::mid-15",
+    "maxVertexDistanceMillimeters": 0.0005430274851427389,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 17,
+    "rowId": "AirLand::mid-16",
+    "maxVertexDistanceMillimeters": 0.0004685607173081317,
+    "status": "MEASURED"
+  },
+  {
+    "row": 7,
+    "column": 18,
+    "rowId": "AirLand::end",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 0,
+    "rowId": "Shoot::start",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 1,
+    "rowId": "Shoot::mid-00",
+    "maxVertexDistanceMillimeters": 4.368905643944595,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 2,
+    "rowId": "Shoot::mid-01",
+    "maxVertexDistanceMillimeters": 27.178528808300705,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 3,
+    "rowId": "Shoot::mid-02",
+    "maxVertexDistanceMillimeters": 40.15767560807953,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 4,
+    "rowId": "Shoot::mid-03",
+    "maxVertexDistanceMillimeters": 11.824215629064026,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 5,
+    "rowId": "Shoot::mid-04",
+    "maxVertexDistanceMillimeters": 12.959625578760875,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 6,
+    "rowId": "Shoot::mid-05",
+    "maxVertexDistanceMillimeters": 0.2850839694039694,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 7,
+    "rowId": "Shoot::mid-06",
+    "maxVertexDistanceMillimeters": 1.165135581433888,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 8,
+    "rowId": "Shoot::mid-07",
+    "maxVertexDistanceMillimeters": 1.4865518343484099,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 9,
+    "rowId": "Shoot::mid-08",
+    "maxVertexDistanceMillimeters": 2.345442333316104,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 10,
+    "rowId": "Shoot::mid-09",
+    "maxVertexDistanceMillimeters": 3.088722167939626,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 11,
+    "rowId": "Shoot::mid-10",
+    "maxVertexDistanceMillimeters": 5.848419181253365,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 12,
+    "rowId": "Shoot::mid-11",
+    "maxVertexDistanceMillimeters": 17.674472485168216,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 13,
+    "rowId": "Shoot::mid-12",
+    "maxVertexDistanceMillimeters": 28.58654638699227,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 14,
+    "rowId": "Shoot::mid-13",
+    "maxVertexDistanceMillimeters": 27.832147611503604,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 15,
+    "rowId": "Shoot::mid-14",
+    "maxVertexDistanceMillimeters": 19.5746515064442,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 16,
+    "rowId": "Shoot::mid-15",
+    "maxVertexDistanceMillimeters": 8.914241722514928,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 17,
+    "rowId": "Shoot::mid-16",
+    "maxVertexDistanceMillimeters": 1.1927292485947625,
+    "status": "MEASURED"
+  },
+  {
+    "row": 8,
+    "column": 18,
+    "rowId": "Shoot::end",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 0,
+    "rowId": "Fall::start",
+    "maxVertexDistanceMillimeters": 0.0003911797900743371,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 1,
+    "rowId": "Fall::mid-00",
+    "maxVertexDistanceMillimeters": 0.0004950515373164655,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 2,
+    "rowId": "Fall::mid-01",
+    "maxVertexDistanceMillimeters": 0.000354842917596626,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 3,
+    "rowId": "Fall::mid-02",
+    "maxVertexDistanceMillimeters": 0.00033323150829471087,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 4,
+    "rowId": "Fall::mid-03",
+    "maxVertexDistanceMillimeters": 0.00036759885259173735,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 5,
+    "rowId": "Fall::mid-04",
+    "maxVertexDistanceMillimeters": 0.0003943235300566906,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 6,
+    "rowId": "Fall::mid-05",
+    "maxVertexDistanceMillimeters": 0.00048072323770335555,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 7,
+    "rowId": "Fall::mid-06",
+    "maxVertexDistanceMillimeters": 0.00042060189784698436,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 8,
+    "rowId": "Fall::mid-07",
+    "maxVertexDistanceMillimeters": 0.0004208041332254398,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 9,
+    "rowId": "Fall::mid-08",
+    "maxVertexDistanceMillimeters": 0.0004189472853659871,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 10,
+    "rowId": "Fall::mid-09",
+    "maxVertexDistanceMillimeters": 0.00037704693959187297,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 11,
+    "rowId": "Fall::mid-10",
+    "maxVertexDistanceMillimeters": 0.0003714013627272113,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 12,
+    "rowId": "Fall::mid-11",
+    "maxVertexDistanceMillimeters": 0.00044523352041927957,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 13,
+    "rowId": "Fall::mid-12",
+    "maxVertexDistanceMillimeters": 0.00038155045555308585,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 14,
+    "rowId": "Fall::mid-13",
+    "maxVertexDistanceMillimeters": 0.00042198802849273165,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 15,
+    "rowId": "Fall::mid-14",
+    "maxVertexDistanceMillimeters": 0.00037347214481594886,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 16,
+    "rowId": "Fall::mid-15",
+    "maxVertexDistanceMillimeters": 0.0004264314476874462,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 17,
+    "rowId": "Fall::mid-16",
+    "maxVertexDistanceMillimeters": 0.00041777868479741224,
+    "status": "MEASURED"
+  },
+  {
+    "row": 9,
+    "column": 18,
+    "rowId": "Fall::end",
+    "maxVertexDistanceMillimeters": 0.00039602933671257297,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 0,
+    "rowId": "Land::start",
+    "maxVertexDistanceMillimeters": 0.0003914846739323251,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 1,
+    "rowId": "Land::mid-00",
+    "maxVertexDistanceMillimeters": 0.000475307369952377,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 2,
+    "rowId": "Land::mid-01",
+    "maxVertexDistanceMillimeters": 0.000406499691775852,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 3,
+    "rowId": "Land::mid-02",
+    "maxVertexDistanceMillimeters": 0.00038752973321921436,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 4,
+    "rowId": "Land::mid-03",
+    "maxVertexDistanceMillimeters": 0.0003654812203838757,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 5,
+    "rowId": "Land::mid-04",
+    "maxVertexDistanceMillimeters": 0.0004565112108368489,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 6,
+    "rowId": "Land::mid-05",
+    "maxVertexDistanceMillimeters": 0.0004254779223083524,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 7,
+    "rowId": "Land::mid-06",
+    "maxVertexDistanceMillimeters": 0.0003595616662146107,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 8,
+    "rowId": "Land::mid-07",
+    "maxVertexDistanceMillimeters": 0.0003892522586823992,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 9,
+    "rowId": "Land::mid-08",
+    "maxVertexDistanceMillimeters": 0.0005618338088100162,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 10,
+    "rowId": "Land::mid-09",
+    "maxVertexDistanceMillimeters": 0.0003453224325660804,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 11,
+    "rowId": "Land::mid-10",
+    "maxVertexDistanceMillimeters": 0.00040877038427082954,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 12,
+    "rowId": "Land::mid-11",
+    "maxVertexDistanceMillimeters": 0.00045905935422870697,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 13,
+    "rowId": "Land::mid-12",
+    "maxVertexDistanceMillimeters": 0.0004093609821912756,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 14,
+    "rowId": "Land::mid-13",
+    "maxVertexDistanceMillimeters": 0.0005073211593972982,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 15,
+    "rowId": "Land::mid-14",
+    "maxVertexDistanceMillimeters": 0.00042889153522141687,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 16,
+    "rowId": "Land::mid-15",
+    "maxVertexDistanceMillimeters": 0.0007220965254811891,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 17,
+    "rowId": "Land::mid-16",
+    "maxVertexDistanceMillimeters": 0.0003706634813350901,
+    "status": "MEASURED"
+  },
+  {
+    "row": 10,
+    "column": 18,
+    "rowId": "Land::end",
+    "maxVertexDistanceMillimeters": 0.00023682354608366938,
+    "status": "MEASURED"
+  }
+]

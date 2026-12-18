@@ -1,0 +1,8 @@
+{
+  "status": "BYTE_EXACT_REPRODUCTION",
+  "tool": "Node24/Three170",
+  "authoringScriptSha256": "9eda56183393b803dffe59f9ab92f18c7528ec3b3579e31e8202b1db8a751bec",
+  "controlsSha256": "39eefa4e6a12e4b2eb51bf0b6ef767ee3ca885af810cea4538bd9bd03308aac6",
+  "freshControlsSha256": "39eefa4e6a12e4b2eb51bf0b6ef767ee3ca885af810cea4538bd9bd03308aac6",
+  "defaultBuilderRunsIK": false
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "ST86_REVIEWER_CLOSED_MANIFEST_V1",
+  "codeReuse": {
+    "audit.py": {
+      "source": "04-Dev-Plan/qa/ST-22-85/reviewer/audit.py",
+      "sourceSha256": "04c1b58bc6d457dadc247a6e879d8be425ec5376ca09dd0edba8f8c29ed17305",
+      "use": "Adapted reviewer independent implementation; no Worker imports"
+    },
+    "own_bpy.py": {
+      "source": "04-Dev-Plan/qa/ST-22-85/reviewer/own_bpy.py",
+      "sourceSha256": "897567c99b9e9305a80184dfcee3185f210310a46fdf16a32f7023400f7e2877",
+      "use": "Adapted reviewer independent implementation; no Worker imports"
+    },
+    "own_native.mjs": {
+      "source": "04-Dev-Plan/qa/ST-22-85/reviewer/own_native.mjs",
+      "sourceSha256": "c1aa243a74327be2c3f82c066db46753a11520a1d77e1e78b7f4ad327bb02602",
+      "use": "Adapted reviewer independent implementation; no Worker imports"
+    },
+    "run_review.py": {
+      "source": "04-Dev-Plan/qa/ST-22-85/reviewer/run_review.py",
+      "sourceSha256": "ca811b4bf0920f5c5ad531586462dc455a5e126df6c937073523419b1c30bdf0",
+      "use": "Adapted reviewer independent implementation; no Worker imports"
+    }
+  },
+  "newReviewerCode": [
+    "authored.py"
+  ],
+  "excluded": "SHA256SUMS itself; transient caches/logs/fullpoint arrays/failed scratch outputs excluded from compact packet",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5095,
+      "sha256": "0c2929ef831a3b7b086760e6942701565d84c828f4c446b97d8cec105ec8238b"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 23965,
+      "sha256": "28f786e4e890130db6abd96fa9433f18f735c9022ccfc52074ebd0fcc2d15594"
+    },
+    {
+      "path": "authored.py",
+      "bytes": 5509,
+      "sha256": "b67bf1b79f65229ca12bcc674586f671e75f6d02398e6066932920512983d0b5"
+    },
+    {
+      "path": "build-history-review.json",
+      "bytes": 1131,
+      "sha256": "15ea2aff6b73bd918097b7e1088bbbc86017763f85a8243bd5352f77fb2127e6"
+    },
+    {
+      "path": "final-stamp.json",
+      "bytes": 1023,
+      "sha256": "496b76f91074fca29aeef8d2188093686ef9a97cc869fa0699ad052019598006"
+    },
+    {
+      "path": "findings.json",
+      "bytes": 4308,
+      "sha256": "fd6372b29ce35fd6dcc54d5ef9e3bf73bf8202fda2280d78931be2512e978d33"
+    },
+    {
+      "path": "history.json",
+      "bytes": 1180,
+      "sha256": "402c352a3af5e7263e6be122ffe97940e2b9ca0c46a0b17b87bd9dc81d614513"
+    },
+    {
+      "path": "own_bpy.py",
+      "bytes": 15257,
+      "sha256": "3814b4cb638966b376365fe9b239c5bb7f9833327d494770ffde172522a84000"
+    },
+    {
+      "path": "own_native.mjs",
+      "bytes": 3824,
+      "sha256": "026b9134b901e7a9616d8811697818503ec0a2e9efab7078baed72405224da1e"
+    },
+    {
+      "path": "results/audit.json",
+      "bytes": 20301,
+      "sha256": "12e81989f0db6472149c3b5665be10b04cacf516a757bfbe5419f5c41188dfa6"
+    },
+    {
+      "path": "results/commands.json",
+      "bytes": 2055,
+      "sha256": "5502470a11281477339d6bf8395913fd62f0eea38851d03957cf2257e1769e48"
+    },
+    {
+      "path": "results/own-bpy.json",
+      "bytes": 89706,
+      "sha256": "3681e02ee751d8c83575634a8778d443a5e6824bd04947cb56c439b341ede1b9"
+    },
+    {
+      "path": "results/own-native.json",
+      "bytes": 12941,
+      "sha256": "c46727536736e57fac6f30d7d26346538aa54b3b39d46a6a5df899eae500ca42"
+    },
+    {
+      "path": "results/preservation.json",
+      "bytes": 1060,
+      "sha256": "0a9e854615381e1f6cb13032bcff19fb290079f9dafa00afac6129fcc92692a2"
+    },
+    {
+      "path": "results/probe-comparison.json",
+      "bytes": 2480,
+      "sha256": "8a69c70fd6e9295a9f0e69552c3da6f9c8092ca9d45f56361e5d2719f7a02e41"
+    },
+    {
+      "path": "run_review.py",
+      "bytes": 8967,
+      "sha256": "7319ebdf999e559341dde5d2f28fb31bc344b19bbc08bd925291bcabb0715aec"
+    },
+    {
+      "path": "worker-reproduction.json",
+      "bytes": 2589,
+      "sha256": "a9599ebc64636469f6f6da9ed3f75a9d6c8b04eb818e039966467c5e99e63e00"
+    }
+  ]
+}

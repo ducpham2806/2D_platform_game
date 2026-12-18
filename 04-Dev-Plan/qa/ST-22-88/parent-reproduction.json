@@ -1,0 +1,51 @@
+{
+  "status": "PASS_ROOT_READONLY_REPRODUCTION_NOT_INDEPENDENT_REVIEW",
+  "runs": [
+    "readonly3",
+    "readonly4"
+  ],
+  "finalExitCodes": [
+    0,
+    0
+  ],
+  "stableReports": [
+    {
+      "path": "bpy.json",
+      "bytes": 36444,
+      "sha256": "ae5508c5041947f283745af4bdd569d7b5b01f6cc02774423ad21c996360bf4f",
+      "byteIdentical": true
+    },
+    {
+      "path": "native.json",
+      "bytes": 100593,
+      "sha256": "434a5244b4ced27dd987a395934d5c1fd64efe97051b77b413a176d738496141",
+      "byteIdentical": true
+    },
+    {
+      "path": "report.json",
+      "bytes": 109157,
+      "sha256": "67bb6b3dd22f6c05321e4328199ebd134aaf0af790532fc452a41edde2f20da9",
+      "byteIdentical": true
+    },
+    {
+      "path": "pins.json",
+      "bytes": 1390,
+      "sha256": "f80468e4e657fec74a8a6979bca38f2a98eb8d1193fee3e512cfaab46cf8a788",
+      "byteIdentical": true
+    },
+    {
+      "path": "preservation.json",
+      "bytes": 514,
+      "sha256": "83c84a845a905092ab80e0390e90f97bdd1b06599722c62cf694d46f58b21bec",
+      "byteIdentical": true
+    }
+  ],
+  "creatorReportExactReadonly": true,
+  "assetSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "earlierReadonlyFailures": 2,
+  "failureReason": "settings initialized only inside CREATE branch; source cleanup ran, then readonly report serialization raised NameError. Fixed settings loading without applying exporter in READONLY.",
+  "additionalReadonlyAssertion": "Selected/active object readback now asserted; creator only set restoration and separately checked authoring/IDs/references. Creator selection assertion is not retrospectively claimed.",
+  "creatorFinalRecipeRerun": false,
+  "assetReexportedOrModified": false,
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED"
+}

@@ -1,0 +1,57 @@
+{
+  "status": "PASS_SAME_AUTHOR_EVIDENCE_CHECKS_NOT_ART_APPROVAL",
+  "groups": [
+    {
+      "id": "reference-and-script-pins",
+      "status": "PASS",
+      "detail": "30 repo files+2scripts+canonicaldocument atGitbase;read-onlypre/postchecks"
+    },
+    {
+      "id": "actual-capture-provenance",
+      "status": "PASS",
+      "detail": "6unchangedPNG;allpose/receipt/observerexactfrozen76frame0;pairedvariantsrawidentical;Runphase.12,guide/FXoff;0console/pageerrors/externals;normaldebugoff"
+    },
+    {
+      "id": "factual-inventory",
+      "status": "PASS",
+      "detail": "OriginalGLBJSON/binary+actualGLTFLoader:1rawmesh/6primitives/6SkinnedMeshes/6832vertices/3626triangles/13joints/11clips including7runtime names;noqualityapproval"
+    },
+    {
+      "id": "repeated-capture-byte-reproduction",
+      "status": "PASS",
+      "detail": {
+        "outputs": [
+          "capture-report.json",
+          "glb-inventory.json",
+          "captures/front-z-plus.png",
+          "captures/back-z-minus.png",
+          "captures/side-x-plus.png",
+          "captures/side-x-minus.png",
+          "captures/helmet-detail.png",
+          "captures/cannon-detail.png"
+        ],
+        "byteIdentical": 8
+      }
+    },
+    {
+      "id": "fresh-output-and-pin-guards",
+      "status": "PASS",
+      "detail": [
+        "existing-output",
+        "repo-output",
+        "symlink-output",
+        "mismatched-source-pin"
+      ]
+    },
+    {
+      "id": "finding-reference-integrity",
+      "status": "PASS",
+      "detail": "8IDs/evidencerefs+hashes;6DRAFT/2NOTVERIFIED/0humanapprovals;all6renderimages+5referencesactuallyopened"
+    }
+  ],
+  "notVerified": [
+    "Independentreview (freshQA follows)",
+    "Art/quality/profile/runtime/performance/motion/aim/human/G1acceptance",
+    "Topology/handdetail/neutralproportions/providerlogincreditsjobs"
+  ]
+}

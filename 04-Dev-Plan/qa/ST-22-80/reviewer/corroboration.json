@@ -1,0 +1,364 @@
+{
+  "schema": "ST80_INDEPENDENT_SMALL_BPY_CORROBORATION_V1",
+  "status": "PASS_FINITE_CORROBORATION_ONLY",
+  "method": "Direct saved bpy object/armature/action/NLA/custom-property reads; no Worker or portable runner helper imports; no evaluation/reset/render/save",
+  "blender": "4.3.2",
+  "inventory": {
+    "model": "Unit-K Skin",
+    "modelVertices": 6832,
+    "modelTriangles": 3626,
+    "bones": 13,
+    "deformingBones": 13,
+    "materialSlots": 6,
+    "materials": 6,
+    "helper": {
+      "name": "Icosphere",
+      "vertices": 42,
+      "triangles": 80,
+      "customShapeUsers": 13,
+      "collections": [
+        {
+          "name": "glTF_not_exported",
+          "hideRender": true,
+          "hideViewport": true
+        }
+      ]
+    }
+  },
+  "actions": [
+    {
+      "name": "AirLand_Unit-K Rig",
+      "sourceClip": "AirLand",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        7.200000286102295
+      ],
+      "fakeUser": true,
+      "extras": {}
+    },
+    {
+      "name": "DashToFall_Unit-K Rig",
+      "sourceClip": "DashToFall",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        5.199999809265137
+      ],
+      "fakeUser": true,
+      "extras": {}
+    },
+    {
+      "name": "DashToIdle_Unit-K Rig",
+      "sourceClip": "DashToIdle",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        6.40000057220459
+      ],
+      "fakeUser": true,
+      "extras": {}
+    },
+    {
+      "name": "Dash_Unit-K Rig",
+      "sourceClip": "Dash",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        4.800000190734863
+      ],
+      "fakeUser": true,
+      "extras": {}
+    },
+    {
+      "name": "Fall_Unit-K Rig",
+      "sourceClip": "Fall",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        19.200000762939453
+      ],
+      "fakeUser": true,
+      "extras": {
+        "gravity": "none baked; controller responsibility",
+        "landStillMissing": true,
+        "loop": "one periodic airborne flex/brace; no foot planting",
+        "movingJoints": [
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Arm.R",
+          "Arm.L"
+        ],
+        "nominalDurationSeconds": 0.8,
+        "referenceClip": "Jump",
+        "referenceTimeSeconds": 0.23333333432674408,
+        "reviewOnly": true,
+        "rootMode": "fixed"
+      }
+    },
+    {
+      "name": "Idle_Unit-K Rig",
+      "sourceClip": "Idle",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        28.80000114440918
+      ],
+      "fakeUser": true,
+      "extras": {}
+    },
+    {
+      "name": "Jump_Unit-K Rig",
+      "sourceClip": "Jump",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        5.599999904632568
+      ],
+      "fakeUser": true,
+      "extras": {}
+    },
+    {
+      "name": "Land_Unit-K Rig",
+      "sourceClip": "Land",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "fakeUser": true,
+      "extras": {
+        "footTargets": "Beforeplant quintic recenter plusclearance; at/postplant constant Idle0 ankleXYZ/worldfootq targets",
+        "keyCount": 129,
+        "nominalDurationSeconds": 0.6,
+        "nominalPlantTimeSeconds": 0.3,
+        "plantTimeSeconds": 0.30000001192092896,
+        "replacesSourceClip": "Land",
+        "requiredClipNamesPresent": [
+          "Idle",
+          "Run",
+          "Jump",
+          "Fall",
+          "Land",
+          "Dash",
+          "Shoot"
+        ],
+        "reviewOnly": true,
+        "rootMode": "identity asset scene/root; Pelvis local cushion -25mm sin^4",
+        "study": "Replace only sourceLand: airborne recenter followed by fixed Idle-foot target phase; no contact/controller acceptance",
+        "worldGravity": "none baked"
+      }
+    },
+    {
+      "name": "Pose_Check_Unit-K Rig",
+      "sourceClip": "Pose_Check",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        36.0
+      ],
+      "fakeUser": true,
+      "extras": {}
+    },
+    {
+      "name": "Run_Unit-K Rig",
+      "sourceClip": "Run",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "fakeUser": true,
+      "extras": {}
+    },
+    {
+      "name": "Shoot_Unit-K Rig",
+      "sourceClip": "Shoot",
+      "fcurves": 130,
+      "frameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "fakeUser": true,
+      "extras": {
+        "aimWindowSeconds": [
+          0.13,
+          0.38
+        ],
+        "durationSeconds": 0.6,
+        "eventPurpose": "Art-preview only; not gameplay pacing or accepted combat timing",
+        "fireTimeSeconds": 0.18,
+        "flashWindowSeconds": [
+          0.18,
+          0.38
+        ],
+        "movingJoints": [
+          "Arm.R",
+          "Forearm.R"
+        ],
+        "recoilPeakSeconds": 0.25,
+        "referencePose": "Idle t=0",
+        "reviewOnly": true
+      }
+    }
+  ],
+  "nla": [
+    {
+      "name": "Land",
+      "muted": true,
+      "strips": [
+        {
+          "action": "Land_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Fall",
+      "muted": true,
+      "strips": [
+        {
+          "action": "Fall_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Shoot",
+      "muted": true,
+      "strips": [
+        {
+          "action": "Shoot_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "AirLand",
+      "muted": true,
+      "strips": [
+        {
+          "action": "AirLand_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "DashToFall",
+      "muted": true,
+      "strips": [
+        {
+          "action": "DashToFall_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Idle",
+      "muted": true,
+      "strips": [
+        {
+          "action": "Idle_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "DashToIdle",
+      "muted": true,
+      "strips": [
+        {
+          "action": "DashToIdle_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Dash",
+      "muted": true,
+      "strips": [
+        {
+          "action": "Dash_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Jump",
+      "muted": true,
+      "strips": [
+        {
+          "action": "Jump_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Run",
+      "muted": true,
+      "strips": [
+        {
+          "action": "Run_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Pose_Check",
+      "muted": true,
+      "strips": [
+        {
+          "action": "Pose_Check_Unit-K Rig",
+          "stripStart": 1.0,
+          "actionStart": 0.0
+        }
+      ]
+    }
+  ],
+  "openingState": {
+    "frame": 0,
+    "subframe": 0.0,
+    "activeAction": null,
+    "basisMaximumResidual": 0.0,
+    "allNlaMuted": true
+  },
+  "sourceProvenance": {
+    "cv_source_relative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "cv_source_sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "cv_base_commit": "56b204cc151545d2e1f489631a60903d85529e4e",
+    "cv_display_pose": "Imported armature reference; matrix_basis identity; no active action; all NLA muted. Not verified anatomical neutral/T-pose/bind pose."
+  },
+  "muzzle": {
+    "type": "EMPTY",
+    "parent": "Unit-K Rig",
+    "parentType": "BONE",
+    "parentBone": "Forearm.R"
+  },
+  "sourceAndBlendHashesBeforeAfter": {
+    "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad"
+  },
+  "blendSaved": false,
+  "additivePassGroupCount": 0,
+  "counting": "Corroborates overlapping CLI inventory/provenance assertions; not added to the 18 automated groups.",
+  "limits": [
+    "Metadata is a provenance assertion corroborated against pinned source bytes, not original author history proof.",
+    "No full curves, quality, anatomy, neutral pose, event dispatch, contact, aim, PBR, export or runtime approval."
+  ],
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

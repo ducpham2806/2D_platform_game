@@ -1,0 +1,22 @@
+ST-22-79 imported editable DCC DRAFT; independent review NOT VERIFIED (workspace agent credit)
+Base:56b204cc151545d2e1f489631a60903d85529e4e
+13files/2852698bytes: one .blend +3scripts/reports/pins/2PNG; no GLB export/runtime change.
+Two frozen Workbench1280x800 PNGs +parent freshfullbody opened. Not PBR/game-light/art/neutralpose acceptance.
+Source1modelmesh6832vertices/3626triangles/13deformbones/6materials/11actions130Fcurves each; helperIcosphere42/80 hidden separate.
+Root serialfallback18automatedgroups,4stableJSON exact; rawpartial18PASS labels not final independent approval. No reviewer stamp/visual receipt,0completedindependentreviewers/0humanartapprovals.
+Reference display active null/11NLA muted/matrixbasis identity/frame0, not sourceIdle or neutral/Tpose/bind verified.
+Coordinate residual1.5422701835632324e-6m;10um postmeasurement sanitybound notart threshold. No fullcurve/event/C1/aim/contact/PBR/roundtrip parity.
+WorkbenchEGL_BAD_MATCH contextprobe warnings retained; no0warning/GPU/perf claim. PNGmetadata differs by Date/RenderTime, decodedRGBA same in one measured pair; no broad pixel guarantee.
+b0bfbe777a42dd329dcebdf0e52544bc49ccfb02816f5aa682f35c5e1bb92cc3  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/DELIVERABLES.json
+6eca44833859db6c2c79cb2fdb2eb6f2cf45adcc4be40c991f47686f6083511a  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/README.md
+0a06ca023fa235d95da63b8262387987d80caf98827d7caf04b0107475014d47  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/SHA256SUMS
+92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend
+22cf231e6a2c4dfa2325bc07b9dfbe4e81ec89ed33c8bdf9439d35ba668c6ca5  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/build_dcc.py
+945ad23e968f65dfa7ca5fa7a8b68f636b2790fea46de3ac429367c487f4bf26  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/dcc_common.py
+7060f1d76e8b1c258b11e40a693cfe468b90126ea2430ec0df9bf3524cbbee4a  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/import-report.json
+9deea0a7b543899c71dc492ed03146f805e2fe820e5e899b5c39a09338bef592  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/input-pins.json
+b32baa4ae5999937cafc85bacc3281e7789a6fe993d6b7704578c9e2e6ae3b8e  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/inspect_dcc.py
+e0b9152ee7cc0fac5a3b683cfae298334801f39f0afbfd12c3347efb4081765b  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-front-DRAFT.png
+a047afe1b6397a0fab33397fb94db9f99876809ce1711bcf6be028c6d4538fdf  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/reference-left-hand-DRAFT.png
+03e8c5f725bf5b7fb09d4936844ec2c232ba70e4c7484302030d9ff3fb735aec  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/reopen-report.json
+fbefabe19a200c98fd366c21568d56075ccc7c8db0aa1fdc212874f8ae42a116  05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/worker-checks.json

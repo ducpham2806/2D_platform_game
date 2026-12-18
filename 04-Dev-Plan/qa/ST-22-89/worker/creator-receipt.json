@@ -1,0 +1,72 @@
+{
+  "status": "SUCCESSFUL_ORIGINAL_CREATOR_CLI_OUTPUT_PINS",
+  "allOutputFilePins": [
+    {
+      "path": "baseline/bpy.json",
+      "bytes": 36444,
+      "sha256": "ae5508c5041947f283745af4bdd569d7b5b01f6cc02774423ad21c996360bf4f"
+    },
+    {
+      "path": "baseline/native.json",
+      "bytes": 100593,
+      "sha256": "434a5244b4ced27dd987a395934d5c1fd64efe97051b77b413a176d738496141"
+    },
+    {
+      "path": "baseline/report.json",
+      "bytes": 109199,
+      "sha256": "f61e1875f73e44f5e4fed28a5c0454273bb44cc1794f85542f1df4c1180262ee"
+    },
+    {
+      "path": "commands.json",
+      "bytes": 2076,
+      "sha256": "193a9b94d9da4fd5e974b4459c0908087a235a641727884fcf6a695569fdad1b"
+    },
+    {
+      "path": "comparison.json",
+      "bytes": 2073,
+      "sha256": "4678f77890a2667cbea48e3b20701fbf6e3ae4f7da8a8467dfbcbf03a250505c"
+    },
+    {
+      "path": "counterfactual/bpy.json",
+      "bytes": 36444,
+      "sha256": "ae5508c5041947f283745af4bdd569d7b5b01f6cc02774423ad21c996360bf4f"
+    },
+    {
+      "path": "counterfactual/native.json",
+      "bytes": 100590,
+      "sha256": "0d97d134cd8d78c931b821fffc561177173bde9edbea3f89775c8d91013e5036"
+    },
+    {
+      "path": "counterfactual/report.json",
+      "bytes": 109275,
+      "sha256": "58c54bbb654da83da86d76ee6114f4c1035d36ae875731bf7d7a8c08ac8ba021"
+    },
+    {
+      "path": "intervention.json",
+      "bytes": 4273,
+      "sha256": "9b0f2ac19ceb3c8f77d73bdd56c9f58e46e070d218e59e58f798ee9a7c33802b"
+    },
+    {
+      "path": "lifecycle.json",
+      "bytes": 233,
+      "sha256": "ef53e28681f89b0320350b893331c760ef99129b0ee07654fa0bd2f6b9a5d4e2"
+    },
+    {
+      "path": "pins.json",
+      "bytes": 1265,
+      "sha256": "bb60ff0b9454aab4fd027e8d58784c42513872d44471bb771c5c41ddf97e5c1b"
+    },
+    {
+      "path": "preservation.json",
+      "bytes": 460,
+      "sha256": "ce183918faf8d56c1eda3782950b72c5ddb56173ea209256572939bec3ae87c2"
+    },
+    {
+      "path": "source/bpy.json",
+      "bytes": 36444,
+      "sha256": "ae5508c5041947f283745af4bdd569d7b5b01f6cc02774423ad21c996360bf4f"
+    }
+  ],
+  "rawFullCoordinateArraysExternalOnly": true,
+  "fullPerRowReportsRetainedInCanonicalReadonlyResultsAfterExactComparison": true
+}

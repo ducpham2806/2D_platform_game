@@ -1,0 +1,19 @@
+{
+  "baseCommit": "09d8784fb3d9f639f617acf14ab830e625b869d3",
+  "commands": [
+    "npm test",
+    "npm run lint",
+    "npm run format:check",
+    "npm run build",
+    "npm run docs-check",
+    "npm run assets-check"
+  ],
+  "result": "PASS",
+  "tests": 890,
+  "testFiles": 77,
+  "runtimeAssetContract": "PASS:five runtime GLBs unchanged",
+  "knownWarnings": [
+    "Vite native config loader extension imports",
+    "Bundle exceeds700kB"
+  ]
+}

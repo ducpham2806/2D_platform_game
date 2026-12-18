@@ -1,0 +1,90 @@
+{
+  "status": "PASS_ONE_CASE_NATIVE_CLOCK_SUBSTITUTION_CORRECTNESS",
+  "workerShaList": "2738273b7ca33bd74263133a14aec5415315016864f4d371bdc5e6e5ac145d70",
+  "workerFiles": 9,
+  "workerBytes": 30584,
+  "predeclarationCommit": "2c1e47774539aaf6bb1c8b86e0fa173ae88e7ce6",
+  "all6832RowsAndBaselineDigestsChecked": true,
+  "MuzzleBaselineExact": true,
+  "requestedSeconds": 0.08823529762380264,
+  "actualBpySeconds": 0.08823529879252116,
+  "clockDeltaSeconds": 1.1687185247355458e-09,
+  "independentReductions": [
+    {
+      "name": "baseline_B_minus_Nrequested",
+      "independentMaxMeters": 0.04015767560807953,
+      "independentRmsMeters": 0.005198419222669988,
+      "lowestMaxOrdinal": 3934,
+      "reportedVsIndependentULPs": {
+        "max": 0.0,
+        "RMS": 0.0,
+        "sumSquared": 0.0,
+        "maxAbsComponent": 0.0
+      }
+    },
+    {
+      "name": "nativeClockResponse_Nactual_minus_Nrequested",
+      "independentMaxMeters": 7.145318444848352e-09,
+      "independentRmsMeters": 9.254517112835858e-10,
+      "lowestMaxOrdinal": 3934,
+      "reportedVsIndependentULPs": {
+        "max": 0.0,
+        "RMS": 0.0,
+        "sumSquared": 0.0,
+        "maxAbsComponent": 0.0
+      }
+    },
+    {
+      "name": "remaining_B_minus_Nactual",
+      "independentMaxMeters": 0.04015768275001159,
+      "independentRmsMeters": 0.005198420147710051,
+      "lowestMaxOrdinal": 3934,
+      "reportedVsIndependentULPs": {
+        "max": 0.0,
+        "RMS": 0.0,
+        "sumSquared": 0.0,
+        "maxAbsComponent": 0.0
+      }
+    }
+  ],
+  "maxVertexReconstructionResidualMeters": 0.0,
+  "socketNormComparisonULPs": {
+    "baseline": 0.0,
+    "nativeClockResponse": 0.0,
+    "remaining": 0.0
+  },
+  "socketReconstructionResidual": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ownNativeProbe": {
+    "times": [
+      0.08823529762380264,
+      0.08823529879252116
+    ],
+    "ordinals": [
+      0,
+      2158,
+      3934,
+      3958,
+      6831
+    ],
+    "pointPairs": 10,
+    "allWorldPointsAndSocketOriginsExact": true,
+    "method": "fresh owned rig/action; mixer.update(seconds); fixed coordinate C; no Worker imports"
+  },
+  "protectedSourcePaths": 94,
+  "workerAndProtectedSourcesUnchanged": true,
+  "openFindings": [],
+  "numericalComparison": "8ULP roundoff check for independent math.dist/fsum versus Worker sum/Kahan; no asset tolerance",
+  "limits": [
+    "One case/two declared clocks only; not general clock error bound or full curve.",
+    "A native-clock substitution leaves a difference at this sample; no interpolation/import/FP/skin/backend cause isolation.",
+    "Max norms are not additive; pointwise vectors are decomposed.",
+    "No art/runtime/neutral/PBR/contact/aim/roundtrip/human/G1 acceptance."
+  ],
+  "diagnosticArt": "DRAFT",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

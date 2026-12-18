@@ -1,0 +1,30 @@
+{
+  "story": "ST-22-79",
+  "status": "IMPLEMENTED_DRAFT_INDEPENDENT_REVIEW_BLOCKED",
+  "baseCommit": "56b204cc151545d2e1f489631a60903d85529e4e",
+  "scope": "Editable DRAFT Blender handoff imported from latest11clip sourceGLB; no new production GLB or runtime change, no lossless animation claim",
+  "engine": "Three0.170.0/Blender4.3.2",
+  "OWR": {
+    "orchestrator": "root",
+    "worker": "dcc_worker79",
+    "reviewer": "dcc_reviewer79 failed workspace out-of-credits after partial technical outputs"
+  },
+  "writeSets": {
+    "worker": "/workspace/work/unit-k-dcc79-worker ONLY; repo readonly",
+    "reviewer": "separate scratch only; product readonly",
+    "root": "newpacket/QA79/story79/docs/appendcanvas"
+  },
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "providerJobOrPurchase": false,
+  "results": {
+    "sourceFiles": 13,
+    "mappedActions": 11,
+    "workerGuards": 6,
+    "parentInspectorExactReports": 1,
+    "partialAutomatedGroups": 18,
+    "parentSerialFallbackGroups": 18,
+    "stableJsonExactOutputs": 4,
+    "independentReviewCompleted": false
+  }
+}

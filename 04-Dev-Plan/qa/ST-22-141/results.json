@@ -1,0 +1,2106 @@
+{
+  "summary": [
+    {
+      "a": 0,
+      "failures": [
+        [
+          "runtime",
+          3,
+          "Dash"
+        ],
+        [
+          "runtime",
+          4,
+          "Idle"
+        ],
+        [
+          "runtime",
+          4,
+          "Dash"
+        ],
+        [
+          "runtime",
+          5,
+          "Idle"
+        ],
+        [
+          "runtime",
+          5,
+          "Jump"
+        ],
+        [
+          "runtime",
+          5,
+          "Dash"
+        ],
+        [
+          "draft",
+          2,
+          "Jump"
+        ],
+        [
+          "draft",
+          3,
+          "Idle"
+        ],
+        [
+          "draft",
+          3,
+          "Jump"
+        ],
+        [
+          "draft",
+          4,
+          "Jump"
+        ],
+        [
+          "draft",
+          5,
+          "Jump"
+        ]
+      ]
+    },
+    {
+      "a": 0.25,
+      "failures": [
+        [
+          "runtime",
+          4,
+          "Idle"
+        ],
+        [
+          "runtime",
+          4,
+          "Dash"
+        ],
+        [
+          "runtime",
+          5,
+          "Jump"
+        ],
+        [
+          "runtime",
+          5,
+          "Dash"
+        ],
+        [
+          "draft",
+          2,
+          "Jump"
+        ],
+        [
+          "draft",
+          3,
+          "Idle"
+        ],
+        [
+          "draft",
+          3,
+          "Jump"
+        ],
+        [
+          "draft",
+          4,
+          "Jump"
+        ],
+        [
+          "draft",
+          5,
+          "Idle"
+        ],
+        [
+          "draft",
+          5,
+          "Jump"
+        ]
+      ]
+    },
+    {
+      "a": 0.5,
+      "failures": [
+        [
+          "runtime",
+          4,
+          "Idle"
+        ],
+        [
+          "runtime",
+          4,
+          "Dash"
+        ],
+        [
+          "runtime",
+          5,
+          "Jump"
+        ],
+        [
+          "runtime",
+          5,
+          "Dash"
+        ],
+        [
+          "draft",
+          2,
+          "Jump"
+        ],
+        [
+          "draft",
+          3,
+          "Idle"
+        ],
+        [
+          "draft",
+          3,
+          "Jump"
+        ],
+        [
+          "draft",
+          4,
+          "Idle"
+        ],
+        [
+          "draft",
+          4,
+          "Jump"
+        ],
+        [
+          "draft",
+          5,
+          "Idle"
+        ],
+        [
+          "draft",
+          5,
+          "Jump"
+        ]
+      ]
+    },
+    {
+      "a": 0.75,
+      "failures": [
+        [
+          "runtime",
+          4,
+          "Idle"
+        ],
+        [
+          "runtime",
+          4,
+          "Jump"
+        ],
+        [
+          "runtime",
+          4,
+          "Dash"
+        ],
+        [
+          "runtime",
+          5,
+          "Jump"
+        ],
+        [
+          "runtime",
+          5,
+          "Dash"
+        ],
+        [
+          "draft",
+          2,
+          "Jump"
+        ],
+        [
+          "draft",
+          3,
+          "Idle"
+        ],
+        [
+          "draft",
+          3,
+          "Jump"
+        ],
+        [
+          "draft",
+          4,
+          "Idle"
+        ],
+        [
+          "draft",
+          4,
+          "Jump"
+        ],
+        [
+          "draft",
+          5,
+          "Idle"
+        ],
+        [
+          "draft",
+          5,
+          "Jump"
+        ]
+      ]
+    },
+    {
+      "a": 1,
+      "failures": [
+        [
+          "runtime",
+          4,
+          "Idle"
+        ],
+        [
+          "runtime",
+          4,
+          "Jump"
+        ],
+        [
+          "runtime",
+          5,
+          "Jump"
+        ],
+        [
+          "runtime",
+          5,
+          "Dash"
+        ],
+        [
+          "draft",
+          2,
+          "Jump"
+        ],
+        [
+          "draft",
+          3,
+          "Idle"
+        ],
+        [
+          "draft",
+          3,
+          "Jump"
+        ],
+        [
+          "draft",
+          4,
+          "Idle"
+        ],
+        [
+          "draft",
+          4,
+          "Jump"
+        ],
+        [
+          "draft",
+          5,
+          "Idle"
+        ],
+        [
+          "draft",
+          5,
+          "Jump"
+        ]
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "runtime",
+      "hold": 1,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.3921568691730499,
+        "peakSumError": 2.9802322387695312e-8,
+        "firstChange": 5689.332358667531,
+        "peakChange": 12245.21649615669,
+        "peakMm": 143.19912096940718
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.15763171864490882,
+          "firstTarget": 0.8808150420001909,
+          "peakSumError": 0,
+          "firstChange": 3627.665190644433,
+          "peakChange": 3627.665190644433,
+          "peakMm": 12.341298694079452
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.165358763676522,
+          "firstTarget": 0.869130242196288,
+          "peakSumError": 0,
+          "firstChange": 3514.8054643761234,
+          "peakChange": 3514.8054643761234,
+          "peakMm": 11.66547824921379
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.1730858087081352,
+          "firstTarget": 0.8574454423923852,
+          "peakSumError": 0,
+          "firstChange": 3402.0054628463995,
+          "peakChange": 3402.0054628463995,
+          "peakMm": 11.29377952992045
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.18081285373974834,
+          "firstTarget": 0.8457606425884823,
+          "peakSumError": 0,
+          "firstChange": 3289.269554516963,
+          "peakChange": 3289.269554516963,
+          "peakMm": 12.323932502276957
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.18853989877136154,
+          "firstTarget": 0.8340758427845795,
+          "peakSumError": 0,
+          "firstChange": 3176.6026446148494,
+          "peakChange": 3176.6026446148494,
+          "peakMm": 13.353124335182054
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 1,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.19607815146446228,
+        "peakSumError": 0.6078430712223053,
+        "firstChange": 5689.332358667531,
+        "peakChange": 20342.291511303407,
+        "peakMm": 213.86399540816032
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.15763171864490882,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3627.665190644433,
+          "peakChange": 8353.791613499092,
+          "peakMm": 150.20611507251346
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.165358763676522,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3514.8054643761234,
+          "peakChange": 8495.042450506011,
+          "peakMm": 150.70119364004523
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.1730858087081352,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3402.0054628463995,
+          "peakChange": 8636.237413203005,
+          "peakMm": 151.19543380504425
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.18081285373974834,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3289.269554516963,
+          "peakChange": 8777.374510322592,
+          "peakMm": 151.68882988545064
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.18853989877136154,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3176.6026446148494,
+          "peakChange": 8918.451825047503,
+          "peakMm": 152.18137622750956
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 1,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.19607815146446228,
+        "peakSumError": 0.6078430712223053,
+        "firstChange": 5689.332358667531,
+        "peakChange": 12239.388467561304,
+        "peakMm": 143.19912096940718
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.15763171864490882,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3627.665190644433,
+          "peakChange": 5274.477451268298,
+          "peakMm": 76.95178474242864
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.165358763676522,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3514.8054643761234,
+          "peakChange": 5129.672014994996,
+          "peakMm": 76.39228020257174
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.1730858087081352,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3402.0054628463995,
+          "peakChange": 4985.03399951614,
+          "peakMm": 75.83316353255648
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.18081285373974834,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3289.269554516963,
+          "peakChange": 4840.575170452656,
+          "peakMm": 75.27444273712537
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.18853989877136154,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3176.6026446148494,
+          "peakChange": 4696.308616252051,
+          "peakMm": 74.7161259259232
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 2,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.8039218187332153,
+        "firstTarget": 0.3921566307544708,
+        "peakSumError": 2.9802322387695312e-8,
+        "firstChange": 2100.338939344277,
+        "peakChange": 8149.306451414692,
+        "peakMm": 79.35751304608277
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.31526343728981765,
+          "firstTarget": 0.7616300840003818,
+          "peakSumError": 0,
+          "firstChange": 4321.322578541971,
+          "peakChange": 4321.322578541971,
+          "peakMm": 26.169789726125344
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.330717527353044,
+          "firstTarget": 0.738260484392576,
+          "peakSumError": 0,
+          "firstChange": 4119.277014441441,
+          "peakChange": 4119.277014441441,
+          "peakMm": 22.833728723433826
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.3461716174162704,
+          "firstTarget": 0.7148908847847704,
+          "peakSumError": 0,
+          "firstChange": 3917.501136320407,
+          "peakChange": 3917.501136320407,
+          "peakMm": 23.1465107100371
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.3616257074794967,
+          "firstTarget": 0.6915212851769647,
+          "peakSumError": 0,
+          "firstChange": 3716.0373587631684,
+          "peakChange": 3716.0373587631684,
+          "peakMm": 23.99388507053361
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.3770797975427231,
+          "firstTarget": 0.6681516855691589,
+          "peakSumError": 0,
+          "firstChange": 3514.9368587665704,
+          "peakChange": 3514.9368587665704,
+          "peakMm": 24.837830851297216
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 2,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.8039218187332153,
+        "firstTarget": 0.1960783451795578,
+        "peakSumError": 0.6078433245420456,
+        "firstChange": 2100.338939344277,
+        "peakChange": 15854.400941769056,
+        "peakMm": 207.26955719240385
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.31526343728981765,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4321.322578541971,
+          "peakChange": 7943.053414926325,
+          "peakMm": 158.40554851402112
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.330717527353044,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4119.277014441441,
+          "peakChange": 8190.614963165958,
+          "peakMm": 159.27218573631637
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.3461716174162704,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3917.501136320407,
+          "peakChange": 8438.125520317319,
+          "peakMm": 160.13478432556533
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.3616257074794967,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3716.0373587631684,
+          "peakChange": 8685.557672746188,
+          "peakMm": 160.99329922599577
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.3770797975427231,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3514.9368587665704,
+          "peakChange": 8932.886424529554,
+          "peakMm": 161.84768577918283
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 2,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.8039218187332153,
+        "firstTarget": 0.1960783451795578,
+        "peakSumError": 0.6078433245420456,
+        "firstChange": 2100.338939344277,
+        "peakChange": 8023.448213456169,
+        "peakMm": 98.27337741635868
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.31526343728981765,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4321.322578541971,
+          "peakChange": 5593.545628497322,
+          "peakMm": 69.81710738127731
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.330717527353044,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4119.277014441441,
+          "peakChange": 5336.392244886226,
+          "peakMm": 69.63157887349116
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.3461716174162704,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3917.501136320407,
+          "peakChange": 5080.32733620851,
+          "peakMm": 69.44662588337214
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.3616257074794967,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3716.0373587631684,
+          "peakChange": 4825.510493412523,
+          "peakMm": 69.2622587726121
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.3770797975427231,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3514.9368587665704,
+          "peakChange": 4572.1345399619095,
+          "peakMm": 69.07848803576536
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 3,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.803921639919281,
+        "firstTarget": 0.39215680956840515,
+        "peakSumError": 2.9802322387695312e-8,
+        "firstChange": 468.92780047330507,
+        "peakChange": 5351.774960126182,
+        "peakMm": 61.08994407723696
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.47289515593472653,
+          "firstTarget": 0.6424451260005726,
+          "peakSumError": 0,
+          "firstChange": 4161.318855503973,
+          "peakChange": 4161.318855503973,
+          "peakMm": 36.305273551765836
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.4960762910295661,
+          "firstTarget": 0.6073907265888641,
+          "peakSumError": 0,
+          "firstChange": 3890.247588558702,
+          "peakChange": 3890.247588558702,
+          "peakMm": 35.33445493470004
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.5192574261244056,
+          "firstTarget": 0.5723363271771555,
+          "peakSumError": 0,
+          "firstChange": 3619.5277395799494,
+          "peakChange": 3619.5277395799494,
+          "peakMm": 34.37596191231255
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.542438561219245,
+          "firstTarget": 0.537281927765447,
+          "peakSumError": 0,
+          "firstChange": 3349.2845585086634,
+          "peakChange": 3349.2845585086634,
+          "peakMm": 33.43452581042716
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.5656196963140847,
+          "firstTarget": 0.5022275283537384,
+          "peakSumError": 0,
+          "firstChange": 3079.6836469059886,
+          "peakChange": 3079.6836469059886,
+          "peakMm": 32.51560799274752
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 3,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.803921639919281,
+        "firstTarget": 0.19607852399349213,
+        "peakSumError": 0.6078431457281113,
+        "firstChange": 468.92780047330507,
+        "peakChange": 12468.043462290942,
+        "peakMm": 198.23913284883977
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.47289515593472653,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4161.318855503973,
+          "peakChange": 8098.765518423391,
+          "peakMm": 170.2752259621281
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.4960762910295661,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3890.247588558702,
+          "peakChange": 8430.216732251154,
+          "peakMm": 171.65106045622485
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.5192574261244056,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3619.5277395799494,
+          "peakChange": 8761.96598423172,
+          "peakMm": 173.01477999239196
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.542438561219245,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3349.2845585086634,
+          "peakChange": 9093.885354602338,
+          "peakMm": 174.3662028732267
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.5656196963140847,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3079.6836469059886,
+          "peakChange": 9425.862660241735,
+          "peakMm": 175.70514946636172
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 3,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.803921639919281,
+        "firstTarget": 0.19607852399349213,
+        "peakSumError": 0.6078431457281113,
+        "firstChange": 468.92780047330507,
+        "peakChange": 5321.461774113189,
+        "peakMm": 106.98510311355192
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.47289515593472653,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4161.318855503973,
+          "peakChange": 5324.251464252391,
+          "peakMm": 72.84165714759408
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.4960762910295661,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3890.247588558702,
+          "peakChange": 4972.143410089381,
+          "peakMm": 72.81099126184647
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.5192574261244056,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3619.5277395799494,
+          "peakChange": 4624.456644869518,
+          "peakMm": 72.78164997106794
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.542438561219245,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3349.2845585086634,
+          "peakChange": 4282.251522814898,
+          "peakMm": 72.75365951274975
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.5656196963140847,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3079.6836469059886,
+          "peakChange": 4183.912476821198,
+          "peakMm": 72.72704634887171
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 4,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.39215701818466187,
+        "peakSumError": 1.4901161193847656e-8,
+        "firstChange": 3093.1353579564425,
+        "peakChange": 3093.1353579564425,
+        "peakMm": 53.78127746301694
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.6305268745796353,
+          "firstTarget": 0.5232601680007635,
+          "peakSumError": 0,
+          "firstChange": 4676.933366834033,
+          "peakChange": 4676.933366834033,
+          "peakMm": 53.11511560625668
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.661435054706088,
+          "firstTarget": 0.47652096878515204,
+          "peakSumError": 0,
+          "firstChange": 4379.638018261395,
+          "peakChange": 4379.638018261395,
+          "peakMm": 48.432007733151224
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.6923432348325408,
+          "firstTarget": 0.4297817695695406,
+          "peakSumError": 0,
+          "firstChange": 4083.087035192285,
+          "peakChange": 4083.087035192285,
+          "peakMm": 43.84957398570495
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.7232514149589934,
+          "firstTarget": 0.3830425703539293,
+          "peakSumError": 0,
+          "firstChange": 3787.744607063628,
+          "peakChange": 3787.744607063628,
+          "peakMm": 42.58904452248437
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.7541595950854462,
+          "firstTarget": 0.33630337113831776,
+          "peakSumError": 0,
+          "firstChange": 3494.2290691806475,
+          "peakChange": 3494.2290691806475,
+          "peakMm": 44.85400130224474
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 4,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.1960785835981369,
+        "peakSumError": 0.6078429669141769,
+        "firstChange": 3093.1353579564425,
+        "peakChange": 8224.91026119005,
+        "peakMm": 189.4504047330208
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.6305268745796353,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4676.933366834033,
+          "peakChange": 7342.0511959451,
+          "peakMm": 173.717799229079
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.661435054706088,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4379.638018261395,
+          "peakChange": 7664.7039912325645,
+          "peakMm": 175.14398142779677
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.6923432348325408,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4083.087035192285,
+          "peakChange": 7989.825673052999,
+          "peakMm": 176.54505965202108
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.7232514149589934,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3787.744607063628,
+          "peakChange": 8317.040210504214,
+          "peakMm": 177.92062964108996
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.7541595950854462,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3494.2290691806475,
+          "peakChange": 8646.025041576904,
+          "peakMm": 179.27029395639136
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 4,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.1960785835981369,
+        "peakSumError": 0.6078429669141769,
+        "firstChange": 3093.1353579564425,
+        "peakChange": 4787.999794677102,
+        "peakMm": 115.43374882557427
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.6305268745796353,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4676.933366834033,
+          "peakChange": 5946.429441720203,
+          "peakMm": 81.24809804399116
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.661435054706088,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4379.638018261395,
+          "peakChange": 5576.598392183335,
+          "peakMm": 81.63282365768315
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.6923432348325408,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4083.087035192285,
+          "peakChange": 5216.70996095748,
+          "peakMm": 82.01928153790944
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.7232514149589934,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3787.744607063628,
+          "peakChange": 4869.18457514873,
+          "peakMm": 82.40750153800593
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.7541595950854462,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3494.2290691806475,
+          "peakChange": 4713.341994295059,
+          "peakMm": 82.79751357905074
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 5,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.8039214015007019,
+        "firstTarget": 0.3921569287776947,
+        "peakSumError": 2.9802322387695312e-8,
+        "firstChange": 3827.3393164869603,
+        "peakChange": 3827.3393164869603,
+        "peakMm": 56.84885828011747
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.7881585932245442,
+          "firstTarget": 0.40407521000095437,
+          "peakSumError": 0,
+          "firstChange": 3801.3151986490107,
+          "peakChange": 3801.3151986490107,
+          "peakMm": 57.83870239712323
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.8267938183826101,
+          "firstTarget": 0.34565121098144,
+          "peakSumError": 0,
+          "firstChange": 3479.140801089407,
+          "peakChange": 3479.140801089407,
+          "peakMm": 54.17223781280669
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.8654290435406761,
+          "firstTarget": 0.2872272119619258,
+          "peakSumError": 0,
+          "firstChange": 3156.1907888268443,
+          "peakChange": 3156.1907888268443,
+          "peakMm": 54.54794464166726
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.9040642686987418,
+          "firstTarget": 0.22880321294241157,
+          "peakSumError": 0,
+          "firstChange": 2833.6143069214254,
+          "peakChange": 2833.6143069214254,
+          "peakMm": 54.95235066890701
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.9426994938568077,
+          "firstTarget": 0.17037921392289734,
+          "peakSumError": 0,
+          "firstChange": 2513.1684274911913,
+          "peakChange": 2836.4665493762177,
+          "peakMm": 55.40423118153183
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 5,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.8039214015007019,
+        "firstTarget": 0.19607819616794586,
+        "peakSumError": 0.6078431159257889,
+        "firstChange": 3827.3393164869603,
+        "peakChange": 7494.909997914296,
+        "peakMm": 178.5670163715679
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.7881585932245442,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3801.3151986490107,
+          "peakChange": 7698.923846624285,
+          "peakMm": 182.69495510850516
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.8267938183826101,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3479.140801089407,
+          "peakChange": 7977.8521788142125,
+          "peakMm": 184.34792695583047
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.8654290435406761,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3156.1907888268443,
+          "peakChange": 8262.918969392524,
+          "peakMm": 185.95205795436422
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.9040642686987418,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2833.6143069214254,
+          "peakChange": 8553.698690321777,
+          "peakMm": 187.5065447801902
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.9426994938568077,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2513.1684274911913,
+          "peakChange": 8849.819514550874,
+          "peakMm": 189.0106043739429
+        }
+      ]
+    },
+    {
+      "source": "runtime",
+      "hold": 5,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.8039214015007019,
+        "firstTarget": 0.19607819616794586,
+        "peakSumError": 0.6078431159257889,
+        "firstChange": 3827.3393164869603,
+        "peakChange": 4869.226478091355,
+        "peakMm": 126.55335208246224
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.7881585932245442,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3801.3151986490107,
+          "peakChange": 5408.4715841374955,
+          "peakMm": 93.98644534078745
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.8267938183826101,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3479.140801089407,
+          "peakChange": 5368.4574684596655,
+          "peakMm": 94.99773711306982
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.8654290435406761,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3156.1907888268443,
+          "peakChange": 5420.3114447851285,
+          "peakMm": 96.01099354831635
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.9040642686987418,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2833.6143069214254,
+          "peakChange": 5472.299247009641,
+          "peakMm": 97.02624021765396
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.9426994938568077,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2513.1684274911913,
+          "peakChange": 5524.422886336189,
+          "peakMm": 98.04350268966571
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 1,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.3921568691730499,
+        "peakSumError": 2.9802322387695312e-8,
+        "firstChange": 3062.8529400535213,
+        "peakChange": 11980.57994692351,
+        "peakMm": 107.41187114290476
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.15763171864490882,
+          "firstTarget": 0.8808150420001909,
+          "peakSumError": 0,
+          "firstChange": 5245.192326558394,
+          "peakChange": 5245.192326558394,
+          "peakMm": 25.46880449875503
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.165358763676522,
+          "firstTarget": 0.869130242196288,
+          "peakSumError": 0,
+          "firstChange": 5138.643255667518,
+          "peakChange": 5138.643255667518,
+          "peakMm": 23.73148627040329
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.1730858087081352,
+          "firstTarget": 0.8574454423923852,
+          "peakSumError": 0,
+          "firstChange": 5032.3260277167155,
+          "peakChange": 5032.3260277167155,
+          "peakMm": 22.00305185000406
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.18081285373974834,
+          "firstTarget": 0.8457606425884823,
+          "peakSumError": 0,
+          "firstChange": 4926.2417241285675,
+          "peakChange": 4926.2417241285675,
+          "peakMm": 20.40820598819009
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.18853989877136154,
+          "firstTarget": 0.8340758427845795,
+          "peakSumError": 0,
+          "firstChange": 4820.391518333709,
+          "peakChange": 4820.391518333709,
+          "peakMm": 20.592030548168132
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 1,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.19607815146446228,
+        "peakSumError": 0.6078430712223053,
+        "firstChange": 3062.8529400535213,
+        "peakChange": 14184.764330096821,
+        "peakMm": 140.77170573948837
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.15763171864490882,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 5245.192326558394,
+          "peakChange": 5322.386817948651,
+          "peakMm": 131.44817735880747
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.165358763676522,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 1.1102230246251565e-16,
+          "firstChange": 5138.643255667518,
+          "peakChange": 5316.5723112445785,
+          "peakMm": 131.7981141752132
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.1730858087081352,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 5032.3260277167155,
+          "peakChange": 5310.760779830143,
+          "peakMm": 132.14724361779088
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.18081285373974834,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4926.2417241285675,
+          "peakChange": 5304.952234164724,
+          "peakMm": 132.4955535692006
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.18853989877136154,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4820.391518333709,
+          "peakChange": 5299.146685191036,
+          "peakMm": 132.84303215209908
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 1,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.19607815146446228,
+        "peakSumError": 0.6078430712223053,
+        "firstChange": 3062.8529400535213,
+        "peakChange": 14597.521264997917,
+        "peakMm": 161.7531801228259
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.15763171864490882,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 5245.192326558394,
+          "peakChange": 5925.897591121093,
+          "peakMm": 129.95181988933473
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.165358763676522,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 1.1102230246251565e-16,
+          "firstChange": 5138.643255667518,
+          "peakChange": 5920.435450865736,
+          "peakMm": 130.0476988122647
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.1730858087081352,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 5032.3260277167155,
+          "peakChange": 5914.982034792271,
+          "peakMm": 130.14368395785186
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.18081285373974834,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4926.2417241285675,
+          "peakChange": 5909.537344881544,
+          "peakMm": 130.23977363272544
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.18853989877136154,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4820.391518333709,
+          "peakChange": 5904.101383496848,
+          "peakMm": 130.33596620333861
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 2,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.8039218187332153,
+        "firstTarget": 0.3921566307544708,
+        "peakSumError": 2.9802322387695312e-8,
+        "firstChange": 1351.9521033203926,
+        "peakChange": 5324.558716519248,
+        "peakMm": 75.76099662245035
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.31526343728981765,
+          "firstTarget": 0.7616300840003818,
+          "peakSumError": 0,
+          "firstChange": 4328.409581047172,
+          "peakChange": 4328.409581047172,
+          "peakMm": 45.84431045363051
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.330717527353044,
+          "firstTarget": 0.738260484392576,
+          "peakSumError": 0,
+          "firstChange": 4208.5716051774,
+          "peakChange": 4208.5716051774,
+          "peakMm": 43.881634778484305
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.3461716174162704,
+          "firstTarget": 0.7148908847847704,
+          "peakSumError": 0,
+          "firstChange": 4089.462728564958,
+          "peakChange": 4089.462728564958,
+          "peakMm": 41.92945971305684
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.3616257074794967,
+          "firstTarget": 0.6915212851769647,
+          "peakSumError": 0,
+          "firstChange": 3971.0815295347124,
+          "peakChange": 3971.0815295347124,
+          "peakMm": 39.987246534584926
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.3770797975427231,
+          "firstTarget": 0.6681516855691589,
+          "peakSumError": 0,
+          "firstChange": 3853.4306507767433,
+          "peakChange": 3853.4306507767433,
+          "peakMm": 38.054471000599754
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 2,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.8039218187332153,
+        "firstTarget": 0.1960783451795578,
+        "peakSumError": 0.6078433245420456,
+        "firstChange": 1351.9521033203926,
+        "peakChange": 6363.738592955923,
+        "peakMm": 127.71776963756228
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.31526343728981765,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4328.409581047172,
+          "peakChange": 4938.224556703999,
+          "peakMm": 132.61216265846315
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.330717527353044,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 1.1102230246251565e-16,
+          "firstChange": 4208.5716051774,
+          "peakChange": 4913.825147748866,
+          "peakMm": 133.0034637356937
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.3461716174162704,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4089.462728564958,
+          "peakChange": 4889.452960179491,
+          "peakMm": 133.39207443714136
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.3616257074794967,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3971.0815295347124,
+          "peakChange": 4865.108201043904,
+          "peakMm": 133.77794466602535
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.3770797975427231,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3853.4306507767433,
+          "peakChange": 4840.791084739729,
+          "peakMm": 134.16102733033262
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 2,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.8039218187332153,
+        "firstTarget": 0.1960783451795578,
+        "peakSumError": 0.6078433245420456,
+        "firstChange": 1351.9521033203926,
+        "peakChange": 6754.696706144185,
+        "peakMm": 148.53860752147386
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.31526343728981765,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4328.409581047172,
+          "peakChange": 5543.204795473925,
+          "peakMm": 126.31674081832914
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.330717527353044,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 1.1102230246251565e-16,
+          "firstChange": 4208.5716051774,
+          "peakChange": 5519.360157745451,
+          "peakMm": 126.24469706308439
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.3461716174162704,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 4089.462728564958,
+          "peakChange": 5495.5617844557555,
+          "peakMm": 126.17374654714186
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.3616257074794967,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3971.0815295347124,
+          "peakChange": 5471.8100294361275,
+          "peakMm": 126.10389511302012
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.3770797975427231,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 3853.4306507767433,
+          "peakChange": 5448.105254828259,
+          "peakMm": 126.03514932731566
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 3,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.803921639919281,
+        "firstTarget": 0.39215680956840515,
+        "peakSumError": 2.9802322387695312e-8,
+        "firstChange": 1998.5811129743224,
+        "peakChange": 2105.0827112014745,
+        "peakMm": 58.522052954791775
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.47289515593472653,
+          "firstTarget": 0.6424451260005726,
+          "peakSumError": 0,
+          "firstChange": 2643.6669008624626,
+          "peakChange": 2643.6669008624626,
+          "peakMm": 56.46157692576415
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.4960762910295661,
+          "firstTarget": 0.6073907265888641,
+          "peakSumError": 0,
+          "firstChange": 2590.9764094327334,
+          "peakChange": 2590.9764094327334,
+          "peakMm": 55.58278468363693
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.5192574261244056,
+          "firstTarget": 0.5723363271771555,
+          "peakSumError": 0,
+          "firstChange": 2538.2677292002595,
+          "peakChange": 2538.2677292002595,
+          "peakMm": 54.70370255552443
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.542438561219245,
+          "firstTarget": 0.537281927765447,
+          "peakSumError": 0,
+          "firstChange": 2485.6333027787828,
+          "peakChange": 2485.6333027787828,
+          "peakMm": 53.82559988729336
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.5656196963140847,
+          "firstTarget": 0.5022275283537384,
+          "peakSumError": 0,
+          "firstChange": 2433.221236307949,
+          "peakChange": 2433.221236307949,
+          "peakMm": 52.950438059643425
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 3,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.803921639919281,
+        "firstTarget": 0.19607852399349213,
+        "peakSumError": 0.6078431457281113,
+        "firstChange": 1998.5811129743224,
+        "peakChange": 5540.088796289989,
+        "peakMm": 115.5641123700613
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.47289515593472653,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2643.6669008624626,
+          "peakChange": 4334.0008349571945,
+          "peakMm": 128.04003255783658
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.4960762910295661,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2590.9764094327334,
+          "peakChange": 4280.633317963193,
+          "peakMm": 128.2052183867557
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.5192574261244056,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2538.2677292002595,
+          "peakChange": 4227.363022359593,
+          "peakMm": 128.36717650174305
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.542438561219245,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2485.6333027787828,
+          "peakChange": 4174.191754198426,
+          "peakMm": 128.52586565475588
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.5656196963140847,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2433.221236307949,
+          "peakChange": 4121.121409715034,
+          "peakMm": 128.68125681867417
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 3,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.803921639919281,
+        "firstTarget": 0.19607852399349213,
+        "peakSumError": 0.6078431457281113,
+        "firstChange": 1998.5811129743224,
+        "peakChange": 6173.630704604968,
+        "peakMm": 136.27900886118863
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.47289515593472653,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2643.6669008624626,
+          "peakChange": 4937.387331958371,
+          "peakMm": 119.39569396953343
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.4960762910295661,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2590.9764094327334,
+          "peakChange": 4884.751103153342,
+          "peakMm": 119.4953651413112
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.5192574261244056,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2538.2677292002595,
+          "peakChange": 4832.26359792178,
+          "peakMm": 119.59677558071635
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.542438561219245,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2485.6333027787828,
+          "peakChange": 4779.928163206595,
+          "peakMm": 119.69998347520689
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.5656196963140847,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 2433.221236307949,
+          "peakChange": 4727.748282698617,
+          "peakMm": 119.80505885384625
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 4,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.39215701818466187,
+        "peakSumError": 1.4901161193847656e-8,
+        "firstChange": 1171.069176161411,
+        "peakChange": 2790.88133956262,
+        "peakMm": 64.27785636494896
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.6305268745796353,
+          "firstTarget": 0.5232601680007635,
+          "peakSumError": 0,
+          "firstChange": 1083.2628679292843,
+          "peakChange": 2200.9460138949885,
+          "peakMm": 58.50434211832722
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.661435054706088,
+          "firstTarget": 0.47652096878515204,
+          "peakSumError": 0,
+          "firstChange": 1091.469086123763,
+          "peakChange": 2592.0040423500463,
+          "peakMm": 59.54877075087396
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.6923432348325408,
+          "firstTarget": 0.4297817695695406,
+          "peakSumError": 0,
+          "firstChange": 1100.588735909905,
+          "peakChange": 2979.613676295259,
+          "peakMm": 60.57497777406041
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.7232514149589934,
+          "firstTarget": 0.3830425703539293,
+          "peakSumError": 0,
+          "firstChange": 1112.4491925314155,
+          "peakChange": 3363.749804754997,
+          "peakMm": 64.9963325643727
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.7541595950854462,
+          "firstTarget": 0.33630337113831776,
+          "peakSumError": 0,
+          "firstChange": 1129.0557197615383,
+          "peakChange": 3744.389363532726,
+          "peakMm": 72.59835548807939
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 4,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.1960785835981369,
+        "peakSumError": 0.6078429669141769,
+        "firstChange": 1171.069176161411,
+        "peakChange": 5470.581286093608,
+        "peakMm": 104.71858589067986
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.6305268745796353,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1083.2628679292843,
+          "peakChange": 3562.5641644369252,
+          "peakMm": 118.2563156344533
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.661435054706088,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1091.469086123763,
+          "peakChange": 3472.85896388902,
+          "peakMm": 117.97517314612124
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.6923432348325408,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1100.588735909905,
+          "peakChange": 3482.4502395191357,
+          "peakMm": 117.69385294817837
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.7232514149589934,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1112.4491925314155,
+          "peakChange": 3508.9645688895876,
+          "peakMm": 117.41238843969518
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.7541595950854462,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1129.0557197615383,
+          "peakChange": 3536.2029306030217,
+          "peakMm": 117.13084163398857
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 4,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.8039214611053467,
+        "firstTarget": 0.1960785835981369,
+        "peakSumError": 0.6078429669141769,
+        "firstChange": 1171.069176161411,
+        "peakChange": 6103.082813072775,
+        "peakMm": 125.49606294291522
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.6305268745796353,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1083.2628679292843,
+          "peakChange": 4169.9547498517395,
+          "peakMm": 109.4758447846944
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.661435054706088,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1091.469086123763,
+          "peakChange": 4081.9626312042365,
+          "peakMm": 109.85455966459661
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.6923432348325408,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1100.588735909905,
+          "peakChange": 3994.441007456566,
+          "peakMm": 110.23314740877065
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.7232514149589934,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1112.4491925314155,
+          "peakChange": 3907.415802861713,
+          "peakMm": 110.61181957383623
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.7541595950854462,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1129.0557197615383,
+          "peakChange": 3820.9150936748606,
+          "peakMm": 110.99087544510454
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 5,
+      "target": "Idle",
+      "live": {
+        "firstWeight": 0.8039214015007019,
+        "firstTarget": 0.3921569287776947,
+        "peakSumError": 2.9802322387695312e-8,
+        "firstChange": 1741.1145778253895,
+        "peakChange": 3389.7263686648575,
+        "peakMm": 63.988931605923256
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.7881585932245442,
+          "firstTarget": 0.40407521000095437,
+          "peakSumError": 0,
+          "firstChange": 1836.8462015744497,
+          "peakChange": 3324.2843623067265,
+          "peakMm": 62.75144821786907
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.8267938183826101,
+          "firstTarget": 0.34565121098144,
+          "peakSumError": 0,
+          "firstChange": 1602.4456676283146,
+          "peakChange": 3920.9106301652637,
+          "peakMm": 74.4921052608816
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.8654290435406761,
+          "firstTarget": 0.2872272119619258,
+          "peakSumError": 0,
+          "firstChange": 1370.167750321944,
+          "peakChange": 4513.3682060896235,
+          "peakMm": 86.15954217004405
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.9040642686987418,
+          "firstTarget": 0.22880321294241157,
+          "peakSumError": 0,
+          "firstChange": 1144.0129740770378,
+          "peakChange": 5101.567555162337,
+          "peakMm": 97.7511011406569
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.9426994938568077,
+          "firstTarget": 0.17037921392289734,
+          "peakSumError": 0,
+          "firstChange": 932.25315319935,
+          "peakChange": 5685.421714955066,
+          "peakMm": 109.26415645796507
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 5,
+      "target": "Jump",
+      "live": {
+        "firstWeight": 0.8039214015007019,
+        "firstTarget": 0.19607819616794586,
+        "peakSumError": 0.6078431159257889,
+        "firstChange": 1741.1145778253895,
+        "peakChange": 5411.173503933316,
+        "peakMm": 95.33701949948598
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.7881585932245442,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1836.8462015744497,
+          "peakChange": 3439.068394711244,
+          "peakMm": 104.33285309874671
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.8267938183826101,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1602.4456676283146,
+          "peakChange": 3468.4097943978627,
+          "peakMm": 103.43100794666738
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.8654290435406761,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1370.167750321944,
+          "peakChange": 3498.7818893571425,
+          "peakMm": 102.5345475857777
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.9040642686987418,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1144.0129740770378,
+          "peakChange": 3530.1478301322572,
+          "peakMm": 101.6435366731897
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.9426994938568077,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 932.25315319935,
+          "peakChange": 3562.4739673240324,
+          "peakMm": 100.75808775681566
+        }
+      ]
+    },
+    {
+      "source": "draft",
+      "hold": 5,
+      "target": "Dash",
+      "live": {
+        "firstWeight": 0.8039214015007019,
+        "firstTarget": 0.19607819616794586,
+        "peakSumError": 0.6078431159257889,
+        "firstChange": 1741.1145778253895,
+        "peakChange": 6042.05878399431,
+        "peakMm": 116.39912910612875
+      },
+      "trials": [
+        {
+          "a": 0,
+          "firstWeight": 0.7881585932245442,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1836.8462015744497,
+          "peakChange": 3294.073478249598,
+          "peakMm": 96.77775640661545
+        },
+        {
+          "a": 0.25,
+          "firstWeight": 0.8267938183826101,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1602.4456676283146,
+          "peakChange": 3169.491368485453,
+          "peakMm": 96.67904186490748
+        },
+        {
+          "a": 0.5,
+          "firstWeight": 0.8654290435406761,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1370.167750321944,
+          "peakChange": 3046.631032342409,
+          "peakMm": 96.59744130185724
+        },
+        {
+          "a": 0.75,
+          "firstWeight": 0.9040642686987418,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 1144.0129740770378,
+          "peakChange": 2925.6951436612553,
+          "peakMm": 96.5340939674259
+        },
+        {
+          "a": 1,
+          "firstWeight": 0.9426994938568077,
+          "firstTarget": 0.196078431372549,
+          "peakSumError": 0,
+          "firstChange": 932.25315319935,
+          "peakChange": 2806.917491458821,
+          "peakMm": 96.49030883968959
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "task": "ST-22-87",
+  "baseCommit": "344e8e2a793d3b1aebb7f46e3f47f8337c83da2d",
+  "status": "PASS_BOUNDED_READONLY_PREPARATION_EXPORT_REVIEW_BLOCKED",
+  "completedScope": "Explicit11clipmapping/19supportedRNAoptions/source12actionfingerprints/referencecontext/twofreshreadonlyruns",
+  "preflightPacket": {
+    "files": 13,
+    "bytes": 69958,
+    "shaList": "adbc60228f6f2563201f189e5a60c92e737e8f74fdd0e84164553cac43eaf53d"
+  },
+  "OWR": {
+    "root": "root",
+    "worker": "export_worker87",
+    "workerFinalHandoff": false,
+    "workerBlockedBy": "WORKSPACE_AGENT_CREDIT_EXHAUSTED",
+    "independentReview": "NOT_VERIFIED",
+    "completedIndependentReviewers": 0,
+    "rootIsIndependentReviewer": false
+  },
+  "clipMapRows": 11,
+  "selectedProposedFirstExportClips": [
+    "Shoot"
+  ],
+  "proposedProfile": "SHOOT_ONLY_ROUNDTRIP_PROPOSAL",
+  "validatedProposedRnaOptions": [
+    "export_format",
+    "use_selection",
+    "export_cameras",
+    "export_lights",
+    "export_yup",
+    "export_apply",
+    "export_extras",
+    "export_skins",
+    "export_def_bones",
+    "export_all_influences",
+    "export_animations",
+    "export_animation_mode",
+    "export_nla_strips_merged_animation_name",
+    "export_force_sampling",
+    "export_frame_range",
+    "export_frame_step",
+    "export_optimize_animation_size",
+    "export_attributes",
+    "export_materials"
+  ],
+  "actualRnaPropertyCount": 104,
+  "proposedSettingsApplied": false,
+  "fullClipMapApplied": false,
+  "fullRuntimeKaiProfileAccepted": false,
+  "actualExportsSavesPosesActionAssignmentsSelectionMutations": 0,
+  "newModelsOrMedia": 0,
+  "sourceActionDigestsExact86": true,
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "sourceGLBSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "protectedOtherTrackedFiles": 3751,
+  "sourcesCandidateModelsAnimationVfxRuntimePreserved": true,
+  "rootReadOnlyReproductionStableReportsByteExact": 5,
+  "roundtrip": "NOT_RUN",
+  "vertexCorrespondenceSamplingAxisMaterialSocketBehavior": "OPEN_REQUIRES_REVIEW_AND_PREDECLARED_EXPORT",
+  "rootSelfReview": "PASS_BOUNDED_READONLY_SOURCE_RNA_AST_PRESERVATION_AND_REPRODUCTION_ONLY",
+  "canvas": {
+    "boards": 3,
+    "assets": 128,
+    "motionNodes": 203,
+    "newFileReferences": 1,
+    "newMedia": 0
+  },
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "agentRetryReplacementProviderActivationGenerationUncertainJobRetryRefillPurchase": false,
+  "CI": "NOT_ASSERTED",
+  "next": "Independent review of clip map/options/correspondence, then predeclare one separate Shoot GLB draft/roundtrip and full asset/two-room gates before runtime."
+}

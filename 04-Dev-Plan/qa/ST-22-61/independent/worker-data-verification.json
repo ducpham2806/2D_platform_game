@@ -1,0 +1,321 @@
+{
+  "status": "PASS_ALL_WORKER_TAPER_ROWS_RAW_RECURSIVE_REFERENCE_AND_INDEPENDENT_MATH",
+  "stats": {
+    "poseRows": 7728,
+    "metricRows": 7728,
+    "eventRows": 112,
+    "profiles": 52,
+    "seams": 92,
+    "maxRawMarkerErrorM": 1.417856083857923e-13,
+    "maxRawQuaternionComponentError": 1.0375034165122088e-13,
+    "maxClockErrorSeconds": 1.1102230246251565e-16,
+    "maxWeightError": 1.6653345369377348e-15,
+    "maxCarryAlphaError": 2.4424906541753444e-15,
+    "maxRecordedMetricVectorError": 0,
+    "maxRawMarkerVelocityErrorMps": 3.6109555329391644e-11,
+    "maxRawAngularVelocityErrorRadps": 3.616932043854133e-11,
+    "maxReportedProtectedMarkerGapM": 0,
+    "maxActualBaseProtectedMarkerGapM": 0,
+    "boundaryFlagRows": 7728,
+    "continuationNominalFlashRows": 280
+  },
+  "checks": [
+    {
+      "name": "Constant/linear/quadratic vector one-sided second-order fixtures",
+      "ok": true
+    },
+    {
+      "name": "Constant spatial-parent angular velocity with nonidentity quaternion / hemisphere signs",
+      "ok": true
+    },
+    {
+      "name": "Discontinuous anchor position remains separate from finite branch velocity",
+      "ok": true
+    },
+    {
+      "name": "Metric quaternion normalization does not mutate raw pose",
+      "ok": true
+    },
+    {
+      "name": "Invalid diagnostic inputs rejected",
+      "ok": true
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-00"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-01"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-02"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-03"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-04"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-05"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-06"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-07"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-08"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-09"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-10"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-11"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-12"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-13"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-14"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-15"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-16"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-17"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-18"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-19"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-20"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-21"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-22"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-23"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-24"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-25"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-26"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-27"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-28"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-29"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-30"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage grid-31"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-rapid-oldC0"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-rapid-constant"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-rapid-taper1"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-rapid-taper3"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-equal-oldC0"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-equal-constant"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-equal-taper1"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-equal-taper3"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-gap-oldC0"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-gap-constant"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-gap-taper1"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-gap-taper3"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-end-tie-oldC0"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-end-tie-constant"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-end-tie-taper1"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-end-tie-taper3"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-fire-tie-oldC0"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-fire-tie-constant"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-fire-tie-taper1"
+    },
+    {
+      "ok": true,
+      "name": "Independent finite profile plan / seam coverage fixture-fire-tie-taper3"
+    },
+    {
+      "ok": true,
+      "name": "All pose rows raw GLB/recursive carry/clock/native weights/visibility/flash semantics verified"
+    },
+    {
+      "ok": true,
+      "name": "All marker/angular finite derivative rows recomputed without Worker math"
+    },
+    {
+      "ok": true,
+      "name": "All conservative key/clock/request/carry boundary labels/distances verified"
+    },
+    {
+      "ok": true,
+      "name": "All ledger rows and profile/seam/h/entity coverage verified"
+    },
+    {
+      "ok": true,
+      "name": "JSON/CSV/archive/source hashes consistent"
+    }
+  ],
+  "inputs": {
+    "auditSha256": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+    "recipeSha256": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+    "helperSha256": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+    "posesRawSha256": "93679ee5d678ec126b59ce583a824bea0cdaaa9d7273ededebf334eb83dce209",
+    "posesGzipSha256": "0c2f5f1dd83d6b6b09d757b605726ac010c74c8f74b93187f5f2c4ea3dbdc3a3",
+    "metricsRawSha256": "2e7f53054efd47b2a3821f64088669681c8bf02330e4946098c1a4f9c92e3615",
+    "metricsGzipSha256": "f112b8fc43f1fb621a460d5fd177f0f1981fc31f83e62bea2c6dad0bc28331ec",
+    "eventSha256": "236783f577f85e22402f9d653f2f5cc0a4f451865ad3e6d03d0247b782884f6b"
+  },
+  "protectedBefore": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "protectedAfter": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "limits": [
+    "Raw GLB positions/local quaternion values independently verified before using recorded poses to test diagnostic equations",
+    "Spatial angular velocity uses normalized copies in parent coordinates; raw pose is unchanged",
+    "Potential boundary flags include inactive-weight keys and nominal catch-up-end markers even when clock rate1; not assertions of active derivative breaks",
+    "Old-anchor continuation flash is nominal/hypothetical; actor visibility and flash_semantics prevent treating it as an active old effect",
+    "Finite h numerical agreement is implementation evidence, not C1 limits, natural motion, art, contact, runtime or G1 acceptance"
+  ]
+}

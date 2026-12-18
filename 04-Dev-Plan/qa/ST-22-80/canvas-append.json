@@ -1,0 +1,11 @@
+{
+  "board": "kai-motion-library",
+  "oldNodes": 192,
+  "newNodes": 193,
+  "addedNodeIds": [
+    "unit-k-dcc80-qa"
+  ],
+  "assetsUnchanged": 127,
+  "newMediaOrModel": false,
+  "oldLayoutViewportEdgesIndexJobsUnchanged": true
+}

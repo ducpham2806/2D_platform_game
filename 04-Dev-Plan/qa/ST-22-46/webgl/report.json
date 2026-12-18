@@ -1,0 +1,308 @@
+{
+  "scope": "Recovered motion library: standalone Three.js r170 WebGL samples; no new animations or runtime acceptance. Independent review pending.",
+  "source": {
+    "sha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+    "bytes": 514152
+  },
+  "errors": [],
+  "samples": [
+    {
+      "clip": "Pose_Check",
+      "time": 0.375,
+      "image": "Pose_Check-active.png",
+      "rendered": {
+        "render": {
+          "frame": 2,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Pose_Check",
+      "time": 1.5,
+      "image": "Pose_Check-end.png",
+      "rendered": {
+        "render": {
+          "frame": 3,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Run",
+      "time": 0.15000000596046448,
+      "image": "Run-active.png",
+      "rendered": {
+        "render": {
+          "frame": 4,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Run",
+      "time": 0.6000000238418579,
+      "image": "Run-end.png",
+      "rendered": {
+        "render": {
+          "frame": 5,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Jump",
+      "time": 0.05833333358168602,
+      "image": "Jump-active.png",
+      "rendered": {
+        "render": {
+          "frame": 6,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Jump",
+      "time": 0.23333333432674408,
+      "image": "Jump-end.png",
+      "rendered": {
+        "render": {
+          "frame": 7,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Dash",
+      "time": 0.05000000074505806,
+      "image": "Dash-active.png",
+      "rendered": {
+        "render": {
+          "frame": 8,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Dash",
+      "time": 0.20000000298023224,
+      "image": "Dash-end.png",
+      "rendered": {
+        "render": {
+          "frame": 9,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "DashToIdle",
+      "time": 0.06666667014360428,
+      "image": "DashToIdle-active.png",
+      "rendered": {
+        "render": {
+          "frame": 10,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "DashToIdle",
+      "time": 0.2666666805744171,
+      "image": "DashToIdle-end.png",
+      "rendered": {
+        "render": {
+          "frame": 11,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Idle",
+      "time": 0.30000001192092896,
+      "image": "Idle-active.png",
+      "rendered": {
+        "render": {
+          "frame": 12,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "Idle",
+      "time": 1.2000000476837158,
+      "image": "Idle-end.png",
+      "rendered": {
+        "render": {
+          "frame": 13,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "DashToFall",
+      "time": 0.05416666716337204,
+      "image": "DashToFall-active.png",
+      "rendered": {
+        "render": {
+          "frame": 14,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "DashToFall",
+      "time": 0.21666666865348816,
+      "image": "DashToFall-end.png",
+      "rendered": {
+        "render": {
+          "frame": 15,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "AirLand",
+      "time": 0.07500000298023224,
+      "image": "AirLand-active.png",
+      "rendered": {
+        "render": {
+          "frame": 16,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    },
+    {
+      "clip": "AirLand",
+      "time": 0.30000001192092896,
+      "image": "AirLand-end.png",
+      "rendered": {
+        "render": {
+          "frame": 17,
+          "calls": 7,
+          "triangles": 3628,
+          "points": 0,
+          "lines": 0
+        },
+        "geometries": 6
+      }
+    }
+  ],
+  "metadata": {
+    "clips": [
+      {
+        "name": "Pose_Check",
+        "duration": 1.5,
+        "tracks": 39
+      },
+      {
+        "name": "Run",
+        "duration": 0.6000000238418579,
+        "tracks": 39
+      },
+      {
+        "name": "Jump",
+        "duration": 0.23333333432674408,
+        "tracks": 39
+      },
+      {
+        "name": "Dash",
+        "duration": 0.20000000298023224,
+        "tracks": 39
+      },
+      {
+        "name": "DashToIdle",
+        "duration": 0.2666666805744171,
+        "tracks": 39
+      },
+      {
+        "name": "Idle",
+        "duration": 1.2000000476837158,
+        "tracks": 39
+      },
+      {
+        "name": "DashToFall",
+        "duration": 0.21666666865348816,
+        "tracks": 39
+      },
+      {
+        "name": "AirLand",
+        "duration": 0.30000001192092896,
+        "tracks": 39
+      }
+    ],
+    "bounds": {
+      "min": [
+        -0.5115385650114339,
+        -2.881346359091982e-7,
+        -0.14699999865439373
+      ],
+      "max": [
+        0.4149999445441815,
+        1.7999999944475118,
+        0.2962288593438509
+      ]
+    },
+    "renderer": "WebKit WebGL"
+  },
+  "status": "PASS"
+}

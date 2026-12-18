@@ -1,0 +1,203 @@
+{
+  "schema": "ST81_PROVENANCE_LOCATOR_FIX_V1",
+  "packageRevision": 2,
+  "severity": "LOW_NAVIGATION_ONLY",
+  "status": "FIXED_MEASUREMENTS_UNCHANGED",
+  "originalFreeze": {
+    "path": "/workspace/work/unit-k-import81-worker/frozen-v1",
+    "shaListSha256": "5ad42351dc5fe0d76dc699a352b13fb1351002f2553ea99e21e42b0b2c1095ce",
+    "manifestSha256": "5c4480ae6607aa9e82475e6634d64a5640922836efbacb6d9942676c7a789764",
+    "preservedByteForByte": true
+  },
+  "correction": {
+    "field": "results/blender-preflight.json/importerDerivation/lines",
+    "old": {
+      "primitiveLoop": 164,
+      "uniqueIndices": 197,
+      "concatenate": 200,
+      "mergeGuard": 285,
+      "bindPose": 305,
+      "verticesAdd": 319,
+      "meshValidate": 502
+    },
+    "new": {
+      "primitiveLoop": 161,
+      "uniqueIndices": 193,
+      "concatenate": 196,
+      "mergeGuard": 285,
+      "bindPose": 305,
+      "verticesAdd": 318,
+      "meshValidate": 502
+    },
+    "reportOnlyThisFieldChanged": true,
+    "locatorMethod": "Resolve each exact stripped statement uniquely in the retained-hash installed mesh.py; primitive processing loop is distinguished by following significant statement prim.num_faces = 0. One-based source lines; ambiguous/missing statement asserts.",
+    "installedMeshPySha256": "809519d2b00ccc17646f9747d4d8de8f518ecedd4d7c4e4ab498fc2f93b69978",
+    "samplerGridMetricsUnmodified": true
+  },
+  "changedSource": {
+    "path": "blender_sample.py",
+    "oldSha256": "43afef954729912839ae47d6a32796f298ba7208d208c04582a9649180791890",
+    "newSha256": "06c76c70e3f1e7378f6e5053cd5ce5f9a6b8a2765b66f75f46579c51e108db4e",
+    "patchSummary": [
+      "Add source_line(statement, following=None) unique exact-text locator helper and importer_lines map.",
+      "Replace hardcoded importerDerivation.lines dictionary with importer_lines.",
+      "No sampling, coordinate, correspondence algorithm, grid, metric, clock or reducer changes."
+    ]
+  },
+  "changedReport": {
+    "path": "results/blender-preflight.json",
+    "oldSha256": "3fdc476def0c6d353ec72a8820d03f8826222c5a4f95057d5f8c242f659d5dc1",
+    "newSha256": "98dd4dae8218d4147928a323272b94db7e9fd218844b3685fc868fefdc993aaf"
+  },
+  "freshRerun": {
+    "resultsScratch": "/workspace/work/unit-k-import81-worker/provenance-fix-run/results",
+    "transientScratch": "/workspace/work/unit-k-import81-worker/provenance-fix-run/transient",
+    "command": [
+      "python3",
+      "/workspace/work/unit-k-import81-worker/package/run.py",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-import81-worker/provenance-fix-run/results",
+      "/workspace/work/unit-k-import81-worker/provenance-fix-run/transient"
+    ],
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "subprocesses": [
+      {
+        "name": "native-preflight",
+        "argv": [
+          "node",
+          "/workspace/work/unit-k-import81-worker/package/native.mjs",
+          "/workspace/work/2D_platform_game",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/results",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/transient",
+          "preflight"
+        ],
+        "exitCode": 0,
+        "elapsedSeconds": 0.17908704499132,
+        "log": "native-preflight.log"
+      },
+      {
+        "name": "blender-preflight",
+        "argv": [
+          "blender",
+          "--background",
+          "--factory-startup",
+          "--disable-autoexec",
+          "--python-exit-code",
+          "1",
+          "--python",
+          "/workspace/work/unit-k-import81-worker/package/blender_sample.py",
+          "--",
+          "/workspace/work/2D_platform_game",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/results",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/transient"
+        ],
+        "exitCode": 0,
+        "elapsedSeconds": 1.5649752690078458,
+        "log": "blender-preflight.log"
+      },
+      {
+        "name": "mandatory-preflight",
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "/workspace/work/unit-k-import81-worker/package/analyze.py",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/results",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/transient",
+          "preflight"
+        ],
+        "exitCode": 0,
+        "elapsedSeconds": 0.18535467301262543,
+        "log": "mandatory-preflight.log"
+      },
+      {
+        "name": "native-sample",
+        "argv": [
+          "node",
+          "/workspace/work/unit-k-import81-worker/package/native.mjs",
+          "/workspace/work/2D_platform_game",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/results",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/transient",
+          "sample"
+        ],
+        "exitCode": 0,
+        "elapsedSeconds": 0.7420456560066668,
+        "log": "native-sample.log"
+      },
+      {
+        "name": "blender-sample",
+        "argv": [
+          "blender",
+          "--background",
+          "--factory-startup",
+          "--disable-autoexec",
+          "--python-exit-code",
+          "1",
+          "--python",
+          "/workspace/work/unit-k-import81-worker/package/blender_sample.py",
+          "--",
+          "/workspace/work/2D_platform_game",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/results",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/transient"
+        ],
+        "exitCode": 0,
+        "elapsedSeconds": 5.706447717006085,
+        "log": "blender-sample.log"
+      },
+      {
+        "name": "metrics-and-plot",
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "/workspace/work/unit-k-import81-worker/package/analyze.py",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/results",
+          "/workspace/work/unit-k-import81-worker/provenance-fix-run/transient",
+          "metrics"
+        ],
+        "exitCode": 0,
+        "elapsedSeconds": 3.2871025330096018,
+        "log": "metrics-and-plot.log"
+      }
+    ],
+    "mandatoryPreflightChecks": 475,
+    "allSourceGuardsUnchanged": true,
+    "guardedFiles": 150,
+    "preservationSha256": "515957ab0c24bc493608cfca8b5bf791c626f4b947970ee00f40de7afdb8890c"
+  },
+  "coreOutputComparisons": [
+    {
+      "path": "results/metrics.jsonl",
+      "byteIdenticalToV1": true,
+      "sha256": "453b3f692f8742f6a0773e2193007947a1804d204273655ba2eb546fc4496315",
+      "bytes": 861878
+    },
+    {
+      "path": "results/summary.json",
+      "byteIdenticalToV1": true,
+      "sha256": "9482b38250e577ce4be9ceb48caa8de9869106bfed17397301109656064c7847",
+      "bytes": 12923
+    },
+    {
+      "path": "results/coverage.json",
+      "byteIdenticalToV1": true,
+      "sha256": "9c71db1a494570ab6fbac6ba23e5981a0a08e447a1a90e56b038a3d16b0a3f66",
+      "bytes": 2048851
+    },
+    {
+      "path": "results/heatmap-table.json",
+      "byteIdenticalToV1": true,
+      "sha256": "8f610068a1bc39c09aab399078442ada0a0a3f59a8c88ddcfad9a80f1b5fc2e5",
+      "bytes": 32319
+    }
+  ],
+  "plotComparison": {
+    "pngByteIdentical": true,
+    "pngSha256": "0563cfc5044c93455b2e49f5e3803375f346de76291e2a1e092b8740bbd1e932",
+    "originalPngSvgAndVisualReceiptRetained": true,
+    "rerunSvgByteIdentical": false,
+    "rerunSvgEqualsAfterGeneratedIdNormalization": true,
+    "note": "Matplotlib SVG generated IDs differ on rerun. Only the corrected Blender preflight report is replaced; original plot artifacts remain frozen unchanged."
+  },
+  "measurementStatus": "MEASURED_DIAGNOSTIC_DRAFT",
+  "humanApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

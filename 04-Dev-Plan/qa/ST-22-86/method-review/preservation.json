@@ -1,0 +1,27 @@
+{
+  "schema": "ST86_METHOD_READ_ONLY_PRESERVATION_V1",
+  "baseCommit": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "protectedManifest": "04-Dev-Plan/qa/ST-22-86/protected-files.json",
+  "protectedManifestSha256": "fe33420d6aebaccaaabc165608e1ffd5cc20d5f34849fe6e00ce04f4127e67b5",
+  "guardedTrackedFilesBeforePlanCommit": 3656,
+  "guardedTrackedFilesAfterPlanCommitRequired": 3657,
+  "allowedRootMutableFiles": [
+    "04-Dev-Plan/00-Bat-dau.md",
+    "04-Dev-Plan/01-Ke-hoach-lam-viec.md",
+    "04-Dev-Plan/06-Nhat-ky-phien.md",
+    "04-Dev-Plan/luu-tru/06-Nhat-ky-phien-luu-tru.md",
+    "05-Assets/prototype-3d/review/kai-unit-k/README.md",
+    "canvas/boards/kai-motion-library.json",
+    "canvas/documents/unit-k-production.md",
+    "game/CONTEXT.md"
+  ],
+  "beforeCanonicalInventorySha256": "f2058849bc424e39a71e39e93d6d8223479d46301e744e8001028018547152bd",
+  "afterCanonicalInventorySha256": "f2058849bc424e39a71e39e93d6d8223479d46301e744e8001028018547152bd",
+  "prospectiveInventoryWithPinnedPlanSha256": "59835e754195ccc6e90a4d9199e455e1e0aab245ff45789f875eab7f594a799a",
+  "changedFiles": [],
+  "unchanged": true,
+  "fullPathAndHashList": "Root protected-files.json already contains the complete 3656-file list; no duplicate baseline is vendored.",
+  "reviewerGitInvoked": false,
+  "reviewerProductWrites": false,
+  "reviewerBpyImportedOrPosed": false
+}

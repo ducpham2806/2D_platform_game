@@ -1,0 +1,28 @@
+{
+  "status": "DRAFT_DIAGNOSTIC_ONLY",
+  "base": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/full-animation-bundle-study/Unit-K-AllClips-SignGuard-draft.glb",
+    "sha256": "fb11fe45e1f27654719b76360c079c16296992657a2cb22e56d42a035d94d930",
+    "bytes": 818980
+  },
+  "source": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend",
+    "sha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+    "bytes": 3942552
+  },
+  "trial": {
+    "path": "04-Dev-Plan/qa/ST-22-98/results.json",
+    "sha256": "cbb8990ed209fef75aece70bb5ec4aac4eeb6671d4ca6838a0251d94bac977c2",
+    "bytes": 101059
+  },
+  "patch": {
+    "path": "04-Dev-Plan/qa/ST-22-99/draft.py",
+    "sha256": "dd69071c13ee268d410c52fe968c3eb2756c87650ef7f7995586577e11d4223c",
+    "bytes": 2714
+  },
+  "output": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/jump-thigh-study/Unit-K-Jump-Thigh-draft.glb",
+    "sha256": "090cb5d8d63c6b529be877ed068d9a8bfd8bd80cc4957b14f58781b1352d083a",
+    "bytes": 818980
+  }
+}

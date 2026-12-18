@@ -1,0 +1,36 @@
+# ST-22-79 · Bàn giao DCC editable import · DRAFT
+
+Nền `56b204cc151545d2e1f489631a60903d85529e4e`. OWR qua `nama-studio-router`: Worker `dcc_worker79`, fresh `dcc_reviewer79` dừng do hết agent credit, root tích hợp/tái lập/check/nhật ký. Không công việc cũ chạy chồng, scratch write sets tách.
+
+[Gói DCC](../../../05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/README.md) có **13 file/2.852.698 byte**: `.blend`,3script, source/tool pins, import/reopen/worker reports,2PNG,README/manifest/SHA. Bản import cho phép tiếp tục chỉnh mesh/deform rig/actions; không khôi phục authoring history/procedural modifiers/IK-control rig/constraints gốc. Đây là **editable imported DRAFT**,0human/art approvals, không GLB production hoặc runtime change; G1 mở.
+
+## Nội dung và giới hạn
+
+- Source Land-Plant GLB `c036e1cf…`891460byte giữ nguyên. Blender4.3.2/bundled glTF importer4.3.47:1rawmesh/6primitives→1modelmesh6832vertices/3626triangles/6materials,13deformbones. Muzzle Empty parent-bone Forearm.R tồn tại, không đủ để duyệt local aim/socket parity.
+- `Icosphere`42vertices/80triangles là custom-shape helper linked cho13bones trong `glTF_not_exported`, collection hide_render/hide_viewport=true. Nó được giữ và tách khỏi model count/render. Hai review cameras tách collection, không mesh/curve/material authoring hoặc rest-apply/repair.
+- 11clip map explicit sang `<clip>_Unit-K Rig`, mỗi action130component Fcurves; fake users và11NLA tracks được giữ. Source39GLTFchannels khác130Fcurves, không lossless claim. File mở frame0/no active action/allNLA muted/matrix_basis identity: imported reference display, không clip Idle hay anatomical neutral/Tpose/bind pose đã xác minh.
+- Scene24fps; active action frame=`seconds×24`, còn imported stash NLA strip start1/actionStart0, không đồng nhất hai clock. Source raw animation extras giữ nguyên trong inventory và custom JSON string: cue/aim/flash/plantTime chỉ metadata, không event dispatch. Historical extras như Fall `landStillMissing=true` không thay inventory hiện tại có Land.
+- Raw/source +Yup/+Zforward qua mapping `(x,y,z)→(x,−z,y)` trở thành Blender+Zup/−Yforward. Matching6832 POSITION ordinals có max component difference **1,5422701835632324µm**. Bound10µm chọn sau đo là sanity diagnostic, không predeclared art/contract tolerance; không exact geometry/coordinate hoặc local bone-axis parity.
+- GLTF LINEAR quaternion/STEP/CUBICSPLINE qua importer thành CONSTANT/LINEAR/BEZIER component curves. **Full curve/event/C0/C1/contact/aim/PBR/roundtrip chưa xác minh cho bản Blender**; chứng minh của source GLB không tự chuyển theo. Không VFX import/lắp hoặc export GLB mới.
+
+## Ảnh và kiểm
+
+[Hai PNG](../../../05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/renders/)1280×800 từ Blender Workbench/material diffuse viewport colors/paint.sl/Standard đã được Worker và root mở. Front thấy đủ đầu/chân/vai/pháo/giáp; hand crop thấy cổ tay sáng/khối tay tối/các khối ngón, còn bóng/che khuất và cố ý cắt thân/cẳng trên. Không đếm ngón, suy lòng/mu tay, anatomy/topology/tỉ lệ/palette/quality hoặc game-light/PBR acceptance. [Root visual record](parent-visual-review.json).
+
+Actual Blender projection kiểm6832/6832model vertices ở front và624/624lower45%Z Forearm.L weight>0,5 band ở hand; toàn vùng Forearm.L842vertices. Đây là heuristic lấy khung, không phân đoạn ngón hoặc occlusion/allpose proof. Workbench có2EGL_BAD_MATCH context-probe warnings trong [raw build log](worker/build-07.log), vẫn exit0 và render hợp lệ; không0warnings/GPU/performance claim.
+
+[Worker receipt](worker/HANDOFF.json): fresh process reopen/snapshot/source read-only PASS,6guard rejects,3script syntax và2ảnh cuối thực mở. Pre-freeze corrections: phân loại helper linked đúng; giữ residual1,542µm thay giả định1µm; camera-only fit sửa ảnh cắt; chặn Python bytecode cache trong packet. Không chỉnh mesh/curve để ép match. [Root tái chạy inspector](parent-reopen-reproduction.json) khớp1report nguyên byte cùng frozen `.blend`,13file không đổi/không `__pycache__`. Không đòi rebuilt `.blend` byte-identical hoặc pixel guarantee xuyên Blender/GPU.
+
+**Independent review: NOT VERIFIED — workspace agent credit blocked.** `dcc_reviewer79` đã tạo [partial technical reports](reviewer-partial/run-3/technical-report.json) nhưng turn kết thúc với lỗi “Your workspace is out of credits”. Không có final visual receipt/stamp/bundle/independent conclusion. [Blocker receipt](reviewer-blocker.json) giữ nguyên lỗi; không refill/purchase hoặc spawn lặp để vượt blocker. Raw18PASS labels là CLI output trước khi agent dừng, không được coi là OWR approval.
+
+Root dùng [partial runner](reviewer-partial/run_review.py) nguyên byte để [kiểm tuần tự](parent-fallback/technical-report.json):18 automated groups PASS/0needs-work trong phạm vi hữu hạn; raw GLB/action/frame/extras/coordinate, saved mesh/rig/helper/NLA/Muzzle,6guards/read-only và render đạt. [Run midpoint/Dash endpoint](parent-fallback/action-smoke.json) làm rig/6832vertices thay đổi hữu hạn; clear/reset/frame0 trả reference digest nguyên. Không fullcurve/event/quality parity. Root là người tích hợp, **không là reviewer độc lập thứ hai**.
+
+[Tái lập fallback](parent-fallback-reproduction.json) khớp4JSON ổn định (inputpins/coordinates/actionsmoke/workerreopen). Technical report chỉ khác field `/render/sha256`; [đối chiếu PNG](parent-report-difference.json) cho metadata Date/RenderTime khác và decodedRGBA giống nhau trong cặp này. Không claimPNG byte-identical hoặc pixel guarantee xuyên renderer. Root đã mở fresh fullbody cùng2ảnh nguồn; không có human/art approval. Hai lần scratch của reviewer trước đó giả định Shoot endpoint phải lệch reference; endpoint đó gần rest nên harness chuyển smoke thứ hai sang Dash. Đây là chỉnh giả định harness, không sửa source/curve hoặc chứng minh mọi action.
+
+[Game checks](game-checks.json):895tests/78files,lint/format/build/assets PASS. Cổng asset runtime kiểm năm GLB cũ, không tự nghiệm thu `.blend` mới. [OhMyGame native](studio-check.txt) beta.5.12/upstream `ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b` kiểm project/preview/canvas đạt;3boards/127assets/192motion nodes, chỉ append2media+3file. [Integration audit](integration-audit.json) ghim642oldfiles/6Git roots, oldassets/nodes/edges/layout/viewport/index/jobs, sourceGLB/78/helper/clip/VFX/runtime/buildconfig và canonicaldoc prefix; giới hạnCONTEXT/start/journal được giữ.
+
+## Tái lập và tiếp tục
+
+Xem [README nguồn](../../../05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/README.md) để build/reopen với state/cache riêng, fresh external output, `--disable-autoexec --python-exit-code 1`. Inspector chỉ đọc savedblend, không ghi packet. Worker/root reports hiện tại ghi kết quả kỹ thuật tách với nhãn pending lịch sử lúc source freeze. Save As một bản làm việc mới trước chỉnh sửa; source GLB vẫn là nguồn kiểm animation và metadata. Gói có `.blend` self-contained; không copy GLB lặp hoặc cài dependency/provider.
+
+[Provider status](provider-status.json): catalog127.0.0.1:43110 curl7/HTTP000; Tripo login/credit/jobs NOT VERIFIED, không activation retry/generation/balance/refill/purchase. Tiếp theo họa sĩ chốt/sửa tay/tỉ lệ theo concept; mọi export ứng viên cần taskID/hash/hợp đồng asset/hai phòng trước runtime. Art/neutral-pose/fullmotion/contact/target/profile/performance/human/G1 còn chờ.

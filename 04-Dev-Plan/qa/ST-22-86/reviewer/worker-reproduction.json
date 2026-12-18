@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "sameFrozenCandidate": true,
+  "independentImplementation": false,
+  "stableOutputs": {
+    "report.json": {
+      "sha256": "920f5d8fc324c36f7c46de3a6110fce503f59c56203f980a389f57f4fa520bb2",
+      "byteExact": true
+    },
+    "bpy.json": {
+      "sha256": "18487caf2134d910a73bbdaa7fe488e2e70a71f85680a44e4dcb1ec34b3d53e2",
+      "byteExact": true
+    },
+    "native.json": {
+      "sha256": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583",
+      "byteExact": true
+    },
+    "pins.json": {
+      "sha256": "574b19aa562524200c44dbf52ccd1254accc711249e7c5ef3aedcf6eb6b13322",
+      "byteExact": true
+    },
+    "preservation.json": {
+      "sha256": "ed9f7ca23b01fe118d998ba6a593728c2c9586936845d7ffe9aa4b3d24c2153a",
+      "byteExact": true
+    }
+  },
+  "commands": [
+    {
+      "name": "reopen",
+      "argv": [
+        "blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-86/worker/reopen_bpy.py",
+        "--",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend",
+        "/workspace/work/unit-k-candidate86-runtime-reviewer/fresh-worker-results/bpy.json",
+        "/workspace/work/unit-k-candidate86-runtime-reviewer/fresh-worker-transient"
+      ],
+      "exitCode": 0,
+      "timedOut": false,
+      "timeoutBoundSeconds": 180,
+      "externalLog": "/workspace/work/unit-k-candidate86-runtime-reviewer/fresh-worker-transient/reopen.log",
+      "candidateShaBeforeAndAfter": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+    },
+    {
+      "name": "native",
+      "argv": [
+        "node",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-86/worker/native.mjs",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/unit-k-candidate86-runtime-reviewer/fresh-worker-results/native.json",
+        "/workspace/work/unit-k-candidate86-runtime-reviewer/fresh-worker-transient",
+        "/workspace/work/unit-k-candidate86-runtime-reviewer/fresh-worker-results/bpy.json"
+      ],
+      "exitCode": 0,
+      "timedOut": false,
+      "timeoutBoundSeconds": 180,
+      "externalLog": "/workspace/work/unit-k-candidate86-runtime-reviewer/fresh-worker-transient/native.log",
+      "candidateShaBeforeAndAfter": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+    }
+  ]
+}

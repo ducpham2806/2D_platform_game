@@ -1,0 +1,113 @@
+{
+  "schema": "ST79_WORKER_SELF_CHECKS_V1",
+  "status": "SELF_VERIFIED_DCC_HANDOFF_FRESH_REVIEW_PENDING",
+  "baseCommit": "56b204cc151545d2e1f489631a60903d85529e4e",
+  "buildExitCode": 0,
+  "reopenFreshProcessExitCode": 0,
+  "sourceSha256Unchanged": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceModelMeshes": 1,
+  "sourceSkinJoints": 13,
+  "blenderDeformBones": 13,
+  "blenderMappedActions": 11,
+  "allMappedActionsFakeUser": true,
+  "allNlaMuted": true,
+  "activeAction": null,
+  "matrixBasisIdentity": true,
+  "importedContentUnchangedBySetup": true,
+  "savedAndReopenedSnapshotExact": true,
+  "coordinateResidualMeters": 1.5422701835632324e-06,
+  "coordinateDiagnosticBoundChosenAfterMeasurement": true,
+  "renderFiles": [
+    "renders/reference-front-DRAFT.png",
+    "renders/reference-left-hand-DRAFT.png"
+  ],
+  "finalImagesActuallyOpened": true,
+  "framing": [
+    {
+      "region": "all model vertices",
+      "vertices": 6832,
+      "insideXY": 6832,
+      "ndcMin": [
+        0.354231059551239,
+        0.045557137578725815
+      ],
+      "ndcMax": [
+        0.645768940448761,
+        0.9545454382896423
+      ],
+      "positiveDepth": true,
+      "notOcclusionOrArtProof": true
+    },
+    {
+      "region": "Forearm.L lower45percentZ weight band",
+      "vertices": 624,
+      "insideXY": 624,
+      "ndcMin": [
+        0.22523093223571777,
+        0.06881069391965866
+      ],
+      "ndcMax": [
+        0.7786766886711121,
+        0.9545454978942871
+      ],
+      "positiveDepth": true,
+      "notOcclusionOrArtProof": true
+    }
+  ],
+  "renderContextWarnings": {
+    "observedEglBadMatchLines": 2,
+    "renderCompletedDespiteContextProbeWarnings": true,
+    "zeroRenderWarningClaim": false,
+    "gpuBackendPerformanceVerified": false
+  },
+  "outputGuards": [
+    {
+      "case": "existing-output",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Fresh output required"
+    },
+    {
+      "case": "repo-contained-output",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Fresh external output required"
+    },
+    {
+      "case": "repo-dotdot-alias",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Fresh external output required"
+    },
+    {
+      "case": "filesystem-root",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Fresh external output required"
+    },
+    {
+      "case": "symlink-ancestor",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "No symlink output or ancestors"
+    },
+    {
+      "case": "bad-source-pin",
+      "status": "PASS_REJECTED_BEFORE_OUTPUT_CREATION",
+      "reason": "Pinned source GLB mismatch"
+    }
+  ],
+  "scriptSyntax": "PASS_3_FILES",
+  "developmentCorrectionsBeforeFreeze": [
+    "Exclude importer Icosphere custom shape helper from model count; retain hidden helper collection.",
+    "Replace overly strict 1micrometer coordinate assumption and inappropriate sorted-pointcloud comparison with measured matching-ordinal residual1.5422701835632324e-6m;10micrometer sanity bound chosen after measurement, not art acceptance.",
+    "Initial landscape orthographic camera cropped head/feet; actual Blender projection fit corrected cameras only and final2renders opened.",
+    "Disable Python bytecode writes before importing packet helper so portable inspector does not create __pycache__ in frozen packet."
+  ],
+  "notVerified": [
+    "Original procedural authoring history/IK controls/constraints",
+    "Anatomical neutral/T-pose/bind pose designation",
+    "Full curve/event, C0/C1/contact/aim, PBR or GLB roundtrip parity",
+    "Art/concept fidelity, anatomy/topology/skin quality",
+    "Runtime promotion, human approval or G1"
+  ],
+  "newGlbExport": false,
+  "providerJobOrPurchase": false,
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

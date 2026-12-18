@@ -1,0 +1,13 @@
+{
+  "status": "PRESERVE_RAW_VITE_LOG",
+  "exactExceptions": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-82/checks/build.txt",
+      "sha256": "31410ee5b8a8764cb354d6c12301cf515025d5d12abe0971beb334e0718ddf0f",
+      "lines": [
+        27
+      ]
+    }
+  ],
+  "allOtherAuthoredDiffCheckRequired": true
+}

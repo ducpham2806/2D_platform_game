@@ -1,0 +1,127 @@
+{
+  "status": "TECHNICAL_PASS_DRAFT_REVIEW_ONLY",
+  "checksPassed": 138,
+  "candidateSha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9",
+  "clips": {
+    "Pose_Check": {
+      "refinedMinimum": {
+        "y": -2.3453721418494056e-05,
+        "time": 0.8142382269685129
+      },
+      "refinementEvaluations": 4791,
+      "maxFootWorldAngleDeg": 4.198430125847201,
+      "maxAnkleXZChangeM": 0.00472626474826206,
+      "sourceFootAbove1mm": {
+        "samples": 1347,
+        "maxFootWorldErrorRad": 0.00042508903162041556,
+        "maxAnkleXZChangeM": 0.00012284458570784916,
+        "maxLocalRotationChangeDeg": 0.020386213418073666
+      },
+      "shinPeakDegS": {
+        "source": 68.57747414968613,
+        "v1": 198.1684242589641,
+        "candidate": 115.94548762850738
+      },
+      "shinFirstIntervalDegS": {
+        "source": 0,
+        "v1": 0,
+        "candidate": 2.647198481909646e-07
+      },
+      "shinLastIntervalDegS": {
+        "source": 10.792590513411126,
+        "v1": 189.59023337527688,
+        "candidate": 1.0454791207277225
+      }
+    },
+    "Jump": {
+      "refinedMinimum": {
+        "y": -9.113462917252185e-05,
+        "time": 0.0024952276683570334
+      },
+      "refinementEvaluations": 100,
+      "maxFootWorldAngleDeg": 2.044430863989918,
+      "maxAnkleXZChangeM": 0.004745074178814574,
+      "sourceFootAbove1mm": {
+        "samples": 804,
+        "maxFootWorldErrorRad": 0.013842922323753214,
+        "maxAnkleXZChangeM": 0.0022355762518490195,
+        "maxLocalRotationChangeDeg": 0.6916169961239967
+      },
+      "shinPeakDegS": {
+        "source": 742.3665798046721,
+        "v1": 1950.8302851463493,
+        "candidate": 769.1868254569603
+      },
+      "shinFirstIntervalDegS": {
+        "source": 157.46042463200124,
+        "v1": 1950.8302851463493,
+        "candidate": 58.953911890575604
+      },
+      "shinLastIntervalDegS": {
+        "source": 0.0005780492204999847,
+        "v1": 0.0003885910199433737,
+        "candidate": 0.0007566281880443754
+      }
+    }
+  },
+  "media": {
+    "status": "PASS_MEDIA_STRUCTURE_AND_TIMELINE",
+    "videos": [
+      {
+        "video": "pose-temporal-comparison.mp4",
+        "sha256": "c2359fc9402ca148e19dc3f37975b2e9e5d326f063c57a99fe5f04a7b421f45f",
+        "decodedFrames": 212,
+        "durationS": 3.533333,
+        "timelineSegments": 2,
+        "allFrameTimesMatchDeclaredRate": true,
+        "width": 960,
+        "height": 540,
+        "fps": "60/1",
+        "codec": "h264"
+      },
+      {
+        "video": "jump-temporal-comparison.mp4",
+        "sha256": "96ba403b649a3ca4b70398e6fc9515a40a10041abb8ff5899ed39cae73289d8d",
+        "decodedFrames": 146,
+        "durationS": 2.433333,
+        "timelineSegments": 2,
+        "allFrameTimesMatchDeclaredRate": true,
+        "width": 960,
+        "height": 540,
+        "fps": "60/1",
+        "codec": "h264"
+      }
+    ],
+    "decodedFrameCrosscheck": {
+      "video": "jump-temporal-comparison.mp4",
+      "frame": 77,
+      "sourceTimeS": 0.016666666666666666,
+      "view": "side",
+      "rate": 0.25,
+      "reference": "sequence/jump-takeoff-06.png",
+      "method": "Luma SSIM over rendered scene crop excluding captions/rate overlay. Encoded frame matches separately rendered declared time more closely than both adjacent sequence timestamps; lossy encode is not pixel-equal.",
+      "crop": "960x380 at0,80",
+      "ssim": 0.986397,
+      "adjacentReferenceScores": [
+        {
+          "reference": "sequence/jump-takeoff-05.png",
+          "ssim": 0.883776
+        },
+        {
+          "reference": "sequence/jump-takeoff-07.png",
+          "ssim": 0.844883
+        }
+      ]
+    },
+    "limits": [
+      "Frame mapping validated against timeline plus one decoded scene cross-check. This does not prove every encoded pixel or constitute continuous-video human review.",
+      "Contact sheets and individual frames are sampled visual evidence."
+    ]
+  },
+  "limits": [
+    "Finite sampling is not an analytic extrema or acceleration bound",
+    "No artistic smoothness threshold is inferred from speed; compare measured values and inspect media",
+    "Foot-world orientation and ankle-XZ deviations are measured; any relaxation from v1 constraints needs explicit recorded scope",
+    "Unchanged clips retain prior source floor dips; no new Fall/Land/Shoot, runtime or G1 approval"
+  ]
+}

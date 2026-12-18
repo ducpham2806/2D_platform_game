@@ -1,0 +1,30 @@
+# Fresh runtime verdict
+
+**PASS_BOUNDED_MEASURED_COUNTERFACTUAL_DRAFT**, with no blocking findings. This verdict concerns the frozen experiment implementation, independently reproduced metrics and preservation controls. It is separate from the plan-only `METHOD_ONLY_READY_WITH_REQUIREMENTS` receipt and from root reproduction. Art/runtime/G1 remain unaccepted.
+
+The reviewer independently ran the frozen Worker CLI (both subprocesses exit0). Its five stable output files exactly matched the frozen packet. The baseline native Nactual and original B0 complete coordinate digests, fixed3934 and Muzzle match ST82; rollback B2 exactly matches all6832 B0 coordinates and Muzzle.
+
+The fresh reducer uses `math.dist` and `math.fsum`, imports no Worker reducer, and reads all four fresh6832-vertex streams. All max/RMS/squared sums/max components, witnesses, exact ties, fixed3934 vectors, Muzzle deltas/norms and displacement algebra match the Worker report exactly in this run. The comparison budget is32 binary64 epsilons times the result magnitude, exclusively a numeric rounding allowance; it is not a geometric or art acceptance tolerance. No difference consumed that budget.
+
+| Effect | Vertex max, m | Vertex RMS, m | Lowest max ordinal / ties |
+|---|---:|---:|---|
+| B0−N |0.04015768275001159|0.005198420147710051|3934 /3934,3935,3936|
+| B1−N |2.799628085685146e−7|1.0779564288192081e−7|3879 /3879,3880,3881|
+| B1−B0 |0.04015765131062678|0.005198414813074639|3934 /3934,3935,3936|
+| B2−B0 |0|0|0 / all6832|
+
+The first three witnesses are primitive1, local1776/1721/1776 respectively. Muzzle-origin norms are0.03800883090601666m baseline,2.1488285503878597e−7m residual,0.03800863406104249m response and0 rollback. All-vertex and Muzzle reconstruction residuals for `B1−N=(B0−N)+(B1−B0)` are exactly0. These are measured descriptions, not a predeclared quality threshold.
+
+New reviewer-owned scripts import no Worker or prior reviewer module. The native probe loads a fresh owned GLTFLoader r170 scene, uses one mixer/Shoot action with weight1/LoopOnce/clamp, updates world/skeletons and reads actual `getVertexPosition`. The Bpy probe independently executes original/copy/original with NLA muted, basis/frame reset and depsgraph update; changes only the same8 scalar curves' handles in one owned copy. Both scripts stream all6832 coordinates into full digests, and retain only the six predeclared selected ordinals plus Muzzle. Full coordinate digests and those selected coordinates/Muzzle agree exactly with fresh Worker N/B0/B1/B2. Selected-point corroboration is not misreported as an independent stored full-array reducer: complete arrays come from the frozen Worker; the reviewer backend scripts independently corroborate complete digests.
+
+The independent bounded stdlib raw GLB decoder confirms Shoot animation8, Arm.R channel10/node3/output426 and Forearm.R channel13/node2/output429, common input414. Each has8 finite strictly increasing key times,24 quaternion tuples,16 exactly zero incoming/outgoing4D tangents:32zero tuples total. It also verifies raw native position/joint/weight/index hashes and material/primitive correspondence. The Worker repeats the immutable data-only importer/VNode PHASE1 script before intervention and reproduces its static JSON exactly. That mapping execution is reused-module evidence. The new audit separately checks all64 F32 saved co against static mapped values/frames and all+1 signs, and the installed importer statements/hashes establish the reviewed operation chain.
+
+The symbolic tangent formula is `Q(x,y,z,w)=(w,x,−z,y)` followed by `conjugate(editbone_rot) @ ((rotation_after @ Q(v)) @ rotation_before)`. A signed permutation and fixed left/right Hamilton products are real4D linear. The installed importer has that left-associative order and no tangent normalization in the proposed map. Float32 mathutils rounding is distinct from symbolic linearity. Because all source derivatives are zero, direct own-key handle ordinates implement this case; no general nonzero-derivative evaluator was executed or claimed.
+
+All64 requested handle pairs are independently reconstructed from saved-frame thirds, own existing keyY and own-co unused endpoints. Their stored F32 values, rounding errors, FREE types and retained BEZIER match the packet and own probe exactly. Complete target snapshots differ only in handle coordinates/types. Every co is unchanged including F32 bytes;122other copied curves and11original actions are exact. Worker RNA coverage includes writable noncollection fields plus explicit custom/group/curve/key/sample/modifier collections, excludes computed/read-only fields, and identifies struct references by identity. It is not a generic serializer of every possible nested RNA tree. Own Bpy snapshots include pose markers and confirm all11 concrete actions have no markers, asset/animation data, modifiers, sampled points, libraries or overrides. Own cleanup checks all Bpy ID collections, original actions and exact opening action/influence/blend/NLA/frame/basis state. The copied action is removed and every evaluated mesh cleared.
+
+The actual sample's source bracket is[0,0.12999999523162842]s and saved bracket[0,3.119999885559082]frames. `u_source=0.6787330925305597`, `u_Bpy=0.6787330925305596`; these differ. Float32 handle X rounding is retained. This is the predeclared normalized-segment source-zero policy, not an exact common-source-time/full-curve parity result.
+
+All177 critical source/old QA81–83/immutable plan/method/static/frozen Worker files are unchanged from before the reviewer's first Worker CLI through its final checks; the portable audit also checks them around its own probes. Root's separate3515 tracked-source guard and game/docs checks are not claimed as reviewer work.
+
+One combined two-channel intervention at one clock does not isolate each channel, prove all residual causes, historical ST79 source identity or whole importer correctness. No persisted candidate exists. Nonzero derivatives, whole curve/C1/contact/aim/axis/hit/range/PBR/neutral/roundtrip/runtime/performance/art/human/G1 are unverified. Human/art approvals0; G1 open.

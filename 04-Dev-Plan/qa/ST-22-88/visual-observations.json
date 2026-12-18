@@ -1,0 +1,28 @@
+{
+  "status": "ROOT_TECHNICAL_OBSERVATION_DRAFT_NO_ART_APPROVAL",
+  "inspectedActualFiles": [
+    "captures/reference-zero.png",
+    "captures/explicit84-clock.png"
+  ],
+  "scene": "Original GLB Shoot on left, one exported diagnostic Shoot on right; both loaded by actual Three170. Original reference is not the Blender candidate and two translated models have perspective differences.",
+  "observations": [
+    "Both full characters are visible without apparent viewport clipping in the two stills.",
+    "At zero, the arm/cannon hangs down on both characters; no pixelwise equality or geometry/pose acceptance is inferred.",
+    "At explicit84 clock0.08823529879252116s, the right diagnostic cannon is visibly raised differently from the original reference. Numerical candidate-vs-export parity comes from raw vertex/Muzzle measurements, not these reference images."
+  ],
+  "capturedTimesAreNotWorstCaseProof": true,
+  "worstRow03NotCaptured": true,
+  "independentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "notVerified": [
+    "fullcurve",
+    "C1",
+    "target aim",
+    "socket direction",
+    "contact",
+    "PBR quality",
+    "performance",
+    "runtime gameplay acceptance"
+  ]
+}

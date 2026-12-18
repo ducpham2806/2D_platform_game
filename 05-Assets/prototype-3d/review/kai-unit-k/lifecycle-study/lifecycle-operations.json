@@ -1,0 +1,7433 @@
+[
+  {
+    "fixtureId": "default-unchanged",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.008333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 2,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.016666666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 3,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.025,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.03333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 5,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.041666666666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.049999999999999996,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 7,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.05833333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.06666666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 9,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.075,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 10,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.08333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 11,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.09166666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 12,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.09999999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 13,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.10833333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 14,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.11666666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 15,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.12499999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 16,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.13333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 17,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.14166666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 18,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.15,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 19,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.15833333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 20,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.16666666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 21,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.175,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 22,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.18333333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 23,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.19166666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 24,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.19999999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 25,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.20833333333333331,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 26,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.21666666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 27,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.22499999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 28,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 29,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.24166666666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 30,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.24999999999999997,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 31,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2583333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 32,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.26666666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 33,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.275,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 34,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2833333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 35,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.29166666666666674,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 36,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3000000000000001,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 37,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.30833333333333346,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 38,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3166666666666668,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 39,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3250000000000002,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 40,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.33333333333333354,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 41,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3416666666666669,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 42,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.35000000000000026,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 43,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3583333333333336,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 44,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.366666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 45,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.37500000000000033,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 46,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3833333333333337,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 47,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.39166666666666705,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 48,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4000000000000004,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 49,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.40833333333333377,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 50,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.41666666666666713,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 51,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4250000000000005,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 52,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.43333333333333385,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 53,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4416666666666672,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 54,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.45000000000000057,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 55,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4583333333333339,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 56,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4666666666666673,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 57,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.47500000000000064,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 58,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.483333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 59,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.49166666666666736,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 60,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5000000000000007,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 61,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.508333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 62,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5166666666666673,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 63,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5250000000000006,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 64,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5333333333333339,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 65,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5416666666666672,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 66,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5500000000000005,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 67,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5583333333333338,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 68,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5666666666666671,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 69,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5750000000000004,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 70,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5833333333333337,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 71,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.591666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 72,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6000000000000003,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 73,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6083333333333336,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 74,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6166666666666669,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 75,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6250000000000002,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 76,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6333333333333335,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 77,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6416666666666668,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 78,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6500000000000001,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 79,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6583333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 80,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6666666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 81,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.675,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 82,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6833333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 83,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6916666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 84,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 85,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7083333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 86,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7166666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 87,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7249999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 88,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7333333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 89,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7416666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 90,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7499999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 91,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7583333333333331,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 92,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7666666666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 93,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7749999999999997,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 94,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.783333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 95,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7916666666666663,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 96,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7999999999999996,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 97,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8083333333333329,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 98,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8166666666666662,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 99,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8249999999999995,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 100,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8333333333333328,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 101,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8416666666666661,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 102,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8499999999999994,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 103,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8583333333333327,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 104,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.866666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 105,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8749999999999993,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 106,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8833333333333326,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 107,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8916666666666659,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 108,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8999999999999992,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 109,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9083333333333325,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 110,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9166666666666659,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 111,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9249999999999992,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 112,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9333333333333325,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 113,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9416666666666658,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 114,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9499999999999991,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 115,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9583333333333324,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 116,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9666666666666657,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 117,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.974999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 118,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9833333333333323,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 119,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9916666666666656,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 120,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9999999999999989,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 121,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0083333333333322,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 122,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0166666666666655,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 123,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0249999999999988,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 124,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.033333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 125,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0416666666666654,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 126,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0499999999999987,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 127,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.058333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 128,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0666666666666653,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 129,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0749999999999986,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 130,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.083333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 131,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0916666666666652,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 132,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0999999999999985,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 133,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1083333333333318,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 134,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1166666666666651,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 135,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1249999999999984,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 136,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1333333333333317,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 137,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.141666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 138,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1499999999999984,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 139,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1583333333333317,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 140,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.166666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 141,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1749999999999983,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 142,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1833333333333316,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 143,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1916666666666649,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 144,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1999999999999982,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 145,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2083333333333315,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 146,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2166666666666648,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 147,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.224999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 148,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2333333333333314,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 149,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2416666666666647,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 150,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.249999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 151,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2583333333333313,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 152,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2666666666666646,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 153,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.274999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 154,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2833333333333312,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 155,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2916666666666645,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 156,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2999999999999978,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 157,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3083333333333311,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 158,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3166666666666644,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 159,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3249999999999977,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 160,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.333333333333331,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 161,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3416666666666643,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 162,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3499999999999976,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 163,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.358333333333331,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 164,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3666666666666643,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 165,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3749999999999976,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 166,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3833333333333309,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 167,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3916666666666642,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 168,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3999999999999975,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 169,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3999999999999975,
+    "error": null
+  },
+  {
+    "fixtureId": "default-unchanged",
+    "index": 170,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 1,
+    "timeSeconds": 1.3999999999999975,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.09000000000000001,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.09000000000000001,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.1,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.1,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.1,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.1,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.30000000000000004,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-before-first",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.45999999999999996,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.45999999999999996,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.47,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.47,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.47,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.47,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.6699999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-carry",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.6094791666666667,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6094791666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.6194791666666667,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.6194791666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.6194791666666667,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.6194791666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.8194791666666668,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-before",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.61,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.61,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.62,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.62,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.8200000000000001,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-exact",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.6105208333333333,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6105208333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.6205208333333333,
+    "returnedEvents": [
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.6205208333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.6205208333333333,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.6205208333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.8205208333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-fire-after",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.6433333333333333,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6433333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.6533333333333333,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.6533333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.6533333333333333,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.6533333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.8533333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-flash",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 1,
+    "method": "advance",
+    "argument": 1.49,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.49,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 1.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1.5,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 1.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1.5,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1.7,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-after-end",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "default-cancel-priority",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-priority",
+    "index": 1,
+    "method": "cancelAt",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-priority",
+    "index": 2,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1.12,
+    "error": null
+  },
+  {
+    "fixtureId": "default-cancel-priority",
+    "index": 3,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 1,
+    "timeSeconds": 1.12,
+    "error": null
+  },
+  {
+    "fixtureId": "default-advance-priority",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-advance-priority",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-advance-priority",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.62,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-advance-priority",
+    "index": 3,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1.12,
+    "error": null
+  },
+  {
+    "fixtureId": "default-advance-priority",
+    "index": 4,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 1,
+    "timeSeconds": 1.12,
+    "error": null
+  },
+  {
+    "fixtureId": "default-reset-pending",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-reset-pending",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.6194791666666667,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6194791666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "default-reset-pending",
+    "index": 2,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-reset-pending",
+    "index": 3,
+    "method": "advance",
+    "argument": 0.62,
+    "returnedEvents": [
+      {
+        "id": "A",
+        "timeSeconds": 0.42,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      },
+      {
+        "id": "B",
+        "timeSeconds": 0.62,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-reset-pending",
+    "index": 4,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-reset-pending",
+    "index": 5,
+    "method": "cancelAt",
+    "argument": 0.62,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-reset-pending",
+    "index": 6,
+    "method": "reset",
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-reset-pending",
+    "index": 7,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.62,
+    "error": null
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 1,
+    "method": "advance",
+    "argument": -1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": "Error: Expected finite nonnegative delta"
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 2,
+    "method": "advance",
+    "argument": null,
+    "expectedError": true,
+    "argumentSpecial": "Infinity",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": "Error: Expected finite nonnegative delta"
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": -1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": "Error: Expected finite monotonic time"
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": null
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 5,
+    "method": "cancelAt",
+    "argument": 0.1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": "Error: Expected finite monotonic time"
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 6,
+    "method": "reset",
+    "expectedGeneration": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "expectedGeneration": 2,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "default-invalid-atomic",
+    "index": 8,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.008333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 2,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.016666666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 3,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.025,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.03333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 5,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.041666666666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.049999999999999996,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 7,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.05833333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.06666666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 9,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.075,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 10,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.08333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 11,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.09166666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 12,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.09999999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 13,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.10833333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 14,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.11666666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 15,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.12499999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 16,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.13333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 17,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.14166666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 18,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.15,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 19,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.15833333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 20,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.16666666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 21,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.175,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 22,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.18333333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 23,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.19166666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 24,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.19999999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 25,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.20833333333333331,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 26,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.21666666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 27,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.22499999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 28,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 29,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.24166666666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 30,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.24999999999999997,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 31,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2583333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 32,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.26666666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 33,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.275,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 34,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2833333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 35,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.29166666666666674,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 36,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3000000000000001,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 37,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.30833333333333346,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 38,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3166666666666668,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 39,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3250000000000002,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 40,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.33333333333333354,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 41,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3416666666666669,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 42,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.35000000000000026,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 43,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3583333333333336,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 44,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.366666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 45,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.37500000000000033,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 46,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.3833333333333337,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 47,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.39166666666666705,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 48,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4000000000000004,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 49,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.40833333333333377,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 50,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.41666666666666713,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 51,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4250000000000005,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 52,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.43333333333333385,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 53,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4416666666666672,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 54,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.45000000000000057,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 55,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4583333333333339,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 56,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4666666666666673,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 57,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.47500000000000064,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 58,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.483333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 59,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.49166666666666736,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 60,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5000000000000007,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 61,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.508333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 62,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5166666666666673,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 63,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5250000000000006,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 64,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5333333333333339,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 65,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5416666666666672,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 66,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5500000000000005,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 67,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5583333333333338,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 68,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5666666666666671,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 69,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5750000000000004,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 70,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5833333333333337,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 71,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.591666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 72,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6000000000000003,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 73,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6083333333333336,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 74,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6166666666666669,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 75,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6250000000000002,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 76,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6333333333333335,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 77,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6416666666666668,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 78,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6500000000000001,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 79,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6583333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 80,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6666666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 81,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.675,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 82,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6833333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 83,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.6916666666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 84,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 85,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7083333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 86,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7166666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 87,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7249999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 88,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7333333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 89,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7416666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 90,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7499999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 91,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7583333333333331,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 92,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7666666666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 93,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7749999999999997,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 94,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.783333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 95,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7916666666666663,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 96,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.7999999999999996,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 97,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8083333333333329,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 98,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8166666666666662,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 99,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8249999999999995,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 100,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8333333333333328,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 101,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8416666666666661,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 102,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8499999999999994,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 103,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8583333333333327,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 104,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.866666666666666,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 105,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8749999999999993,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 106,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8833333333333326,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 107,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8916666666666659,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 108,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.8999999999999992,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 109,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9083333333333325,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 110,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9166666666666659,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 111,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9249999999999992,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 112,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9333333333333325,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 113,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9416666666666658,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 114,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9499999999999991,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 115,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9583333333333324,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 116,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9666666666666657,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 117,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.974999999999999,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 118,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9833333333333323,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 119,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9916666666666656,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 120,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.9999999999999989,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 121,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0083333333333322,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 122,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0166666666666655,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 123,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0249999999999988,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 124,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.033333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 125,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0416666666666654,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 126,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0499999999999987,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 127,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.058333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 128,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0666666666666653,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 129,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0749999999999986,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 130,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.083333333333332,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 131,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0916666666666652,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 132,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.0999999999999985,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 133,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1083333333333318,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 134,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1166666666666651,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 135,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1249999999999984,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 136,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1333333333333317,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 137,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.141666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 138,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1499999999999984,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 139,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1583333333333317,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 140,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.166666666666665,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 141,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1749999999999983,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 142,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1833333333333316,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 143,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1916666666666649,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 144,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.1999999999999982,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 145,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2083333333333315,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 146,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2166666666666648,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 147,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.224999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 148,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2333333333333314,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 149,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2416666666666647,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 150,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.249999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 151,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2583333333333313,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 152,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2666666666666646,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 153,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.274999999999998,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 154,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2833333333333312,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 155,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2916666666666645,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 156,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.2999999999999978,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 157,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3083333333333311,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 158,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3166666666666644,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 159,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3249999999999977,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 160,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.333333333333331,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 161,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3416666666666643,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 162,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3499999999999976,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 163,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.358333333333331,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 164,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3666666666666643,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 165,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3749999999999976,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 166,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3833333333333309,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 167,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3916666666666642,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 168,
+    "method": "advance",
+    "argument": 0.008333333333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3999999999999975,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 169,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.3999999999999975,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-unchanged",
+    "index": 170,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 1,
+    "timeSeconds": 1.3999999999999975,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.09000000000000001,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.09000000000000001,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.1,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.1,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.1,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.1,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.30000000000000004,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-before-first",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.33999999999999997,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.33999999999999997,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.35,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.35,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.35,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.35,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.55,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-carry",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.48947916666666663,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.48947916666666663,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.49947916666666664,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.49947916666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.49947916666666664,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.49947916666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.6994791666666667,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-before",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.49,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.49,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.7,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-exact",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.4905208333333333,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.4905208333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.5005208333333333,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.5005208333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.5005208333333333,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.5005208333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.7005208333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-fire-after",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.5233333333333333,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5233333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.5333333333333333,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.5333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 0.5333333333333333,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.5333333333333333,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.7333333333333334,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-flash",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 1,
+    "method": "advance",
+    "argument": 1.49,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 1.49,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 1.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": 1.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1.7,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 5,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 6,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 8,
+    "method": "advance",
+    "argument": 0.1,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 9,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 10,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 11,
+    "method": "advance",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 12,
+    "method": "cancelAt",
+    "argument": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-after-end",
+    "index": 13,
+    "method": "reset",
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Lifecycle session disposed"
+  },
+  {
+    "fixtureId": "rapid-cancel-priority",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-priority",
+    "index": 1,
+    "method": "cancelAt",
+    "argument": 0.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-priority",
+    "index": 2,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-cancel-priority",
+    "index": 3,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 1,
+    "timeSeconds": 1,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-advance-priority",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-advance-priority",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-advance-priority",
+    "index": 2,
+    "method": "cancelAt",
+    "argument": 0.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-advance-priority",
+    "index": 3,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [],
+    "state": "cancelled",
+    "generation": 1,
+    "timeSeconds": 1,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-advance-priority",
+    "index": 4,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 1,
+    "timeSeconds": 1,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-reset-pending",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-reset-pending",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.49947916666666664,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.49947916666666664,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-reset-pending",
+    "index": 2,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-reset-pending",
+    "index": 3,
+    "method": "advance",
+    "argument": 0.5,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-reset-pending",
+    "index": 4,
+    "method": "advance",
+    "argument": 0,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-reset-pending",
+    "index": 5,
+    "method": "cancelAt",
+    "argument": 0.5,
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-reset-pending",
+    "index": 6,
+    "method": "reset",
+    "expectedGeneration": 1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-reset-pending",
+    "index": 7,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 2,
+    "timeSeconds": 0.5,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 1,
+    "method": "advance",
+    "argument": -1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": "Error: Expected finite nonnegative delta"
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 2,
+    "method": "advance",
+    "argument": null,
+    "expectedError": true,
+    "argumentSpecial": "Infinity",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": "Error: Expected finite nonnegative delta"
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 3,
+    "method": "cancelAt",
+    "argument": -1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": "Error: Expected finite monotonic time"
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 4,
+    "method": "advance",
+    "argument": 0.2,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 5,
+    "method": "cancelAt",
+    "argument": 0.1,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": "Error: Expected finite monotonic time"
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 6,
+    "method": "reset",
+    "expectedGeneration": 0,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 7,
+    "method": "advance",
+    "argument": 0,
+    "expectedGeneration": 2,
+    "expectedError": true,
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": "Error: Stale lifecycle generation"
+  },
+  {
+    "fixtureId": "rapid-invalid-atomic",
+    "index": 8,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 1,
+    "timeSeconds": 0.2,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 0,
+    "method": "inspect",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 1,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 1
+      }
+    ],
+    "state": "active",
+    "generation": 1,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 2,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 3,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 2
+      }
+    ],
+    "state": "active",
+    "generation": 2,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 4,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 3,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 5,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 3
+      }
+    ],
+    "state": "active",
+    "generation": 3,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 6,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 4,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 7,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 4
+      }
+    ],
+    "state": "active",
+    "generation": 4,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 8,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 5,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 9,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 5
+      }
+    ],
+    "state": "active",
+    "generation": 5,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 10,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 6,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 11,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 6
+      }
+    ],
+    "state": "active",
+    "generation": 6,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 12,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 7,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 13,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 7
+      }
+    ],
+    "state": "active",
+    "generation": 7,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 14,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 8,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 15,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 8
+      }
+    ],
+    "state": "active",
+    "generation": 8,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 16,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 9,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 17,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 9
+      }
+    ],
+    "state": "active",
+    "generation": 9,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 18,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 10,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 19,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 10
+      }
+    ],
+    "state": "active",
+    "generation": 10,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 20,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 11,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 21,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 11
+      }
+    ],
+    "state": "active",
+    "generation": 11,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 22,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 12,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 23,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 12
+      }
+    ],
+    "state": "active",
+    "generation": 12,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 24,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 13,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 25,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 13
+      }
+    ],
+    "state": "active",
+    "generation": 13,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 26,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 14,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 27,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 14
+      }
+    ],
+    "state": "active",
+    "generation": 14,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 28,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 15,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 29,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 15
+      }
+    ],
+    "state": "active",
+    "generation": 15,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 30,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 16,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 31,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 16
+      }
+    ],
+    "state": "active",
+    "generation": 16,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 32,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 17,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 33,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 17
+      }
+    ],
+    "state": "active",
+    "generation": 17,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 34,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 18,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 35,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 18
+      }
+    ],
+    "state": "active",
+    "generation": 18,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 36,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 19,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 37,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 19
+      }
+    ],
+    "state": "active",
+    "generation": 19,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 38,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 20,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 39,
+    "method": "advance",
+    "argument": 0.535,
+    "returnedEvents": [
+      {
+        "id": "C",
+        "timeSeconds": 0.5,
+        "status": "scheduled",
+        "reason": null,
+        "generation": 20
+      }
+    ],
+    "state": "active",
+    "generation": 20,
+    "timeSeconds": 0.535,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 40,
+    "method": "reset",
+    "returnedEvents": [],
+    "state": "active",
+    "generation": 21,
+    "timeSeconds": 0,
+    "error": null
+  },
+  {
+    "fixtureId": "rapid-20-epochs",
+    "index": 41,
+    "method": "dispose",
+    "returnedEvents": [],
+    "state": "disposed",
+    "generation": 21,
+    "timeSeconds": 0,
+    "error": null
+  }
+]

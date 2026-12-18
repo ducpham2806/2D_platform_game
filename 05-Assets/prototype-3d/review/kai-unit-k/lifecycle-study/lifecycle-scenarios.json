@@ -1,0 +1,175 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "sourceRelative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "coordinatorHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs",
+  "coordinatorHelperSha256": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+  "clockHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs",
+  "clockHelperSha256": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+  "overlayHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs",
+  "overlayHelperSha256": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+  "shootEventsRelative": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json",
+  "shootEventsSha256": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+  "vfxRelative": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+  "vfxSha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+  "sourceClip": "Fall",
+  "targetClip": "Land",
+  "shootClip": "Shoot",
+  "sourcePhasesSeconds": [
+    0,
+    0.6
+  ],
+  "fadeDurationsSeconds": [
+    0.12,
+    0.36
+  ],
+  "requestPairsSeconds": [
+    [
+      0.24,
+      0.44
+    ],
+    [
+      0.54,
+      0.72
+    ]
+  ],
+  "bridgeDurationsSeconds": [
+    0.12
+  ],
+  "policy": "restart",
+  "envelope": "quintic",
+  "retiming": true,
+  "overlayMode": "right-arm",
+  "rotationMask": [
+    "ArmR.quaternion",
+    "ForearmR.quaternion"
+  ],
+  "overlayFadeInSeconds": 0.06,
+  "overlayFadeOutSeconds": 0.08,
+  "aimWindowStartSeconds": 0.13,
+  "fireTimeSeconds": 0.18,
+  "flashEndSeconds": 0.38,
+  "maxTargetClockAtFadeEndSeconds": 0.18,
+  "catchUpSeconds": 0.12,
+  "plantTimeSeconds": 0.30000001192092896,
+  "maxRequests": 8,
+  "sampleHz": 240,
+  "postHoldSeconds": 0.2,
+  "preview": {
+    "sourcePhaseSeconds": 0.6,
+    "fadeSeconds": 0.36,
+    "carryMode": "tapered-velocity-carry",
+    "taperPower": 3,
+    "bridgeDurationSeconds": 0.12,
+    "captureStepSeconds": 6.510416666666667e-05,
+    "rootMode": "fixed",
+    "worldGravity": "none",
+    "requests": [
+      {
+        "id": "A",
+        "time": 0.24
+      },
+      {
+        "id": "B",
+        "time": 0.28
+      },
+      {
+        "id": "C",
+        "time": 0.32
+      }
+    ],
+    "wallEndSeconds": 1.7,
+    "cancelWallSeconds": 0.535,
+    "resetWallSeconds": 0.82,
+    "disposeWallSeconds": 1.4
+  },
+  "limits": [
+    "Review-only monotonic session, no seek or runtime controller integration",
+    "Cancellation explicitly hard-cuts to live same-time base; not C0/natural transition approval",
+    "Generation guards reject stale calls before mutation; reset creates fresh owned clones/mixers/captures",
+    "Disposal stops/uncaches only owned mixers and detaches clones/mounts; shared geometry/material/texture retained",
+    "Finite fixture/resource statistics are not GPU memory, performance, gameplay cadence, art, target aim, C1/C2 or G1 acceptance",
+    "No provider generation, balance, credit or purchase"
+  ],
+  "poseCarryHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs",
+  "poseCarryHelperSha256": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+  "hSeconds": [
+    0.004166666666666667,
+    0.0020833333333333333,
+    0.0010416666666666667,
+    0.0005208333333333333,
+    0.00026041666666666666,
+    0.00013020833333333333,
+    6.510416666666667e-05
+  ],
+  "fixtureRequestTimes": {
+    "rapid": [
+      0.24,
+      0.28,
+      0.32
+    ],
+    "equal": [
+      0.24,
+      0.44,
+      0.44
+    ],
+    "gap": [
+      0.24,
+      1
+    ],
+    "end-tie": [
+      0.24,
+      0.8400000238418579
+    ],
+    "fire-tie": [
+      0.24,
+      0.42
+    ]
+  },
+  "markers": [
+    "Muzzle",
+    "Pelvis",
+    "FootL",
+    "FootR"
+  ],
+  "angularJoints": [
+    "ArmR",
+    "ForearmR"
+  ],
+  "scope": "Review-only monotonic lifecycle; hard cancel cut is not C0/gameplay/runtime acceptance",
+  "carryModes": [
+    "pose-carry",
+    "velocity-carry",
+    "tapered-velocity-carry"
+  ],
+  "captureStepSeconds": 6.510416666666667e-05,
+  "velocityMathRelative": "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs",
+  "velocityMathSha256": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+  "velocityCarryHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs",
+  "velocityCarryHelperSha256": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+  "taperPowers": [
+    1,
+    3
+  ],
+  "task": "ST-22-63",
+  "guideLengthM": 2,
+  "denseHz": 240,
+  "boundaryEpsilonSeconds": 0.0005208333333333333,
+  "witnessTimesSeconds": [
+    0.3375,
+    0.36,
+    0.35
+  ],
+  "taperedHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs",
+  "taperedRecipeRelative": "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json",
+  "taperedAuditRelative": "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-audit.json",
+  "taperedHelperSha256": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+  "taperedRecipeSha256": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+  "taperedAuditSha256": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+  "carryMode": "tapered-velocity-carry",
+  "taperPower": 3,
+  "aimHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-player.mjs",
+  "aimRecipeRelative": "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-scenarios.json",
+  "aimHelperSha256": "0b4863d27f9d180470a1da1cc3b5a6454b98501e6ae6a04e1ec92969948f6805",
+  "aimRecipeSha256": "bc874c5794115dfeee250170c3a86351668eef0fde587f991c6cad57a256431a"
+}

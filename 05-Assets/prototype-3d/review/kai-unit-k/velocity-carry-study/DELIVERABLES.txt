@@ -1,0 +1,12 @@
+velocity-carry-review-player.mjs
+velocity-carry-scenarios.json
+run-velocity-carry-study.mjs
+verify-study.mjs
+velocity-carry-audit.json
+velocity-carry-poses.csv.gz
+velocity-carry-metrics.csv.gz
+velocity-carry-events.csv
+verification.json
+README.md
+DELIVERABLES.txt
+SHA256SUMS

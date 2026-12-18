@@ -1,0 +1,44 @@
+{
+  "status": "PASS_FINITE_INDEPENDENT_REVIEW",
+  "mediaStatus": "PASS_RETAINED_MEDIA_REVIEW",
+  "baseCommit": "d61aacb970493168eec0ec3ed8025182ba052f89",
+  "reviewer": "/root/carry_audit_reviewer",
+  "coreGroups": 23,
+  "mediaGroups": 6,
+  "files": [
+    "review-core.mjs",
+    "core-report.json",
+    "review-media.mjs",
+    "media-report.json",
+    "review.md",
+    "DELIVERABLES.json",
+    "SHA256SUMS"
+  ],
+  "workerSha256Sums": "81d9e2c122c057c4888589bb2c8d42fb1e5c6b1ec90825b9910a1b5a40d50d43",
+  "candidateHelperSha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+  "reproduce": {
+    "core": [
+      "node",
+      "review-core.mjs",
+      "REPO",
+      "PACKAGE_DIR",
+      "EXTERNAL_REPORT_JSON"
+    ],
+    "media": [
+      "node",
+      "review-media.mjs",
+      "REPO",
+      "PACKAGE_DIR",
+      "MEDIA_DIR",
+      "PLOTS_DIR",
+      "EXTERNAL_REPORT_JSON"
+    ]
+  },
+  "resolvedFinding": "Completed-bridge historicalleft mismatch fixed using retained state; pre-fixfinding embedded in core-report results",
+  "limits": [
+    "Finite sample evidence only, no C1/C2/globalC0/art/runtime/G1 acceptance",
+    "Fixed estimatorh equals finestoriginalh; finerholdout gaps are nonmonotonic",
+    "Measured trajectory deviation tradeoff stays explicit",
+    "pre-fix/,reproduced/,guard-fixtures/ are scratch only and excluded"
+  ]
+}

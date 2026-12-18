@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/work/unit-k-roundtrip88/package/run.py", line 5, in <module>
+    if __name__=='__main__':entry('READONLY')
+                            ^^^^^^^^^^^^^^^^^
+  File "/workspace/work/unit-k-roundtrip88/package/pipeline.py", line 77, in entry
+    try:main(mode,*sys.argv[1:])
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/unit-k-roundtrip88/package/pipeline.py", line 65, in main
+    call('bpy',['blender','--background','--factory-startup','--disable-autoexec','--python-exit-code','1','--python',str(here/'export_bpy.py'),'--',str(repo),str(asset),str(out),str(tmp),mode])
+  File "/workspace/work/unit-k-roundtrip88/package/pipeline.py", line 63, in call
+    commands.append({'name':name,'argv':args,'exitCode':code,'timedOut':timeout,'timeoutSeconds':180,'externalLog':str(tmp/(name+'.log'))});write(out/'commands.json',commands);assert code==0 and not timeout,(name,code)
+                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('bpy', 1)

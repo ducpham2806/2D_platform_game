@@ -1,0 +1,9 @@
+{
+  "status": "UNCHANGED_REFERENCE_ONLY",
+  "scope": "ST-22-59 adds diagnostics/plots only. Existing ST-22-58 default paired movie is reused by reference, not rerendered or a velocity/C1 proof. No rapid fixture movie is implied.",
+  "files": {
+    "04-Dev-Plan/qa/ST-22-58/media/shoot-pose-carry-vfx.mp4": "9d039a650a9a45705d6bc290b4e5f93908a46d142593a81f6135e6d29032e485",
+    "04-Dev-Plan/qa/ST-22-58/media/pose-carry-render-report.json": "3f2f292ee38bad8c1880694326bcfeb2b9c6c5b8339ae4dd2f7399ffc2773740",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50"
+  }
+}

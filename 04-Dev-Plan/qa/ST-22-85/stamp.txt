@@ -1,0 +1,14 @@
+ST85 PASS fixed finite Shoot diagnostic; model/art DRAFT, G1 OPEN, 0 human/art approvals.
+Immutable plan+grid ba52b37 before poses; source-specific ST84 zero-tangent handle policy unchanged.
+47 aliases/45 logical rows/44 actual clocks, collision04/05 retained; 12 near-key sides; one endpoint clamp with cached scale1.
+6832 vertices/state, 307440 logical pairs/effect, nonuniform equal-logical weights; not time integral/independent-clock estimate.
+Residual max0.355298308um row02, max-rowRMS0.114897747um row25, pooledRMS0.108299665um. Baseline max40.157682750mm.
+45 B2 full coordinate digests/Muzzle exact; fresh ST84 all four metrics/digests/fixed3934/Muzzle/algebra/handles exact.
+One copy patched once/reused unchanged/removed, 64 co/122 other curves/11 original actions and opening IDs/state exact.
+Independent raw decoder/all180streams:744numeric/5700exactchecks,17oneULP differences max6.94e-18; no coordinate/tie/art tolerance.
+Seven own backend probes exact full digests/Muzzle/clocks/64handles, cleanup confirmed. Parent five Worker and five Reviewer outputs byte-exact.
+3577 protected files; canvas3boards/128assets/200nodes, only1QA node appended. No source/model/animation/VFX/runtime changes or save/export/candidate.
+895tests/78files, lint/format/build/assets/docs0warnings/native project-preview-canvas PASS; no CI or new gameplay/UI playtest asserted.
+Provider catalogcurl7/HTTP000; Tripo login/credit/jobs NOT_VERIFIED; no activation/generation/refill/purchase/uncertain-job retry.
+No fullcurve/C1/generalnonzero/historicalcause/channel-isolation/contact/aim/PBR/neutral/roundtrip/runtime/performance/art/G1 approval.
+Next separate DRAFT .blend Save As candidate, reopen/fixed-grid parity before export; preserve source and asset/two-room gates.

@@ -1,0 +1,48 @@
+{
+  "name": "Visual review of two71 plots, retained72 PC/touch/paused/postbridge/disposed, decoded compare23 and fresh Chromium13/23/72",
+  "status": "PASS",
+  "method": "Images opened and judged directly, not inferred from pixel counters.",
+  "openedInputs": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.png",
+      "sha256": "27116109e27066a3b4241c4aeaf4c79e282706444fbbd15da483f388e8fea52f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.png",
+      "sha256": "38629171b7e49dbe3b72695a8399f7b78bf609328b9d85edd2b4543c1d48cf80"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-paused-carry.png",
+      "sha256": "100a4bbd9556d3f1e6ee29b235965c8ff0d09ea77165a12516c7df3f621d3aec"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-cut.png",
+      "sha256": "6ba1a20119418b1bdfb6993b905c4448a83375741974b6c54097409623ce80f8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/control/pc-early-carry.png",
+      "sha256": "5f9fa76c11feb455d54ef4deb6dc0e609ef1327a0687fc30a045a55fd2114c37"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-post-bridge.png",
+      "sha256": "1d9398d5847d59256a2de9093fd645e163872661103bc1370460be5caca607a5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-disposed.png",
+      "sha256": "6773fa3f405f8a2e658f169bc0abd2548ea5ddf67556fda13bb52e3b96678d6a"
+    }
+  ],
+  "openedOwn": [
+    "raw/decoded-compare-23.png",
+    "render/live-candidate-13.png",
+    "render/live-candidate-23.png",
+    "render/live-candidate-72.png"
+  ],
+  "observations": [
+    "Distinct cyan solid and amber dashed guides/markers visible in paused carry and cut; overlay can cross floor because depthTest is off.",
+    "At postbridge zero gap coincident amber/cyan guides overlap; four endpoints are not visually separable when geometrically coincident.",
+    "Actor and guide endpoints fit stage; sidebar text and action buttons are legible in checked PC and landscape-touch rasters; no observed overlap/cropping.",
+    "Disposed image contains floor/UI only; no actor/guide; text geometry values are -- and rig/mixer counts are0.",
+    "Plots show source AGE separate from manualFX, gray character pauses and finite-sample limits. Frozen NOT VERIFIED/credit labels record historical capture status."
+  ]
+}

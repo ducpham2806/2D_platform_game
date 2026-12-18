@@ -1,0 +1,38 @@
+{
+  "taskId": "ST-22-86",
+  "artifactKind": "EDITABLE_IMPORTED_DCC_DRAFT_CANDIDATE",
+  "artifact": "Unit-K-Shoot-ZeroTangent-draft.blend",
+  "artifactSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "artifactBytes": 3942552,
+  "createdWith": "Local Blender4.3.2 bpy Save As; no external provider",
+  "predeclarationCommit": "57f8705220f79550b04c5158c8940ad6602ee495",
+  "baseCommit": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "sourceFiles": [
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+      "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend",
+      "sha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad"
+    }
+  ],
+  "actionName": "Unit-K.Shoot.ZeroTangent.DRAFT",
+  "policy": "Unchanged ST84/85 source-zero-tangent saved-frame-third FREE handles on one copied Shoot action",
+  "originalActionCount": 11,
+  "candidateActionCount": 12,
+  "newActionFakeUser": true,
+  "newActionActiveAssignments": 0,
+  "newActionNlaStripReferences": 0,
+  "savedReferenceDisplay": "frame0, no active action,11muted NLA tracks, opening source basis; no neutral-pose approval",
+  "evidence": "04-Dev-Plan/qa/ST-22-86/README.md",
+  "sharedPolicyReference": "04-Dev-Plan/qa/ST-22-85/README.md",
+  "oldSourceAndRuntimePreserved": true,
+  "exportedGLB": false,
+  "runtimeIntegrated": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchase": false,
+  "provenanceMetadata": "Source custom extras/guide retained; sidecar does not amend source Scene/action metadata",
+  "licenseProvenance": "Retains existing project source provenance; no new third-party media"
+}

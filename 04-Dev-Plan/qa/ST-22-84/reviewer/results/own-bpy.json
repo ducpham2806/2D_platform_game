@@ -1,0 +1,1498 @@
+{
+  "blender": "4.3.2",
+  "clockCount": 1,
+  "method": "Fresh reviewer Bpy script; no Worker or prior reviewer modules imported. All coordinates streamed to digest; only six selected ordinals retained.",
+  "states": [
+    {
+      "state": "B0",
+      "clock": {
+        "requested": 0.08823529879252116,
+        "frame": 2.117647171020508,
+        "seconds": 0.08823529879252116,
+        "weight": 1.0,
+        "blend": "REPLACE",
+        "allNlaMuted": true
+      },
+      "coordinateF64Sha256": "903128c004e5ada0eddd4a3fc0f4b78990715323917106a31e9538194f48d943",
+      "selected": [
+        {
+          "ordinal": 0,
+          "point": [
+            0.3289998173713684,
+            -0.0650000274181366,
+            1.0530000925064087
+          ]
+        },
+        {
+          "ordinal": 2158,
+          "point": [
+            0.0,
+            -0.0949999988079071,
+            0.9980000257492065
+          ]
+        },
+        {
+          "ordinal": 3879,
+          "point": [
+            -0.23465660214424133,
+            -0.1238555908203125,
+            1.1677252054214478
+          ]
+        },
+        {
+          "ordinal": 3934,
+          "point": [
+            -0.4405655562877655,
+            -0.47847890853881836,
+            0.9269165992736816
+          ]
+        },
+        {
+          "ordinal": 3958,
+          "point": [
+            -0.19300000369548798,
+            -0.11668000370264053,
+            1.3200000524520874
+          ]
+        },
+        {
+          "ordinal": 6831,
+          "point": [
+            0.13083352148532867,
+            -0.09600000083446503,
+            0.9627073407173157
+          ]
+        }
+      ],
+      "muzzle": [
+        -0.3537213206291199,
+        -0.5102142691612244,
+        1.0018560886383057
+      ]
+    },
+    {
+      "state": "B1",
+      "clock": {
+        "requested": 0.08823529879252116,
+        "frame": 2.117647171020508,
+        "seconds": 0.08823529879252116,
+        "weight": 1.0,
+        "blend": "REPLACE",
+        "allNlaMuted": true
+      },
+      "coordinateF64Sha256": "e39b3ad140949163ba971a96b3344c04bd59b8a0d7a1d862d2eb112945c5b468",
+      "selected": [
+        {
+          "ordinal": 0,
+          "point": [
+            0.3289998173713684,
+            -0.0650000274181366,
+            1.0530000925064087
+          ]
+        },
+        {
+          "ordinal": 2158,
+          "point": [
+            0.0,
+            -0.0949999988079071,
+            0.9980000257492065
+          ]
+        },
+        {
+          "ordinal": 3879,
+          "point": [
+            -0.23244568705558777,
+            -0.12966448068618774,
+            1.1733205318450928
+          ]
+        },
+        {
+          "ordinal": 3934,
+          "point": [
+            -0.43234166502952576,
+            -0.5032628178596497,
+            0.9574249982833862
+          ]
+        },
+        {
+          "ordinal": 3958,
+          "point": [
+            -0.19300000369548798,
+            -0.11668000370264053,
+            1.3200000524520874
+          ]
+        },
+        {
+          "ordinal": 6831,
+          "point": [
+            0.13083352148532867,
+            -0.09600000083446503,
+            0.9627073407173157
+          ]
+        }
+      ],
+      "muzzle": [
+        -0.3447921574115753,
+        -0.5283416509628296,
+        1.034048080444336
+      ]
+    },
+    {
+      "state": "B2",
+      "clock": {
+        "requested": 0.08823529879252116,
+        "frame": 2.117647171020508,
+        "seconds": 0.08823529879252116,
+        "weight": 1.0,
+        "blend": "REPLACE",
+        "allNlaMuted": true
+      },
+      "coordinateF64Sha256": "903128c004e5ada0eddd4a3fc0f4b78990715323917106a31e9538194f48d943",
+      "selected": [
+        {
+          "ordinal": 0,
+          "point": [
+            0.3289998173713684,
+            -0.0650000274181366,
+            1.0530000925064087
+          ]
+        },
+        {
+          "ordinal": 2158,
+          "point": [
+            0.0,
+            -0.0949999988079071,
+            0.9980000257492065
+          ]
+        },
+        {
+          "ordinal": 3879,
+          "point": [
+            -0.23465660214424133,
+            -0.1238555908203125,
+            1.1677252054214478
+          ]
+        },
+        {
+          "ordinal": 3934,
+          "point": [
+            -0.4405655562877655,
+            -0.47847890853881836,
+            0.9269165992736816
+          ]
+        },
+        {
+          "ordinal": 3958,
+          "point": [
+            -0.19300000369548798,
+            -0.11668000370264053,
+            1.3200000524520874
+          ]
+        },
+        {
+          "ordinal": 6831,
+          "point": [
+            0.13083352148532867,
+            -0.09600000083446503,
+            0.9627073407173157
+          ]
+        }
+      ],
+      "muzzle": [
+        -0.3537213206291199,
+        -0.5102142691612244,
+        1.0018560886383057
+      ]
+    }
+  ],
+  "curveControls": {
+    "eligibleCurves": 8,
+    "unchangedOtherCurves": 122,
+    "unchangedKeyCoCount": 64,
+    "targetOnlyFields": [
+      "handle_left",
+      "handle_left_type",
+      "handle_right",
+      "handle_right_type"
+    ],
+    "ownedCurveBefore": "3d0544442cf11ee97293985fce4a59ed3d276f2f56e1c5cc2b8c4ce8322cd6ef",
+    "ownedCurveAfter": "3cecd0929ac162a4fe7b57455bc93e9fbb702cca1bf3d93bf72c32c9f81ed081"
+  },
+  "targetHandles": [
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 0,
+      "coF32": "000000000000803f",
+      "left": [
+        0.0,
+        1.0
+      ],
+      "right": [
+        1.0399999618530273,
+        1.0
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 1,
+      "coF32": "14ae474049247b3f",
+      "left": [
+        2.0799999237060547,
+        0.9810224175453186
+      ],
+      "right": [
+        3.5199999809265137,
+        0.9810224175453186
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 2,
+      "coF32": "713d8a4049247b3f",
+      "left": [
+        3.9200000762939453,
+        0.9810224175453186
+      ],
+      "right": [
+        4.440000057220459,
+        0.9810224175453186
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 3,
+      "coF32": "8fc2954049247b3f",
+      "left": [
+        4.559999942779541,
+        0.9810224175453186
+      ],
+      "right": [
+        5.119999885559082,
+        0.9810224175453186
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 4,
+      "coF32": "0000c040deff793f",
+      "left": [
+        5.559999942779541,
+        0.9765604734420776
+      ],
+      "right": [
+        6.480000019073486,
+        0.9765604734420776
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 5,
+      "coF32": "7b14ee4049247b3f",
+      "left": [
+        6.960000038146973,
+        0.9810224175453186
+      ],
+      "right": [
+        8.0,
+        0.9810224175453186
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 6,
+      "coF32": "85eb114149247b3f",
+      "left": [
+        8.559999465942383,
+        0.9810224175453186
+      ],
+      "right": [
+        10.880000114440918,
+        0.9810224175453186
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 7,
+      "coF32": "676666410000803f",
+      "left": [
+        12.640000343322754,
+        1.0
+      ],
+      "right": [
+        14.40000057220459,
+        1.0
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 0,
+      "coF32": "0000000000005830",
+      "left": [
+        0.0,
+        7.8580342233181e-10
+      ],
+      "right": [
+        1.0399999618530273,
+        7.8580342233181e-10
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 1,
+      "coF32": "14ae4740cc5a2dbe",
+      "left": [
+        2.0799999237060547,
+        -0.1692916750907898
+      ],
+      "right": [
+        3.5199999809265137,
+        -0.1692916750907898
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 2,
+      "coF32": "713d8a40cc5a2dbe",
+      "left": [
+        3.9200000762939453,
+        -0.1692916750907898
+      ],
+      "right": [
+        4.440000057220459,
+        -0.1692916750907898
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 3,
+      "coF32": "8fc29540cc5a2dbe",
+      "left": [
+        4.559999942779541,
+        -0.1692916750907898
+      ],
+      "right": [
+        5.119999885559082,
+        -0.1692916750907898
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 4,
+      "coF32": "0000c040652b40be",
+      "left": [
+        5.559999942779541,
+        -0.18766553699970245
+      ],
+      "right": [
+        6.480000019073486,
+        -0.18766553699970245
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 5,
+      "coF32": "7b14ee40cc5a2dbe",
+      "left": [
+        6.960000038146973,
+        -0.1692916750907898
+      ],
+      "right": [
+        8.0,
+        -0.1692916750907898
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 6,
+      "coF32": "85eb1141cc5a2dbe",
+      "left": [
+        8.559999465942383,
+        -0.1692916750907898
+      ],
+      "right": [
+        10.880000114440918,
+        -0.1692916750907898
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 7,
+      "coF32": "6766664100005830",
+      "left": [
+        12.640000343322754,
+        7.8580342233181e-10
+      ],
+      "right": [
+        14.40000057220459,
+        7.8580342233181e-10
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 0,
+      "coF32": "0000000000001031",
+      "left": [
+        0.0,
+        2.0954757928848267e-09
+      ],
+      "right": [
+        1.0399999618530273,
+        2.0954757928848267e-09
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 1,
+      "coF32": "14ae47400000a032",
+      "left": [
+        2.0799999237060547,
+        1.862645149230957e-08
+      ],
+      "right": [
+        3.5199999809265137,
+        1.862645149230957e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 2,
+      "coF32": "713d8a400000a032",
+      "left": [
+        3.9200000762939453,
+        1.862645149230957e-08
+      ],
+      "right": [
+        4.440000057220459,
+        1.862645149230957e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 3,
+      "coF32": "8fc295400000a032",
+      "left": [
+        4.559999942779541,
+        1.862645149230957e-08
+      ],
+      "right": [
+        5.119999885559082,
+        1.862645149230957e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 4,
+      "coF32": "0000c0400074e138",
+      "left": [
+        5.559999942779541,
+        0.00010750442743301392
+      ],
+      "right": [
+        6.480000019073486,
+        0.00010750442743301392
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 5,
+      "coF32": "7b14ee400000a032",
+      "left": [
+        6.960000038146973,
+        1.862645149230957e-08
+      ],
+      "right": [
+        8.0,
+        1.862645149230957e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 6,
+      "coF32": "85eb11410000a032",
+      "left": [
+        8.559999465942383,
+        1.862645149230957e-08
+      ],
+      "right": [
+        10.880000114440918,
+        1.862645149230957e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 7,
+      "coF32": "6766664100001031",
+      "left": [
+        12.640000343322754,
+        2.0954757928848267e-09
+      ],
+      "right": [
+        14.40000057220459,
+        2.0954757928848267e-09
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 0,
+      "coF32": "00000000000000b2",
+      "left": [
+        0.0,
+        -7.450580596923828e-09
+      ],
+      "right": [
+        1.0399999618530273,
+        -7.450580596923828e-09
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 1,
+      "coF32": "14ae47408497c13d",
+      "left": [
+        2.0799999237060547,
+        0.09452727437019348
+      ],
+      "right": [
+        3.5199999809265137,
+        0.09452727437019348
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 2,
+      "coF32": "713d8a408497c13d",
+      "left": [
+        3.9200000762939453,
+        0.09452727437019348
+      ],
+      "right": [
+        4.440000057220459,
+        0.09452727437019348
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 3,
+      "coF32": "8fc295408497c13d",
+      "left": [
+        4.559999942779541,
+        0.09452727437019348
+      ],
+      "right": [
+        5.119999885559082,
+        0.09452727437019348
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 4,
+      "coF32": "0000c04005e1d73d",
+      "left": [
+        5.559999942779541,
+        0.1054096594452858
+      ],
+      "right": [
+        6.480000019073486,
+        0.1054096594452858
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 5,
+      "coF32": "7b14ee408497c13d",
+      "left": [
+        6.960000038146973,
+        0.09452727437019348
+      ],
+      "right": [
+        8.0,
+        0.09452727437019348
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 6,
+      "coF32": "85eb11418497c13d",
+      "left": [
+        8.559999465942383,
+        0.09452727437019348
+      ],
+      "right": [
+        10.880000114440918,
+        0.09452727437019348
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Forearm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 7,
+      "coF32": "67666641000000b2",
+      "left": [
+        12.640000343322754,
+        -7.450580596923828e-09
+      ],
+      "right": [
+        14.40000057220459,
+        -7.450580596923828e-09
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 0,
+      "coF32": "000000000100803f",
+      "left": [
+        0.0,
+        1.0000001192092896
+      ],
+      "right": [
+        1.0399999618530273,
+        1.0000001192092896
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 1,
+      "coF32": "14ae47408885713f",
+      "left": [
+        2.0799999237060547,
+        0.943443775177002
+      ],
+      "right": [
+        3.5199999809265137,
+        0.943443775177002
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 2,
+      "coF32": "713d8a408885713f",
+      "left": [
+        3.9200000762939453,
+        0.943443775177002
+      ],
+      "right": [
+        4.440000057220459,
+        0.943443775177002
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 3,
+      "coF32": "8fc295408885713f",
+      "left": [
+        4.559999942779541,
+        0.943443775177002
+      ],
+      "right": [
+        5.119999885559082,
+        0.943443775177002
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 4,
+      "coF32": "0000c040f17a703f",
+      "left": [
+        5.559999942779541,
+        0.9393759369850159
+      ],
+      "right": [
+        6.480000019073486,
+        0.9393759369850159
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 5,
+      "coF32": "7b14ee408885713f",
+      "left": [
+        6.960000038146973,
+        0.943443775177002
+      ],
+      "right": [
+        8.0,
+        0.943443775177002
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 6,
+      "coF32": "85eb11418885713f",
+      "left": [
+        8.559999465942383,
+        0.943443775177002
+      ],
+      "right": [
+        10.880000114440918,
+        0.943443775177002
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 0,
+      "key": 7,
+      "coF32": "676666410100803f",
+      "left": [
+        12.640000343322754,
+        1.0000001192092896
+      ],
+      "right": [
+        14.40000057220459,
+        1.0000001192092896
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 0,
+      "coF32": "0000000000008031",
+      "left": [
+        0.0,
+        3.725290298461914e-09
+      ],
+      "right": [
+        1.0399999618530273,
+        3.725290298461914e-09
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 1,
+      "coF32": "14ae474092e29abe",
+      "left": [
+        2.0799999237060547,
+        -0.3025098443031311
+      ],
+      "right": [
+        3.5199999809265137,
+        -0.3025098443031311
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 2,
+      "coF32": "713d8a4092e29abe",
+      "left": [
+        3.9200000762939453,
+        -0.3025098443031311
+      ],
+      "right": [
+        4.440000057220459,
+        -0.3025098443031311
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 3,
+      "coF32": "8fc2954092e29abe",
+      "left": [
+        4.559999942779541,
+        -0.3025098443031311
+      ],
+      "right": [
+        5.119999885559082,
+        -0.3025098443031311
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 4,
+      "coF32": "0000c0404fdd9fbe",
+      "left": [
+        5.559999942779541,
+        -0.3122353255748749
+      ],
+      "right": [
+        6.480000019073486,
+        -0.3122353255748749
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 5,
+      "coF32": "7b14ee4092e29abe",
+      "left": [
+        6.960000038146973,
+        -0.3025098443031311
+      ],
+      "right": [
+        8.0,
+        -0.3025098443031311
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 6,
+      "coF32": "85eb114192e29abe",
+      "left": [
+        8.559999465942383,
+        -0.3025098443031311
+      ],
+      "right": [
+        10.880000114440918,
+        -0.3025098443031311
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 1,
+      "key": 7,
+      "coF32": "6766664100008031",
+      "left": [
+        12.640000343322754,
+        3.725290298461914e-09
+      ],
+      "right": [
+        14.40000057220459,
+        3.725290298461914e-09
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 0,
+      "coF32": "0000000000000033",
+      "left": [
+        0.0,
+        2.9802322387695312e-08
+      ],
+      "right": [
+        1.0399999618530273,
+        2.9802322387695312e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 1,
+      "coF32": "14ae4740000080b2",
+      "left": [
+        2.0799999237060547,
+        -1.4901161193847656e-08
+      ],
+      "right": [
+        3.5199999809265137,
+        -1.4901161193847656e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 2,
+      "coF32": "713d8a40000080b2",
+      "left": [
+        3.9200000762939453,
+        -1.4901161193847656e-08
+      ],
+      "right": [
+        4.440000057220459,
+        -1.4901161193847656e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 3,
+      "coF32": "8fc29540000080b2",
+      "left": [
+        4.559999942779541,
+        -1.4901161193847656e-08
+      ],
+      "right": [
+        5.119999885559082,
+        -1.4901161193847656e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 4,
+      "coF32": "0000c040a061a23b",
+      "left": [
+        5.559999942779541,
+        0.004955485463142395
+      ],
+      "right": [
+        6.480000019073486,
+        0.004955485463142395
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 5,
+      "coF32": "7b14ee40000080b2",
+      "left": [
+        6.960000038146973,
+        -1.4901161193847656e-08
+      ],
+      "right": [
+        8.0,
+        -1.4901161193847656e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 6,
+      "coF32": "85eb1141000080b2",
+      "left": [
+        8.559999465942383,
+        -1.4901161193847656e-08
+      ],
+      "right": [
+        10.880000114440918,
+        -1.4901161193847656e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 2,
+      "key": 7,
+      "coF32": "6766664100000033",
+      "left": [
+        12.640000343322754,
+        2.9802322387695312e-08
+      ],
+      "right": [
+        14.40000057220459,
+        2.9802322387695312e-08
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 0,
+      "coF32": "0000000000000000",
+      "left": [
+        0.0,
+        0.0
+      ],
+      "right": [
+        1.0399999618530273,
+        0.0
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 1,
+      "coF32": "14ae4740b0e80a3e",
+      "left": [
+        2.0799999237060547,
+        0.13565325736999512
+      ],
+      "right": [
+        3.5199999809265137,
+        0.13565325736999512
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 2,
+      "coF32": "713d8a40b0e80a3e",
+      "left": [
+        3.9200000762939453,
+        0.13565325736999512
+      ],
+      "right": [
+        4.440000057220459,
+        0.13565325736999512
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 3,
+      "coF32": "8fc29540b0e80a3e",
+      "left": [
+        4.559999942779541,
+        0.13565325736999512
+      ],
+      "right": [
+        5.119999885559082,
+        0.13565325736999512
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 4,
+      "coF32": "0000c0400406113e",
+      "left": [
+        5.559999942779541,
+        0.14162451028823853
+      ],
+      "right": [
+        6.480000019073486,
+        0.14162451028823853
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 5,
+      "coF32": "7b14ee40b0e80a3e",
+      "left": [
+        6.960000038146973,
+        0.13565325736999512
+      ],
+      "right": [
+        8.0,
+        0.13565325736999512
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 6,
+      "coF32": "85eb1141b0e80a3e",
+      "left": [
+        8.559999465942383,
+        0.13565325736999512
+      ],
+      "right": [
+        10.880000114440918,
+        0.13565325736999512
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    },
+    {
+      "path": "pose.bones[\"Arm.R\"].rotation_quaternion",
+      "component": 3,
+      "key": 7,
+      "coF32": "6766664100000000",
+      "left": [
+        12.640000343322754,
+        0.0
+      ],
+      "right": [
+        14.40000057220459,
+        0.0
+      ],
+      "types": [
+        "FREE",
+        "FREE"
+      ]
+    }
+  ],
+  "originalActions": {
+    "AirLand_Unit-K Rig": "db3c4c261f0f504bcafdfeee194a54bfdf0e25b6c52b50f7a10fe7544dd60184",
+    "Dash_Unit-K Rig": "7af124dc13f2ed9aacd2cb871f91bdc400632e603db7a080625ef2b4b2a7d090",
+    "DashToFall_Unit-K Rig": "6d89b7c0ee4934e01488318a43f836341698cf1fd68940a8dc0d369bc29cbbcb",
+    "DashToIdle_Unit-K Rig": "e4bd3ba3d91591e361d8d815ff3df085cf437be01c748eeebecc4cdd6b5f2388",
+    "Fall_Unit-K Rig": "2979fe9ce669f9c3f698abd33089d3d8d8353759b5583698d5c2b07ba2b370f2",
+    "Idle_Unit-K Rig": "ecfc6161805b6f6cd16e1b05b67d66c58f2551d668d03435efbd200ac6990f19",
+    "Jump_Unit-K Rig": "ce93be2ba1d338497822b538de02bcacf81a436cd4f7215bad15ced21e5724d3",
+    "Land_Unit-K Rig": "9a58e84ffaf5bb396f5e40a7b84c6cd2885d86f5c524d0085c0fcc4f4598b8c9",
+    "Pose_Check_Unit-K Rig": "979a33f692b689a937d5559fad2154f7e99bd60282e74ea070f17a060e6c483a",
+    "Run_Unit-K Rig": "a561a8ca6a7a28a5a254674676f0391a1463f43e880bd0ab0da44645abbaee6d",
+    "Shoot_Unit-K Rig": "ebfd71c550622b59f407e4918627acdf59c24af8c352cd9b08ba4c29d4ce6933"
+  },
+  "originalActionsExactAfterCleanup": true,
+  "openingStateDigest": "318e2c176ab913ef311a95f9ecdba190d1cf9d4dca1dcdc95625fa69337009de",
+  "closingStateDigest": "318e2c176ab913ef311a95f9ecdba190d1cf9d4dca1dcdc95625fa69337009de",
+  "cleanup": {
+    "allBpyIDCollectionsIdentityExact": true,
+    "ownedCopyRemoved": true,
+    "meshesCleared": true,
+    "saved": false
+  },
+  "serializerContext": {
+    "AirLand_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "Dash_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "DashToFall_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "DashToIdle_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "Fall_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "Idle_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "Jump_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "Land_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "Pose_Check_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "Run_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    },
+    "Shoot_Unit-K Rig": {
+      "markers": 0,
+      "assetData": false,
+      "animationData": false,
+      "curveModifierCount": 0,
+      "samplePointCount": 0,
+      "library": false,
+      "overrideLibrary": false
+    }
+  }
+}

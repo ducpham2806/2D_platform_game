@@ -1,0 +1,24 @@
+{
+  "status": "SAMPLED_VISUAL_REVIEW_DRAFT_ONLY",
+  "viewedFiles": [
+    "media/exact-time-stills.png",
+    "media/decoded-threequarter-sequence.png",
+    "media/decoded-side-mid-05x.png"
+  ],
+  "coverage": {
+    "exactTimeStillSheetCells": 11,
+    "decodedHalfSpeedThreeQuarterCells": 16,
+    "fullResolutionDecodedSideMidFrames": 1
+  },
+  "observations": [
+    "The sheet shows asymmetric airborne source Fall transitioning through a knee-flexed recovery to an upright Idle stance.",
+    "The sampled model remains assembled; no obvious collapsed joint or cannon-through-torso is visible in these sampled views.",
+    "Both feet visibly recenter during recovery. These are moving/sliding feet, not accepted planted contact.",
+    "The side decoded mid frame shows the bent-knee pose and HUD foot heights; no gravity/world descent is simulated.",
+    "Reviewer cell labels overlap some tiny HUD captions in the overview sheets; source stills/movie retain their original readable HUD."
+  ],
+  "limits": [
+    "Only these finite still/decoded samples were visually inspected. No continuous real-time video, complete collision/self-intersection, anatomy, timing/art, contact, gameplay or G1 acceptance.",
+    "All-frame numeric metadata/FK agreement is separate evidence from these appearance observations."
+  ]
+}

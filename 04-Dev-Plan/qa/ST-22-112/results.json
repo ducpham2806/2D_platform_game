@@ -1,0 +1,300 @@
+{
+  "source": "aa68df68e2269f8790767116ae1cfdee1645e548798c3c5a4f64633fa5bd572d",
+  "peakLiftMm": [
+    4.556675190245205,
+    4.556704539780715
+  ],
+  "peakLengthChangeMm": [
+    0.00006262706037096777,
+    0.00010121189913947504
+  ],
+  "maxErrorMm": 0.00018462488342030844,
+  "grids": [
+    {
+      "n": 64,
+      "samples": 2305,
+      "contacts": [
+        {
+          "count": 708,
+          "windows": [
+            [
+              1150,
+              1857
+            ]
+          ],
+          "minYmm": -4.536675190245205,
+          "below": [
+            [
+              1152,
+              1856
+            ]
+          ],
+          "worstSample": 1184
+        },
+        {
+          "count": 709,
+          "windows": [
+            [
+              0,
+              705
+            ],
+            [
+              2302,
+              2304
+            ]
+          ],
+          "minYmm": -4.5367045397807155,
+          "below": [
+            [
+              0,
+              319
+            ],
+            [
+              321,
+              704
+            ],
+            [
+              2304,
+              2304
+            ]
+          ],
+          "worstSample": 32
+        }
+      ],
+      "minBodyYmm": -4.5367045397807155,
+      "loopGapMm": 0.00029954204151343784,
+      "loopVelocityJumpMmS": 4685.103507505933,
+      "footJumpMmS": [
+        1143.3813774150062,
+        615.2354520393266
+      ],
+      "corrected": {
+        "contacts": [
+          {
+            "count": 708,
+            "windows": [
+              [
+                1150,
+                1857
+              ]
+            ],
+            "minYmm": 0.019964631127800114,
+            "below": [],
+            "worstSample": 1588
+          },
+          {
+            "count": 709,
+            "windows": [
+              [
+                0,
+                705
+              ],
+              [
+                2302,
+                2304
+              ]
+            ],
+            "minYmm": 0.019873788351783273,
+            "below": [],
+            "worstSample": 438
+          }
+        ],
+        "minBodyYmm": 0.019873788351783273,
+        "loopGapMm": 0.0002975108728746337,
+        "loopVelocityJumpMmS": 2947.865227659833,
+        "footJumpMmS": [
+          1143.3813774150062,
+          777.5028062208063
+        ]
+      },
+      "worseVertices": 272,
+      "maxIncreaseMmS": 445.7565540534433
+    },
+    {
+      "n": 128,
+      "samples": 4609,
+      "contacts": [
+        {
+          "count": 1416,
+          "windows": [
+            [
+              2300,
+              3715
+            ]
+          ],
+          "minYmm": -4.536675190245205,
+          "below": [
+            [
+              2304,
+              3712
+            ]
+          ],
+          "worstSample": 2368
+        },
+        {
+          "count": 1417,
+          "windows": [
+            [
+              0,
+              1411
+            ],
+            [
+              4604,
+              4608
+            ]
+          ],
+          "minYmm": -4.5367045397807155,
+          "below": [
+            [
+              0,
+              639
+            ],
+            [
+              641,
+              1408
+            ],
+            [
+              4608,
+              4608
+            ]
+          ],
+          "worstSample": 64
+        }
+      ],
+      "minBodyYmm": -4.5367045397807155,
+      "loopGapMm": 0.00029954204151343784,
+      "loopVelocityJumpMmS": 4685.016529023732,
+      "footJumpMmS": [
+        1143.5675582222434,
+        616.6464130555784
+      ],
+      "corrected": {
+        "contacts": [
+          {
+            "count": 1416,
+            "windows": [
+              [
+                2300,
+                3715
+              ]
+            ],
+            "minYmm": 0.019964631127800114,
+            "below": [],
+            "worstSample": 3176
+          },
+          {
+            "count": 1417,
+            "windows": [
+              [
+                0,
+                1411
+              ],
+              [
+                4604,
+                4608
+              ]
+            ],
+            "minYmm": 0.019872900616290518,
+            "below": [],
+            "worstSample": 877
+          }
+        ],
+        "minBodyYmm": 0.019872900616290518,
+        "loopGapMm": 0.0002975108728746337,
+        "loopVelocityJumpMmS": 4142.512973005335,
+        "footJumpMmS": [
+          1143.5675582222434,
+          567.2573099473343
+        ]
+      },
+      "worseVertices": 143,
+      "maxIncreaseMmS": 94.93439783186398
+    }
+  ],
+  "seam": [
+    {
+      "n": 256,
+      "base": {
+        "loopGapMm": 0.00029954204151343784,
+        "loopVelocityJumpMmS": 4684.861786099325,
+        "footJumpMmS": [
+          1143.9599422589627,
+          619.4910820207804
+        ]
+      },
+      "corrected": {
+        "loopGapMm": 0.0002975108728746337,
+        "loopVelocityJumpMmS": 4469.428131129868,
+        "footJumpMmS": [
+          1143.9599422589627,
+          598.2587936195614
+        ]
+      },
+      "worseVertices": 75,
+      "maxIncreaseMmS": 25.7209259133748
+    },
+    {
+      "n": 512,
+      "base": {
+        "loopGapMm": 0.00029954204151343784,
+        "loopVelocityJumpMmS": 4684.557659072344,
+        "footJumpMmS": [
+          1144.7504053996197,
+          625.1941653904138
+        ]
+      },
+      "corrected": {
+        "loopGapMm": 0.0002975108728746337,
+        "loopVelocityJumpMmS": 4550.998851685464,
+        "footJumpMmS": [
+          1144.7504053996197,
+          619.2100628909319
+        ]
+      },
+      "worseVertices": 50,
+      "maxIncreaseMmS": 15.603401267598372
+    },
+    {
+      "n": 1024,
+      "base": {
+        "loopGapMm": 0.00029954204151343784,
+        "loopVelocityJumpMmS": 4683.952987489081,
+        "footJumpMmS": [
+          1146.33553560144,
+          636.6350776028264
+        ]
+      },
+      "corrected": {
+        "loopGapMm": 0.0002975108728746337,
+        "loopVelocityJumpMmS": 4570.849744428493,
+        "footJumpMmS": [
+          1146.33553560144,
+          636.0820000042305
+        ]
+      },
+      "worseVertices": 47,
+      "maxIncreaseMmS": 13.68688236353438
+    },
+    {
+      "n": 2048,
+      "base": {
+        "loopGapMm": 0.00029954204151343784,
+        "loopVelocityJumpMmS": 4682.753517618668,
+        "footJumpMmS": [
+          1149.5179162748789,
+          659.6429633401779
+        ]
+      },
+      "corrected": {
+        "loopGapMm": 0.0002975108728746337,
+        "loopVelocityJumpMmS": 4574.652179029788,
+        "footJumpMmS": [
+          1149.5179162748789,
+          660.4545739851878
+        ]
+      },
+      "worseVertices": 352,
+      "maxIncreaseMmS": 13.219190481630847
+    }
+  ]
+}

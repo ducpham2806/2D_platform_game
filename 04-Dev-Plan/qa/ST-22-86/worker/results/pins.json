@@ -1,0 +1,90 @@
+{
+  "predeclarationCommit": "57f8705220f79550b04c5158c8940ad6602ee495",
+  "inputs": {
+    "initialBase": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+    "predeclarationCommit": "57f8705220f79550b04c5158c8940ad6602ee495",
+    "repoInputs": {
+      "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+      "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+      "04-Dev-Plan/qa/ST-22-81/reviewer/raw.py": "11a42aa384e599efaca100b7ef0d2ad17e7c72bdebce58b71197cd1fae3b5bee",
+      "04-Dev-Plan/qa/ST-22-84/static-preflight/preflight.py": "87dcfaaff93a510f623b1470516a4a1e6010d0f5aeb5bdf19bbd0c5e3db39fbd",
+      "04-Dev-Plan/qa/ST-22-84/static-preflight/static-preflight.json": "b76b6dfd3375106112a5d3f74bd9a0dbbdac3a8bed135ad2945251fabacdd2e2",
+      "04-Dev-Plan/qa/ST-22-84/worker/bpy_probe.py": "c46e390f40a5827cd4a49845c95665e3633cbca6abf52fcd28a68b05cdad02b2",
+      "04-Dev-Plan/qa/ST-22-84/worker/native.mjs": "75f5ce744486766ddc1e10d2651785b406cbf6b82ea745a0d34267a36a410a48",
+      "04-Dev-Plan/qa/ST-22-84/worker/results/report.json": "f9aaac8d0cd316ef059986455ebf79bba5bf3376ab2efef41e24750bd40c5412",
+      "04-Dev-Plan/qa/ST-22-84/worker/results/bpy.json": "8d6794ddf5e6767bfbd6f9a9e54d6a3f8f48ec307bd8ee1229e41f39e9df8928",
+      "04-Dev-Plan/qa/ST-22-82/worker/results/summary.json": "3feba9320d9ba9417408376253365be5eb233c5abeceb1fd3fd3f0c7895f4e8d",
+      "04-Dev-Plan/qa/ST-22-85/plan.md": "a1ea872577a6ad4082f6edf7e6b35c2c971f5e52376893faf81c4dabc42e8b61",
+      "04-Dev-Plan/qa/ST-22-85/sampling-grid.json": "293aaf8ab77aa1925b7e29da990872f076643c4aeca75c76d4805470302f47b4",
+      "04-Dev-Plan/qa/ST-22-85/method-review/method-review.json": "207ffdff527c84700432e0372c626ede7d0b202b93ad3478f5f88ba6685febba",
+      "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/blender-preflight.json": "98dd4dae8218d4147928a323272b94db7e9fd218844b3685fc868fefdc993aaf",
+      "game/node_modules/three/build/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+      "game/node_modules/three/examples/jsm/loaders/GLTFLoader.js": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+      "game/node_modules/three/examples/jsm/utils/SkeletonUtils.js": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+      "04-Dev-Plan/qa/ST-22-85/method-review/SHA256SUMS": "819b01998bf45055584881390deace7c059640eb976944ace9cbf4047725d4de",
+      "04-Dev-Plan/qa/ST-22-85/method-review/check-grid.py": "e7a150b307560118b184bf02fa6941946298a3cdfd5b7610c6c7ebf315025784",
+      "04-Dev-Plan/qa/ST-22-85/method-review/independent-grid.json": "67c5d59610a426dd970850ab7569363ec9a7a43e31b5c992359eab211bb23286",
+      "04-Dev-Plan/qa/ST-22-85/method-review/preservation.json": "893d95b405796aeb517ffd8ea16f2f83091beac496c00775c57e0ea788121a09",
+      "04-Dev-Plan/qa/ST-22-85/method-review/read-only-baseline.json": "56a173c0fbc9c42a1072670ba9b51bfb1cfd14994918ea80e69c4712bd651bd4",
+      "CLAUDE.md": "4603747bdd200c72d29b973af1c3d486378ac3dc6ad33eaae385cc3763306f7f",
+      "04-Dev-Plan/qa/ST-22-85/README.md": "0b2753ffcc7c08830b7f60edc7e0fe370a985a13190962492cb8826ebd6f3eb6",
+      "04-Dev-Plan/qa/ST-22-85/worker/run.py": "5f82a2c081356fb1dddde2acf35fe8faf28c87bc6d5e0bd2fad589212a98d8d4",
+      "04-Dev-Plan/qa/ST-22-85/worker/bpy_probe.py": "529f42420df6b8052a68f3afb6e465577b7221b498fbc6ad22149659365f30e2",
+      "04-Dev-Plan/qa/ST-22-85/worker/native.mjs": "8936c5977ccf8ee0934f9e82f44aaaa4c06598c8d631ff813d1e818e85404316",
+      "04-Dev-Plan/qa/ST-22-85/worker/component_witnesses.py": "ebec9d9465619be205a5ede11cc47a8f0d6229aefcca253204908a35def7ba09",
+      "04-Dev-Plan/qa/ST-22-85/worker/results/report.json": "858ffb4dd023c6499a119442de6b88cd4d87613ba7d2853545fd5e62b91c14b3",
+      "04-Dev-Plan/qa/ST-22-85/worker/results/bpy.json": "fc0bc9f045aca80bd8bc7f5665d98bcbc6052278b67deb16107c9158f4b8d505",
+      "04-Dev-Plan/qa/ST-22-85/worker/results/native.json": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583",
+      "04-Dev-Plan/qa/ST-22-85/worker/static-preflight/static_bpy_preflight.py": "f00ee0abd68b779e49e7b5d94cdf10512bf2173d2942d61e581863d0807aea14",
+      "04-Dev-Plan/qa/ST-22-85/worker/static-preflight/static-bpy-preflight.json": "bb3eb3e1cadc0ef4a1145772cc0c3c6508fcf11c650eb471b7d2c2ec29f4bbe3",
+      "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/README.md": "6eca44833859db6c2c79cb2fdb2eb6f2cf45adcc4be40c991f47686f6083511a",
+      "04-Dev-Plan/qa/ST-22-86/plan.md": "c80b6a9f5972f92259d557d299063b68bba318835647238dc6cfc118428c938f",
+      "04-Dev-Plan/qa/ST-22-86/protected-files.json": "0e525cc2a7f5fb245fd0491de68646e7c4323014eed4f920a95ee1ffec0b34cc",
+      "04-Dev-Plan/qa/ST-22-86/method-review/method-review.json": "740e85bf8ae05fd2de8694ab94bb65c22c6a1e1f2398331d6119164c3eb64595",
+      "04-Dev-Plan/qa/ST-22-86/method-review/SHA256SUMS": "cd77f719a4ebb1fba2edd7d14649ce25221281e69b18b611b09040bbdfa01d04",
+      "04-Dev-Plan/qa/ST-22-86/static-preflight/SHA256SUMS": "c35d30304560c8fd33b29044fec3ded351c0b852883b9771b48ed9e420af7e67",
+      "04-Dev-Plan/qa/ST-22-86/static-preflight/source-preflight.json": "cba074053748894ab9539ec73b419fa517d133d6c4328b90ac0b1c6fb9f89ab0"
+    },
+    "packageCode": {
+      "authoring_snapshot.py": "bc5424008ced8ed2c17274e6935f0122c227f746748fb236e2a91963f251983d",
+      "bpy_common.py": "aa382498ca22e1af4f6f653e8807ac0bbb2c341473313f88c37e59e2c9005a45",
+      "bpy_logic.py": "414b97bed4084dcbb49da7963b5b01cee9fd1767e566b58597ffc45b945fa6f5",
+      "build_bpy.py": "088283ff1581d1eef5476f016af5fa3d1d199f3b99f76ae52e5096829f6dbb02",
+      "component_witnesses.py": "ebec9d9465619be205a5ede11cc47a8f0d6229aefcca253204908a35def7ba09",
+      "create.py": "411e635e8c94c081cfaae31e147d2f7ec229149fffe335f0034b7d21fe1e902a",
+      "infra.py": "60142d1cbb7ef0c3a52bd789ad645c7bb87a717d40f19fcddcabfdbf2ab97cd4",
+      "native.mjs": "8936c5977ccf8ee0934f9e82f44aaaa4c06598c8d631ff813d1e818e85404316",
+      "reduce85_block.py": "539e6a71c5969b3a37c4f5c7cf41efcb479de246f5afd95306be501c38948070",
+      "reduce_fresh.py": "71556cd366cb753e06ca835283e1a2fc561c34680ac56cfac352b681f89c5817",
+      "reopen_bpy.py": "e6347bb26c7a90d2bb611b2afcf61464f6e5406de2cc232858c95fa8f7800604",
+      "run.py": "98681ae401b51accd5d9f63199bba919906e6fd469cff3d81b76948abe0b87fb",
+      "source_preflight.py": "e9da8cea493b658f7ac06c6041caf6517572af45743ff2ed74ca95c84ea2e15a"
+    }
+  },
+  "actualTools": {
+    "node": "v24.22.3",
+    "three": "170",
+    "blender": "4.3.2",
+    "importer": [
+      4,
+      3,
+      47
+    ],
+    "orchestratorPython": "3.12.14",
+    "blenderEmbeddedPython": "3.13.5"
+  },
+  "budgets": {
+    "subprocessSeconds": 180,
+    "orchestrationSeconds": 420
+  },
+  "sharedImplementation": [
+    "Frozen phase1 bounded authoring/static source wrappers",
+    "Pinned ST85 reset/measure/savedParameters functions",
+    "Pinned ST85 native.mjs/component_witnesses.py/reduction block and metric helpers",
+    "Pinned ST81 raw decoder"
+  ],
+  "fullPointStreams": "External transient only; 45rows * 4states * 6832points",
+  "noNetworkInstallProviderExportOrRuntimePromotion": true,
+  "sameFrozenCandidateReproductionOnly": true,
+  "rebuiltBlendByteIdentityClaim": false
+}

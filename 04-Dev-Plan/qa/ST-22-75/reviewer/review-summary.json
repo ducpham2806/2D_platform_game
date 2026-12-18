@@ -1,0 +1,32 @@
+{
+  "story": "ST-22-75",
+  "status": "PASS_FINITE_TECHNICAL_AND_VISUAL_REVIEW",
+  "counts": {
+    "PASS": 13,
+    "technicalRuntimeBuildGroups": 12,
+    "visualObservationGroups": 1,
+    "NEEDS_WORK": 0,
+    "NOT_VERIFIED": 2
+  },
+  "technicalReportSha256": "3023b63dc70440409452ec0fb0fefcadb4616ddc0b65b9a70bd386f7362264b8",
+  "visualReportSha256": "a228b5418919336cfbf2ed71685d81ff9f5cbd750fbad4b2870a432085215cb1",
+  "inputPins": 26,
+  "independentRunner": "review-room.mjs",
+  "sourceVersion": {
+    "app.mjs": "fc0c646f0ea46d9bc006e82ebd59d8de242a4962ac41a29a86b0293b14e1d54a",
+    "build-review-room.mjs": "7805a38b5bbfc3343f7de91f9b0cef3fd37693f7ba5cc6d778b46e33e38ed5fc",
+    "index.html": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+    "style.css": "7073ec0d834cba8d3af1b0b482f3c0a2e49f0be1bbc264e57bf4b75ea98218ba",
+    "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+    "README.md": "c9eed6e03bb7dc590e84f3248dba344d6d2f5f75dc09d05df4ffed8de28ed6e8",
+    "DELIVERABLES.json": "f28a902bff7fef5dbcc8c666852fa177ba07a83a7b1eeb4f6fb014cefd0cf02b",
+    "SHA256SUMS": "b1c1637877a9fb1730c8a39156d7b8796293a4166295df4c44fe74c345590525"
+  },
+  "scope": "Standalone tool only; no runtime/G1/profile/art acceptance",
+  "resourceMeaning": "2 active rendered owned character rigs +2FX mounts;4live mixers total. Source GLTFs,4paneltemplates(including skeleton copies),2renderers and12guideprimitives retained; no total-rigs-in-memory/GPU/GC/fullpage-shutdown/performance claim.",
+  "notes": "Worker selfchecks were not used as acceptance. Own independentlybuilt UI,manual158row parity,25switch/backseek stress,5guards,PC/touch/export/network checks.",
+  "notVerified": [
+    "Art/naturalness/contact/target/profile/C1/runtime/performance/human/G1acceptance",
+    "Realphone/browserplatform coverage and provider/login/credits/jobs"
+  ]
+}

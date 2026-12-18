@@ -1,0 +1,15 @@
+{
+  "status": "MEASURED_DIAGNOSTIC_DRAFT",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "rows": 209,
+  "sourceBaselineCommit": "02d4b9ee7cfe472818fff00e346d5f84d9d43e5d",
+  "predeclarationCommit": "a488c2565917f2602ba4b883c03de1b38e469a32",
+  "noSourceModelClipVfxRuntimeEdits": true,
+  "noProviderInstallNetwork": true,
+  "humanApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "timings": "Diagnostic command durations only; not performance certification",
+  "transientArraysRetainedOutsidePackage": "/workspace/work/unit-k-import81-worker/transient/run-4",
+  "sourceCopies": 0
+}

@@ -224,6 +224,10 @@ export class PrototypeView {
     this.boltVisuals.clear();
   }
 
+  get kaiSnapshot() {
+    return this.actor.snapshot;
+  }
+
   get thornaSnapshot() {
     const encounter = this.thorna;
     if (!encounter) return undefined;

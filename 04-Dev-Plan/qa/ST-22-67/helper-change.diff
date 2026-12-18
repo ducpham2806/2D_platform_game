@@ -1,0 +1,99 @@
+diff --git a/05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/single-rig-overlay-session.mjs b/05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-session.mjs
+index a33b92f..43480a1 100644
+--- a/05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/single-rig-overlay-session.mjs
++++ b/05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-session.mjs
+@@ -4 +4 @@ import { overlayWeight } from "../shoot-overlay-study/shoot-overlay-player.mjs";
+-export function createSingleRigOverlaySession(
++export function createSingleRigPoseCarrySession(
+@@ -65,0 +66,7 @@ export function createSingleRigOverlaySession(
++  const bridgeDuration = config.bridgeDurationSeconds;
++  if (
++    !Number.isFinite(bridgeDuration) ||
++    bridgeDuration <= 0 ||
++    bridgeDuration >= shootClip.duration
++  )
++    throw Error("Expected finite positive bridge shorter than Shoot");
+@@ -80 +87 @@ export function createSingleRigOverlaySession(
+-  rootGroup.name = "UnitKSingleRigOverlayReview";
++  rootGroup.name = "UnitKSingleRigPoseCarryReview";
+@@ -95,0 +103,32 @@ export function createSingleRigOverlaySession(
++  let armNodes = null,
++    nativeQ = null,
++    capturedQ = null;
++  let carryActive = false,
++    carryAge = 0,
++    carryWeight = 0,
++    carryCount = 0;
++  function restoreNative() {
++    if (nativeQ)
++      armNodes.forEach((node, i) => node.quaternion.copy(nativeQ[i]));
++  }
++  function applyCharacterPose() {
++    nativeQ = armNodes.map((node) => node.quaternion.clone());
++    carryWeight = carryActive
++      ? Math.max(
++          0,
++          Math.min(
++            1,
++            (() => {
++              const u = Math.max(0, Math.min(1, carryAge / bridgeDuration));
++              return u * u * u * (10 + u * (-15 + 6 * u));
++            })(),
++          ),
++        )
++      : carryAge >= bridgeDuration
++        ? 1
++        : 0;
++    if (carryActive)
++      armNodes.forEach((node, i) =>
++        node.quaternion.copy(capturedQ[i]).slerp(nativeQ[i], carryWeight),
++      );
++  }
+@@ -100 +139 @@ export function createSingleRigOverlaySession(
+-      throw Error("Single-rig overlay session disposed");
++      throw Error("Single-rig pose-carry session disposed");
+@@ -127,0 +167,3 @@ export function createSingleRigOverlaySession(
++    armNodes = nativeQ = capturedQ = null;
++    carryActive = false;
++    carryAge = carryWeight = carryCount = 0;
+@@ -172,0 +215,9 @@ export function createSingleRigOverlaySession(
++      carry: {
++        active: carryActive,
++        ageSeconds: carryAge,
++        durationSeconds: bridgeDuration,
++        weight: carryWeight,
++        triggerCount: carryCount,
++        nativeLocalQuaternions: nativeQ?.map((q) => q.toArray()) ?? null,
++        capturedLocalQuaternions: capturedQ?.map((q) => q.toArray()) ?? null,
++      },
+@@ -215,0 +267,3 @@ export function createSingleRigOverlaySession(
++    const outgoing = armNodes.map((node) => node.quaternion.clone());
++    const interrupted = shotActive || carryActive;
++    restoreNative();
+@@ -220,0 +275,4 @@ export function createSingleRigOverlaySession(
++    carryActive = interrupted;
++    carryAge = carryWeight = 0;
++    capturedQ = interrupted ? outgoing : null;
++    if (interrupted) carryCount++;
+@@ -222,0 +281 @@ export function createSingleRigOverlaySession(
++    applyCharacterPose();
+@@ -260,0 +320,5 @@ export function createSingleRigOverlaySession(
++      restoreNative();
++      if (carryActive) {
++        carryAge = Math.min(bridgeDuration, carryAge + dt);
++        carryActive = carryAge < bridgeDuration;
++      }
+@@ -271,0 +336 @@ export function createSingleRigOverlaySession(
++      applyCharacterPose();
+@@ -293,0 +359,3 @@ export function createSingleRigOverlaySession(
++    carryActive = false;
++    carryAge = carryWeight = carryCount = 0;
++    capturedQ = null;
+@@ -300,0 +369 @@ export function createSingleRigOverlaySession(
++    applyCharacterPose();
+@@ -331,0 +401,3 @@ export function createSingleRigOverlaySession(
++    armNodes = ["ArmR", "ForearmR"].map((name) =>
++      characterRoot.getObjectByName(name),
++    );
+@@ -368,0 +441 @@ export function createSingleRigOverlaySession(
++    applyCharacterPose();

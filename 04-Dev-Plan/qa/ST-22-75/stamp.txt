@@ -1,0 +1,11 @@
+ST-22-75 standalone review room — final source freeze, DRAFT
+Base: 32bfe1c852cc42f5da10791691b3001a925258a3
+Parent captures: media/pc-art.png (frame13), media/pc-guides.png (frame23), media/touch-guides.png (frame13). Full-page PC1280x800 / emulated Pixel7 landscape915x412 CSS; scroll permitted.
+These screenshots prove only this standalone tool, not game/runtime or art/G1 acceptance.
+fc0c646f0ea46d9bc006e82ebd59d8de242a4962ac41a29a86b0293b14e1d54a  05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room/app.mjs
+a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93  05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room/index.html
+7073ec0d834cba8d3af1b0b482f3c0a2e49f0be1bbc264e57bf4b75ea98218ba  05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room/style.css
+7805a38b5bbfc3343f7de91f9b0cef3fd37693f7ba5cc6d778b46e33e38ed5fc  05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room/build-review-room.mjs
+7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e  05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room/serve-review-room.mjs
+545bf54428531fa85267623bdaeefccf8f15c5677546689f2aec31fbdccc567d  04-Dev-Plan/qa/ST-22-75/capture-room.mjs
+Build input pins: build/build-manifest.json; site bytes: build/site-files.json; reviewer has separate stamp.

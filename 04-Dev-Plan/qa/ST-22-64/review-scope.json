@@ -1,0 +1,35 @@
+{
+  "implementationStatus": "PASS_READ_ONLY_RUNTIME_DIAGNOSTICS",
+  "baseCommit": "a67243e8af6e46e288ba68a9758550f8c564f2a5",
+  "scope": [
+    "copied debug-only runtime Kai diagnostic",
+    "pause/resume/retry and full-document room link observations",
+    "no motion adapter, production asset or game policy change"
+  ],
+  "sourceSha256": {
+    "game/src/prototype3d/models.ts": "edf29322590749deae069697ff4e7430e62f35d6b2281718163edff46b4cd3d6",
+    "game/src/prototype3d/view.ts": "cf13836fa91430e77f2aaae0275d0f29c8b6d218a40d61171d1cdf5e4379747d",
+    "game/src/prototype3d/main.ts": "d84a8446e9f38d2e419a70050d68f92a8c7aa54f49d9fb0e2d02c603c45f2f5a",
+    "game/scripts/smoke-check.mjs": "0e836fc078fc1dbb025b8b5f0fed3d3da8689e6494f6e84fcf24727a134e08ad",
+    "game/tests/kai-actor-snapshot.test.ts": "6430b8150cb95a2340fa66247ef5bb97a3e43c70f37ef04c809edb666c574b31"
+  },
+  "browserCases": 8,
+  "browserErrors": 0,
+  "roomLinkHops": 4,
+  "independentChecks": 16,
+  "parentReproductionChecks": 16,
+  "unitTests": 895,
+  "nativeOhMyGame": "PASS",
+  "publicMcp": "BLOCKED_APP_COULD_NOT_START",
+  "catalog": "UNAVAILABLE_NOT_VERIFIED",
+  "artG1": "NOT_ACCEPTED_BY_THIS_STORY",
+  "unverified": [
+    "history/BFcache",
+    "pagehide/visibility browser lifecycle",
+    "GPU/GC/dispose",
+    "one-rig motion integration",
+    "new Tripo model/rig/credits",
+    "real-device performance/G1"
+  ],
+  "artifactFormatting": "Orchestrator retained runtime-source.diff with zero context to avoid whitespace-only diff context lines in the repository. Reviewed source bytes unchanged; manifests refreshed."
+}

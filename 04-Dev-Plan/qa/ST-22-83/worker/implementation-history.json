@@ -1,0 +1,29 @@
+{
+  "status": "IMPLEMENTATION_HISTORY_NOT_SOURCE_ASSET_DEFECT",
+  "firstAttempt": {
+    "stage": "Postmeasurement optional installed-source navigation locator",
+    "failure": "Two exact if vnode.type == VNode.Bone statements found at102/175; ambiguity correctly asserted. Native/Bpy probes, selected clocks and point controls had succeeded.",
+    "failureReceiptSha256": "81edc20a092d72ddca5a05413bc0114002d17e2a208596bdd2ca6f1c3e214bce",
+    "sourceRunnerSha256": "297d2a1505b8971848e5e50207ef256fd9a9fa3318a06740cc60224c4f44df9a",
+    "retainedExternalSource": "/workspace/work/unit-k-joint83-worker/failed-run1-run.py"
+  },
+  "correction": "Disambiguate exact source statement with next significant group_name = vnode.blender_bone_name; no backend/reducer/grid change.",
+  "successfulRun2": {
+    "twoSubprocessExitCodes": [
+      0,
+      0
+    ],
+    "sourceRunnerSha256": "8b1882ed0735e3012e34d4bb7f4f32bb2e9350d09602cc7e04def57ec29ce13f"
+  },
+  "finalRun3": {
+    "twoSubprocessExitCodes": [
+      0,
+      0
+    ],
+    "change": "Explicit finite/affine/invertibility checks on every input reference/pose/inverse-bind matrix and report controls, no numeric cutoff or metric/grid change.",
+    "run2And3BackendSnapshotsByteIdentical": true,
+    "run2And3AllRowsRankingsPointControlsExactlyEqual": true
+  },
+  "planCommittedBeforePosedMeasurements": true,
+  "newAssetOrRuntimeChange": false
+}

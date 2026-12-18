@@ -25,35 +25,23 @@ Mẫu:
 
 ---
 
-## 2026-12-03: Gom nguồn thử Cyber và sửa lỗi định dạng CI
+## 2026-12-18 · ST-22-142 · Số khung Idle trước Jump
 
-- **Nhánh / nền:** `codex/cyber-handoff-20261203`, main `49c4385`.
-- **Mục tiêu:** đưa nguồn đã bàn giao vào repo để tiếp tục làm, giữ thay đổi Verdant mới.
-- **Mỹ thuật:** khôi phục bản gốc Kai, asset 3D rời và Bramble vào thư mục review. Không thay model Kai mặc định, không dùng mẫu Tripo hay nhánh 2D/2.5D.
-- **Runtime:** chặn Enter lặp, báo đúng điểm hồi sinh, báo khóa ngắm lõi, đứng yên hiệu ứng cổng khi tạm dừng và nhắc né lúc Thorna đổi pha. Đối chiếu thêm các bản vá giờ trước cho input, HUD, báo cáo và âm thanh; giữ G1, khóa xoay màn hình QB-93 và khí hậu Verdant mới.
-- **CI:** Prettier chỉ bỏ qua đúng JSON báo cáo asset do CI sinh. Kiểm nguồn khác và upload artifact giữ nguyên.
-- **Kiểm tra:** Blender 35 nguồn mở được; 33 GLB qua kiểm cấu trúc. Runtime mô phỏng 84/84 Enter, 30/30 hồi sinh, 32/32 khóa ngắm, 26/26 hiệu ứng cổng và 46/46 chỉ dẫn đổi pha; test 886/886, asset 17/17, typecheck, build và lint đạt. Prettier đỏ→xanh đúng một JSON.
-- **Còn dở:** chưa có model Kai giáp xanh navy đúng đích. Xung đột gói cũ được tích hợp theo hành vi, không thay các tài liệu kế hoạch mới. Không coi kiểm cục bộ là nghiệm thu thiết bị.
-- **Tiếp theo:** mở nguồn trong thư mục review; đối chiếu từng thay đổi cũ có xung đột với thiết kế hiện tại trước khi tích hợp.
+- Nền sạch a3f57d1 trên feat/ohmygame-studio-integration. Kế hoạch ab0a0c9.
+- [QA142](qa/ST-22-142/README.md) cả hai hệ số trượt cùng 32/60 ca. Sau sáu khung Idle vẫn có hai ca tăng chênh vận tốc. Giữ GLB, runtime và G1 mở.
+- Worker viết phép đo, Reviewer độc lập kiểm lại các ca trượt. 4 test khoảng đo, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử đối chứng đặt lại pha Idle khi nhả.
 
-## 2026-12-03: Rà toàn bộ nhánh và gộp Verdant
+## 2026-12-18 · ST-22-141 · Nhả Run rồi Jump hoặc Dash
 
-- **Nền:** GitHub main `68540f8`, nhánh Verdant `d63e18f` (PR #16).
-- **Kiểm kê:** 15 nhánh GitHub, 6 nhánh local, 16 đầu PR và 2 worktree. Nhánh Verdant có 11 commit chưa vào main. QB-93 đã có khi fetch.
-- **Tích hợp:** gộp bằng hai cha, tái xuất Blender/GLB với đủ 52 module, 10 pivot và 14.812 tam giác. So hình học với cả hai đầu nhánh.
-- **Bố trí:** bỏ một bản nền trùng và dịch cụm soi mẫu sang tấm nền kế bên để tránh máng cáp. Giữ cấu hình va chạm và đòn boss của hai nhánh.
-- **Tài liệu:** giữ mã 31–33 của main, cấp 41–43 cho vách/giàn ươm/bồn hoa từ PR và 44 cho mái che/biển cửa kỹ thuật.
-- **Kiểm:** 877 Vitest, 17 Node, 5 GLB, lint, format, build, docs-check, LAN loopback hai phòng, Reviewer 3/3 và smoke 8/8. [Báo cáo tích hợp](qa/2026-12-03-gop-verdant/README.md).
-- **Tiếp theo:** lượt G1 vẫn cần người chơi thật. Kai thân gọn, giáp xanh vẫn chờ đúng nguồn.
+- Nền sạch d0dde4a trên feat/ohmygame-studio-integration. Kế hoạch f177432.
+- [QA141](qa/ST-22-141/README.md) thử năm hệ số ở 60 Hz. Hệ số 0,25 còn 10/30 ca xấu đi. Giữ GLB, runtime và G1 mở.
+- Worker viết hàm trọng số và test, Reviewer độc lập kiểm lại danh sách trượt. 2 test trọng số, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thay đổi số khung Idle trước Jump để đo ảnh hưởng của thời điểm ngắt.
 
-## 2026-12-03: Bổ sung biểu mẫu phản hồi G1
+## 2026-12-18 · ST-22-140 · Pha Idle và tốc độ nhả Run
 
-- **Nền:** main `c26db74`. Commit biểu mẫu `7b9f1e5`.
-- **Mục tiêu:** thu câu trả lời G1 ngay trong Trạm phản lực theo EP-11.
-- **OWR:** Director đối chiếu G1/QB-93. Worker đo lường và giao diện thực hiện song song. Reviewer kiểm bản build từng phạm vi.
-- **ST-22-07a:** ghi cách điều khiển, điểm Nhảy/Lướt/Bắn 1–5 và ý muốn chơi tiếp. Câu bỏ qua không sinh điểm.
-- **Báo cáo:** giữ định dạng v1, mã gửi của bản cũ chưa đổi và biểu mẫu riêng của Thorna.
-- **Sửa lỗi:** gõ P hoặc đóng bằng Esc trong bảng Kết quả đo giữ trận tạm dừng.
-- **Kiểm:** 875 test, lint, format, build và docs-check. Kiểm LAN loopback hai phòng. Reviewer đạt ba ca gồm lưu/mở lại/gửi, bản v1 và lọc trường Thorna. [QA](qa/ST-22-07a/README.md).
-- **Nhánh QB-93:** ST-14-02a tự tạm dừng khi xoay dọc trên cảm ứng, giữ bản nháp và đợi bấm Tiếp tục sau khi xoay ngang. Reviewer đạt hai phòng và PC cửa sổ hẹp. [QA](qa/ST-14-02a/README.md). Nhánh chờ tích hợp sau lượt G1 theo EP-14.
-- **Tiếp theo:** thu đủ lượt G1 trên cùng build. Kai thân gọn giáp xanh chờ đúng nguồn.
+- Nền sạch b857ad0 trên feat/ohmygame-studio-integration. Kế hoạch 9be17be.
+- [QA140](qa/ST-22-140/README.md) thử năm cách nhả Run. Giữ pha và giảm tuyến tính đủ 85 ms vẫn có 3/10 ca tăng một chỉ số. Giữ GLB, runtime và G1 mở.
+- Worker viết phép đo, Reviewer độc lập rà tĩnh bốn tổ hợp chính. 5 test vectơ, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử giảm tốc bước đầu khi nhả và kiểm tra ngắt bằng Jump, Dash.

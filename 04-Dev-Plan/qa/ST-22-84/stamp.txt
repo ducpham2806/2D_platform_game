@@ -1,0 +1,10 @@
+ST84 finite one-case source-zero-tangent handle counterfactual PASS; diagnostic/art DRAFT, G1 OPEN.
+Plan 9db491f4c78fcc3b88db34316be3ffac9355b7ff before posed measurement; method-only review separate from fresh runtime review.
+Source64keyvalues/64frames packedF32 exact; 32source4D tangent tuples zero; constant signs+1. Only copy8curves/64handles change; all co/122others/11originalactions unchanged.
+One matched Shoot5/34 clock: max vertex40.157682750mm ->0.279962809micrometers; RMS5.198420148mm ->0.107795643micrometers. Muzzle residual0.214882855micrometers. Descriptive, no acceptance threshold.
+Native/B0 exactST82, B2 full vertices/Muzzle exactB0; copy removed/openingstate/IDs restored, no saved candidate or source repair/export.
+Fresh runtime reviewer evidence in reviewer/. Parent5Worker reports exact; vendored runtime review reproduction separate, root not another independent reviewer.
+3515 other tracked files preserved; canvas appends1QAfile,3boards/128assets/199nodes. Source/model/animation/VFX/runtime unchanged.
+895tests/78files+requiredchecks/docs0warnings/native project-preview-canvas PASS;CI not asserted.
+No provider activation/generation/refill/purchase;catalogcurl7/HTTP000,Tripo login/credit/jobs NOT_VERIFIED.
+No wholecurve/generalnonzero/historicalcause/C1/contact/aim/PBR/neutral/roundtrip/runtime/performance/human/G1 acceptance. Next:fixed Shoot sample/key/segment validation before Save As candidate and asset gate/two-room review.

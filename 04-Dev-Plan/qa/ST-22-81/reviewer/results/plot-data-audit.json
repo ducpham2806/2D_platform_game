@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "shape": [
+    11,
+    19
+  ],
+  "tableCells": 209,
+  "exactTableAgainstMetrics": true,
+  "phaseLabels": [
+    "0/1",
+    "1/34",
+    "3/34",
+    "5/34",
+    "7/34",
+    "9/34",
+    "11/34",
+    "13/34",
+    "15/34",
+    "17/34",
+    "19/34",
+    "21/34",
+    "23/34",
+    "25/34",
+    "27/34",
+    "29/34",
+    "31/34",
+    "33/34",
+    "1/1"
+  ],
+  "units": "mm",
+  "scale": "linear zero to actual global maximum; no floor/log",
+  "actualMissingRows": 0,
+  "maskedMissingImplementation": "analyze.py masked_all; only measured values assigned; set_bad gray plus N/M annotation",
+  "positiveValuesDisplayedAsRounded0000": 92,
+  "plotIsDiagnosticNotArtApproval": true,
+  "pngSha256": "0563cfc5044c93455b2e49f5e3803375f346de76291e2a1e092b8740bbd1e932",
+  "tableSha256": "8f610068a1bc39c09aab399078442ada0a0a3f59a8c88ddcfad9a80f1b5fc2e5"
+}

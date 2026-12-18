@@ -1,0 +1,25 @@
+[
+  {
+    "name": "bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-roundtrip88/package/export_bpy.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-roundtrip88/artifact1/Unit-K-Shoot-Roundtrip-draft.glb",
+      "/workspace/work/unit-k-roundtrip88/readonly2-results",
+      "/workspace/work/unit-k-roundtrip88/readonly2-transient",
+      "READONLY"
+    ],
+    "exitCode": 1,
+    "timedOut": false,
+    "timeoutSeconds": 180,
+    "externalLog": "/workspace/work/unit-k-roundtrip88/readonly2-transient/bpy.log"
+  }
+]

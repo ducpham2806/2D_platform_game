@@ -1,0 +1,38 @@
+{
+  "status": "PASS_BOUNDED_ROOT_INTEGRATION_AUDIT_NOT_PARITY_APPROVAL",
+  "baseCommit": "35b4adbe0d9a57b4c25d9f88e7787b1454e073db",
+  "protectedOtherTrackedFiles": 3793,
+  "sourceCandidateRuntimeOldAssetsVfxPreserved": true,
+  "worker": {
+    "files": 46,
+    "bytes": 583784,
+    "shaList": "b6e01feb53f5d41c95ba7ecd7e40803f01069e48f4aa8f406eac020781121e40"
+  },
+  "method": {
+    "files": 4,
+    "bytes": 4041,
+    "shaList": "8bcd1baedcf25c0204445bd8cebbb7f95cc6856b069d511315ffd780b0d0fd36"
+  },
+  "asset": {
+    "files": 4,
+    "bytes": 448596,
+    "shaList": "161c987ad443cad6367077712e569ec4931c026dbaf2d1d971d8a4ae10fbc55b"
+  },
+  "oldMotionNodes": 203,
+  "newMotionNodes": 205,
+  "canvasOnlyTwoFileRefsAppended": true,
+  "oldCanvasAssetsJobsIndexEdgesLayoutViewportPreserved": true,
+  "sourceIndexCanonicalAppendOnly": true,
+  "journalEntries": 3,
+  "oldestST85ArchivedUnchanged": true,
+  "contextBytes": 20144,
+  "startLines": 60,
+  "newLocalMarkdownLinksChecked": 16,
+  "actualExportCount": 1,
+  "sourceSaveCount": 0,
+  "parity": "NEEDS_WORK",
+  "independentReview": "NOT_VERIFIED",
+  "rootIsIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

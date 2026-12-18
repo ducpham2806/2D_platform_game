@@ -1,0 +1,62 @@
+{
+  "status": "PASS_BOUNDED_FINITE_DIAGNOSTIC_DRAFT",
+  "blockingFindings": [],
+  "verified": [
+    "Frozen Worker CLI exits0; five core JSON outputs byte-exact.",
+    "Own raw GLB decoder confirms37packedF32constantSTEP,2CUBICshared8keys,32zero4Dtangents; exactF64requested union47aliases/45rows.",
+    "Own math.dist/math.fsum reduction audits all45x6832x4effects and180finite raw streams; Euclidean/RMS/squared sums/component/witness/tie ranges/component axis ties/row ties/full digests/fixed3934/Muzzle/algebra.",
+    "Readback clocks agree B0/B1/B2; Native consumes B0actual seconds; all12near-key rows retain both intended sides;44actual groups include04/05collision;endpoint44legitimately pauses with cached effectiveTimeScale1.",
+    "All45B2fullcoordinate digests/Muzzle exactly B0. Fresh84control metrics/digests/fixed3934/Muzzle/algebra/actualhandle policy exactly historical84.",
+    "Own seven existing-grid role probes use no Worker modules; own Bpy clocks feed fresh native per row; all28fullcoordinate digests,224selected-coordinate records,Muzzle/clocks and64stored handles exactly match fresh Worker.",
+    "Own Bpy source-key mapping64values/64frames packedF32 exact/signs+1/zero tangents, own6832ordinal weights/material triangles/importer source pins exact;8target curves64handle keys,122other curves/11original actions preserved;onecopy/patch and opening context/IDs restored.",
+    "246critical source/QA81-84/immutable85plan-grid-method/Worker files unchanged before/after. Root owns broader3577-file guard and game/docs/canvas checks."
+  ],
+  "numericReduction": {
+    "definition": "8 ULP of larger compared binary64 result; numeric reduction only, never art tolerance, tie or coordinate tolerance.",
+    "nonExactComparisons": 17,
+    "maximumAbsoluteDifference": 6.938893903907228e-18,
+    "maximumBudgetFraction": 0.125
+  },
+  "boundedMeasurements": [
+    {
+      "name": "baseline_B0_minus_N",
+      "maximumDistanceMeters": 0.04015768275001159,
+      "maximumPerRowRmsMeters": 0.005198420147710051,
+      "pooledRmsMeters": 0.0018192833772657756,
+      "pooledSumSquared": 1.017562454569229,
+      "maximumComponentMeters": 0.03399647506271242
+    },
+    {
+      "name": "interventionResidual_B1_minus_N",
+      "maximumDistanceMeters": 3.552983083288564e-07,
+      "maximumPerRowRmsMeters": 1.1489774651977021e-07,
+      "pooledRmsMeters": 1.082996648087629e-07,
+      "pooledSumSquared": 3.605907620745935e-09,
+      "maximumComponentMeters": 3.468192768529832e-07
+    },
+    {
+      "name": "response_B1_minus_B0",
+      "maximumDistanceMeters": 0.04015765131062678,
+      "maximumPerRowRmsMeters": 0.005198414813074639,
+      "pooledRmsMeters": 0.00181928209890976,
+      "pooledSumSquared": 1.0175610245483269,
+      "maximumComponentMeters": 0.03399658203125
+    },
+    {
+      "name": "rollback_B2_minus_B0",
+      "maximumDistanceMeters": 0.0,
+      "maximumPerRowRmsMeters": 0.0,
+      "pooledRmsMeters": 0.0,
+      "pooledSumSquared": 0.0,
+      "maximumComponentMeters": 0.0
+    }
+  ],
+  "scopeLimits": [
+    "Finite nonuniform logical requested-grid statistic, duplicate actual clock weighted twice; not45independent clocks or time integration.",
+    "No acceptance threshold or promised improvement, no fullcurve/C1/nonzero/generalcausality/historical79identity/isolatedchannel/aim-contact-PBR-neutral/roundtrip/runtime-performance proof.",
+    "No source edit, candidate save/export, provider/network/install/purchase, product writes, human/art approval orG1acceptance."
+  ],
+  "diagnosticModelArt": "DRAFT",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

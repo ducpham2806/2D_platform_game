@@ -1,0 +1,1430 @@
+{
+  "status": "PASS_FINITE_REVIEW_SESSION_LIFECYCLE",
+  "task": "ST-22-63",
+  "node": "v24.22.3",
+  "three": "170",
+  "inputs": {
+    "helperSha256": "3c8b16b47dbf09f726fa9308a8fdc0b3f0ae99ed390b74575612d71caee3c4b7",
+    "recipeSha256": "7300e3672d41852860b619d2eedd3e51d6ffceb441718dcf932c8f95028bb1db"
+  },
+  "summary": {
+    "checks": 33,
+    "fixtures": 25,
+    "traceRows": 632,
+    "eventRows": 64,
+    "maxLiveMixers": 13,
+    "retiredMixerChecks": 733,
+    "retiredMountChecks": 224,
+    "retiredRootChecks": 509,
+    "maxActiveControlGapM": 0,
+    "maxCancelledBaseGapM": 0,
+    "maxCancelMuzzleJumpM": 0.5646178997995179,
+    "sharedDisposals": 0
+  },
+  "checks": [
+    {
+      "name": "Lifecycle fixture default-unchanged",
+      "passed": true,
+      "details": {
+        "samples": 171
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-cancel-before-first",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-cancel-carry",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-cancel-fire-before",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-cancel-fire-exact",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-cancel-fire-after",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-cancel-flash",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-cancel-after-end",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-cancel-priority",
+      "passed": true,
+      "details": {
+        "samples": 4
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-advance-priority",
+      "passed": true,
+      "details": {
+        "samples": 5
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-reset-pending",
+      "passed": true,
+      "details": {
+        "samples": 8
+      }
+    },
+    {
+      "name": "Lifecycle fixture default-invalid-atomic",
+      "passed": true,
+      "details": {
+        "samples": 9
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-unchanged",
+      "passed": true,
+      "details": {
+        "samples": 171
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-cancel-before-first",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-cancel-carry",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-cancel-fire-before",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-cancel-fire-exact",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-cancel-fire-after",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-cancel-flash",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-cancel-after-end",
+      "passed": true,
+      "details": {
+        "samples": 14
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-cancel-priority",
+      "passed": true,
+      "details": {
+        "samples": 4
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-advance-priority",
+      "passed": true,
+      "details": {
+        "samples": 5
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-reset-pending",
+      "passed": true,
+      "details": {
+        "samples": 8
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-invalid-atomic",
+      "passed": true,
+      "details": {
+        "samples": 9
+      }
+    },
+    {
+      "name": "Lifecycle fixture rapid-20-epochs",
+      "passed": true,
+      "details": {
+        "samples": 42
+      }
+    },
+    {
+      "name": "Active frozen62 and cancelled same-time base marker identity",
+      "passed": true,
+      "details": {
+        "maxActiveControlGapM": 0,
+        "maxCancelledBaseGapM": 0
+      }
+    },
+    {
+      "name": "Actual retained old resources stopped/uncached/detached",
+      "passed": true,
+      "details": {
+        "retiredMixerChecks": 733,
+        "retiredMountChecks": 224,
+        "retiredRootChecks": 509
+      }
+    },
+    {
+      "name": "Construction failure cleanup base-factory",
+      "passed": true
+    },
+    {
+      "name": "Construction failure cleanup episode-factory",
+      "passed": true
+    },
+    {
+      "name": "Construction failure cleanup fx-mixer",
+      "passed": true
+    },
+    {
+      "name": "Construction failure cleanup missing-fx-node",
+      "passed": true
+    },
+    {
+      "name": "Construction failure cleanup reset-factory",
+      "passed": true
+    },
+    {
+      "name": "Shared source resources/default TRS/tracks/protected19 files preserved",
+      "passed": true,
+      "details": {
+        "sharedDisposals": 0
+      }
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "default-unchanged",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 171,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-cancel-before-first",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-cancel-carry",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-cancel-fire-before",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-cancel-fire-exact",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-cancel-fire-after",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-cancel-flash",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-cancel-after-end",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-cancel-priority",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 4,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-advance-priority",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 5,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-reset-pending",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 8,
+      "deliveredEvents": [
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "A",
+          "timeSeconds": 0.42,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "B",
+          "timeSeconds": 0.62,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "default-invalid-atomic",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.44
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 9,
+      "deliveredEvents": [],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-unchanged",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 171,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-cancel-before-first",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-cancel-carry",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-cancel-fire-before",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-cancel-fire-exact",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-cancel-fire-after",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-cancel-flash",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-cancel-after-end",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 14,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-cancel-priority",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 4,
+      "deliveredEvents": [],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-advance-priority",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 5,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-reset-pending",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 8,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        }
+      ],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-invalid-atomic",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 9,
+      "deliveredEvents": [],
+      "finalState": "disposed"
+    },
+    {
+      "id": "rapid-20-epochs",
+      "scenario": {
+        "requests": [
+          {
+            "id": "A",
+            "time": 0.24
+          },
+          {
+            "id": "B",
+            "time": 0.28
+          },
+          {
+            "id": "C",
+            "time": 0.32
+          }
+        ],
+        "sourcePhaseSeconds": 0.6,
+        "fadeSeconds": 0.36
+      },
+      "samples": 42,
+      "deliveredEvents": [
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 1
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 2
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 3
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 4
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 5
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 6
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 7
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 8
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 9
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 10
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 11
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 12
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 13
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 14
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 15
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 16
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 17
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 18
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 19
+        },
+        {
+          "id": "C",
+          "timeSeconds": 0.5,
+          "status": "scheduled",
+          "reason": null,
+          "generation": 20
+        }
+      ],
+      "finalState": "disposed"
+    }
+  ],
+  "failureProof": [
+    {
+      "kind": "base-factory",
+      "mixers": 1,
+      "roots": 1,
+      "allMixerCachesEmpty": true,
+      "allClonedRootsDetached": true,
+      "terminalAfterResetFailure": null
+    },
+    {
+      "kind": "episode-factory",
+      "mixers": 9,
+      "roots": 9,
+      "allMixerCachesEmpty": true,
+      "allClonedRootsDetached": true,
+      "terminalAfterResetFailure": null
+    },
+    {
+      "kind": "fx-mixer",
+      "mixers": 10,
+      "roots": 9,
+      "allMixerCachesEmpty": true,
+      "allClonedRootsDetached": true,
+      "terminalAfterResetFailure": null
+    },
+    {
+      "kind": "missing-fx-node",
+      "mixers": 10,
+      "roots": 9,
+      "allMixerCachesEmpty": true,
+      "allClonedRootsDetached": true,
+      "terminalAfterResetFailure": null
+    },
+    {
+      "kind": "reset-factory",
+      "mixers": 22,
+      "roots": 18,
+      "allMixerCachesEmpty": true,
+      "allClonedRootsDetached": true,
+      "terminalAfterResetFailure": "disposed"
+    }
+  ],
+  "trace": {
+    "file": "lifecycle-trace.csv.gz",
+    "rows": 632,
+    "header": [
+      "fixture",
+      "operation_index",
+      "method",
+      "argument",
+      "expected_generation",
+      "expected_error",
+      "state",
+      "generation",
+      "time_s",
+      "selected_id",
+      "kind",
+      "flash",
+      "owned_mixers",
+      "owned_roots",
+      "owned_mounts",
+      "root_children",
+      "visible_actors",
+      "visible_mounts",
+      "released_mixers",
+      "muzzle_x_m",
+      "muzzle_y_m",
+      "muzzle_z_m",
+      "pelvis_x_m",
+      "pelvis_y_m",
+      "pelvis_z_m",
+      "foot_l_x_m",
+      "foot_l_y_m",
+      "foot_l_z_m",
+      "foot_r_x_m",
+      "foot_r_y_m",
+      "foot_r_z_m",
+      "arm_qx",
+      "arm_qy",
+      "arm_qz",
+      "arm_qw",
+      "forearm_qx",
+      "forearm_qy",
+      "forearm_qz",
+      "forearm_qw",
+      "events_count",
+      "event_ids",
+      "cleanup_cache_empty",
+      "cleanup_detached",
+      "cancel_muzzle_jump_m"
+    ],
+    "rawSha256": "dd0d36d654c73826cce29dd21546897d0b9fad5de160879dc4045c23b9320001",
+    "gzipSha256": "1b8d6deee3274a02eb38a1d66b886906c02b8014de36f1f58faee8e2adc5d812",
+    "units": "time_s seconds; markers m; raw local quaternion components"
+  },
+  "events": {
+    "file": "lifecycle-events.csv",
+    "rows": 64,
+    "sha256": "1e0622829dab23117f4d0ea59f597b80436fe9da776564ae216a6f07c04677d5",
+    "intervals": "advance(previous,t]; cancel(previous,t); generation tags"
+  },
+  "operations": {
+    "file": "lifecycle-operations.json",
+    "rows": 632
+  },
+  "sourceImmutability": {
+    "tracksBefore": "b019f4c32f9cbfb81cb256e300fedef132dc4d7f2a4e783bf0377ec3fddc0c9b",
+    "tracksAfter": "b019f4c32f9cbfb81cb256e300fedef132dc4d7f2a4e783bf0377ec3fddc0c9b",
+    "posesBefore": "8e51c340823f2d4d832cb50db91218d495ad28cb1a335c2ec81b25b9ef648dff",
+    "posesAfter": "8e51c340823f2d4d832cb50db91218d495ad28cb1a335c2ec81b25b9ef648dff"
+  },
+  "protectedBefore": {
+    "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-player.mjs": "0b4863d27f9d180470a1da1cc3b5a6454b98501e6ae6a04e1ec92969948f6805",
+    "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-scenarios.json": "bc874c5794115dfeee250170c3a86351668eef0fde587f991c6cad57a256431a",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-audit.json": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "protectedAfter": {
+    "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-player.mjs": "0b4863d27f9d180470a1da1cc3b5a6454b98501e6ae6a04e1ec92969948f6805",
+    "05-Assets/prototype-3d/review/kai-unit-k/aim-reference-study/aim-reference-scenarios.json": "bc874c5794115dfeee250170c3a86351668eef0fde587f991c6cad57a256431a",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-scenarios.json": "f9f3801165a6998178d20df3dcf078258c399b637318efc5d5e3844d114a323d",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-audit.json": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-carry-study/velocity-carry-review-player.mjs": "28809d49f3bf460016dd7b41c57015926e1b405e502da362d0463b022c56f1d7",
+    "05-Assets/prototype-3d/review/kai-unit-k/velocity-audit/velocity-math.mjs": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+    "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+    "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+    "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "limits": [
+    "Review-only monotonic session, no seek or runtime controller integration",
+    "Cancellation explicitly hard-cuts to live same-time base; not C0/natural transition approval",
+    "Generation guards reject stale calls before mutation; reset creates fresh owned clones/mixers/captures",
+    "Disposal stops/uncaches only owned mixers and detaches clones/mounts; shared geometry/material/texture retained",
+    "Finite fixture/resource statistics are not GPU memory, performance, gameplay cadence, art, target aim, C1/C2 or G1 acceptance",
+    "No provider generation, balance, credit or purchase"
+  ]
+}

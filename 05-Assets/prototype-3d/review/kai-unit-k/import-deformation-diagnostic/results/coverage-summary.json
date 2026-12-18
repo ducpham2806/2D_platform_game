@@ -1,0 +1,133 @@
+{
+  "clips": [
+    {
+      "clip": "Pose_Check",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 27,
+      "stepDiscontinuityCount": 0,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 0,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 0,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "Run",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 25,
+      "stepDiscontinuityCount": 22,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 22,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 22,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "Jump",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 26,
+      "stepDiscontinuityCount": 25,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 25,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 25,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "Dash",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 25,
+      "stepDiscontinuityCount": 24,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 24,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 24,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "DashToIdle",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 25,
+      "stepDiscontinuityCount": 24,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 24,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 24,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "Idle",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 36,
+      "stepDiscontinuityCount": 0,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 0,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 0,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "DashToFall",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 2,
+      "stepBoundaryCount": 25,
+      "stepDiscontinuityCount": 25,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 25,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 25,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "AirLand",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 25,
+      "stepDiscontinuityCount": 25,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 25,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 25,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "Shoot",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 2,
+      "stepBoundaryCount": 37,
+      "stepDiscontinuityCount": 0,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 0,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 0,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "Fall",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 31,
+      "stepDiscontinuityCount": 0,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 0,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 0,
+      "unequalSamplerRangeCount": 0
+    },
+    {
+      "clip": "Land",
+      "sampleRows": 19,
+      "rowsWithAnyExactAuthoredKeyCoincidence": 3,
+      "stepBoundaryCount": 0,
+      "stepDiscontinuityCount": 0,
+      "stepDiscontinuitiesBothAdjacentOpenIntervalsSampled": 0,
+      "stepDiscontinuitiesNotBothSidesSampled": 0,
+      "stepDiscontinuitiesAtEndpointNoRightInterval": 0,
+      "unequalSamplerRangeCount": 0
+    }
+  ],
+  "totalSampleRows": 209,
+  "rowsWithAnyExactAuthoredKeyCoincidence": 31,
+  "stepBoundaryCount": 282,
+  "stepDiscontinuityCount": 145,
+  "coverage": "Finite endpoints plus 17 rational midpoints only. The exact key-coincidence count is not a full-curve coverage percentage. Every actual changing STEP boundary here is at a sampler endpoint and has no right authored interval; no beyond-endpoint or continuous claim.",
+  "changedBoundaryDefinition": "Exact inequality of decoded adjacent authored key-value vectors. Tiny floating-point changes count; no epsilon.",
+  "detailedSource": "coverage.json",
+  "postRunDerivedReceipt": true
+}

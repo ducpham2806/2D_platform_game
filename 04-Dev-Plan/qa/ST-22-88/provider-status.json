@@ -1,0 +1,14 @@
+{
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "readOnlyCurlExitCode": 7,
+  "httpStatus": "000",
+  "providerToolCallable": false,
+  "TripoLoginCreditsJobs": "NOT_VERIFIED",
+  "agentCreditRestoredEvidence": false,
+  "agentRetryReplacementProviderActivationGenerationUncertainJobRetryRefillPurchase": false,
+  "blockersAreSeparate": [
+    "local model3D catalog unavailable",
+    "workspace-agent credit blocks independent review"
+  ],
+  "independentLocalWorkCompleted": true
+}

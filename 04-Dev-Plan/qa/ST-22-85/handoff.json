@@ -1,0 +1,19 @@
+{
+  "story": "ST-22-85",
+  "baseCommit": "6db35ef7713db3642512977b701c4a6a803e4ba1",
+  "predeclarationCommit": "ba52b37f1026f1a344ed8f7ba169d5419fe148d5",
+  "immutablePlanAndGrid": true,
+  "OWR": {
+    "root": "root",
+    "worker": "shoot_sweep_worker85",
+    "methodReviewer": "shoot_sweep_method85",
+    "runtimeReviewer": "shoot_sweep_runtime85"
+  },
+  "scope": "Fixed45logical Shoot sweep,samezero-tangentmemorycopy, no source/candidate/export",
+  "sourceRuntimeChanged": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchase": false,
+  "status": "PASS_FIXED_FINITE_DIAGNOSTIC_ART_DRAFT",
+  "next": "Separate DRAFT .blend Save As candidate with unchanged policy; reopen and fixed-grid parity before export; preserve source, asset contract/two-room gates before runtime."
+}

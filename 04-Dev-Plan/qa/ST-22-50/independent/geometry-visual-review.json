@@ -1,0 +1,68 @@
+{
+  "status": "SAMPLED_GEOMETRY_VIEWS_REVIEWED_DRAFT",
+  "views": [
+    {
+      "path": "/workspace/work/unit-k-shoot-study/aim-front.png",
+      "sha256": "608286d8b7359ce79f5bd10214cea9edf8fd24513d52c3ae85ffaefb1a24b38a",
+      "view": "front",
+      "reviewerViewed": true,
+      "candidateTimeS": 0.18
+    },
+    {
+      "path": "/workspace/work/unit-k-shoot-study/aim-right.png",
+      "sha256": "d2348b9da32fb209ad703f83d8d983056846e5c042c24186df79a771255dcab5",
+      "view": "right",
+      "reviewerViewed": true,
+      "candidateTimeS": 0.18
+    },
+    {
+      "path": "/workspace/work/unit-k-shoot-study/aim-rear.png",
+      "sha256": "c727e5ed85ecc3956495e2615390328caa986d2b774690b61b16d3f6630dc3d1",
+      "view": "rear",
+      "reviewerViewed": true,
+      "candidateTimeS": 0.18
+    },
+    {
+      "path": "/workspace/work/unit-k-shoot-study/aim-threequarter.png",
+      "sha256": "e75793fe8f329b2ade696a6a6156e91a9a7c3aa82535b0f4fbda2b5e8b7f64f5",
+      "view": "threequarter",
+      "reviewerViewed": true,
+      "candidateTimeS": 0.18
+    }
+  ],
+  "timeMapping": {
+    "sceneFps": 60,
+    "blenderFrame": 10,
+    "subframe": 0.8,
+    "sourceTimeS": 0.18000000000000002,
+    "method": "Read render-check.py: source candidate loaded, Shoot action selected, all NLA tracks muted, frame_set(10, subframe=.8). Log shows Shoot range0..36 at60fps."
+  },
+  "muzzleCrosscheck": {
+    "threeAssetXYZ": [
+      -0.3086954517769273,
+      1.1579350303549527,
+      0.5754886619199279
+    ],
+    "loggedBlenderXYZ": [
+      -0.3086954653263092,
+      -0.5754886865615845,
+      1.1579349040985107
+    ],
+    "blenderToAssetXYZ": [
+      -0.3086954653263092,
+      1.1579349040985107,
+      0.5754886865615845
+    ],
+    "distanceM": 1.2935024595383408e-07
+  },
+  "observations": [
+    "At the exact fire pose, front/side/rear/three-quarter views show cannon pointed forward with connected elbow below/outside shoulder.",
+    "Stance and feet appear stable, no visible collapsed joint or cannon-through-chest issue in these sampled views.",
+    "Materials and silhouette remain those of immutable recovered source; these views do not accept the final requested Kai concept."
+  ],
+  "limits": [
+    "Blender geometry stills exclude VFX and do not review continuous motion or runtime appearance.",
+    "AABB overlap alone does not establish triangle intersection; any geometric intersection audit is separate evidence.",
+    "No art, anatomy, self-intersection, gameplay or G1 acceptance inferred."
+  ]
+}

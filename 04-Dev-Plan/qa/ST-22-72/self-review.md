@@ -1,0 +1,15 @@
+# ST72 · Parent self-review
+
+SELF-VERIFIED; fresh independent review NOT VERIFIED. Implementation, capture and audit are all parent. Prior71 workspace-credit error has no known refill; no repeated agent/generation job or balance/purchase attempt. Serial boundaries: director/handoff, renderer implementation, QA own audit, documentation/integration. This is not independent OWR PASS.
+
+Renderer adapted from frozen70, imports frozen71 observer and67/70 helper files by hashes. Existing scripts untouched. Main changes are camera, six debug primitives, source-age/manualFX labels and evidence DTOs; no helper/controller/animation/GLB edits. Observer runs before rendering fresh helper state. Line attributes are updated in place, with line distances/bounds recomputed. New guide geometry/materials belong to preview scene and remain hidden after helper disposal; no claim that helper0mixers means debug GPU resources freed. Cached `singleRigAim` read does not advance/seek, and is a trusted local debug DTO, not a production API contract.
+
+Audit reads GLBJSON topology and local raw TRS, composes xyzw matrices separately from Three and71 code, and rederives normalized +Y/atan2/socket/tip. Rendered Float32 endpoint buffers/worldmarkers and material settings are verified against double geometry, not just ideal coordinates. All148live rows checked; exact frozen70 body/arm/FX/clocks prove no modelpose change from adding display, while camera/pixels intentionally differ. Two variants' protectedbody/native matrix equality also checked. Static-parent support is limited to pinnedGLB and manualsource fixture; no arbitrary glTF importer/IK/targeting proof.
+
+Parent opened candidate paused/touchcut, control early, candidatepostbridge and decodedcomparecut; opened first candidate stills are byte-identical to final captures after adding rawbuffer/DOMbounds fields. Cyan/amber legible, full model/endpoints/buttons/stats visible. Guides can show belowground because depthtest false: intentional diagnostic overlay, no floor collision claim. At postbridge guides overlap; same-time incomingnative reference may jump at retrigger. 30fps images are not dense71 maximum witnesses or exactcut snapshots.
+
+UI clicks/taps verify characterpause/FXcontinue-expiry, reset/globalclockreuse, repeateddispose/hiddennull guide. Four exact ownpose cutsjump0 based receipts. Eight still/encoded frames and four hstackhalves compared under lossy MAE<5/255; encodedframe23opened. Re-execution against retained gzip reports reproduces auditJSON/compareMP4/comparePNG bytes on this environment. This is finite technical media correspondence, not human play/art/contact/performance/G1 acceptance.
+
+182oldfiles/6roots remain frozen; docs/canvas appended only. No new credits, provider connection, packages or asset jobs. Outstanding fresh review71+72 is explicit in Story/README/canvas/journal/PR; G1 and PRdraft remain open.
+
+Giữ nguyên raw build log (dòng trailing-space của Vite); chỉ loại file log này khỏi whitespace diff check, không chỉnh bytes evidence. Các source/docs còn lại đạt whitespace check.

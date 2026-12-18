@@ -1,0 +1,153 @@
+{
+  "three": "170",
+  "base": "fb11fe45e1f27654719b76360c079c16296992657a2cb22e56d42a035d94d930",
+  "draft": "aa68df68e2269f8790767116ae1cfdee1645e548798c3c5a4f64633fa5bd572d",
+  "clips": [
+    {
+      "name": "AirLand",
+      "frames": 19,
+      "different": 0,
+      "replayed": 0
+    },
+    {
+      "name": "Dash",
+      "frames": 13,
+      "different": 0,
+      "replayed": 0
+    },
+    {
+      "name": "DashToFall",
+      "frames": 14,
+      "different": 0,
+      "replayed": 0
+    },
+    {
+      "name": "DashToIdle",
+      "frames": 17,
+      "different": 0,
+      "replayed": 0
+    },
+    {
+      "name": "Fall",
+      "frames": 49,
+      "different": 0,
+      "replayed": 0
+    },
+    {
+      "name": "Idle",
+      "frames": 73,
+      "different": 0,
+      "replayed": 0
+    },
+    {
+      "name": "Jump",
+      "frames": 15,
+      "different": 3,
+      "replayed": 90
+    },
+    {
+      "name": "Land",
+      "frames": 37,
+      "different": 2,
+      "replayed": 177
+    },
+    {
+      "name": "Pose_Check",
+      "frames": 91,
+      "different": 5,
+      "replayed": 250
+    },
+    {
+      "name": "Run",
+      "frames": 37,
+      "different": 0,
+      "replayed": 0
+    },
+    {
+      "name": "Shoot",
+      "frames": 37,
+      "different": 0,
+      "replayed": 0
+    }
+  ],
+  "cuts": [
+    {
+      "from": "Dash",
+      "to": "DashToIdle",
+      "vertexMm": 0,
+      "muzzleMm": 0
+    },
+    {
+      "from": "DashToIdle",
+      "to": "Idle",
+      "vertexMm": 0,
+      "muzzleMm": 0
+    },
+    {
+      "from": "Dash",
+      "to": "DashToFall",
+      "vertexMm": 0,
+      "muzzleMm": 0
+    },
+    {
+      "from": "DashToFall",
+      "to": "AirLand",
+      "vertexMm": 0,
+      "muzzleMm": 0
+    },
+    {
+      "from": "AirLand",
+      "to": "Idle",
+      "vertexMm": 0,
+      "muzzleMm": 0
+    },
+    {
+      "from": "Jump",
+      "to": "Fall",
+      "vertexMm": 0.00007811466717675658,
+      "muzzleMm": 0.000015506326588035234
+    },
+    {
+      "from": "Fall",
+      "to": "Land",
+      "vertexMm": 0.00008349796401992685,
+      "muzzleMm": 0.000030071190473544442
+    },
+    {
+      "from": "Land",
+      "to": "Idle",
+      "vertexMm": 0,
+      "muzzleMm": 0
+    },
+    {
+      "from": "Idle",
+      "to": "Shoot",
+      "vertexMm": 0.0000996744424754577,
+      "muzzleMm": 0.00009489090037480459
+    },
+    {
+      "from": "Shoot",
+      "to": "Idle",
+      "vertexMm": 0,
+      "muzzleMm": 0
+    },
+    {
+      "from": "Idle",
+      "to": "Idle",
+      "vertexMm": 0,
+      "muzzleMm": 0
+    },
+    {
+      "from": "Run",
+      "to": "Run",
+      "vertexMm": 0.00029954204151343784,
+      "muzzleMm": 0.000199531879802651
+    },
+    {
+      "from": "Fall",
+      "to": "Fall",
+      "vertexMm": 0.00007811466717675658,
+      "muzzleMm": 0.000015506326588035234
+    }
+  ]
+}

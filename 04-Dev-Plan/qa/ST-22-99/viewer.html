@@ -1,0 +1,164 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #101824;
+        color: #e8f1ff;
+        font: 18px Arial;
+      }
+      canvas {
+        display: block;
+      }
+      .top {
+        position: absolute;
+        top: 18px;
+        width: 100%;
+        text-align: center;
+        font-weight: bold;
+        color: #f5c66a;
+      }
+      .left,
+      .right {
+        position: absolute;
+        top: 62px;
+        width: 50%;
+        text-align: center;
+      }
+      .left {
+        left: 0;
+      }
+      .right {
+        right: 0;
+      }
+      .footer {
+        position: absolute;
+        bottom: 16px;
+        width: 100%;
+        text-align: center;
+        color: #c6d5e5;
+        font-size: 15px;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/engine/build/three.module.js",
+          "three/addons/": "/engine/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="top">
+      ST99 · UNIT-K JUMP · DRAFT · NO RUNTIME / ART APPROVAL
+    </div>
+    <div class="left">ST91 · SignGuard · DRAFT</div>
+    <div class="right">ST99 · Thigh.R · DRAFT</div>
+    <div class="footer" id="clock"></div>
+    <script type="module">
+      import * as T from "three";
+      import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+      import { clone } from "three/addons/utils/SkeletonUtils.js";
+      const scene = new T.Scene();
+      scene.background = new T.Color("#101824");
+      const renderer = new T.WebGLRenderer({
+        antialias: true,
+        preserveDrawingBuffer: true,
+      });
+      renderer.setSize(1280, 800);
+      renderer.setPixelRatio(1);
+      renderer.outputColorSpace = T.SRGBColorSpace;
+      renderer.toneMapping = T.ACESFilmicToneMapping;
+      document.body.appendChild(renderer.domElement);
+      scene.add(new T.HemisphereLight(0xdbeaff, 0x304454, 2.4));
+      const key = new T.DirectionalLight(0xffffff, 3);
+      key.position.set(2, 4, 5);
+      scene.add(key);
+      const fill = new T.DirectionalLight(0x69cdda, 1.8);
+      fill.position.set(-3, 2, -2);
+      scene.add(fill);
+      const grid = new T.GridHelper(12, 24, 0x436071, 0x263c4d);
+      grid.position.y = -0.02;
+      scene.add(grid);
+      const loader = new GLTFLoader();
+      const assets = await Promise.all([
+        loader.loadAsync("/reference.glb"),
+        loader.loadAsync("/asset.glb"),
+      ]);
+      const group = new T.Group();
+      scene.add(group);
+      const camera = new T.OrthographicCamera(-2.4, 2.4, 1.5, -1.5, 0.01, 100);
+      let owned = [];
+      window.capturePose = async ({ clipName, seconds }) => {
+        for (const { root, mixer, clip } of owned) {
+          mixer.stopAllAction();
+          mixer.uncacheAction(clip, root);
+          mixer.uncacheRoot(root);
+          group.remove(root);
+        }
+        owned = [];
+        let skinned = 0;
+        for (let i = 0; i < 2; i++) {
+          const root = clone(assets[i].scene),
+            clip = assets[i].animations.find((c) => c.name === clipName);
+          if (!clip) throw Error("Missing clip " + clipName);
+          root.position.x = i === 0 ? -1.15 : 1.15;
+          group.add(root);
+          const mixer = new T.AnimationMixer(root),
+            action = mixer.clipAction(clip);
+          action.reset();
+          action.setLoop(T.LoopOnce, 1);
+          action.clampWhenFinished = true;
+          action.setEffectiveWeight(1);
+          action.setEffectiveTimeScale(1);
+          action.play();
+          mixer.setTime(seconds);
+          owned.push({ root, mixer, clip });
+        }
+        scene.updateMatrixWorld(true);
+        group.traverse((o) => {
+          if (o.isSkinnedMesh) {
+            o.skeleton.update();
+            skinned++;
+          }
+        });
+        const box = new T.Box3().setFromObject(group, true),
+          size = box.getSize(new T.Vector3()),
+          center = box.getCenter(new T.Vector3());
+        camera.zoom = Math.min(3 / size.y, 4.8 / size.x) / 1.3;
+        camera.position.copy(center).add(new T.Vector3(0, 0.7, 5));
+        camera.lookAt(center);
+        camera.updateProjectionMatrix();
+        document.querySelector("#clock").textContent =
+          clipName +
+          " · measured Blender clock " +
+          seconds.toPrecision(17) +
+          " s · Three r170 · technical visibility only";
+        renderer.render(scene, camera);
+        await new Promise((r) =>
+          requestAnimationFrame(() => requestAnimationFrame(r)),
+        );
+        renderer.render(scene, camera);
+        return {
+          clipName,
+          seconds,
+          skinnedMeshes: skinned,
+          clips: assets.map((a) => a.animations.map((c) => c.name)),
+          three: T.REVISION,
+          viewport: [1280, 800],
+          projection: "orthographic",
+          zoom: camera.zoom,
+          cameraPosition: camera.position.toArray(),
+          center: center.toArray(),
+          bounds: [box.min.toArray(), box.max.toArray()],
+          freshRigs: 2,
+        };
+      };
+      window.ready = true;
+    </script>
+  </body>
+</html>

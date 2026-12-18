@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "review": "fresh independent bounded analytic audit; expected quaternion/FK/skin from raw GLB samplers, no helper math as oracle",
+  "targetCommit": "afa36f27017df4fc88b0b66c0b7162180ab53641",
+  "observedCheckoutCommit": "afa36f27017df4fc88b0b66c0b7162180ab53641",
+  "groupCount": 18,
+  "inputHashes": {
+    "recipe": "b4df65d292e9984aaf5df665ffa8e31c6715983acf63b66a70459ca8ec4d06f6",
+    "helper": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+    "baselineHelper": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9",
+    "weightHelper": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "model": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "fit": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "three": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "loader": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "skeleton": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991"
+  },
+  "oracleTolerances": {
+    "local": 7e-7,
+    "world": 0.000004,
+    "skin": 0.000007
+  },
+  "metrics": {
+    "maxLocalResidual": 9.728585781410004e-8,
+    "maxWorldResidual": 5.138491968592618e-7,
+    "maxNativeQuaternionResidual": 3.026025696684087e-8,
+    "maxSkinResidual": 1.6794510179773958e-7,
+    "maxProtectedSkinResidual": 1.6794510179773958e-7,
+    "maxFootResidual": 1.6794510179773958e-7,
+    "skinVertices": 6832,
+    "armWeightedExcluded": 616,
+    "protectedVertices": 6216,
+    "poseSamples": 136,
+    "cutJumpM": 0,
+    "controlCutJumpM": 0.7047509862732555
+  },
+  "groups": [
+    {
+      "name": "01 pinned sources, recipe, engine and draft scope",
+      "status": "PASS"
+    },
+    {
+      "name": "02 independent ownership and exact three derived track sets",
+      "status": "PASS"
+    },
+    {
+      "name": "03 native initial Run/source FK/skin, first Shoot unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "04 source native envelope, fade endpoints and Run loop",
+      "status": "PASS"
+    },
+    {
+      "name": "05 interrupt cut C0 and frozen66 nonzero witness",
+      "status": "PASS"
+    },
+    {
+      "name": "06 moving live native target through quintic bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "07 rapid recursive interruption captures rendered pose",
+      "status": "PASS"
+    },
+    {
+      "name": "08 repeated dt0 prevents PropertyMixer cached-write feedback",
+      "status": "PASS"
+    },
+    {
+      "name": "09 pause freezes pose/bridge while active FX advances and expires",
+      "status": "PASS"
+    },
+    {
+      "name": "10 invalid delta/options reject atomically before actual/native mutation",
+      "status": "PASS"
+    },
+    {
+      "name": "11 inspection is pure and returned arrays are copied",
+      "status": "PASS"
+    },
+    {
+      "name": "12 reset restores source phase with stable references and clocks",
+      "status": "PASS"
+    },
+    {
+      "name": "13 independent simultaneous sessions do not share animated state",
+      "status": "PASS"
+    },
+    {
+      "name": "14 terminal idempotent disposal unbinds only owned roots",
+      "status": "PASS"
+    },
+    {
+      "name": "15 constructor rejects invalid contract before touching sources",
+      "status": "PASS"
+    },
+    {
+      "name": "16 protected body/feet and all skinned vertices at selected bridge steps",
+      "status": "PASS"
+    },
+    {
+      "name": "17 bridge and shot exact boundary, idle retrigger remains native",
+      "status": "PASS"
+    },
+    {
+      "name": "18 source object and retained source bytes immutable",
+      "status": "PASS"
+    }
+  ],
+  "limits": [
+    "Finite sampled pose/C0 cuts only; no C1, velocity, acceleration, art, aim, contact, game integration, perf or G1 validation.",
+    "Native source float samplers are evaluated with independent double math; bounded float residual tolerances are reported.",
+    "No provider, new model, animation, renderer, install, game-check or asset generation call."
+  ]
+}

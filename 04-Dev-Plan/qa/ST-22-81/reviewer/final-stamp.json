@@ -1,0 +1,47 @@
+{
+  "schema": "ST81_FRESH_INDEPENDENT_FINITE_REVIEW_FINAL_V1",
+  "status": "PASS_FINITE_MEASUREMENT_CORRECTNESS",
+  "reviewer": "import_diagnostic_reviewer81",
+  "workerPackageRevision": 2,
+  "workerFiles": 37,
+  "workerBytes": 7898259,
+  "workerShaListSha256": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba",
+  "workerManifestSha256": "a3a8c4dae7e686ce6bc82a88a7bace0266f7bef189a4529ba97fed7d7b86f5a9",
+  "conclusionSha256": "b11474ac90b44ee11390e20ced4f9cedeb0cc35c2adf2da3ded46d9501d57f20",
+  "inputPinsSha256": "8570a57e0cef767272128ca02a6aef46c31ea621c0a507103f664bf4be7ce9e6",
+  "actualVisualReceiptSha256": "6d43b4c6631e73a102fb43157e526aee1b9c51298590d207fdb2e62665d2d12d",
+  "openDefects": 0,
+  "blockers": 0,
+  "closedFindings": [
+    "LOW-01 navigation metadata; corrected in revision2 and independently verified; measurements unchanged"
+  ],
+  "finiteRows": 209,
+  "validVertexRows": 209,
+  "validMuzzleOriginRows": 209,
+  "independentSelectedBackendRows": 5,
+  "independentSelectedVertexPairs": 49,
+  "maximumSampledVertexMillimeters": 40.15767560807953,
+  "maximumWitness": {
+    "rowId": "Shoot::mid-02",
+    "phase": "5/34",
+    "primitive": 1,
+    "localOrdinal": 1776,
+    "globalOrdinal": 3934,
+    "exactTiedGlobalOrdinals": [
+      3934,
+      3935,
+      3936
+    ],
+    "tiePolicy": "lowest global ordinal"
+  },
+  "maximumSampledMuzzleOriginMillimeters": 38.00882415060692,
+  "diagnosticAndArtStatus": "DRAFT",
+  "sourceDefectCauseIsolated": false,
+  "fullCurveVerified": false,
+  "humanApprovals": 0,
+  "artistApprovals": 0,
+  "G1Approvals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "workerSelf475ChecksNotIndependentGroups": true,
+  "noAdditiveGroupCount": true
+}

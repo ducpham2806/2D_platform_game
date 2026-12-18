@@ -1,0 +1,13 @@
+WARN (bpy.rna): ./source/blender/python/intern/bpy_rna.cc:1367 pyrna_enum_to_py: current value '0' matches no enum in 'View3DShading', '(null)', 'wireframe_color_type'
+WARN (bpy.rna): ./source/blender/python/intern/bpy_rna.cc:1367 pyrna_enum_to_py: current value '0' matches no enum in 'View3DShading', '(null)', 'wireframe_color_type'
+Traceback (most recent call last):
+  File "/workspace/work/unit-k-roundtrip88/package/export_bpy.py", line 66, in <module>
+    write(out/'bpy.json',{'blender':bpy.app.version_string,'embeddedPython':sys.version.split()[0],'gltfVersion':list(io_scene_gltf2.bl_info['version']),'mode':mode,'status':'PASS_SOURCE_BPY_AND_CLEANUP','candidateSha256':common.sha(candidate),'sourceCanonicalDigest':snap.digest(before),'rows':rows,'sourceLogicalRows':len(rows),'sourceVertices':6832,'sourceTriangles':len(triangles),'sourceBoneNames':[b.name for b in rig.data.bones],'sourceMaterialNames':[m.name for m in original.materials],'exportInvocations':export_calls,'actualSettings':settings,'exportedSha256':common.sha(artifact),'exportedBytes':artifact.stat().st_size,'source45B1Exact86':True,'openingAuthoringAll12ActionsIdsRefsRestoredExact':True,'selectedAndActiveObjectRestoredExact':True,'ownedMeshRemoved':True,'evaluatedMeshesCleared':45,'blendSaved':False,'historicalRNAWarningRetained':True,'independentReview':'NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED'})
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ^^^^^^^^
+NameError: name 'settings' is not defined
+
+Error: script failed, file: '/workspace/work/unit-k-roundtrip88/package/export_bpy.py', exiting.
+Blender 4.3.2
+Read blend: "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend"
+
+Blender quit

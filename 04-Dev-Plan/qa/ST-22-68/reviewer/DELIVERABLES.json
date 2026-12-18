@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "targetCommit": "afa36f27017df4fc88b0b66c0b7162180ab53641",
+  "independentReviewer": "/root/carry_audit_reviewer",
+  "scope": "18 core +6 retained-media/source groups; no repo writes",
+  "files": [
+    "review-core.mjs",
+    "core-report.json",
+    "review-media.mjs",
+    "media-report.json",
+    "review.md",
+    "DELIVERABLES.json",
+    "SHA256SUMS"
+  ],
+  "reproduce": {
+    "core": [
+      "node",
+      "review-core.mjs",
+      "REPO",
+      "EXTERNAL_REPORT_JSON"
+    ],
+    "media": [
+      "node",
+      "review-media.mjs",
+      "REPO",
+      "ST67_MEDIA_DIR",
+      "EXTERNAL_REPORT_JSON"
+    ]
+  },
+  "limits": [
+    "Finite sampled pose only, no velocity/C1/art/G1 approval",
+    "Frozen ST67 source and retained media unchanged",
+    "Visual observations recorded by independent reviewer; rerun scripts are numeric/media integrity checks"
+  ]
+}

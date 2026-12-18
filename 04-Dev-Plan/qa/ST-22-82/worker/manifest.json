@@ -1,0 +1,44 @@
+{
+  "story": "ST-22-82",
+  "status": "MEASURED_ONE_CASE_CLOCK_SUBSTITUTION_DRAFT",
+  "payloadExcludingManifestAndShaList": [
+    {
+      "path": "README.md",
+      "bytes": 5034,
+      "sha256": "ebd9c3cb0340e9459d143e1a12d0277d75c17bbbfc761fb0c0d6a7a3c9175540"
+    },
+    {
+      "path": "implementation-history.json",
+      "bytes": 1233,
+      "sha256": "d9da74ad2694122ed071a0ff1540e2229cdfd5c6dcdd242c30c0becaf68369e9"
+    },
+    {
+      "path": "results/commands.json",
+      "bytes": 1072,
+      "sha256": "665d4f462b13a1491d0445a8f1989d8a6bf0c6a95448c8dd49d8c20c403fff04"
+    },
+    {
+      "path": "results/pins.json",
+      "bytes": 2324,
+      "sha256": "2b04daa580f5373198ef9510b6aa5a85ddf0e9dc1f63182a57d96f0058f1f656"
+    },
+    {
+      "path": "results/preservation.json",
+      "bytes": 938,
+      "sha256": "087fa738845e9a3db203fbe5acc36484428348f4c7b0775995f4638d2f1cad50"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 6697,
+      "sha256": "3feba9320d9ba9417408376253365be5eb233c5abeceb1fd3fd3f0c7895f4e8d"
+    },
+    {
+      "path": "run.py",
+      "bytes": 11309,
+      "sha256": "e5cd4b3222d9659a73504399b0d8d9c6347e47999117ead626cff8d2a73a09d6"
+    }
+  ],
+  "noFullCoordinateArraysOrSourceCopies": true,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

@@ -1,0 +1,105 @@
+{
+  "schema": "ST78_REVIEWER_GUARDS_LINKS_V1",
+  "status": "PASS_TECHNICAL_EVIDENCE_ONLY",
+  "captureNegativeGuards": [
+    {
+      "name": "existing-output",
+      "rejected": true,
+      "reasonPattern": "Fresh output required"
+    },
+    {
+      "name": "repo-contained-output",
+      "rejected": true,
+      "reasonPattern": "Fresh external output required"
+    },
+    {
+      "name": "root-output",
+      "rejected": true,
+      "reasonPattern": "Fresh external output required"
+    },
+    {
+      "name": "symlink-output",
+      "rejected": true,
+      "reasonPattern": "No symlink output ancestors"
+    },
+    {
+      "name": "bad-source-pin",
+      "rejected": true,
+      "reasonPattern": "AssertionError"
+    },
+    {
+      "name": "tampered-probe-script",
+      "rejected": true,
+      "reasonPattern": "AssertionError"
+    }
+  ],
+  "packetClosedInventoryFiles": 17,
+  "manifestRows": 15,
+  "shaRows": 16,
+  "markdownLinks": [
+    {
+      "file": "README.md",
+      "href": "followup.md",
+      "targetExists": true
+    },
+    {
+      "file": "README.md",
+      "href": "followup.json",
+      "targetExists": true
+    },
+    {
+      "file": "README.md",
+      "href": "../../../../../04-Dev-Plan/qa/ST-22-78/README.md",
+      "targetExists": true
+    },
+    {
+      "file": "followup.md",
+      "href": "captures/left-hand-front-oblique.png",
+      "targetExists": true
+    },
+    {
+      "file": "followup.md",
+      "href": "captures/left-hand-rear-oblique.png",
+      "targetExists": true
+    },
+    {
+      "file": "followup.md",
+      "href": "captures/side-x-plus.png",
+      "targetExists": true
+    },
+    {
+      "file": "followup.md",
+      "href": "captures/front-z-plus.png",
+      "targetExists": true
+    },
+    {
+      "file": "followup.md",
+      "href": "captures/back-z-minus.png",
+      "targetExists": true
+    },
+    {
+      "file": "followup.md",
+      "href": "captures/side-x-plus.png",
+      "targetExists": true
+    },
+    {
+      "file": "followup.md",
+      "href": "captures/side-x-minus.png",
+      "targetExists": true
+    },
+    {
+      "file": "followup.md",
+      "href": "../../../../../04-Dev-Plan/qa/ST-22-78/README.md",
+      "targetExists": true
+    }
+  ],
+  "canonicalDocumentReadFromGitBase": "bad781e42cdb0638db3b184e72ce10e656d49937",
+  "source77FindingsSha256": "c6ada194107ac1b643db5c03ee3ddab2fdba7097eedfd94ded27ad8f37d45a7a",
+  "source77Counts": {
+    "DRAFT": 6,
+    "NOT_VERIFIED": 2
+  },
+  "source77Unchanged": true,
+  "packetAndInputsUnchangedAtEnd": true,
+  "outputScratchRemoved": true
+}

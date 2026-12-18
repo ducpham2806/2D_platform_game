@@ -1,0 +1,22 @@
+{
+  "commit": "a488c2565917f2602ba4b883c03de1b38e469a32",
+  "files": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-81/measurement-plan.json",
+      "sha256": "358cb7d4e6281c0ea1dfe84cda82bee74110404cf0eaf27aa675ca44659564c4",
+      "committedBeforeImplementation": true
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-81/plan-review.json",
+      "sha256": "28931fe9b46b290755273112f3676375e9b21c0a06ed6ab2dc79323bcbc0e14f",
+      "committedBeforeImplementation": true
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-81/predeclaration.md",
+      "sha256": "785fd7aaed52aeeaa97129319d967fecce82b246695d17daeaa5c99894c5e31a",
+      "committedBeforeImplementation": true
+    }
+  ],
+  "baseline": "02d4b9ee7cfe472818fff00e346d5f84d9d43e5d",
+  "sourceReadmeGitBlob": "c141b02f02073b7e13eabced74e3618a8890027d"
+}

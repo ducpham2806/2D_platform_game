@@ -1,0 +1,20 @@
+{
+  "observedAt": "2026-12-04T19:22:30.752969+00:00",
+  "operation": "GET /model3d-models/catalog (read-only)",
+  "catalog": {
+    "models": [],
+    "providers": [
+      {
+        "provider": "cloud-hyper3d",
+        "providerName": "Hyper3D · Free",
+        "cloud": {
+          "availability": "sign_in_required"
+        },
+        "state": "empty",
+        "message": "Sign in to use free cloud models"
+      }
+    ]
+  },
+  "newTripoModelOrRig": false,
+  "generationOrBalanceOrCreditOrPurchase": false
+}

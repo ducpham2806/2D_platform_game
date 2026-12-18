@@ -1,0 +1,23 @@
+{
+  "command": "node run-retime-study.mjs REPO EXTERNAL_OUTPUT",
+  "checks": [
+    {
+      "file": "retime-audit.json",
+      "sha256": "ec557f42c1a2529c9347c1722a16ecde28659bc70a11c8e89c298b5775aecc04",
+      "byteExact": true
+    },
+    {
+      "file": "retime-metrics.csv.gz",
+      "sha256": "de3732fd97727ef53b671544b643b2ef07837145a88b2d9b94fbb448e28f3705",
+      "byteExact": true
+    },
+    {
+      "file": "retime-events.csv",
+      "sha256": "05526f78cf58fefe61d6b93c24448ec4d8fb5a87e143aa7d25f0cb0ef7b4a5a0",
+      "byteExact": true
+    }
+  ],
+  "helperSha256": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+  "recipeSha256": "ba494273d7d88a1f2048f451c58fd7fa6ed9488a21f506377156ca35c8e88378",
+  "scope": "Retimed diagnostics and unchanged failing baselines; no gameplay acceptance"
+}

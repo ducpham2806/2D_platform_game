@@ -1,0 +1,20 @@
+{
+  "status": "DRAFT_REVIEW_ONLY",
+  "threeRevision": "170",
+  "sourceRelative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+  "vfxRelative": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "vfxSha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+  "fadeSeconds": 0.085,
+  "characterClips": ["Idle", "Run", "Jump", "Fall", "Land", "Dash", "Shoot"],
+  "effectClip": "MuzzleBurst",
+  "limits": [
+    "One character rig/mixer plus one separate effect mixer (two mixers total), not one total mixer",
+    "Full-body native clip fades; not the ST55 retiming/ST56 overlay/ST61 taper/ST63 multi-rig motion",
+    "Explicit caller clip/burst commands only; no fire/cadence/shot-counter/return-to-Idle policy",
+    "MuzzleBurst uses full authored source duration ~0.20s, unlike runtime primitive cue0.09s",
+    "Pause freezes character clock/fades while effect globalclock/cue advance",
+    "Reset reuses both mixers and preserves their globalclocks, resets Idle/action and hides/rewinds burst",
+    "No source/production GLB, controller, provider or G1 change"
+  ]
+}

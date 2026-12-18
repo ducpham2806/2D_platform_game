@@ -1,0 +1,91 @@
+{
+  "schema": "ST79_INDEPENDENT_REVIEW_INPUT_PINS_V1",
+  "baseCommit": "56b204cc151545d2e1f489631a60903d85529e4e",
+  "source": {
+    "relative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "bytes": 891460,
+    "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+  },
+  "packet": {
+    "files": 13,
+    "bytes": 2852698,
+    "sha256sumsSha256": "0a06ca023fa235d95da63b8262387987d80caf98827d7caf04b0107475014d47",
+    "blendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+    "inventory": [
+      {
+        "path": "DELIVERABLES.json",
+        "bytes": 2117,
+        "sha256": "b0bfbe777a42dd329dcebdf0e52544bc49ccfb02816f5aa682f35c5e1bb92cc3"
+      },
+      {
+        "path": "README.md",
+        "bytes": 9743,
+        "sha256": "6eca44833859db6c2c79cb2fdb2eb6f2cf45adcc4be40c991f47686f6083511a"
+      },
+      {
+        "path": "SHA256SUMS",
+        "bytes": 1037,
+        "sha256": "0a06ca023fa235d95da63b8262387987d80caf98827d7caf04b0107475014d47"
+      },
+      {
+        "path": "Unit-K-DCC-review-draft.blend",
+        "bytes": 627357,
+        "sha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad"
+      },
+      {
+        "path": "build_dcc.py",
+        "bytes": 14437,
+        "sha256": "22cf231e6a2c4dfa2325bc07b9dfbe4e81ec89ed33c8bdf9439d35ba668c6ca5"
+      },
+      {
+        "path": "dcc_common.py",
+        "bytes": 11978,
+        "sha256": "945ad23e968f65dfa7ca5fa7a8b68f636b2790fea46de3ac429367c487f4bf26"
+      },
+      {
+        "path": "import-report.json",
+        "bytes": 43102,
+        "sha256": "7060f1d76e8b1c258b11e40a693cfe468b90126ea2430ec0df9bf3524cbbee4a"
+      },
+      {
+        "path": "input-pins.json",
+        "bytes": 864,
+        "sha256": "9deea0a7b543899c71dc492ed03146f805e2fe820e5e899b5c39a09338bef592"
+      },
+      {
+        "path": "inspect_dcc.py",
+        "bytes": 3157,
+        "sha256": "b32baa4ae5999937cafc85bacc3281e7789a6fe993d6b7704578c9e2e6ae3b8e"
+      },
+      {
+        "path": "renders/reference-front-DRAFT.png",
+        "bytes": 1026332,
+        "sha256": "e0b9152ee7cc0fac5a3b683cfae298334801f39f0afbfd12c3347efb4081765b"
+      },
+      {
+        "path": "renders/reference-left-hand-DRAFT.png",
+        "bytes": 1084184,
+        "sha256": "a047afe1b6397a0fab33397fb94db9f99876809ce1711bcf6be028c6d4538fdf"
+      },
+      {
+        "path": "reopen-report.json",
+        "bytes": 24580,
+        "sha256": "03e8c5f725bf5b7fb09d4936844ec2c232ba70e4c7484302030d9ff3fb735aec"
+      },
+      {
+        "path": "worker-checks.json",
+        "bytes": 3810,
+        "sha256": "fbefabe19a200c98fd366c21568d56075ccc7c8db0aa1fdc212874f8ae42a116"
+      }
+    ]
+  },
+  "tools": {
+    "blender": "4.3.2",
+    "gltfImporter": [
+      4,
+      3,
+      47
+    ]
+  },
+  "mutableRootDocuments": "README link existence checked; root integration docs deliberately not hash-pinned"
+}

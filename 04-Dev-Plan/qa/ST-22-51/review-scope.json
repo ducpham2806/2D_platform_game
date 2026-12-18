@@ -1,0 +1,27 @@
+{
+  "status": "TECHNICAL_PASS_DRAFT_REVIEW_ONLY",
+  "candidateSha256": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+  "sourceSha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+  "runtimeKaiSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+  "builderSha256": "c0fc2dba2f0be2aaca89ec188705226cd510de5fc82c7692800ac7579dd554eb",
+  "frozenControlsSha256": "dc07c56d36e69092076728013bbe19f2baabea619e9845adfee90bc336b437b3",
+  "reviewerSha256": "d6481cc51affbfa61c5f2fb7bb06a352a697e911978a764dbb3bda23c25faa89",
+  "rendererSha256": "8b51bf9f09b252cdd8ee62b555b636c2ef9d0094a600dfcaf6daaa26958138f2",
+  "technicalChecks": 940,
+  "renderFramesAndStills": 738,
+  "displayOffsetM": [
+    0,
+    0.35,
+    0
+  ],
+  "bakedRootMotion": false,
+  "missingRequiredNames": [
+    "Land"
+  ],
+  "limits": [
+    "C1 local and measured Three endpoint roundoff",
+    "Loop/fade diagnostics anchored JumpEND only",
+    "Finite sample/refinement is not continuous contact/collision proof",
+    "No gravity/world controller, art, gameplay or G1 acceptance"
+  ]
+}

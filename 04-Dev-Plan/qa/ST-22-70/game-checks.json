@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "seconds": 9.51
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "seconds": 5.293
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "exitCode": 0,
+      "seconds": 5.195
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 5.993
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assets-check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.308
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "docs-check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.311
+    }
+  ],
+  "baseCommit": "d61aacb970493168eec0ec3ed8025182ba052f89",
+  "tests": 895,
+  "testFiles": 78,
+  "nativeOhMyGame": {
+    "status": "PASS",
+    "boards": 3,
+    "media": 104,
+    "upstreamCommit": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+    "publicMcpProviderVerified": false
+  },
+  "warnings": [
+    "Existing Vite configLoader native imports without extensions",
+    "Existing bundle >700kB"
+  ]
+}

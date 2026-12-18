@@ -1,0 +1,27 @@
+{
+  "status": "TECHNICAL_PASS_POSE_CARRY_C0_DRAFT",
+  "baseCommit": "09d8784fb3d9f639f617acf14ab830e625b869d3",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "helperSha256": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+  "recipeSha256": "3b7261a17112c9591b3581b3c18c39f20b32d23ceb142bf24a177b5725fe0c2c",
+  "rendererSha256": "7179313afb4a3772e41ba2d497fc71cbbbb8b7a8f8c39f6aa2d1af37e65450bb",
+  "coreReportSha256": "6611e0e8fb28ebb49f63a4b84b039072d07554ecdf48290c2513917142d05a87",
+  "coreChecks": 126,
+  "profiles": 24,
+  "corePoses": 8764,
+  "workerRows": 9532,
+  "eventRows": 48,
+  "frames": 548,
+  "stills": 19,
+  "panelPoses": 1134,
+  "actorStateRecords": 3402,
+  "journalMetrics": "candidate cut skin/Muzzle0; hard skin590,110mm/Muzzle559,159mm; protected body/feet0. Raw core joint/socket position81,205nm, CSV Muzzle vector0,496nm; sai số không là C1.",
+  "noGLBOrRuntimeChanges": true,
+  "limits": [
+    "Only finite two-local-quaternion pose carry at restart; C0 cut continuity, no velocity/C1 guarantee",
+    "Frozen restart planner/event times retained; no chosen weapon cadence or full-state cancellation",
+    "Multi-rig review adapter, not runtime allocation/performance architecture",
+    "Sampled raw math and visual evidence only, no continuous contact/art/aim/gameplay/G1 acceptance",
+    "No new Tripo model, provider generation, credit or purchase"
+  ]
+}

@@ -1,0 +1,294 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #dcecf0;
+  background: #07181e;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 1500px;
+  margin: auto;
+  padding: 16px 22px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+h1 {
+  font-size: 24px;
+  margin: 0;
+}
+h2 {
+  font-size: 16px;
+  margin: 0;
+  padding: 9px 12px;
+  background: #16323c;
+}
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #7bdce8;
+  margin: 0 0 4px;
+}
+.badge {
+  font-size: 12px;
+  white-space: nowrap;
+  color: #ffce83;
+  border: 1px solid #936e3a;
+  padding: 8px;
+  border-radius: 5px;
+}
+.intro,
+.legend {
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 10px 0;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.controls label {
+  font-size: 13px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+button,
+select {
+  min-height: 44px;
+  font: inherit;
+  font-size: 14px;
+  border: 1px solid #44707c;
+  background: #173946;
+  color: #f0fbff;
+  border-radius: 5px;
+  padding: 8px 13px;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+button:hover:enabled {
+  background: #245263;
+}
+input:focus-visible,
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #ffce83;
+  outline-offset: 2px;
+}
+.check {
+  min-height: 44px;
+  padding: 0 6px;
+}
+.check input {
+  width: 22px;
+  height: 22px;
+}
+.timeline {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 6px 0;
+}
+.timeline label {
+  font-size: 12px;
+  min-width: 220px;
+}
+.timeline input {
+  flex: 1;
+  min-width: 80px;
+  min-height: 44px;
+  accent-color: #56d7ea;
+}
+.panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.panel {
+  min-width: 0;
+  border: 1px solid #2a505b;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.stage {
+  height: 360px;
+  position: relative;
+  min-width: 0;
+}
+.stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.stats {
+  min-height: 40px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 7px 12px;
+  color: #abd2db;
+  background: #0f2831;
+  white-space: pre-line;
+}
+#status {
+  font-size: 13px;
+  color: #ffce83;
+  margin: 10px 0 4px;
+}
+.notes {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 10px;
+  margin: 12px 0;
+}
+.notes label,
+.notes p {
+  grid-column: 1/-1;
+  font-size: 13px;
+  margin: 0;
+}
+.notes p {
+  color: #9bafb6;
+  font-size: 12px;
+}
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 58px;
+  border: 1px solid #44707c;
+  background: #0e2832;
+  color: #f0fbff;
+  border-radius: 5px;
+  padding: 8px;
+  font: inherit;
+  font-size: 13px;
+}
+details {
+  margin-top: 15px;
+  font-size: 13px;
+}
+summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px 0;
+}
+details img {
+  display: block;
+  max-width: 100%;
+  max-height: 540px;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 11px;
+  color: #94bdc6;
+}
+@media (max-height: 600px) {
+  main {
+    padding: 10px 14px;
+  }
+  .stage {
+    height: 200px;
+  }
+  .intro,
+  .legend {
+    margin: 6px 0;
+  }
+  h1 {
+    font-size: 20px;
+  }
+  .timeline {
+    margin: 0;
+  }
+  .stats {
+    font-size: 11px;
+    min-height: 35px;
+  }
+}
+@media (max-width: 600px) {
+  main {
+    padding: 12px;
+  }
+  h1 {
+    font-size: 19px;
+  }
+  .badge {
+    font-size: 10px;
+  }
+  .panels {
+    gap: 6px;
+  }
+  h2 {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .stage {
+    height: 230px;
+  }
+  .stats {
+    padding: 7px;
+    font-size: 10px;
+  }
+  .timeline {
+    gap: 6px;
+  }
+  .timeline label {
+    min-width: 160px;
+  }
+  .notes {
+    grid-template-columns: 1fr;
+  }
+  .notes button {
+    grid-column: 1/-1;
+  }
+}
+
+.view-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 3px 0;
+}
+.view-controls label {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.view-controls select {
+  max-width: 100%;
+}
+.view-controls input {
+  min-height: 44px;
+  min-width: 120px;
+  flex: 1;
+  accent-color: #56d7ea;
+}
+.view-status {
+  font-size: 12px;
+  line-height: 1.45;
+  color: #abd2db;
+  margin: 3px 0 10px;
+}
+@media (max-width: 600px) {
+  .view-controls {
+    gap: 6px;
+  }
+  .view-controls input {
+    flex-basis: 100%;
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "status": "PASS_BOUNDED_PERSISTED_CANDIDATE_DRAFT",
+  "blockingFindings": [],
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "candidateBytes": 3942552,
+  "freshWorkerReproduction": "5 stable reports byte exact; shared implementation, not independent review",
+  "independentRuntime": {
+    "workerImports": 0,
+    "logicalRows": 45,
+    "aliases": 47,
+    "uniqueActualClocks": 44,
+    "verticesPerState": 6832,
+    "rawStreams": 180,
+    "vertexPairsPerEffect": 307440,
+    "effects": 4,
+    "numericComparisons": 744,
+    "exactChecks": 5767,
+    "ownExistingGridBackendRows": 7,
+    "fullDigestComparisons": 28,
+    "selectedCoordinateTriples": 224,
+    "storedHandleKeyRecords": 64,
+    "allCoordinatesTiesClocksControlsExact": true,
+    "numericReductionBudget": {
+      "definition": "8 ULP of larger compared binary64 result; numeric reduction only, never art tolerance, tie or coordinate tolerance.",
+      "nonExactComparisons": 17,
+      "maximumAbsoluteDifference": 6.938893903907228e-18,
+      "maximumBudgetFraction": 0.125
+    }
+  },
+  "independentAuthoredData": {
+    "status": "PASS_BOUNDED_SOURCE_MINUS_NEW_AND_CLEANUP",
+    "originalActions": 11,
+    "savedActions": 12,
+    "newActionCurves": 130,
+    "targetCurves": 8,
+    "changedHandleKeyRecords": 64,
+    "unchangedOtherCurves": 122,
+    "newActionRawUsers": 1,
+    "fakeUser": true,
+    "activeObjectActionRefs": 0,
+    "nlaStripRefs": 0,
+    "openingFrame": 0,
+    "all11NlaTracksMuted": true,
+    "all13PoseBasesIdentity": true,
+    "customUIAndPoseMarkersPreserved": true,
+    "counts": {
+      "actions": 11,
+      "objects": 7,
+      "meshes": 2,
+      "armatures": 1,
+      "materials": 6,
+      "collections": 3,
+      "cameras": 2,
+      "texts": 1
+    },
+    "meshVertices": {
+      "Elbow joint.001": 6832,
+      "Icosphere": 42
+    },
+    "sourceAndCandidateDomains": "See own-bpy.json/authoredPreservation: independent bounded serializer, pointer stub limits disclosed",
+    "copyPatchSaveCounts": [
+      0,
+      0,
+      0
+    ]
+  },
+  "effectsSummary": [
+    {
+      "name": "baseline_B0_minus_N",
+      "maximumDistanceMeters": 0.04015768275001159,
+      "maximumPerRowRmsMeters": 0.005198420147710051,
+      "pooledRmsMeters": 0.0018192833772657756,
+      "pooledSumSquared": 1.017562454569229,
+      "maximumComponentMeters": 0.03399647506271242
+    },
+    {
+      "name": "interventionResidual_B1_minus_N",
+      "maximumDistanceMeters": 3.552983083288564e-07,
+      "maximumPerRowRmsMeters": 1.1489774651977021e-07,
+      "pooledRmsMeters": 1.082996648087629e-07,
+      "pooledSumSquared": 3.605907620745935e-09,
+      "maximumComponentMeters": 3.468192768529832e-07
+    },
+    {
+      "name": "response_B1_minus_B0",
+      "maximumDistanceMeters": 0.04015765131062678,
+      "maximumPerRowRmsMeters": 0.005198414813074639,
+      "pooledRmsMeters": 0.00181928209890976,
+      "pooledSumSquared": 1.0175610245483269,
+      "maximumComponentMeters": 0.03399658203125
+    },
+    {
+      "name": "rollback_B2_minus_B0",
+      "maximumDistanceMeters": 0.0,
+      "maximumPerRowRmsMeters": 0.0,
+      "pooledRmsMeters": 0.0,
+      "pooledSumSquared": 0.0,
+      "maximumComponentMeters": 0.0
+    }
+  ],
+  "preservation": {
+    "criticalFiles": 356,
+    "changedFiles": [],
+    "beforeAfterDigest": "8efd0ce637472db7c2f9d8517c164272d407072dccddb2a8d6751c4f5f7eb0c8",
+    "rootOwnsBroadTrackedGuard": 3657
+  },
+  "builderRecipeOverallFinalRecreateStatus": "NOT_VERIFIED",
+  "historicalExecutionLimitation": "Three create CLIs nonzero; two memory copy attempts/one SaveAs. Actual builder saved; readonly alias fixed afterward. Final create+reopen not rerun. Original at-build inputs JSON not separately archived. See build-history-review.json.",
+  "limitations": [
+    "Finite fixed45logicalrows/44actualclocks; collision04/05 retains both logical weights; pooledRMS differs from max per-row RMS; no time integral",
+    "Bounded authored domains, nested unexpanded pointers typed-name stubs; no universal RNA claim",
+    "No fullcurve/C1/generalnonzero/isolatedchannel/historicalimporter cause/contact/aim/PBR/neutral/performance proof",
+    "Candidate/model/art remain DRAFT; no GLB export or runtime promotion"
+  ],
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

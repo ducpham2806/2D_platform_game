@@ -1,0 +1,46 @@
+diff --git a/game/src/prototype3d/main.ts b/game/src/prototype3d/main.ts
+index 42d13cb..a6255bd 100644
+--- a/game/src/prototype3d/main.ts
++++ b/game/src/prototype3d/main.ts
+@@ -131,0 +132 @@ function configureRoomLink() {
++  if (params.get('debug') === '1') query.set('debug', '1');
+@@ -595,0 +597 @@ async function boot() {
++            kaiPose: view?.kaiSnapshot,
+diff --git a/game/src/prototype3d/models.ts b/game/src/prototype3d/models.ts
+index 0918a9f..f300d1b 100644
+--- a/game/src/prototype3d/models.ts
++++ b/game/src/prototype3d/models.ts
+@@ -151,0 +152,24 @@ export class KaiActor {
++  get snapshot() {
++    return {
++      currentClip: this.current ?? null,
++      mixerTime: this.mixer?.time ?? null,
++      rootVisible: this.root.visible,
++      rootPosition: this.root.position.toArray() as [number, number, number],
++      yaw: this.root.rotation.y,
++      shotFlash: {
++        visible: this.flash.visible,
++        remainingSeconds: this.flashTime,
++        opacity: this.flash.material.opacity,
++        previousShots: this.previousShots,
++      },
++      actions: Array.from(this.actions, ([clip, action]) => ({
++        clip,
++        time: action.time,
++        effectiveWeight: action.getEffectiveWeight(),
++        enabled: action.enabled,
++        paused: action.paused,
++        running: action.isRunning(),
++      })),
++    };
++  }
++
+diff --git a/game/src/prototype3d/view.ts b/game/src/prototype3d/view.ts
+index 74dac70..119a33c 100644
+--- a/game/src/prototype3d/view.ts
++++ b/game/src/prototype3d/view.ts
+@@ -226,0 +227,4 @@ export class PrototypeView {
++  get kaiSnapshot() {
++    return this.actor.snapshot;
++  }
++

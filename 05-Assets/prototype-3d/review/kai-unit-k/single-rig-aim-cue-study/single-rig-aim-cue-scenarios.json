@@ -1,0 +1,94 @@
+{
+  "status": "DRAFT_DIAGNOSTIC_ONLY",
+  "baseCommit": "a44d32761d9882db6fe2ebac1f940058d30bd157",
+  "threeRevision": "170",
+  "guideLengthM": 2,
+  "denseStepSeconds": 0.004166666666666667,
+  "boundaryOffsetSeconds": 0.0005208333333333333,
+  "timeTieToleranceSeconds": 1e-12,
+  "tailAfterActualClipSeconds": 0.02,
+  "diagnostic69RecipeRelative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json",
+  "diagnostic69RecipeSha256": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24",
+  "helper67Relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-session.mjs",
+  "helper67Sha256": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+  "helper70Relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs",
+  "helper70Sha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+  "recipe70Relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json",
+  "recipe70Sha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+  "oracle66Relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/single-rig-overlay-session.mjs",
+  "oracle66Sha256": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9",
+  "previewEventsRelative": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json",
+  "previewEventsSha256": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+  "manualFixture": {
+    "id": "manual-pause-fx",
+    "endWallSeconds": 2.6,
+    "commands": [
+      {
+        "time": 0.3,
+        "type": "shoot"
+      },
+      {
+        "time": 0.34,
+        "type": "shoot"
+      },
+      {
+        "time": 0.38,
+        "type": "shoot"
+      },
+      {
+        "time": 0.4,
+        "type": "burst"
+      },
+      {
+        "time": 0.42,
+        "type": "pause"
+      },
+      {
+        "time": 0.7,
+        "type": "resume"
+      },
+      {
+        "time": 0.75,
+        "type": "shoot"
+      },
+      {
+        "time": 0.76,
+        "type": "burst"
+      },
+      {
+        "time": 0.78,
+        "type": "pause"
+      },
+      {
+        "time": 0.9,
+        "type": "resume"
+      },
+      {
+        "time": 1.08,
+        "type": "burst"
+      },
+      {
+        "time": 1.8,
+        "type": "reset"
+      },
+      {
+        "time": 2.4,
+        "type": "dispose"
+      }
+    ]
+  },
+  "limits": [
+    "2m guide is not range/target/miss/hit/probability or tolerance",
+    "Same-time native masked incoming reference, no new motion/rig/mixer in observer",
+    "Source preview cues are annotations only, no automaticBurst/fire/gameplaydispatch",
+    "Exact milestone-nextShoot ties retain pre/post and are command-order ambiguous",
+    "No globalC1/aim/contact/art/runtime/performance/human/G1 acceptance"
+  ],
+  "runtimeCueReference": {
+    "relative": "game/src/prototype3d/models.ts",
+    "sha256": "edf29322590749deae069697ff4e7430e62f35d6b2281718163edff46b4cd3d6",
+    "seconds": 0.09,
+    "role": "Existing runtime flash only; not source FX duration or new game policy"
+  },
+  "implementation": "Parent serial fallback after workspace agent credit failure; independent review NOT VERIFIED"
+}

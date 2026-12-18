@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "Cyber Vanguard",
+  "startupDirectory": "game",
+  "packageManager": "npm",
+  "previewMode": "script",
+  "kind": "web-game"
+}

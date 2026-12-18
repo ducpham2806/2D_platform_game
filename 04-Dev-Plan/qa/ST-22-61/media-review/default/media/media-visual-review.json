@@ -1,0 +1,58 @@
+{
+  "status": "PASS_OPENED_FINITE_IMAGES_WITH_LIMITS",
+  "case": "default",
+  "bases": {
+    "render": "Parent frozen media root (contains default/rapid)",
+    "review": "This media-review package root"
+  },
+  "actuallyOpened": [
+    {
+      "base": "review",
+      "path": "default/media/exact-time-stills.png",
+      "sha256": "6636f99a38288b8ba901bb8ded29c81e250dbe00da9301debc38a17f0415c6ed",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "review",
+      "path": "default/media/decoded-threequarter-sequence.png",
+      "sha256": "c7b1aa0fd6310ca5c6f23cf6df2f080de347ba60807d77589216e0dff7df6b74",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "render",
+      "path": "default/frames/cut-B.png",
+      "sha256": "71f1e332afd681a288ba2c18fa872b684d0c42f31c2ab5a62c59cac72c472446",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "render",
+      "path": "default/frames/last-burst.png",
+      "sha256": "c412eec3fa372bf2320a0d6cb4fdd74fbf573c57452e03e34335d6eafc2c383e",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "review",
+      "path": "default/media/decoded-cut-B-05x.png",
+      "sha256": "7b8a2576696d081435cb97d34d29ea6fd6c5ec7cea847e72eebb03bd495d7847",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "review",
+      "path": "default/media/decoded-last-burst-1x.png",
+      "sha256": "db3be098f04cca25d55594fc55436a0adc1e4065f5192acfe7b7c2eb09e55276",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    }
+  ],
+  "observations": [
+    "Both panel labels show constant angular prediction left and integrated cubic taper p3 right; neither panel is the C0 baseline.",
+    "Opened sheets show a single visible rig in each panel, the compact teal/off-white Unit-K prototype, and no duplicate rig silhouette.",
+    "Opened final burst images show the cyan/white effect attached to the forearm muzzle; no detached or hidden-outgoing burst is visible in these inspected images.",
+    "The exact B cut at .44 s retains the raised arm and shows flash OFF. The preceding flash visible on the sheet is cancelled at that cut.",
+    "Bridge-quarter/mid sheet cells differ modestly in arm angle, then native aim/fire/burst cells match across panels."
+  ],
+  "limits": [
+    "No continuous playback, natural-motion/art approval, universal C1/C2, collision/contact/aim, runtime/performance or G1 acceptance.",
+    "Sheets and sampled decoded pixels cover finite times; numeric all-frame receipt checks are separate evidence.",
+    "Prediction rate metadata belongs only to the prediction branch, not to native Shoot clip speed or final blended-pose derivative."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "PASS_FINITE_VELOCITY_DIAGNOSTIC_REVIEW",
+  "motionStatus": "DRAFT_NOT_C1_ART_OR_G1_ACCEPTED",
+  "baseCommit": "e618fd45fad28d4b12114a1739991434fb410658",
+  "worker": "/root/single_rig_velocity_worker",
+  "reviewer": "/root/carry_audit_reviewer",
+  "workerExecutionGroups": 12,
+  "workerGuardRepeatabilityGroups": 8,
+  "independentReviewGroups": 17,
+  "parentByteIdenticalOutputs": 3,
+  "counts": {
+    "scenarios": 10,
+    "triggerReceipts": 23,
+    "seams": 19,
+    "stencils": 76,
+    "poseRows": 456,
+    "metricRows": 456,
+    "sessions": 502
+  },
+  "protectedMarkerMaxResidualM": 9.992007221626409e-16,
+  "defaultHSeriesNotNonzeroLimitingWitness": true,
+  "sourceKeyCuspsRetainNativeRunBranchVectors": true,
+  "velocityGapNormsNotSubtracted": true,
+  "poseJumpNeverDividedByHAsVelocity": true,
+  "traceProfilesUnpaused": true,
+  "pauseFxSeparateExecutionFixture": true,
+  "plots": 3,
+  "plotFormats": [
+    "png",
+    "svg"
+  ],
+  "plotsViewedByParentAndReviewer": true,
+  "canvasBoards": 3,
+  "canvasMedia": 101,
+  "protectedFrozenFiles": 58,
+  "sourceHelperGlbRuntimeChanged": false,
+  "newGeneration": false,
+  "purchases": false,
+  "notVerified": [
+    "velocity/C1/C2/whole-domainC0/naturalmotion acceptance",
+    "targetaim/contact/fullskinvelocity/art",
+    "productioncontroller/cadence/gamepolicy/runtimeintegration",
+    "GPU/GC/deviceperformance/humanplay/G1",
+    "Tripo newmodel/rig/login/credit/jobs"
+  ],
+  "motionObservationStatus": "NEEDS_WORK_SELECTED_BRANCH_VELOCITY_MISMATCH",
+  "parentIndependentScriptReproductionGroups": 17
+}

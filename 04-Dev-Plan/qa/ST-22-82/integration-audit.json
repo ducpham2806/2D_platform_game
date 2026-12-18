@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "protectedTrackedFiles": 3413,
+  "allOtherTrackedPathsPreserved": true,
+  "baseCommit": "2c1e477",
+  "oldMotionNodes": 196,
+  "newMotionNodes": 197,
+  "assetsUnchanged": true,
+  "canonicalAppendOnly": true,
+  "journalEntries": 3,
+  "oldestArchivedUnchanged": true,
+  "contextBytes": 19949,
+  "runtimeOrSourceChanged": false,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

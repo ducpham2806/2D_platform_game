@@ -1,0 +1,8 @@
+PASS 74 raw GLB native, local actual FK, rendered Float32 buffers, markers, style, NDC and frozen70 parity
+PASS 74 encoded media stream/frame/still/hstack correspondence
+PASS new .08/.12 raw rendered paired body/native/action/FX/clocks and control70 exact reproduction
+PASS all 10 scientific plot series reselected from composite raw IDs, maxima, h and holdout lineage
+{
+  "status": "PASS_WITH_LIMITS",
+  "groups": 4
+}

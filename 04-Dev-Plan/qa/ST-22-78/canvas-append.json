@@ -1,0 +1,17 @@
+{
+  "board": "kai-motion-library",
+  "oldAssets": 122,
+  "newAssets": 125,
+  "oldNodes": 181,
+  "newNodes": 187,
+  "addedNodeIds": [
+    "unit-k-idle78-front",
+    "unit-k-idle78-hand-front",
+    "unit-k-idle78-hand-rear",
+    "unit-k-idle78-packet",
+    "unit-k-idle78-followup",
+    "unit-k-idle78-qa"
+  ],
+  "existingNodesAssetsEdgesViewportLayoutIndexJobsChanged": false,
+  "humanArtApprovals": 0
+}

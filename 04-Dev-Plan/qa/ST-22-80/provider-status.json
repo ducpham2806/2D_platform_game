@@ -1,0 +1,12 @@
+{
+  "observedAt": "2026-12-11T12:57:51.933377+00:00",
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "curlExitCode": 7,
+  "httpStatus": "000",
+  "error": "curl: (7) Failed to connect to 127.0.0.1 port 43110 after 0 ms: Could not connect to server",
+  "tripoLoginCreditsJobs": "NOT_VERIFIED",
+  "activationRetry": false,
+  "jobSubmitted": false,
+  "balanceRefillPurchase": false,
+  "scope": "Read-only local catalog; reviewfrozen79, no newasset"
+}

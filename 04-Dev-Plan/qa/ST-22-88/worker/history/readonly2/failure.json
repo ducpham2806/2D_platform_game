@@ -1,0 +1,7 @@
+{
+  "status": "NEEDS_WORK",
+  "error": "('bpy', 1)",
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/work/unit-k-roundtrip88/package/pipeline.py\", line 77, in entry\n    try:main(mode,*sys.argv[1:])\n        ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/work/unit-k-roundtrip88/package/pipeline.py\", line 65, in main\n    call('bpy',['blender','--background','--factory-startup','--disable-autoexec','--python-exit-code','1','--python',str(here/'export_bpy.py'),'--',str(repo),str(asset),str(out),str(tmp),mode])\n  File \"/workspace/work/unit-k-roundtrip88/package/pipeline.py\", line 63, in call\n    commands.append({'name':name,'argv':args,'exitCode':code,'timedOut':timeout,'timeoutSeconds':180,'externalLog':str(tmp/(name+'.log'))});write(out/'commands.json',commands);assert code==0 and not timeout,(name,code)\n                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('bpy', 1)\n",
+  "noQualityApproval": true,
+  "artifactMustNotBeReexportedIfAlreadyWritten": true
+}

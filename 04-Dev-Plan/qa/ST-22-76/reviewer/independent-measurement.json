@@ -1,0 +1,72 @@
+{
+  "basis": "Original GLB loaded independently; frozen74 control frame0 local bone TRS; Three r170 skinning, no product framing() or Worker measurement runner",
+  "meshes": [
+    {
+      "name": "Elbow_joint001",
+      "vertices": 2158
+    },
+    {
+      "name": "Elbow_joint001_1",
+      "vertices": 1800
+    },
+    {
+      "name": "Elbow_joint001_2",
+      "vertices": 1758
+    },
+    {
+      "name": "Elbow_joint001_3",
+      "vertices": 644
+    },
+    {
+      "name": "Elbow_joint001_4",
+      "vertices": 280
+    },
+    {
+      "name": "Elbow_joint001_5",
+      "vertices": 192
+    }
+  ],
+  "vertices": {
+    "body": 6832,
+    "helmet": 1012,
+    "cannon": 180
+  },
+  "maxWorldMatrixResidual": 0,
+  "maxMeasurementResidual": 5.551115123125783e-16,
+  "bodyBounds": {
+    "min": [
+      -0.5684375124575323,
+      -0.0007979644285658373,
+      -0.32221361078878
+    ],
+    "max": [
+      0.5033740228209176,
+      1.706579237786634,
+      0.4418404379229458
+    ]
+  },
+  "helmetBounds": {
+    "min": [
+      -0.13785322431345148,
+      1.2717793129020005,
+      -0.004037762521240135
+    ],
+    "max": [
+      0.16614558793930734,
+      1.706579237786634,
+      0.2972983759256401
+    ]
+  },
+  "cannonBounds": {
+    "min": [
+      -0.5684375124575323,
+      0.6166825758485903,
+      -0.08880484256903015
+    ],
+    "max": [
+      -0.25745178677846703,
+      1.092315088251466,
+      0.20634767533839815
+    ]
+  }
+}

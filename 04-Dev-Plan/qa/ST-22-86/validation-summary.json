@@ -1,0 +1,339 @@
+{
+  "story": "ST-22-86",
+  "status": "PASS_FROZEN_PERSISTED_CANDIDATE_BOUNDED_ARTIFACT_AND_RUNTIME_DRAFT",
+  "baseCommit": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "predeclarationCommit": "57f8705220f79550b04c5158c8940ad6602ee495",
+  "planImmutable": true,
+  "OWR": {
+    "root": "root",
+    "worker": "candidate_worker86",
+    "methodReviewer": "candidate_method86",
+    "freshArtifactRuntimeReviewer": "candidate_reviewer86"
+  },
+  "methodReviewRuntimeApproval": false,
+  "frozenPackets": {
+    "worker": {
+      "path": "04-Dev-Plan/qa/ST-22-86/worker",
+      "files": 28,
+      "bytes": 1262628,
+      "shaList": "f4fb85ede8dd29c60a22e37e1d2d4c708fa7651b915935c3cef3698a7e0530c9"
+    },
+    "reviewer": {
+      "path": "04-Dev-Plan/qa/ST-22-86/reviewer",
+      "files": 19,
+      "bytes": 206796,
+      "shaList": "85e1b41b8b52eb334a75d7ada2f7f1d2b0ca9442fbbffd90d87e6ad662bfb286"
+    },
+    "method-review": {
+      "path": "04-Dev-Plan/qa/ST-22-86/method-review",
+      "files": 5,
+      "bytes": 29446,
+      "shaList": "cd77f719a4ebb1fba2edd7d14649ce25221281e69b18b611b09040bbdfa01d04"
+    },
+    "static-preflight": {
+      "path": "04-Dev-Plan/qa/ST-22-86/static-preflight",
+      "files": 11,
+      "bytes": 49334,
+      "shaList": "c35d30304560c8fd33b29044fec3ded351c0b852883b9771b48ed9e420af7e67"
+    },
+    "candidate": {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate",
+      "files": 5,
+      "bytes": 3948175,
+      "shaList": "78cca8faf1470ad2a4a6c428a9eb535a599a60da7fdd77a86e2b966b3183412a"
+    }
+  },
+  "completedIndependentArtifactRuntimeReviewers": 1,
+  "parentIsAdditionalIndependentReviewer": false,
+  "candidate": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend",
+    "sha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+    "bytes": 3942552,
+    "originalActions": 11,
+    "savedActions": 12,
+    "newAction": "Unit-K.Shoot.ZeroTangent.DRAFT",
+    "newActionFakeUser": true,
+    "rawUsers": 1,
+    "activeActionRefs": 0,
+    "nlaStripRefs": 0,
+    "openingReferenceOnly": true
+  },
+  "buildHistory": {
+    "createInvocationsOverallNonzero": 3,
+    "memoryCopyAttempts": 2,
+    "actualSaveAs": 1,
+    "postSaveReadOnlyAliasFix": true,
+    "finalFullCreateReopenInvocation": "NOT_VERIFIED_NOT_RERUN",
+    "originalAtBuildInputsJsonSeparatelyArchived": false,
+    "rebuiltBlendByteIdentityClaim": false
+  },
+  "sharedWorkerImplementationDisclosed": true,
+  "independentRuntime": {
+    "workerImports": 0,
+    "logicalRows": 45,
+    "aliases": 47,
+    "uniqueActualClocks": 44,
+    "verticesPerState": 6832,
+    "rawStreams": 180,
+    "vertexPairsPerEffect": 307440,
+    "effects": 4,
+    "numericComparisons": 744,
+    "exactChecks": 5767,
+    "ownExistingGridBackendRows": 7,
+    "fullDigestComparisons": 28,
+    "selectedCoordinateTriples": 224,
+    "storedHandleKeyRecords": 64,
+    "allCoordinatesTiesClocksControlsExact": true,
+    "numericReductionBudget": {
+      "definition": "8 ULP of larger compared binary64 result; numeric reduction only, never art tolerance, tie or coordinate tolerance.",
+      "nonExactComparisons": 17,
+      "maximumAbsoluteDifference": 6.938893903907228e-18,
+      "maximumBudgetFraction": 0.125
+    }
+  },
+  "independentAuthoredData": {
+    "status": "PASS_BOUNDED_SOURCE_MINUS_NEW_AND_CLEANUP",
+    "originalActions": 11,
+    "savedActions": 12,
+    "newActionCurves": 130,
+    "targetCurves": 8,
+    "changedHandleKeyRecords": 64,
+    "unchangedOtherCurves": 122,
+    "newActionRawUsers": 1,
+    "fakeUser": true,
+    "activeObjectActionRefs": 0,
+    "nlaStripRefs": 0,
+    "openingFrame": 0,
+    "all11NlaTracksMuted": true,
+    "all13PoseBasesIdentity": true,
+    "customUIAndPoseMarkersPreserved": true,
+    "counts": {
+      "actions": 11,
+      "objects": 7,
+      "meshes": 2,
+      "armatures": 1,
+      "materials": 6,
+      "collections": 3,
+      "cameras": 2,
+      "texts": 1
+    },
+    "meshVertices": {
+      "Elbow joint.001": 6832,
+      "Icosphere": 42
+    },
+    "sourceAndCandidateDomains": "See own-bpy.json/authoredPreservation: independent bounded serializer, pointer stub limits disclosed",
+    "copyPatchSaveCounts": [
+      0,
+      0,
+      0
+    ]
+  },
+  "reviewerCriticalPreservation": {
+    "criticalFiles": 356,
+    "changedFiles": [],
+    "beforeAfterDigest": "8efd0ce637472db7c2f9d8517c164272d407072dccddb2a8d6751c4f5f7eb0c8",
+    "rootOwnsBroadTrackedGuard": 3657
+  },
+  "coverage": {
+    "validLogicalRows": 45,
+    "requestedAliasCount": 47,
+    "uniqueActualBpyClockCount": 44,
+    "uniqueNativeActionTimeCount": 44,
+    "nativeClampedLogicalRows": 1,
+    "nearKeyLogicalRowsWithIntendedSidesConfirmed": 12,
+    "validVerticesPerStatePerLogicalRow": 6832,
+    "validVertexPairsPerEffect": 307440,
+    "validMuzzlePairsPerEffect": 45
+  },
+  "summary": [
+    {
+      "name": "baseline_B0_minus_N",
+      "overallMaxDistanceMeters": 0.04015768275001159,
+      "maximumPerRowVertexRmsMeters": 0.005198420147710051,
+      "pooledVertexRmsMeters": 0.0018192833772657756,
+      "deterministicMaxDistanceWitness": {
+        "rowId": "Shoot85::04",
+        "globalOrdinal": 3934,
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "left": [
+          -0.4405655562877655,
+          -0.47847890853881836,
+          0.9269165992736816
+        ],
+        "right": [
+          -0.4323416365634037,
+          -0.5032629547747631,
+          0.9574249207678639
+        ],
+        "delta": [
+          -0.008223919724361817,
+          0.024784046235944768,
+          -0.030508321494182256
+        ],
+        "exactTies": {
+          "count": 3,
+          "lowestGlobalOrdinal": 3934,
+          "inclusiveGlobalOrdinalRanges": [
+            [
+              3934,
+              3936
+            ]
+          ]
+        }
+      },
+      "deterministicMaximumPerRowRmsRowId": "Shoot85::04"
+    },
+    {
+      "name": "interventionResidual_B1_minus_N",
+      "overallMaxDistanceMeters": 3.552983083288564e-07,
+      "maximumPerRowVertexRmsMeters": 1.1489774651977021e-07,
+      "pooledVertexRmsMeters": 1.082996648087629e-07,
+      "deterministicMaxDistanceWitness": {
+        "rowId": "Shoot85::02",
+        "globalOrdinal": 6358,
+        "primitive": 3,
+        "localOrdinal": 642,
+        "left": [
+          -0.3300316035747528,
+          -0.3994223475456238,
+          0.8824122548103333
+        ],
+        "right": [
+          -0.3300316057953788,
+          -0.3994224332453806,
+          0.882411910009654
+        ],
+        "delta": [
+          2.220626016402605e-09,
+          8.569975684658004e-08,
+          3.4480067923059465e-07
+        ],
+        "exactTies": {
+          "count": 1,
+          "lowestGlobalOrdinal": 6358,
+          "inclusiveGlobalOrdinalRanges": [
+            [
+              6358,
+              6358
+            ]
+          ]
+        }
+      },
+      "deterministicMaximumPerRowRmsRowId": "Shoot85::25"
+    },
+    {
+      "name": "response_B1_minus_B0",
+      "overallMaxDistanceMeters": 0.04015765131062678,
+      "maximumPerRowVertexRmsMeters": 0.005198414813074639,
+      "pooledVertexRmsMeters": 0.00181928209890976,
+      "deterministicMaxDistanceWitness": {
+        "rowId": "Shoot85::04",
+        "globalOrdinal": 3934,
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "left": [
+          -0.43234166502952576,
+          -0.5032628178596497,
+          0.9574249982833862
+        ],
+        "right": [
+          -0.4405655562877655,
+          -0.47847890853881836,
+          0.9269165992736816
+        ],
+        "delta": [
+          0.008223891258239746,
+          -0.0247839093208313,
+          0.03050839900970459
+        ],
+        "exactTies": {
+          "count": 3,
+          "lowestGlobalOrdinal": 3934,
+          "inclusiveGlobalOrdinalRanges": [
+            [
+              3934,
+              3936
+            ]
+          ]
+        }
+      },
+      "deterministicMaximumPerRowRmsRowId": "Shoot85::04"
+    },
+    {
+      "name": "rollback_B2_minus_B0",
+      "overallMaxDistanceMeters": 0.0,
+      "maximumPerRowVertexRmsMeters": 0.0,
+      "pooledVertexRmsMeters": 0.0,
+      "deterministicMaxDistanceWitness": {
+        "rowId": "Shoot85::00",
+        "globalOrdinal": 0,
+        "primitive": 0,
+        "localOrdinal": 0,
+        "left": [
+          0.3289998173713684,
+          -0.0650000274181366,
+          1.0530000925064087
+        ],
+        "right": [
+          0.3289998173713684,
+          -0.0650000274181366,
+          1.0530000925064087
+        ],
+        "delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exactTies": {
+          "count": 6832,
+          "lowestGlobalOrdinal": 0,
+          "inclusiveGlobalOrdinalRanges": [
+            [
+              0,
+              6831
+            ]
+          ]
+        }
+      },
+      "deterministicMaximumPerRowRmsRowId": "Shoot85::00"
+    }
+  ],
+  "all45RollbackCoordinatesAndMuzzleExact": true,
+  "reference85MetricsDigestsClocksProjectionExact": true,
+  "sourceMinusNewBoundedAuthoringExact": true,
+  "all12ActionsAndOpeningIdsRestored": true,
+  "parentStableWorkerReportsByteExact": 5,
+  "parentStableReviewerReportsByteExact": 5,
+  "protectedOtherTrackedFilesIncludingPlan": 3657,
+  "oldSourcesModelAnimationVfxRuntimePreserved": true,
+  "newDraftCandidateCreated": true,
+  "GLBExportOrRuntimePromotion": false,
+  "canvas": {
+    "boards": 3,
+    "assets": 128,
+    "motionNodes": 202,
+    "newFileNodes": 2,
+    "newMedia": 0
+  },
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchaseUncertainJobRetry": false,
+  "CI": "NOT_ASSERTED",
+  "next": "Predeclare clip mapping and separate DRAFT GLB export/roundtrip, then asset contract and two-room gates before runtime.",
+  "game": {
+    "tests": 895,
+    "files": 78,
+    "lint": "PASS",
+    "format": "PASS",
+    "build": "PASS",
+    "originalFiveGLBAssetGate": "PASS_NOT_CANDIDATE_ACCEPTANCE",
+    "docsWarnings": 0
+  },
+  "nativeOhMyGame": {
+    "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+    "project": "PASS",
+    "preview": "PASS",
+    "canvas": "PASS"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "reviewer": "import_diagnostic_reviewer81",
+  "role": "studio_qa independent runtime measurement review",
+  "repositoryReadOnly": true,
+  "writeScope": "reviewer-owned scratch only; no product/source writes",
+  "tools": {
+    "node": "24.22.3",
+    "three": "0.170.0",
+    "blender": "4.3.2",
+    "gltfImporter": "4.3.47",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "actualFinalWorkerReproduction": [
+    "PYTHONDONTWRITEBYTECODE=1",
+    "python3",
+    "/workspace/work/unit-k-import81-reviewer/bundle/reproduce.py",
+    "/workspace/work/2D_platform_game",
+    "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic",
+    "/workspace/work/unit-k-import81-reviewer/reproduction-v2-results",
+    "/workspace/work/unit-k-import81-reviewer/reproduction-v2-transient"
+  ],
+  "actualFinalIndependentAudit": [
+    "PYTHONDONTWRITEBYTECODE=1",
+    "python3",
+    "/workspace/work/unit-k-import81-reviewer/bundle/audit.py",
+    "/workspace/work/2D_platform_game",
+    "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic",
+    "/workspace/work/unit-k-import81-reviewer/reproduction-v2-results",
+    "/workspace/work/unit-k-import81-reviewer/reproduction-v2-transient",
+    "/workspace/work/unit-k-import81-reviewer/final-audit-results",
+    "/workspace/work/unit-k-import81-reviewer/final-audit-transient"
+  ],
+  "workerReproductionExitCode": 0,
+  "independentAuditExitCode": 0,
+  "workerSubprocessExitCodes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "workerSelfPreflightChecks": 475,
+  "workerSelfChecksAreIndependentReviewGroups": false,
+  "independentWork": [
+    "Direct GLB decoding and installed importer source review",
+    "All 6,832 saved weights and 3,626 material triangle MULTISET corroboration",
+    "All 209 row reducers/witnesses/clocks/socket metrics plus summaries",
+    "Exact source key/STEP/gap coverage recount",
+    "Five independently authored native/Bpy probes of 49 selected vertex pairs and clocks/world/socket matrices",
+    "Actual final PNG opened; all 209 table cells checked"
+  ],
+  "noAdditiveGroupTotal": true,
+  "preservation": "results/preservation-audit.json",
+  "initialReviewerAssertionCorrections": [
+    "Bpy actual combined frame is quantized to float32 after the float32 subframe argument.",
+    "Three first endpoint update retains effectiveTimeScale cache 1 while setting paused=true."
+  ],
+  "scopeUnchanged": true,
+  "noInstallNetworkProviderExportSave": true,
+  "parentResponsibilities": "Repository-wide 756 old files / 6 roots, docs/canvas/journal integration and game checks are root-owned; this reviewer claims only relevant source/frozen-package preservation."
+}

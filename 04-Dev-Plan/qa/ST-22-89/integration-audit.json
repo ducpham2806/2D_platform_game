@@ -1,0 +1,33 @@
+{
+  "status": "PASS_BOUNDED_ROOT_INTEGRATION_AUDIT_NOT_QUALITY_APPROVAL",
+  "baseCommit": "be2e7d93a61a36c058b9229d3fd7ad86e6b30e5c",
+  "protectedOtherTrackedFiles": 3881,
+  "oldQA88SourcesCandidateAssetsAnimationVfxRuntimePreserved": true,
+  "worker": {
+    "files": 33,
+    "bytes": 613376,
+    "shaList": "bde983fc9152af8a8449786bc8efa1474dbfd0bfd3136fa83426856d8a394383"
+  },
+  "asset": {
+    "files": 4,
+    "bytes": 448490,
+    "shaList": "b3f15295403f9bcec587dc962820608d5c153b87a8df981a326391d64c155932"
+  },
+  "literalDifferingSignBytePositionsVerified": 72,
+  "oldCanvasAssetsNodesJobsIndexEdgesLayoutViewportPreserved": true,
+  "oldMotionNodes": 205,
+  "newMotionNodes": 207,
+  "onlyTwoFileRefsAppended": true,
+  "sourceIndexCanonicalAppendOnly": true,
+  "journalEntries": 3,
+  "oldestST86ArchivedUnchanged": true,
+  "contextBytes": 20175,
+  "startLines": 60,
+  "localMarkdownLinksChecked": 19,
+  "exclusiveNewAssetWrites": 1,
+  "blenderExportsSourceSaves": 0,
+  "independentReview": "NOT_VERIFIED",
+  "rootIsIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

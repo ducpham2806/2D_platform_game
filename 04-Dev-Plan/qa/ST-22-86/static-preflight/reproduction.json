@@ -1,0 +1,28 @@
+{
+  "status": "PASS_TWO_FRESH_STATIC_SOURCE_PROCESSES",
+  "sourceReportsByteExact": true,
+  "fullCanonicalSnapshotsByteExact": true,
+  "sourceReportSha256": "cba074053748894ab9539ec73b419fa517d133d6c4328b90ac0b1c6fb9f89ab0",
+  "canonicalSnapshotSha256": "54cf207eda54fde805b687eb275c1194a0ae50bdb144c5ae9a6ba93fa3ecd94e",
+  "canonicalSnapshotSemanticDigest": "e8d54e15a61998308baa85ca534103c6967272411406dae56fe932a7ce51ad6d",
+  "canonicalSnapshotBytes": 46167966,
+  "snapshotsExternalOnly": [
+    "transient7/source-authoring.json",
+    "transient8/source-authoring.json"
+  ],
+  "finalTwoExitCodes": [
+    0,
+    0
+  ],
+  "budgets": {
+    "processSeconds": 180,
+    "phase2OverallSeconds": 420
+  },
+  "rnaWarning": {
+    "field": "Scene.display.shading.wireframe_color_type",
+    "observedString": "",
+    "historicalRawEnumValue": 0,
+    "excludedFromSnapshot": false
+  },
+  "candidateCreateReopenProbeParity": "NOT_VERIFIED_NOT_EXECUTED"
+}

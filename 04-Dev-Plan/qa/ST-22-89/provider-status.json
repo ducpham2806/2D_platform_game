@@ -1,0 +1,10 @@
+{
+  "model3DMcpToolsCallable": false,
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "catalogReadOnlyCurlExitCode": 7,
+  "httpStatus": "000",
+  "providerLoginCreditsJobs": "NOT_VERIFIED",
+  "agentCreditRestoredEvidence": false,
+  "agentRetryReplacementProviderActivationGenerationUncertainJobRetryRefillPurchase": false,
+  "localCounterfactualAndValidationCompleted": true
+}

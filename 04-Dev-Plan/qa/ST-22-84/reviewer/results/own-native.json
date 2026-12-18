@@ -1,0 +1,119 @@
+{
+  "node": "v24.22.3",
+  "three": "170",
+  "clock": {
+    "requested": 0.08823529879252116,
+    "mixer": 0.08823529879252116,
+    "action": 0.08823529879252116,
+    "weight": 1,
+    "timeScale": 1,
+    "loop": 2200,
+    "clamp": true,
+    "activeActions": 1
+  },
+  "primitives": [
+    {
+      "primitive": 0,
+      "offset": 0,
+      "count": 2158
+    },
+    {
+      "primitive": 1,
+      "offset": 2158,
+      "count": 1800
+    },
+    {
+      "primitive": 2,
+      "offset": 3958,
+      "count": 1758
+    },
+    {
+      "primitive": 3,
+      "offset": 5716,
+      "count": 644
+    },
+    {
+      "primitive": 4,
+      "offset": 6360,
+      "count": 280
+    },
+    {
+      "primitive": 5,
+      "offset": 6640,
+      "count": 192
+    }
+  ],
+  "vertexCount": 6832,
+  "coordinateF64Sha256": "f84bac36638558a3912f57990d2c928b86302139c4d6630ec1c20c324819869a",
+  "selected": [
+    {
+      "ordinal": 0,
+      "primitive": 0,
+      "local": 0,
+      "point": [
+        0.3289998931127862,
+        -0.0649999585613514,
+        1.0529999795443354
+      ]
+    },
+    {
+      "ordinal": 2158,
+      "primitive": 1,
+      "local": 0,
+      "point": [
+        0,
+        -0.0949999988079071,
+        0.9980000257492065
+      ]
+    },
+    {
+      "ordinal": 3879,
+      "primitive": 1,
+      "local": 1721,
+      "point": [
+        -0.2324457077798101,
+        -0.12966473426934222,
+        1.1733206486580396
+      ]
+    },
+    {
+      "ordinal": 3934,
+      "primitive": 1,
+      "local": 1776,
+      "point": [
+        -0.4323416365634037,
+        -0.5032629547747631,
+        0.9574249207678639
+      ]
+    },
+    {
+      "ordinal": 3958,
+      "primitive": 2,
+      "local": 0,
+      "point": [
+        -0.19300000369548798,
+        -0.11668000370264053,
+        1.3200000524520874
+      ]
+    },
+    {
+      "ordinal": 6831,
+      "primitive": 5,
+      "local": 191,
+      "point": [
+        0.13083352148532867,
+        -0.09600000083446503,
+        0.9627073407173157
+      ]
+    }
+  ],
+  "muzzle": [
+    -0.3447920800599101,
+    -0.5283416714329343,
+    1.034048279874364
+  ],
+  "method": "Fresh direct GLTFLoader scene, actual world/skeleton/getVertexPosition APIs; no Worker imports.",
+  "cleanup": {
+    "activeActions": 0
+  }
+}

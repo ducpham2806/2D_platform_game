@@ -1,0 +1,21 @@
+{
+  "status": "SELF_VERIFIED",
+  "independentReview": "NOT_VERIFIED_AGENT_CREDIT",
+  "captures": {
+    "candidate": {
+      "sourceJsonSha256": "90da49a139f2645d70f2774fb59925543c0ffd7174ed13822b6720418b94cce3",
+      "retainedGzipSha256": "fb4beb941370f20296f6861567dd7bc47660f2933e72b8fe7c253d6dcb68ec36",
+      "uncompressedBytes": 2878402,
+      "gzipBytes": 432544
+    },
+    "control": {
+      "sourceJsonSha256": "d20848c0f30ff0ee269c08ed0c800e4bb51c8e48485bb6faced8f3301a8e538f",
+      "retainedGzipSha256": "b599b073a7f498f82f89a197b5ce824d6abec1b225f1aba2f79aa9388429f49a",
+      "uncompressedBytes": 2803779,
+      "gzipBytes": 408023
+    }
+  },
+  "retainedPNGs": 11,
+  "retainedVideos": 3,
+  "scope": "Raw JSON gzip is byte-preserving, no coordinate rounding or dropped samples. Original frame PNGs generated externally; selected stills plus encoded clips retained."
+}

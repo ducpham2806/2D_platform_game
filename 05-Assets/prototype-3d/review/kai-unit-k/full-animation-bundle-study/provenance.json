@@ -1,0 +1,28 @@
+{
+  "task": "ST-22-91",
+  "status": "DRAFT_FULL_ACTION_BUNDLE_STUDY_NOT_RUNTIME_ACCEPTED",
+  "predeclarationCommit": "f39dd86dd2aba43cf873276ef8693f6ebaa80a8a",
+  "sourceCandidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "raw": {
+    "file": "Unit-K-AllClips-Raw-draft.glb",
+    "sha256": "27cb377fd7d0f976e5ace8f17da3c378b04bdb4b9430ffe3def1220aa8bea0fb",
+    "bytes": 818980
+  },
+  "guarded": {
+    "file": "Unit-K-AllClips-SignGuard-draft.glb",
+    "sha256": "fb11fe45e1f27654719b76360c079c16296992657a2cb22e56d42a035d94d930",
+    "bytes": 818980
+  },
+  "blender": "4.3.2",
+  "exporter": "4.3.47",
+  "actualBlenderExports": 1,
+  "exclusiveGuardedWrites": 1,
+  "sourceBlendSaves": 0,
+  "guardEditedStreams": 4,
+  "guardFlippedKeys": 210,
+  "signBitByteDifferences": 2520,
+  "sourceActionsPreserved": 12,
+  "independentReview": "NOT_VERIFIED",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

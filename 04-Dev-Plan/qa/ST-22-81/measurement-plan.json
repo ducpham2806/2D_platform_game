@@ -1,0 +1,273 @@
+{
+  "schema": "ST81_PREDECLARED_FINITE_DEFORMATION_PLAN_V1",
+  "status": "PREDECLARED_DRAFT_BEFORE_EXECUTION",
+  "executionStatus": "NOT_RUN_AT_PREDECLARATION",
+  "basedOnRepositoryCommit": "02d4b9ee7cfe472818fff00e346d5f84d9d43e5d",
+  "purpose": "Finite native GLB versus imported Blender deformation diagnostic before any authoring/export; not full-curve or art acceptance.",
+  "sourcePins": {
+    "glbPath": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "glbSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "blendPath": "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend",
+    "blendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+    "packetShaListSha256": "0a06ca023fa235d95da63b8262387987d80caf98827d7caf04b0107475014d47",
+    "readmeGitBlob": "c141b02f02073b7e13eabced74e3618a8890027d",
+    "review": "04-Dev-Plan/qa/ST-22-80/README.md"
+  },
+  "expectedToolsFromCommittedEvidence": {
+    "three": "0.170.0",
+    "blender": "4.3.2",
+    "gltfImporter": "4.3.47",
+    "fps": 24,
+    "fpsBase": 1,
+    "revalidateAtExecution": true,
+    "noInstall": true
+  },
+  "grid": {
+    "kind": "endpoints-plus-17-rational-midpoints",
+    "phases": [
+      {
+        "id": "start",
+        "n": 0,
+        "d": 1
+      },
+      {
+        "id": "mid-00",
+        "n": 1,
+        "d": 34
+      },
+      {
+        "id": "mid-01",
+        "n": 3,
+        "d": 34
+      },
+      {
+        "id": "mid-02",
+        "n": 5,
+        "d": 34
+      },
+      {
+        "id": "mid-03",
+        "n": 7,
+        "d": 34
+      },
+      {
+        "id": "mid-04",
+        "n": 9,
+        "d": 34
+      },
+      {
+        "id": "mid-05",
+        "n": 11,
+        "d": 34
+      },
+      {
+        "id": "mid-06",
+        "n": 13,
+        "d": 34
+      },
+      {
+        "id": "mid-07",
+        "n": 15,
+        "d": 34
+      },
+      {
+        "id": "mid-08",
+        "n": 17,
+        "d": 34
+      },
+      {
+        "id": "mid-09",
+        "n": 19,
+        "d": 34
+      },
+      {
+        "id": "mid-10",
+        "n": 21,
+        "d": 34
+      },
+      {
+        "id": "mid-11",
+        "n": 23,
+        "d": 34
+      },
+      {
+        "id": "mid-12",
+        "n": 25,
+        "d": 34
+      },
+      {
+        "id": "mid-13",
+        "n": 27,
+        "d": 34
+      },
+      {
+        "id": "mid-14",
+        "n": 29,
+        "d": 34
+      },
+      {
+        "id": "mid-15",
+        "n": 31,
+        "d": 34
+      },
+      {
+        "id": "mid-16",
+        "n": 33,
+        "d": 34
+      },
+      {
+        "id": "end",
+        "n": 1,
+        "d": 1
+      }
+    ],
+    "clips": 11,
+    "samplesPerClip": 19,
+    "expectedRows": 209,
+    "coverage": "Finite grid; may still hit authored keys. Record actual key-hit flags and STEP boundaries not covered; never call full-curve coverage.",
+    "keyCoverage": "Record nearest authored-key distance per relevant sampler/channel and exact key coincidences with a documented policy; do not silently introduce a tolerance. Explicitly list STEP discontinuities and intervals not sampled on both sides."
+  },
+  "clips": [
+    {
+      "sourceClip": "Pose_Check",
+      "expectedBlenderAction": "Pose_Check_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 1.5,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "Run",
+      "expectedBlenderAction": "Run_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.6000000238418579,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "Jump",
+      "expectedBlenderAction": "Jump_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.23333333432674408,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "Dash",
+      "expectedBlenderAction": "Dash_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.20000000298023224,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "DashToIdle",
+      "expectedBlenderAction": "DashToIdle_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.2666666805744171,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "Idle",
+      "expectedBlenderAction": "Idle_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 1.2000000476837158,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "DashToFall",
+      "expectedBlenderAction": "DashToFall_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.21666666865348816,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "AirLand",
+      "expectedBlenderAction": "AirLand_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.30000001192092896,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "Shoot",
+      "expectedBlenderAction": "Shoot_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.6000000238418579,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "Fall",
+      "expectedBlenderAction": "Fall_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.800000011920929,
+      "revalidateActualSamplerTimes": true
+    },
+    {
+      "sourceClip": "Land",
+      "expectedBlenderAction": "Land_Unit-K Rig",
+      "durationSecondsFromFrozenReadme": 0.6000000238418579,
+      "revalidateActualSamplerTimes": true
+    }
+  ],
+  "correspondence": {
+    "nativeOrder": "Use actual GLTFLoader parser associations mesh0/primitive index; concatenate POSITION ordinals with explicit offsets, never arbitrary scene/material order.",
+    "blenderOrder": "Select single model by armature modifier; verify imported vertex order/topology against source. Frozen recipe merge_vertices=false is a clue, not general correspondence proof.",
+    "preflight": "Check6832vertex count, explicit primitive offsets/canonical triangle vertex sets and static geometry positions/digests before animated ordinal metrics.",
+    "failure": "NEEDS_WORK_CORRESPONDENCE; no ranking/zero placeholders if correspondence unproven. No nearest-neighbor remap or source repair to force agreement.",
+    "units": "meters",
+    "nativeWorldToBlenderWorld": "C(x,y,z)=(x,-z,y)",
+    "noPerSampleBestFitRegistration": true,
+    "identityEvidence": "Establish every primitive/local source ordinal to Blender ordinal through a pinned importer-order derivation/explicit mapping or unique deformation-relevant attribute/provenance mapping corroborated by topology. Coincident positions/counts/merge_vertices=false alone are insufficient.",
+    "topology": "Retain triangle multiplicity and primitive/material/index-offset provenance; compare canonical triangle-vertex MULTISETS, not a set that drops duplicates.",
+    "ambiguity": "If duplicate/coincident vertices remain identity-ambiguous, retain NEEDS_WORK_CORRESPONDENCE and suppress vertex cross-metrics/rankings. No nearest-neighbor remap or forced source edits. Independent socket metric may proceed only with separately proven socket mapping and separate valid-row counts.",
+    "worldPreflight": "Verify static scene/object world matrices, unit/scale interpretation and C before comparison. Record exact native raw node/name/parent and Blender object/parent-bone for Muzzle; origin extraction is evaluated matrix_world translation. Unresolved socket remains NOT_MEASURED independently of vertex status."
+  },
+  "clocks": {
+    "source": "t=start+(end-start)*n/d; derive sampler bounds from actual source and validate frozen metadata.",
+    "native": "Actual installed r170 GLTFLoader+AnimationMixer; one owned cloned rig/mixer/action weight1, LoopOnce/clamp endpoint. Reset before each sample and record effective clock/weight; no end wrap.",
+    "blender": "Read-only saved blend, mapped direct active action only, all NLA muted, identity basis reset before sample. Frame=t*(fps/fps_base), record requested/actualframe; no stash-NLA+1 offset.",
+    "cleanup": "Stop/uncache native owned action/root; clear Blender action/resetbasis/frame0, quit without save. Verify all pinned source hashes unchanged.",
+    "events": "Metadata read only; no Shoot/cue/plant dispatch.",
+    "channelInventory": "Inventory every source channel target/path and each sampler start/end, including unequal ranges. Record loaded AnimationClip duration and imported action keyframe times; verify complete target coverage including object transforms/morph targets. Unexplained range/target discrepancies stop measurement; no hidden offset to force agreement.",
+    "nativeState": "Before each sample explicitly reset mixer time/timeScale and action time/timeScale, enabled/paused/effective weight, loop/clamp state; evaluate then propagate world matrices/skeleton/deformation state via verified r170 API before vertex/socket reads. Record post-evaluation clocks/state at endpoints; clamp may pause endpoint action, never wrap.",
+    "blenderEvaluation": "Inventory constraints/drivers/modifiers/shape keys. Use evaluated object/geometry after dependency-graph evaluation, include animated object transforms; release temporary evaluated meshes. Record every deformation-relevant source target and whether represented in Blender."
+  },
+  "metrics": {
+    "delta_i": "BpyWorld_i-C(NativeWorld_i)",
+    "maxVertexDistanceMeters": "max_i sqrt(sum_j delta_i,j^2)",
+    "rmsVertexDistanceMeters": "sqrt(sum_i sum_j delta_i,j^2/6832)",
+    "maxAbsoluteComponentMeters": "max_i,j abs(delta_i,j)",
+    "witness": "Record primitive/local/global ordinal, both world points/delta/norm for max-distance vertex; tie-break lowest ordinal.",
+    "muzzleOriginDistanceMeters": "Compare evaluated world origins via C; no local-axis/aim/range/hit claim. Missing mapping explicitly NOT_MEASURED.",
+    "rows": "Each has clip/phase/rational n,d/source t/nativeclock+weight/Bpyaction+fps/requested+evaluatedframe/count/topology+positiondigests/metrics/witness/status.",
+    "missing": "NOT_MEASURED with reason; no synthetic zero, silent skipped rows or aggregation of invalid rows.",
+    "validity": "Reject nonfinite coordinate/clock/metric values with explicit INVALID_NONFINITE status; do not aggregate them as valid or replace with zero.",
+    "accumulation": "Accumulate squared Euclidean distances in ascending source global ordinal using Kahan compensated float64 sum; document platform/version. Rank witnesses by squared norm; exact-equality ties use lowest ordinal, no undocumented epsilon.",
+    "aggregation": "For each clip report valid vertex/socket rows separately out of19, maximum row max-distance, maximum row RMS, and separately named pooled RMS=sqrt(sum_valid_rows sum_i norm²/(6832*valid_vertex_rows)). No pooled value if no valid rows; incomplete rows never imply complete coverage."
+  },
+  "plannedOutputs": [
+    "read-only portable native sampler+Blender sampler",
+    "preflight versions/pins/correspondence/clocks report",
+    "209metrics rows+perclip max/RMS/socket summaries/witnesses",
+    "coverage/key-hit/STEP-gap report",
+    "one plotting-tool heatmap PNG+SVG11clips×19phases with rawrow IDs",
+    "source-preservation, commands/exit codes/limits and actual plot visual receipt"
+  ],
+  "retention": "Large all-vertex arrays may stream transiently in external scratch, not duplicate sourceGLB/blend or30+MB arrays in committed packet. Retain row digests/witnesses/metrics/scripts for reproduction.",
+  "interpretation": {
+    "noNumericArtOrParityPassThreshold": true,
+    "bigDelta": "Difference to investigate, not automatic source defect or permission to repair/export.",
+    "smallDelta": "No continuous/fullcurve/event/C1/contact/aim/PBR/roundtrip/neutral/art acceptance.",
+    "runtimePromotion": false,
+    "humanArtApprovals": 0,
+    "g1": "OPEN_NOT_ACCEPTED"
+  },
+  "reviewAndExecution": {
+    "planReview": "Independent studio_qa reviews plan logic only; no runtime PASS from this review.",
+    "executionWorker": "NOT_STARTED_AT_PREDECLARATION",
+    "runtimeReviewer": "NOT_STARTED",
+    "afterRun": "Fresh independent source/clock/witness/metric/plot review. Parent repeat is not second independent reviewer.",
+    "planReviewer": "sampling_plan_reviewer81; independent PLAN_ONLY_READY_WITH_MANDATORY_PREFLIGHT after7clarification areas; no runtime approval"
+  },
+  "plannedPlot": {
+    "metric": "maxVertexDistanceMeters *1000",
+    "units": "millimeters",
+    "scale": "linear, no log/zero-floor substitution",
+    "shape": [
+      11,
+      19
+    ],
+    "columns": "declared phase order, labels from exact rational n/d, not uniformly spaced physical time assumption",
+    "rows": "declared11clip order",
+    "rowId": "sourceClip+'::'+phase.id",
+    "missing": "Masked distinct color/label NOT_MEASURED or INVALID, never zero; unavailable data produces no fabricated heatmap.",
+    "receipt": "Record plotting software/version/command/output digests/rawrow IDs and actual visual inspection after execution."
+  },
+  "measurements": null
+}

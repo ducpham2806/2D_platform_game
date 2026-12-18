@@ -1,0 +1,11 @@
+ST-22-81 finite import deformation diagnostic; model/art DRAFT, G1 OPEN
+Predeclared a488c2565917f2602ba4b883c03de1b38e469a32 before implementation/measurement; three immutable pre-execution files.
+Worker V2:37files/7898259bytes,209/209 valid vertex + Muzzle-origin rows; six subprocesses exit0,475 selfchecks separately labeled.
+Fresh reviewer PASS_FINITE_MEASUREMENT_CORRECTNESS:all209 reducers/clocks/socket/coverage +5 backend rows/49selected vertex pairs/actual PNG;0open/blockers.
+LOW-01 source-line navigation metadata fixed and CLOSED in V2; core data and PNG byte-identical to V1.
+Parent V2 run:4core reports exact; vendored independent audit:10JSON exact. Parent is not another independent reviewer or human approval.
+Max vertex40.15767560807953mm Shoot::mid-02 phase5/34 global3934; max Muzzle-origin38.00882415060692mm. Combined effects; no isolated source defect/quality threshold/full-curve proof.
+756oldfiles/6Gitroots/source79/QA80/model/clip/VFX/runtime preserved; canvas append1plot+2file refs,3boards/128assets/196motionnodes.
+895tests/78files,lint/format/build/assets/docs0warnings/native project-preview-canvas PASS;CI not asserted.
+No provider activation/generation/refill/purchase. Catalog curl7/HTTP000;Tripo login/credit/jobs NOT_VERIFIED.
+0human/art/G1 approvals;neutral/fullcurve/events/C1/aim/contact/PBR/roundtrip/runtime/performance unverified. Next:isolate Shoot5/34 before authoring/export.

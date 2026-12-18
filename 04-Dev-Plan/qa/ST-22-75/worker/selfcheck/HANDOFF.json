@@ -1,0 +1,17 @@
+{
+  "source": "package/SHA256SUMS",
+  "sameAuthor": true,
+  "status": "PASS_19_SELF_CHECK_GROUPS",
+  "correction": "Parent found favicon404 after original worker runner only captured pageerrors; explicit emptyfavicon fixes. final2 captures consoleerrors/pageerrors in3contexts, none observed.",
+  "artMotionAcceptance": "NOT_VERIFIED",
+  "files": {
+    "selfcheck/run-selfcheck.mjs": "cb448f37279dea052d80228a045d5d9dd0ec5a26cb6a59a277015cfa94a1ad6f",
+    "selfcheck/final2/selfcheck-report.json": "eeaa226150e65aff792302da097cf971a4742b448d32c8e6c7d9168bda44574d",
+    "selfcheck/final2/draft-observation.json": "b8c62e89a76b2c85307f4a5154ddc3e85a1b4f1c3f34cb4f535f42e7385bb47b",
+    "selfcheck/final2/pc-state.json": "5b854f80e017d8db3a5b96a3a5bc815d5029642e528aeb31199e3b8ebf29c4aa",
+    "selfcheck/final2/touch-state.json": "641ec50f363dc5ac59a26063a52030a45a17be2a6b58564e745428f4da7dedd9",
+    "selfcheck/final2/pc-guides-frame23.png": "2f62476e60e75c39f9e2e63fcd8ae8b10ffaac50fd25b62003c7227d6b418618",
+    "selfcheck/final2/pc-art-frame11.png": "1a5bc120d334e6e1b5f6ce0cc525c317086395f47298ff4d30579ef6404f8ddd",
+    "selfcheck/final2/touch-rapid-frame13.png": "6e3e78126690d5d2f34188f679086b0b1541f6808982a3d9ab865a24ff0008e2"
+  }
+}

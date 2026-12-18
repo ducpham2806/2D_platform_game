@@ -1,0 +1,435 @@
+{
+  "geometry": {
+    "old": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.01345769377576987
+    },
+    "base": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 1.762208845265352e-7
+    },
+    "trial": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.01345769377576987
+    }
+  },
+  "bounds": {
+    "target": 0.00020668595493964983,
+    "length": 0.00010121189913947504,
+    "height": 1.11209375042165e-8,
+    "angle": 0.000003190829380696995
+  },
+  "rows": [
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "key": "control",
+      "worse": 191,
+      "maxIncrease": 42.257560051698704
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "key": "base",
+      "worse": 798,
+      "maxIncrease": 597.5961465824025
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "key": "trial",
+      "worse": 786,
+      "maxIncrease": 514.6134836788056
+    },
+    {
+      "n": 64,
+      "mode": "endpoint",
+      "key": "relative",
+      "worse": 182,
+      "maxIncrease": 36.75890531250252
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "key": "control",
+      "worse": 762,
+      "maxIncrease": 80.57117465948704
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "key": "base",
+      "worse": 1252,
+      "maxIncrease": 1836.5620999219173
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "key": "trial",
+      "worse": 1252,
+      "maxIncrease": 1917.5059660316128
+    },
+    {
+      "n": 64,
+      "mode": "interior",
+      "key": "relative",
+      "worse": 771,
+      "maxIncrease": 80.95578017645312
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "key": "control",
+      "worse": 163,
+      "maxIncrease": 46.671087657702174
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "key": "base",
+      "worse": 1180,
+      "maxIncrease": 1035.3975348539452
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "key": "trial",
+      "worse": 1155,
+      "maxIncrease": 947.6912260813424
+    },
+    {
+      "n": 128,
+      "mode": "endpoint",
+      "key": "relative",
+      "worse": 161,
+      "maxIncrease": 51.7175264028661
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "key": "control",
+      "worse": 168,
+      "maxIncrease": 32.156500964037434
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "key": "base",
+      "worse": 778,
+      "maxIncrease": 963.0447700458508
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "key": "trial",
+      "worse": 766,
+      "maxIncrease": 881.8765241175561
+    },
+    {
+      "n": 128,
+      "mode": "interior",
+      "key": "relative",
+      "worse": 190,
+      "maxIncrease": 40.987186390137026
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "key": "control",
+      "worse": 160,
+      "maxIncrease": 47.27937930372843
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "key": "base",
+      "worse": 1183,
+      "maxIncrease": 435.89835105777547
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "key": "trial",
+      "worse": 1101,
+      "maxIncrease": 350.0763877319023
+    },
+    {
+      "n": 256,
+      "mode": "endpoint",
+      "key": "relative",
+      "worse": 165,
+      "maxIncrease": 46.60607000103107
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "key": "control",
+      "worse": 163,
+      "maxIncrease": 45.654584076222704
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "key": "base",
+      "worse": 1183,
+      "maxIncrease": 1561.6495783996506
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "key": "trial",
+      "worse": 1181,
+      "maxIncrease": 1473.938755454381
+    },
+    {
+      "n": 256,
+      "mode": "interior",
+      "key": "relative",
+      "worse": 157,
+      "maxIncrease": 54.330332353537074
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "key": "control",
+      "worse": 156,
+      "maxIncrease": 47.20926767079959
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "key": "base",
+      "worse": 1180,
+      "maxIncrease": 132.3631568670553
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "key": "trial",
+      "worse": 830,
+      "maxIncrease": 80.21444327670838
+    },
+    {
+      "n": 512,
+      "mode": "endpoint",
+      "key": "relative",
+      "worse": 160,
+      "maxIncrease": 46.91689513541178
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "key": "control",
+      "worse": 160,
+      "maxIncrease": 47.28429676328426
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "key": "base",
+      "worse": 1183,
+      "maxIncrease": 625.4640391857556
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "key": "trial",
+      "worse": 1121,
+      "maxIncrease": 538.358260967475
+    },
+    {
+      "n": 512,
+      "mode": "interior",
+      "key": "relative",
+      "worse": 165,
+      "maxIncrease": 49.88328517614485
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "key": "control",
+      "worse": 156,
+      "maxIncrease": 47.15897872667745
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "key": "base",
+      "worse": 1177,
+      "maxIncrease": 33.23695748256796
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "key": "trial",
+      "worse": 259,
+      "maxIncrease": 55.40365723363141
+    },
+    {
+      "n": 1024,
+      "mode": "endpoint",
+      "key": "relative",
+      "worse": 160,
+      "maxIncrease": 47.08680254908165
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "key": "control",
+      "worse": 160,
+      "maxIncrease": 47.237564964523585
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "key": "base",
+      "worse": 1180,
+      "maxIncrease": 187.20820590714084
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "key": "trial",
+      "worse": 893,
+      "maxIncrease": 108.93183044823809
+    },
+    {
+      "n": 1024,
+      "mode": "interior",
+      "key": "relative",
+      "worse": 164,
+      "maxIncrease": 46.83177388750312
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "key": "control",
+      "worse": 156,
+      "maxIncrease": 47.09264110918059
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "key": "base",
+      "worse": 1177,
+      "maxIncrease": 5.320273759136398
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "key": "trial",
+      "worse": 164,
+      "maxIncrease": 48.42825539032356
+    },
+    {
+      "n": 2048,
+      "mode": "endpoint",
+      "key": "relative",
+      "worse": 156,
+      "maxIncrease": 47.07972923566979
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "key": "control",
+      "worse": 156,
+      "maxIncrease": 47.207282538480285
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "key": "base",
+      "worse": 1177,
+      "maxIncrease": 47.86039238085232
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "key": "trial",
+      "worse": 309,
+      "maxIncrease": 58.912361055232964
+    },
+    {
+      "n": 2048,
+      "mode": "interior",
+      "key": "relative",
+      "worse": 160,
+      "maxIncrease": 47.11618418337628
+    }
+  ]
+}

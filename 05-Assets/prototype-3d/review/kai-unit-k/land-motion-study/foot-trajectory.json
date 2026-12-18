@@ -1,0 +1,48 @@
+{
+  "status": "finite asset-pose diagnostics only; feet explicitly slide, not planted",
+  "sampleCount": 922,
+  "measurements": {
+    "L": {
+      "startAnkleXZ": [
+        0.164809306388,
+        0.0754807144449
+      ],
+      "endAnkleXZ": [
+        0.200999537819,
+        -0.0119998681939
+      ],
+      "netAnkleHorizontalDisplacementMetres": 0.09467093107101703,
+      "maxAnkleHorizontalDisplacementFromStartMetres": 0.09467093107101703,
+      "sampledAnkleHorizontalPathLengthMetres": 0.09467094370747284,
+      "xRange": [
+        0.164809303368,
+        0.200999537819
+      ],
+      "zRange": [
+        -0.0119998681939,
+        0.0754807144449
+      ]
+    },
+    "R": {
+      "startAnkleXZ": [
+        -0.118749902014,
+        -0.20834967123
+      ],
+      "endAnkleXZ": [
+        -0.200999537819,
+        -0.0119998681939
+      ],
+      "netAnkleHorizontalDisplacementMetres": 0.21288082990812116,
+      "maxAnkleHorizontalDisplacementFromStartMetres": 0.21288082990812116,
+      "sampledAnkleHorizontalPathLengthMetres": 0.21288083474774075,
+      "xRange": [
+        -0.200999537819,
+        -0.118749902014
+      ],
+      "zRange": [
+        -0.20834967123,
+        -0.0119998681939
+      ]
+    }
+  }
+}

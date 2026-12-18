@@ -1,0 +1,42 @@
+[
+  {
+    "name": "bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-roundtrip88/package/export_bpy.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-roundtrip88/artifact1/Unit-K-Shoot-Roundtrip-draft.glb",
+      "/workspace/work/unit-k-roundtrip88/create1-results",
+      "/workspace/work/unit-k-roundtrip88/create1-transient",
+      "CREATE"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutSeconds": 180,
+    "externalLog": "/workspace/work/unit-k-roundtrip88/create1-transient/bpy.log"
+  },
+  {
+    "name": "native",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-roundtrip88/package/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-roundtrip88/artifact1/Unit-K-Shoot-Roundtrip-draft.glb",
+      "/workspace/work/unit-k-roundtrip88/create1-results/bpy.json",
+      "/workspace/work/unit-k-roundtrip88/create1-transient/topology.json",
+      "/workspace/work/unit-k-roundtrip88/create1-results/native.json",
+      "/workspace/work/unit-k-roundtrip88/create1-transient"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutSeconds": 180,
+    "externalLog": "/workspace/work/unit-k-roundtrip88/create1-transient/native.log"
+  }
+]

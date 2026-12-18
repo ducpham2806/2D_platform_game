@@ -1,0 +1,139 @@
+{
+  "status": "PASS_MEMORY_ACTION_COPY_FILTER_AND_REENTRY_METHOD_ONLY",
+  "sourceActions": 12,
+  "temporaryCopies": 11,
+  "filterRows": 23,
+  "selectedCopies": [
+    "AirLand",
+    "Dash",
+    "DashToFall",
+    "DashToIdle",
+    "Fall",
+    "Idle",
+    "Jump",
+    "Land",
+    "Pose_Check",
+    "Run",
+    "Shoot"
+  ],
+  "originalActionsExcluded": true,
+  "callbackReentryPreservesKeeps": true,
+  "mapping": [
+    {
+      "clip": "Pose_Check",
+      "sourceAction": "Pose_Check_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        36.0
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "Run",
+      "sourceAction": "Run_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "Jump",
+      "sourceAction": "Jump_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        5.599999904632568
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "Dash",
+      "sourceAction": "Dash_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        4.800000190734863
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "DashToIdle",
+      "sourceAction": "DashToIdle_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        6.40000057220459
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "Idle",
+      "sourceAction": "Idle_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        28.80000114440918
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "DashToFall",
+      "sourceAction": "DashToFall_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        5.199999809265137
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "AirLand",
+      "sourceAction": "AirLand_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        7.200000286102295
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "Shoot",
+      "sourceAction": "Unit-K.Shoot.ZeroTangent.DRAFT",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "Fall",
+      "sourceAction": "Fall_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        19.200000762939453
+      ],
+      "copiedDataExactExceptName": true
+    },
+    {
+      "clip": "Land",
+      "sourceAction": "Land_Unit-K Rig",
+      "curves": 130,
+      "frameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "copiedDataExactExceptName": true
+    }
+  ],
+  "RNAOptionsSupported": true,
+  "exportCalls": 0,
+  "sourceSaves": 0,
+  "framesSampled": 0,
+  "limits": "Collection/filter/static-source method probe only, not actual exporter action gathering/GLB or independent review",
+  "fullAuthoringOpeningIdsRefsRestoredExact": true
+}

@@ -1,0 +1,43 @@
+{
+  "status": "PASS_SAME_CANDIDATE_FIVE_READONLY_REPORTS_BYTE_EXACT",
+  "exitCode": 0,
+  "subprocessExitCodes": [
+    0,
+    0
+  ],
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 PACKAGE/run.py REPO SAME_FROZEN_CANDIDATE NEW_RESULTS NEW_TRANSIENT",
+  "candidateRelocatedByteIdenticallyIntoRepo": true,
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "stableReports": [
+    {
+      "file": "report.json",
+      "byteIdentical": true,
+      "sha256": "920f5d8fc324c36f7c46de3a6110fce503f59c56203f980a389f57f4fa520bb2"
+    },
+    {
+      "file": "bpy.json",
+      "byteIdentical": true,
+      "sha256": "18487caf2134d910a73bbdaa7fe488e2e70a71f85680a44e4dcb1ec34b3d53e2"
+    },
+    {
+      "file": "native.json",
+      "byteIdentical": true,
+      "sha256": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583"
+    },
+    {
+      "file": "pins.json",
+      "byteIdentical": true,
+      "sha256": "574b19aa562524200c44dbf52ccd1254accc711249e7c5ef3aedcf6eb6b13322"
+    },
+    {
+      "file": "preservation.json",
+      "byteIdentical": true,
+      "sha256": "ed9f7ca23b01fe118d998ba6a593728c2c9586936845d7ffe9aa4b3d24c2153a"
+    }
+  ],
+  "fullFinalCreateInvocationRerun": false,
+  "additionalSaves": 0,
+  "parentIsAdditionalIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

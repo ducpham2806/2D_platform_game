@@ -1,0 +1,45 @@
+{
+  "status": "DRAFT_CANDIDATE_FINITE_REVIEW_PASS",
+  "baseCommit": "20c163e126b49275e5b712465e9baaf725062f50",
+  "reviewerPass": 28,
+  "independentAssertionsObservations": 27,
+  "supplementalSharedCli": 1,
+  "needsWork": 0,
+  "notVerifiedScopes": 2,
+  "parentNumericOutputsByteIdentical": 2,
+  "parentReviewerReportsByteIdentical": 5,
+  "gameTests": 895,
+  "gameTestFiles": 78,
+  "lintFormatBuildAssetsPassed": true,
+  "finalGameFormatPassed": true,
+  "docsWarnings": 0,
+  "nativeProjectOk": true,
+  "nativePreviewRunnable": true,
+  "nativeCanvasOk": true,
+  "nativeUpstreamCommit": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "boards": 3,
+  "assets": 113,
+  "motionNodes": 163,
+  "frozenOldFiles": 277,
+  "protectedGitRootsUnchanged": [
+    "game/src",
+    "game/public",
+    "game/scripts",
+    "game/package.json",
+    "game/package-lock.json",
+    "03-Data"
+  ],
+  "archived71Unchanged": true,
+  "journalEntries": 3,
+  "startLines": 60,
+  "contextBytes": 20182,
+  "onlyCandidateConfigDelta": {
+    "bridgeDurationSeconds": [
+      0.12,
+      0.08
+    ]
+  },
+  "helperForkGlbRuntimeOrPolicyChanges": false,
+  "winnerSelected": false,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

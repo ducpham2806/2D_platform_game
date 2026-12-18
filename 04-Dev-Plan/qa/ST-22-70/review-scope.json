@@ -1,0 +1,130 @@
+{
+  "status": "PASS_FINITE_CANDIDATE_REVIEW",
+  "modelMotionStatus": "DRAFT_NOT_GLOBAL_C1_ART_RUNTIME_OR_G1_ACCEPTED",
+  "baseCommit": "d61aacb970493168eec0ec3ed8025182ba052f89",
+  "candidateHelperSha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+  "candidateRecipeSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+  "workerCoreCategories": 22,
+  "workerGuardRepeatabilityCategories": 3,
+  "independentCoreGroups": 23,
+  "independentMediaGroups": 6,
+  "parentByteIdenticalOutputs": 4,
+  "counts": {
+    "scenarios": 10,
+    "seamsPerVariant": 19,
+    "stencilsPerVariant": 76,
+    "poseRows": 912,
+    "metricRows": 912,
+    "trajectoryRows": 131,
+    "groupCategories": 22
+  },
+  "samplerStats": {
+    "maxSamplerComponentResidual": 2.7755575615628914e-17,
+    "completedBridgeBoundaryMaxRateResidual": 3.411271265463256e-12,
+    "completedBridgeBoundaryFixtures": 2
+  },
+  "protectedMarkerResiduals": {
+    "candidate": 9.992007221626409e-16,
+    "control": 9.992007221626409e-16
+  },
+  "trajectorySummary": [
+    {
+      "scenario": "default",
+      "maxMuzzleDeviationM": 6.622393078113981e-08,
+      "samples": 13
+    },
+    {
+      "scenario": "early",
+      "maxMuzzleDeviationM": 0.1086954599664573,
+      "samples": 13
+    },
+    {
+      "scenario": "mid",
+      "maxMuzzleDeviationM": 6.43449917946604e-08,
+      "samples": 13
+    },
+    {
+      "scenario": "late",
+      "maxMuzzleDeviationM": 0.05446642931367154,
+      "samples": 13
+    },
+    {
+      "scenario": "shifted",
+      "maxMuzzleDeviationM": 6.6197009395845e-08,
+      "samples": 13
+    },
+    {
+      "scenario": "run-loop",
+      "maxMuzzleDeviationM": 6.6163343213832e-08,
+      "samples": 13
+    },
+    {
+      "scenario": "rapid",
+      "maxMuzzleDeviationM": 0.1455766084053868,
+      "samples": 18
+    },
+    {
+      "scenario": "recursive",
+      "maxMuzzleDeviationM": 0.12014802311279638,
+      "samples": 22
+    },
+    {
+      "scenario": "equal-time",
+      "maxMuzzleDeviationM": 6.620634510240219e-08,
+      "samples": 13
+    },
+    {
+      "scenario": "gap",
+      "maxMuzzleDeviationM": 0,
+      "samples": 0
+    }
+  ],
+  "protectedTrajectoryMaxDeviationM": 0,
+  "ghostCompletedBridgeHistoryFix": {
+    "resolved": true,
+    "noNewHistoryOrMixer": true,
+    "exactTAndPlus1eMinus8IndependentResidualRadPerS": 1.0036701507630432e-11
+  },
+  "holdout": {
+    "stepSeconds": 1.6276041666666666e-05,
+    "muzzleGapMPerS": {
+      "early": 5.5666062e-05,
+      "rapid34": 4.9917882e-05,
+      "recursive46": 1.1008128e-05
+    },
+    "notMonotonicToZero": true,
+    "estimatorStepEqualsOriginalFinestDiagnosticStep": true
+  },
+  "canvas": {
+    "boards": 3,
+    "media": 104,
+    "newQAImageEntries": 3,
+    "newQaFileNode": 1
+  },
+  "media": {
+    "rowsPerVariant": 81,
+    "liveRowsPerVariant": 74,
+    "nodesPerLiveActor": 14,
+    "ownCutPoseJumpM": 0,
+    "pcSourceMovies": 2,
+    "comparisonHstackMovie": 1,
+    "movieFramesEach": 79,
+    "framesPerSecond": 30,
+    "retainedPngs": 10,
+    "cutPngWallTime": 0.7666666666666667,
+    "actualCutWallTime": 0.75,
+    "separateCapturesNotFourSimultaneousMixers": true
+  },
+  "sourceRuntimeChanged": false,
+  "protectedFrozenFiles": 91,
+  "providerVerified": false,
+  "generationSubmitted": false,
+  "purchases": false,
+  "notVerified": [
+    "globalC0/C1/C2/naturalmotion",
+    "targetaim/contact/art/fullskinvelocity",
+    "productioncontroller/fire/cadence/runtimeintegration",
+    "GPU/GC/deviceperformance/human/G1",
+    "newTripo model/rig/login/credit/jobs"
+  ]
+}

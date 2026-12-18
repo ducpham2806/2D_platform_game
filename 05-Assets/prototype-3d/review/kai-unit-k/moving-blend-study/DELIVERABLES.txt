@@ -1,0 +1,11 @@
+README.md
+run-transition-study.mjs
+transition-audit.json
+transition-metrics.csv
+transition-player.mjs
+transition-scenarios.json
+transition-seams.csv
+verification.json
+verify-study.mjs
+DELIVERABLES.txt
+SHA256SUMS

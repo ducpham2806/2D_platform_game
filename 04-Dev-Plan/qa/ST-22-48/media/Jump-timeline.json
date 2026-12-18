@@ -1,0 +1,4773 @@
+{
+  "name": "Jump",
+  "duration": 0.23333333432674408,
+  "fps": 60,
+  "segments": [
+    {
+      "view": "three-quarter",
+      "rate": 1,
+      "startFrame": 0,
+      "endFrameExclusive": 31,
+      "frameCount": 31,
+      "startVideoTime": 0,
+      "endVideoTime": 0.5166666666666667,
+      "sourceTimeRange": [
+        0,
+        0.23333333432674408
+      ],
+      "endHoldFrames": 15
+    },
+    {
+      "view": "three-quarter",
+      "rate": 0.25,
+      "startFrame": 31,
+      "endFrameExclusive": 104,
+      "frameCount": 73,
+      "startVideoTime": 0.5166666666666667,
+      "endVideoTime": 1.7333333333333334,
+      "sourceTimeRange": [
+        0,
+        0.23333333432674408
+      ],
+      "endHoldFrames": 15
+    },
+    {
+      "view": "side",
+      "rate": 1,
+      "startFrame": 104,
+      "endFrameExclusive": 135,
+      "frameCount": 31,
+      "startVideoTime": 1.7333333333333334,
+      "endVideoTime": 2.25,
+      "sourceTimeRange": [
+        0,
+        0.23333333432674408
+      ],
+      "endHoldFrames": 15
+    },
+    {
+      "view": "side",
+      "rate": 0.25,
+      "startFrame": 135,
+      "endFrameExclusive": 208,
+      "frameCount": 73,
+      "startVideoTime": 2.25,
+      "endVideoTime": 3.466666666666667,
+      "sourceTimeRange": [
+        0,
+        0.23333333432674408
+      ],
+      "endHoldFrames": 15
+    },
+    {
+      "view": "rear",
+      "rate": 1,
+      "startFrame": 208,
+      "endFrameExclusive": 239,
+      "frameCount": 31,
+      "startVideoTime": 3.466666666666667,
+      "endVideoTime": 3.9833333333333334,
+      "sourceTimeRange": [
+        0,
+        0.23333333432674408
+      ],
+      "endHoldFrames": 15
+    },
+    {
+      "view": "rear",
+      "rate": 0.25,
+      "startFrame": 239,
+      "endFrameExclusive": 312,
+      "frameCount": 73,
+      "startVideoTime": 3.9833333333333334,
+      "endVideoTime": 5.2,
+      "sourceTimeRange": [
+        0,
+        0.23333333432674408
+      ],
+      "endHoldFrames": 15
+    }
+  ],
+  "frames": [
+    {
+      "frame": 0,
+      "videoTime": 0,
+      "name": "Jump",
+      "time": 0,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -1.7251166519794255e-7,
+        -1.7251166519794255e-7
+      ]
+    },
+    {
+      "frame": 1,
+      "videoTime": 0.016666666666666666,
+      "name": "Jump",
+      "time": 0.016666666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0050406175764120455,
+        0.000182105642801713
+      ]
+    },
+    {
+      "frame": 2,
+      "videoTime": 0.03333333333333333,
+      "name": "Jump",
+      "time": 0.03333333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005821038935376353,
+        0.005821237873742474
+      ]
+    },
+    {
+      "frame": 3,
+      "videoTime": 0.05,
+      "name": "Jump",
+      "time": 0.05,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03128289248591255,
+        0.031282892485911484
+      ]
+    },
+    {
+      "frame": 4,
+      "videoTime": 0.06666666666666667,
+      "name": "Jump",
+      "time": 0.06666666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240062895631459,
+        0.042400829332730136
+      ]
+    },
+    {
+      "frame": 5,
+      "videoTime": 0.08333333333333333,
+      "name": "Jump",
+      "time": 0.08333333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04587568016113264,
+        0.045875870731147905
+      ]
+    },
+    {
+      "frame": 6,
+      "videoTime": 0.1,
+      "name": "Jump",
+      "time": 0.1,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721061421454226,
+        0.04721060907033753
+      ]
+    },
+    {
+      "frame": 7,
+      "videoTime": 0.11666666666666667,
+      "name": "Jump",
+      "time": 0.11666666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04769968778534919,
+        0.047699502678063777
+      ]
+    },
+    {
+      "frame": 8,
+      "videoTime": 0.13333333333333333,
+      "name": "Jump",
+      "time": 0.13333333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04010745275527136,
+        0.040107452755222095
+      ]
+    },
+    {
+      "frame": 9,
+      "videoTime": 0.15,
+      "name": "Jump",
+      "time": 0.15,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02521336492301207,
+        0.025213382781403143
+      ]
+    },
+    {
+      "frame": 10,
+      "videoTime": 0.16666666666666666,
+      "name": "Jump",
+      "time": 0.16666666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.012305645716043964,
+        0.012305645716037664
+      ]
+    },
+    {
+      "frame": 11,
+      "videoTime": 0.18333333333333332,
+      "name": "Jump",
+      "time": 0.18333333333333332,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005671072190717025,
+        0.005671269125397241
+      ]
+    },
+    {
+      "frame": 12,
+      "videoTime": 0.2,
+      "name": "Jump",
+      "time": 0.2,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043166362704381,
+        0.004043178593977792
+      ]
+    },
+    {
+      "frame": 13,
+      "videoTime": 0.21666666666666667,
+      "name": "Jump",
+      "time": 0.21666666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431712323152486,
+        0.004043177332135467
+      ]
+    },
+    {
+      "frame": 14,
+      "videoTime": 0.23333333333333334,
+      "name": "Jump",
+      "time": 0.23333333333333334,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043165305786245,
+        0.004043165218068245
+      ]
+    },
+    {
+      "frame": 15,
+      "videoTime": 0.25,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 16,
+      "videoTime": 0.26666666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 17,
+      "videoTime": 0.2833333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 18,
+      "videoTime": 0.3,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 19,
+      "videoTime": 0.31666666666666665,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 20,
+      "videoTime": 0.3333333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 21,
+      "videoTime": 0.35,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 22,
+      "videoTime": 0.36666666666666664,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 23,
+      "videoTime": 0.38333333333333336,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 24,
+      "videoTime": 0.4,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 25,
+      "videoTime": 0.4166666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 26,
+      "videoTime": 0.43333333333333335,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 27,
+      "videoTime": 0.45,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 28,
+      "videoTime": 0.4666666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 29,
+      "videoTime": 0.48333333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 30,
+      "videoTime": 0.5,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 31,
+      "videoTime": 0.5166666666666667,
+      "name": "Jump",
+      "time": 0,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -1.7251166519794255e-7,
+        -1.7251166519794255e-7
+      ]
+    },
+    {
+      "frame": 32,
+      "videoTime": 0.5333333333333333,
+      "name": "Jump",
+      "time": 0.004166666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0020636138279109236,
+        0.00016124142344230543
+      ]
+    },
+    {
+      "frame": 33,
+      "videoTime": 0.55,
+      "name": "Jump",
+      "time": 0.008333333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0035911034296283954,
+        0.0001757412124484747
+      ]
+    },
+    {
+      "frame": 34,
+      "videoTime": 0.5666666666666667,
+      "name": "Jump",
+      "time": 0.0125,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.004583108272741419,
+        0.00018062732703879106
+      ]
+    },
+    {
+      "frame": 35,
+      "videoTime": 0.5833333333333334,
+      "name": "Jump",
+      "time": 0.016666666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0050406175764120455,
+        0.000182105642801713
+      ]
+    },
+    {
+      "frame": 36,
+      "videoTime": 0.6,
+      "name": "Jump",
+      "time": 0.020833333333333332,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.005780195643763059,
+        0.0001842839799721975
+      ]
+    },
+    {
+      "frame": 37,
+      "videoTime": 0.6166666666666667,
+      "name": "Jump",
+      "time": 0.025,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.004244591917798503,
+        0.00017901059771651545
+      ]
+    },
+    {
+      "frame": 38,
+      "videoTime": 0.6333333333333333,
+      "name": "Jump",
+      "time": 0.029166666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.00036474517092642544,
+        0.00008446742658926865
+      ]
+    },
+    {
+      "frame": 39,
+      "videoTime": 0.65,
+      "name": "Jump",
+      "time": 0.03333333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005821038935376353,
+        0.005821237873742474
+      ]
+    },
+    {
+      "frame": 40,
+      "videoTime": 0.6666666666666666,
+      "name": "Jump",
+      "time": 0.0375,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.009194665967208158,
+        0.009194764221705315
+      ]
+    },
+    {
+      "frame": 41,
+      "videoTime": 0.6833333333333333,
+      "name": "Jump",
+      "time": 0.041666666666666664,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.014591751808522374,
+        0.014591768528290666
+      ]
+    },
+    {
+      "frame": 42,
+      "videoTime": 0.7,
+      "name": "Jump",
+      "time": 0.04583333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02197083672598585,
+        0.021970836914288708
+      ]
+    },
+    {
+      "frame": 43,
+      "videoTime": 0.7166666666666667,
+      "name": "Jump",
+      "time": 0.05,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03128289248591255,
+        0.031282892485911484
+      ]
+    },
+    {
+      "frame": 44,
+      "videoTime": 0.7333333333333333,
+      "name": "Jump",
+      "time": 0.05416666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03271882759509795,
+        0.032718846815778246
+      ]
+    },
+    {
+      "frame": 45,
+      "videoTime": 0.75,
+      "name": "Jump",
+      "time": 0.058333333333333334,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.035054991835933455,
+        0.03505509037796008
+      ]
+    },
+    {
+      "frame": 46,
+      "videoTime": 0.7666666666666667,
+      "name": "Jump",
+      "time": 0.0625,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0382849500684312,
+        0.03828506640982933
+      ]
+    },
+    {
+      "frame": 47,
+      "videoTime": 0.7833333333333333,
+      "name": "Jump",
+      "time": 0.06666666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240062895631459,
+        0.042400829332730136
+      ]
+    },
+    {
+      "frame": 48,
+      "videoTime": 0.8,
+      "name": "Jump",
+      "time": 0.07083333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240187708256264,
+        0.04240199289677843
+      ]
+    },
+    {
+      "frame": 49,
+      "videoTime": 0.8166666666666667,
+      "name": "Jump",
+      "time": 0.075,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.042981497552550846,
+        0.04298159353627462
+      ]
+    },
+    {
+      "frame": 50,
+      "videoTime": 0.8333333333333334,
+      "name": "Jump",
+      "time": 0.07916666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04413957378384087,
+        0.04413968905365798
+      ]
+    },
+    {
+      "frame": 51,
+      "videoTime": 0.85,
+      "name": "Jump",
+      "time": 0.08333333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04587568016113264,
+        0.045875870731147905
+      ]
+    },
+    {
+      "frame": 52,
+      "videoTime": 0.8666666666666667,
+      "name": "Jump",
+      "time": 0.0875,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.045597888457541896,
+        0.04559800753574872
+      ]
+    },
+    {
+      "frame": 53,
+      "videoTime": 0.8833333333333333,
+      "name": "Jump",
+      "time": 0.09166666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04572766770249126,
+        0.045727779722722295
+      ]
+    },
+    {
+      "frame": 54,
+      "videoTime": 0.9,
+      "name": "Jump",
+      "time": 0.09583333333333334,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04626528462012583,
+        0.04626530954747776
+      ]
+    },
+    {
+      "frame": 55,
+      "videoTime": 0.9166666666666666,
+      "name": "Jump",
+      "time": 0.1,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721061421454226,
+        0.04721060907033753
+      ]
+    },
+    {
+      "frame": 56,
+      "videoTime": 0.9333333333333333,
+      "name": "Jump",
+      "time": 0.10416666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721366749805184,
+        0.047213637786744145
+      ]
+    },
+    {
+      "frame": 57,
+      "videoTime": 0.95,
+      "name": "Jump",
+      "time": 0.10833333333333334,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04729625272242807,
+        0.047296146589031335
+      ]
+    },
+    {
+      "frame": 58,
+      "videoTime": 0.9666666666666667,
+      "name": "Jump",
+      "time": 0.1125,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04745829136697033,
+        0.04745818569376281
+      ]
+    },
+    {
+      "frame": 59,
+      "videoTime": 0.9833333333333333,
+      "name": "Jump",
+      "time": 0.11666666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04769968778534919,
+        0.047699502678063777
+      ]
+    },
+    {
+      "frame": 60,
+      "videoTime": 1,
+      "name": "Jump",
+      "time": 0.12083333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04575283519623155,
+        0.04575274135964841
+      ]
+    },
+    {
+      "frame": 61,
+      "videoTime": 1.0166666666666666,
+      "name": "Jump",
+      "time": 0.125,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04383837862606055,
+        0.04383830747899922
+      ]
+    },
+    {
+      "frame": 62,
+      "videoTime": 1.0333333333333334,
+      "name": "Jump",
+      "time": 0.12916666666666668,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04195651857914373,
+        0.041956486409630345
+      ]
+    },
+    {
+      "frame": 63,
+      "videoTime": 1.05,
+      "name": "Jump",
+      "time": 0.13333333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04010745275527136,
+        0.040107452755222095
+      ]
+    },
+    {
+      "frame": 64,
+      "videoTime": 1.0666666666666667,
+      "name": "Jump",
+      "time": 0.1375,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03606348542336793,
+        0.03606347907035923
+      ]
+    },
+    {
+      "frame": 65,
+      "videoTime": 1.0833333333333333,
+      "name": "Jump",
+      "time": 0.14166666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03223167693189649,
+        0.032231713068527956
+      ]
+    },
+    {
+      "frame": 66,
+      "videoTime": 1.1,
+      "name": "Jump",
+      "time": 0.14583333333333334,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02861426172833567,
+        0.028614269909261192
+      ]
+    },
+    {
+      "frame": 67,
+      "videoTime": 1.1166666666666667,
+      "name": "Jump",
+      "time": 0.15,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02521336492301207,
+        0.025213382781403143
+      ]
+    },
+    {
+      "frame": 68,
+      "videoTime": 1.1333333333333333,
+      "name": "Jump",
+      "time": 0.15416666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.021501273897643405,
+        0.021501287474147313
+      ]
+    },
+    {
+      "frame": 69,
+      "videoTime": 1.15,
+      "name": "Jump",
+      "time": 0.15833333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.01811073516454044,
+        0.01811079945461895
+      ]
+    },
+    {
+      "frame": 70,
+      "videoTime": 1.1666666666666667,
+      "name": "Jump",
+      "time": 0.1625,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.015044640076271903,
+        0.015044653722529486
+      ]
+    },
+    {
+      "frame": 71,
+      "videoTime": 1.1833333333333333,
+      "name": "Jump",
+      "time": 0.16666666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.012305645716043964,
+        0.012305645716037664
+      ]
+    },
+    {
+      "frame": 72,
+      "videoTime": 1.2,
+      "name": "Jump",
+      "time": 0.17083333333333334,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.010295797296683173,
+        0.01029580405490041
+      ]
+    },
+    {
+      "frame": 73,
+      "videoTime": 1.2166666666666666,
+      "name": "Jump",
+      "time": 0.175,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.008519350871453488,
+        0.008519393080746937
+      ]
+    },
+    {
+      "frame": 74,
+      "videoTime": 1.2333333333333334,
+      "name": "Jump",
+      "time": 0.17916666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.006977438132055022,
+        0.006977523607242575
+      ]
+    },
+    {
+      "frame": 75,
+      "videoTime": 1.25,
+      "name": "Jump",
+      "time": 0.18333333333333332,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005671072190717025,
+        0.005671269125397241
+      ]
+    },
+    {
+      "frame": 76,
+      "videoTime": 1.2666666666666666,
+      "name": "Jump",
+      "time": 0.1875,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0052017658774756725,
+        0.005201871501685371
+      ]
+    },
+    {
+      "frame": 77,
+      "videoTime": 1.2833333333333334,
+      "name": "Jump",
+      "time": 0.19166666666666668,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004773977879301491,
+        0.004774093618118647
+      ]
+    },
+    {
+      "frame": 78,
+      "videoTime": 1.3,
+      "name": "Jump",
+      "time": 0.19583333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004387761338954688,
+        0.00438778960655016
+      ]
+    },
+    {
+      "frame": 79,
+      "videoTime": 1.3166666666666667,
+      "name": "Jump",
+      "time": 0.2,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043166362704381,
+        0.004043178593977792
+      ]
+    },
+    {
+      "frame": 80,
+      "videoTime": 1.3333333333333333,
+      "name": "Jump",
+      "time": 0.20416666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043164083566836,
+        0.004043165335227972
+      ]
+    },
+    {
+      "frame": 81,
+      "videoTime": 1.35,
+      "name": "Jump",
+      "time": 0.20833333333333334,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.00404316012080326,
+        0.004043177697632752
+      ]
+    },
+    {
+      "frame": 82,
+      "videoTime": 1.3666666666666667,
+      "name": "Jump",
+      "time": 0.2125,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043162503719347,
+        0.004043165038608854
+      ]
+    },
+    {
+      "frame": 83,
+      "videoTime": 1.3833333333333333,
+      "name": "Jump",
+      "time": 0.21666666666666667,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431712323152486,
+        0.004043177332135467
+      ]
+    },
+    {
+      "frame": 84,
+      "videoTime": 1.4,
+      "name": "Jump",
+      "time": 0.22083333333333333,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043160290133213,
+        0.004043158118575224
+      ]
+    },
+    {
+      "frame": 85,
+      "videoTime": 1.4166666666666667,
+      "name": "Jump",
+      "time": 0.225,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043155639469637,
+        0.004043166868119827
+      ]
+    },
+    {
+      "frame": 86,
+      "videoTime": 1.4333333333333333,
+      "name": "Jump",
+      "time": 0.22916666666666666,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431573113539065,
+        0.004043153351758283
+      ]
+    },
+    {
+      "frame": 87,
+      "videoTime": 1.45,
+      "name": "Jump",
+      "time": 0.23333333333333334,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043165305786245,
+        0.004043165218068245
+      ]
+    },
+    {
+      "frame": 88,
+      "videoTime": 1.4666666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 89,
+      "videoTime": 1.4833333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 90,
+      "videoTime": 1.5,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 91,
+      "videoTime": 1.5166666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 92,
+      "videoTime": 1.5333333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 93,
+      "videoTime": 1.55,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 94,
+      "videoTime": 1.5666666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 95,
+      "videoTime": 1.5833333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 96,
+      "videoTime": 1.6,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 97,
+      "videoTime": 1.6166666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 98,
+      "videoTime": 1.6333333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 99,
+      "videoTime": 1.65,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 100,
+      "videoTime": 1.6666666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 101,
+      "videoTime": 1.6833333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 102,
+      "videoTime": 1.7,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 103,
+      "videoTime": 1.7166666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "three-quarter",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 104,
+      "videoTime": 1.7333333333333334,
+      "name": "Jump",
+      "time": 0,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -1.7251166519794255e-7,
+        -1.7251166519794255e-7
+      ]
+    },
+    {
+      "frame": 105,
+      "videoTime": 1.75,
+      "name": "Jump",
+      "time": 0.016666666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0050406175764120455,
+        0.000182105642801713
+      ]
+    },
+    {
+      "frame": 106,
+      "videoTime": 1.7666666666666666,
+      "name": "Jump",
+      "time": 0.03333333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005821038935376353,
+        0.005821237873742474
+      ]
+    },
+    {
+      "frame": 107,
+      "videoTime": 1.7833333333333334,
+      "name": "Jump",
+      "time": 0.05,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03128289248591255,
+        0.031282892485911484
+      ]
+    },
+    {
+      "frame": 108,
+      "videoTime": 1.8,
+      "name": "Jump",
+      "time": 0.06666666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240062895631459,
+        0.042400829332730136
+      ]
+    },
+    {
+      "frame": 109,
+      "videoTime": 1.8166666666666667,
+      "name": "Jump",
+      "time": 0.08333333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04587568016113264,
+        0.045875870731147905
+      ]
+    },
+    {
+      "frame": 110,
+      "videoTime": 1.8333333333333333,
+      "name": "Jump",
+      "time": 0.1,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721061421454226,
+        0.04721060907033753
+      ]
+    },
+    {
+      "frame": 111,
+      "videoTime": 1.85,
+      "name": "Jump",
+      "time": 0.11666666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04769968778534919,
+        0.047699502678063777
+      ]
+    },
+    {
+      "frame": 112,
+      "videoTime": 1.8666666666666667,
+      "name": "Jump",
+      "time": 0.13333333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04010745275527136,
+        0.040107452755222095
+      ]
+    },
+    {
+      "frame": 113,
+      "videoTime": 1.8833333333333333,
+      "name": "Jump",
+      "time": 0.15,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02521336492301207,
+        0.025213382781403143
+      ]
+    },
+    {
+      "frame": 114,
+      "videoTime": 1.9,
+      "name": "Jump",
+      "time": 0.16666666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.012305645716043964,
+        0.012305645716037664
+      ]
+    },
+    {
+      "frame": 115,
+      "videoTime": 1.9166666666666667,
+      "name": "Jump",
+      "time": 0.18333333333333332,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005671072190717025,
+        0.005671269125397241
+      ]
+    },
+    {
+      "frame": 116,
+      "videoTime": 1.9333333333333333,
+      "name": "Jump",
+      "time": 0.2,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043166362704381,
+        0.004043178593977792
+      ]
+    },
+    {
+      "frame": 117,
+      "videoTime": 1.95,
+      "name": "Jump",
+      "time": 0.21666666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431712323152486,
+        0.004043177332135467
+      ]
+    },
+    {
+      "frame": 118,
+      "videoTime": 1.9666666666666666,
+      "name": "Jump",
+      "time": 0.23333333333333334,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043165305786245,
+        0.004043165218068245
+      ]
+    },
+    {
+      "frame": 119,
+      "videoTime": 1.9833333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 120,
+      "videoTime": 2,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 121,
+      "videoTime": 2.0166666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 122,
+      "videoTime": 2.033333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 123,
+      "videoTime": 2.05,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 124,
+      "videoTime": 2.066666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 125,
+      "videoTime": 2.0833333333333335,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 126,
+      "videoTime": 2.1,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 127,
+      "videoTime": 2.1166666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 128,
+      "videoTime": 2.1333333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 129,
+      "videoTime": 2.15,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 130,
+      "videoTime": 2.1666666666666665,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 131,
+      "videoTime": 2.183333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 132,
+      "videoTime": 2.2,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 133,
+      "videoTime": 2.216666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 134,
+      "videoTime": 2.2333333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 135,
+      "videoTime": 2.25,
+      "name": "Jump",
+      "time": 0,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -1.7251166519794255e-7,
+        -1.7251166519794255e-7
+      ]
+    },
+    {
+      "frame": 136,
+      "videoTime": 2.2666666666666666,
+      "name": "Jump",
+      "time": 0.004166666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0020636138279109236,
+        0.00016124142344230543
+      ]
+    },
+    {
+      "frame": 137,
+      "videoTime": 2.283333333333333,
+      "name": "Jump",
+      "time": 0.008333333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0035911034296283954,
+        0.0001757412124484747
+      ]
+    },
+    {
+      "frame": 138,
+      "videoTime": 2.3,
+      "name": "Jump",
+      "time": 0.0125,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.004583108272741419,
+        0.00018062732703879106
+      ]
+    },
+    {
+      "frame": 139,
+      "videoTime": 2.316666666666667,
+      "name": "Jump",
+      "time": 0.016666666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0050406175764120455,
+        0.000182105642801713
+      ]
+    },
+    {
+      "frame": 140,
+      "videoTime": 2.3333333333333335,
+      "name": "Jump",
+      "time": 0.020833333333333332,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.005780195643763059,
+        0.0001842839799721975
+      ]
+    },
+    {
+      "frame": 141,
+      "videoTime": 2.35,
+      "name": "Jump",
+      "time": 0.025,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.004244591917798503,
+        0.00017901059771651545
+      ]
+    },
+    {
+      "frame": 142,
+      "videoTime": 2.3666666666666667,
+      "name": "Jump",
+      "time": 0.029166666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.00036474517092642544,
+        0.00008446742658926865
+      ]
+    },
+    {
+      "frame": 143,
+      "videoTime": 2.3833333333333333,
+      "name": "Jump",
+      "time": 0.03333333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005821038935376353,
+        0.005821237873742474
+      ]
+    },
+    {
+      "frame": 144,
+      "videoTime": 2.4,
+      "name": "Jump",
+      "time": 0.0375,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.009194665967208158,
+        0.009194764221705315
+      ]
+    },
+    {
+      "frame": 145,
+      "videoTime": 2.4166666666666665,
+      "name": "Jump",
+      "time": 0.041666666666666664,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.014591751808522374,
+        0.014591768528290666
+      ]
+    },
+    {
+      "frame": 146,
+      "videoTime": 2.433333333333333,
+      "name": "Jump",
+      "time": 0.04583333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02197083672598585,
+        0.021970836914288708
+      ]
+    },
+    {
+      "frame": 147,
+      "videoTime": 2.45,
+      "name": "Jump",
+      "time": 0.05,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03128289248591255,
+        0.031282892485911484
+      ]
+    },
+    {
+      "frame": 148,
+      "videoTime": 2.466666666666667,
+      "name": "Jump",
+      "time": 0.05416666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03271882759509795,
+        0.032718846815778246
+      ]
+    },
+    {
+      "frame": 149,
+      "videoTime": 2.4833333333333334,
+      "name": "Jump",
+      "time": 0.058333333333333334,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.035054991835933455,
+        0.03505509037796008
+      ]
+    },
+    {
+      "frame": 150,
+      "videoTime": 2.5,
+      "name": "Jump",
+      "time": 0.0625,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0382849500684312,
+        0.03828506640982933
+      ]
+    },
+    {
+      "frame": 151,
+      "videoTime": 2.5166666666666666,
+      "name": "Jump",
+      "time": 0.06666666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240062895631459,
+        0.042400829332730136
+      ]
+    },
+    {
+      "frame": 152,
+      "videoTime": 2.533333333333333,
+      "name": "Jump",
+      "time": 0.07083333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240187708256264,
+        0.04240199289677843
+      ]
+    },
+    {
+      "frame": 153,
+      "videoTime": 2.55,
+      "name": "Jump",
+      "time": 0.075,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.042981497552550846,
+        0.04298159353627462
+      ]
+    },
+    {
+      "frame": 154,
+      "videoTime": 2.566666666666667,
+      "name": "Jump",
+      "time": 0.07916666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04413957378384087,
+        0.04413968905365798
+      ]
+    },
+    {
+      "frame": 155,
+      "videoTime": 2.5833333333333335,
+      "name": "Jump",
+      "time": 0.08333333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04587568016113264,
+        0.045875870731147905
+      ]
+    },
+    {
+      "frame": 156,
+      "videoTime": 2.6,
+      "name": "Jump",
+      "time": 0.0875,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.045597888457541896,
+        0.04559800753574872
+      ]
+    },
+    {
+      "frame": 157,
+      "videoTime": 2.6166666666666667,
+      "name": "Jump",
+      "time": 0.09166666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04572766770249126,
+        0.045727779722722295
+      ]
+    },
+    {
+      "frame": 158,
+      "videoTime": 2.6333333333333333,
+      "name": "Jump",
+      "time": 0.09583333333333334,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04626528462012583,
+        0.04626530954747776
+      ]
+    },
+    {
+      "frame": 159,
+      "videoTime": 2.65,
+      "name": "Jump",
+      "time": 0.1,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721061421454226,
+        0.04721060907033753
+      ]
+    },
+    {
+      "frame": 160,
+      "videoTime": 2.6666666666666665,
+      "name": "Jump",
+      "time": 0.10416666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721366749805184,
+        0.047213637786744145
+      ]
+    },
+    {
+      "frame": 161,
+      "videoTime": 2.683333333333333,
+      "name": "Jump",
+      "time": 0.10833333333333334,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04729625272242807,
+        0.047296146589031335
+      ]
+    },
+    {
+      "frame": 162,
+      "videoTime": 2.7,
+      "name": "Jump",
+      "time": 0.1125,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04745829136697033,
+        0.04745818569376281
+      ]
+    },
+    {
+      "frame": 163,
+      "videoTime": 2.716666666666667,
+      "name": "Jump",
+      "time": 0.11666666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04769968778534919,
+        0.047699502678063777
+      ]
+    },
+    {
+      "frame": 164,
+      "videoTime": 2.7333333333333334,
+      "name": "Jump",
+      "time": 0.12083333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04575283519623155,
+        0.04575274135964841
+      ]
+    },
+    {
+      "frame": 165,
+      "videoTime": 2.75,
+      "name": "Jump",
+      "time": 0.125,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04383837862606055,
+        0.04383830747899922
+      ]
+    },
+    {
+      "frame": 166,
+      "videoTime": 2.7666666666666666,
+      "name": "Jump",
+      "time": 0.12916666666666668,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04195651857914373,
+        0.041956486409630345
+      ]
+    },
+    {
+      "frame": 167,
+      "videoTime": 2.783333333333333,
+      "name": "Jump",
+      "time": 0.13333333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04010745275527136,
+        0.040107452755222095
+      ]
+    },
+    {
+      "frame": 168,
+      "videoTime": 2.8,
+      "name": "Jump",
+      "time": 0.1375,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03606348542336793,
+        0.03606347907035923
+      ]
+    },
+    {
+      "frame": 169,
+      "videoTime": 2.816666666666667,
+      "name": "Jump",
+      "time": 0.14166666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03223167693189649,
+        0.032231713068527956
+      ]
+    },
+    {
+      "frame": 170,
+      "videoTime": 2.8333333333333335,
+      "name": "Jump",
+      "time": 0.14583333333333334,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02861426172833567,
+        0.028614269909261192
+      ]
+    },
+    {
+      "frame": 171,
+      "videoTime": 2.85,
+      "name": "Jump",
+      "time": 0.15,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02521336492301207,
+        0.025213382781403143
+      ]
+    },
+    {
+      "frame": 172,
+      "videoTime": 2.8666666666666667,
+      "name": "Jump",
+      "time": 0.15416666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.021501273897643405,
+        0.021501287474147313
+      ]
+    },
+    {
+      "frame": 173,
+      "videoTime": 2.8833333333333333,
+      "name": "Jump",
+      "time": 0.15833333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.01811073516454044,
+        0.01811079945461895
+      ]
+    },
+    {
+      "frame": 174,
+      "videoTime": 2.9,
+      "name": "Jump",
+      "time": 0.1625,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.015044640076271903,
+        0.015044653722529486
+      ]
+    },
+    {
+      "frame": 175,
+      "videoTime": 2.9166666666666665,
+      "name": "Jump",
+      "time": 0.16666666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.012305645716043964,
+        0.012305645716037664
+      ]
+    },
+    {
+      "frame": 176,
+      "videoTime": 2.933333333333333,
+      "name": "Jump",
+      "time": 0.17083333333333334,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.010295797296683173,
+        0.01029580405490041
+      ]
+    },
+    {
+      "frame": 177,
+      "videoTime": 2.95,
+      "name": "Jump",
+      "time": 0.175,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.008519350871453488,
+        0.008519393080746937
+      ]
+    },
+    {
+      "frame": 178,
+      "videoTime": 2.966666666666667,
+      "name": "Jump",
+      "time": 0.17916666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.006977438132055022,
+        0.006977523607242575
+      ]
+    },
+    {
+      "frame": 179,
+      "videoTime": 2.9833333333333334,
+      "name": "Jump",
+      "time": 0.18333333333333332,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005671072190717025,
+        0.005671269125397241
+      ]
+    },
+    {
+      "frame": 180,
+      "videoTime": 3,
+      "name": "Jump",
+      "time": 0.1875,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0052017658774756725,
+        0.005201871501685371
+      ]
+    },
+    {
+      "frame": 181,
+      "videoTime": 3.0166666666666666,
+      "name": "Jump",
+      "time": 0.19166666666666668,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004773977879301491,
+        0.004774093618118647
+      ]
+    },
+    {
+      "frame": 182,
+      "videoTime": 3.033333333333333,
+      "name": "Jump",
+      "time": 0.19583333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004387761338954688,
+        0.00438778960655016
+      ]
+    },
+    {
+      "frame": 183,
+      "videoTime": 3.05,
+      "name": "Jump",
+      "time": 0.2,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043166362704381,
+        0.004043178593977792
+      ]
+    },
+    {
+      "frame": 184,
+      "videoTime": 3.066666666666667,
+      "name": "Jump",
+      "time": 0.20416666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043164083566836,
+        0.004043165335227972
+      ]
+    },
+    {
+      "frame": 185,
+      "videoTime": 3.0833333333333335,
+      "name": "Jump",
+      "time": 0.20833333333333334,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.00404316012080326,
+        0.004043177697632752
+      ]
+    },
+    {
+      "frame": 186,
+      "videoTime": 3.1,
+      "name": "Jump",
+      "time": 0.2125,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043162503719347,
+        0.004043165038608854
+      ]
+    },
+    {
+      "frame": 187,
+      "videoTime": 3.1166666666666667,
+      "name": "Jump",
+      "time": 0.21666666666666667,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431712323152486,
+        0.004043177332135467
+      ]
+    },
+    {
+      "frame": 188,
+      "videoTime": 3.1333333333333333,
+      "name": "Jump",
+      "time": 0.22083333333333333,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043160290133213,
+        0.004043158118575224
+      ]
+    },
+    {
+      "frame": 189,
+      "videoTime": 3.15,
+      "name": "Jump",
+      "time": 0.225,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043155639469637,
+        0.004043166868119827
+      ]
+    },
+    {
+      "frame": 190,
+      "videoTime": 3.1666666666666665,
+      "name": "Jump",
+      "time": 0.22916666666666666,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431573113539065,
+        0.004043153351758283
+      ]
+    },
+    {
+      "frame": 191,
+      "videoTime": 3.183333333333333,
+      "name": "Jump",
+      "time": 0.23333333333333334,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043165305786245,
+        0.004043165218068245
+      ]
+    },
+    {
+      "frame": 192,
+      "videoTime": 3.2,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 193,
+      "videoTime": 3.216666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 194,
+      "videoTime": 3.2333333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 195,
+      "videoTime": 3.25,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 196,
+      "videoTime": 3.2666666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 197,
+      "videoTime": 3.283333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 198,
+      "videoTime": 3.3,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 199,
+      "videoTime": 3.316666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 200,
+      "videoTime": 3.3333333333333335,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 201,
+      "videoTime": 3.35,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 202,
+      "videoTime": 3.3666666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 203,
+      "videoTime": 3.3833333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 204,
+      "videoTime": 3.4,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 205,
+      "videoTime": 3.4166666666666665,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 206,
+      "videoTime": 3.433333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 207,
+      "videoTime": 3.45,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "side",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 208,
+      "videoTime": 3.466666666666667,
+      "name": "Jump",
+      "time": 0,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -1.7251166519794255e-7,
+        -1.7251166519794255e-7
+      ]
+    },
+    {
+      "frame": 209,
+      "videoTime": 3.4833333333333334,
+      "name": "Jump",
+      "time": 0.016666666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0050406175764120455,
+        0.000182105642801713
+      ]
+    },
+    {
+      "frame": 210,
+      "videoTime": 3.5,
+      "name": "Jump",
+      "time": 0.03333333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005821038935376353,
+        0.005821237873742474
+      ]
+    },
+    {
+      "frame": 211,
+      "videoTime": 3.5166666666666666,
+      "name": "Jump",
+      "time": 0.05,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03128289248591255,
+        0.031282892485911484
+      ]
+    },
+    {
+      "frame": 212,
+      "videoTime": 3.533333333333333,
+      "name": "Jump",
+      "time": 0.06666666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240062895631459,
+        0.042400829332730136
+      ]
+    },
+    {
+      "frame": 213,
+      "videoTime": 3.55,
+      "name": "Jump",
+      "time": 0.08333333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04587568016113264,
+        0.045875870731147905
+      ]
+    },
+    {
+      "frame": 214,
+      "videoTime": 3.566666666666667,
+      "name": "Jump",
+      "time": 0.1,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721061421454226,
+        0.04721060907033753
+      ]
+    },
+    {
+      "frame": 215,
+      "videoTime": 3.5833333333333335,
+      "name": "Jump",
+      "time": 0.11666666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04769968778534919,
+        0.047699502678063777
+      ]
+    },
+    {
+      "frame": 216,
+      "videoTime": 3.6,
+      "name": "Jump",
+      "time": 0.13333333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04010745275527136,
+        0.040107452755222095
+      ]
+    },
+    {
+      "frame": 217,
+      "videoTime": 3.6166666666666667,
+      "name": "Jump",
+      "time": 0.15,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02521336492301207,
+        0.025213382781403143
+      ]
+    },
+    {
+      "frame": 218,
+      "videoTime": 3.6333333333333333,
+      "name": "Jump",
+      "time": 0.16666666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.012305645716043964,
+        0.012305645716037664
+      ]
+    },
+    {
+      "frame": 219,
+      "videoTime": 3.65,
+      "name": "Jump",
+      "time": 0.18333333333333332,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005671072190717025,
+        0.005671269125397241
+      ]
+    },
+    {
+      "frame": 220,
+      "videoTime": 3.6666666666666665,
+      "name": "Jump",
+      "time": 0.2,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043166362704381,
+        0.004043178593977792
+      ]
+    },
+    {
+      "frame": 221,
+      "videoTime": 3.683333333333333,
+      "name": "Jump",
+      "time": 0.21666666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431712323152486,
+        0.004043177332135467
+      ]
+    },
+    {
+      "frame": 222,
+      "videoTime": 3.7,
+      "name": "Jump",
+      "time": 0.23333333333333334,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043165305786245,
+        0.004043165218068245
+      ]
+    },
+    {
+      "frame": 223,
+      "videoTime": 3.716666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 224,
+      "videoTime": 3.7333333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 225,
+      "videoTime": 3.75,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 226,
+      "videoTime": 3.7666666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 227,
+      "videoTime": 3.783333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 228,
+      "videoTime": 3.8,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 229,
+      "videoTime": 3.816666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 230,
+      "videoTime": 3.8333333333333335,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 231,
+      "videoTime": 3.85,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 232,
+      "videoTime": 3.8666666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 233,
+      "videoTime": 3.8833333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 234,
+      "videoTime": 3.9,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 235,
+      "videoTime": 3.9166666666666665,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 236,
+      "videoTime": 3.933333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 237,
+      "videoTime": 3.95,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 238,
+      "videoTime": 3.966666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 1,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 239,
+      "videoTime": 3.9833333333333334,
+      "name": "Jump",
+      "time": 0,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -1.7251166519794255e-7,
+        -1.7251166519794255e-7
+      ]
+    },
+    {
+      "frame": 240,
+      "videoTime": 4,
+      "name": "Jump",
+      "time": 0.004166666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0020636138279109236,
+        0.00016124142344230543
+      ]
+    },
+    {
+      "frame": 241,
+      "videoTime": 4.016666666666667,
+      "name": "Jump",
+      "time": 0.008333333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0035911034296283954,
+        0.0001757412124484747
+      ]
+    },
+    {
+      "frame": 242,
+      "videoTime": 4.033333333333333,
+      "name": "Jump",
+      "time": 0.0125,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.004583108272741419,
+        0.00018062732703879106
+      ]
+    },
+    {
+      "frame": 243,
+      "videoTime": 4.05,
+      "name": "Jump",
+      "time": 0.016666666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.0050406175764120455,
+        0.000182105642801713
+      ]
+    },
+    {
+      "frame": 244,
+      "videoTime": 4.066666666666666,
+      "name": "Jump",
+      "time": 0.020833333333333332,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.005780195643763059,
+        0.0001842839799721975
+      ]
+    },
+    {
+      "frame": 245,
+      "videoTime": 4.083333333333333,
+      "name": "Jump",
+      "time": 0.025,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.004244591917798503,
+        0.00017901059771651545
+      ]
+    },
+    {
+      "frame": 246,
+      "videoTime": 4.1,
+      "name": "Jump",
+      "time": 0.029166666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        -0.00036474517092642544,
+        0.00008446742658926865
+      ]
+    },
+    {
+      "frame": 247,
+      "videoTime": 4.116666666666666,
+      "name": "Jump",
+      "time": 0.03333333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005821038935376353,
+        0.005821237873742474
+      ]
+    },
+    {
+      "frame": 248,
+      "videoTime": 4.133333333333334,
+      "name": "Jump",
+      "time": 0.0375,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.009194665967208158,
+        0.009194764221705315
+      ]
+    },
+    {
+      "frame": 249,
+      "videoTime": 4.15,
+      "name": "Jump",
+      "time": 0.041666666666666664,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.014591751808522374,
+        0.014591768528290666
+      ]
+    },
+    {
+      "frame": 250,
+      "videoTime": 4.166666666666667,
+      "name": "Jump",
+      "time": 0.04583333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02197083672598585,
+        0.021970836914288708
+      ]
+    },
+    {
+      "frame": 251,
+      "videoTime": 4.183333333333334,
+      "name": "Jump",
+      "time": 0.05,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03128289248591255,
+        0.031282892485911484
+      ]
+    },
+    {
+      "frame": 252,
+      "videoTime": 4.2,
+      "name": "Jump",
+      "time": 0.05416666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03271882759509795,
+        0.032718846815778246
+      ]
+    },
+    {
+      "frame": 253,
+      "videoTime": 4.216666666666667,
+      "name": "Jump",
+      "time": 0.058333333333333334,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.035054991835933455,
+        0.03505509037796008
+      ]
+    },
+    {
+      "frame": 254,
+      "videoTime": 4.233333333333333,
+      "name": "Jump",
+      "time": 0.0625,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0382849500684312,
+        0.03828506640982933
+      ]
+    },
+    {
+      "frame": 255,
+      "videoTime": 4.25,
+      "name": "Jump",
+      "time": 0.06666666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240062895631459,
+        0.042400829332730136
+      ]
+    },
+    {
+      "frame": 256,
+      "videoTime": 4.266666666666667,
+      "name": "Jump",
+      "time": 0.07083333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04240187708256264,
+        0.04240199289677843
+      ]
+    },
+    {
+      "frame": 257,
+      "videoTime": 4.283333333333333,
+      "name": "Jump",
+      "time": 0.075,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.042981497552550846,
+        0.04298159353627462
+      ]
+    },
+    {
+      "frame": 258,
+      "videoTime": 4.3,
+      "name": "Jump",
+      "time": 0.07916666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04413957378384087,
+        0.04413968905365798
+      ]
+    },
+    {
+      "frame": 259,
+      "videoTime": 4.316666666666666,
+      "name": "Jump",
+      "time": 0.08333333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04587568016113264,
+        0.045875870731147905
+      ]
+    },
+    {
+      "frame": 260,
+      "videoTime": 4.333333333333333,
+      "name": "Jump",
+      "time": 0.0875,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.045597888457541896,
+        0.04559800753574872
+      ]
+    },
+    {
+      "frame": 261,
+      "videoTime": 4.35,
+      "name": "Jump",
+      "time": 0.09166666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04572766770249126,
+        0.045727779722722295
+      ]
+    },
+    {
+      "frame": 262,
+      "videoTime": 4.366666666666666,
+      "name": "Jump",
+      "time": 0.09583333333333334,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04626528462012583,
+        0.04626530954747776
+      ]
+    },
+    {
+      "frame": 263,
+      "videoTime": 4.383333333333334,
+      "name": "Jump",
+      "time": 0.1,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721061421454226,
+        0.04721060907033753
+      ]
+    },
+    {
+      "frame": 264,
+      "videoTime": 4.4,
+      "name": "Jump",
+      "time": 0.10416666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04721366749805184,
+        0.047213637786744145
+      ]
+    },
+    {
+      "frame": 265,
+      "videoTime": 4.416666666666667,
+      "name": "Jump",
+      "time": 0.10833333333333334,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04729625272242807,
+        0.047296146589031335
+      ]
+    },
+    {
+      "frame": 266,
+      "videoTime": 4.433333333333334,
+      "name": "Jump",
+      "time": 0.1125,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04745829136697033,
+        0.04745818569376281
+      ]
+    },
+    {
+      "frame": 267,
+      "videoTime": 4.45,
+      "name": "Jump",
+      "time": 0.11666666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04769968778534919,
+        0.047699502678063777
+      ]
+    },
+    {
+      "frame": 268,
+      "videoTime": 4.466666666666667,
+      "name": "Jump",
+      "time": 0.12083333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04575283519623155,
+        0.04575274135964841
+      ]
+    },
+    {
+      "frame": 269,
+      "videoTime": 4.483333333333333,
+      "name": "Jump",
+      "time": 0.125,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04383837862606055,
+        0.04383830747899922
+      ]
+    },
+    {
+      "frame": 270,
+      "videoTime": 4.5,
+      "name": "Jump",
+      "time": 0.12916666666666668,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04195651857914373,
+        0.041956486409630345
+      ]
+    },
+    {
+      "frame": 271,
+      "videoTime": 4.516666666666667,
+      "name": "Jump",
+      "time": 0.13333333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.04010745275527136,
+        0.040107452755222095
+      ]
+    },
+    {
+      "frame": 272,
+      "videoTime": 4.533333333333333,
+      "name": "Jump",
+      "time": 0.1375,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03606348542336793,
+        0.03606347907035923
+      ]
+    },
+    {
+      "frame": 273,
+      "videoTime": 4.55,
+      "name": "Jump",
+      "time": 0.14166666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.03223167693189649,
+        0.032231713068527956
+      ]
+    },
+    {
+      "frame": 274,
+      "videoTime": 4.566666666666666,
+      "name": "Jump",
+      "time": 0.14583333333333334,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02861426172833567,
+        0.028614269909261192
+      ]
+    },
+    {
+      "frame": 275,
+      "videoTime": 4.583333333333333,
+      "name": "Jump",
+      "time": 0.15,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.02521336492301207,
+        0.025213382781403143
+      ]
+    },
+    {
+      "frame": 276,
+      "videoTime": 4.6,
+      "name": "Jump",
+      "time": 0.15416666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.021501273897643405,
+        0.021501287474147313
+      ]
+    },
+    {
+      "frame": 277,
+      "videoTime": 4.616666666666666,
+      "name": "Jump",
+      "time": 0.15833333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.01811073516454044,
+        0.01811079945461895
+      ]
+    },
+    {
+      "frame": 278,
+      "videoTime": 4.633333333333334,
+      "name": "Jump",
+      "time": 0.1625,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.015044640076271903,
+        0.015044653722529486
+      ]
+    },
+    {
+      "frame": 279,
+      "videoTime": 4.65,
+      "name": "Jump",
+      "time": 0.16666666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.012305645716043964,
+        0.012305645716037664
+      ]
+    },
+    {
+      "frame": 280,
+      "videoTime": 4.666666666666667,
+      "name": "Jump",
+      "time": 0.17083333333333334,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.010295797296683173,
+        0.01029580405490041
+      ]
+    },
+    {
+      "frame": 281,
+      "videoTime": 4.683333333333334,
+      "name": "Jump",
+      "time": 0.175,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.008519350871453488,
+        0.008519393080746937
+      ]
+    },
+    {
+      "frame": 282,
+      "videoTime": 4.7,
+      "name": "Jump",
+      "time": 0.17916666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.006977438132055022,
+        0.006977523607242575
+      ]
+    },
+    {
+      "frame": 283,
+      "videoTime": 4.716666666666667,
+      "name": "Jump",
+      "time": 0.18333333333333332,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.005671072190717025,
+        0.005671269125397241
+      ]
+    },
+    {
+      "frame": 284,
+      "videoTime": 4.733333333333333,
+      "name": "Jump",
+      "time": 0.1875,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0052017658774756725,
+        0.005201871501685371
+      ]
+    },
+    {
+      "frame": 285,
+      "videoTime": 4.75,
+      "name": "Jump",
+      "time": 0.19166666666666668,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004773977879301491,
+        0.004774093618118647
+      ]
+    },
+    {
+      "frame": 286,
+      "videoTime": 4.766666666666667,
+      "name": "Jump",
+      "time": 0.19583333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004387761338954688,
+        0.00438778960655016
+      ]
+    },
+    {
+      "frame": 287,
+      "videoTime": 4.783333333333333,
+      "name": "Jump",
+      "time": 0.2,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043166362704381,
+        0.004043178593977792
+      ]
+    },
+    {
+      "frame": 288,
+      "videoTime": 4.8,
+      "name": "Jump",
+      "time": 0.20416666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043164083566836,
+        0.004043165335227972
+      ]
+    },
+    {
+      "frame": 289,
+      "videoTime": 4.816666666666666,
+      "name": "Jump",
+      "time": 0.20833333333333334,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.00404316012080326,
+        0.004043177697632752
+      ]
+    },
+    {
+      "frame": 290,
+      "videoTime": 4.833333333333333,
+      "name": "Jump",
+      "time": 0.2125,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043162503719347,
+        0.004043165038608854
+      ]
+    },
+    {
+      "frame": 291,
+      "videoTime": 4.85,
+      "name": "Jump",
+      "time": 0.21666666666666667,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431712323152486,
+        0.004043177332135467
+      ]
+    },
+    {
+      "frame": 292,
+      "videoTime": 4.866666666666666,
+      "name": "Jump",
+      "time": 0.22083333333333333,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043160290133213,
+        0.004043158118575224
+      ]
+    },
+    {
+      "frame": 293,
+      "videoTime": 4.883333333333334,
+      "name": "Jump",
+      "time": 0.225,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043155639469637,
+        0.004043166868119827
+      ]
+    },
+    {
+      "frame": 294,
+      "videoTime": 4.9,
+      "name": "Jump",
+      "time": 0.22916666666666666,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.0040431573113539065,
+        0.004043153351758283
+      ]
+    },
+    {
+      "frame": 295,
+      "videoTime": 4.916666666666667,
+      "name": "Jump",
+      "time": 0.23333333333333334,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004043165305786245,
+        0.004043165218068245
+      ]
+    },
+    {
+      "frame": 296,
+      "videoTime": 4.933333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": false,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 297,
+      "videoTime": 4.95,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 298,
+      "videoTime": 4.966666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 299,
+      "videoTime": 4.983333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 300,
+      "videoTime": 5,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 301,
+      "videoTime": 5.016666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 302,
+      "videoTime": 5.033333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 303,
+      "videoTime": 5.05,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 304,
+      "videoTime": 5.066666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 305,
+      "videoTime": 5.083333333333333,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 306,
+      "videoTime": 5.1,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 307,
+      "videoTime": 5.116666666666666,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 308,
+      "videoTime": 5.133333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 309,
+      "videoTime": 5.15,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 310,
+      "videoTime": 5.166666666666667,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    },
+    {
+      "frame": 311,
+      "videoTime": 5.183333333333334,
+      "name": "Jump",
+      "time": 0.23333333432674408,
+      "side": "R",
+      "view": "rear",
+      "rate": 0.25,
+      "hold": true,
+      "detail": true,
+      "minY": [
+        0.004042964399551596,
+        0.004042964399551596
+      ]
+    }
+  ]
+}

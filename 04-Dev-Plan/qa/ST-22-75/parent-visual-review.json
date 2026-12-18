@@ -1,0 +1,20 @@
+{
+  "status": "PASS_FINITE_LAYOUT_OBSERVATION",
+  "sourceIndexSha256": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+  "opened": [
+    "media/pc-art.png",
+    "media/pc-guides.png",
+    "media/touch-guides.png"
+  ],
+  "observations": [
+    "Both actual 3D actors and fitted FX visible; guide-hidden art view and guide-visible comparison read correctly",
+    "Coupled cameras/panel labels, transport, frame and draft/G1 labels legible without overlap in opened full-page captures",
+    "Touch capture is emulated Pixel7 915x412 CSS viewport with scrolling, not a real-device test",
+    "Concept source image also opened: whole-body front/back plus helmet/cannon details, caption corrected accordingly"
+  ],
+  "notVerified": [
+    "Art/motion/aim/contact acceptance, naturalness or profile choice",
+    "Performance/GPU/GC, real phones, human/G1 acceptance"
+  ],
+  "consoleErrors": 0
+}

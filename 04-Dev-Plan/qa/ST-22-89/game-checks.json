@@ -1,0 +1,82 @@
+{
+  "tests": 895,
+  "testFiles": 78,
+  "commands": [
+    {
+      "name": "test",
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "log": "checks/test.txt"
+    },
+    {
+      "name": "lint",
+      "argv": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "log": "checks/lint.txt"
+    },
+    {
+      "name": "build",
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "log": "checks/build.txt"
+    },
+    {
+      "name": "assets-check",
+      "argv": [
+        "npm",
+        "run",
+        "assets-check"
+      ],
+      "exitCode": 0,
+      "log": "checks/assets-check.txt"
+    },
+    {
+      "name": "format",
+      "argv": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "exitCode": 0,
+      "log": "checks/format.txt"
+    },
+    {
+      "name": "docs",
+      "argv": [
+        "npm",
+        "run",
+        "docs-check"
+      ],
+      "exitCode": 0,
+      "log": "checks/docs.txt"
+    },
+    {
+      "name": "studio",
+      "argv": [
+        "npm",
+        "run",
+        "studio:check",
+        "--",
+        "/workspace/work/ohmygame"
+      ],
+      "exitCode": 0,
+      "log": "checks/studio.txt"
+    }
+  ],
+  "allExitCodes": 0,
+  "docsWarnings": 0,
+  "originalFiveGLBAssetGate": "PASS_EXISTING_RUNTIME_ASSETS_ONLY_NOT_DIAGNOSTIC_ACCEPTANCE",
+  "nativePinnedOhMyGame": "PASS_PROJECT_PREVIEW_CANVAS",
+  "noCIOrNewGameplayPlaytestClaim": true
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "ST84_RUNTIME_REVIEWER_BUNDLE_V1",
+  "status": "PASS_BOUNDED_MEASURED_COUNTERFACTUAL_DRAFT",
+  "payloadFilesExcludingManifestAndShaList": 13,
+  "totalFilesIncludingManifestAndShaList": 15,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3089,
+      "sha256": "1be080eb4d3d6436c4e7a9bfe7f6a413fb654fb62e45c16ae1cada2a295987ac"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 23427,
+      "sha256": "70d0394192dc9d12d3012cd5c3241f85f6a9a34152e0a882ec6822f8c6a2e0b8"
+    },
+    {
+      "path": "bpy_probe.py",
+      "bytes": 8856,
+      "sha256": "0038044079458db1a8a28694a72500fe4a636023610f2bbba3d54366bd01c20a"
+    },
+    {
+      "path": "finalstamp.json",
+      "bytes": 2312,
+      "sha256": "f125ce5f18806bb5b5043cd0881858a599e4bb772a44ed6e79a6a6c1bd3d568c"
+    },
+    {
+      "path": "findings.json",
+      "bytes": 517,
+      "sha256": "b53463fe081aa00f4b7b3bd8caddd09e3d56368b55269a66bbebab00d4984e1e"
+    },
+    {
+      "path": "implementation-history.json",
+      "bytes": 922,
+      "sha256": "45ac9c0aaaa5549734e9a629c8a19ebc23e303d2f04ca116f9c66157d6ebf929"
+    },
+    {
+      "path": "native_probe.mjs",
+      "bytes": 3391,
+      "sha256": "da2df5a6f2c26d0f609686b09b58b78d6a53351231c4ee6e227ce5b670b76fa7"
+    },
+    {
+      "path": "report.md",
+      "bytes": 6164,
+      "sha256": "581a078302a5cfe2b52182106d04dcceb60338323c280e3334b3c5c755194999"
+    },
+    {
+      "path": "results/audit.json",
+      "bytes": 12888,
+      "sha256": "2a8a184419dc055fe9dfe006f126c47128b19501c22192428d52397372111a65"
+    },
+    {
+      "path": "results/commands.json",
+      "bytes": 933,
+      "sha256": "c7de6e0238f121279864421d3fe67025236e6694e0af3de8871ab44ddc4ef39d"
+    },
+    {
+      "path": "results/own-bpy.json",
+      "bytes": 32299,
+      "sha256": "7630c3e0166e4f0183062a12e9e4ca728890fc5d73f952702ea6e22bc1d47362"
+    },
+    {
+      "path": "results/own-native.json",
+      "bytes": 2230,
+      "sha256": "17cc41a51da42c183d998eb40826eb6b8b8fe6c8eae03b32b72b0f22552d04e7"
+    },
+    {
+      "path": "results/preservation.json",
+      "bytes": 30742,
+      "sha256": "bcbce30be0bea27fad25ea157e9e8e2d1f8b6cbee612d02e3940a62b232299b4"
+    }
+  ],
+  "primaryReport": "results/audit.json",
+  "humanReport": "report.md",
+  "stableResults": [
+    "audit.json",
+    "own-native.json",
+    "own-bpy.json",
+    "preservation.json"
+  ],
+  "noFullArraysOrSourceCopies": true,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

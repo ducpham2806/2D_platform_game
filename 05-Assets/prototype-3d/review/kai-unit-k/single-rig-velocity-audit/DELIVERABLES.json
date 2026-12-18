@@ -1,0 +1,50 @@
+{
+  "status": "PASS_DIAGNOSTIC_EXECUTION",
+  "motionStatus": "DRAFT_NOT_VERIFIED_C1_ART_G1",
+  "reviewedCommit": "e618fd45fad28d4b12114a1739991434fb410658",
+  "files": [
+    "run-single-rig-velocity.mjs",
+    "velocity-math.mjs",
+    "velocity-scenarios.json",
+    "README.md",
+    "velocity-audit.json",
+    "velocity-poses.csv.gz",
+    "velocity-metrics.csv.gz",
+    "verification.json",
+    "DELIVERABLES.json",
+    "SHA256SUMS"
+  ],
+  "sourceFiles": [
+    "run-single-rig-velocity.mjs",
+    "velocity-math.mjs",
+    "velocity-scenarios.json",
+    "README.md"
+  ],
+  "qaFiles": [
+    "velocity-audit.json",
+    "velocity-poses.csv.gz",
+    "velocity-metrics.csv.gz",
+    "verification.json"
+  ],
+  "reproduce": [
+    "node",
+    "run-single-rig-velocity.mjs",
+    "REPO",
+    "EXTERNAL_OUTPUT"
+  ],
+  "counts": {
+    "scenarios": 10,
+    "seams": 19,
+    "stencils": 76,
+    "poseRows": 456,
+    "metricRows": 456,
+    "executionGroups": 12,
+    "guardRepeatabilityGroups": 8
+  },
+  "limits": [
+    "finite one-sided branch estimates, no C1/globalC0/art/G1 approval",
+    "default h-series converges downward; do not invent limiting mismatch",
+    "native Run branch vectors/context retained to identify inherited source-key gaps",
+    "no source/helper/GLB/runtime change"
+  ]
+}

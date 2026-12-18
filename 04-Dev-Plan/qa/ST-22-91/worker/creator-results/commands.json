@@ -1,0 +1,71 @@
+[
+  {
+    "name": "bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-full91/package/export_bpy.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-full91/artifact1/Unit-K-AllClips-Raw-draft.glb",
+      "/workspace/work/unit-k-full91/create1-results/source",
+      "/workspace/work/unit-k-full91/create1-transient/source",
+      "CREATE"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "budgetSeconds": 180
+  },
+  {
+    "name": "sign-guard",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-full91/package/sign_guard.mjs",
+      "CREATE",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-full91/artifact1/Unit-K-AllClips-Raw-draft.glb",
+      "/workspace/work/unit-k-full91/artifact1/Unit-K-AllClips-SignGuard-draft.glb",
+      "/workspace/work/unit-k-full91/create1-results/sign-guard.json"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "budgetSeconds": 180
+  },
+  {
+    "name": "raw",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-full91/package/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-full91/artifact1/Unit-K-AllClips-Raw-draft.glb",
+      "/workspace/work/unit-k-full91/create1-results/raw/bpy.json",
+      "/workspace/work/unit-k-full91/create1-transient/source/topology.json",
+      "/workspace/work/unit-k-full91/create1-results/raw/native.json",
+      "/workspace/work/unit-k-full91/create1-transient/raw"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "budgetSeconds": 180
+  },
+  {
+    "name": "guarded",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-full91/package/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-full91/artifact1/Unit-K-AllClips-SignGuard-draft.glb",
+      "/workspace/work/unit-k-full91/create1-results/guarded/bpy.json",
+      "/workspace/work/unit-k-full91/create1-transient/source/topology.json",
+      "/workspace/work/unit-k-full91/create1-results/guarded/native.json",
+      "/workspace/work/unit-k-full91/create1-transient/guarded"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "budgetSeconds": 180
+  }
+]

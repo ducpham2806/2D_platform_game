@@ -1,0 +1,123 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "threeRevision": "170",
+  "groups": [
+    {
+      "name": "metric fixtures affine/nonuniform/+Y and degenerate/revision rejection",
+      "status": "PASS",
+      "detail": {
+        "angle": 1.5707963267948963,
+        "forward": [
+          -1,
+          2.220446049250313e-16,
+          0
+        ]
+      }
+    },
+    {
+      "name": "both duration support and invalid duration precondition",
+      "status": "PASS",
+      "detail": {
+        "acceptedDurations": [
+          0.08,
+          0.12
+        ],
+        "invalidConfigurations": 6
+      }
+    },
+    {
+      "name": "control70 no source updates/clone/rig/mixer allocation, output deep copies",
+      "status": "PASS",
+      "detail": {
+        "observations": 18
+      }
+    },
+    {
+      "name": "control70 current cache/external affine chain FK and dirty/stale/static rejection",
+      "status": "PASS",
+      "detail": {
+        "currentNativeChange": 0.4954183988593437,
+        "externalScale": [
+          0.8,
+          1.4,
+          2
+        ]
+      }
+    },
+    {
+      "name": "control70 paused character/source clocks separate from manual FX, reset/dispose",
+      "status": "PASS",
+      "detail": {
+        "nativeReferenceRetriggerMatrixJump": 0.873495704921448
+      }
+    },
+    {
+      "name": "short74 no source updates/clone/rig/mixer allocation, output deep copies",
+      "status": "PASS",
+      "detail": {
+        "observations": 18
+      }
+    },
+    {
+      "name": "short74 current cache/external affine chain FK and dirty/stale/static rejection",
+      "status": "PASS",
+      "detail": {
+        "currentNativeChange": 0.4954183988593437,
+        "externalScale": [
+          0.8,
+          1.4,
+          2
+        ]
+      }
+    },
+    {
+      "name": "short74 paused character/source clocks separate from manual FX, reset/dispose",
+      "status": "PASS",
+      "detail": {
+        "nativeReferenceRetriggerMatrixJump": 0.873495704921448
+      }
+    },
+    {
+      "name": "actual GLB source TRS/geometry/tracks remain byte-equivalent in memory",
+      "status": "PASS",
+      "detail": {
+        "assets": 2
+      }
+    },
+    {
+      "name": "74 dispose debug lifecycle source inspection",
+      "status": "PASS",
+      "detail": "Dispose hides six guide primitives and nulls DTO; retains previous CPU Float32 coordinates/meshes/materials. No renderer geometry disposal or GPU/GC claim."
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "control70",
+      "nativeReferenceRetriggerMatrixJump": 0.873495704921448,
+      "globalCharacterClockRetainedByReset": 0.387
+    },
+    {
+      "name": "short74",
+      "nativeReferenceRetriggerMatrixJump": 0.873495704921448,
+      "globalCharacterClockRetainedByReset": 0.387
+    }
+  ],
+  "inputHashes": {
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/single-rig-short-bridge-scenarios.json": "088fcdd154d79cfd00b82a1258345bffc93b5ed1743548cfebc7c8baa593272e",
+    "game/node_modules/three/build/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "game/node_modules/three/examples/jsm/loaders/GLTFLoader.js": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "game/node_modules/three/examples/jsm/utils/SkeletonUtils.js": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc",
+    "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f"
+  },
+  "limits": [
+    "Adapted from independent73 probe_observer.mjs, pinned source; new .08 and .12 executions against SAME helper70",
+    "Own FK uses Three compose + live helper/native cache; raw GLB independent oracle is in review_core.py",
+    "No new source/scene mutations by observer; session mutations here are isolated cloned probes",
+    "Source clock is character authored mixer/shot/carry receipt, excludes separately advancing effect mixer clock"
+  ]
+}

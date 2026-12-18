@@ -1,0 +1,40 @@
+{
+  "schema": "ST83_RUNTIME_REVIEW_FINAL_STAMP_V1",
+  "reviewer": "joint_runtime_reviewer83",
+  "status": "PASS_FINITE_DIAGNOSTIC_WITH_LIMITS",
+  "workerPackageShaList": "7b982f8a3dc0f1a8c478a8d3c1ab689c9f84f39e1d62b7c59a24b7f34328c8ee",
+  "workerPackageManifest": "79ea1adb9fc02da57427b488f469c084fbfe542ce97208c5f338025f5c226e69",
+  "stableOutputs": {
+    "results/audit.json": "c2c0b0dd4047418000ff280250dee0de89f54a45e71738dac1f6f1507049bb7e",
+    "results/native.json": "8fd2895dfd64dbe71e7d9096a2a61ed5ced47d318c61a6e732c136e1ae9e657d",
+    "results/bpy.json": "f22be22232855d0e1670fef1947f9739d5599e28c117f8dd605b3302ad467057"
+  },
+  "sourcePinsSha256": "ac6ec1e0d6cbb407441b984c76e241056d8c9c53a0b7fa7297d7eac1f15b6a5e",
+  "sourcePreservation": {
+    "repoFiles": 103,
+    "repoInventorySha256": "755fe4a155680533e20af9b78c476d7bec7180158f26ce23517bac5f20edb586",
+    "workerPackageFiles": 13,
+    "workerPackageBytes": 268956,
+    "workerPackageInventorySha256": "db6b48430fb960b78b1003a06d956cee3cec6d52335663eab78039f397c2382b",
+    "beforeEqualsAfter": true
+  },
+  "singleClock": {
+    "seconds": 0.08823529879252116,
+    "bpyFrame": 2.117647171020508
+  },
+  "independentBackendJoints": [
+    "Pelvis",
+    "Spine",
+    "Arm.R",
+    "Forearm.R"
+  ],
+  "all13RowsIndependentlyAudited": true,
+  "lowerRankRoundoffPairExplicitlyRetained": true,
+  "noNewQualityThreshold": true,
+  "newIndependentProbeCode": true,
+  "workerOrHistoricalProbeModuleImports": false,
+  "productWrites": false,
+  "artHumanApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "rootNotAdditionalReviewer": true
+}

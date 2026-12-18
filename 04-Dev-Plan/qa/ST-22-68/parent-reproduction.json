@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "baseCommit": "afa36f27017df4fc88b0b66c0b7162180ab53641",
+  "results": [
+    {
+      "audit": "core",
+      "status": "PASS",
+      "groups": 18,
+      "reportJsonIdenticalToReviewer": true,
+      "reviewerReportSha256": "f00fb4af2b0f1350bcc1881961920f05ba7a7051189a9157215c1647ccc32d19",
+      "parentReportSha256": "f00fb4af2b0f1350bcc1881961920f05ba7a7051189a9157215c1647ccc32d19"
+    },
+    {
+      "audit": "media",
+      "status": "PASS",
+      "groups": 6,
+      "reportJsonIdenticalToReviewer": true,
+      "reviewerReportSha256": "8b599307be80f70a27b1606f528cd41bec63bd1a051f108539a9e59206934d4b",
+      "parentReportSha256": "8b599307be80f70a27b1606f528cd41bec63bd1a051f108539a9e59206934d4b"
+    }
+  ],
+  "method": "Run vendored unchanged scripts with frozen source/media, external output only. Visual observations remain the independent reviewer recorded observations; reproduction verifies numeric/source/media results, not a fresh visual judgement."
+}

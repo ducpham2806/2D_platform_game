@@ -1,0 +1,37 @@
+{
+  "story": "ST-22-78",
+  "status": "COMPLETE_TECHNICAL_EVIDENCE_ART_DRAFT",
+  "baseCommit": "bad781e42cdb0638db3b184e72ce10e656d49937",
+  "scope": "Native Idle@0 static evidence+left forearm/hand closeups follow up ART77-06/07; not verified neutral/Tpose/bindpose or art approval",
+  "engine": "Three.js0.170.0/Vite8.3.5",
+  "upstreamOhMyGame": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "OWR": {
+    "orchestrator": "root",
+    "worker": "idle_hand_worker78",
+    "reviewer": "idle_hand_reviewer78 (fresh studio_qa after source freeze)"
+  },
+  "writeSets": {
+    "worker": [
+      "/workspace/work/unit-k-idle-hand78-worker ONLY; repo readonly"
+    ],
+    "reviewer": [
+      "separate scratch ONLY; repo/product readonly"
+    ],
+    "root": [
+      "newpacketintegration/QA78/story78/docs/appendcanvas"
+    ]
+  },
+  "old77FindingsOrSourceModelClipFxRuntimeChanged": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "humanArtApprovals": 0,
+  "providerJobOrPurchase": false,
+  "results": {
+    "workerSelfGroups": 7,
+    "freshTechnicalPASS": 9,
+    "visualDraftGroups": 3,
+    "reviewerImagesActuallyOpened": 12,
+    "productDefectsFoundInScope": 0,
+    "parentCaptureExactOutputs": 9,
+    "parentReviewerExactOutputs": 9
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "NOT_VERIFIED_FRESH_INDEPENDENT_REVIEW",
+  "recordedAt": "2026-12-11T03:10:55.367082+00:00",
+  "lastKnownBlockerFrom": "04-Dev-Plan/qa/ST-22-71/review-status.json",
+  "priorWorkerError": "Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "currentCreditBalance": "NOT_QUERIED_NOT_VERIFIED",
+  "evidenceOfCreditRefill": false,
+  "liveAgentsAtStart": [
+    "/root"
+  ],
+  "newAgentRetryOrRefill": false,
+  "parent": "Serial implementation/capture/self-review; not independent OWR PASS",
+  "providerGenerationOrPurchase": false,
+  "planAdjustment": "Prepare standalone draft72 preview from frozen71 while fresh review71 remains blocked. Do not change motion/profile/runtime or mark71 independently reviewed."
+}

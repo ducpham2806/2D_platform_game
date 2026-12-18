@@ -1,0 +1,3428 @@
+{
+  "schema": "ST76_DRAFT_OBSERVATION_V1",
+  "status": "DRAFT_OBSERVATION_NOT_APPROVAL",
+  "note": "<img src=x onerror=alert(1)> Tiếng Việt — nháp",
+  "provenance": {
+    "schema": "ST76_INSPECTION_ROOM_PROVENANCE_V1",
+    "status": "DRAFT_REVIEW_TOOL_NOT_APPROVAL",
+    "threeVersion": "0.170.0",
+    "inputs": {
+      "helper": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs",
+        "sha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31"
+      },
+      "observer": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs",
+        "sha256": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc"
+      },
+      "control": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json",
+        "sha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+      },
+      "candidate": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/single-rig-short-bridge-scenarios.json",
+        "sha256": "088fcdd154d79cfd00b82a1258345bffc93b5ed1743548cfebc7c8baa593272e"
+      },
+      "fixture": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json",
+        "sha256": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61"
+      },
+      "profiles": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json",
+        "sha256": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24"
+      },
+      "events": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json",
+        "sha256": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf"
+      },
+      "model": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+        "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+      },
+      "fit": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+        "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f"
+      },
+      "concept": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+        "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc"
+      }
+    },
+    "sourceHashes": {
+      "build-review-room.mjs": "d81e4ce9906aed7dd744b19385f5f09bed9421f19af67eb58874c09236213a94",
+      "app.mjs": "da1f53238e511fb582e40146274748e159449d20215e47c5c06b98669251e34d",
+      "style.css": "3f49298e261fb9b61ca3290b516bbef81ca161877a7d413ada6b2e1508f8ac87",
+      "index.html": "a1ffaa1779cb02d1b22ee3ca49329fa82bf9259d8417123cdce583a0508183c6",
+      "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+      "inspection-views.json": "4201d5cf51c136c49dfd7fc3ab94b501a24ce588a7d19e79af58581c33d66fbb"
+    },
+    "parent75": {
+      "baseCommit": "79582abda3b6587b998021101fed5fe0a5c09623",
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room",
+      "files": {
+        "DELIVERABLES.json": "f28a902bff7fef5dbcc8c666852fa177ba07a83a7b1eeb4f6fb014cefd0cf02b",
+        "README.md": "c9eed6e03bb7dc590e84f3248dba344d6d2f5f75dc09d05df4ffed8de28ed6e8",
+        "SHA256SUMS": "b1c1637877a9fb1730c8a39156d7b8796293a4166295df4c44fe74c345590525",
+        "app.mjs": "fc0c646f0ea46d9bc006e82ebd59d8de242a4962ac41a29a86b0293b14e1d54a",
+        "build-review-room.mjs": "7805a38b5bbfc3343f7de91f9b0cef3fd37693f7ba5cc6d778b46e33e38ed5fc",
+        "index.html": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+        "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+        "style.css": "7073ec0d834cba8d3af1b0b482f3c0a2e49f0be1bbc264e57bf4b75ea98218ba"
+      }
+    },
+    "inspectionViews": {
+      "schema": "ST76_FIXED_INSPECTION_VIEWS_V1",
+      "status": "DRAFT_VIEW_AID_NOT_ART_APPROVAL",
+      "defaultViewId": "threequarter75",
+      "zoom": {
+        "min": 0.75,
+        "max": 1.5,
+        "step": 0.05,
+        "default": 1,
+        "semantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM"
+      },
+      "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+      "measurement": {
+        "basis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+        "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+        "configSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+        "bounds": {
+          "min": [
+            -0.5684375124575322,
+            -0.0007979644285658338,
+            -0.32221361078878
+          ],
+          "max": [
+            0.5033740228209176,
+            1.706579237786634,
+            0.4418404379229458
+          ],
+          "center": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "size": [
+            1.0718115352784499,
+            1.7073772022151998,
+            0.7640540487117258
+          ]
+        },
+        "regions": {
+          "Helmet": {
+            "min": [
+              -0.13785322431345148,
+              1.2717793129020005,
+              -0.004037762521240135
+            ],
+            "max": [
+              0.16614558793930734,
+              1.706579237786634,
+              0.2972983759256401
+            ],
+            "center": [
+              0.014146181812927927,
+              1.4891792753443172,
+              0.1466303067022
+            ],
+            "size": [
+              0.3039988122527588,
+              0.4347999248846335,
+              0.30133613844688023
+            ]
+          },
+          "ForearmR": {
+            "min": [
+              -0.5684375124575322,
+              0.6166825758485909,
+              -0.08880484256903012
+            ],
+            "max": [
+              -0.2574517867784671,
+              1.0923150882514663,
+              0.20634767533839804
+            ],
+            "center": [
+              -0.4129446496179996,
+              0.8544988320500286,
+              0.05877141638468396
+            ],
+            "size": [
+              0.3109857256790651,
+              0.4756325124028754,
+              0.29515251790742814
+            ]
+          }
+        },
+        "nodes": {
+          "Helmet": [
+            0.014471472684539275,
+            1.3627426834058094,
+            0.13029486276422705
+          ],
+          "ArmR": [
+            -0.2127675870420102,
+            1.2389864865920712,
+            0.08385350979209452
+          ],
+          "ForearmR": [
+            -0.34758030423947806,
+            1.055534507758955,
+            -0.00923203757775136
+          ],
+          "Muzzle": [
+            -0.4651534546910481,
+            0.6643238925642068,
+            0.11510408639328194
+          ],
+          "Pelvis": [
+            0.016128168172805168,
+            0.7665677411789082,
+            0
+          ],
+          "Spine": [
+            0.02344363319808861,
+            0.9058628323550229,
+            0.011972329966709386
+          ]
+        }
+      },
+      "views": [
+        {
+          "id": "threequarter75",
+          "label": "Toàn thân · góc ST75",
+          "target": [
+            -0.2,
+            0.25,
+            0.5
+          ],
+          "position": [
+            3.8,
+            2.3,
+            5.8
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "FROZEN75_CAMERA",
+          "detailCrop": false
+        },
+        {
+          "id": "front-z-plus",
+          "label": "Trước · +Z",
+          "target": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "position": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            3.659813413567083
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_BODY",
+          "detailCrop": false
+        },
+        {
+          "id": "back-z-minus",
+          "label": "Sau · −Z",
+          "target": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "position": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            -3.540186586432917
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_BODY",
+          "detailCrop": false
+        },
+        {
+          "id": "side-x-plus",
+          "label": "Bên · +X",
+          "target": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "position": [
+            3.567468255181693,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_BODY",
+          "detailCrop": false
+        },
+        {
+          "id": "side-x-minus",
+          "label": "Bên · −X",
+          "target": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "position": [
+            -3.632531744818307,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_BODY",
+          "detailCrop": false
+        },
+        {
+          "id": "helmet-detail",
+          "label": "Chi tiết · mũ",
+          "target": [
+            0.014146181812927927,
+            1.4891792753443172,
+            0.1466303067022
+          ],
+          "position": [
+            0.23414618181292793,
+            1.5491792753443172,
+            1.1966303067022
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_HELMET_WEIGHT_GT_0_5",
+          "detailCrop": true
+        },
+        {
+          "id": "cannon-detail",
+          "label": "Chi tiết · pháo tay",
+          "target": [
+            -0.4129446496179996,
+            0.8544988320500286,
+            0.05877141638468396
+          ],
+          "position": [
+            -1.1129446496179995,
+            0.6044988320500286,
+            1.058771416384684
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_FOREARMR_WEIGHT_GT_0_5",
+          "detailCrop": true
+        }
+      ],
+      "limits": [
+        "Full-body inspection views fit sampled frame0/13/23 at zoom1, not an all-frame occlusion/frustum guarantee",
+        "Detail views intentionally crop body; fixed source-frame0 region can leave crop in another pose",
+        "Zoom may crop even full-body views",
+        "Same camera/target for both variants; no independent auto-framing",
+        "No art, profile, motion-naturalness, runtime, G1 or performance acceptance"
+      ]
+    },
+    "limits": [
+      "No profile winner or art/motion/G1 acceptance",
+      "Guide 2m is not range/target/miss/hit",
+      "Four live mixers total: two character plus two FX",
+      "Transport pause freezes viewing; fixture pause holds character only",
+      "No network submission or persistent notes",
+      "View/zoom changes camera only; fixed shared source-frame0 anchors, detail/zoom crops intentional"
+    ]
+  },
+  "snapshot": {
+    "schema": "ST76_INSPECTION_SNAPSHOT_V1",
+    "scenario": "manual-pause-fx",
+    "frame": 0,
+    "timeSeconds": 0,
+    "transportPlaying": false,
+    "fixturePaused": false,
+    "guidesEnabled": false,
+    "view": {
+      "presetId": "cannon-detail",
+      "label": "Chi tiết · pháo tay",
+      "zoom": 1.2,
+      "zoomSemantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM",
+      "framingAnchorId": "CONTROL70_FRAME0_FOREARMR_WEIGHT_GT_0_5",
+      "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+      "fixedTargetM": [
+        -0.4129446496179996,
+        0.8544988320500286,
+        0.05877141638468396
+      ],
+      "authoredPositionM": [
+        -1.1129446496179995,
+        0.6044988320500286,
+        1.058771416384684
+      ],
+      "detailCrop": true,
+      "measurementBasis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+      "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+      "controlConfigSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+    },
+    "panels": [
+      {
+        "variant": "CONTROL70_T120",
+        "receipt": {
+          "state": "active",
+          "baseClip": "Run",
+          "paused": false,
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shot": {
+            "active": false,
+            "ageSeconds": 0,
+            "weight": 0,
+            "durationSeconds": 0.6000000238418579,
+            "triggerCount": 0
+          },
+          "carry": {
+            "active": false,
+            "ageSeconds": 0,
+            "durationSeconds": 0.12,
+            "weight": 0,
+            "triggerCount": 0,
+            "nativeLocalQuaternions": [
+              [
+                -0.9324757170257398,
+                0.27641477887294297,
+                0.180568865772531,
+                0.1465566213018927
+              ],
+              [
+                -0.37141161807650735,
+                0.07878817844171805,
+                -0.003720255285361108,
+                0.9251118863888497
+              ]
+            ],
+            "capturedLocalQuaternions": null
+          },
+          "velocity": {
+            "method": "integrated-taper3",
+            "timeSemantics": "AUTHORED_UNPAUSED_TIME",
+            "requestedSampleSeconds": 0.00006510416666666667,
+            "boundaryEpsilonSeconds": 1e-12,
+            "capturedAngularVelocities": null,
+            "lastEstimate": null,
+            "maxCurrentSamplerComponentResidual": 0,
+            "sourceSamplerCount": 4
+          },
+          "burst": {
+            "visible": false,
+            "timeSeconds": 0,
+            "durationSeconds": 0.20000000298023224,
+            "triggerCount": 0
+          },
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "markers": {
+            "Muzzle": [
+              -0.46515345469104824,
+              0.6643238925642064,
+              0.11510408639328198
+            ],
+            "Pelvis": [
+              0.016128168172805168,
+              0.7665677411789082,
+              0
+            ],
+            "FootL": [
+              0.218608530597317,
+              0.5605115974962418,
+              0.1763147547417847
+            ],
+            "FootR": [
+              -0.20125784194194163,
+              0.15584015187527922,
+              -0.20951270275879808
+            ]
+          },
+          "characterRootMatrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "muzzleWorldMatrix": [
+            0.9385014855254111,
+            -0.1905406935352032,
+            0.2879389315216662,
+            0,
+            -0.27534735563955715,
+            -0.9161848978950629,
+            0.2911852948269681,
+            0,
+            0.20832253289434177,
+            -0.3525609705363967,
+            -0.912306076563003,
+            0,
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198,
+            1
+          ],
+          "effect": {
+            "mountWorldMatrix": [
+              0.7323515209512677,
+              -0.22454571404804574,
+              -0.013991899436298999,
+              0,
+              0.078203627393517,
+              0.2093972109766401,
+              0.7327977252017817,
+              0,
+              -0.21095193416509617,
+              -0.7019170064617105,
+              0.22308582135413382,
+              0,
+              -0.46570416282732807,
+              0.6624914780983563,
+              0.1156864711801407,
+              1
+            ],
+            "forwardOffsetM": 0.002000048565906869,
+            "lateralOffsetM": 1.3682442410328556e-17,
+            "axisDot": 0.9999999999999976
+          },
+          "resources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        },
+        "aim": {
+          "actualMuzzleM": [
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198
+          ],
+          "nativeMuzzleM": [
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198
+          ],
+          "actualForward": [
+            -0.2753473818922583,
+            -0.9161849852477388,
+            0.29118532258972074
+          ],
+          "nativeForward": [
+            -0.2753473818922583,
+            -0.9161849852477388,
+            0.29118532258972074
+          ],
+          "actualTipM": [
+            -1.0158482184755648,
+            -1.1680460779312711,
+            0.6974747315727234
+          ],
+          "nativeTipM": [
+            -1.0158482184755648,
+            -1.1680460779312711,
+            0.6974747315727234
+          ],
+          "socketSeparationM": 0,
+          "angleRadians": 0,
+          "tipSeparationM": 0,
+          "guideLengthM": 2,
+          "reference": "same-time-native-masked-incoming",
+          "actualWorldMatrix": [
+            0.9385014855254111,
+            -0.1905406935352032,
+            0.2879389315216662,
+            0,
+            -0.27534735563955715,
+            -0.9161848978950629,
+            0.2911852948269681,
+            0,
+            0.20832253289434177,
+            -0.3525609705363967,
+            -0.912306076563003,
+            0,
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198,
+            1
+          ],
+          "nativeWorldMatrix": [
+            0.9385014855254111,
+            -0.1905406935352032,
+            0.2879389315216662,
+            0,
+            -0.27534735563955715,
+            -0.9161848978950629,
+            0.2911852948269681,
+            0,
+            0.20832253289434177,
+            -0.3525609705363967,
+            -0.912306076563003,
+            0,
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198,
+            1
+          ],
+          "prefixWorldMatrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "lineage": [
+            {
+              "name": "Scene",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "nativeQuaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "Unit-K",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "nativeQuaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "Unit-K_Rig",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "nativeQuaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "Pelvis",
+              "position": [
+                0.016128168172805168,
+                0.7665677411789082,
+                0
+              ],
+              "quaternion": [
+                0.04320135431271715,
+                0.01504078467966382,
+                -0.025511913304456946,
+                0.9986273536087971
+              ],
+              "nativeQuaternion": [
+                0.04320135431271715,
+                0.01504078467966382,
+                -0.025511913304456946,
+                0.9986273536087971
+              ],
+              "scale": [
+                0.9999999403953552,
+                1,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "Spine",
+              "position": [
+                7.405132063098563e-11,
+                0.13999991118907928,
+                3.798049874603748e-9
+              ],
+              "quaternion": [
+                0.07740896223062413,
+                -0.026890773700978296,
+                0.03531469814401401,
+                0.9960108569526268
+              ],
+              "nativeQuaternion": [
+                0.07740896223062413,
+                -0.026890773700978296,
+                0.03531469814401401,
+                0.9960108569526268
+              ],
+              "scale": [
+                1,
+                0.9999999403953552,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "ArmR",
+              "position": [
+                -0.23000003397464752,
+                0.3450000286102295,
+                -0.00300000817514956
+              ],
+              "quaternion": [
+                -0.9324757170257398,
+                0.27641477887294297,
+                0.180568865772531,
+                0.1465566213018927
+              ],
+              "nativeQuaternion": [
+                -0.9324757170257398,
+                0.27641477887294297,
+                0.180568865772531,
+                0.1465566213018927
+              ],
+              "scale": [
+                0.9999996423721313,
+                0.9999998211860657,
+                1
+              ],
+              "replaced": true
+            },
+            {
+              "name": "ForearmR",
+              "position": [
+                6.587752920950152e-8,
+                0.24595534801483154,
+                -2.4457126102106486e-8
+              ],
+              "quaternion": [
+                -0.37141161807650735,
+                0.07878817844171805,
+                -0.003720255285361108,
+                0.9251118863888497
+              ],
+              "nativeQuaternion": [
+                -0.37141161807650735,
+                0.07878817844171805,
+                -0.003720255285361108,
+                0.9251118863888497
+              ],
+              "scale": [
+                1,
+                0.9999997019767761,
+                0.9999998211860657
+              ],
+              "replaced": true
+            },
+            {
+              "name": "Muzzle",
+              "position": [
+                -3.725290298461914e-9,
+                0.4269997477531433,
+                -5.960464477539063e-8
+              ],
+              "quaternion": [
+                6.516866335459781e-8,
+                0.33221733570098877,
+                5.439192563017059e-8,
+                0.9432028532028198
+              ],
+              "nativeQuaternion": [
+                6.516866335459781e-8,
+                0.33221733570098877,
+                5.439192563017059e-8,
+                0.9432028532028198
+              ],
+              "scale": [
+                1.0000001192092896,
+                1.000000238418579,
+                1.000000238418579
+              ],
+              "replaced": false
+            }
+          ],
+          "sourceClock": {
+            "characterMixerTime": 0,
+            "shotAgeSeconds": 0,
+            "shotWeight": 0,
+            "carryAgeSeconds": 0
+          },
+          "helperRigCount": 1,
+          "helperTotalMixers": 2,
+          "referenceRigCount": 0,
+          "referenceMixerCount": 0
+        },
+        "raw": {
+          "characterMatrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "nodes": {
+            "Pelvis": {
+              "position": [
+                0.016128168172805168,
+                0.7665677411789082,
+                0
+              ],
+              "quaternion": [
+                0.04320135431271715,
+                0.01504078467966382,
+                -0.025511913304456946,
+                0.9986273536087971
+              ],
+              "scale": [
+                0.9999999403953552,
+                1,
+                1
+              ],
+              "worldMatrix": [
+                0.9982457746514434,
+                -0.0496542214416565,
+                -0.03224457449150065,
+                0,
+                0.052253353473628694,
+                0.9949655705301859,
+                0.08551666986969227,
+                0,
+                0.027835979589982504,
+                -0.08705154664880661,
+                0.9958148355635341,
+                0,
+                0.016128168172805168,
+                0.7665677411789082,
+                0,
+                1
+              ]
+            },
+            "Spine": {
+              "position": [
+                7.405132063098563e-11,
+                0.13999991118907928,
+                3.798049874603748e-9
+              ],
+              "quaternion": [
+                0.07740896223062413,
+                -0.026890773700978296,
+                0.03531469814401401,
+                0.9960108569526268
+              ],
+              "scale": [
+                1,
+                0.9999999403953552,
+                1
+              ],
+              "worldMatrix": [
+                0.999413843569372,
+                0.011253679113933948,
+                0.03232964524418992,
+                0,
+                -0.018643859723262768,
+                0.971001587589334,
+                0.23834471743306174,
+                0,
+                -0.028709879604327714,
+                -0.2388077881349953,
+                0.9706423561399391,
+                0,
+                0.02344363319808861,
+                0.9058628323550229,
+                0.011972329966709386,
+                1
+              ]
+            },
+            "Helmet": {
+              "position": [
+                -9.313225746154785e-10,
+                0.4719999432563782,
+                0.00599998515099287
+              ],
+              "quaternion": [
+                -0.08810885958981413,
+                0.014129632993413365,
+                -0.007062161758518146,
+                0.9959855964532707
+              ],
+              "scale": [
+                1,
+                1,
+                0.9999999403953552
+              ],
+              "worldMatrix": [
+                0.9999961250917193,
+                0.0015949406380626231,
+                0.002255531525526544,
+                0,
+                -0.0017369748137120314,
+                0.9979198091340193,
+                0.06444317171670833,
+                0,
+                -0.0021480526088579616,
+                -0.06444686400436894,
+                0.9979187668894525,
+                0,
+                0.014471472684539275,
+                1.3627426834058094,
+                0.13029486276422705,
+                1
+              ]
+            },
+            "ArmR": {
+              "position": [
+                -0.23000003397464752,
+                0.3450000286102295,
+                -0.00300000817514956
+              ],
+              "quaternion": [
+                -0.9324757170257398,
+                0.27641477887294297,
+                0.180568865772531,
+                0.1465566213018927
+              ],
+              "scale": [
+                0.9999996423721313,
+                0.9999998211860657,
+                1
+              ],
+              "worldMatrix": [
+                0.802139219094235,
+                -0.34059141579838004,
+                -0.49047870485367595,
+                0,
+                -0.5481189041964257,
+                -0.7458749885971895,
+                -0.3784651767404533,
+                0,
+                -0.23693389885641108,
+                0.5724227341241184,
+                -0.7849807083451077,
+                0,
+                -0.2127675870420102,
+                1.2389864865920712,
+                0.08385350979209452,
+                1
+              ]
+            },
+            "ForearmR": {
+              "position": [
+                6.587752920950152e-8,
+                0.24595534801483154,
+                -2.4457126102106486e-8
+              ],
+              "quaternion": [
+                -0.37141161807650735,
+                0.07878817844171805,
+                -0.003720255285361108,
+                0.9251118863888497
+              ],
+              "scale": [
+                1,
+                0.9999997019767761,
+                0.9999998211860657
+              ],
+              "worldMatrix": [
+                0.8618946941354213,
+                -0.36943003397405255,
+                -0.34735886076558575,
+                0,
+                -0.275347171140356,
+                -0.9161846766601409,
+                0.29118534659815787,
+                0,
+                -0.42581767813467997,
+                -0.15532669579680147,
+                -0.8913767711547135,
+                0,
+                -0.34758030423947817,
+                1.055534507758955,
+                -0.009232037577751442,
+                1
+              ]
+            },
+            "ArmL": {
+              "position": [
+                0.23000003397464752,
+                0.3449999988079071,
+                -0.003000043099746108
+              ],
+              "quaternion": [
+                -0.9367685200958811,
+                -0.3071499439556083,
+                -0.16739067080621498,
+                0.010201717715183961
+              ],
+              "scale": [
+                0.9999997615814209,
+                0.9999999403953552,
+                1
+              ],
+              "worldMatrix": [
+                0.7349869003405,
+                0.48756297995105863,
+                0.47124946000793266,
+                0,
+                0.5912515728924999,
+                -0.8010661485270333,
+                -0.09335189230187978,
+                0,
+                0.3319871237941704,
+                0.3472395242980253,
+                -0.8770458828656142,
+                0,
+                0.24696285046767832,
+                1.2441631591513236,
+                0.09872510779867968,
+                1
+              ]
+            },
+            "ForearmL": {
+              "position": [
+                5.828288607290233e-8,
+                0.245955228805542,
+                1.4764796496535837e-8
+              ],
+              "quaternion": [
+                -0.5351691736310343,
+                -0.2314991246139555,
+                -0.05973440576492102,
+                0.8102061141226077
+              ],
+              "scale": [
+                1,
+                1,
+                1.000000238418579
+              ],
+              "worldMatrix": [
+                0.8859973219046875,
+                0.4633323370328157,
+                0.018205363910873018,
+                0,
+                0.22289979423925183,
+                -0.4600068676564637,
+                0.8594821299814568,
+                0,
+                0.40660069906436624,
+                -0.7574411326570485,
+                -0.5108417679961692,
+                0,
+                0.3923843140989698,
+                1.0471367848454813,
+                0.07576473628451513,
+                1
+              ]
+            },
+            "ThighR": {
+              "position": [
+                -0.11500001698732376,
+                -0.01000012457370758,
+                -0.007999994792044163
+              ],
+              "quaternion": [
+                0.9923457114755181,
+                -0.06472707820652285,
+                -0.05220616386492097,
+                0.09129584590647605
+              ],
+              "scale": [
+                0.9999912977218628,
+                0.9999997019767761,
+                0.9999997615814209
+              ],
+              "worldMatrix": [
+                0.9746654702813442,
+                -0.17827605043643455,
+                -0.13500870770618584,
+                0,
+                -0.16443480446873454,
+                -0.9804985015443396,
+                0.10762605675612186,
+                0,
+                -0.15156430302992235,
+                -0.08270000149550358,
+                -0.9849815103902653,
+                0,
+                -0.09941534060551654,
+                0.763024609756169,
+                -0.005113564235902535,
+                1
+              ]
+            },
+            "ShinR": {
+              "position": [
+                3.092279499128381e-8,
+                0.36354365944862366,
+                8.769669435082506e-9
+              ],
+              "quaternion": [
+                0.4184903134404615,
+                0.0033142666118107984,
+                -0.05578172950214032,
+                0.9065005976126167
+              ],
+              "scale": [
+                0.9999999403953552,
+                0.9999997615814209,
+                0.9999997615814209
+              ],
+              "worldMatrix": [
+                0.9927389802488737,
+                -0.07636440991729396,
+                -0.09284590569207983,
+                0,
+                -0.11948061453631917,
+                -0.7121988216441767,
+                -0.6917341697108939,
+                0,
+                -0.013300324193213878,
+                0.6978107445078667,
+                -0.7161580422620492,
+                0,
+                -0.1591945423525875,
+                0.4065705901828024,
+                0.03401319347643443,
+                1
+              ]
+            },
+            "FootR": {
+              "position": [
+                -1.8991987982275305e-9,
+                0.3520512282848358,
+                4.512726548000501e-8
+              ],
+              "quaternion": [
+                -0.7806746869304574,
+                0.034239031103735586,
+                0.0016391440293819497,
+                0.6239967969549151
+              ],
+              "scale": [
+                1,
+                0.9999998211860657,
+                0.9999999403953552
+              ],
+              "worldMatrix": [
+                0.9971513212308907,
+                -0.07117176398550562,
+                -0.02462893393787538,
+                0,
+                -0.015989342538341826,
+                -0.5196355844168514,
+                0.8542375949832877,
+                0,
+                -0.07359878441500226,
+                -0.8514174633822063,
+                -0.5192976409494423,
+                0,
+                -0.20125784194194163,
+                0.15584015187527922,
+                -0.20951270275879808,
+                1
+              ]
+            },
+            "ThighL": {
+              "position": [
+                0.11499999463558197,
+                -0.01000012457370758,
+                -0.007999995723366737
+              ],
+              "quaternion": [
+                0.5646643651154866,
+                0.034933730098696235,
+                0.1251955110689332,
+                0.8150213989595942
+              ],
+              "scale": [
+                0.9999914169311523,
+                0.9999997019767761,
+                0.9999997615814209
+              ],
+              "worldMatrix": [
+                0.979583676428098,
+                0.18697068210990112,
+                0.07375980050369162,
+                0,
+                -0.12117528707499277,
+                0.256582350870155,
+                0.9588959578708718,
+                0,
+                0.16036133815539813,
+                -0.9482649435715429,
+                0.274002493403234,
+                0,
+                0.13018119914090767,
+                0.7516041383285348,
+                -0.01252981767114817,
+                1
+              ]
+            },
+            "ShinL": {
+              "position": [
+                4.641950823724983e-8,
+                0.3635435700416565,
+                -3.749844434963734e-9
+              ],
+              "quaternion": [
+                0.9181215819245111,
+                0.0866935824261439,
+                -0.03236126316748819,
+                0.3853436678304969
+              ],
+              "scale": [
+                0.9999998807907104,
+                0.9999999403953552,
+                1
+              ],
+              "worldMatrix": [
+                0.9262958664187664,
+                0.33792069962497107,
+                0.1666392310221412,
+                0,
+                0.37630831087450156,
+                -0.8077557012703231,
+                -0.4537858366346077,
+                0,
+                -0.018740131470272273,
+                0.48305196118673077,
+                -0.8753908362683188,
+                0,
+                0.08612874754730468,
+                0.844883014408485,
+                0.3360706445481693,
+                1
+              ]
+            },
+            "FootL": {
+              "position": [
+                -3.348589316942707e-8,
+                0.3520512580871582,
+                1.089453238733995e-8
+              ],
+              "quaternion": [
+                -0.586162375615831,
+                -0.08165497984323598,
+                0.13260430130036213,
+                0.7950863033830753
+              ],
+              "scale": [
+                0.9999998807907104,
+                1,
+                1
+              ],
+              "worldMatrix": [
+                0.9972199881285461,
+                0.06150998245671784,
+                0.04184917632393399,
+                0,
+                0.015707626337766054,
+                -0.7239016456806725,
+                0.6897239462741989,
+                0,
+                0.07272205795635388,
+                -0.6871548539942828,
+                -0.7228615737576667,
+                0,
+                0.218608530597317,
+                0.5605115974962418,
+                0.1763147547417847,
+                1
+              ]
+            },
+            "Muzzle": {
+              "position": [
+                -3.725290298461914e-9,
+                0.4269997477531433,
+                -5.960464477539063e-8
+              ],
+              "quaternion": [
+                6.516866335459781e-8,
+                0.33221733570098877,
+                5.439192563017059e-8,
+                0.9432028532028198
+              ],
+              "scale": [
+                1.0000001192092896,
+                1.000000238418579,
+                1.000000238418579
+              ],
+              "worldMatrix": [
+                0.9385014855254111,
+                -0.1905406935352032,
+                0.2879389315216662,
+                0,
+                -0.27534735563955715,
+                -0.9161848978950629,
+                0.2911852948269681,
+                0,
+                0.20832253289434177,
+                -0.3525609705363967,
+                -0.912306076563003,
+                0,
+                -0.46515345469104824,
+                0.6643238925642064,
+                0.11510408639328198,
+                1
+              ]
+            }
+          },
+          "effect": {
+            "Fit_MuzzleMount": {
+              "position": [
+                0,
+                0.0020000487565994263,
+                0
+              ],
+              "quaternion": [
+                -0.697801947593689,
+                -0.11433462798595428,
+                -0.11433462798595428,
+                0.697801947593689
+              ],
+              "scale": [
+                0.766130268573761,
+                0.766130268573761,
+                0.7661303281784058
+              ],
+              "matrixWorld": [
+                0.7323515209512677,
+                -0.22454571404804574,
+                -0.013991899436298999,
+                0,
+                0.078203627393517,
+                0.2093972109766401,
+                0.7327977252017817,
+                0,
+                -0.21095193416509617,
+                -0.7019170064617105,
+                0.22308582135413382,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": false
+            },
+            "UnitK_MuzzleVFX": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                0.6599999666213989,
+                0.6599999070167542,
+                0.4300000071525574
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Beveled_rectangular_halo": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Core_pulse": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_1": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_2": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_3": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_4": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_5": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_6": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Ray_rim": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            }
+          }
+        },
+        "guidesVisible": false,
+        "guideBuffers": [
+          [
+            -0.46515345573425293,
+            0.6643238663673401,
+            0.11510408669710159,
+            -1.015848159790039,
+            -1.1680461168289185,
+            0.6974747180938721
+          ],
+          [
+            -0.46515345573425293,
+            0.6643238663673401,
+            0.11510408669710159,
+            -1.015848159790039,
+            -1.1680461168289185,
+            0.6974747180938721
+          ]
+        ],
+        "viewport": {
+          "width": 610,
+          "height": 360,
+          "devicePixelRatio": 1,
+          "renderPixelRatio": 1
+        },
+        "guideNdc": [
+          [
+            -0.01833452132302043,
+            -0.5076882359955595,
+            0.894333238334911
+          ],
+          [
+            0.9459481014357896,
+            22.69139683747123,
+            1.4601158064004063
+          ],
+          [
+            -0.01833452132302043,
+            -0.5076882359955595,
+            0.894333238334911
+          ],
+          [
+            0.9459481014357896,
+            22.69139683747123,
+            1.4601158064004063
+          ]
+        ],
+        "camera": {
+          "fov": 40,
+          "target": [
+            -0.4129446496179996,
+            0.8544988320500286,
+            0.05877141638468396
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "near": 0.05,
+          "far": 40,
+          "position": [
+            -0.996277982951333,
+            0.6461654987166953,
+            0.8921047497180173
+          ],
+          "quaternion": [
+            0.09617062864329572,
+            -0.29910705981937186,
+            0.030315120100214955,
+            0.9488767941339243
+          ]
+        }
+      },
+      {
+        "variant": "CANDIDATE74_T080",
+        "receipt": {
+          "state": "active",
+          "baseClip": "Run",
+          "paused": false,
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shot": {
+            "active": false,
+            "ageSeconds": 0,
+            "weight": 0,
+            "durationSeconds": 0.6000000238418579,
+            "triggerCount": 0
+          },
+          "carry": {
+            "active": false,
+            "ageSeconds": 0,
+            "durationSeconds": 0.08,
+            "weight": 0,
+            "triggerCount": 0,
+            "nativeLocalQuaternions": [
+              [
+                -0.9324757170257398,
+                0.27641477887294297,
+                0.180568865772531,
+                0.1465566213018927
+              ],
+              [
+                -0.37141161807650735,
+                0.07878817844171805,
+                -0.003720255285361108,
+                0.9251118863888497
+              ]
+            ],
+            "capturedLocalQuaternions": null
+          },
+          "velocity": {
+            "method": "integrated-taper3",
+            "timeSemantics": "AUTHORED_UNPAUSED_TIME",
+            "requestedSampleSeconds": 0.00006510416666666667,
+            "boundaryEpsilonSeconds": 1e-12,
+            "capturedAngularVelocities": null,
+            "lastEstimate": null,
+            "maxCurrentSamplerComponentResidual": 0,
+            "sourceSamplerCount": 4
+          },
+          "burst": {
+            "visible": false,
+            "timeSeconds": 0,
+            "durationSeconds": 0.20000000298023224,
+            "triggerCount": 0
+          },
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "markers": {
+            "Muzzle": [
+              -0.46515345469104824,
+              0.6643238925642064,
+              0.11510408639328198
+            ],
+            "Pelvis": [
+              0.016128168172805168,
+              0.7665677411789082,
+              0
+            ],
+            "FootL": [
+              0.218608530597317,
+              0.5605115974962418,
+              0.1763147547417847
+            ],
+            "FootR": [
+              -0.20125784194194163,
+              0.15584015187527922,
+              -0.20951270275879808
+            ]
+          },
+          "characterRootMatrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "muzzleWorldMatrix": [
+            0.9385014855254111,
+            -0.1905406935352032,
+            0.2879389315216662,
+            0,
+            -0.27534735563955715,
+            -0.9161848978950629,
+            0.2911852948269681,
+            0,
+            0.20832253289434177,
+            -0.3525609705363967,
+            -0.912306076563003,
+            0,
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198,
+            1
+          ],
+          "effect": {
+            "mountWorldMatrix": [
+              0.7323515209512677,
+              -0.22454571404804574,
+              -0.013991899436298999,
+              0,
+              0.078203627393517,
+              0.2093972109766401,
+              0.7327977252017817,
+              0,
+              -0.21095193416509617,
+              -0.7019170064617105,
+              0.22308582135413382,
+              0,
+              -0.46570416282732807,
+              0.6624914780983563,
+              0.1156864711801407,
+              1
+            ],
+            "forwardOffsetM": 0.002000048565906869,
+            "lateralOffsetM": 1.3682442410328556e-17,
+            "axisDot": 0.9999999999999976
+          },
+          "resources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        },
+        "aim": {
+          "actualMuzzleM": [
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198
+          ],
+          "nativeMuzzleM": [
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198
+          ],
+          "actualForward": [
+            -0.2753473818922583,
+            -0.9161849852477388,
+            0.29118532258972074
+          ],
+          "nativeForward": [
+            -0.2753473818922583,
+            -0.9161849852477388,
+            0.29118532258972074
+          ],
+          "actualTipM": [
+            -1.0158482184755648,
+            -1.1680460779312711,
+            0.6974747315727234
+          ],
+          "nativeTipM": [
+            -1.0158482184755648,
+            -1.1680460779312711,
+            0.6974747315727234
+          ],
+          "socketSeparationM": 0,
+          "angleRadians": 0,
+          "tipSeparationM": 0,
+          "guideLengthM": 2,
+          "reference": "same-time-native-masked-incoming",
+          "actualWorldMatrix": [
+            0.9385014855254111,
+            -0.1905406935352032,
+            0.2879389315216662,
+            0,
+            -0.27534735563955715,
+            -0.9161848978950629,
+            0.2911852948269681,
+            0,
+            0.20832253289434177,
+            -0.3525609705363967,
+            -0.912306076563003,
+            0,
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198,
+            1
+          ],
+          "nativeWorldMatrix": [
+            0.9385014855254111,
+            -0.1905406935352032,
+            0.2879389315216662,
+            0,
+            -0.27534735563955715,
+            -0.9161848978950629,
+            0.2911852948269681,
+            0,
+            0.20832253289434177,
+            -0.3525609705363967,
+            -0.912306076563003,
+            0,
+            -0.46515345469104824,
+            0.6643238925642064,
+            0.11510408639328198,
+            1
+          ],
+          "prefixWorldMatrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "lineage": [
+            {
+              "name": "Scene",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "nativeQuaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "Unit-K",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "nativeQuaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "Unit-K_Rig",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "nativeQuaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "Pelvis",
+              "position": [
+                0.016128168172805168,
+                0.7665677411789082,
+                0
+              ],
+              "quaternion": [
+                0.04320135431271715,
+                0.01504078467966382,
+                -0.025511913304456946,
+                0.9986273536087971
+              ],
+              "nativeQuaternion": [
+                0.04320135431271715,
+                0.01504078467966382,
+                -0.025511913304456946,
+                0.9986273536087971
+              ],
+              "scale": [
+                0.9999999403953552,
+                1,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "Spine",
+              "position": [
+                7.405132063098563e-11,
+                0.13999991118907928,
+                3.798049874603748e-9
+              ],
+              "quaternion": [
+                0.07740896223062413,
+                -0.026890773700978296,
+                0.03531469814401401,
+                0.9960108569526268
+              ],
+              "nativeQuaternion": [
+                0.07740896223062413,
+                -0.026890773700978296,
+                0.03531469814401401,
+                0.9960108569526268
+              ],
+              "scale": [
+                1,
+                0.9999999403953552,
+                1
+              ],
+              "replaced": false
+            },
+            {
+              "name": "ArmR",
+              "position": [
+                -0.23000003397464752,
+                0.3450000286102295,
+                -0.00300000817514956
+              ],
+              "quaternion": [
+                -0.9324757170257398,
+                0.27641477887294297,
+                0.180568865772531,
+                0.1465566213018927
+              ],
+              "nativeQuaternion": [
+                -0.9324757170257398,
+                0.27641477887294297,
+                0.180568865772531,
+                0.1465566213018927
+              ],
+              "scale": [
+                0.9999996423721313,
+                0.9999998211860657,
+                1
+              ],
+              "replaced": true
+            },
+            {
+              "name": "ForearmR",
+              "position": [
+                6.587752920950152e-8,
+                0.24595534801483154,
+                -2.4457126102106486e-8
+              ],
+              "quaternion": [
+                -0.37141161807650735,
+                0.07878817844171805,
+                -0.003720255285361108,
+                0.9251118863888497
+              ],
+              "nativeQuaternion": [
+                -0.37141161807650735,
+                0.07878817844171805,
+                -0.003720255285361108,
+                0.9251118863888497
+              ],
+              "scale": [
+                1,
+                0.9999997019767761,
+                0.9999998211860657
+              ],
+              "replaced": true
+            },
+            {
+              "name": "Muzzle",
+              "position": [
+                -3.725290298461914e-9,
+                0.4269997477531433,
+                -5.960464477539063e-8
+              ],
+              "quaternion": [
+                6.516866335459781e-8,
+                0.33221733570098877,
+                5.439192563017059e-8,
+                0.9432028532028198
+              ],
+              "nativeQuaternion": [
+                6.516866335459781e-8,
+                0.33221733570098877,
+                5.439192563017059e-8,
+                0.9432028532028198
+              ],
+              "scale": [
+                1.0000001192092896,
+                1.000000238418579,
+                1.000000238418579
+              ],
+              "replaced": false
+            }
+          ],
+          "sourceClock": {
+            "characterMixerTime": 0,
+            "shotAgeSeconds": 0,
+            "shotWeight": 0,
+            "carryAgeSeconds": 0
+          },
+          "helperRigCount": 1,
+          "helperTotalMixers": 2,
+          "referenceRigCount": 0,
+          "referenceMixerCount": 0
+        },
+        "raw": {
+          "characterMatrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "nodes": {
+            "Pelvis": {
+              "position": [
+                0.016128168172805168,
+                0.7665677411789082,
+                0
+              ],
+              "quaternion": [
+                0.04320135431271715,
+                0.01504078467966382,
+                -0.025511913304456946,
+                0.9986273536087971
+              ],
+              "scale": [
+                0.9999999403953552,
+                1,
+                1
+              ],
+              "worldMatrix": [
+                0.9982457746514434,
+                -0.0496542214416565,
+                -0.03224457449150065,
+                0,
+                0.052253353473628694,
+                0.9949655705301859,
+                0.08551666986969227,
+                0,
+                0.027835979589982504,
+                -0.08705154664880661,
+                0.9958148355635341,
+                0,
+                0.016128168172805168,
+                0.7665677411789082,
+                0,
+                1
+              ]
+            },
+            "Spine": {
+              "position": [
+                7.405132063098563e-11,
+                0.13999991118907928,
+                3.798049874603748e-9
+              ],
+              "quaternion": [
+                0.07740896223062413,
+                -0.026890773700978296,
+                0.03531469814401401,
+                0.9960108569526268
+              ],
+              "scale": [
+                1,
+                0.9999999403953552,
+                1
+              ],
+              "worldMatrix": [
+                0.999413843569372,
+                0.011253679113933948,
+                0.03232964524418992,
+                0,
+                -0.018643859723262768,
+                0.971001587589334,
+                0.23834471743306174,
+                0,
+                -0.028709879604327714,
+                -0.2388077881349953,
+                0.9706423561399391,
+                0,
+                0.02344363319808861,
+                0.9058628323550229,
+                0.011972329966709386,
+                1
+              ]
+            },
+            "Helmet": {
+              "position": [
+                -9.313225746154785e-10,
+                0.4719999432563782,
+                0.00599998515099287
+              ],
+              "quaternion": [
+                -0.08810885958981413,
+                0.014129632993413365,
+                -0.007062161758518146,
+                0.9959855964532707
+              ],
+              "scale": [
+                1,
+                1,
+                0.9999999403953552
+              ],
+              "worldMatrix": [
+                0.9999961250917193,
+                0.0015949406380626231,
+                0.002255531525526544,
+                0,
+                -0.0017369748137120314,
+                0.9979198091340193,
+                0.06444317171670833,
+                0,
+                -0.0021480526088579616,
+                -0.06444686400436894,
+                0.9979187668894525,
+                0,
+                0.014471472684539275,
+                1.3627426834058094,
+                0.13029486276422705,
+                1
+              ]
+            },
+            "ArmR": {
+              "position": [
+                -0.23000003397464752,
+                0.3450000286102295,
+                -0.00300000817514956
+              ],
+              "quaternion": [
+                -0.9324757170257398,
+                0.27641477887294297,
+                0.180568865772531,
+                0.1465566213018927
+              ],
+              "scale": [
+                0.9999996423721313,
+                0.9999998211860657,
+                1
+              ],
+              "worldMatrix": [
+                0.802139219094235,
+                -0.34059141579838004,
+                -0.49047870485367595,
+                0,
+                -0.5481189041964257,
+                -0.7458749885971895,
+                -0.3784651767404533,
+                0,
+                -0.23693389885641108,
+                0.5724227341241184,
+                -0.7849807083451077,
+                0,
+                -0.2127675870420102,
+                1.2389864865920712,
+                0.08385350979209452,
+                1
+              ]
+            },
+            "ForearmR": {
+              "position": [
+                6.587752920950152e-8,
+                0.24595534801483154,
+                -2.4457126102106486e-8
+              ],
+              "quaternion": [
+                -0.37141161807650735,
+                0.07878817844171805,
+                -0.003720255285361108,
+                0.9251118863888497
+              ],
+              "scale": [
+                1,
+                0.9999997019767761,
+                0.9999998211860657
+              ],
+              "worldMatrix": [
+                0.8618946941354213,
+                -0.36943003397405255,
+                -0.34735886076558575,
+                0,
+                -0.275347171140356,
+                -0.9161846766601409,
+                0.29118534659815787,
+                0,
+                -0.42581767813467997,
+                -0.15532669579680147,
+                -0.8913767711547135,
+                0,
+                -0.34758030423947817,
+                1.055534507758955,
+                -0.009232037577751442,
+                1
+              ]
+            },
+            "ArmL": {
+              "position": [
+                0.23000003397464752,
+                0.3449999988079071,
+                -0.003000043099746108
+              ],
+              "quaternion": [
+                -0.9367685200958811,
+                -0.3071499439556083,
+                -0.16739067080621498,
+                0.010201717715183961
+              ],
+              "scale": [
+                0.9999997615814209,
+                0.9999999403953552,
+                1
+              ],
+              "worldMatrix": [
+                0.7349869003405,
+                0.48756297995105863,
+                0.47124946000793266,
+                0,
+                0.5912515728924999,
+                -0.8010661485270333,
+                -0.09335189230187978,
+                0,
+                0.3319871237941704,
+                0.3472395242980253,
+                -0.8770458828656142,
+                0,
+                0.24696285046767832,
+                1.2441631591513236,
+                0.09872510779867968,
+                1
+              ]
+            },
+            "ForearmL": {
+              "position": [
+                5.828288607290233e-8,
+                0.245955228805542,
+                1.4764796496535837e-8
+              ],
+              "quaternion": [
+                -0.5351691736310343,
+                -0.2314991246139555,
+                -0.05973440576492102,
+                0.8102061141226077
+              ],
+              "scale": [
+                1,
+                1,
+                1.000000238418579
+              ],
+              "worldMatrix": [
+                0.8859973219046875,
+                0.4633323370328157,
+                0.018205363910873018,
+                0,
+                0.22289979423925183,
+                -0.4600068676564637,
+                0.8594821299814568,
+                0,
+                0.40660069906436624,
+                -0.7574411326570485,
+                -0.5108417679961692,
+                0,
+                0.3923843140989698,
+                1.0471367848454813,
+                0.07576473628451513,
+                1
+              ]
+            },
+            "ThighR": {
+              "position": [
+                -0.11500001698732376,
+                -0.01000012457370758,
+                -0.007999994792044163
+              ],
+              "quaternion": [
+                0.9923457114755181,
+                -0.06472707820652285,
+                -0.05220616386492097,
+                0.09129584590647605
+              ],
+              "scale": [
+                0.9999912977218628,
+                0.9999997019767761,
+                0.9999997615814209
+              ],
+              "worldMatrix": [
+                0.9746654702813442,
+                -0.17827605043643455,
+                -0.13500870770618584,
+                0,
+                -0.16443480446873454,
+                -0.9804985015443396,
+                0.10762605675612186,
+                0,
+                -0.15156430302992235,
+                -0.08270000149550358,
+                -0.9849815103902653,
+                0,
+                -0.09941534060551654,
+                0.763024609756169,
+                -0.005113564235902535,
+                1
+              ]
+            },
+            "ShinR": {
+              "position": [
+                3.092279499128381e-8,
+                0.36354365944862366,
+                8.769669435082506e-9
+              ],
+              "quaternion": [
+                0.4184903134404615,
+                0.0033142666118107984,
+                -0.05578172950214032,
+                0.9065005976126167
+              ],
+              "scale": [
+                0.9999999403953552,
+                0.9999997615814209,
+                0.9999997615814209
+              ],
+              "worldMatrix": [
+                0.9927389802488737,
+                -0.07636440991729396,
+                -0.09284590569207983,
+                0,
+                -0.11948061453631917,
+                -0.7121988216441767,
+                -0.6917341697108939,
+                0,
+                -0.013300324193213878,
+                0.6978107445078667,
+                -0.7161580422620492,
+                0,
+                -0.1591945423525875,
+                0.4065705901828024,
+                0.03401319347643443,
+                1
+              ]
+            },
+            "FootR": {
+              "position": [
+                -1.8991987982275305e-9,
+                0.3520512282848358,
+                4.512726548000501e-8
+              ],
+              "quaternion": [
+                -0.7806746869304574,
+                0.034239031103735586,
+                0.0016391440293819497,
+                0.6239967969549151
+              ],
+              "scale": [
+                1,
+                0.9999998211860657,
+                0.9999999403953552
+              ],
+              "worldMatrix": [
+                0.9971513212308907,
+                -0.07117176398550562,
+                -0.02462893393787538,
+                0,
+                -0.015989342538341826,
+                -0.5196355844168514,
+                0.8542375949832877,
+                0,
+                -0.07359878441500226,
+                -0.8514174633822063,
+                -0.5192976409494423,
+                0,
+                -0.20125784194194163,
+                0.15584015187527922,
+                -0.20951270275879808,
+                1
+              ]
+            },
+            "ThighL": {
+              "position": [
+                0.11499999463558197,
+                -0.01000012457370758,
+                -0.007999995723366737
+              ],
+              "quaternion": [
+                0.5646643651154866,
+                0.034933730098696235,
+                0.1251955110689332,
+                0.8150213989595942
+              ],
+              "scale": [
+                0.9999914169311523,
+                0.9999997019767761,
+                0.9999997615814209
+              ],
+              "worldMatrix": [
+                0.979583676428098,
+                0.18697068210990112,
+                0.07375980050369162,
+                0,
+                -0.12117528707499277,
+                0.256582350870155,
+                0.9588959578708718,
+                0,
+                0.16036133815539813,
+                -0.9482649435715429,
+                0.274002493403234,
+                0,
+                0.13018119914090767,
+                0.7516041383285348,
+                -0.01252981767114817,
+                1
+              ]
+            },
+            "ShinL": {
+              "position": [
+                4.641950823724983e-8,
+                0.3635435700416565,
+                -3.749844434963734e-9
+              ],
+              "quaternion": [
+                0.9181215819245111,
+                0.0866935824261439,
+                -0.03236126316748819,
+                0.3853436678304969
+              ],
+              "scale": [
+                0.9999998807907104,
+                0.9999999403953552,
+                1
+              ],
+              "worldMatrix": [
+                0.9262958664187664,
+                0.33792069962497107,
+                0.1666392310221412,
+                0,
+                0.37630831087450156,
+                -0.8077557012703231,
+                -0.4537858366346077,
+                0,
+                -0.018740131470272273,
+                0.48305196118673077,
+                -0.8753908362683188,
+                0,
+                0.08612874754730468,
+                0.844883014408485,
+                0.3360706445481693,
+                1
+              ]
+            },
+            "FootL": {
+              "position": [
+                -3.348589316942707e-8,
+                0.3520512580871582,
+                1.089453238733995e-8
+              ],
+              "quaternion": [
+                -0.586162375615831,
+                -0.08165497984323598,
+                0.13260430130036213,
+                0.7950863033830753
+              ],
+              "scale": [
+                0.9999998807907104,
+                1,
+                1
+              ],
+              "worldMatrix": [
+                0.9972199881285461,
+                0.06150998245671784,
+                0.04184917632393399,
+                0,
+                0.015707626337766054,
+                -0.7239016456806725,
+                0.6897239462741989,
+                0,
+                0.07272205795635388,
+                -0.6871548539942828,
+                -0.7228615737576667,
+                0,
+                0.218608530597317,
+                0.5605115974962418,
+                0.1763147547417847,
+                1
+              ]
+            },
+            "Muzzle": {
+              "position": [
+                -3.725290298461914e-9,
+                0.4269997477531433,
+                -5.960464477539063e-8
+              ],
+              "quaternion": [
+                6.516866335459781e-8,
+                0.33221733570098877,
+                5.439192563017059e-8,
+                0.9432028532028198
+              ],
+              "scale": [
+                1.0000001192092896,
+                1.000000238418579,
+                1.000000238418579
+              ],
+              "worldMatrix": [
+                0.9385014855254111,
+                -0.1905406935352032,
+                0.2879389315216662,
+                0,
+                -0.27534735563955715,
+                -0.9161848978950629,
+                0.2911852948269681,
+                0,
+                0.20832253289434177,
+                -0.3525609705363967,
+                -0.912306076563003,
+                0,
+                -0.46515345469104824,
+                0.6643238925642064,
+                0.11510408639328198,
+                1
+              ]
+            }
+          },
+          "effect": {
+            "Fit_MuzzleMount": {
+              "position": [
+                0,
+                0.0020000487565994263,
+                0
+              ],
+              "quaternion": [
+                -0.697801947593689,
+                -0.11433462798595428,
+                -0.11433462798595428,
+                0.697801947593689
+              ],
+              "scale": [
+                0.766130268573761,
+                0.766130268573761,
+                0.7661303281784058
+              ],
+              "matrixWorld": [
+                0.7323515209512677,
+                -0.22454571404804574,
+                -0.013991899436298999,
+                0,
+                0.078203627393517,
+                0.2093972109766401,
+                0.7327977252017817,
+                0,
+                -0.21095193416509617,
+                -0.7019170064617105,
+                0.22308582135413382,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": false
+            },
+            "UnitK_MuzzleVFX": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                0.6599999666213989,
+                0.6599999070167542,
+                0.4300000071525574
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Beveled_rectangular_halo": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Core_pulse": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_1": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_2": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_3": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_4": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_5": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Plasma_shard_6": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            },
+            "Ray_rim": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "matrixWorld": [
+                0.48335197938296737,
+                -0.14820016377668838,
+                -0.00923465316092731,
+                0,
+                0.051614386808094104,
+                0.1382021397741501,
+                0.48364643049526485,
+                0,
+                -0.09070933319983716,
+                -0.3018243177990372,
+                0.09592690477791169,
+                0,
+                -0.46570416282732807,
+                0.6624914780983563,
+                0.1156864711801407,
+                1
+              ],
+              "visible": true
+            }
+          }
+        },
+        "guidesVisible": false,
+        "guideBuffers": [
+          [
+            -0.46515345573425293,
+            0.6643238663673401,
+            0.11510408669710159,
+            -1.015848159790039,
+            -1.1680461168289185,
+            0.6974747180938721
+          ],
+          [
+            -0.46515345573425293,
+            0.6643238663673401,
+            0.11510408669710159,
+            -1.015848159790039,
+            -1.1680461168289185,
+            0.6974747180938721
+          ]
+        ],
+        "viewport": {
+          "width": 610,
+          "height": 360,
+          "devicePixelRatio": 1,
+          "renderPixelRatio": 1
+        },
+        "guideNdc": [
+          [
+            -0.01833452132302043,
+            -0.5076882359955595,
+            0.894333238334911
+          ],
+          [
+            0.9459481014357896,
+            22.69139683747123,
+            1.4601158064004063
+          ],
+          [
+            -0.01833452132302043,
+            -0.5076882359955595,
+            0.894333238334911
+          ],
+          [
+            0.9459481014357896,
+            22.69139683747123,
+            1.4601158064004063
+          ]
+        ],
+        "camera": {
+          "fov": 40,
+          "target": [
+            -0.4129446496179996,
+            0.8544988320500286,
+            0.05877141638468396
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "near": 0.05,
+          "far": 40,
+          "position": [
+            -0.996277982951333,
+            0.6461654987166953,
+            0.8921047497180173
+          ],
+          "quaternion": [
+            0.09617062864329572,
+            -0.29910705981937186,
+            0.030315120100214955,
+            0.9488767941339243
+          ]
+        }
+      }
+    ],
+    "resources": {
+      "liveMixers": 4,
+      "liveCharacterRigs": 2,
+      "retiredPairs": 5,
+      "lastRetired": [
+        {
+          "characterRigCount": 0,
+          "characterMixerCount": 0,
+          "effectMixerCount": 0,
+          "totalMixerCount": 0,
+          "mountCount": 0,
+          "rootChildCount": 0,
+          "characterActionCount": 0
+        },
+        {
+          "characterRigCount": 0,
+          "characterMixerCount": 0,
+          "effectMixerCount": 0,
+          "totalMixerCount": 0,
+          "mountCount": 0,
+          "rootChildCount": 0,
+          "characterActionCount": 0
+        }
+      ],
+      "materialIsolation": true,
+      "sourceUnchanged": true,
+      "retainedPanelTemplates": 4,
+      "guidePrimitives": 12,
+      "renderers": 2
+    }
+  },
+  "limits": [
+    "No profile winner or art/motion/G1 acceptance",
+    "Guide 2m is not range/target/miss/hit",
+    "Four live mixers total: two character plus two FX",
+    "Transport pause freezes viewing; fixture pause holds character only",
+    "No network submission or persistent notes",
+    "View/zoom changes camera only; fixed shared source-frame0 anchors, detail/zoom crops intentional"
+  ]
+}

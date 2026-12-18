@@ -1,0 +1,86 @@
+{
+  "story": "ST-22-84",
+  "status": "PASS_ONE_CASE_ZERO_TANGENT_COUNTERFACTUAL_DIAGNOSTIC_ART_DRAFT",
+  "baseCommit": "3a2818527f14241f6f43ef73bf28d32927e43a24",
+  "predeclarationCommit": "9db491f4c78fcc3b88db34316be3ffac9355b7ff",
+  "planImmutable": true,
+  "OWR": {
+    "root": "root",
+    "worker": "tangent_worker84",
+    "methodReviewer": "tangent_method_reviewer84",
+    "freshRuntimeReviewer": "tangent_runtime_reviewer84"
+  },
+  "methodReviewRuntimeApproval": false,
+  "methodShaList": "8803ac81634e53992898bdcd8325afe65b084f9e0b6b37c313e0109521e742b5",
+  "staticProofShaList": "a2c9644f2c865f353b86035e57c6f234c51ed5cfe0db8922b2c36977705afe86",
+  "workerFiles": 13,
+  "workerBytes": 428080,
+  "workerShaList": "e96d406d0622cfdb8751688d046883291ff8b95c64bdc1938b794ddd2aea7b30",
+  "reviewerFiles": 15,
+  "reviewerBytes": 131405,
+  "reviewerShaList": "bc8d09eac96c782401f4e441666bbae03c62dae698ca7433925e916bcbc3a61b",
+  "completedIndependentRuntimeReviewers": 1,
+  "parentIsAdditionalIndependentReviewer": false,
+  "rowId": "Shoot::mid-02",
+  "seconds": 0.08823529879252116,
+  "vertices": 6832,
+  "vertexMetricSummary": [
+    {
+      "name": "baseline_B0_minus_N",
+      "maxDistanceMeters": 0.04015768275001159,
+      "rmsMeters": 0.005198420147710051
+    },
+    {
+      "name": "interventionResidual_B1_minus_N",
+      "maxDistanceMeters": 2.799628085685146e-07,
+      "rmsMeters": 1.0779564288192081e-07
+    },
+    {
+      "name": "response_B1_minus_B0",
+      "maxDistanceMeters": 0.04015765131062678,
+      "rmsMeters": 0.005198414813074639
+    },
+    {
+      "name": "rollback_B2_minus_B0",
+      "maxDistanceMeters": 0.0,
+      "rmsMeters": 0.0
+    }
+  ],
+  "originalKeysAnd122CurvesUnchanged": true,
+  "all11OriginalActionsUnchanged": true,
+  "exactRollback": true,
+  "ownedCopyRemovedAndOpeningStateRestored": true,
+  "sourceZeroTangentsOnly": true,
+  "nonzeroOrFullCurveVerified": false,
+  "persistedRepairOrCandidate": false,
+  "sourceModelAnimationVfxRuntimeChanged": false,
+  "protectedOtherTrackedFiles": 3515,
+  "parentStableWorkerReportsExact": 5,
+  "canvas": {
+    "boards": 3,
+    "assets": 128,
+    "motionNodes": 199,
+    "newQaFileNodes": 1,
+    "newMedia": 0
+  },
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchase": false,
+  "CI": "NOT_ASSERTED",
+  "next": "Predeclare finite Shoot samples/keys/segments for this fixed policy before Save As candidate; no source repair/export yet.",
+  "game": {
+    "tests": 895,
+    "files": 78,
+    "lint": "PASS",
+    "format": "PASS",
+    "build": "PASS",
+    "assets": "PASS",
+    "docsWarnings": 0
+  },
+  "nativeOhMyGame": {
+    "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+    "project": "PASS",
+    "preview": "PASS",
+    "canvas": "PASS"
+  }
+}

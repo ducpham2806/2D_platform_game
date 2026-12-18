@@ -1,0 +1,54 @@
+{
+  "implementationStatus": "PASS_FINITE_NATIVE_SINGLE_RIG_REVIEW",
+  "artModelStatus": "DRAFT_NOT_TRIPO_OR_ART_ACCEPTANCE",
+  "baseCommit": "b029e51903545ef67c6143e0ac0766ce8b03472c",
+  "characterRigCount": 1,
+  "characterMixerCount": 1,
+  "effectMixerCount": 1,
+  "totalMixerCount": 2,
+  "workerChecks": 22,
+  "reviewerCoreChecks": 21,
+  "reviewerMediaGroups": 5,
+  "parentReproductionChecks": 22,
+  "movieFrames": 79,
+  "rawReceipts": 81,
+  "retainedImages": 8,
+  "uiModes": [
+    "pc",
+    "Pixel 7 landscape"
+  ],
+  "browserErrors": 0,
+  "sharedGeometryCount": 29,
+  "sharedMaterialCount": 18,
+  "sharedDisposeEvents": 0,
+  "nativeControlPoolAfterDispose": {
+    "total": 2,
+    "inUse": 0
+  },
+  "sourceBurstDurationSeconds": 0.20000000298023224,
+  "productionCueSeconds": 0.09,
+  "sourceHashUnchanged": true,
+  "runtimeSourcesUnchanged": true,
+  "nativeOhMyGame": "PASS",
+  "publicMcp": "NOT_RETRIED_AFTER_ST64_APP_COULD_NOT_START",
+  "catalog": "UNAVAILABLE_NOT_VERIFIED",
+  "unverified": [
+    "ST55-63 advanced motion equivalence",
+    "target aim/contact/art acceptance",
+    "gameplay fire/cadence/controller policy",
+    "production model/rig/VFX replacement",
+    "GPU/GC/BFcache/performance",
+    "real-device/human/G1 acceptance",
+    "new Tripo/login/credits/jobs"
+  ],
+  "independentRaw": {
+    "rows": 81,
+    "characterNodes": 444,
+    "sampledVertices": 508868,
+    "maxNodeResidual": 1.3322676295501878e-15,
+    "maxMountResidual": 7.771561172376096e-16,
+    "maxReceiptResidual": 0,
+    "maxBoundsResidual": 7.91033905045424e-16
+  },
+  "encodedStillMinSSIM": "See independent/media-review.json"
+}

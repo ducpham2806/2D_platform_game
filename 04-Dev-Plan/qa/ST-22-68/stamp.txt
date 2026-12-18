@@ -1,0 +1,7 @@
+ST-22-68 fresh independent finite review; Unit-K DRAFT/REVIEW ONLY
+Reviewed frozen source commit: afa36f27017df4fc88b0b66c0b7162180ab53641
+Recorded: 2026-12-10T21:02:59.089111+00:00
+Reviewer: /root/carry_audit_reviewer; Parent: Orchestrator/reproduction/integration
+Three r170 / OhMyGame beta.5.12 ae465347
+No implementation, new media capture, provider generation, purchase, runtime or G1 change
+Retained ST67 PC960x576/Pixel7landscape raw+PNG+H264; sampled encoded/image review, no physical device/perf/fullplayback/art claim

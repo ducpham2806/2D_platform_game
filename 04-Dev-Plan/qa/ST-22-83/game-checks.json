@@ -1,0 +1,27 @@
+{
+  "tests": 895,
+  "files": 78,
+  "checks": {
+    "test": {
+      "exitCode": 0,
+      "log": "checks/test.txt"
+    },
+    "lint": {
+      "exitCode": 0,
+      "log": "checks/lint.txt"
+    },
+    "format": {
+      "exitCode": 0,
+      "log": "checks/format-check.txt"
+    },
+    "build": {
+      "exitCode": 0,
+      "log": "checks/build.txt"
+    },
+    "assets": {
+      "exitCode": 0,
+      "log": "checks/assets-check.txt"
+    }
+  },
+  "scope": "Regression checks only; source/runtime unchanged, not art/G1 approval"
+}

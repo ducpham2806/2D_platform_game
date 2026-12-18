@@ -1,0 +1,42 @@
+{
+  "story": "ST-22-76",
+  "status": "PASS_FINITE_VISUAL_OBSERVATION",
+  "groups": [
+    {
+      "id": "actual-final-images-opened",
+      "status": "PASS",
+      "files": [
+        "pc-helmet-detail.png",
+        "pc-cannon-detail.png",
+        "touch-back-inspection.png"
+      ],
+      "observations": [
+        "PC Helmet frame0 shows helmet/visor and shoulder region inside shared panels; deliberate torso crop labelled",
+        "PC Cannon frame0 shows outer casing and muzzle opening, deliberately crops head/lower body; both panels same framing",
+        "Touch back frame23 full-page emulatedPixel7landscape915x412CSS shows full character in each stage and legible camera/zoom/DRAFT labels; scrolling to notes supported",
+        "No visible text/control overlap or horizontal overflow in opened final images; crops are intentional, no art/model acceptance"
+      ],
+      "limits": [
+        "No art/naturalness/target/contact/profile/runtime/G1 approval",
+        "Screenshots/frustum do not prove all-frame occlusion-free visibility",
+        "No realphone or performance acceptance"
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "app.mjs": "da1f53238e511fb582e40146274748e159449d20215e47c5c06b98669251e34d",
+    "build-review-room.mjs": "d81e4ce9906aed7dd744b19385f5f09bed9421f19af67eb58874c09236213a94",
+    "index.html": "a1ffaa1779cb02d1b22ee3ca49329fa82bf9259d8417123cdce583a0508183c6",
+    "style.css": "3f49298e261fb9b61ca3290b516bbef81ca161877a7d413ada6b2e1508f8ac87",
+    "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+    "README.md": "9747695e21ef2c6e28529eeeb48fb121341b991d1339de7788f7ae6b94367060",
+    "DELIVERABLES.json": "4a9fe41e8c6fda0716e7fdf8db0bc06e91d45a762f12a4f1cbb0652edb208193",
+    "SHA256SUMS": "265ed73ad2786d79c102eb495fb5a1befc6ba4a08f09c93ebf710044f1586f16",
+    "inspection-views.json": "4201d5cf51c136c49dfd7fc3ab94b501a24ce588a7d19e79af58581c33d66fbb"
+  },
+  "imageSha256": {
+    "pc-helmet-detail.png": "ff61a28b23983c5ef03961b87491392340ceb5c1a71470963b3279fae4938102",
+    "pc-cannon-detail.png": "4de6af916a80a91222937ec33b2ce49dbad282892bef2b1331b85f6f4b1d1d6f",
+    "touch-back-inspection.png": "10b7864484d97ccfb21583013eee3141932327ea2d20fb5ffbcb326e548a343e"
+  }
+}

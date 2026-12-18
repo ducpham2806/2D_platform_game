@@ -1,0 +1,48 @@
+{
+  "status": "SERIAL_PARENT_TECHNICAL_FALLBACK_ONLY",
+  "partialAgentCreditFailed": true,
+  "completedIndependentReview": "NOT_VERIFIED",
+  "parentIsIndependentReviewer": false,
+  "automatedTechnicalGroups": 18,
+  "outputs": [
+    {
+      "file": "action-smoke.json",
+      "sha256": "69b26e5c988f2f1a963e704af38fd19c69116f47a979ee0ad5d9b56485086d04",
+      "sameBytesAsPartial": true
+    },
+    {
+      "file": "coordinate-measurement.json",
+      "sha256": "2c208289e5405947ef6f0bca9cc4dc7f99a9334c6ff90561d7b26aab4aa0e337",
+      "sameBytesAsPartial": true
+    },
+    {
+      "file": "fresh-saved-reference-DRAFT.png",
+      "sha256": "5c33bb2f4081daf0fd6455953292aaf6526b2e8f81941c142f3d043d6aafc920",
+      "sameBytesAsPartial": false
+    },
+    {
+      "file": "input-pins.json",
+      "sha256": "e01bab553a9bda6960794743ab16aa1d7b08fc79825e68c3eefef0a72a68021b",
+      "sameBytesAsPartial": true
+    },
+    {
+      "file": "technical-report.json",
+      "sha256": "cf74bef397ea656a7155e3c35f5a5b40d6381b5de1b2b22afae1cfff57733590",
+      "sameBytesAsPartial": false
+    },
+    {
+      "file": "worker-reopen.json",
+      "sha256": "03e8c5f725bf5b7fb09d4936844ec2c232ba70e4c7484302030d9ff3fb735aec",
+      "sameBytesAsPartial": true
+    }
+  ],
+  "sourcePacketUnchanged": {
+    "sourceUnchanged": true,
+    "packetInventoryHashesUnchanged": true,
+    "blendUnchanged": true,
+    "noBytecodeCacheInPacket": true,
+    "noBlendSaved": true
+  },
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS_BYTE_EXACT",
+  "frozenSourceHead": "b44744a635945e4d2d5dbe6f6629567e4044f202",
+  "artifacts": {
+    "lifecycle-audit.json": "4680087bdb6fa94171886ed052e355940d3763162b51d8a1e4da1ced36bad544",
+    "lifecycle-trace.csv.gz": "1b8d6deee3274a02eb38a1d66b886906c02b8014de36f1f58faee8e2adc5d812",
+    "lifecycle-events.csv": "1e0622829dab23117f4d0ea59f597b80436fe9da776564ae216a6f07c04677d5",
+    "lifecycle-operations.json": "add60f24c996fb19c7b2cb96814d5ffe15a237d518e4c88fe74e20325ec503d9"
+  }
+}

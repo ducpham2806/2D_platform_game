@@ -1,0 +1,38 @@
+{
+  "THREE-LICENSE.txt": {
+    "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+    "bytes": 1081
+  },
+  "assets/concept.png": {
+    "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+    "bytes": 1937387
+  },
+  "assets/fit.glb": {
+    "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "bytes": 441936
+  },
+  "assets/index-BPdov_64.css": {
+    "sha256": "3f49298e261fb9b61ca3290b516bbef81ca161877a7d413ada6b2e1508f8ac87",
+    "bytes": 4309
+  },
+  "assets/index-CkCSLljw.js": {
+    "sha256": "13b78a2a3398a401d686d1f37d67f850c5a2e6561457413c69937e944bf0a7d8",
+    "bytes": 1300747
+  },
+  "assets/model.glb": {
+    "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "bytes": 891460
+  },
+  "index.html": {
+    "sha256": "aef291d5810cc6f837b8f89d6c149387dacc0115cd429c95bfb7b05e1ab18288",
+    "bytes": 4399
+  },
+  "inspection-views.json": {
+    "sha256": "4201d5cf51c136c49dfd7fc3ab94b501a24ce588a7d19e79af58581c33d66fbb",
+    "bytes": 5551
+  },
+  "provenance.json": {
+    "sha256": "5c51c318aaecb467d468c33979bde32b554194f19e4e647dd30c3a2cb8e578f1",
+    "bytes": 11513
+  }
+}

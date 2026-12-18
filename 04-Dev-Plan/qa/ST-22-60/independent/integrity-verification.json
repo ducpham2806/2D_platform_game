@@ -1,0 +1,479 @@
+{
+  "status": "PASS_RAW_DENSE_PROTECTED_MATRIX_AND_CANDIDATE_ARC_AGGREGATES",
+  "profiles": 55,
+  "samples": 18809,
+  "maxProtectedMatrixGap": 0,
+  "maxCandidateMuzzleDeviationM": 0.345121197940734,
+  "minPredictionNativeUnitDot": 0.9127674691209035,
+  "maxDeviationValueResidualM": 8.765210779415611e-14,
+  "maxDotResidual": 1.7430501486614958e-14,
+  "profilesData": [
+    {
+      "profileId": "grid-00",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-01",
+      "samples": 306,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-02",
+      "samples": 306,
+      "maxMuzzleDeviationM": 0.005057600417519199,
+      "deviationWitness": {
+        "timeSeconds": 0.4625,
+        "activeId": "B",
+        "deviationM": 0.005057600417519199
+      },
+      "minPredictionNativeUnitDot": 0.9391818918457043
+    },
+    {
+      "profileId": "grid-03",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-04",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0.010144831219284237,
+      "deviationWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010144831219284237
+      },
+      "minPredictionNativeUnitDot": 0.9391818918457043
+    },
+    {
+      "profileId": "grid-05",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-06",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-07",
+      "samples": 373,
+      "maxMuzzleDeviationM": 7.822937422276162e-15,
+      "deviationWitness": {
+        "timeSeconds": 0.7416666666666667,
+        "activeId": "B",
+        "deviationM": 7.822937422276162e-15
+      },
+      "minPredictionNativeUnitDot": 0.9434437089053054
+    },
+    {
+      "profileId": "grid-08",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-09",
+      "samples": 373,
+      "maxMuzzleDeviationM": 1.616585372808217e-14,
+      "deviationWitness": {
+        "timeSeconds": 0.7666666666666667,
+        "activeId": "B",
+        "deviationM": 1.616585372808217e-14
+      },
+      "minPredictionNativeUnitDot": 0.9434437089053054
+    },
+    {
+      "profileId": "grid-10",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-11",
+      "samples": 306,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-12",
+      "samples": 306,
+      "maxMuzzleDeviationM": 0.005038309117195528,
+      "deviationWitness": {
+        "timeSeconds": 0.4625,
+        "activeId": "B",
+        "deviationM": 0.005038309117195528
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217
+    },
+    {
+      "profileId": "grid-13",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-14",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0.010141044104422256,
+      "deviationWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010141044104422256
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217
+    },
+    {
+      "profileId": "grid-15",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-16",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-17",
+      "samples": 373,
+      "maxMuzzleDeviationM": 7.82155863606939e-15,
+      "deviationWitness": {
+        "timeSeconds": 0.7416666666666667,
+        "activeId": "B",
+        "deviationM": 7.82155863606939e-15
+      },
+      "minPredictionNativeUnitDot": 0.9425606195477574
+    },
+    {
+      "profileId": "grid-18",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-19",
+      "samples": 373,
+      "maxMuzzleDeviationM": 1.598229574898881e-14,
+      "deviationWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.598229574898881e-14
+      },
+      "minPredictionNativeUnitDot": 0.9425606195477574
+    },
+    {
+      "profileId": "grid-20",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-21",
+      "samples": 306,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-22",
+      "samples": 306,
+      "maxMuzzleDeviationM": 0.005057600417519199,
+      "deviationWitness": {
+        "timeSeconds": 0.4625,
+        "activeId": "B",
+        "deviationM": 0.005057600417519199
+      },
+      "minPredictionNativeUnitDot": 0.9391818918457043
+    },
+    {
+      "profileId": "grid-23",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-24",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0.010144831219284237,
+      "deviationWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010144831219284237
+      },
+      "minPredictionNativeUnitDot": 0.9391818918457043
+    },
+    {
+      "profileId": "grid-25",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-26",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-27",
+      "samples": 373,
+      "maxMuzzleDeviationM": 7.822937422276162e-15,
+      "deviationWitness": {
+        "timeSeconds": 0.7416666666666667,
+        "activeId": "B",
+        "deviationM": 7.822937422276162e-15
+      },
+      "minPredictionNativeUnitDot": 0.9434437089053054
+    },
+    {
+      "profileId": "grid-28",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-29",
+      "samples": 373,
+      "maxMuzzleDeviationM": 1.616585372808217e-14,
+      "deviationWitness": {
+        "timeSeconds": 0.7666666666666667,
+        "activeId": "B",
+        "deviationM": 1.616585372808217e-14
+      },
+      "minPredictionNativeUnitDot": 0.9434437089053054
+    },
+    {
+      "profileId": "grid-30",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-31",
+      "samples": 306,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-32",
+      "samples": 306,
+      "maxMuzzleDeviationM": 0.005038309117195528,
+      "deviationWitness": {
+        "timeSeconds": 0.4625,
+        "activeId": "B",
+        "deviationM": 0.005038309117195528
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217
+    },
+    {
+      "profileId": "grid-33",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-34",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0.010141044104422256,
+      "deviationWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "B",
+        "deviationM": 0.010141044104422256
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217
+    },
+    {
+      "profileId": "grid-35",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-36",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-37",
+      "samples": 373,
+      "maxMuzzleDeviationM": 7.82155863606939e-15,
+      "deviationWitness": {
+        "timeSeconds": 0.7416666666666667,
+        "activeId": "B",
+        "deviationM": 7.82155863606939e-15
+      },
+      "minPredictionNativeUnitDot": 0.9425606195477574
+    },
+    {
+      "profileId": "grid-38",
+      "samples": 373,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "grid-39",
+      "samples": 373,
+      "maxMuzzleDeviationM": 1.598229574898881e-14,
+      "deviationWitness": {
+        "timeSeconds": 0.7625,
+        "activeId": "B",
+        "deviationM": 1.598229574898881e-14
+      },
+      "minPredictionNativeUnitDot": 0.9425606195477574
+    },
+    {
+      "profileId": "fixture-rapid-hard-restart",
+      "samples": 280,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-rapid-pose-carry",
+      "samples": 280,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-rapid-velocity-carry",
+      "samples": 280,
+      "maxMuzzleDeviationM": 0.345121197940734,
+      "deviationWitness": {
+        "timeSeconds": 0.35,
+        "activeId": "C",
+        "deviationM": 0.345121197940734
+      },
+      "minPredictionNativeUnitDot": 0.9139998136327011
+    },
+    {
+      "profileId": "fixture-equal-hard-restart",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-equal-pose-carry",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-equal-velocity-carry",
+      "samples": 308,
+      "maxMuzzleDeviationM": 0.010141044104422256,
+      "deviationWitness": {
+        "timeSeconds": 0.4875,
+        "activeId": "C",
+        "deviationM": 0.010141044104422256
+      },
+      "minPredictionNativeUnitDot": 0.9148220844186217
+    },
+    {
+      "profileId": "fixture-gap-hard-restart",
+      "samples": 443,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-gap-pose-carry",
+      "samples": 443,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-gap-velocity-carry",
+      "samples": 443,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-end-tie-hard-restart",
+      "samples": 404,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-end-tie-pose-carry",
+      "samples": 404,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-end-tie-velocity-carry",
+      "samples": 404,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-fire-tie-hard-restart",
+      "samples": 300,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-fire-tie-pose-carry",
+      "samples": 300,
+      "maxMuzzleDeviationM": 0,
+      "deviationWitness": null,
+      "minPredictionNativeUnitDot": 1
+    },
+    {
+      "profileId": "fixture-fire-tie-velocity-carry",
+      "samples": 300,
+      "maxMuzzleDeviationM": 1.6216098555903226e-14,
+      "deviationWitness": {
+        "timeSeconds": 0.4625,
+        "activeId": "B",
+        "deviationM": 1.6216098555903226e-14
+      },
+      "minPredictionNativeUnitDot": 0.9127674691209035
+    }
+  ],
+  "auditSha256": "c94484ea84b5a6f6c1d26cf8aca35ccfd2c993d18f407044fe7667ebaadca5e1",
+  "limits": [
+    "Dense raw protected joint matrices and Muzzle arc/hemisphere aggregates only; full skin event checks remain separate actual-adapter core evidence",
+    "Observed deviation is a tradeoff, not clearance, aim or art acceptance",
+    "Finite sampled min dot is not a global guarantee against all prediction branch crossings"
+  ]
+}

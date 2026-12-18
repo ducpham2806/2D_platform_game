@@ -1,0 +1,15 @@
+ST-22-80 fresh independent finite DCC79 evidence review; imported model/art DRAFT
+Base:66b2a9c10b817dd831707f5e306aeaeb11fa3e95
+18CLI PASS/0needswork;1owncorroboration/1audit0additivegroups;1DRAFTvisualreceipt/3actualimages opened byReviewer.
+Reviewer finalconclusion/stamp in reviewer/; historical79creditblocked labels remain pinned.
+Source13files frozen0a06.../blend92ab.../GLBc036...;705oldfiles/6roots preserved. No newasset/export/model/clip/VFX/runtime.
+Parent reran2commands:5stableJSON byteidentical; report onlyPNGhash differs,RGBApair matches, no crossrenderer guarantees or secondreviewer/human approval.
+Workbench2EGL_BAD_MATCH contextprobe lines retained; no GPU/performance/overall0warnings claim.
+Source13bones/11actions/rawcurve/extras inventory is finite; fullcurve/event/C1/aim/contact/PBR/roundtrip,neutral,art/runtime/human/G1 not approved.
+a01448c70b8ee112d0df9082010d8b2915a92a54963d8ecae7dcbbaa2d52a54a  reviewer/SHA256SUMS
+f33eb4a042e15d7facdba3e7a99b2dc36124d3a1d5cf00b36d6b0d7688403a85  reviewer/run_review.py
+cd933bfb6118eba614c4c19c84ee66171a0b907918610c2173722520a3db1c14  reviewer/corroborate_saved.py
+acdc73f0ca8cc5f0ab8ea7293f9515fcd67ac09e33646cb44da6c1c471c4bfa4  reviewer/final-conclusion.json
+8fb632ffe6aa562fa1e65344a9f0b85ba74ee6ae7963777824e979505b4a33c4  reviewer/visual-receipt.json
+bbbaa57765c57818b190486ede0c57afec6d37e27990bc7efc6482c77059e31c  reviewer/run/fresh-saved-reference-DRAFT.png
+8b03cd9d2e54684d3bf6d1eb773388a2dd094093f3662cee05f6dd0986c0b00d  parent-fresh-reference-DRAFT.png
