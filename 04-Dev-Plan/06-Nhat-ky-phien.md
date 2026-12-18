@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-18 · ST-22-141 · Nhả Run rồi Jump hoặc Dash
+
+- Nền sạch d0dde4a trên feat/ohmygame-studio-integration. Kế hoạch f177432.
+- [QA141](qa/ST-22-141/README.md) thử năm hệ số ở 60 Hz. Hệ số 0,25 còn 10/30 ca xấu đi. Giữ GLB, runtime và G1 mở.
+- Worker viết hàm trọng số và test, Reviewer độc lập kiểm lại danh sách trượt. 2 test trọng số, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thay đổi số khung Idle trước Jump để đo ảnh hưởng của thời điểm ngắt.
+
 ## 2026-12-18 · ST-22-140 · Pha Idle và tốc độ nhả Run
 
 - Nền sạch b857ad0 trên feat/ohmygame-studio-integration. Kế hoạch 9be17be.
@@ -38,10 +45,3 @@ Mẫu:
 - [QA139](qa/ST-22-139/README.md) tái hiện trọng số Run tăng từ 19,61% lên 80,39% khi nhả sau một khung. Bản thử đảo chiều còn tăng dịch chuyển ở một số nhịp. Giữ GLB, runtime và G1 mở.
 - Worker viết hàm và test, Reviewer độc lập rà mã. 3 test hòa trộn, 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo tách ảnh hưởng của pha clip và tốc độ đảo chiều lên vận tốc khi nhả.
-
-## 2026-12-18 · ST-22-138 · Chân phải qua năm lần nối vòng Run
-
-- Nền sạch da6cf5f trên feat/ohmygame-studio-integration. Kế hoạch bc45c1b.
-- [QA138](qa/ST-22-138/README.md) ba pha 60 Hz giả lập, lệch ST128 và 8-16 dưới 0,001 pixel ở chân phải. Chưa xác minh trong phòng chơi. Giữ GLB, runtime và G1 mở.
-- Worker viết phép đo bước, Reviewer độc lập rà tĩnh. 4 test bước, 895 test game, 32 test asset, lint, build và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo kiểm tra chuyển tiếp Idle → Run → Idle trên KaiActor.
