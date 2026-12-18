@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-18 · ST-22-139 · Nhả chạy khi hòa trộn
+
+- Nền sạch 122abf2 trên feat/ohmygame-studio-integration. Kế hoạch 36bc463.
+- [QA139](qa/ST-22-139/README.md) tái hiện trọng số Run tăng từ 19,61% lên 80,39% khi nhả sau một khung. Bản thử đảo chiều còn tăng dịch chuyển ở một số nhịp. Giữ GLB, runtime và G1 mở.
+- Worker viết hàm và test, Reviewer độc lập rà mã. 3 test hòa trộn, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo tách ảnh hưởng của pha clip và tốc độ đảo chiều lên vận tốc khi nhả.
+
 ## 2026-12-18 · ST-22-138 · Chân phải qua năm lần nối vòng Run
 
 - Nền sạch da6cf5f trên feat/ohmygame-studio-integration. Kế hoạch bc45c1b.

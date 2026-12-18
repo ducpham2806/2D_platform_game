@@ -25,6 +25,13 @@ Mẫu:
 
 ---
 
+## 2026-12-18 · ST-22-142 · Số khung Idle trước Jump
+
+- Nền sạch a3f57d1 trên feat/ohmygame-studio-integration. Kế hoạch ab0a0c9.
+- [QA142](qa/ST-22-142/README.md) cả hai hệ số trượt cùng 32/60 ca. Sau sáu khung Idle vẫn có hai ca tăng chênh vận tốc. Giữ GLB, runtime và G1 mở.
+- Worker viết phép đo, Reviewer độc lập kiểm lại các ca trượt. 4 test khoảng đo, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử đối chứng đặt lại pha Idle khi nhả.
+
 ## 2026-12-18 · ST-22-141 · Nhả Run rồi Jump hoặc Dash
 
 - Nền sạch d0dde4a trên feat/ohmygame-studio-integration. Kế hoạch f177432.
@@ -38,10 +45,3 @@ Mẫu:
 - [QA140](qa/ST-22-140/README.md) thử năm cách nhả Run. Giữ pha và giảm tuyến tính đủ 85 ms vẫn có 3/10 ca tăng một chỉ số. Giữ GLB, runtime và G1 mở.
 - Worker viết phép đo, Reviewer độc lập rà tĩnh bốn tổ hợp chính. 5 test vectơ, 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử giảm tốc bước đầu khi nhả và kiểm tra ngắt bằng Jump, Dash.
-
-## 2026-12-18 · ST-22-139 · Nhả chạy khi hòa trộn
-
-- Nền sạch 122abf2 trên feat/ohmygame-studio-integration. Kế hoạch 36bc463.
-- [QA139](qa/ST-22-139/README.md) tái hiện trọng số Run tăng từ 19,61% lên 80,39% khi nhả sau một khung. Bản thử đảo chiều còn tăng dịch chuyển ở một số nhịp. Giữ GLB, runtime và G1 mở.
-- Worker viết hàm và test, Reviewer độc lập rà mã. 3 test hòa trộn, 895 test game, 32 test asset, lint, build và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo tách ảnh hưởng của pha clip và tốc độ đảo chiều lên vận tốc khi nhả.
