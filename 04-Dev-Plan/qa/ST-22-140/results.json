@@ -1,0 +1,693 @@
+{
+  "summary": {
+    "keepRate": {
+      "displacement": [
+        "runtime-4",
+        "runtime-5",
+        "draft-3",
+        "draft-5"
+      ],
+      "velocity": [
+        "runtime-4",
+        "runtime-5",
+        "draft-3",
+        "draft-5"
+      ],
+      "passes": false
+    },
+    "resetRate": {
+      "displacement": [
+        "runtime-4",
+        "runtime-5",
+        "draft-3",
+        "draft-5"
+      ],
+      "velocity": [
+        "runtime-4",
+        "runtime-5",
+        "draft-3",
+        "draft-5"
+      ],
+      "passes": false
+    },
+    "keepFull": {
+      "displacement": [
+        "runtime-5"
+      ],
+      "velocity": [
+        "runtime-4",
+        "draft-3"
+      ],
+      "passes": false
+    },
+    "resetFull": {
+      "displacement": [
+        "runtime-4",
+        "runtime-5"
+      ],
+      "velocity": [
+        "runtime-4",
+        "runtime-5",
+        "draft-3"
+      ],
+      "passes": false
+    },
+    "keepSmooth": {
+      "displacement": [
+        "runtime-5",
+        "draft-5"
+      ],
+      "velocity": [
+        "runtime-4",
+        "draft-3"
+      ],
+      "passes": false
+    }
+  },
+  "rows": [
+    {
+      "source": "runtime",
+      "hold": 1,
+      "live": {
+        "before": 0.19607847929000854,
+        "firstWeight": 0.8039214611053467,
+        "settled": 6,
+        "firstChange": 5689.332358667531,
+        "peakChange": 12245.21649615669,
+        "peakMm": 143.19912096940718
+      },
+      "keepRate": {
+        "before": 0.19607847929000854,
+        "firstWeight": 4.791745955579074e-8,
+        "settled": 2,
+        "firstChange": 5938.672677549399,
+        "peakChange": 5938.672677549399,
+        "peakMm": 49.51073265920882
+      },
+      "resetRate": {
+        "before": 0.19607847929000854,
+        "firstWeight": 4.791745955579074e-8,
+        "settled": 2,
+        "firstChange": 6042.5322791978915,
+        "peakChange": 6042.5322791978915,
+        "peakMm": 53.555828860379194
+      },
+      "keepFull": {
+        "before": 0.19607847929000854,
+        "firstWeight": 0.15763171864490882,
+        "settled": 6,
+        "firstChange": 3627.665190644433,
+        "peakChange": 3627.665190644433,
+        "peakMm": 12.341298694079452
+      },
+      "resetFull": {
+        "before": 0.19607847929000854,
+        "firstWeight": 0.15763171864490882,
+        "settled": 6,
+        "firstChange": 3764.5524295661776,
+        "peakChange": 3764.5524295661776,
+        "peakMm": 21.498061482740134
+      },
+      "keepSmooth": {
+        "before": 0.19607847929000854,
+        "firstWeight": 0.17641904381981147,
+        "settled": 6,
+        "firstChange": 3353.3661522613975,
+        "peakChange": 3353.3661522613975,
+        "peakMm": 14.693320855633159
+      }
+    },
+    {
+      "source": "runtime",
+      "hold": 2,
+      "live": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.8039218187332153,
+        "settled": 6,
+        "firstChange": 2100.338939344277,
+        "peakChange": 8149.306451414692,
+        "peakMm": 79.35751304608277
+      },
+      "keepRate": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.1960785272074681,
+        "settled": 3,
+        "firstChange": 5885.519930268937,
+        "peakChange": 5885.519930268937,
+        "peakMm": 52.17312111189773
+      },
+      "resetRate": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.1960785272074681,
+        "settled": 3,
+        "firstChange": 6051.14949094842,
+        "peakChange": 6051.14949094842,
+        "peakMm": 55.86895713956009
+      },
+      "keepFull": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.31526343728981765,
+        "settled": 6,
+        "firstChange": 4321.322578541971,
+        "peakChange": 4321.322578541971,
+        "peakMm": 26.169789726125344
+      },
+      "resetFull": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.31526343728981765,
+        "settled": 6,
+        "firstChange": 4467.93730393699,
+        "peakChange": 4467.93730393699,
+        "peakMm": 30.25150013978391
+      },
+      "keepSmooth": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.35283808763962293,
+        "settled": 6,
+        "firstChange": 3830.554147099904,
+        "peakChange": 3830.554147099904,
+        "peakMm": 27.958707542043715
+      }
+    },
+    {
+      "source": "runtime",
+      "hold": 3,
+      "live": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 468.92780047330507,
+        "peakChange": 5351.774960126182,
+        "peakMm": 61.08994407723696
+      },
+      "keepRate": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.39215700649747665,
+        "settled": 4,
+        "firstChange": 5106.962003592411,
+        "peakChange": 5106.962003592411,
+        "peakMm": 51.52089288989
+      },
+      "resetRate": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.39215700649747665,
+        "settled": 4,
+        "firstChange": 5341.612254026396,
+        "peakChange": 5341.612254026396,
+        "peakMm": 54.873776972003604
+      },
+      "keepFull": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.47289515593472653,
+        "settled": 6,
+        "firstChange": 4161.318855503973,
+        "peakChange": 4161.318855503973,
+        "peakMm": 36.305273551765836
+      },
+      "resetFull": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.47289515593472653,
+        "settled": 6,
+        "firstChange": 4364.512745503815,
+        "peakChange": 4364.512745503815,
+        "peakMm": 38.596043590427016
+      },
+      "keepSmooth": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.5292571314594343,
+        "settled": 6,
+        "firstChange": 3502.885195605957,
+        "peakChange": 3502.885195605957,
+        "peakMm": 42.39775467980842
+      }
+    },
+    {
+      "source": "runtime",
+      "hold": 4,
+      "live": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.8039214611053467,
+        "settled": 6,
+        "firstChange": 3093.1353579564425,
+        "peakChange": 3093.1353579564425,
+        "peakMm": 53.78127746301694
+      },
+      "keepRate": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.5882354857874852,
+        "settled": 5,
+        "firstChange": 5084.294075075739,
+        "peakChange": 5084.294075075739,
+        "peakMm": 59.6346576063871
+      },
+      "resetRate": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.5882354857874852,
+        "settled": 5,
+        "firstChange": 5292.72234250401,
+        "peakChange": 5292.72234250401,
+        "peakMm": 61.739761591634974
+      },
+      "keepFull": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.6305268745796353,
+        "settled": 6,
+        "firstChange": 4676.933366834033,
+        "peakChange": 4676.933366834033,
+        "peakMm": 53.11511560625668
+      },
+      "resetFull": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.6305268745796353,
+        "settled": 6,
+        "firstChange": 4858.329734852539,
+        "peakChange": 4858.329734852539,
+        "peakMm": 54.69781942446643
+      },
+      "keepSmooth": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.7056761752792459,
+        "settled": 6,
+        "firstChange": 3955.5041719484457,
+        "peakChange": 3955.5041719484457,
+        "peakMm": 48.67443912655162
+      }
+    },
+    {
+      "source": "runtime",
+      "hold": 5,
+      "live": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.8039214015007019,
+        "settled": 6,
+        "firstChange": 3827.3393164869603,
+        "peakChange": 3827.3393164869603,
+        "peakMm": 56.84885828011747
+      },
+      "keepRate": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.7843139650774937,
+        "settled": 6,
+        "firstChange": 3833.300493064866,
+        "peakChange": 3833.300493064866,
+        "peakMm": 58.29756095502061
+      },
+      "resetRate": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.7843139650774937,
+        "settled": 6,
+        "firstChange": 4008.5509173802225,
+        "peakChange": 4008.5509173802225,
+        "peakMm": 59.4007178952781
+      },
+      "keepFull": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.7881585932245442,
+        "settled": 6,
+        "firstChange": 3801.3151986490107,
+        "peakChange": 3801.3151986490107,
+        "peakMm": 57.83870239712323
+      },
+      "resetFull": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.7881585932245442,
+        "settled": 6,
+        "firstChange": 3973.044660191104,
+        "peakChange": 3973.044660191104,
+        "peakMm": 58.89614782240886
+      },
+      "keepSmooth": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.8820952190990573,
+        "settled": 6,
+        "firstChange": 3016.90905215837,
+        "peakChange": 3016.90905215837,
+        "peakMm": 61.469465064440485
+      }
+    },
+    {
+      "source": "runtime",
+      "hold": 36,
+      "live": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 4073.6163442479415,
+        "peakChange": 4073.6163442479415,
+        "peakMm": 57.111996373489525
+      },
+      "keepRate": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 4073.6163442479415,
+        "peakChange": 4073.6163442479415,
+        "peakMm": 57.111996373489525
+      },
+      "resetRate": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 4073.6163442479415,
+        "peakChange": 4073.6163442479415,
+        "peakMm": 57.111996373489525
+      },
+      "keepFull": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 4073.6163442479415,
+        "peakChange": 4073.6163442479415,
+        "peakMm": 57.111996373489525
+      },
+      "resetFull": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 4073.6163442479415,
+        "peakChange": 4073.6163442479415,
+        "peakMm": 57.111996373489525
+      },
+      "keepSmooth": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 4073.6163442479415,
+        "peakChange": 4073.6163442479415,
+        "peakMm": 57.111996373489525
+      }
+    },
+    {
+      "source": "draft",
+      "hold": 1,
+      "live": {
+        "before": 0.19607847929000854,
+        "firstWeight": 0.8039214611053467,
+        "settled": 6,
+        "firstChange": 3062.8529400535213,
+        "peakChange": 11980.57994692351,
+        "peakMm": 107.41187114290476
+      },
+      "keepRate": {
+        "before": 0.19607847929000854,
+        "firstWeight": 4.791745955579074e-8,
+        "settled": 2,
+        "firstChange": 7468.190527184116,
+        "peakChange": 7468.190527184116,
+        "peakMm": 62.23491531130848
+      },
+      "resetRate": {
+        "before": 0.19607847929000854,
+        "firstWeight": 4.791745955579074e-8,
+        "settled": 2,
+        "firstChange": 7468.190527184116,
+        "peakChange": 7468.190527184116,
+        "peakMm": 62.23491531130848
+      },
+      "keepFull": {
+        "before": 0.19607847929000854,
+        "firstWeight": 0.15763171864490882,
+        "settled": 6,
+        "firstChange": 5245.192326558394,
+        "peakChange": 5245.192326558394,
+        "peakMm": 25.46880449875503
+      },
+      "resetFull": {
+        "before": 0.19607847929000854,
+        "firstWeight": 0.15763171864490882,
+        "settled": 6,
+        "firstChange": 5245.192326558394,
+        "peakChange": 5245.192326558394,
+        "peakMm": 25.46880449875503
+      },
+      "keepSmooth": {
+        "before": 0.19607847929000854,
+        "firstWeight": 0.17641904381981147,
+        "settled": 6,
+        "firstChange": 4986.535537785549,
+        "peakChange": 4986.535537785549,
+        "peakMm": 22.796976274515192
+      }
+    },
+    {
+      "source": "draft",
+      "hold": 2,
+      "live": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.8039218187332153,
+        "settled": 6,
+        "firstChange": 1351.9521033203926,
+        "peakChange": 5324.558716519248,
+        "peakMm": 75.76099662245035
+      },
+      "keepRate": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.1960785272074681,
+        "settled": 3,
+        "firstChange": 5278.1393580541735,
+        "peakChange": 5278.1393580541735,
+        "peakMm": 61.3942624326511
+      },
+      "resetRate": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.1960785272074681,
+        "settled": 3,
+        "firstChange": 5278.1393580541735,
+        "peakChange": 5278.1393580541735,
+        "peakMm": 61.3942624326511
+      },
+      "keepFull": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.31526343728981765,
+        "settled": 6,
+        "firstChange": 4328.409581047172,
+        "peakChange": 4328.409581047172,
+        "peakMm": 45.84431045363051
+      },
+      "resetFull": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.31526343728981765,
+        "settled": 6,
+        "firstChange": 4328.409581047172,
+        "peakChange": 4328.409581047172,
+        "peakMm": 45.84431045363051
+      },
+      "keepSmooth": {
+        "before": 0.3921569585800171,
+        "firstWeight": 0.35283808763962293,
+        "settled": 6,
+        "firstChange": 4038.307028008473,
+        "peakChange": 4038.307028008473,
+        "peakMm": 41.09045154522785
+      }
+    },
+    {
+      "source": "draft",
+      "hold": 3,
+      "live": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 1998.5811129743224,
+        "peakChange": 2105.0827112014745,
+        "peakMm": 58.522052954791775
+      },
+      "keepRate": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.39215700649747665,
+        "settled": 4,
+        "firstChange": 2826.850142915408,
+        "peakChange": 2826.850142915408,
+        "peakMm": 59.51646134766853
+      },
+      "resetRate": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.39215700649747665,
+        "settled": 4,
+        "firstChange": 2826.850142915408,
+        "peakChange": 2826.850142915408,
+        "peakMm": 59.51646134766853
+      },
+      "keepFull": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.47289515593472653,
+        "settled": 6,
+        "firstChange": 2643.6669008624626,
+        "peakChange": 2643.6669008624626,
+        "peakMm": 56.46157692576415
+      },
+      "resetFull": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.47289515593472653,
+        "settled": 6,
+        "firstChange": 2643.6669008624626,
+        "peakChange": 2643.6669008624626,
+        "peakMm": 56.46157692576415
+      },
+      "keepSmooth": {
+        "before": 0.5882354378700256,
+        "firstWeight": 0.5292571314594343,
+        "settled": 6,
+        "firstChange": 2515.5462434224173,
+        "peakChange": 2515.5462434224173,
+        "peakMm": 54.32469467522681
+      }
+    },
+    {
+      "source": "draft",
+      "hold": 4,
+      "live": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.8039214611053467,
+        "settled": 6,
+        "firstChange": 1171.069176161411,
+        "peakChange": 2790.88133956262,
+        "peakMm": 64.27785636494896
+      },
+      "keepRate": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.5882354857874852,
+        "settled": 5,
+        "firstChange": 1070.6406140553263,
+        "peakChange": 2522.7251871403587,
+        "peakMm": 57.03072304231288
+      },
+      "resetRate": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.5882354857874852,
+        "settled": 5,
+        "firstChange": 1070.6406140553263,
+        "peakChange": 2522.7251871403587,
+        "peakMm": 57.03072304231288
+      },
+      "keepFull": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.6305268745796353,
+        "settled": 6,
+        "firstChange": 1083.2628679292843,
+        "peakChange": 2200.9460138949885,
+        "peakMm": 58.50434211832722
+      },
+      "resetFull": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.6305268745796353,
+        "settled": 6,
+        "firstChange": 1083.2628679292843,
+        "peakChange": 2200.9460138949885,
+        "peakMm": 58.50434211832722
+      },
+      "keepSmooth": {
+        "before": 0.7843139171600342,
+        "firstWeight": 0.7056761752792459,
+        "settled": 6,
+        "firstChange": 1105.2548589431722,
+        "peakChange": 2463.124998803111,
+        "peakMm": 61.01429549236982
+      }
+    },
+    {
+      "source": "draft",
+      "hold": 5,
+      "live": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.8039214015007019,
+        "settled": 6,
+        "firstChange": 1741.1145778253895,
+        "peakChange": 3389.7263686648575,
+        "peakMm": 63.988931605923256
+      },
+      "keepRate": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.7843139650774937,
+        "settled": 6,
+        "firstChange": 1860.2005840762058,
+        "peakChange": 3903.490739198922,
+        "peakMm": 65.05827060271778
+      },
+      "resetRate": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.7843139650774937,
+        "settled": 6,
+        "firstChange": 1860.2005840762058,
+        "peakChange": 3903.490739198922,
+        "peakMm": 65.05827060271778
+      },
+      "keepFull": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.7881585932245442,
+        "settled": 6,
+        "firstChange": 1836.8462015744497,
+        "peakChange": 3324.2843623067265,
+        "peakMm": 62.75144821786907
+      },
+      "resetFull": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.7881585932245442,
+        "settled": 6,
+        "firstChange": 1836.8462015744497,
+        "peakChange": 3324.2843623067265,
+        "peakMm": 62.75144821786907
+      },
+      "keepSmooth": {
+        "before": 0.9803923964500427,
+        "firstWeight": 0.8820952190990573,
+        "settled": 6,
+        "firstChange": 1271.5122168555597,
+        "peakChange": 3280.9121288187803,
+        "peakMm": 64.54191705582662
+      }
+    },
+    {
+      "source": "draft",
+      "hold": 36,
+      "live": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 3812.8831170058024,
+        "peakChange": 3812.8831170058024,
+        "peakMm": 130.03066774416482
+      },
+      "keepRate": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 3812.8831170058024,
+        "peakChange": 3812.8831170058024,
+        "peakMm": 130.03066774416482
+      },
+      "resetRate": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 3812.8831170058024,
+        "peakChange": 3812.8831170058024,
+        "peakMm": 130.03066774416482
+      },
+      "keepFull": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 3812.8831170058024,
+        "peakChange": 3812.8831170058024,
+        "peakMm": 130.03066774416482
+      },
+      "resetFull": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 3812.8831170058024,
+        "peakChange": 3812.8831170058024,
+        "peakMm": 130.03066774416482
+      },
+      "keepSmooth": {
+        "before": 1,
+        "firstWeight": 0.803921639919281,
+        "settled": 6,
+        "firstChange": 3812.8831170058024,
+        "peakChange": 3812.8831170058024,
+        "peakMm": 130.03066774416482
+      }
+    }
+  ]
+}

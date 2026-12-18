@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-18 · ST-22-137 · Quay chậm Unit-K Run
+
+- Nền sạch 199c3ae trên feat/ohmygame-studio-integration. Kế hoạch 7badfb4.
+- [Video QA137](qa/ST-22-137/README.md) 205 khung, chênh ST128 và 8-16 tối đa 14,65 µm trên tập mẫu. Không đủ để chọn bằng mắt. Giữ GLB, runtime và G1 mở.
+- Worker viết bộ vẽ, Reviewer độc lập giải mã và kiểm tra số đo. 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo đo chân qua nhiều vòng ở tốc độ và góc máy gameplay.
+
 ## 2026-12-18 · ST-22-136 · Thời lượng chỉnh hai đầu vòng Run
 
 - Nền sạch 1b6834d trên feat/ohmygame-studio-integration. Kế hoạch b883d72.
