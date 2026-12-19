@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-20 · ST-22-143 · Pha Idle trước Jump
+
+- Nền sạch 3e26a6d trên feat/ohmygame-studio-integration. Kế hoạch 536e9a6.
+- [QA143](qa/ST-22-143/README.md) đặt lại pha không khắc phục ca nào. Giữ pha và dùng fade của Three.js còn 31/60 ca trượt ở mỗi hệ số. Giữ nguyên GLB và runtime. G1 chưa đạt.
+- Worker viết phép so sánh, Reviewer độc lập kiểm 480 kết quả. 3 test so sánh, 895 test game, 32 test asset, lint, build và studio:check đạt. Chạy lại khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử thay đổi tỷ lệ Run và Idle khi chuyển sang Jump sau hai khung Idle.
+
 ## 2026-12-18 · ST-22-142 · Số khung Idle trước Jump
 
 - Nền sạch a3f57d1 trên feat/ohmygame-studio-integration. Kế hoạch ab0a0c9.
@@ -38,10 +46,3 @@ Mẫu:
 - [QA141](qa/ST-22-141/README.md) thử năm hệ số ở 60 Hz. Hệ số 0,25 còn 10/30 ca xấu đi. Giữ GLB, runtime và G1 mở.
 - Worker viết hàm trọng số và test, Reviewer độc lập kiểm lại danh sách trượt. 2 test trọng số, 895 test game, 32 test asset, lint, build và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thay đổi số khung Idle trước Jump để đo ảnh hưởng của thời điểm ngắt.
-
-## 2026-12-18 · ST-22-140 · Pha Idle và tốc độ nhả Run
-
-- Nền sạch b857ad0 trên feat/ohmygame-studio-integration. Kế hoạch 9be17be.
-- [QA140](qa/ST-22-140/README.md) thử năm cách nhả Run. Giữ pha và giảm tuyến tính đủ 85 ms vẫn có 3/10 ca tăng một chỉ số. Giữ GLB, runtime và G1 mở.
-- Worker viết phép đo, Reviewer độc lập rà tĩnh bốn tổ hợp chính. 5 test vectơ, 895 test game, 32 test asset, lint, build và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử giảm tốc bước đầu khi nhả và kiểm tra ngắt bằng Jump, Dash.

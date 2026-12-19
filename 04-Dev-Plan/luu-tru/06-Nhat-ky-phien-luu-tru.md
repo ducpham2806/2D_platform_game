@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-18 · ST-22-140 · Pha Idle và tốc độ nhả Run
+
+- Nền sạch b857ad0 trên feat/ohmygame-studio-integration. Kế hoạch 9be17be.
+- [QA140](qa/ST-22-140/README.md) thử năm cách nhả Run. Giữ pha và giảm tuyến tính đủ 85 ms vẫn có 3/10 ca tăng một chỉ số. Giữ GLB, runtime và G1 mở.
+- Worker viết phép đo, Reviewer độc lập rà tĩnh bốn tổ hợp chính. 5 test vectơ, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử giảm tốc bước đầu khi nhả và kiểm tra ngắt bằng Jump, Dash.
+
 ## 2026-12-18 · ST-22-139 · Nhả chạy khi hòa trộn
 
 - Nền sạch 122abf2 trên feat/ohmygame-studio-integration. Kế hoạch 36bc463.
