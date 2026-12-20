@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-20 · ST-22-143 · Pha Idle trước Jump
+
+- Nền sạch 3e26a6d trên feat/ohmygame-studio-integration. Kế hoạch 536e9a6.
+- [QA143](qa/ST-22-143/README.md) đặt lại pha không khắc phục ca nào. Giữ pha và dùng fade của Three.js còn 31/60 ca trượt ở mỗi hệ số. Giữ nguyên GLB và runtime. G1 chưa đạt.
+- Worker viết phép so sánh, Reviewer độc lập kiểm 480 kết quả. 3 test so sánh, 895 test game, 32 test asset, lint, build và studio:check đạt. Chạy lại khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử thay đổi tỷ lệ Run và Idle khi chuyển sang Jump sau hai khung Idle.
+
 ## 2026-12-18 · ST-22-142 · Số khung Idle trước Jump
 
 - Nền sạch a3f57d1 trên feat/ohmygame-studio-integration. Kế hoạch ab0a0c9.
