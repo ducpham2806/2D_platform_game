@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-20 · ST-22-148 · Tách đồng hồ Run và Idle
+
+- Nền sạch a9d159d trên feat/ohmygame-studio-integration. Kế hoạch 907fcba.
+- [QA148](qa/ST-22-148/README.md) giữ Run một bước giảm số ca trượt Kai từ 22 xuống 15 nhưng Unit-K nháp tăng từ 10 lên 13. Cả ba ca mới vượt ở khung 3. Giữ nguyên runtime, GLB và G1.
+- Worker viết hàm và test. Reviewer độc lập xác nhận 240 phép so sánh và 60 đối chứng. 895 test game, 32 test asset, 6 test QA, lint, build và studio:check đạt. Chạy lại khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử bù thời gian Run ở khung 2–3 sau khi giữ khung đầu.
+
 ## 2026-12-20 · ST-22-147 · Giảm tốc cuối đoạn Jump
 
 - Nền sạch 00aa793 trên feat/ohmygame-studio-integration. Kế hoạch eece218.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker viết hàm và test. 895 test game, 32 test asset, 4 test trọng số, lint, build và studio:check đạt. Chạy lại khớp từng byte.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo thử giảm tốc ở cuối đoạn hòa trộn và kiểm tra đỉnh khung 5–6.
-
-## 2026-12-20 · ST-22-145 · Đỉnh chuyển động giày Kai
-
-- Nền sạch fba4b22 trên feat/ohmygame-studio-integration. Kế hoạch 5d6e217.
-- [QA145](qa/ST-22-145/README.md) đo 30 chuỗi. Hai bản thử đạt đỉnh ở khung Jump đầu ngay cả khi giữ clip tại t = 0. KaiActor hiện tại đạt đỉnh dịch chuyển ở khung 1–4. Giữ nguyên runtime, GLB và G1.
-- Worker viết phép đo, Reviewer độc lập xác nhận. 895 test game, 32 test asset, 3 test đo, lint, build và studio:check đạt. Chạy lại khớp từng byte.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo thử giảm trọng số Jump khung đầu và kiểm đỉnh ở các khung sau.
