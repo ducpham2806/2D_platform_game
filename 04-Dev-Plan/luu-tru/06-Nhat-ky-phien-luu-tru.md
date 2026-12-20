@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-20 · ST-22-147 · Giảm tốc cuối đoạn Jump
+
+- Nền sạch 00aa793 trên feat/ohmygame-studio-integration. Kế hoạch eece218.
+- [QA147](qa/ST-22-147/README.md) thử bốn mức giảm tốc. Riêng khung đầu đã làm 22/30 chuỗi Kai vượt ngưỡng. Dừng chỉnh riêng đoạn cuối. Giữ nguyên runtime, GLB và G1.
+- Worker viết hàm và test. Reviewer độc lập xác nhận 300 phép so sánh và 60 đối chứng. 895 test game, 32 test asset, 5 test QA, lint, build và studio:check đạt. Chạy lại khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo giữ riêng Run hoặc Idle ở tư thế trước Jump để đo ảnh hưởng lên biến thiên vận tốc khung đầu.
+
 ## 2026-12-20 · ST-22-146 · Trọng số Jump ban đầu
 
 - Nền sạch c2be830 trên feat/ohmygame-studio-integration. Kế hoạch a962923.
