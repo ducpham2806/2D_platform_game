@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-20 · ST-22-148 · Tách đồng hồ Run và Idle
+
+- Nền sạch a9d159d trên feat/ohmygame-studio-integration. Kế hoạch 907fcba.
+- [QA148](qa/ST-22-148/README.md) giữ Run một bước giảm số ca trượt Kai từ 22 xuống 15 nhưng Unit-K nháp tăng từ 10 lên 13. Cả ba ca mới vượt ở khung 3. Giữ nguyên runtime, GLB và G1.
+- Worker viết hàm và test. Reviewer độc lập xác nhận 240 phép so sánh và 60 đối chứng. 895 test game, 32 test asset, 6 test QA, lint, build và studio:check đạt. Chạy lại khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử bù thời gian Run ở khung 2–3 sau khi giữ khung đầu.
+
 ## 2026-12-20 · ST-22-147 · Giảm tốc cuối đoạn Jump
 
 - Nền sạch 00aa793 trên feat/ohmygame-studio-integration. Kế hoạch eece218.
