@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-18 · ST-22-142 · Số khung Idle trước Jump
+
+- Nền sạch a3f57d1 trên feat/ohmygame-studio-integration. Kế hoạch ab0a0c9.
+- [QA142](qa/ST-22-142/README.md) cả hai hệ số trượt cùng 32/60 ca. Sau sáu khung Idle vẫn có hai ca tăng chênh vận tốc. Giữ GLB, runtime và G1 mở.
+- Worker viết phép đo, Reviewer độc lập kiểm lại các ca trượt. 4 test khoảng đo, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thử đối chứng đặt lại pha Idle khi nhả.
+
 ## 2026-12-18 · ST-22-141 · Nhả Run rồi Jump hoặc Dash
 
 - Nền sạch d0dde4a trên feat/ohmygame-studio-integration. Kế hoạch f177432.
