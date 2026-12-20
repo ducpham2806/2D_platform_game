@@ -4,6 +4,13 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-18 · ST-22-141 · Nhả Run rồi Jump hoặc Dash
+
+- Nền sạch d0dde4a trên feat/ohmygame-studio-integration. Kế hoạch f177432.
+- [QA141](qa/ST-22-141/README.md) thử năm hệ số ở 60 Hz. Hệ số 0,25 còn 10/30 ca xấu đi. Giữ GLB, runtime và G1 mở.
+- Worker viết hàm trọng số và test, Reviewer độc lập kiểm lại danh sách trượt. 2 test trọng số, 895 test game, 32 test asset, lint, build và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job. Tiếp theo thay đổi số khung Idle trước Jump để đo ảnh hưởng của thời điểm ngắt.
+
 ## 2026-12-18 · ST-22-140 · Pha Idle và tốc độ nhả Run
 
 - Nền sạch b857ad0 trên feat/ohmygame-studio-integration. Kế hoạch 9be17be.
