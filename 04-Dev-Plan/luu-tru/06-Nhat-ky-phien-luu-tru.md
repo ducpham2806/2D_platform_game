@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-20 · ST-22-146 · Trọng số Jump ban đầu
+
+- Nền sạch c2be830 trên feat/ohmygame-studio-integration. Kế hoạch a962923.
+- [QA146](qa/ST-22-146/README.md) thử bốn mức giảm. Tất cả tăng số ca trượt trên Kai và Unit-K nháp. Ở c = 1, Kai đạt đỉnh dịch chuyển tại khung 5 trong 30/30 chuỗi. Giữ nguyên runtime, GLB và G1.
+- Worker viết hàm và test. 895 test game, 32 test asset, 4 test trọng số, lint, build và studio:check đạt. Chạy lại khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử giảm tốc ở cuối đoạn hòa trộn và kiểm tra đỉnh khung 5–6.
+
 ## 2026-12-20 · ST-22-145 · Đỉnh chuyển động giày Kai
 
 - Nền sạch fba4b22 trên feat/ohmygame-studio-integration. Kế hoạch 5d6e217.

@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-21 · ST-22-149 · Bù thời gian Run
+
+- Nền sạch 10b544d trên feat/ohmygame-studio-integration. Kế hoạch d16c5c9.
+- [QA149](qa/ST-22-149/README.md) bù khung 2 xử lý 2/3 ca Unit-K nháp nhưng thêm 4 ca Kai trượt so với giữ không bù. Giữ nguyên runtime, GLB và G1.
+- Worker viết hàm và test. Reviewer độc lập xác nhận 300 kết quả và 120 đối chứng. 895 test game, 32 test asset, 5 test QA, lint, build và studio:check đạt. Hai lượt khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo giảm một phần tốc độ Run khung đầu và bù phần thiếu ở khung 2.
+
 ## 2026-12-20 · ST-22-148 · Tách đồng hồ Run và Idle
 
 - Nền sạch a9d159d trên feat/ohmygame-studio-integration. Kế hoạch 907fcba.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker viết hàm và test. Reviewer độc lập xác nhận 300 phép so sánh và 60 đối chứng. 895 test game, 32 test asset, 5 test QA, lint, build và studio:check đạt. Chạy lại khớp từng byte.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo giữ riêng Run hoặc Idle ở tư thế trước Jump để đo ảnh hưởng lên biến thiên vận tốc khung đầu.
-
-## 2026-12-20 · ST-22-146 · Trọng số Jump ban đầu
-
-- Nền sạch c2be830 trên feat/ohmygame-studio-integration. Kế hoạch a962923.
-- [QA146](qa/ST-22-146/README.md) thử bốn mức giảm. Tất cả tăng số ca trượt trên Kai và Unit-K nháp. Ở c = 1, Kai đạt đỉnh dịch chuyển tại khung 5 trong 30/30 chuỗi. Giữ nguyên runtime, GLB và G1.
-- Worker viết hàm và test. 895 test game, 32 test asset, 4 test trọng số, lint, build và studio:check đạt. Chạy lại khớp từng byte.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo thử giảm tốc ở cuối đoạn hòa trộn và kiểm tra đỉnh khung 5–6.
