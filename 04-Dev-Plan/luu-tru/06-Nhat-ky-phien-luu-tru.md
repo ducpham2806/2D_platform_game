@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-150 · Giảm tốc Run một phần
+
+- Nền sạch ece62b5 trên feat/ohmygame-studio-integration. Kế hoạch 4655e94.
+- [QA150](qa/ST-22-150/README.md) giảm 25–62,5% rồi bù ở bước 2 còn 20/30 ca Kai và 10/30 ca Unit-K nháp trượt. Giữ nguyên runtime, GLB và G1.
+- Worker viết hàm và test. Reviewer độc lập xác nhận 540 kết quả và 120 đối chứng. 895 test game, 32 test asset, 11 test QA, lint, build và studio:check đạt. Hai lượt khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo đối chiếu tư thế và trọng số KaiActor ở 13 chuỗi luôn vượt biến thiên vận tốc ngay khung Jump đầu.
+
 ## 2026-12-21 · ST-22-149 · Bù thời gian Run
 
 - Nền sạch 10b544d trên feat/ohmygame-studio-integration. Kế hoạch d16c5c9.
