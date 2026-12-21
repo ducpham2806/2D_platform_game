@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-155 · Chân phải khi ngắt Jump
+
+- Nền sạch 67224cc trên feat/ohmygame-studio-integration. Kế hoạch 9cddad4.
+- [QA155](qa/ST-22-155/README.md) đo 900 lượt. Kai tăng đỉnh biến thiên vận tốc chân trong 300/300 cặp. Unit-K nháp tăng 178/300. Chưa đánh giá hình ảnh, giữ runtime, GLB và G1.
+- Worker viết phép đo và 4 test. Reviewer độc lập xác nhận 8 thống kê. Hai lượt khớp từng byte. 901 test game, 32 test asset, 4 test QA, lint, format, build, docs-check và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo xem từng khung Dash của Kai sau 1 Run, 1 Idle và 5 Jump, so với tiếp tục nhảy.
+
 ## 2026-12-21 · ST-22-154 · Thoát Jump qua đầu vào
 
 - Nền sạch d6e0a1b trên feat/ohmygame-studio-integration. Kế hoạch e3008ee.
