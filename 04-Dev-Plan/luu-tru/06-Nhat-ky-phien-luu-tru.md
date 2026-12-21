@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-159 · Thử smoothstep khi thoát Dash
+
+- Nền sạch 54eedf3 trên feat/ohmygame-studio-integration. Kế hoạch aa75d4f.
+- [QA159](qa/ST-22-159/README.md) 900 lượt. Hai bản thử làm tăng đỉnh dịch chuyển giày Kai. Giữ runtime, GLB và G1. Unit-K nháp cải thiện cả hai đỉnh với 85 ms, chưa xem hình.
+- Worker viết 3 test QA. Reviewer độc lập tính lại 6 thống kê. 901 test game, 32 test asset, 3 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo so hình toàn thân Unit-K nháp giữa tuyến tính và smoothstep 85 ms khi Dash → Jump, gồm cả bước 19.
+
 ## 2026-12-21 · ST-22-158 · Chuyển từ Dash về Jump
 
 - Nền sạch cf513ae trên feat/ohmygame-studio-integration. Kế hoạch 9419f15.

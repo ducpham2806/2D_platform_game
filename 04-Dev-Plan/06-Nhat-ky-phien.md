@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-21 · ST-22-162 · Chớp lửa sau Dash
+
+- Nền sạch 431d3e0 trên feat/ohmygame-studio-integration. Kế hoạch 2b69f4a.
+- [QA162](qa/ST-22-162/README.md) 36 khung WebGL. Súng Unit-K nháp còn chĩa xuống khi đạn bay ngang. Bước 13 có 96 pixel thay đổi kể cả khi ẩn đạn. Giữ runtime, GLB và G1.
+- Worker dựng bảng, Reviewer độc lập kiểm nhánh có đạn. Orchestrator kiểm thêm nhánh ẩn đạn. 901 test game, 32 test asset, 2 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo đo trục nòng súng Unit-K so với hướng đạn và thời điểm nâng tay sau Dash.
+
 ## 2026-12-21 · ST-22-161 · Bắn sau Dash
 
 - Nền sạch dfa0a23 trên feat/ohmygame-studio-integration. Kế hoạch bcce4fe.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker dựng bảng. Reviewer độc lập xác nhận 420 khung, 16 mẫu ST159 và năm mốc. 901 test game, 32 test asset, 2 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo kiểm nòng súng và VFX khi bắn ở bước 13–19 sau lệnh Dash, gồm trường hợp ngắt hòa trộn.
-
-## 2026-12-21 · ST-22-159 · Thử smoothstep khi thoát Dash
-
-- Nền sạch 54eedf3 trên feat/ohmygame-studio-integration. Kế hoạch aa75d4f.
-- [QA159](qa/ST-22-159/README.md) 900 lượt. Hai bản thử làm tăng đỉnh dịch chuyển giày Kai. Giữ runtime, GLB và G1. Unit-K nháp cải thiện cả hai đỉnh với 85 ms, chưa xem hình.
-- Worker viết 3 test QA. Reviewer độc lập tính lại 6 thống kê. 901 test game, 32 test asset, 3 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo so hình toàn thân Unit-K nháp giữa tuyến tính và smoothstep 85 ms khi Dash → Jump, gồm cả bước 19.
