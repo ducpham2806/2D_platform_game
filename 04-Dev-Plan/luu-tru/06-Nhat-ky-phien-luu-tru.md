@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-157 · Phát lại Dash
+
+- Nền sạch 91e706d trên feat/ohmygame-studio-integration. Kế hoạch 8d7433a.
+- [QA157](qa/ST-22-157/README.md) video 7 giây, 420 khung ở 60 fps. Bước 5–6 vẫn là Dash. Bước 13 trở về Jump, tâm giày dịch 216 mm. Chưa kết luận lỗi gameplay, giữ runtime, GLB và G1.
+- Worker dựng bảng hình. Reviewer độc lập kiểm 120 mẫu và bốn khung giải mã ở hai tốc độ. 20 mẫu khớp ST156. 901 test game, 32 test asset, lint, format, build, docs-check và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo đo Dash → Jump bước 13–18 với nhiều tiền tố trên Kai và Unit-K nháp.
+
 ## 2026-12-21 · ST-22-156 · Xem từng bước lướt trên không
 
 - Nền sạch b46c61a trên feat/ohmygame-studio-integration. Kế hoạch cc17ea3.

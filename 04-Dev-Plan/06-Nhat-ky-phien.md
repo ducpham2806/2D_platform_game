@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-21 · ST-22-160 · Unit-K nháp khi thoát Dash
+
+- Nền sạch 661a9a9 trên feat/ohmygame-studio-integration. Kế hoạch 68b416e.
+- [QA160](qa/ST-22-160/README.md) video 7 giây. Smoothstep 85 ms giảm đỉnh dịch chuyển chân phải nhưng tăng ở nòng súng và hông. Giữ bản thử ngoài runtime, không đổi GLB và G1.
+- Worker dựng bảng. Reviewer độc lập xác nhận 420 khung, 16 mẫu ST159 và năm mốc. 901 test game, 32 test asset, 2 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo kiểm nòng súng và VFX khi bắn ở bước 13–19 sau lệnh Dash, gồm trường hợp ngắt hòa trộn.
+
 ## 2026-12-21 · ST-22-159 · Thử smoothstep khi thoát Dash
 
 - Nền sạch 54eedf3 trên feat/ohmygame-studio-integration. Kế hoạch aa75d4f.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker phát hiện phép đo ghi 1 cho Dash chưa chạy. Đã sửa và chạy lại. Reviewer độc lập xác nhận 12 thống kê và 14 mẫu ST157. 901 test game, 32 test asset, 3 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo thử đường cong hòa trộn Dash → Jump trong QA, kiểm cả bước 13–18 và thời điểm đủ trọng số.
-
-## 2026-12-21 · ST-22-157 · Phát lại Dash
-
-- Nền sạch 91e706d trên feat/ohmygame-studio-integration. Kế hoạch 8d7433a.
-- [QA157](qa/ST-22-157/README.md) video 7 giây, 420 khung ở 60 fps. Bước 5–6 vẫn là Dash. Bước 13 trở về Jump, tâm giày dịch 216 mm. Chưa kết luận lỗi gameplay, giữ runtime, GLB và G1.
-- Worker dựng bảng hình. Reviewer độc lập kiểm 120 mẫu và bốn khung giải mã ở hai tốc độ. 20 mẫu khớp ST156. 901 test game, 32 test asset, lint, format, build, docs-check và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo đo Dash → Jump bước 13–18 với nhiều tiền tố trên Kai và Unit-K nháp.
