@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-151 · Vận tốc giày trước Jump
+
+- Nền sạch 09e4ca4 trên feat/ohmygame-studio-integration. Kế hoạch d79f8d1.
+- [QA151](qa/ST-22-151/README.md) ghép vận tốc trước Jump của KaiActor đưa 99/117 phép đo khung đầu về ngưỡng. Chỉ chẩn đoán, giữ nguyên runtime, GLB và G1.
+- Worker viết phép tính và test. Reviewer độc lập xác nhận 13 chuỗi và 117 phép thử. 895 test game, 32 test asset, 7 test QA, lint, build và studio:check đạt. Hai lượt khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo giữ cách nhả Run của KaiActor đến hết Idle rồi thử chuyển trọng số khi nhảy trên cả hai mẫu.
+
 ## 2026-12-21 · ST-22-150 · Giảm tốc Run một phần
 
 - Nền sạch ece62b5 trên feat/ohmygame-studio-integration. Kế hoạch 4655e94.
