@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-21 · ST-22-159 · Thử smoothstep khi thoát Dash
+
+- Nền sạch 54eedf3 trên feat/ohmygame-studio-integration. Kế hoạch aa75d4f.
+- [QA159](qa/ST-22-159/README.md) 900 lượt. Hai bản thử làm tăng đỉnh dịch chuyển giày Kai. Giữ runtime, GLB và G1. Unit-K nháp cải thiện cả hai đỉnh với 85 ms, chưa xem hình.
+- Worker viết 3 test QA. Reviewer độc lập tính lại 6 thống kê. 901 test game, 32 test asset, 3 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo so hình toàn thân Unit-K nháp giữa tuyến tính và smoothstep 85 ms khi Dash → Jump, gồm cả bước 19.
+
 ## 2026-12-21 · ST-22-158 · Chuyển từ Dash về Jump
 
 - Nền sạch cf513ae trên feat/ohmygame-studio-integration. Kế hoạch 9419f15.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker dựng bảng hình. Reviewer độc lập kiểm 120 mẫu và bốn khung giải mã ở hai tốc độ. 20 mẫu khớp ST156. 901 test game, 32 test asset, lint, format, build, docs-check và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo đo Dash → Jump bước 13–18 với nhiều tiền tố trên Kai và Unit-K nháp.
-
-## 2026-12-21 · ST-22-156 · Xem từng bước lướt trên không
-
-- Nền sạch b46c61a trên feat/ohmygame-studio-integration. Kế hoạch cc17ea3.
-- [QA156](qa/ST-22-156/README.md) so 20 khung Kai. Chân phải đảo hướng ở bước 1, giảm từ 209,4 xuống 15,9 mm mỗi bước khi chuyển 5 → 6. Chưa kết luận lỗi gameplay, giữ runtime, GLB và G1.
-- Worker dựng bảng hình. Reviewer độc lập xem ảnh và kiểm 20 mẫu, bốn đỉnh khớp ST155. 901 test game, 32 test asset, lint, format, build, docs-check và studio:check đạt.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo xem Dash ở tốc độ thực và quay chậm, tập trung bước 5–6 sau 1 Run, 1 Idle và 5 Jump.

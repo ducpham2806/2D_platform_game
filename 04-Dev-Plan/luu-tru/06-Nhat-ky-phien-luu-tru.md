@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-156 · Xem từng bước lướt trên không
+
+- Nền sạch b46c61a trên feat/ohmygame-studio-integration. Kế hoạch cc17ea3.
+- [QA156](qa/ST-22-156/README.md) so 20 khung Kai. Chân phải đảo hướng ở bước 1, giảm từ 209,4 xuống 15,9 mm mỗi bước khi chuyển 5 → 6. Chưa kết luận lỗi gameplay, giữ runtime, GLB và G1.
+- Worker dựng bảng hình. Reviewer độc lập xem ảnh và kiểm 20 mẫu, bốn đỉnh khớp ST155. 901 test game, 32 test asset, lint, format, build, docs-check và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo xem Dash ở tốc độ thực và quay chậm, tập trung bước 5–6 sau 1 Run, 1 Idle và 5 Jump.
+
 ## 2026-12-21 · ST-22-155 · Chân phải khi ngắt Jump
 
 - Nền sạch 67224cc trên feat/ohmygame-studio-integration. Kế hoạch 9cddad4.
