@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-21 · ST-22-157 · Phát lại Dash
+
+- Nền sạch 91e706d trên feat/ohmygame-studio-integration. Kế hoạch 8d7433a.
+- [QA157](qa/ST-22-157/README.md) video 7 giây, 420 khung ở 60 fps. Bước 5–6 vẫn là Dash. Bước 13 trở về Jump, tâm giày dịch 216 mm. Chưa kết luận lỗi gameplay, giữ runtime, GLB và G1.
+- Worker dựng bảng hình. Reviewer độc lập kiểm 120 mẫu và bốn khung giải mã ở hai tốc độ. 20 mẫu khớp ST156. 901 test game, 32 test asset, lint, format, build, docs-check và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo đo Dash → Jump bước 13–18 với nhiều tiền tố trên Kai và Unit-K nháp.
+
 ## 2026-12-21 · ST-22-156 · Xem từng bước lướt trên không
 
 - Nền sạch b46c61a trên feat/ohmygame-studio-integration. Kế hoạch cc17ea3.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker viết phép đo và 4 test. Reviewer độc lập xác nhận 8 thống kê. Hai lượt khớp từng byte. 901 test game, 32 test asset, 4 test QA, lint, format, build, docs-check và studio:check đạt.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo xem từng khung Dash của Kai sau 1 Run, 1 Idle và 5 Jump, so với tiếp tục nhảy.
-
-## 2026-12-21 · ST-22-154 · Thoát Jump qua đầu vào
-
-- Nền sạch d6e0a1b trên feat/ohmygame-studio-integration. Kế hoạch e3008ee.
-- [QA154](qa/ST-22-154/README.md) cả 600 ca thả phím hoặc di chuyển vẫn giữ Jump. Shoot và Dash ngắt được Jump. Giữ nguyên runtime, GLB và G1.
-- Worker thêm 6 test Vitest. Reviewer độc lập xác nhận 1.500 chuỗi. 901 test game, 32 test asset, 2 test QA, build và studio:check đạt. Hai lượt khớp từng byte.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo đo chuyển động Jump → Shoot và Jump → Dash trên hai GLB bằng các chuỗi đầu vào đã xác minh.
