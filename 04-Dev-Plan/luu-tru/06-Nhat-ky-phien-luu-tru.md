@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-153 · Ngắt Jump sớm
+
+- Nền sạch 7c01227 trên feat/ohmygame-studio-integration. Kế hoạch db9528a.
+- [QA153](qa/ST-22-153/README.md) khôi phục từng trọng số sửa 500 ca phát lại trong bản thử. Còn 260/600 chuỗi ngắt sớm vượt ngưỡng chuyển động. Giữ nguyên runtime, GLB và G1.
+- Worker viết hàm và test. Reviewer độc lập xác nhận 720 chuỗi. 895 test game, 32 test asset, 5 test QA, lint, build và studio:check đạt. Hai lượt khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo kiểm tra thời điểm có thể thoát Jump bằng đầu vào trong PrototypeRoom trước khi chỉnh các ca chuyển sang Run.
+
 ## 2026-12-21 · ST-22-152 · Hòa trộn Jump và phát lại
 
 - Nền sạch 6997bd9 trên feat/ohmygame-studio-integration. Kế hoạch 221ab34.

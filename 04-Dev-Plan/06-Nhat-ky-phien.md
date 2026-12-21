@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-21 · ST-22-156 · Xem từng bước lướt trên không
+
+- Nền sạch b46c61a trên feat/ohmygame-studio-integration. Kế hoạch cc17ea3.
+- [QA156](qa/ST-22-156/README.md) so 20 khung Kai. Chân phải đảo hướng ở bước 1, giảm từ 209,4 xuống 15,9 mm mỗi bước khi chuyển 5 → 6. Chưa kết luận lỗi gameplay, giữ runtime, GLB và G1.
+- Worker dựng bảng hình. Reviewer độc lập xem ảnh và kiểm 20 mẫu, bốn đỉnh khớp ST155. 901 test game, 32 test asset, lint, format, build, docs-check và studio:check đạt.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo xem Dash ở tốc độ thực và quay chậm, tập trung bước 5–6 sau 1 Run, 1 Idle và 5 Jump.
+
 ## 2026-12-21 · ST-22-155 · Chân phải khi ngắt Jump
 
 - Nền sạch 67224cc trên feat/ohmygame-studio-integration. Kế hoạch 9cddad4.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker thêm 6 test Vitest. Reviewer độc lập xác nhận 1.500 chuỗi. 901 test game, 32 test asset, 2 test QA, build và studio:check đạt. Hai lượt khớp từng byte.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo đo chuyển động Jump → Shoot và Jump → Dash trên hai GLB bằng các chuỗi đầu vào đã xác minh.
-
-## 2026-12-21 · ST-22-153 · Ngắt Jump sớm
-
-- Nền sạch 7c01227 trên feat/ohmygame-studio-integration. Kế hoạch db9528a.
-- [QA153](qa/ST-22-153/README.md) khôi phục từng trọng số sửa 500 ca phát lại trong bản thử. Còn 260/600 chuỗi ngắt sớm vượt ngưỡng chuyển động. Giữ nguyên runtime, GLB và G1.
-- Worker viết hàm và test. Reviewer độc lập xác nhận 720 chuỗi. 895 test game, 32 test asset, 5 test QA, lint, build và studio:check đạt. Hai lượt khớp từng byte.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo kiểm tra thời điểm có thể thoát Jump bằng đầu vào trong PrototypeRoom trước khi chỉnh các ca chuyển sang Run.
