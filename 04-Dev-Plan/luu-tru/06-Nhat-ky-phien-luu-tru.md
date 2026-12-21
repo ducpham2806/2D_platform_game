@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-152 · Hòa trộn Jump và phát lại
+
+- Nền sạch 6997bd9 trên feat/ohmygame-studio-integration. Kế hoạch 221ab34.
+- [QA152](qa/ST-22-152/README.md) sửa 50 ca phát lại thiếu trọng số trong bản thử. Kai còn trượt 18/30 và Unit-K nháp 10/30 khi chuyển động. Giữ nguyên runtime, GLB và G1.
+- Worker viết hàm chuẩn bị và test. Reviewer độc lập xác nhận 60 chuỗi và nhóm 13 ca ST151. 895 test game, 32 test asset, 6 test QA, lint, build và studio:check đạt. Hai lượt khớp từng byte.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo kiểm tra ngắt Jump sau 1–5 bước khi chưa hòa trộn xong.
+
 ## 2026-12-21 · ST-22-151 · Vận tốc giày trước Jump
 
 - Nền sạch 09e4ca4 trên feat/ohmygame-studio-integration. Kế hoạch d79f8d1.
