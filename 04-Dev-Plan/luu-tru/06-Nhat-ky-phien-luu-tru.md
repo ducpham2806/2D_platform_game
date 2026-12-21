@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-158 · Chuyển từ Dash về Jump
+
+- Nền sạch cf513ae trên feat/ohmygame-studio-integration. Kế hoạch 9419f15.
+- [QA158](qa/ST-22-158/README.md) 300 cặp trên Kai và Unit-K nháp đều về Jump bước 13, đủ trọng số ở bước 18. Giữ runtime, GLB và G1.
+- Worker phát hiện phép đo ghi 1 cho Dash chưa chạy. Đã sửa và chạy lại. Reviewer độc lập xác nhận 12 thống kê và 14 mẫu ST157. 901 test game, 32 test asset, 3 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử đường cong hòa trộn Dash → Jump trong QA, kiểm cả bước 13–18 và thời điểm đủ trọng số.
+
 ## 2026-12-21 · ST-22-157 · Phát lại Dash
 
 - Nền sạch 91e706d trên feat/ohmygame-studio-integration. Kế hoạch 8d7433a.
