@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-21 · ST-22-160 · Unit-K nháp khi thoát Dash
+
+- Nền sạch 661a9a9 trên feat/ohmygame-studio-integration. Kế hoạch 68b416e.
+- [QA160](qa/ST-22-160/README.md) video 7 giây. Smoothstep 85 ms giảm đỉnh dịch chuyển chân phải nhưng tăng ở nòng súng và hông. Giữ bản thử ngoài runtime, không đổi GLB và G1.
+- Worker dựng bảng. Reviewer độc lập xác nhận 420 khung, 16 mẫu ST159 và năm mốc. 901 test game, 32 test asset, 2 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo kiểm nòng súng và VFX khi bắn ở bước 13–19 sau lệnh Dash, gồm trường hợp ngắt hòa trộn.
+
 ## 2026-12-21 · ST-22-159 · Thử smoothstep khi thoát Dash
 
 - Nền sạch 54eedf3 trên feat/ohmygame-studio-integration. Kế hoạch aa75d4f.
