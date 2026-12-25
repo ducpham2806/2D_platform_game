@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-25 · ST-22-164 · Nhịp nâng tay Unit-K
+
+- Nền sạch 19e7fb8 trên feat/ohmygame-studio-integration. Kế hoạch 3db8923.
+- [QA164](qa/ST-22-164/README.md) hai bản Shoot nháp đạt góc dưới 10° sớm hơn một bước nhưng tăng đỉnh Δv trong 14/14 lượt. Giữ runtime, GLB và G1.
+- Worker viết retime và test. Reviewer độc lập xác nhận số đo và chạy lại khớp từng byte. 901 test game, 32 test asset, 5 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử tư thế tay sẵn sàng cuối Dash khi bắn và khi không bắn.
+
 ## 2026-12-22 · ST-22-163 · Góc nòng súng Unit-K
 
 - Nền sạch eb1422a trên feat/ohmygame-studio-integration. Kế hoạch 453df95.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker dựng bảng, Reviewer độc lập kiểm nhánh có đạn. Orchestrator kiểm thêm nhánh ẩn đạn. 901 test game, 32 test asset, 2 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo đo trục nòng súng Unit-K so với hướng đạn và thời điểm nâng tay sau Dash.
-
-## 2026-12-21 · ST-22-161 · Bắn sau Dash
-
-- Nền sạch dfa0a23 trên feat/ohmygame-studio-integration. Kế hoạch bcce4fe.
-- [QA161](qa/ST-22-161/README.md) chớp lửa bám Muzzle ở 14 ca Kai và Unit-K nháp. Đạn hiển thị trùng logic từ bước thứ 5. Chưa render, giữ runtime, GLB và G1.
-- Worker viết ba test. Reviewer độc lập kiểm 84 mẫu. Orchestrator thêm test nội suy. 901 test game, 32 test asset, 4 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo dựng hình bắn ở bước 13, 14 và 19 sau Dash. Bước 14 có ba clip cùng tác động, chưa kết luận lỗi.
