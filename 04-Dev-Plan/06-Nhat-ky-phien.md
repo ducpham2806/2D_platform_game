@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-26 · ST-22-165 · Tay phải cuối Dash
+
+- Nền sạch fc428f8 trên feat/ohmygame-studio-integration. Kế hoạch ed107a2.
+- [QA165](qa/ST-22-165/README.md) hai bản Dash nháp giảm lệch ban đầu nhưng vẫn mất 5 bước và tăng quãng đường đầu nòng khi không bắn. Giữ runtime, GLB và G1.
+- Worker viết biến thể và test. Reviewer độc lập tính lại 24 trường hợp từ mẫu. Orchestrator chạy lại GLB khớp từng byte. 901 test game, 32 test asset, 6 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử mức nâng dưới 50% cùng Shoot 4 bước của ST164, kiểm cả khi không bắn.
+
 ## 2026-12-25 · ST-22-164 · Nhịp nâng tay Unit-K
 
 - Nền sạch 19e7fb8 trên feat/ohmygame-studio-integration. Kế hoạch 3db8923.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker viết test, Reviewer độc lập kiểm 84 mẫu. Hai lượt khớp từng byte. 901 test game, 32 test asset, 3 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo thử nâng tay sớm hơn trong Shoot nháp, so góc lúc bắn và chuyển động khi hòa trộn sau Dash.
-
-## 2026-12-21 · ST-22-162 · Chớp lửa sau Dash
-
-- Nền sạch 431d3e0 trên feat/ohmygame-studio-integration. Kế hoạch 2b69f4a.
-- [QA162](qa/ST-22-162/README.md) 36 khung WebGL. Súng Unit-K nháp còn chĩa xuống khi đạn bay ngang. Bước 13 có 96 pixel thay đổi kể cả khi ẩn đạn. Giữ runtime, GLB và G1.
-- Worker dựng bảng, Reviewer độc lập kiểm nhánh có đạn. Orchestrator kiểm thêm nhánh ẩn đạn. 901 test game, 32 test asset, 2 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo đo trục nòng súng Unit-K so với hướng đạn và thời điểm nâng tay sau Dash.
