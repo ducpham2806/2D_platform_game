@@ -25,6 +25,14 @@ Mẫu:
 
 ---
 
+## 2026-12-26 · ST-22-166 · Kết hợp Dash và Shoot
+
+- Nền sạch 0a92ebb trên feat/ohmygame-studio-integration. Kế hoạch 0d7b818.
+- [QA166](qa/ST-22-166/README.md) cả 21 lượt kết hợp vào ngưỡng sớm một bước nhưng tăng đỉnh Δv. Giữ runtime, GLB và G1.
+- Worker viết test. Reviewer độc lập đối chiếu 64 trường hợp từ mẫu. Orchestrator chạy lại GLB khớp từng byte. 901 test game, 32 test asset, 4 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử làm mềm chuyển động tay ở bước 4–5 của Shoot nháp. Kiểm lại cả đầu vào bắn ở bước 14–15 sau Dash.
+
 ## 2026-12-26 · ST-22-165 · Tay phải cuối Dash
 
 - Nền sạch fc428f8 trên feat/ohmygame-studio-integration. Kế hoạch ed107a2.
@@ -40,11 +48,3 @@ Mẫu:
 - Worker viết retime và test. Reviewer độc lập xác nhận số đo và chạy lại khớp từng byte. 901 test game, 32 test asset, 5 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
 - OhMyGame 43110 từ chối kết nối. Không gửi job.
 - Tiếp theo thử tư thế tay sẵn sàng cuối Dash khi bắn và khi không bắn.
-
-## 2026-12-22 · ST-22-163 · Góc nòng súng Unit-K
-
-- Nền sạch eb1422a trên feat/ohmygame-studio-integration. Kế hoạch 453df95.
-- [QA163](qa/ST-22-163/README.md) bảy lần bắn sau Dash đều mất 5 bước để góc lệch xuống dưới 10°. Clip Shoot riêng vẫn lệch khoảng 57° lúc bắn. Giữ runtime, GLB và G1.
-- Worker viết test, Reviewer độc lập kiểm 84 mẫu. Hai lượt khớp từng byte. 901 test game, 32 test asset, 3 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
-- OhMyGame 43110 từ chối kết nối. Không gửi job.
-- Tiếp theo thử nâng tay sớm hơn trong Shoot nháp, so góc lúc bắn và chuyển động khi hòa trộn sau Dash.

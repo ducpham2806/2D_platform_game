@@ -4,6 +4,14 @@ Các mục cũ chuyển từ `04-Dev-Plan/06-Nhat-ky-phien.md`, mới nhất ở
 
 ---
 
+## 2026-12-22 · ST-22-163 · Góc nòng súng Unit-K
+
+- Nền sạch eb1422a trên feat/ohmygame-studio-integration. Kế hoạch 453df95.
+- [QA163](qa/ST-22-163/README.md) bảy lần bắn sau Dash đều mất 5 bước để góc lệch xuống dưới 10°. Clip Shoot riêng vẫn lệch khoảng 57° lúc bắn. Giữ runtime, GLB và G1.
+- Worker viết test, Reviewer độc lập kiểm 84 mẫu. Hai lượt khớp từng byte. 901 test game, 32 test asset, 3 test QA, lint, format, docs-check, build và studio:check đạt. Vite cảnh báo gói vượt 700 kB.
+- OhMyGame 43110 từ chối kết nối. Không gửi job.
+- Tiếp theo thử nâng tay sớm hơn trong Shoot nháp, so góc lúc bắn và chuyển động khi hòa trộn sau Dash.
+
 ## 2026-12-21 · ST-22-162 · Chớp lửa sau Dash
 
 - Nền sạch 431d3e0 trên feat/ohmygame-studio-integration. Kế hoạch 2b69f4a.
