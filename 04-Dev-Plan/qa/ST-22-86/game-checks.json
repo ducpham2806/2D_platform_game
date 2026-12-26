@@ -1,0 +1,36 @@
+{
+  "tests": 895,
+  "files": 78,
+  "checks": {
+    "test": {
+      "exitCode": 0,
+      "log": "checks/test.txt"
+    },
+    "lint": {
+      "exitCode": 0,
+      "log": "checks/lint.txt"
+    },
+    "build": {
+      "exitCode": 0,
+      "log": "checks/build.txt"
+    },
+    "assets-check": {
+      "exitCode": 0,
+      "log": "checks/assets-check.txt"
+    },
+    "format": {
+      "exitCode": 0,
+      "log": "final-format-check.txt"
+    },
+    "docs": {
+      "exitCode": 0,
+      "warnings": 0,
+      "log": "docs-check.txt"
+    },
+    "studio": {
+      "exitCode": 0,
+      "log": "studio-check.txt"
+    }
+  },
+  "scope": "Regression only; no candidate art/human/G1 acceptance"
+}

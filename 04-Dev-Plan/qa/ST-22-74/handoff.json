@@ -1,0 +1,25 @@
+{
+  "baseCommit": "20c163e126b49275e5b712465e9baaf725062f50",
+  "recordedBeforeMeasurements": "2026-12-11T04:56:27.235416+00:00",
+  "engine": "Three170 / OhMyGame beta.5.12 ae465347",
+  "hypothesis": "Single predeclared bridgeDuration.08 candidate vsfrozen70.12, same immutable helper/motion/GLB. Measure motion/aim trade-off, no winner/policy/runtime decision.",
+  "workers": [
+    "short_bridge_worker74 scratch /workspace/work/unit-k-short74-worker, repo readonly"
+  ],
+  "rootWriteSet": [
+    "new05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study",
+    "new04-Dev-Plan/qa/ST-22-74 andStory74",
+    "appenddocs/canvas/journal required byCLAUDE"
+  ],
+  "review": "Fresh independent studio_qa after worker artifacts ready; parent selfchecks not independent PASS",
+  "requestedChecks": [
+    "pairedfinitevelocities4h+finerholdout",
+    "denseangle/cues sameuniongrid",
+    "trajectory/protectedbody/clock/mixer/source",
+    "pairedPC/touchpreview",
+    "independentreview,parentrepro,game/docs/assets/native"
+  ],
+  "frozenOldFiles": 277,
+  "g1": "OPEN_MODEL_MOTION_DRAFT",
+  "providerGenerationOrPurchases": false
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Read-only preparation only; no export/save/pose or source changes",
+  "worker": "Stopped with workspaceagentcredit error before any file handoff; empty external worker directory",
+  "rootPreFreezeHarnessCorrections": [
+    {
+      "attempt": "bootstrapRNA",
+      "error": "StringProperty has no is_array attribute",
+      "correction": "getattr is_array withFalse fallback in final inspector",
+      "candidateOpened": false,
+      "exports": 0,
+      "externalLog": "/workspace/work/export87-rna.log"
+    },
+    {
+      "attempt": "portable1",
+      "error": "export_format has dynamicenum items; rawRNA enum_items empty/default0",
+      "correction": "Read installed pure get_format_items callback; retain dynamic-default limitation, no hardcoded acceptance",
+      "exitCode": 1,
+      "protectedFiles": 3751,
+      "preservationUnchanged": true,
+      "exports": 0,
+      "externalLog": "/workspace/work/export87-preflight-transient1/blender.log"
+    }
+  ],
+  "finalRun": "portable2/3 PASS;five stable JSON outputs byte-exact,zeroexport/save/pose",
+  "rootIsIndependentReviewer": false,
+  "refillPurchaseAgentRetry": false
+}

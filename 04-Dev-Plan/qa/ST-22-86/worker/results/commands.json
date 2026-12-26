@@ -1,0 +1,41 @@
+[
+  {
+    "name": "reopen",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-candidate86-worker/package/reopen_bpy.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-candidate86-worker/artifact3/Unit-K-Shoot-ZeroTangent-draft.blend",
+      "/workspace/work/unit-k-candidate86-worker/run4-results/bpy.json",
+      "/workspace/work/unit-k-candidate86-worker/run4-transient"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutBoundSeconds": 180,
+    "externalLog": "/workspace/work/unit-k-candidate86-worker/run4-transient/reopen.log",
+    "candidateShaBeforeAndAfter": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+  },
+  {
+    "name": "native",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-candidate86-worker/package/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-candidate86-worker/run4-results/native.json",
+      "/workspace/work/unit-k-candidate86-worker/run4-transient",
+      "/workspace/work/unit-k-candidate86-worker/run4-results/bpy.json"
+    ],
+    "exitCode": 0,
+    "timedOut": false,
+    "timeoutBoundSeconds": 180,
+    "externalLog": "/workspace/work/unit-k-candidate86-worker/run4-transient/native.log",
+    "candidateShaBeforeAndAfter": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892"
+  }
+]

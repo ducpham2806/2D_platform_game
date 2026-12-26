@@ -1,0 +1,22 @@
+{
+  "status": "PASS_FINITE_LAYOUT_VIEW_OBSERVATION",
+  "sourceAppSha256": "da1f53238e511fb582e40146274748e159449d20215e47c5c06b98669251e34d",
+  "sourceViewsSha256": "4201d5cf51c136c49dfd7fc3ab94b501a24ce588a7d19e79af58581c33d66fbb",
+  "opened": [
+    "media/pc-helmet.png",
+    "media/pc-cannon.png",
+    "media/touch-back.png"
+  ],
+  "observations": [
+    "PC frame0 helmet shows whole helmet/visor and partial upperbody; intended body crop is labelled",
+    "PC frame0 cannon shows outer casing and muzzle opening from below/outside; intended body crop is labelled",
+    "Pixel7landscape915x412CSS fullpage/scrolled back view frame13 shows both whole actors and fitted manualFX",
+    "Camera controls/frame/view labels legible without overlap in openedcaptures; paired cameras remain shared"
+  ],
+  "consolePageErrors": 0,
+  "notVerified": [
+    "Art/mesh quality, naturalness, profile choice or occlusion guarantees",
+    "Realphone/performance/GPU/GC/human/G1 acceptance"
+  ],
+  "emulatedTouchNotRealDevice": true
+}

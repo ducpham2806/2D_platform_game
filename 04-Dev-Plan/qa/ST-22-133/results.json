@@ -1,0 +1,530 @@
+[
+  {
+    "n": 64,
+    "mode": "endpoint",
+    "stats": {
+      "thigh": {
+        "worse": 1159,
+        "maxIncrease": 2048.751405156396
+      },
+      "shin": {
+        "worse": 671,
+        "maxIncrease": 1175.5812052518472
+      },
+      "both": {
+        "worse": 191,
+        "maxIncrease": 42.257560051698704
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 108,
+      "both": 73
+    },
+    "peak": {
+      "id": 4761,
+      "baseline": 188.2304602920684,
+      "thigh": {
+        "increase": 723.4510096393527,
+        "projection": -884.9290969299502,
+        "magnitude": 1062.4846440850288
+      },
+      "shin": {
+        "increase": 1091.67894909527,
+        "projection": 921.0934033660766,
+        "magnitude": 1120.7059023139443
+      },
+      "both": {
+        "increase": 42.257560051698704,
+        "projection": 36.40200839008275,
+        "magnitude": 63.167141383656364
+      },
+      "residual": 1.6081514895459241
+    }
+  },
+  {
+    "n": 64,
+    "mode": "interior",
+    "stats": {
+      "thigh": {
+        "worse": 531,
+        "maxIncrease": 1137.3417412397298
+      },
+      "shin": {
+        "worse": 1091,
+        "maxIncrease": 1888.9075995477942
+      },
+      "both": {
+        "worse": 762,
+        "maxIncrease": 80.57117465948704
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 9,
+      "shinOnly": 725,
+      "both": 28
+    },
+    "peak": {
+      "id": 665,
+      "baseline": 7920.0740451671545,
+      "thigh": {
+        "increase": -1787.1753878475602,
+        "projection": -1787.7487133476634,
+        "magnitude": 1789.7143425009751
+      },
+      "shin": {
+        "increase": 1888.9075995477942,
+        "projection": 1888.5196479944673,
+        "magnitude": 1890.5335568791106
+      },
+      "both": {
+        "increase": 80.57117465948704,
+        "projection": 80.4989293670691,
+        "magnitude": 87.38472587787544
+      },
+      "residual": 20.429196317418512
+    }
+  },
+  {
+    "n": 128,
+    "mode": "endpoint",
+    "stats": {
+      "thigh": {
+        "worse": 1147,
+        "maxIncrease": 2058.0889475536806
+      },
+      "shin": {
+        "worse": 629,
+        "maxIncrease": 1123.1211320942741
+      },
+      "both": {
+        "worse": 163,
+        "maxIncrease": 46.671087657702174
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 113,
+      "both": 40
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 544.3534090791717,
+      "thigh": {
+        "increase": -151.82428840760588,
+        "projection": -856.0621367568539,
+        "magnitude": 888.6839492493737
+      },
+      "shin": {
+        "increase": 926.1285957228592,
+        "projection": 901.4025620619865,
+        "magnitude": 940.5496144532724
+      },
+      "both": {
+        "increase": 46.671087657702174,
+        "projection": 45.891713738549846,
+        "magnitude": 55.01545349107475
+      },
+      "residual": 0.5975410435674572
+    }
+  },
+  {
+    "n": 128,
+    "mode": "interior",
+    "stats": {
+      "thigh": {
+        "worse": 1177,
+        "maxIncrease": 1963.5097549104967
+      },
+      "shin": {
+        "worse": 684,
+        "maxIncrease": 1227.6564881668787
+      },
+      "both": {
+        "worse": 168,
+        "maxIncrease": 32.156500964037434
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 90,
+      "both": 68
+    },
+    "peak": {
+      "id": 3108,
+      "baseline": 508.50339662287223,
+      "thigh": {
+        "increase": 165.23849343302624,
+        "projection": -511.2267273596465,
+        "magnitude": 845.7384256687448
+      },
+      "shin": {
+        "increase": 756.0236345606424,
+        "projection": 539.1677668736877,
+        "magnitude": 890.0087789494646
+      },
+      "both": {
+        "increase": 32.156500964037434,
+        "projection": 30.481765405539576,
+        "magnitude": 52.31881109250098
+      },
+      "residual": 4.279025662078067
+    }
+  },
+  {
+    "n": 256,
+    "mode": "endpoint",
+    "stats": {
+      "thigh": {
+        "worse": 1158,
+        "maxIncrease": 2080.5938112867543
+      },
+      "shin": {
+        "worse": 608,
+        "maxIncrease": 1210.4278523547503
+      },
+      "both": {
+        "worse": 160,
+        "maxIncrease": 47.27937930372843
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 112,
+      "both": 38
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 610.0039592938152,
+      "thigh": {
+        "increase": -265.51480066519935,
+        "projection": -861.4001626812321,
+        "magnitude": 893.0190197315494
+      },
+      "shin": {
+        "increase": 930.6664883608183,
+        "projection": 907.8371450900847,
+        "magnitude": 945.5115504975639
+      },
+      "both": {
+        "increase": 47.27937930372843,
+        "projection": 46.608582360524764,
+        "magnitude": 55.26044959841164
+      },
+      "residual": 0.17624219078995193
+    }
+  },
+  {
+    "n": 256,
+    "mode": "interior",
+    "stats": {
+      "thigh": {
+        "worse": 1150,
+        "maxIncrease": 2045.6899860320182
+      },
+      "shin": {
+        "worse": 633,
+        "maxIncrease": 1139.0572661015613
+      },
+      "both": {
+        "worse": 163,
+        "maxIncrease": 45.654584076222704
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 110,
+      "both": 43
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 520.465598281919,
+      "thigh": {
+        "increase": -92.66089171074725,
+        "projection": -839.693431754181,
+        "magnitude": 886.6766697236178
+      },
+      "shin": {
+        "increase": 918.6286773729835,
+        "projection": 883.7138515425577,
+        "magnitude": 938.2017791080555
+      },
+      "both": {
+        "increase": 45.654584076222704,
+        "projection": 44.76137541125576,
+        "magnitude": 54.90090902324088
+      },
+      "residual": 0.8440734265680307
+    }
+  },
+  {
+    "n": 512,
+    "mode": "endpoint",
+    "stats": {
+      "thigh": {
+        "worse": 1158,
+        "maxIncrease": 2086.6766920169175
+      },
+      "shin": {
+        "worse": 608,
+        "maxIncrease": 1233.482527114464
+      },
+      "both": {
+        "worse": 156,
+        "maxIncrease": 47.20926767079959
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 112,
+      "both": 34
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 628.0130509657541,
+      "thigh": {
+        "increase": -288.11473799499174,
+        "projection": -858.3443232267423,
+        "magnitude": 893.9985153201201
+      },
+      "shin": {
+        "increase": 929.89711395028,
+        "projection": 904.8448424955858,
+        "magnitude": 946.6651728001985
+      },
+      "both": {
+        "increase": 47.20926767079959,
+        "projection": 46.547489099122004,
+        "magnitude": 55.31659889887693
+      },
+      "residual": 0.047891735912936294
+    }
+  },
+  {
+    "n": 512,
+    "mode": "interior",
+    "stats": {
+      "thigh": {
+        "worse": 1150,
+        "maxIncrease": 2077.328265166605
+      },
+      "shin": {
+        "worse": 608,
+        "maxIncrease": 1197.959058655755
+      },
+      "both": {
+        "worse": 160,
+        "maxIncrease": 47.28429676328426
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 120,
+      "both": 30
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 602.2008107307664,
+      "thigh": {
+        "increase": -255.05412169913302,
+        "projection": -862.4927951296772,
+        "magnitude": 892.5540477830494
+      },
+      "shin": {
+        "increase": 930.8424841808704,
+        "projection": 908.8622778979701,
+        "magnitude": 944.9554097645021
+      },
+      "both": {
+        "increase": 47.28429676328426,
+        "projection": 46.60765960131569,
+        "magnitude": 55.23357326313711
+      },
+      "residual": 0.2458280140072927
+    }
+  },
+  {
+    "n": 1024,
+    "mode": "endpoint",
+    "stats": {
+      "thigh": {
+        "worse": 1158,
+        "maxIncrease": 2088.56740132345
+      },
+      "shin": {
+        "worse": 608,
+        "maxIncrease": 1239.6579763223128
+      },
+      "both": {
+        "worse": 156,
+        "maxIncrease": 47.15897872667745
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 112,
+      "both": 34
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 630.3693611471871,
+      "thigh": {
+        "increase": -288.12221602026415,
+        "projection": -856.5425786966672,
+        "magnitude": 894.2281437816531
+      },
+      "shin": {
+        "increase": 929.2912270231592,
+        "projection": 903.0250455942918,
+        "magnitude": 946.9408517095414
+      },
+      "both": {
+        "increase": 47.15897872667745,
+        "projection": 46.49474194884433,
+        "magnitude": 55.32990422122028
+      },
+      "residual": 0.012486367679781202
+    }
+  },
+  {
+    "n": 1024,
+    "mode": "interior",
+    "stats": {
+      "thigh": {
+        "worse": 1158,
+        "maxIncrease": 2085.5319772288503
+      },
+      "shin": {
+        "worse": 608,
+        "maxIncrease": 1229.7824277362965
+      },
+      "both": {
+        "worse": 160,
+        "maxIncrease": 47.237564964523585
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 112,
+      "both": 38
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 628.2929401026038,
+      "thigh": {
+        "increase": -291.0996010998524,
+        "projection": -859.5408510930359,
+        "magnitude": 893.887144010991
+      },
+      "shin": {
+        "increase": 930.2984056821053,
+        "projection": 906.0546897849356,
+        "magnitude": 946.5302080201969
+      },
+      "both": {
+        "increase": 47.237564964523585,
+        "projection": 46.57877928533644,
+        "magnitude": 55.310110525342736
+      },
+      "residual": 0.06634105371029908
+    }
+  },
+  {
+    "n": 2048,
+    "mode": "endpoint",
+    "stats": {
+      "thigh": {
+        "worse": 1158,
+        "maxIncrease": 2089.670880167826
+      },
+      "shin": {
+        "worse": 608,
+        "maxIncrease": 1242.4344961396612
+      },
+      "both": {
+        "worse": 156,
+        "maxIncrease": 47.09264110918059
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 112,
+      "both": 34
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 626.4595007310511,
+      "thigh": {
+        "increase": -277.2730168876537,
+        "projection": -854.2158442644021,
+        "magnitude": 894.2834880906495
+      },
+      "shin": {
+        "increase": 928.4341624520408,
+        "projection": 900.6316865022417,
+        "magnitude": 947.0080487584141
+      },
+      "both": {
+        "increase": 47.09264110918059,
+        "projection": 46.41898327703016,
+        "magnitude": 55.3331324345853
+      },
+      "residual": 0.0031882291395857656
+    }
+  },
+  {
+    "n": 2048,
+    "mode": "interior",
+    "stats": {
+      "thigh": {
+        "worse": 1158,
+        "maxIncrease": 2087.6519817608405
+      },
+      "shin": {
+        "worse": 608,
+        "maxIncrease": 1237.1595742291722
+      },
+      "both": {
+        "worse": 156,
+        "maxIncrease": 47.207282538480285
+      }
+    },
+    "groups": {
+      "neither": 0,
+      "thighOnly": 10,
+      "shinOnly": 112,
+      "both": 34
+    },
+    "peak": {
+      "id": 4758,
+      "baseline": 635.1087531401147,
+      "thigh": {
+        "increase": -299.6542165205897,
+        "projection": -858.4582341526776,
+        "magnitude": 894.2009255500535
+      },
+      "shin": {
+        "increase": 929.990356012567,
+        "projection": 904.9930607874016,
+        "magnitude": 946.9076323913764
+      },
+      "both": {
+        "increase": 47.207282538480285,
+        "projection": 46.55172981199566,
+        "magnitude": 55.32831168704296
+      },
+      "residual": 0.017233491580059563
+    }
+  }
+]

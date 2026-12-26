@@ -1,0 +1,480 @@
+{
+  "status": "PASS",
+  "method": "Independent GLB decoding, installed importer source inspection and direct saved-mesh all-weight / material triangle MULTISET corroboration. No Worker imports; no spatial matching.",
+  "mappingRule": "global=primitive.offset+local; saved ordinal=global for this asset",
+  "mappingCount": 6832,
+  "mappingDigest": "892a03e7c240a1a35724f77a14a6daed5d81beee7f4c20fb56060e5917d9a21c",
+  "primitives": [
+    {
+      "primitive": 0,
+      "offset": 0,
+      "count": 2158,
+      "attributeF64Sha256": {
+        "POSITION": "474de64b54ab387d2d980910b72b9074b92145ecdec632b86adb7f9ff9ad3606",
+        "NORMAL": "a25d01b724bdfc221cb6d4538eb76c66681873ea71701d71e1d24491b6e73de9",
+        "TEXCOORD_0": "bf543f7c66154aec314eac4fc8875543d97e294cd40d8ce8d1827723afa660d8",
+        "JOINTS_0": "2ce78c04add913ee414f162b8a79ee5b5fc2761345ab147e1f850922696a615e",
+        "WEIGHTS_0": "5877e6fb600516fd432be30770b2ef209b1c8ddebb99d9306d7db439261c88f3"
+      },
+      "indicesF64Sha256": "9238822c74c0e1397b9959f0602560b66567a9dcc155fce3d8067ac850445468"
+    },
+    {
+      "primitive": 1,
+      "offset": 2158,
+      "count": 1800,
+      "attributeF64Sha256": {
+        "POSITION": "fb4b3e3f5c739af222cee7c49253427a1443b207651b43054574f92d01df9e2e",
+        "NORMAL": "b9046fabbfd58fb9504a288208c48a361f04fd1952afa0ca97c0a6d7a6f1c704",
+        "TEXCOORD_0": "6d721d282891a066155c90afbf760d02f0a1a1adf70b33253174ccb385bc8bbd",
+        "JOINTS_0": "c008bda0db8c4a583f9756ac914cbfefa4dd4ac38928960d87e09e31ec77cdbb",
+        "WEIGHTS_0": "9028f1bf8861bfa82057d514980d01f75226357eadeedfcb83e24d6c73d76eeb"
+      },
+      "indicesF64Sha256": "2a90cc132d329c9af715be2fa8ef1a71d23c39ed6c614c54523efb22d0e3a515"
+    },
+    {
+      "primitive": 2,
+      "offset": 3958,
+      "count": 1758,
+      "attributeF64Sha256": {
+        "POSITION": "8399f0ddd41dc9e89a96749f86791bd71cfceac02bc5ba25a493a6384c12cc38",
+        "NORMAL": "6ca5ba41922031c890634b1b97d7a80ac10599db099e1c280f46b791de7c0639",
+        "TEXCOORD_0": "4da73621e0efc35b7c27daa26a421d3df21468e56e8808ae0e658708f89838a7",
+        "JOINTS_0": "8fb988af6280e5831f8fb47243bad08c2c3307c577dc294ed789b694f4a6e427",
+        "WEIGHTS_0": "aec265fe185e300e710a02c8e5665ed63b6375752fed0330e840e11dcddd6dc0"
+      },
+      "indicesF64Sha256": "29c942818c020028351e7cc0861b72e952044560800468153bc0899cd1b17598"
+    },
+    {
+      "primitive": 3,
+      "offset": 5716,
+      "count": 644,
+      "attributeF64Sha256": {
+        "POSITION": "1f3ff3ef7d3fdbfa000da49505a422815f3b4b21bab274ab286415d843333de4",
+        "NORMAL": "b1d9002e4ac51276c683f6d24769f5116665830c5869410c0dc2aa35a64af7a9",
+        "TEXCOORD_0": "bac6044ab127cbfd89e9690057f08fdf84035873c4782a7b65d70b330adbb046",
+        "JOINTS_0": "164840be50568779d6ef05579be752f0170b0942f544e98f3268c1a6f395b2cd",
+        "WEIGHTS_0": "1e927ef434dea06591193b7ac08ed3f9789f4663d3614f06345c26354ac4090d"
+      },
+      "indicesF64Sha256": "8100ac537a27daaec110f099f5525758121f5c8623de05f4d2722e7f3ea7d11d"
+    },
+    {
+      "primitive": 4,
+      "offset": 6360,
+      "count": 280,
+      "attributeF64Sha256": {
+        "POSITION": "20925f2e3fac27dca62022443e65c0a9034e6b04e62dda34dcd5b32b9b213968",
+        "NORMAL": "42e79715864ddf71875869699d19d53255c9da3a346cb540687c427ecec4a38d",
+        "TEXCOORD_0": "d1a9f4923e337f30cfaadfb871a0ef6699f80909b8d541c9a17ed5d9e83cbf93",
+        "JOINTS_0": "74f44e4025d31d7dd7773371ad3b543a925d0a3b748a7194ead7a7801dc5128c",
+        "WEIGHTS_0": "8fb678d41bc648160f5615a52b32898fb61960cfab7271daaec6940c898a459e"
+      },
+      "indicesF64Sha256": "2ceb83368b89c44ce03404240f06e7f251062fe294a150c8ec3b58e3e6339ddd"
+    },
+    {
+      "primitive": 5,
+      "offset": 6640,
+      "count": 192,
+      "attributeF64Sha256": {
+        "POSITION": "f0b8589c5b3d4603b9b184d143d82a3dc2cd41fbadda2f5c894030645fb48e79",
+        "NORMAL": "d372cfbb2a46a6402e507c49fe245ea83e34b4d7626fd2dfa9568dca502c3344",
+        "TEXCOORD_0": "dc3072c6e561a92d54e24f7be4efbd2ae55e21b3cf3ba21436ab88dd5f6507ca",
+        "JOINTS_0": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+        "WEIGHTS_0": "8917607dad987d0a80e28ded745ea531dafd7e02de727f9441520b14d04b51d0"
+      },
+      "indicesF64Sha256": "3b109fa64204a7ed4cbf30ec42f09b77de5c918f9ca50bacada8b481fdd3f07a"
+    }
+  ],
+  "installedImporterMeshSha256": "809519d2b00ccc17646f9747d4d8de8f518ecedd4d7c4e4ab498fc2f93b69978",
+  "installedImporterPythonFiles": 117,
+  "importerAlgorithmLines": {
+    "for prim in pymesh.primitives": [
+      83,
+      158,
+      161,
+      399,
+      403,
+      725,
+      746
+    ],
+    "unique_indices, inv_indices = np.unique(indices, return_inverse=True)": [
+      193
+    ],
+    "vert_locs = np.concatenate((vert_locs, vs[unique_indices]))": [
+      196
+    ],
+    "if gltf.import_settings['merge_vertices']": [
+      285
+    ],
+    "skin_into_bind_pose": [
+      65,
+      67,
+      305,
+      306,
+      633
+    ],
+    "mesh.vertices.add": [
+      318
+    ]
+  },
+  "historicalImporterSourceHashAvailable": false,
+  "historicalLimit": "ST79 retained version and recipe, not historical source hash. Current algorithm plus direct asset-specific saved weights/topology provenance corroborate this map, not a generic importer guarantee.",
+  "savedMesh": {
+    "vertices": 6832,
+    "triangles": 3626,
+    "bones": 13,
+    "materials": 6,
+    "primitiveChecks": [
+      {
+        "primitive": 0,
+        "offset": 0,
+        "count": 2158,
+        "indexDomainComplete": true,
+        "coincidentPositionGroups": 572
+      },
+      {
+        "primitive": 1,
+        "offset": 2158,
+        "count": 1800,
+        "indexDomainComplete": true,
+        "coincidentPositionGroups": 518
+      },
+      {
+        "primitive": 2,
+        "offset": 3958,
+        "count": 1758,
+        "indexDomainComplete": true,
+        "coincidentPositionGroups": 511
+      },
+      {
+        "primitive": 3,
+        "offset": 5716,
+        "count": 644,
+        "indexDomainComplete": true,
+        "coincidentPositionGroups": 154
+      },
+      {
+        "primitive": 4,
+        "offset": 6360,
+        "count": 280,
+        "indexDomainComplete": true,
+        "coincidentPositionGroups": 65
+      },
+      {
+        "primitive": 5,
+        "offset": 6640,
+        "count": 192,
+        "indexDomainComplete": true,
+        "coincidentPositionGroups": 48
+      }
+    ],
+    "allWeightsExact": true,
+    "weightsDigest": "d8a778652d1733fa73c2e742096f58962e1ec78126e7ad8fbab5d9c858882316",
+    "triangleMultisetDigest": "c6cf9996567b35625e56c2111737130beb58f80f40ba62ecb928955b3f7129fb",
+    "rawToSavedMaxAbsComponentMeters": 1.5422701835632324e-06,
+    "socket": {
+      "rawNode": 1,
+      "rawParent": 2,
+      "blenderParent": "Unit-K Rig",
+      "parentBone": "Forearm.R"
+    },
+    "helpers": [
+      {
+        "name": "Icosphere",
+        "vertices": 42,
+        "triangles": 80,
+        "customShapeUsers": 13
+      }
+    ],
+    "omittedTargetInventory": {
+      "drivers": [],
+      "objectAndBoneConstraints": 0,
+      "shapeKeys": null,
+      "modifiers": [
+        "ARMATURE"
+      ]
+    },
+    "units": {
+      "system": "METRIC",
+      "lengthUnit": "METERS",
+      "scaleLength": 1.0
+    }
+  },
+  "fixedCoordinateConversion": "C(x,y,z)=(x,-z,y); proper orthonormal rotation, no registration or scaling",
+  "independentOpeningWorldMatrixRelations": [
+    {
+      "object": "Unit-K",
+      "sourceNode": 16,
+      "nativeMatrixColumnMajor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bpyMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "CWorldCInverseMaxAbsComponent": 0.0
+    },
+    {
+      "object": "Unit-K Rig",
+      "sourceNode": 15,
+      "nativeMatrixColumnMajor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bpyMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "CWorldCInverseMaxAbsComponent": 0.0
+    },
+    {
+      "object": "Unit-K Skin",
+      "sourceNode": 14,
+      "nativeMatrixColumnMajor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bpyMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "CWorldCInverseMaxAbsComponent": 0.0
+    },
+    {
+      "object": "Muzzle",
+      "sourceNode": 1,
+      "nativeMatrixColumnMajor": [
+        0.9284765995870262,
+        -1.0527168242679963e-07,
+        0.3713907159302837,
+        0,
+        -0.20044150043409473,
+        -0.8418542158536002,
+        0.5011035449532967,
+        0,
+        0.3126565563468404,
+        -0.5397050054232388,
+        -0.7816420432970508,
+        0,
+        -0.4125882830708921,
+        0.7495287335211105,
+        0.20797114689563861,
+        1
+      ],
+      "bpyMatrixRows": [
+        [
+          0.9284771084785461,
+          -0.31265711784362793,
+          -0.20044156908988953,
+          -0.41258856654167175
+        ],
+        [
+          -0.3713906407356262,
+          -0.7816425561904907,
+          -0.5011036396026611,
+          -0.20797106623649597
+        ],
+        [
+          -2.980232238769531e-07,
+          0.5397053956985474,
+          -0.8418547511100769,
+          0.7495284080505371
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "CWorldCInverseMaxAbsComponent": 5.614967875100518e-07
+    }
+  ],
+  "channels": [
+    {
+      "clip": "Pose_Check",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "Run",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "Jump",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "Dash",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "DashToIdle",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "Idle",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "DashToFall",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "AirLand",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "Shoot",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "Fall",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    },
+    {
+      "clip": "Land",
+      "channels": 39,
+      "bones": 13,
+      "nativeTargetsAndTimesExact": true,
+      "bpyTargetsAndFloat32FrameTimesExact": true
+    }
+  ]
+}

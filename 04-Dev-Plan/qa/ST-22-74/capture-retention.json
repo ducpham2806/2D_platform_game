@@ -1,0 +1,27 @@
+{
+  "status": "PARENT_SELF_VERIFIED",
+  "captures": {
+    "candidate": {
+      "jsonSha256": "2694818074777260140f00c1b053b909ffe1749686a476fe5462f5991c4d3ad9",
+      "gzipSha256": "bc9203108e7801bad7fec93d01150a09de3947611242399f585c1740c1395de0",
+      "rows": 81,
+      "liveRows": 74,
+      "bytePreserving": true
+    },
+    "control": {
+      "jsonSha256": "270010237b819d85022257e75400b4fd419efb2de7c01d288ae5561e77e91006",
+      "gzipSha256": "8ef205d8a67645e274b8d8ba8b78ff3db7ffd750d8f8c31d3e13ea8e1601de77",
+      "rows": 81,
+      "liveRows": 74,
+      "bytePreserving": true
+    }
+  },
+  "retainedPNGs": 11,
+  "retainedMP4s": 3,
+  "framesPerMovie": 79,
+  "fps": 30,
+  "candidateT": 0.08,
+  "controlT": 0.12,
+  "sameHelperHash": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+  "sourceNoRowsRoundedOrDropped": true
+}

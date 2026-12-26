@@ -1,0 +1,22 @@
+{
+  "status": "PASS_ROOT_INTEGRATION_ONLY",
+  "baseCommit": "344e8e2a793d3b1aebb7f46e3f47f8337c83da2d",
+  "protectedOtherTrackedFiles": 3751,
+  "oldSourcesCandidateAssetsAnimationVfxRuntimePreserved": true,
+  "preflightFiles": 13,
+  "preflightBytes": 69958,
+  "preflightShaList": "adbc60228f6f2563201f189e5a60c92e737e8f74fdd0e84164553cac43eaf53d",
+  "preflightClosedInventory": true,
+  "oldMotionNodes": 202,
+  "newMotionNodes": 203,
+  "oldCanvasAssetsNodesEdgesLayoutViewportIndexJobsPreserved": true,
+  "sourceIndexAndCanonicalAppendOnly": true,
+  "journalEntries": 3,
+  "oldestArchivedUnchanged": true,
+  "contextBytes": 20085,
+  "GLBExportSavePoseActionMutation": false,
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "rootIsIndependentReviewer": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

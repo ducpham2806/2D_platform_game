@@ -1,0 +1,21 @@
+{
+  "status": "PASS_BOUNDED_PERSISTED_CANDIDATE_DRAFT",
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "workerShaList": "f4fb85ede8dd29c60a22e37e1d2d4c708fa7651b915935c3cef3698a7e0530c9",
+  "stableOutputs": {
+    "audit.json": "12e81989f0db6472149c3b5665be10b04cacf516a757bfbe5419f5c41188dfa6",
+    "own-bpy.json": "3681e02ee751d8c83575634a8778d443a5e6824bd04947cb56c439b341ede1b9",
+    "own-native.json": "c46727536736e57fac6f30d7d26346538aa54b3b39d46a6a5df899eae500ca42",
+    "probe-comparison.json": "8a69c70fd6e9295a9f0e69552c3da6f9c8092ca9d45f56361e5d2719f7a02e41",
+    "preservation.json": "0a9e854615381e1f6cb13032bcff19fb290079f9dafa00afac6129fcc92692a2"
+  },
+  "independentReviewer": true,
+  "workerCLISharedReproductionDisclosed": true,
+  "boundedAuthoredAndRuntimeChecks": "PASS",
+  "finalBuilderRecreate": "NOT_VERIFIED",
+  "rootReproductionPending": true,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "draft": true,
+  "exportOrRuntimePromotion": false
+}

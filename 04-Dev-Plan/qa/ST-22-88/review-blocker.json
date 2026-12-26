@@ -1,0 +1,8 @@
+{
+  "status": "INDEPENDENT_REVIEW_NOT_VERIFIED",
+  "lastObservedErrorFrom87": "Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "restoredCreditEvidence": false,
+  "agentRetryReplacementRefillPurchase": false,
+  "rootWorkflow": "Serialmethod/implementation/selfQA diagnosticDRAFT;rootnotindependentreviewer",
+  "productionRuntimeG1Approval": false
+}

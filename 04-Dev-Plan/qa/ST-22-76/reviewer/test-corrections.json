@@ -1,0 +1,18 @@
+{
+  "harnessOnly": [
+    {
+      "run": "initial run1",
+      "observation": "TypeError reading undefined matrixWorld from frozen74 raw DTO",
+      "correction": "Frozen/current raw bone DTO uses worldMatrix; reconstruction validation accepts worldMatrix (matrixWorld fallback for compatibility)",
+      "productDefect": false
+    },
+    {
+      "run": "final bundle finishing",
+      "observation": "Parent75 pins initially checked before build; post-run group also names parent75",
+      "correction": "Added same SHA re-read after browser close; manually checked unchanged8pins before bundle, parent runner reproduction executes that loop too",
+      "productDefect": false
+    }
+  ],
+  "productChangesRequested": false,
+  "productSourceUnchanged": true
+}

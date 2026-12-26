@@ -1,0 +1,15 @@
+{
+  "status": "PASS_ALL_PROTECTED_INPUTS_UNCHANGED",
+  "initialBase": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "predeclarationCommit": "57f8705220f79550b04c5158c8940ad6602ee495",
+  "guardedOtherTrackedFiles": 3657,
+  "immutablePlanIncluded": "04-Dev-Plan/qa/ST-22-86/plan.md",
+  "beforeInventorySha256": "59835e754195ccc6e90a4d9199e455e1e0aab245ff45789f875eab7f594a799a",
+  "afterInventorySha256": "59835e754195ccc6e90a4d9199e455e1e0aab245ff45789f875eab7f594a799a",
+  "changedFiles": [],
+  "unchanged": true,
+  "candidateReadOnly": true,
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "sourceGLBAndBlendUnchanged": true,
+  "workerRepoWrites": 0
+}

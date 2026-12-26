@@ -1,0 +1,113 @@
+{
+  "status": "FROZEN_WORKER_PACKET_AWAITING_FRESH_REVIEW",
+  "baseCommit": "6db35ef7713db3642512977b701c4a6a803e4ba1",
+  "predeclarationCommit": "ba52b37f1026f1a344ed8f7ba169d5419fe148d5",
+  "logicalRequestedRows": 45,
+  "actualBpyClocks": 44,
+  "nativeActionTimes": 44,
+  "posedStates": {
+    "Bpy": 135,
+    "native": 45
+  },
+  "payloadFiles": [
+    {
+      "path": "README.md",
+      "bytes": 7683,
+      "sha256": "1ce28d835f1a9d13255fd532620f363b298dad4ffd0c6c8722b5b45223d8bbdc"
+    },
+    {
+      "path": "bpy_probe.py",
+      "bytes": 16159,
+      "sha256": "529f42420df6b8052a68f3afb6e465577b7221b498fbc6ad22149659365f30e2"
+    },
+    {
+      "path": "component_witnesses.py",
+      "bytes": 1826,
+      "sha256": "ebec9d9465619be205a5ede11cc47a8f0d6229aefcca253204908a35def7ba09"
+    },
+    {
+      "path": "implementation-history.json",
+      "bytes": 2154,
+      "sha256": "e1b55602ab585776fcb8328d3a500eebef79db0841b38e5b501e6cf3b75fab89"
+    },
+    {
+      "path": "native.mjs",
+      "bytes": 5613,
+      "sha256": "8936c5977ccf8ee0934f9e82f44aaaa4c06598c8d631ff813d1e818e85404316"
+    },
+    {
+      "path": "results/bpy.json",
+      "bytes": 426090,
+      "sha256": "fc0bc9f045aca80bd8bc7f5665d98bcbc6052278b67deb16107c9158f4b8d505"
+    },
+    {
+      "path": "results/commands.json",
+      "bytes": 1146,
+      "sha256": "71e2ebc1cd084418b610b1851e2a47cb56551c556166a7879903ae3c8671c816"
+    },
+    {
+      "path": "results/native.json",
+      "bytes": 46758,
+      "sha256": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583"
+    },
+    {
+      "path": "results/pins.json",
+      "bytes": 17696,
+      "sha256": "efe6b4514985dfd81eb2bb8010a790234220496eb2e8920c4c7c6fd1e4d136a1"
+    },
+    {
+      "path": "results/preservation.json",
+      "bytes": 847,
+      "sha256": "bc1cddeff6bb59e768e30b94c5605729329cdc066f3cdf360f4c2347d319ef07"
+    },
+    {
+      "path": "results/report.json",
+      "bytes": 640615,
+      "sha256": "858ffb4dd023c6499a119442de6b88cd4d87613ba7d2853545fd5e62b91c14b3"
+    },
+    {
+      "path": "run.py",
+      "bytes": 25250,
+      "sha256": "5f82a2c081356fb1dddde2acf35fe8faf28c87bc6d5e0bd2fad589212a98d8d4"
+    },
+    {
+      "path": "static-preflight/method-proposal.md",
+      "bytes": 12186,
+      "sha256": "0633c15c1c602ec30df116dc2d6505c641ccba99632c2873029e543458f309de"
+    },
+    {
+      "path": "static-preflight/phase1-pins.json",
+      "bytes": 564,
+      "sha256": "e8ab6589426fd30126a53e8a348bea6885fc0b8be2525471c59e88a54118d6cd"
+    },
+    {
+      "path": "static-preflight/source-preflight.json",
+      "bytes": 17928,
+      "sha256": "0f1ba960a99b372b8c87855e26254df86d9e3e42c27cc85274c84ae8ae9d5840"
+    },
+    {
+      "path": "static-preflight/static-bpy-preflight.json",
+      "bytes": 2693,
+      "sha256": "bb3eb3e1cadc0ef4a1145772cc0c3c6508fcf11c650eb471b7d2c2ec29f4bbe3"
+    },
+    {
+      "path": "static-preflight/static-grid.json",
+      "bytes": 17764,
+      "sha256": "293aaf8ab77aa1925b7e29da990872f076643c4aeca75c76d4805470302f47b4"
+    },
+    {
+      "path": "static-preflight/static_bpy_preflight.py",
+      "bytes": 3475,
+      "sha256": "f00ee0abd68b779e49e7b5d94cdf10512bf2173d2942d61e581863d0807aea14"
+    },
+    {
+      "path": "static-preflight/static_grid.py",
+      "bytes": 4928,
+      "sha256": "b68cfb821a934fa5685a871e7b2caf699811531897560dc00af5ca722525cea2"
+    }
+  ],
+  "payloadFileCount": 19,
+  "payloadBytes": 1251375,
+  "rawStreams": "External run1-transient/Shoot85::NN-{N,B0,B1,B2}-points.json only; no point arrays or source assets in packet.",
+  "limits": "Finite fixed Shoot diagnostic; DRAFT/G1 open, no quality/art acceptance."
+}

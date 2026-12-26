@@ -1,0 +1,50 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "tool": "Blender 4.3.2",
+  "clip": "Fall",
+  "timeSeconds": 0.4,
+  "fps": 60,
+  "frame": 24,
+  "actionRange": [
+    0.0,
+    48.0
+  ],
+  "views": [
+    {
+      "file": "peak-front.png",
+      "camera": [
+        0,
+        -4,
+        1.0
+      ]
+    },
+    {
+      "file": "peak-right.png",
+      "camera": [
+        -4,
+        0,
+        1.0
+      ]
+    },
+    {
+      "file": "peak-rear.png",
+      "camera": [
+        0,
+        4,
+        1.0
+      ]
+    },
+    {
+      "file": "peak-threequarter.png",
+      "camera": [
+        -3,
+        -4,
+        2.1
+      ]
+    }
+  ],
+  "purpose": "Supplemental finite geometry/silhouette stills, no floor or physics; authoritative animation audit uses Three r170 and original GLB bytes",
+  "candidateSha256": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+  "workerViewedAllFourImages": true,
+  "workerObservation": "Expected slight airborne knee tuck and balancing arms; no obvious collapsed joint or cannon-through-torso at this single sampled peak. No claim of continuous collision or art acceptance."
+}

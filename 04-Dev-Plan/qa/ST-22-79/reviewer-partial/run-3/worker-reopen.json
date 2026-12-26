@@ -1,0 +1,873 @@
+{
+  "schema": "ST79_FRESH_DCC_REOPEN_REPORT_V1",
+  "status": "PASS_SAVED_EDITABLE_IMPORT_INVENTORY_ONLY",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "blender": "4.3.2",
+  "glTFImporterVersion": [
+    4,
+    3,
+    47
+  ],
+  "snapshotMatchesSaved": true,
+  "blendReadOnly": true,
+  "sourceReadOnly": true,
+  "checks": [
+    "11mappedactions retained with fake users/NLA tracks",
+    "13deform bones and one model mesh retained",
+    "allNLA muted, activeAction null, matrix_basis identity at0",
+    "model geometry/armature rest/material/action fingerprints match saved snapshot",
+    "Muzzle parent/socket inventory retained",
+    "Icosphere custom shape helper excluded from model and hidden by importer collection",
+    "source/tool/inspector pins correct; no source or blend writes"
+  ],
+  "snapshot": {
+    "schema": "ST79_DCC_SAVED_REFERENCE_SNAPSHOT_V1",
+    "status": "EDITABLE_DCC_IMPORT_DRAFT_NOT_ART_OR_RUNTIME_APPROVAL",
+    "unitSettings": {
+      "system": "METRIC",
+      "lengthUnit": "METERS",
+      "scaleLength": 1.0
+    },
+    "fps": 24,
+    "fpsBase": 1.0,
+    "frame": 0,
+    "subframe": 0.0,
+    "modelCollection": "ST79 IMPORTED MODEL - DRAFT",
+    "modelObjects": [
+      {
+        "name": "Muzzle",
+        "type": "EMPTY",
+        "parent": "Unit-K Rig",
+        "parentType": "BONE",
+        "parentBone": "Forearm.R",
+        "matrixWorld": [
+          [
+            0.9284771084785461,
+            -0.31265711784362793,
+            -0.20044156908988953,
+            -0.41258856654167175
+          ],
+          [
+            -0.3713906407356262,
+            -0.7816425561904907,
+            -0.5011036396026611,
+            -0.20797106623649597
+          ],
+          [
+            -2.980232238769531e-07,
+            0.5397053956985474,
+            -0.8418547511100769,
+            0.7495284080505371
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Unit-K",
+        "type": "EMPTY",
+        "parent": null,
+        "parentType": "OBJECT",
+        "parentBone": "",
+        "matrixWorld": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Unit-K Rig",
+        "type": "ARMATURE",
+        "parent": "Unit-K",
+        "parentType": "OBJECT",
+        "parentBone": "",
+        "matrixWorld": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Unit-K Skin",
+        "type": "MESH",
+        "parent": "Unit-K Rig",
+        "parentType": "OBJECT",
+        "parentBone": "",
+        "matrixWorld": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "meshes": [
+      {
+        "name": "Unit-K Skin",
+        "vertices": 6832,
+        "polygons": 3626,
+        "triangles": 3626,
+        "materialSlots": [
+          "Graphite | flexible joint",
+          "Petrol | enamel",
+          "Porcelain | warm satin",
+          "Ice | optical core",
+          "Recess | carbon",
+          "Amber | latch"
+        ],
+        "vertexGroups": [
+          "Pelvis",
+          "Spine",
+          "Helmet",
+          "Arm.R",
+          "Forearm.R",
+          "Arm.L",
+          "Forearm.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L"
+        ],
+        "armatureModifiers": [
+          {
+            "name": "Armature",
+            "object": "Unit-K Rig",
+            "useVertexGroups": true
+          }
+        ]
+      }
+    ],
+    "rigs": [
+      {
+        "name": "Unit-K Rig",
+        "boneCount": 13,
+        "boneNames": [
+          "Pelvis",
+          "Spine",
+          "Helmet",
+          "Arm.R",
+          "Forearm.R",
+          "Arm.L",
+          "Forearm.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L"
+        ],
+        "posePosition": "POSE",
+        "allMatrixBasisIdentity": true,
+        "activeAction": null,
+        "nlaTracks": [
+          {
+            "name": "Land",
+            "mute": true,
+            "strips": [
+              {
+                "name": "Land_Unit-K Rig",
+                "action": "Land_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  15.40000057220459
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  14.40000057220459
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Fall",
+            "mute": true,
+            "strips": [
+              {
+                "name": "Fall_Unit-K Rig",
+                "action": "Fall_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  20.200000762939453
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  19.200000762939453
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Shoot",
+            "mute": true,
+            "strips": [
+              {
+                "name": "Shoot_Unit-K Rig",
+                "action": "Shoot_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  15.40000057220459
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  14.40000057220459
+                ]
+              }
+            ]
+          },
+          {
+            "name": "AirLand",
+            "mute": true,
+            "strips": [
+              {
+                "name": "AirLand_Unit-K Rig",
+                "action": "AirLand_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  8.200000762939453
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  7.200000286102295
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DashToFall",
+            "mute": true,
+            "strips": [
+              {
+                "name": "DashToFall_Unit-K Rig",
+                "action": "DashToFall_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  6.199999809265137
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  5.199999809265137
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Idle",
+            "mute": true,
+            "strips": [
+              {
+                "name": "Idle_Unit-K Rig",
+                "action": "Idle_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  29.80000114440918
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  28.80000114440918
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DashToIdle",
+            "mute": true,
+            "strips": [
+              {
+                "name": "DashToIdle_Unit-K Rig",
+                "action": "DashToIdle_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  7.40000057220459
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  6.40000057220459
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dash",
+            "mute": true,
+            "strips": [
+              {
+                "name": "Dash_Unit-K Rig",
+                "action": "Dash_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  5.800000190734863
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  4.800000190734863
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Jump",
+            "mute": true,
+            "strips": [
+              {
+                "name": "Jump_Unit-K Rig",
+                "action": "Jump_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  6.599999904632568
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  5.599999904632568
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Run",
+            "mute": true,
+            "strips": [
+              {
+                "name": "Run_Unit-K Rig",
+                "action": "Run_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  15.40000057220459
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  14.40000057220459
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pose_Check",
+            "mute": true,
+            "strips": [
+              {
+                "name": "Pose_Check_Unit-K Rig",
+                "action": "Pose_Check_Unit-K Rig",
+                "frameRange": [
+                  1.0,
+                  37.0
+                ],
+                "actionFrameRange": [
+                  0.0,
+                  36.0
+                ]
+              }
+            ]
+          }
+        ],
+        "customShapeObjects": [
+          "Icosphere"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "name": "AirLand_Unit-K Rig",
+        "sourceClip": "AirLand",
+        "sourceDurationSeconds": 0.30000001192092896,
+        "sourceSamplerInterpolation": "LINEAR,STEP",
+        "sourceAnimationExtras": {},
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          7.200000286102295
+        ],
+        "fcurves": 130,
+        "keyframePoints": 1195,
+        "interpolationCounts": {
+          "CONSTANT": 150,
+          "LINEAR": 1045
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "08002f18f1d60cd06b8762b71e2922bc6365e3c8bdc6d1b50805f3842c5eda48"
+      },
+      {
+        "name": "DashToFall_Unit-K Rig",
+        "sourceClip": "DashToFall",
+        "sourceDurationSeconds": 0.21666666865348816,
+        "sourceSamplerInterpolation": "LINEAR,STEP",
+        "sourceAnimationExtras": {},
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          5.199999809265137
+        ],
+        "fcurves": 130,
+        "keyframePoints": 920,
+        "interpolationCounts": {
+          "CONSTANT": 150,
+          "LINEAR": 770
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "3a4572b808dc989ee384a666e6d7e892895fbdf420e8b0c7c5fd54560b45fe77"
+      },
+      {
+        "name": "DashToIdle_Unit-K Rig",
+        "sourceClip": "DashToIdle",
+        "sourceDurationSeconds": 0.2666666805744171,
+        "sourceSamplerInterpolation": "LINEAR,STEP",
+        "sourceAnimationExtras": {},
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          6.40000057220459
+        ],
+        "fcurves": 130,
+        "keyframePoints": 1085,
+        "interpolationCounts": {
+          "CONSTANT": 150,
+          "LINEAR": 935
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "d27fb9b6b62bd0ab55edbd30df929c5a20bc3270a9322ed8785d49c1c501dba9"
+      },
+      {
+        "name": "Dash_Unit-K Rig",
+        "sourceClip": "Dash",
+        "sourceDurationSeconds": 0.20000000298023224,
+        "sourceSamplerInterpolation": "LINEAR,STEP",
+        "sourceAnimationExtras": {},
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          4.800000190734863
+        ],
+        "fcurves": 130,
+        "keyframePoints": 865,
+        "interpolationCounts": {
+          "CONSTANT": 150,
+          "LINEAR": 715
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "353fa6eb501db3ec768cebeb128d8d646c6d397f8d8ba19b0f318cb3bdf8d9d7"
+      },
+      {
+        "name": "Fall_Unit-K Rig",
+        "sourceClip": "Fall",
+        "sourceDurationSeconds": 0.800000011920929,
+        "sourceSamplerInterpolation": "CUBICSPLINE,STEP",
+        "sourceAnimationExtras": {
+          "gravity": "none baked; controller responsibility",
+          "landStillMissing": true,
+          "loop": "one periodic airborne flex/brace; no foot planting",
+          "movingJoints": [
+            "Thigh.R",
+            "Shin.R",
+            "Foot.R",
+            "Thigh.L",
+            "Shin.L",
+            "Foot.L",
+            "Arm.R",
+            "Arm.L"
+          ],
+          "nominalDurationSeconds": 0.8,
+          "referenceClip": "Jump",
+          "referenceTimeSeconds": 0.23333333432674408,
+          "reviewOnly": true,
+          "rootMode": "fixed"
+        },
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          19.200000762939453
+        ],
+        "fcurves": 130,
+        "keyframePoints": 740,
+        "interpolationCounts": {
+          "BEZIER": 544,
+          "CONSTANT": 196
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "2381a0e44cc95b0642e80e9c8614850d8d42e4749129e5aa90812a5aefb6a693"
+      },
+      {
+        "name": "Idle_Unit-K Rig",
+        "sourceClip": "Idle",
+        "sourceDurationSeconds": 1.2000000476837158,
+        "sourceSamplerInterpolation": "LINEAR,STEP",
+        "sourceAnimationExtras": {},
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          28.80000114440918
+        ],
+        "fcurves": 130,
+        "keyframePoints": 1112,
+        "interpolationCounts": {
+          "CONSTANT": 236,
+          "LINEAR": 876
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "3d3e0319fde8fae53a611228a86b5c722130bc2a80cce3d2f3d699663780f7b8"
+      },
+      {
+        "name": "Jump_Unit-K Rig",
+        "sourceClip": "Jump",
+        "sourceDurationSeconds": 0.23333333432674408,
+        "sourceSamplerInterpolation": "CUBICSPLINE,LINEAR,STEP",
+        "sourceAnimationExtras": {},
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          5.599999904632568
+        ],
+        "fcurves": 130,
+        "keyframePoints": 1104,
+        "interpolationCounts": {
+          "BEZIER": 348,
+          "CONSTANT": 156,
+          "LINEAR": 600
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "25757a4f967afc9f09f35952eb2347a600f297c657a30ffa3baca0004b6d6b15"
+      },
+      {
+        "name": "Land_Unit-K Rig",
+        "sourceClip": "Land",
+        "sourceDurationSeconds": 0.6000000238418579,
+        "sourceSamplerInterpolation": "CUBICSPLINE",
+        "sourceAnimationExtras": {
+          "footTargets": "Beforeplant quintic recenter plusclearance; at/postplant constant Idle0 ankleXYZ/worldfootq targets",
+          "keyCount": 129,
+          "nominalDurationSeconds": 0.6,
+          "nominalPlantTimeSeconds": 0.3,
+          "plantTimeSeconds": 0.30000001192092896,
+          "replacesSourceClip": "Land",
+          "requiredClipNamesPresent": [
+            "Idle",
+            "Run",
+            "Jump",
+            "Fall",
+            "Land",
+            "Dash",
+            "Shoot"
+          ],
+          "reviewOnly": true,
+          "rootMode": "identity asset scene/root; Pelvis local cushion -25mm sin^4",
+          "study": "Replace only sourceLand: airborne recenter followed by fixed Idle-foot target phase; no contact/controller acceptance",
+          "worldGravity": "none baked"
+        },
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          14.40000057220459
+        ],
+        "fcurves": 130,
+        "keyframePoints": 16770,
+        "interpolationCounts": {
+          "BEZIER": 16770
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "b7447b0828e0aadc97578d08137437852b69a4f07a13823fbe28b20205737cd0"
+      },
+      {
+        "name": "Pose_Check_Unit-K Rig",
+        "sourceClip": "Pose_Check",
+        "sourceDurationSeconds": 1.5,
+        "sourceSamplerInterpolation": "CUBICSPLINE,LINEAR,STEP",
+        "sourceAnimationExtras": {},
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          36.0
+        ],
+        "fcurves": 130,
+        "keyframePoints": 3668,
+        "interpolationCounts": {
+          "BEZIER": 2172,
+          "CONSTANT": 164,
+          "LINEAR": 1332
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "e6834090e8dafdf36df77c773f8eb6fa45c9dc8e43ddb805fca7442957966430"
+      },
+      {
+        "name": "Run_Unit-K Rig",
+        "sourceClip": "Run",
+        "sourceDurationSeconds": 0.6000000238418579,
+        "sourceSamplerInterpolation": "LINEAR,STEP",
+        "sourceAnimationExtras": {},
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          14.40000057220459
+        ],
+        "fcurves": 130,
+        "keyframePoints": 2185,
+        "interpolationCounts": {
+          "CONSTANT": 150,
+          "LINEAR": 2035
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "23a2fd05a2bd8a4ab57088aa832d4afaa033c38620cc5863cc97a61be97e029a"
+      },
+      {
+        "name": "Shoot_Unit-K Rig",
+        "sourceClip": "Shoot",
+        "sourceDurationSeconds": 0.6000000238418579,
+        "sourceSamplerInterpolation": "CUBICSPLINE,STEP",
+        "sourceAnimationExtras": {
+          "aimWindowSeconds": [
+            0.13,
+            0.38
+          ],
+          "durationSeconds": 0.6,
+          "eventPurpose": "Art-preview only; not gameplay pacing or accepted combat timing",
+          "fireTimeSeconds": 0.18,
+          "flashWindowSeconds": [
+            0.18,
+            0.38
+          ],
+          "movingJoints": [
+            "Arm.R",
+            "Forearm.R"
+          ],
+          "recoilPeakSeconds": 0.25,
+          "referencePose": "Idle t=0",
+          "reviewOnly": true
+        },
+        "sourceStatus": "IMPORTED_DRAFT_CURVE_PARITY_NOT_VERIFIED",
+        "frameRange": [
+          0.0,
+          14.40000057220459
+        ],
+        "fcurves": 130,
+        "keyframePoints": 308,
+        "interpolationCounts": {
+          "BEZIER": 64,
+          "CONSTANT": 244
+        },
+        "useFakeUser": true,
+        "users": 2,
+        "contentSha256": "90ff3ec8998b9c10bf01635ccc49fee9080ca64af99e5834e6ceb9f005a51a57"
+      }
+    ],
+    "evaluatedMeshCounts": [
+      {
+        "name": "Unit-K Skin",
+        "vertices": 6832,
+        "triangles": 3626
+      }
+    ],
+    "referenceWorldBoundsBlender": {
+      "min": [
+        -0.5115388035774231,
+        -0.29622888565063477,
+        -6.204194846759492e-07
+      ],
+      "max": [
+        0.41499999165534973,
+        0.1469999998807907,
+        1.8000000715255737
+      ]
+    },
+    "muzzle": {
+      "parent": "Unit-K Rig",
+      "parentType": "BONE",
+      "parentBone": "Forearm.R",
+      "matrixWorld": [
+        [
+          0.9284771084785461,
+          -0.31265711784362793,
+          -0.20044156908988953,
+          -0.41258856654167175
+        ],
+        [
+          -0.3713906407356262,
+          -0.7816425561904907,
+          -0.5011036396026611,
+          -0.20797106623649597
+        ],
+        [
+          -2.980232238769531e-07,
+          0.5397053956985474,
+          -0.8418547511100769,
+          0.7495284080505371
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "otherMeshDatablocks": [
+      {
+        "name": "Icosphere",
+        "type": "MESH",
+        "linkedToScene": true,
+        "collections": [
+          {
+            "name": "glTF_not_exported",
+            "hideRender": true,
+            "hideViewport": true
+          }
+        ],
+        "customShapeForBones": [
+          "Arm.L",
+          "Arm.R",
+          "Foot.L",
+          "Foot.R",
+          "Forearm.L",
+          "Forearm.R",
+          "Helmet",
+          "Pelvis",
+          "Shin.L",
+          "Shin.R",
+          "Spine",
+          "Thigh.L",
+          "Thigh.R"
+        ],
+        "hideRender": false,
+        "vertices": 42,
+        "triangles": 80
+      }
+    ],
+    "nonRenderResultImages": 0,
+    "materialCount": 6,
+    "contentFingerprints": {
+      "modelMeshes": {
+        "Unit-K Skin": "06f98f748b8e1abcc0522034524a9a6262b9e72174f573dbe8fe493b799c8b3f"
+      },
+      "armatureRestData": {
+        "Unit-K Rig": "849d530f26b1456321fec603adc23268561f2db8f515236ce00a33ac6fd9f739"
+      },
+      "materials": {
+        "Graphite | flexible joint": "7a175f63acce3955813f8d78616ee55b00348a93c9a6684e7f249f726e5bda0b",
+        "Petrol | enamel": "de7125e9705171977ab93a8b80fc2eb4c05abc132be9c674731cf858602e50d4",
+        "Porcelain | warm satin": "09be84659bdd7d09d458bd67394f6bc61ed04e56d0125de3a244b8c44968134a",
+        "Ice | optical core": "edc769fc720e03642bbf5406af0878b0a13c83a3e6b039f9b2a76bbddac282ed",
+        "Recess | carbon": "822b08c68b5567e43be28fc2a8fa783d9b2d164681094d46eefa675555e2a862",
+        "Amber | latch": "97182859a7c4a5ecee7d4ade83fdc094ed2d6f6473609a9fff57e716f4b04d3c"
+      },
+      "actions": {
+        "AirLand_Unit-K Rig": "08002f18f1d60cd06b8762b71e2922bc6365e3c8bdc6d1b50805f3842c5eda48",
+        "Dash_Unit-K Rig": "353fa6eb501db3ec768cebeb128d8d646c6d397f8d8ba19b0f318cb3bdf8d9d7",
+        "DashToFall_Unit-K Rig": "3a4572b808dc989ee384a666e6d7e892895fbdf420e8b0c7c5fd54560b45fe77",
+        "DashToIdle_Unit-K Rig": "d27fb9b6b62bd0ab55edbd30df929c5a20bc3270a9322ed8785d49c1c501dba9",
+        "Fall_Unit-K Rig": "2381a0e44cc95b0642e80e9c8614850d8d42e4749129e5aa90812a5aefb6a693",
+        "Idle_Unit-K Rig": "3d3e0319fde8fae53a611228a86b5c722130bc2a80cce3d2f3d699663780f7b8",
+        "Jump_Unit-K Rig": "25757a4f967afc9f09f35952eb2347a600f297c657a30ffa3baca0004b6d6b15",
+        "Land_Unit-K Rig": "b7447b0828e0aadc97578d08137437852b69a4f07a13823fbe28b20205737cd0",
+        "Pose_Check_Unit-K Rig": "e6834090e8dafdf36df77c773f8eb6fa45c9dc8e43ddb805fca7442957966430",
+        "Run_Unit-K Rig": "23a2fd05a2bd8a4ab57088aa832d4afaa033c38620cc5863cc97a61be97e029a",
+        "Shoot_Unit-K Rig": "90ff3ec8998b9c10bf01635ccc49fee9080ca64af99e5834e6ceb9f005a51a57"
+      }
+    },
+    "sourceMetadata": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+      "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+      "baseCommit": "56b204cc151545d2e1f489631a60903d85529e4e",
+      "displayPose": "Imported armature reference; matrix_basis identity; no active action; all NLA muted. Not verified anatomical neutral/T-pose/bind pose."
+    },
+    "reviewSetup": {
+      "collection": "ST79 REVIEW CAMERAS - DRAFT",
+      "objects": [
+        "DRAFT Front - imported reference",
+        "DRAFT Left hand - imported reference"
+      ],
+      "activeCamera": "DRAFT Front - imported reference",
+      "engine": "BLENDER_WORKBENCH",
+      "resolution": [
+        1280,
+        800,
+        100
+      ],
+      "colorType": "MATERIAL",
+      "lighting": "STUDIO",
+      "studioLight": "paint.sl",
+      "viewTransform": "Standard"
+    },
+    "artAccepted": false,
+    "humanFeedbackCollected": false,
+    "g1": "OPEN_NOT_ACCEPTED"
+  },
+  "neutralPoseVerified": false,
+  "losslessMotionOrMaterialRoundtripVerified": false,
+  "originalAuthoringHistoryRecovered": false,
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

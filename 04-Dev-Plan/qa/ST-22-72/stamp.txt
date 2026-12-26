@@ -1,0 +1,6 @@
+ST-22-72 | 2026-12-11T03:12:24.186068+00:00
+Base cb18289e0908a8d075a84998b1623ae421a4f365
+Renderer bc5be9c7f491a7ca5d9eb181be1a2c45aa6e13b0d6b5265fa944909cb1b13b2d
+Audit 489f082359c9727cf70fb09dcf9eb69121736accd606f5f9af0bbeda053fac76
+Proves frozen71 observer +67/70 helper captures, raw/matrix/buffer/encoded correspondence on local Chromium/Three170. SELF-VERIFIED; fresh independent review NOT VERIFIED.
+No motion/model/runtime/profile/G1 acceptance or provider generation/purchase.

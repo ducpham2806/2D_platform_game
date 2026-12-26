@@ -1,0 +1,146 @@
+{
+  "status": "CAPTURED_ACTUAL_R170_PAIRED_SCENE_DRAFT",
+  "assetSha256": "aa68df68e2269f8790767116ae1cfdee1645e548798c3c5a4f64633fa5bd572d",
+  "referenceSha256": "7302d1b3fce8cbb60ccefdfa6ca12c105d2e59e390e9ca5b8817f6a15de5307f",
+  "sourceBpyReportSha256": "62fef714ec1bc23cdbc6a64171222bf4215442edde5b644b9e7a31361f57bd75",
+  "frames": [
+    {
+      "name": "pose-64",
+      "png": "pose-64.png",
+      "sha256": "f6de49b3838efa093236302852442cccf72922fdd1a725bd28953b495697dfe6",
+      "clipName": "Pose_Check",
+      "seconds": 0.5685833295186361,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ],
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "projection": "orthographic",
+      "zoom": 1.1366286023468335,
+      "cameraPosition": [
+        -0.05245085025981677,
+        1.599713545532966,
+        5.187537177719174
+      ],
+      "center": [
+        -0.05245085025981677,
+        0.8997135455329661,
+        0.18753717771917433
+      ],
+      "bounds": [
+        [
+          -1.6766875115069761,
+          -0.00001997595594536235,
+          -0.1788218999713296
+        ],
+        [
+          1.5717858109873426,
+          1.7994470670218776,
+          0.5538962554096782
+        ]
+      ],
+      "freshRigs": 2
+    },
+    {
+      "name": "pose-166",
+      "png": "pose-166.png",
+      "sha256": "a9cf5ca559b24e46cdf796cacbd887706ff69ace41ce02d36060ab76539ec003",
+      "clipName": "Pose_Check",
+      "seconds": 1.3884167671203613,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ],
+        [
+          "AirLand",
+          "Dash",
+          "DashToFall",
+          "DashToIdle",
+          "Fall",
+          "Idle",
+          "Jump",
+          "Land",
+          "Pose_Check",
+          "Run",
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "projection": "orthographic",
+      "zoom": 1.1416531823021274,
+      "cameraPosition": [
+        -0.05191245593043292,
+        1.600079257963894,
+        5.06749411199261
+      ],
+      "center": [
+        -0.05191245593043292,
+        0.9000792579638941,
+        0.06749411199261005
+      ],
+      "bounds": [
+        [
+          -1.6690006178808976,
+          -0.000019621739021746624,
+          -0.15601521021942893
+        ],
+        [
+          1.5651757060200318,
+          1.80017813766681,
+          0.291003434204649
+        ]
+      ],
+      "freshRigs": 2
+    }
+  ],
+  "pageErrors": [],
+  "browser": "156.0.8078.79",
+  "headless": true,
+  "softwareRendererRequested": true,
+  "artHumanG1Approval": false,
+  "limits": "Technical screenshot only; no performance/PBR/quality approval or imagebyteidentityacrossGPUs"
+}

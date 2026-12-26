@@ -1,0 +1,20 @@
+{
+  "baseCommit": "cb18289e0908a8d075a84998b1623ae421a4f365",
+  "engine": "Three r170 / Vite, OhMyGame beta.5.12 ae465347",
+  "task": "ST72 draft actual/native guide animation preview from frozen71 observer + frozen67/70 helpers",
+  "writeSet": [
+    "04-Dev-Plan/qa/ST-22-72",
+    "04-Dev-Plan/stories/ST-22-72-unit-k-aim-guide-preview.md",
+    "append canvas/media/doc indices and required session docs"
+  ],
+  "successChecks": [
+    "two separate PC/touch captures + source/raw/encoded lineage",
+    "normalized2mguide geometry and native comparison",
+    "pauseFX/reset/dispose and errors",
+    "source/runtime protection",
+    "game/docs/assets/native checks"
+  ],
+  "OWR": "Parent serial fallback; only root live, prior workspace agent credit error persists without evidence of refill. No retry/refill. Fresh independent review NOT VERIFIED.",
+  "acceptance": "DRAFT technical preview; no profile/motion/runtime/G1 decision",
+  "providerGenerationOrPurchases": false
+}

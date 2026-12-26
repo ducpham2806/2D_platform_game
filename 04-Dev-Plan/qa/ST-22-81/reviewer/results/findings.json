@@ -1,0 +1,49 @@
+{
+  "blockingDefects": [],
+  "openFindings": [],
+  "closedFindings": [
+    {
+      "id": "LOW-01",
+      "severity": "LOW",
+      "status": "CLOSED_VERIFIED_REVISION2",
+      "file": "results/blender-preflight.json",
+      "field": "importerDerivation.lines",
+      "expectedInstalledLineLocators": {
+        "primitiveLoop": 161,
+        "uniqueIndices": 193,
+        "concatenate": 196,
+        "mergeGuard": 285,
+        "bindPose": 305,
+        "verticesAdd": 318,
+        "meshValidate": 502
+      },
+      "originalRevision1Locators": {
+        "primitiveLoop": 164,
+        "uniqueIndices": 197,
+        "concatenate": 200,
+        "mergeGuard": 285,
+        "bindPose": 305,
+        "verticesAdd": 319,
+        "meshValidate": 502
+      },
+      "revision2RecordedLocators": {
+        "primitiveLoop": 161,
+        "uniqueIndices": 193,
+        "concatenate": 196,
+        "mergeGuard": 285,
+        "bindPose": 305,
+        "verticesAdd": 318,
+        "meshValidate": 502
+      },
+      "impact": "Navigation only. Revision2 generator resolves installed source statements dynamically and the report matches the independently inspected source. Core metrics/summary/coverage/heatmap-table hashes match independently reproduced revision1. No measurement or source asset impact.",
+      "revision1WorkerShaList": "5ad42351dc5fe0d76dc699a352b13fb1351002f2553ea99e21e42b0b2c1095ce",
+      "revision2WorkerShaList": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba",
+      "coreV1Sha256": {
+        "metrics.jsonl": "453b3f692f8742f6a0773e2193007947a1804d204273655ba2eb546fc4496315",
+        "summary.json": "9482b38250e577ce4be9ceb48caa8de9869106bfed17397301109656064c7847",
+        "coverage.json": "9c71db1a494570ab6fbac6ba23e5981a0a08e447a1a90e56b038a3d16b0a3f66",
+        "heatmap-table.json": "8f610068a1bc39c09aab399078442ada0a0a3f59a8c88ddcfad9a80f1b5fc2e5"
+      }
+    }
+  ]
+}

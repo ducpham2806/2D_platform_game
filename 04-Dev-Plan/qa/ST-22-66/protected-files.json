@@ -1,0 +1,91 @@
+{
+  "baseCommit": "15def95f475db795ae70977d33e0614f779b0ba3",
+  "files": [
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+      "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs",
+      "sha256": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-study/README.md",
+      "sha256": "6ea5e4cc9e8e70093ed91a79945141e5791c5cdacc11a508638e2fce52c6ca58",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-study/SHA256SUMS",
+      "sha256": "4a1dba2ca7a5b2115af4b0fae4b72d0144796e5f29cfa5705b357f6d902e6e9b",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-study/single-rig-review-session.mjs",
+      "sha256": "7d7d891ba8cd417d9696f08ed8537fe0edc65e4877188a104d741a8ca2c3ac25",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-study/single-rig-scenarios.json",
+      "sha256": "24ec437a41d307246c6ade9b10437ebd30e2856cb7c72f8c4daebb6998c2bd74",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-study/verify-study.mjs",
+      "sha256": "c2f3990d3ae4cdad03f9cd763ea5cb312c20693b9fc8a0741fe31b10d2b3debf",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+      "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/kai.glb",
+      "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/terrain-kit.glb",
+      "sha256": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/thorna.glb",
+      "sha256": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/verdant-kit.glb",
+      "sha256": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/verdant-scenery.glb",
+      "sha256": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/prototype3d/main.ts",
+      "sha256": "d84a8446e9f38d2e419a70050d68f92a8c7aa54f49d9fb0e2d02c603c45f2f5a",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/prototype3d/models.ts",
+      "sha256": "edf29322590749deae069697ff4e7430e62f35d6b2281718163edff46b4cd3d6",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/prototype3d/ohmygame-playtest.ts",
+      "sha256": "d0b72684eae35009b344b9720b9b75131bbe991bac78d40da5fb189b775d7829",
+      "unchangedFromBase": true
+    },
+    {
+      "path": "game/src/prototype3d/view.ts",
+      "sha256": "cf13836fa91430e77f2aaae0275d0f29c8b6d218a40d61171d1cdf5e4379747d",
+      "unchangedFromBase": true
+    }
+  ],
+  "runtimeSourceDataScriptsTestsPackageChanges": []
+}

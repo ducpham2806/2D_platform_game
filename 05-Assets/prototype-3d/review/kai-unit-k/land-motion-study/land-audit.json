@@ -1,0 +1,234 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "source": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/fall-motion-study/Unit-K-Fall-draft.glb",
+    "sha256": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+    "bytes": 573708,
+    "originalBinaryPrefixBytes": 467936,
+    "originalAccessors": 496
+  },
+  "candidate": {
+    "filename": "Unit-K-Land-draft.glb",
+    "sha256": "c2906fdf62c0cb1959ba88edaaba4c10dc10f5aeb542803ee093ef87208a4874",
+    "bytes": 684820,
+    "clips": [
+      "Pose_Check",
+      "Run",
+      "Jump",
+      "Dash",
+      "DashToIdle",
+      "Idle",
+      "DashToFall",
+      "AirLand",
+      "Shoot",
+      "Fall",
+      "Land"
+    ],
+    "joints": 13,
+    "triangles": 3626,
+    "newChannels": 39
+  },
+  "controls": {
+    "filename": "authoring-land.json",
+    "sha256": "39eefa4e6a12e4b2eb51bf0b6ef767ee3ca885af810cea4538bd9bd03308aac6",
+    "keyCount": 65,
+    "nominalDuration": 0.45,
+    "packedDuration": 0.44999998807907104,
+    "recipe": {
+      "phase": "f(u)=10u^3-15u^4+6u^5",
+      "pelvisYOffsetMetres": "-0.025*sin(pi*u)^4",
+      "footTargets": "Ankle XZ and foot WORLD quaternion interpolate source endpoints with f. Foot minimum asset Y interpolates raw source endpoint minima with f. Two-bone thigh/shin IK preserves lengths; knees use interpolated source bend-plane poles.",
+      "derivatives": "Central finite differences du=1e-5 for interior packed controls, exact zero at outer endpoints. Shared incoming/outgoing derivatives make packed local C1; no claim solver path derivative exact.",
+      "root": "identity scene/root objects fixed; pelvis translation is authored local cushion, not world descent",
+      "limits": "Source start is airborne/asymmetric. New asset is recovery-pose study, no gravity/impact/contact/slide/gameplay acceptance."
+    }
+  },
+  "preservation": {
+    "tenAnimationJSONAndDataExact": true,
+    "originalBinaryPrefixExact": true,
+    "staticDataExact": true,
+    "protectedBefore": {
+      "05-Assets/prototype-3d/review/kai-unit-k/fall-motion-study/Unit-K-Fall-draft.glb": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+      "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+    },
+    "protectedAfter": {
+      "05-Assets/prototype-3d/review/kai-unit-k/fall-motion-study/Unit-K-Fall-draft.glb": "55e8b3bf6798a00dfc840d069c49125647824fd832dd5cb6ff9e932074ddceb9",
+      "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "game/public/assets/prototype3d/terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "game/public/assets/prototype3d/thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "game/public/assets/prototype3d/verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "game/public/assets/prototype3d/verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+    }
+  },
+  "measurements": {
+    "sampleHz": 1920,
+    "samples": 922,
+    "footVertices": 600,
+    "footMinima": {
+      "L": {
+        "y": -1.7251166519794255e-7,
+        "time": 0.44999998807907104
+      },
+      "R": {
+        "y": -1.7251166519794255e-7,
+        "time": 0.44999998807907104
+      }
+    },
+    "footMaxima": {
+      "L": 0.11263529630709726,
+      "R": 0.004042949423005662
+    },
+    "maxRootGap": 0,
+    "maxSegmentLengthGapMetres": 3.204226319275527e-7,
+    "pelvisLocalYRange": [
+      0.8250000476837158,
+      0.8500000376921424
+    ],
+    "endpointGaps": [
+      {
+        "time": 0,
+        "reference": "Jump END (Fall0 raw)",
+        "maxSkinnedVertexGapMetres": 1.1339115799375288e-7
+      },
+      {
+        "time": 0.44999998807907104,
+        "reference": "Idle0",
+        "maxSkinnedVertexGapMetres": 0
+      }
+    ],
+    "finiteDifferenceMaxJointSpeedDegreesPerSecond": {
+      "Pelvis": 19.02946657010105,
+      "Spine": 35.43791759673504,
+      "Helmet": 15.022523987204826,
+      "ArmR": 71.3869391357738,
+      "ForearmR": 72.8539896730311,
+      "ArmL": 123.97295920037956,
+      "ForearmL": 113.70481574504066,
+      "ThighR": 109.96501312681684,
+      "ShinR": 281.70201121971166,
+      "FootR": 138.95551144400824,
+      "ThighL": 187.2813047428447,
+      "ShinL": 329.6958298548195,
+      "FootL": 146.75107278283673
+    },
+    "angularSpeedMinimumTimeDeltaSeconds": 0.00001,
+    "angularMetric": "normalized relative-quaternion atan2, not tiny-angle acos"
+  },
+  "normalizedLocalC1Proof": [
+    {
+      "joint": "Pelvis",
+      "positiveBezierProjectionLowerBound": 0.9999993022759471,
+      "minAdjacentNormalizedDot": 0.9999993191974297,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Spine",
+      "positiveBezierProjectionLowerBound": 0.9999976386850529,
+      "minAdjacentNormalizedDot": 0.9999976389561303,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Helmet",
+      "positiveBezierProjectionLowerBound": 0.9999995676078671,
+      "minAdjacentNormalizedDot": 0.9999995757191572,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Arm.R",
+      "positiveBezierProjectionLowerBound": 0.9999904011552965,
+      "minAdjacentNormalizedDot": 0.9999904191527648,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Forearm.R",
+      "positiveBezierProjectionLowerBound": 0.9999900120203573,
+      "minAdjacentNormalizedDot": 0.9999900212756733,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Arm.L",
+      "positiveBezierProjectionLowerBound": 0.99997110506225,
+      "minAdjacentNormalizedDot": 0.9999711051968392,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Forearm.L",
+      "positiveBezierProjectionLowerBound": 0.9999756852366487,
+      "minAdjacentNormalizedDot": 0.9999756934467485,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Thigh.R",
+      "positiveBezierProjectionLowerBound": 0.9999772638875289,
+      "minAdjacentNormalizedDot": 0.9999772564385219,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Shin.R",
+      "positiveBezierProjectionLowerBound": 0.9998507290075797,
+      "minAdjacentNormalizedDot": 0.9998507202339287,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Foot.R",
+      "positiveBezierProjectionLowerBound": 0.999963656797685,
+      "minAdjacentNormalizedDot": 0.999963681619649,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Thigh.L",
+      "positiveBezierProjectionLowerBound": 0.9999340193732479,
+      "minAdjacentNormalizedDot": 0.9999340468296786,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Shin.L",
+      "positiveBezierProjectionLowerBound": 0.9997955775755064,
+      "minAdjacentNormalizedDot": 0.9997955765110268,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    },
+    {
+      "joint": "Foot.L",
+      "positiveBezierProjectionLowerBound": 0.9999594466540629,
+      "minAdjacentNormalizedDot": 0.9999594960065966,
+      "sharedDerivativeExact": true,
+      "outerDerivativeZero": true,
+      "proof": "Each packed Hermite span is Bezier; positive projection of all controls on normalized start lower-bounds norm on full span. Shared in/out derivatives make ideal normalized local rotation C1."
+    }
+  ],
+  "limits": [
+    "No provider or runtime changes; recovery-pose draft, no contact/gravity/impact/landing gameplay/G1 acceptance.",
+    "Start foot heights are airborne/asymmetric; source Idle foot minimum is slightly negative due exporter roundoff.",
+    "Explicit foot trajectories include XZ sliding; feet are not planted. No floor clipping or translation of scene/root is applied.",
+    "Packed local C1 proof does not certify natural timing or smoothness of arbitrary game transitions.",
+    "Floor extrema are finite 1920Hz/key samples; derivative estimates author controls, not analytic IK-path derivatives."
+  ]
+}

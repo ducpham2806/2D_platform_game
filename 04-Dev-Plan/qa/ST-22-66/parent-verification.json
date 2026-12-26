@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": 21,
+  "checksAndNumericSamplesEqual": true,
+  "wholeAuditByteExact": false,
+  "perLoadSignaturesStable": true,
+  "reason": "Per-load UUIDs in imported object/geometry/material fingerprints differ across parses; within-run before/after and source bytes remain unchanged.",
+  "clampedHelperSha256": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9"
+}

@@ -1,0 +1,1623 @@
+{
+  "schema": "ST77_ART_CAPTURE_PROVENANCE_V1",
+  "status": "CAPTURE_SELF_CHECKED_NOT_ART_APPROVAL",
+  "baseCommit": "ff92f5219bb42062430d76031bb73011802044d6",
+  "authorRole": "AI_WORKER_NOT_HUMAN_FEEDBACK",
+  "sourceRoom": "ST-22-76 frozen9files",
+  "scenePose": "Run frame0 with source phase0.12;notneutralTpose",
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "fullPage": true
+  },
+  "sharedCamera": true,
+  "fixedLighting": true,
+  "allSixPosesExactFrozen76Frame0": true,
+  "pairedVariantRawPoseIdentical": true,
+  "normalUrlDebugApiAbsent": true,
+  "errors": [],
+  "externalRequests": [],
+  "tools": {
+    "node": "v24.22.3",
+    "chromium": "156.0.8078.79",
+    "three": "0.170.0"
+  },
+  "sourceManifest": {
+    "schema": "ST76_INSPECTION_ROOM_PROVENANCE_V1",
+    "status": "DRAFT_REVIEW_TOOL_NOT_APPROVAL",
+    "threeVersion": "0.170.0",
+    "inputs": {
+      "helper": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs",
+        "sha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31"
+      },
+      "observer": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs",
+        "sha256": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc"
+      },
+      "control": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json",
+        "sha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+      },
+      "candidate": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/single-rig-short-bridge-scenarios.json",
+        "sha256": "088fcdd154d79cfd00b82a1258345bffc93b5ed1743548cfebc7c8baa593272e"
+      },
+      "fixture": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json",
+        "sha256": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61"
+      },
+      "profiles": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json",
+        "sha256": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24"
+      },
+      "events": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json",
+        "sha256": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf"
+      },
+      "model": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+        "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+      },
+      "fit": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+        "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f"
+      },
+      "concept": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+        "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc"
+      }
+    },
+    "sourceHashes": {
+      "build-review-room.mjs": "d81e4ce9906aed7dd744b19385f5f09bed9421f19af67eb58874c09236213a94",
+      "app.mjs": "da1f53238e511fb582e40146274748e159449d20215e47c5c06b98669251e34d",
+      "style.css": "3f49298e261fb9b61ca3290b516bbef81ca161877a7d413ada6b2e1508f8ac87",
+      "index.html": "a1ffaa1779cb02d1b22ee3ca49329fa82bf9259d8417123cdce583a0508183c6",
+      "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+      "inspection-views.json": "4201d5cf51c136c49dfd7fc3ab94b501a24ce588a7d19e79af58581c33d66fbb"
+    },
+    "parent75": {
+      "baseCommit": "79582abda3b6587b998021101fed5fe0a5c09623",
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/bridge-review-room",
+      "files": {
+        "DELIVERABLES.json": "f28a902bff7fef5dbcc8c666852fa177ba07a83a7b1eeb4f6fb014cefd0cf02b",
+        "README.md": "c9eed6e03bb7dc590e84f3248dba344d6d2f5f75dc09d05df4ffed8de28ed6e8",
+        "SHA256SUMS": "b1c1637877a9fb1730c8a39156d7b8796293a4166295df4c44fe74c345590525",
+        "app.mjs": "fc0c646f0ea46d9bc006e82ebd59d8de242a4962ac41a29a86b0293b14e1d54a",
+        "build-review-room.mjs": "7805a38b5bbfc3343f7de91f9b0cef3fd37693f7ba5cc6d778b46e33e38ed5fc",
+        "index.html": "a963e26b6981c1c31a5acdebbfcc069a9a5927b5a012a6aeaaf2011e77199b93",
+        "serve-review-room.mjs": "7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e",
+        "style.css": "7073ec0d834cba8d3af1b0b482f3c0a2e49f0be1bbc264e57bf4b75ea98218ba"
+      }
+    },
+    "inspectionViews": {
+      "schema": "ST76_FIXED_INSPECTION_VIEWS_V1",
+      "status": "DRAFT_VIEW_AID_NOT_ART_APPROVAL",
+      "defaultViewId": "threequarter75",
+      "zoom": {
+        "min": 0.75,
+        "max": 1.5,
+        "step": 0.05,
+        "default": 1,
+        "semantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM"
+      },
+      "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+      "measurement": {
+        "basis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+        "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+        "configSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+        "bounds": {
+          "min": [
+            -0.5684375124575322,
+            -0.0007979644285658338,
+            -0.32221361078878
+          ],
+          "max": [
+            0.5033740228209176,
+            1.706579237786634,
+            0.4418404379229458
+          ],
+          "center": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "size": [
+            1.0718115352784499,
+            1.7073772022151998,
+            0.7640540487117258
+          ]
+        },
+        "regions": {
+          "Helmet": {
+            "min": [
+              -0.13785322431345148,
+              1.2717793129020005,
+              -0.004037762521240135
+            ],
+            "max": [
+              0.16614558793930734,
+              1.706579237786634,
+              0.2972983759256401
+            ],
+            "center": [
+              0.014146181812927927,
+              1.4891792753443172,
+              0.1466303067022
+            ],
+            "size": [
+              0.3039988122527588,
+              0.4347999248846335,
+              0.30133613844688023
+            ]
+          },
+          "ForearmR": {
+            "min": [
+              -0.5684375124575322,
+              0.6166825758485909,
+              -0.08880484256903012
+            ],
+            "max": [
+              -0.2574517867784671,
+              1.0923150882514663,
+              0.20634767533839804
+            ],
+            "center": [
+              -0.4129446496179996,
+              0.8544988320500286,
+              0.05877141638468396
+            ],
+            "size": [
+              0.3109857256790651,
+              0.4756325124028754,
+              0.29515251790742814
+            ]
+          }
+        },
+        "nodes": {
+          "Helmet": [
+            0.014471472684539275,
+            1.3627426834058094,
+            0.13029486276422705
+          ],
+          "ArmR": [
+            -0.2127675870420102,
+            1.2389864865920712,
+            0.08385350979209452
+          ],
+          "ForearmR": [
+            -0.34758030423947806,
+            1.055534507758955,
+            -0.00923203757775136
+          ],
+          "Muzzle": [
+            -0.4651534546910481,
+            0.6643238925642068,
+            0.11510408639328194
+          ],
+          "Pelvis": [
+            0.016128168172805168,
+            0.7665677411789082,
+            0
+          ],
+          "Spine": [
+            0.02344363319808861,
+            0.9058628323550229,
+            0.011972329966709386
+          ]
+        }
+      },
+      "views": [
+        {
+          "id": "threequarter75",
+          "label": "Toàn thân · góc ST75",
+          "target": [
+            -0.2,
+            0.25,
+            0.5
+          ],
+          "position": [
+            3.8,
+            2.3,
+            5.8
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "FROZEN75_CAMERA",
+          "detailCrop": false
+        },
+        {
+          "id": "front-z-plus",
+          "label": "Trước · +Z",
+          "target": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "position": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            3.659813413567083
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_BODY",
+          "detailCrop": false
+        },
+        {
+          "id": "back-z-minus",
+          "label": "Sau · −Z",
+          "target": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "position": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            -3.540186586432917
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_BODY",
+          "detailCrop": false
+        },
+        {
+          "id": "side-x-plus",
+          "label": "Bên · +X",
+          "target": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "position": [
+            3.567468255181693,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_BODY",
+          "detailCrop": false
+        },
+        {
+          "id": "side-x-minus",
+          "label": "Bên · −X",
+          "target": [
+            -0.032531744818307284,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "position": [
+            -3.632531744818307,
+            0.8528906366790341,
+            0.05981341356708289
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_BODY",
+          "detailCrop": false
+        },
+        {
+          "id": "helmet-detail",
+          "label": "Chi tiết · mũ",
+          "target": [
+            0.014146181812927927,
+            1.4891792753443172,
+            0.1466303067022
+          ],
+          "position": [
+            0.23414618181292793,
+            1.5491792753443172,
+            1.1966303067022
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_HELMET_WEIGHT_GT_0_5",
+          "detailCrop": true
+        },
+        {
+          "id": "cannon-detail",
+          "label": "Chi tiết · pháo tay",
+          "target": [
+            -0.4129446496179996,
+            0.8544988320500286,
+            0.05877141638468396
+          ],
+          "position": [
+            -1.1129446496179995,
+            0.6044988320500286,
+            1.058771416384684
+          ],
+          "fovDegrees": 40,
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "nearM": 0.05,
+          "farM": 40,
+          "framingAnchorId": "CONTROL70_FRAME0_FOREARMR_WEIGHT_GT_0_5",
+          "detailCrop": true
+        }
+      ],
+      "limits": [
+        "Full-body inspection views fit sampled frame0/13/23 at zoom1, not an all-frame occlusion/frustum guarantee",
+        "Detail views intentionally crop body; fixed source-frame0 region can leave crop in another pose",
+        "Zoom may crop even full-body views",
+        "Same camera/target for both variants; no independent auto-framing",
+        "No art, profile, motion-naturalness, runtime, G1 or performance acceptance"
+      ]
+    },
+    "limits": [
+      "No profile winner or art/motion/G1 acceptance",
+      "Guide 2m is not range/target/miss/hit",
+      "Four live mixers total: two character plus two FX",
+      "Transport pause freezes viewing; fixture pause holds character only",
+      "No network submission or persistent notes",
+      "View/zoom changes camera only; fixed shared source-frame0 anchors, detail/zoom crops intentional"
+    ]
+  },
+  "reports": [
+    {
+      "id": "front-z-plus",
+      "file": "captures/front-z-plus.png",
+      "pngSha256": "2e37e6424d7cf87793aa35097e461e672bd262599946e61826c4c723f7057dd9",
+      "frame": 0,
+      "timeSeconds": 0,
+      "scenario": "manual-pause-fx",
+      "transportPlaying": false,
+      "guidesEnabled": false,
+      "view": {
+        "presetId": "front-z-plus",
+        "label": "Trước · +Z",
+        "zoom": 1,
+        "zoomSemantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM",
+        "framingAnchorId": "CONTROL70_FRAME0_BODY",
+        "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+        "fixedTargetM": [
+          -0.032531744818307284,
+          0.8528906366790341,
+          0.05981341356708289
+        ],
+        "authoredPositionM": [
+          -0.032531744818307284,
+          0.8528906366790341,
+          3.659813413567083
+        ],
+        "detailCrop": false,
+        "measurementBasis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+        "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+        "controlConfigSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+      },
+      "panels": [
+        {
+          "variant": "CONTROL70_T120",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              3.659813413567083
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "aa057566fe7a13a24985f9f14ba0e7338b2e924caa07426738b22b5a13c42f47",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        },
+        {
+          "variant": "CANDIDATE74_T080",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              3.659813413567083
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "c41f917615ba7f303c2e7ef7fc34397d44c652e6e8df56f74f55b817fbda2eaa",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        }
+      ],
+      "resources": {
+        "liveMixers": 4,
+        "liveCharacterRigs": 2,
+        "retiredPairs": 0,
+        "lastRetired": [],
+        "materialIsolation": true,
+        "sourceUnchanged": true,
+        "retainedPanelTemplates": 4,
+        "guidePrimitives": 12,
+        "renderers": 2
+      }
+    },
+    {
+      "id": "back-z-minus",
+      "file": "captures/back-z-minus.png",
+      "pngSha256": "00d37f520010197561796448ba1271d0810b3ff8e5003829a605c9e0802cfdad",
+      "frame": 0,
+      "timeSeconds": 0,
+      "scenario": "manual-pause-fx",
+      "transportPlaying": false,
+      "guidesEnabled": false,
+      "view": {
+        "presetId": "back-z-minus",
+        "label": "Sau · −Z",
+        "zoom": 1,
+        "zoomSemantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM",
+        "framingAnchorId": "CONTROL70_FRAME0_BODY",
+        "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+        "fixedTargetM": [
+          -0.032531744818307284,
+          0.8528906366790341,
+          0.05981341356708289
+        ],
+        "authoredPositionM": [
+          -0.032531744818307284,
+          0.8528906366790341,
+          -3.540186586432917
+        ],
+        "detailCrop": false,
+        "measurementBasis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+        "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+        "controlConfigSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+      },
+      "panels": [
+        {
+          "variant": "CONTROL70_T120",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              -3.540186586432917
+            ],
+            "quaternion": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "aa057566fe7a13a24985f9f14ba0e7338b2e924caa07426738b22b5a13c42f47",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        },
+        {
+          "variant": "CANDIDATE74_T080",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              -3.540186586432917
+            ],
+            "quaternion": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "c41f917615ba7f303c2e7ef7fc34397d44c652e6e8df56f74f55b817fbda2eaa",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        }
+      ],
+      "resources": {
+        "liveMixers": 4,
+        "liveCharacterRigs": 2,
+        "retiredPairs": 0,
+        "lastRetired": [],
+        "materialIsolation": true,
+        "sourceUnchanged": true,
+        "retainedPanelTemplates": 4,
+        "guidePrimitives": 12,
+        "renderers": 2
+      }
+    },
+    {
+      "id": "side-x-plus",
+      "file": "captures/side-x-plus.png",
+      "pngSha256": "eb4fee57af8c6664fb73c5cdf55da4e4350361c8eb1dcdd08ea498ebf80999c1",
+      "frame": 0,
+      "timeSeconds": 0,
+      "scenario": "manual-pause-fx",
+      "transportPlaying": false,
+      "guidesEnabled": false,
+      "view": {
+        "presetId": "side-x-plus",
+        "label": "Bên · +X",
+        "zoom": 1,
+        "zoomSemantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM",
+        "framingAnchorId": "CONTROL70_FRAME0_BODY",
+        "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+        "fixedTargetM": [
+          -0.032531744818307284,
+          0.8528906366790341,
+          0.05981341356708289
+        ],
+        "authoredPositionM": [
+          3.567468255181693,
+          0.8528906366790341,
+          0.05981341356708289
+        ],
+        "detailCrop": false,
+        "measurementBasis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+        "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+        "controlConfigSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+      },
+      "panels": [
+        {
+          "variant": "CONTROL70_T120",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              3.567468255181693,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "quaternion": [
+              0,
+              0.7071067811865475,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "aa057566fe7a13a24985f9f14ba0e7338b2e924caa07426738b22b5a13c42f47",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        },
+        {
+          "variant": "CANDIDATE74_T080",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              3.567468255181693,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "quaternion": [
+              0,
+              0.7071067811865475,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "c41f917615ba7f303c2e7ef7fc34397d44c652e6e8df56f74f55b817fbda2eaa",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        }
+      ],
+      "resources": {
+        "liveMixers": 4,
+        "liveCharacterRigs": 2,
+        "retiredPairs": 0,
+        "lastRetired": [],
+        "materialIsolation": true,
+        "sourceUnchanged": true,
+        "retainedPanelTemplates": 4,
+        "guidePrimitives": 12,
+        "renderers": 2
+      }
+    },
+    {
+      "id": "side-x-minus",
+      "file": "captures/side-x-minus.png",
+      "pngSha256": "87ac31eaa7931156c894f44fee4387e1eb6f2da3add1f9b37612c4df6aeb71d8",
+      "frame": 0,
+      "timeSeconds": 0,
+      "scenario": "manual-pause-fx",
+      "transportPlaying": false,
+      "guidesEnabled": false,
+      "view": {
+        "presetId": "side-x-minus",
+        "label": "Bên · −X",
+        "zoom": 1,
+        "zoomSemantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM",
+        "framingAnchorId": "CONTROL70_FRAME0_BODY",
+        "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+        "fixedTargetM": [
+          -0.032531744818307284,
+          0.8528906366790341,
+          0.05981341356708289
+        ],
+        "authoredPositionM": [
+          -3.632531744818307,
+          0.8528906366790341,
+          0.05981341356708289
+        ],
+        "detailCrop": false,
+        "measurementBasis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+        "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+        "controlConfigSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+      },
+      "panels": [
+        {
+          "variant": "CONTROL70_T120",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              -3.632531744818307,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "quaternion": [
+              0,
+              -0.7071067811865475,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "aa057566fe7a13a24985f9f14ba0e7338b2e924caa07426738b22b5a13c42f47",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        },
+        {
+          "variant": "CANDIDATE74_T080",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.032531744818307284,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              -3.632531744818307,
+              0.8528906366790341,
+              0.05981341356708289
+            ],
+            "quaternion": [
+              0,
+              -0.7071067811865475,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "c41f917615ba7f303c2e7ef7fc34397d44c652e6e8df56f74f55b817fbda2eaa",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        }
+      ],
+      "resources": {
+        "liveMixers": 4,
+        "liveCharacterRigs": 2,
+        "retiredPairs": 0,
+        "lastRetired": [],
+        "materialIsolation": true,
+        "sourceUnchanged": true,
+        "retainedPanelTemplates": 4,
+        "guidePrimitives": 12,
+        "renderers": 2
+      }
+    },
+    {
+      "id": "helmet-detail",
+      "file": "captures/helmet-detail.png",
+      "pngSha256": "d467a663e8bfaa5f8ee6c1141e7b3ff53771dd24c377f27619add631090aa0d0",
+      "frame": 0,
+      "timeSeconds": 0,
+      "scenario": "manual-pause-fx",
+      "transportPlaying": false,
+      "guidesEnabled": false,
+      "view": {
+        "presetId": "helmet-detail",
+        "label": "Chi tiết · mũ",
+        "zoom": 1,
+        "zoomSemantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM",
+        "framingAnchorId": "CONTROL70_FRAME0_HELMET_WEIGHT_GT_0_5",
+        "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+        "fixedTargetM": [
+          0.014146181812927927,
+          1.4891792753443172,
+          0.1466303067022
+        ],
+        "authoredPositionM": [
+          0.23414618181292793,
+          1.5491792753443172,
+          1.1966303067022
+        ],
+        "detailCrop": true,
+        "measurementBasis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+        "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+        "controlConfigSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+      },
+      "panels": [
+        {
+          "variant": "CONTROL70_T120",
+          "camera": {
+            "fov": 40,
+            "target": [
+              0.014146181812927927,
+              1.4891792753443172,
+              0.1466303067022
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              0.23414618181292793,
+              1.5491792753443172,
+              1.1966303067022
+            ],
+            "quaternion": [
+              -0.02778266581756913,
+              0.10304436828982212,
+              0.002879303874671202,
+              0.9942845122262632
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "aa057566fe7a13a24985f9f14ba0e7338b2e924caa07426738b22b5a13c42f47",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        },
+        {
+          "variant": "CANDIDATE74_T080",
+          "camera": {
+            "fov": 40,
+            "target": [
+              0.014146181812927927,
+              1.4891792753443172,
+              0.1466303067022
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              0.23414618181292793,
+              1.5491792753443172,
+              1.1966303067022
+            ],
+            "quaternion": [
+              -0.02778266581756913,
+              0.10304436828982212,
+              0.002879303874671202,
+              0.9942845122262632
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "c41f917615ba7f303c2e7ef7fc34397d44c652e6e8df56f74f55b817fbda2eaa",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        }
+      ],
+      "resources": {
+        "liveMixers": 4,
+        "liveCharacterRigs": 2,
+        "retiredPairs": 0,
+        "lastRetired": [],
+        "materialIsolation": true,
+        "sourceUnchanged": true,
+        "retainedPanelTemplates": 4,
+        "guidePrimitives": 12,
+        "renderers": 2
+      }
+    },
+    {
+      "id": "cannon-detail",
+      "file": "captures/cannon-detail.png",
+      "pngSha256": "d63794b2fdf593d5dea34e60c627a75242df694f638c018f16bbec9479448b31",
+      "frame": 0,
+      "timeSeconds": 0,
+      "scenario": "manual-pause-fx",
+      "transportPlaying": false,
+      "guidesEnabled": false,
+      "view": {
+        "presetId": "cannon-detail",
+        "label": "Chi tiết · pháo tay",
+        "zoom": 1,
+        "zoomSemantics": "CAMERA_DISTANCE_DIVIDED_BY_ZOOM",
+        "framingAnchorId": "CONTROL70_FRAME0_FOREARMR_WEIGHT_GT_0_5",
+        "anchorPolicy": "FIXED_SHARED_SOURCE_ANCHORS_NOT_PER_PANEL_OR_FRAME_FOLLOW",
+        "fixedTargetM": [
+          -0.4129446496179996,
+          0.8544988320500286,
+          0.05877141638468396
+        ],
+        "authoredPositionM": [
+          -1.1129446496179995,
+          0.6044988320500286,
+          1.058771416384684
+        ],
+        "detailCrop": true,
+        "measurementBasis": "Canonical control70 fresh session, advance(0), frame0/base Run phase .12, actual deformed world vertices",
+        "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+        "controlConfigSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+      },
+      "panels": [
+        {
+          "variant": "CONTROL70_T120",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.4129446496179996,
+              0.8544988320500286,
+              0.05877141638468396
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              -1.1129446496179995,
+              0.6044988320500286,
+              1.058771416384684
+            ],
+            "quaternion": [
+              0.09617062864329569,
+              -0.29910705981937186,
+              0.03031512010021494,
+              0.9488767941339243
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "aa057566fe7a13a24985f9f14ba0e7338b2e924caa07426738b22b5a13c42f47",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        },
+        {
+          "variant": "CANDIDATE74_T080",
+          "camera": {
+            "fov": 40,
+            "target": [
+              -0.4129446496179996,
+              0.8544988320500286,
+              0.05877141638468396
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "near": 0.05,
+            "far": 40,
+            "position": [
+              -1.1129446496179995,
+              0.6044988320500286,
+              1.058771416384684
+            ],
+            "quaternion": [
+              0.09617062864329569,
+              -0.29910705981937186,
+              0.03031512010021494,
+              0.9488767941339243
+            ]
+          },
+          "viewport": {
+            "width": 610,
+            "height": 360,
+            "devicePixelRatio": 1,
+            "renderPixelRatio": 1
+          },
+          "receiptSha256": "c41f917615ba7f303c2e7ef7fc34397d44c652e6e8df56f74f55b817fbda2eaa",
+          "rawPoseSha256": "29741aba1737569e0904e0b8dbbe6d4313b3ac028a9fef8ed4b985651ad331d0",
+          "observerSha256": "287e807837e28e8cd0506083bb9abce6dad52995a59653b5d1278b5d9018a693",
+          "state": "active",
+          "baseClip": "Run",
+          "actions": [
+            {
+              "clip": "Run.body",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Run.arm",
+              "time": 0.12,
+              "effectiveWeight": 1,
+              "enabled": true,
+              "paused": false,
+              "running": true
+            },
+            {
+              "clip": "Shoot.arm",
+              "time": 0,
+              "effectiveWeight": 0,
+              "enabled": true,
+              "paused": false,
+              "running": false
+            }
+          ],
+          "characterMixerTime": 0,
+          "effectMixerTime": 0,
+          "shotActive": false,
+          "burstVisible": false,
+          "ownedResources": {
+            "characterRigCount": 1,
+            "characterMixerCount": 1,
+            "effectMixerCount": 1,
+            "totalMixerCount": 2,
+            "mountCount": 1,
+            "rootChildCount": 1,
+            "characterActionCount": 3
+          }
+        }
+      ],
+      "resources": {
+        "liveMixers": 4,
+        "liveCharacterRigs": 2,
+        "retiredPairs": 0,
+        "lastRetired": [],
+        "materialIsolation": true,
+        "sourceUnchanged": true,
+        "retainedPanelTemplates": 4,
+        "guidePrimitives": 12,
+        "renderers": 2
+      }
+    }
+  ],
+  "limits": [
+    "Paired variants identical atframe0;images do not compare bridge motion or choose winner",
+    "Concept neutral pose/lighting/perspective differs from Run sample;no image proportion/IoU/colorhex scoring",
+    "Capture validity does not approve art,topology,animation,contact,performance,runtime,human orG1"
+  ]
+}

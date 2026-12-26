@@ -1,0 +1,4915 @@
+{
+  "status": "TECHNICAL_CHECKS_PASS_ART_REVIEW_REQUIRED",
+  "threeRevision": "170",
+  "assets": {
+    "source": {
+      "path": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/Unit-K-Motion-Library-draft.glb",
+      "sha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8"
+    },
+    "v1": {
+      "path": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/clearance-study/Unit-K-Motion-Clearance-draft.glb",
+      "sha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f"
+    },
+    "candidate": {
+      "path": "/workspace/work/unit-k-smooth-study/final/Unit-K-Motion-Smooth-draft.glb",
+      "sha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9"
+    }
+  },
+  "checks": [
+    {
+      "ok": true,
+      "name": "Quaternion log calibration",
+      "details": {
+        "angle": 0.1,
+        "sign": 1
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion log calibration",
+      "details": {
+        "angle": 0.1,
+        "sign": -1
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion log calibration",
+      "details": {
+        "angle": 1e-8,
+        "sign": 1
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion log calibration",
+      "details": {
+        "angle": 1e-8,
+        "sign": -1
+      }
+    },
+    {
+      "ok": true,
+      "name": "Original declared binary prefix retained byte-for-byte"
+    },
+    {
+      "ok": true,
+      "name": "Static asset exact"
+    },
+    {
+      "ok": true,
+      "name": "Static scene exact"
+    },
+    {
+      "ok": true,
+      "name": "Static scenes exact"
+    },
+    {
+      "ok": true,
+      "name": "Static nodes exact"
+    },
+    {
+      "ok": true,
+      "name": "Static materials exact"
+    },
+    {
+      "ok": true,
+      "name": "Static textures exact"
+    },
+    {
+      "ok": true,
+      "name": "Static images exact"
+    },
+    {
+      "ok": true,
+      "name": "Static samplers exact"
+    },
+    {
+      "ok": true,
+      "name": "Static extensionsUsed exact"
+    },
+    {
+      "ok": true,
+      "name": "Static extensionsRequired exact"
+    },
+    {
+      "ok": true,
+      "name": "Mesh/index/weights exact"
+    },
+    {
+      "ok": true,
+      "name": "Joint order and inverse binds exact"
+    },
+    {
+      "ok": true,
+      "name": "Eight animation names/order exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check target set exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check only authorized rotation changes",
+      "details": {
+        "key": "Thigh.L:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check only authorized rotation changes",
+      "details": {
+        "key": "Shin.L:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check only authorized rotation changes",
+      "details": {
+        "key": "Foot.L:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check raw endpoint quaternion VALUES exact",
+      "details": {
+        "key": "Thigh.L:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check raw endpoint quaternion VALUES exact",
+      "details": {
+        "key": "Shin.L:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check raw endpoint quaternion VALUES exact",
+      "details": {
+        "key": "Foot.L:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Changed rotation interpolation supported",
+      "details": {
+        "node": "Thigh.L",
+        "interpolation": "CUBICSPLINE"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Sampler value/tangent triplet count",
+      "details": {
+        "node": "Thigh.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite quaternion values",
+      "details": {
+        "node": "Thigh.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite cubic tangents (not unit quaternions)",
+      "details": {
+        "node": "Thigh.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Normalized quaternion VALUES (tangents excluded)",
+      "details": {
+        "node": "Thigh.L",
+        "maxNormError": 3.487399813373315e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion value hemisphere continuity",
+      "details": {
+        "node": "Thigh.L",
+        "minAdjacentDot": 0.99998774816502
+      }
+    },
+    {
+      "ok": true,
+      "name": "No near-coincident keys",
+      "details": {
+        "node": "Thigh.L",
+        "minKeyGap": 0.008333325386047363
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic internal incoming/outgoing tangents byte-value equal",
+      "details": {
+        "node": "Thigh.L",
+        "maxTangentDifference": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic quaternion normalization has positive whole-span Bezier projection bound",
+      "details": {
+        "node": "Thigh.L",
+        "conservativeNormLowerBound": 0.9999877356354291,
+        "minSampledNorm": 0.9999985113274651
+      }
+    },
+    {
+      "ok": true,
+      "name": "Changed rotation interpolation supported",
+      "details": {
+        "node": "Shin.L",
+        "interpolation": "CUBICSPLINE"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Sampler value/tangent triplet count",
+      "details": {
+        "node": "Shin.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite quaternion values",
+      "details": {
+        "node": "Shin.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite cubic tangents (not unit quaternions)",
+      "details": {
+        "node": "Shin.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Normalized quaternion VALUES (tangents excluded)",
+      "details": {
+        "node": "Shin.L",
+        "maxNormError": 2.9378320220985188e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion value hemisphere continuity",
+      "details": {
+        "node": "Shin.L",
+        "minAdjacentDot": 0.9999682587640175
+      }
+    },
+    {
+      "ok": true,
+      "name": "No near-coincident keys",
+      "details": {
+        "node": "Shin.L",
+        "minKeyGap": 0.008333325386047363
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic internal incoming/outgoing tangents byte-value equal",
+      "details": {
+        "node": "Shin.L",
+        "maxTangentDifference": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic quaternion normalization has positive whole-span Bezier projection bound",
+      "details": {
+        "node": "Shin.L",
+        "conservativeNormLowerBound": 0.9999682419069384,
+        "minSampledNorm": 0.9999974152842852
+      }
+    },
+    {
+      "ok": true,
+      "name": "Changed rotation interpolation supported",
+      "details": {
+        "node": "Foot.L",
+        "interpolation": "CUBICSPLINE"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Sampler value/tangent triplet count",
+      "details": {
+        "node": "Foot.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite quaternion values",
+      "details": {
+        "node": "Foot.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite cubic tangents (not unit quaternions)",
+      "details": {
+        "node": "Foot.L"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Normalized quaternion VALUES (tangents excluded)",
+      "details": {
+        "node": "Foot.L",
+        "maxNormError": 3.9598035850296753e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion value hemisphere continuity",
+      "details": {
+        "node": "Foot.L",
+        "minAdjacentDot": 0.9999807795794169
+      }
+    },
+    {
+      "ok": true,
+      "name": "No near-coincident keys",
+      "details": {
+        "node": "Foot.L",
+        "minKeyGap": 0.008333325386047363
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic internal incoming/outgoing tangents byte-value equal",
+      "details": {
+        "node": "Foot.L",
+        "maxTangentDifference": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic quaternion normalization has positive whole-span Bezier projection bound",
+      "details": {
+        "node": "Foot.L",
+        "conservativeNormLowerBound": 0.9999807904436062,
+        "minSampledNorm": 0.9999984225523025
+      }
+    },
+    {
+      "ok": true,
+      "name": "Run target set exact"
+    },
+    {
+      "ok": true,
+      "name": "Run entire animation block exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump target set exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump only authorized rotation changes",
+      "details": {
+        "key": "Thigh.R:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump only authorized rotation changes",
+      "details": {
+        "key": "Shin.R:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump only authorized rotation changes",
+      "details": {
+        "key": "Foot.R:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump raw endpoint quaternion VALUES exact",
+      "details": {
+        "key": "Thigh.R:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump raw endpoint quaternion VALUES exact",
+      "details": {
+        "key": "Shin.R:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump raw endpoint quaternion VALUES exact",
+      "details": {
+        "key": "Foot.R:rotation"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Changed rotation interpolation supported",
+      "details": {
+        "node": "Thigh.R",
+        "interpolation": "CUBICSPLINE"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Sampler value/tangent triplet count",
+      "details": {
+        "node": "Thigh.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite quaternion values",
+      "details": {
+        "node": "Thigh.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite cubic tangents (not unit quaternions)",
+      "details": {
+        "node": "Thigh.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Normalized quaternion VALUES (tangents excluded)",
+      "details": {
+        "node": "Thigh.R",
+        "maxNormError": 3.487399813373315e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion value hemisphere continuity",
+      "details": {
+        "node": "Thigh.R",
+        "minAdjacentDot": 0.9993834777997014
+      }
+    },
+    {
+      "ok": true,
+      "name": "No near-coincident keys",
+      "details": {
+        "node": "Thigh.R",
+        "minKeyGap": 0.008333325386047363
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic internal incoming/outgoing tangents byte-value equal",
+      "details": {
+        "node": "Thigh.R",
+        "maxTangentDifference": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic quaternion normalization has positive whole-span Bezier projection bound",
+      "details": {
+        "node": "Thigh.R",
+        "conservativeNormLowerBound": 0.9993834681144969,
+        "minSampledNorm": 0.9999457407374802
+      }
+    },
+    {
+      "ok": true,
+      "name": "Changed rotation interpolation supported",
+      "details": {
+        "node": "Shin.R",
+        "interpolation": "CUBICSPLINE"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Sampler value/tangent triplet count",
+      "details": {
+        "node": "Shin.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite quaternion values",
+      "details": {
+        "node": "Shin.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite cubic tangents (not unit quaternions)",
+      "details": {
+        "node": "Shin.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Normalized quaternion VALUES (tangents excluded)",
+      "details": {
+        "node": "Shin.R",
+        "maxNormError": 2.9764059439330026e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion value hemisphere continuity",
+      "details": {
+        "node": "Shin.R",
+        "minAdjacentDot": 0.9985408699399758
+      }
+    },
+    {
+      "ok": true,
+      "name": "No near-coincident keys",
+      "details": {
+        "node": "Shin.R",
+        "minKeyGap": 0.008333325386047363
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic internal incoming/outgoing tangents byte-value equal",
+      "details": {
+        "node": "Shin.R",
+        "maxTangentDifference": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic quaternion normalization has positive whole-span Bezier projection bound",
+      "details": {
+        "node": "Shin.R",
+        "conservativeNormLowerBound": 0.9985408708058748,
+        "minSampledNorm": 0.9999040472742469
+      }
+    },
+    {
+      "ok": true,
+      "name": "Changed rotation interpolation supported",
+      "details": {
+        "node": "Foot.R",
+        "interpolation": "CUBICSPLINE"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Sampler value/tangent triplet count",
+      "details": {
+        "node": "Foot.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite quaternion values",
+      "details": {
+        "node": "Foot.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Finite cubic tangents (not unit quaternions)",
+      "details": {
+        "node": "Foot.R"
+      }
+    },
+    {
+      "ok": true,
+      "name": "Normalized quaternion VALUES (tangents excluded)",
+      "details": {
+        "node": "Foot.R",
+        "maxNormError": 3.6845725581713396e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Quaternion value hemisphere continuity",
+      "details": {
+        "node": "Foot.R",
+        "minAdjacentDot": 0.9991476923989466
+      }
+    },
+    {
+      "ok": true,
+      "name": "No near-coincident keys",
+      "details": {
+        "node": "Foot.R",
+        "minKeyGap": 0.008333325386047363
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic internal incoming/outgoing tangents byte-value equal",
+      "details": {
+        "node": "Foot.R",
+        "maxTangentDifference": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Cubic quaternion normalization has positive whole-span Bezier projection bound",
+      "details": {
+        "node": "Foot.R",
+        "conservativeNormLowerBound": 0.9991477086203336,
+        "minSampledNorm": 0.9998262972634426
+      }
+    },
+    {
+      "ok": true,
+      "name": "Dash target set exact"
+    },
+    {
+      "ok": true,
+      "name": "Dash entire animation block exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle target set exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToIdle entire animation block exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle target set exact"
+    },
+    {
+      "ok": true,
+      "name": "Idle entire animation block exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall target set exact"
+    },
+    {
+      "ok": true,
+      "name": "DashToFall entire animation block exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand target set exact"
+    },
+    {
+      "ok": true,
+      "name": "AirLand entire animation block exact"
+    },
+    {
+      "ok": true,
+      "name": "Every foot has 300 weight>=0.9 vertices"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check duration exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check duration exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check duration exact"
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check leg length preserved at 480Hz",
+      "details": {
+        "maximum": 6.831912086058267e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check foot-world within disclosed5deg experiment bound",
+      "details": {
+        "maximumRad": 0.07327567242185387
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check ankleXZ within disclosed5mm experiment bound",
+      "details": {
+        "maximumM": 0.004720781914660955
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check targeted clearance at 480Hz+allkeys",
+      "details": {
+        "minimum": {
+          "y": -0.000023250777466135575,
+          "time": 0.8145833333333333
+        }
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check leg length preserved at 1920Hz",
+      "details": {
+        "maximum": 6.831912086058267e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check foot-world within disclosed5deg experiment bound",
+      "details": {
+        "maximumRad": 0.07327597337064362
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check ankleXZ within disclosed5mm experiment bound",
+      "details": {
+        "maximumM": 0.00472626474826206
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check targeted clearance at 1920Hz+allkeys",
+      "details": {
+        "minimum": {
+          "y": -0.000023405578062046795,
+          "time": 0.8140625
+        }
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check leg length preserved at 3840Hz",
+      "details": {
+        "maximum": 6.831912086058267e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check foot-world within disclosed5deg experiment bound",
+      "details": {
+        "maximumRad": 0.07327642911095354
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check ankleXZ within disclosed5mm experiment bound",
+      "details": {
+        "maximumM": 0.00472626474826206
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check targeted clearance at 3840Hz+allkeys",
+      "details": {
+        "minimum": {
+          "y": -0.000023442023887119967,
+          "time": 0.8143229166666667
+        }
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check endpoint pose exact within roundoff",
+      "details": {
+        "time": 0,
+        "maxGap": 1.2400097090727014e-7
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check endpoint pose exact within roundoff",
+      "details": {
+        "time": 1.5,
+        "maxGap": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Pose_Check refined targeted clearance",
+      "details": {
+        "minimum": {
+          "y": -0.000023453721418494056,
+          "time": 0.8142382269685129
+        }
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump duration exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump duration exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump duration exact"
+    },
+    {
+      "ok": true,
+      "name": "Jump leg length preserved at 480Hz",
+      "details": {
+        "maximum": 8.324681061155914e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump foot-world within disclosed5deg experiment bound",
+      "details": {
+        "maximumRad": 0.03554521230948116
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump ankleXZ within disclosed5mm experiment bound",
+      "details": {
+        "maximumM": 0.00461400440723644
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump targeted clearance at 480Hz+allkeys",
+      "details": {
+        "minimum": {
+          "y": -0.00008759565655001828,
+          "time": 0.0020833334419876337
+        }
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump leg length preserved at 1920Hz",
+      "details": {
+        "maximum": 8.324681061155914e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump foot-world within disclosed5deg experiment bound",
+      "details": {
+        "maximumRad": 0.03568204990601644
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump ankleXZ within disclosed5mm experiment bound",
+      "details": {
+        "maximumM": 0.004745074178814574
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump targeted clearance at 1920Hz+allkeys",
+      "details": {
+        "minimum": {
+          "y": -0.00009086952842127466,
+          "time": 0.0026041666666666665
+        }
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump leg length preserved at 3840Hz",
+      "details": {
+        "maximum": 8.324681061155914e-8
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump foot-world within disclosed5deg experiment bound",
+      "details": {
+        "maximumRad": 0.03568204990601644
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump ankleXZ within disclosed5mm experiment bound",
+      "details": {
+        "maximumM": 0.004745074178814574
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump targeted clearance at 3840Hz+allkeys",
+      "details": {
+        "minimum": {
+          "y": -0.00009086952842127466,
+          "time": 0.0026041666666666665
+        }
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump endpoint pose exact within roundoff",
+      "details": {
+        "time": 0,
+        "maxGap": 1.2400097090727014e-7
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump endpoint pose exact within roundoff",
+      "details": {
+        "time": 0.23333333432674408,
+        "maxGap": 0
+      }
+    },
+    {
+      "ok": true,
+      "name": "Jump refined targeted clearance",
+      "details": {
+        "minimum": {
+          "y": -0.00009113462917252185,
+          "time": 0.0024952276683570334
+        }
+      }
+    },
+    {
+      "ok": true,
+      "name": "source source file unchanged"
+    },
+    {
+      "ok": true,
+      "name": "v1 source file unchanged"
+    },
+    {
+      "ok": true,
+      "name": "candidate source file unchanged"
+    }
+  ],
+  "errors": [],
+  "channelChanges": [
+    {
+      "clip": "Pose_Check",
+      "total": 39,
+      "changed": [
+        "Thigh.L:rotation",
+        "Shin.L:rotation",
+        "Foot.L:rotation"
+      ]
+    },
+    {
+      "clip": "Run",
+      "total": 39,
+      "changed": []
+    },
+    {
+      "clip": "Jump",
+      "total": 39,
+      "changed": [
+        "Thigh.R:rotation",
+        "Shin.R:rotation",
+        "Foot.R:rotation"
+      ]
+    },
+    {
+      "clip": "Dash",
+      "total": 39,
+      "changed": []
+    },
+    {
+      "clip": "DashToIdle",
+      "total": 39,
+      "changed": []
+    },
+    {
+      "clip": "Idle",
+      "total": 39,
+      "changed": []
+    },
+    {
+      "clip": "DashToFall",
+      "total": 39,
+      "changed": []
+    },
+    {
+      "clip": "AirLand",
+      "total": 39,
+      "changed": []
+    }
+  ],
+  "rawTracks": {
+    "Pose_Check": {
+      "Thigh.L:rotation": {
+        "interpolation": "CUBICSPLINE",
+        "keyCount": 181,
+        "minKeyGap": 0.008333325386047363,
+        "maxNormError": 3.487399813373315e-8,
+        "minAdjacentDot": 0.99998774816502,
+        "cubicProof": {
+          "internalTangentVectorsExact": true,
+          "maxTangentDifference": 0,
+          "minimumBezierControlProjectionOnSpanQ0": 0.9999877356364291,
+          "conservativeNormLowerBound": 0.9999877356354291,
+          "minSampledNorm": 0.9999985113274651,
+          "proof": "Hermite-to-Bezier control projection on unit Q0 is positive for every span; convex combinations bound unnormalized quaternion norm away from zero throughout. Equal internal tangents therefore give local normalized quaternion C1 continuity.",
+          "scope": "Six authored rotation sampler curves only, not complete skeleton/world channels or art acceptance"
+        }
+      },
+      "Shin.L:rotation": {
+        "interpolation": "CUBICSPLINE",
+        "keyCount": 181,
+        "minKeyGap": 0.008333325386047363,
+        "maxNormError": 2.9378320220985188e-8,
+        "minAdjacentDot": 0.9999682587640175,
+        "cubicProof": {
+          "internalTangentVectorsExact": true,
+          "maxTangentDifference": 0,
+          "minimumBezierControlProjectionOnSpanQ0": 0.9999682419079384,
+          "conservativeNormLowerBound": 0.9999682419069384,
+          "minSampledNorm": 0.9999974152842852,
+          "proof": "Hermite-to-Bezier control projection on unit Q0 is positive for every span; convex combinations bound unnormalized quaternion norm away from zero throughout. Equal internal tangents therefore give local normalized quaternion C1 continuity.",
+          "scope": "Six authored rotation sampler curves only, not complete skeleton/world channels or art acceptance"
+        }
+      },
+      "Foot.L:rotation": {
+        "interpolation": "CUBICSPLINE",
+        "keyCount": 181,
+        "minKeyGap": 0.008333325386047363,
+        "maxNormError": 3.9598035850296753e-8,
+        "minAdjacentDot": 0.9999807795794169,
+        "cubicProof": {
+          "internalTangentVectorsExact": true,
+          "maxTangentDifference": 0,
+          "minimumBezierControlProjectionOnSpanQ0": 0.9999807904446062,
+          "conservativeNormLowerBound": 0.9999807904436062,
+          "minSampledNorm": 0.9999984225523025,
+          "proof": "Hermite-to-Bezier control projection on unit Q0 is positive for every span; convex combinations bound unnormalized quaternion norm away from zero throughout. Equal internal tangents therefore give local normalized quaternion C1 continuity.",
+          "scope": "Six authored rotation sampler curves only, not complete skeleton/world channels or art acceptance"
+        }
+      }
+    },
+    "Jump": {
+      "Thigh.R:rotation": {
+        "interpolation": "CUBICSPLINE",
+        "keyCount": 29,
+        "minKeyGap": 0.008333325386047363,
+        "maxNormError": 3.487399813373315e-8,
+        "minAdjacentDot": 0.9993834777997014,
+        "cubicProof": {
+          "internalTangentVectorsExact": true,
+          "maxTangentDifference": 0,
+          "minimumBezierControlProjectionOnSpanQ0": 0.9993834681154968,
+          "conservativeNormLowerBound": 0.9993834681144969,
+          "minSampledNorm": 0.9999457407374802,
+          "proof": "Hermite-to-Bezier control projection on unit Q0 is positive for every span; convex combinations bound unnormalized quaternion norm away from zero throughout. Equal internal tangents therefore give local normalized quaternion C1 continuity.",
+          "scope": "Six authored rotation sampler curves only, not complete skeleton/world channels or art acceptance"
+        }
+      },
+      "Shin.R:rotation": {
+        "interpolation": "CUBICSPLINE",
+        "keyCount": 29,
+        "minKeyGap": 0.008333325386047363,
+        "maxNormError": 2.9764059439330026e-8,
+        "minAdjacentDot": 0.9985408699399758,
+        "cubicProof": {
+          "internalTangentVectorsExact": true,
+          "maxTangentDifference": 0,
+          "minimumBezierControlProjectionOnSpanQ0": 0.9985408708068748,
+          "conservativeNormLowerBound": 0.9985408708058748,
+          "minSampledNorm": 0.9999040472742469,
+          "proof": "Hermite-to-Bezier control projection on unit Q0 is positive for every span; convex combinations bound unnormalized quaternion norm away from zero throughout. Equal internal tangents therefore give local normalized quaternion C1 continuity.",
+          "scope": "Six authored rotation sampler curves only, not complete skeleton/world channels or art acceptance"
+        }
+      },
+      "Foot.R:rotation": {
+        "interpolation": "CUBICSPLINE",
+        "keyCount": 29,
+        "minKeyGap": 0.008333325386047363,
+        "maxNormError": 3.6845725581713396e-8,
+        "minAdjacentDot": 0.9991476923989466,
+        "cubicProof": {
+          "internalTangentVectorsExact": true,
+          "maxTangentDifference": 0,
+          "minimumBezierControlProjectionOnSpanQ0": 0.9991477086213336,
+          "conservativeNormLowerBound": 0.9991477086203336,
+          "minSampledNorm": 0.9998262972634426,
+          "proof": "Hermite-to-Bezier control projection on unit Q0 is positive for every span; convex combinations bound unnormalized quaternion norm away from zero throughout. Equal internal tangents therefore give local normalized quaternion C1 continuity.",
+          "scope": "Six authored rotation sampler curves only, not complete skeleton/world channels or art acceptance"
+        }
+      }
+    }
+  },
+  "feetCounts": {
+    "source": {
+      "L": 300,
+      "R": 300
+    },
+    "v1": {
+      "L": 300,
+      "R": 300
+    },
+    "candidate": {
+      "L": 300,
+      "R": 300
+    }
+  },
+  "endpointChecks": [
+    {
+      "clip": "Pose_Check",
+      "time": 0,
+      "maxSkinnedVertexGapM": 1.2400097090727014e-7
+    },
+    {
+      "clip": "Pose_Check",
+      "time": 1.5,
+      "maxSkinnedVertexGapM": 0
+    },
+    {
+      "clip": "Jump",
+      "time": 0,
+      "maxSkinnedVertexGapM": 1.2400097090727014e-7
+    },
+    {
+      "clip": "Jump",
+      "time": 0.23333333432674408,
+      "maxSkinnedVertexGapM": 0
+    }
+  ],
+  "clips": {
+    "Pose_Check": {
+      "duration": 1.5,
+      "sampled": {
+        "480": {
+          "hz": 480,
+          "count": 889,
+          "minima": {
+            "source": {
+              "y": -0.013975061715925111,
+              "time": 1.2979166666666666
+            },
+            "v1": {
+              "y": -1.7251166519794255e-7,
+              "time": 0
+            },
+            "candidate": {
+              "y": -0.000023250777466135575,
+              "time": 0.8145833333333333
+            }
+          },
+          "maxSegmentLengthChangeM": 6.831912086058267e-8,
+          "maxFootWorldErrorRad": 0.07327567242185387,
+          "maxAnkleXZChangeM": 0.004720781914660955,
+          "maxAnkleLiftM": 0.000777962710143465,
+          "minAnkleLiftM": -0.0022154721649806364,
+          "maxLocalRotationChangeDeg": 3.3682505209516727,
+          "sourceFootAbove1mm": {
+            "samples": 201,
+            "maxFootWorldErrorRad": 0.0004238280180211714,
+            "maxAnkleXZChangeM": 0.00011190178051933235,
+            "maxLocalRotationChangeDeg": 0.020295149421124037
+          }
+        },
+        "1920": {
+          "hz": 1920,
+          "count": 3049,
+          "minima": {
+            "source": {
+              "y": -0.01397538270888194,
+              "time": 1.2984375
+            },
+            "v1": {
+              "y": -1.7251166519794255e-7,
+              "time": 0
+            },
+            "candidate": {
+              "y": -0.000023405578062046795,
+              "time": 0.8140625
+            }
+          },
+          "maxSegmentLengthChangeM": 6.831912086058267e-8,
+          "maxFootWorldErrorRad": 0.07327597337064362,
+          "maxAnkleXZChangeM": 0.00472626474826206,
+          "maxAnkleLiftM": 0.0007839311759352818,
+          "minAnkleLiftM": -0.0022154721649806364,
+          "maxLocalRotationChangeDeg": 3.36837604589767,
+          "sourceFootAbove1mm": {
+            "samples": 693,
+            "maxFootWorldErrorRad": 0.0004238280180211714,
+            "maxAnkleXZChangeM": 0.00012204433147748001,
+            "maxLocalRotationChangeDeg": 0.020379041930124044
+          }
+        },
+        "3840": {
+          "hz": 3840,
+          "count": 5929,
+          "minima": {
+            "source": {
+              "y": -0.01397538270888194,
+              "time": 1.2984375
+            },
+            "v1": {
+              "y": -1.7251166519794255e-7,
+              "time": 0
+            },
+            "candidate": {
+              "y": -0.000023442023887119967,
+              "time": 0.8143229166666667
+            }
+          },
+          "maxSegmentLengthChangeM": 6.831912086058267e-8,
+          "maxFootWorldErrorRad": 0.07327642911095354,
+          "maxAnkleXZChangeM": 0.00472626474826206,
+          "maxAnkleLiftM": 0.0007839311759352818,
+          "minAnkleLiftM": -0.0022156817695792586,
+          "maxLocalRotationChangeDeg": 3.3683900089377583,
+          "sourceFootAbove1mm": {
+            "samples": 1347,
+            "maxFootWorldErrorRad": 0.00042508903162041556,
+            "maxAnkleXZChangeM": 0.00012284458570784916,
+            "maxLocalRotationChangeDeg": 0.020386213418073666
+          }
+        }
+      },
+      "refinedClearance": {
+        "status": "PASS_TARGETED_NUMERIC_REFINEMENT",
+        "minimum": {
+          "y": -0.000023453721418494056,
+          "time": 0.8142382269685129
+        },
+        "windowCount": 139,
+        "evaluations": 4791,
+        "method": "Within +/-2/3840s of3840Hzglobalminimum and every near-contact candidate key,33sample localgrids (up to30720Hz) plus32golden-sectioniterations near each local gridminimum. Numerical finite refinement, not analytic clearance proof.",
+        "windows": [
+          {
+            "centre": 0.8143229166666667,
+            "lo": 0.8138020833333334,
+            "hi": 0.81484375
+          },
+          {
+            "centre": 0,
+            "lo": 0,
+            "hi": 0.0005208333333333333
+          },
+          {
+            "centre": 1.5,
+            "lo": 1.4994791666666667,
+            "hi": 1.5
+          },
+          {
+            "centre": 0.0416666679084301,
+            "lo": 0.04114583457509677,
+            "hi": 0.04218750124176343
+          },
+          {
+            "centre": 0.0833333358168602,
+            "lo": 0.08281250248352687,
+            "hi": 0.08385416915019353
+          },
+          {
+            "centre": 0.125,
+            "lo": 0.12447916666666667,
+            "hi": 0.12552083333333333
+          },
+          {
+            "centre": 0.1666666716337204,
+            "lo": 0.16614583830038707,
+            "hi": 0.16718750496705373
+          },
+          {
+            "centre": 0.2083333283662796,
+            "lo": 0.20781249503294627,
+            "hi": 0.20885416169961293
+          },
+          {
+            "centre": 0.25,
+            "lo": 0.24947916666666667,
+            "hi": 0.25052083333333336
+          },
+          {
+            "centre": 0.2916666567325592,
+            "lo": 0.29114582339922584,
+            "hi": 0.29218749006589256
+          },
+          {
+            "centre": 0.3333333432674408,
+            "lo": 0.33281250993410744,
+            "hi": 0.33385417660077416
+          },
+          {
+            "centre": 0.375,
+            "lo": 0.37447916666666664,
+            "hi": 0.37552083333333336
+          },
+          {
+            "centre": 0.4166666567325592,
+            "lo": 0.41614582339922584,
+            "hi": 0.41718749006589256
+          },
+          {
+            "centre": 0.4583333432674408,
+            "lo": 0.45781250993410744,
+            "hi": 0.45885417660077416
+          },
+          {
+            "centre": 0.5,
+            "lo": 0.49947916666666664,
+            "hi": 0.5005208333333333
+          },
+          {
+            "centre": 0.5416666865348816,
+            "lo": 0.5411458532015483,
+            "hi": 0.5421875198682149
+          },
+          {
+            "centre": 0.5833333134651184,
+            "lo": 0.5828124801317851,
+            "hi": 0.5838541467984517
+          },
+          {
+            "centre": 0.625,
+            "lo": 0.6244791666666667,
+            "hi": 0.6255208333333333
+          },
+          {
+            "centre": 0.6666666865348816,
+            "lo": 0.6661458532015483,
+            "hi": 0.6671875198682149
+          },
+          {
+            "centre": 0.7083333134651184,
+            "lo": 0.7078124801317851,
+            "hi": 0.7088541467984517
+          },
+          {
+            "centre": 0.75,
+            "lo": 0.7494791666666667,
+            "hi": 0.7505208333333333
+          },
+          {
+            "centre": 0.7916666865348816,
+            "lo": 0.7911458532015483,
+            "hi": 0.7921875198682149
+          },
+          {
+            "centre": 1.2083333730697632,
+            "lo": 1.2078125397364299,
+            "hi": 1.2088542064030965
+          },
+          {
+            "centre": 1.25,
+            "lo": 1.2494791666666667,
+            "hi": 1.2505208333333333
+          },
+          {
+            "centre": 1.2916666269302368,
+            "lo": 1.2911457935969035,
+            "hi": 1.2921874602635701
+          },
+          {
+            "centre": 1.3333333730697632,
+            "lo": 1.3328125397364299,
+            "hi": 1.3338542064030965
+          },
+          {
+            "centre": 1.375,
+            "lo": 1.3744791666666667,
+            "hi": 1.3755208333333333
+          },
+          {
+            "centre": 1.4166666269302368,
+            "lo": 1.4161457935969035,
+            "hi": 1.4171874602635701
+          },
+          {
+            "centre": 1.4583333730697632,
+            "lo": 1.4578125397364299,
+            "hi": 1.4588542064030965
+          },
+          {
+            "centre": 0.008333333767950535,
+            "lo": 0.007812500434617202,
+            "hi": 0.008854167101283868
+          },
+          {
+            "centre": 0.01666666753590107,
+            "lo": 0.016145834202567735,
+            "hi": 0.017187500869234405
+          },
+          {
+            "centre": 0.02500000037252903,
+            "lo": 0.024479167039195695,
+            "hi": 0.025520833705862365
+          },
+          {
+            "centre": 0.03333333507180214,
+            "lo": 0.03281250173846881,
+            "hi": 0.03385416840513547
+          },
+          {
+            "centre": 0.05000000074505806,
+            "lo": 0.04947916741172473,
+            "hi": 0.05052083407839139
+          },
+          {
+            "centre": 0.05833333358168602,
+            "lo": 0.05781250024835269,
+            "hi": 0.05885416691501935
+          },
+          {
+            "centre": 0.06666667014360428,
+            "lo": 0.06614583681027095,
+            "hi": 0.06718750347693761
+          },
+          {
+            "centre": 0.07500000298023224,
+            "lo": 0.07447916964689891,
+            "hi": 0.07552083631356557
+          },
+          {
+            "centre": 0.09166666865348816,
+            "lo": 0.09114583532015483,
+            "hi": 0.09218750198682149
+          },
+          {
+            "centre": 0.10000000149011612,
+            "lo": 0.09947916815678279,
+            "hi": 0.10052083482344945
+          },
+          {
+            "centre": 0.10833333432674408,
+            "lo": 0.10781250099341075,
+            "hi": 0.10885416766007741
+          },
+          {
+            "centre": 0.11666666716337204,
+            "lo": 0.11614583383003871,
+            "hi": 0.11718750049670537
+          },
+          {
+            "centre": 0.13333334028720856,
+            "lo": 0.13281250695387523,
+            "hi": 0.1338541736205419
+          },
+          {
+            "centre": 0.14166666567325592,
+            "lo": 0.1411458323399226,
+            "hi": 0.14218749900658925
+          },
+          {
+            "centre": 0.15000000596046448,
+            "lo": 0.14947917262713115,
+            "hi": 0.1505208392937978
+          },
+          {
+            "centre": 0.15833333134651184,
+            "lo": 0.1578124980131785,
+            "hi": 0.15885416467984517
+          },
+          {
+            "centre": 0.17499999701976776,
+            "lo": 0.17447916368643443,
+            "hi": 0.1755208303531011
+          },
+          {
+            "centre": 0.18333333730697632,
+            "lo": 0.182812503973643,
+            "hi": 0.18385417064030965
+          },
+          {
+            "centre": 0.19166666269302368,
+            "lo": 0.19114582935969035,
+            "hi": 0.192187496026357
+          },
+          {
+            "centre": 0.20000000298023224,
+            "lo": 0.1994791696468989,
+            "hi": 0.20052083631356557
+          },
+          {
+            "centre": 0.21666666865348816,
+            "lo": 0.21614583532015483,
+            "hi": 0.2171875019868215
+          },
+          {
+            "centre": 0.22499999403953552,
+            "lo": 0.2244791607062022,
+            "hi": 0.22552082737286885
+          },
+          {
+            "centre": 0.23333333432674408,
+            "lo": 0.23281250099341075,
+            "hi": 0.2338541676600774
+          },
+          {
+            "centre": 0.24166665971279144,
+            "lo": 0.2411458263794581,
+            "hi": 0.24218749304612477
+          },
+          {
+            "centre": 0.25833332538604736,
+            "lo": 0.257812492052714,
+            "hi": 0.2588541587193807
+          },
+          {
+            "centre": 0.2666666805744171,
+            "lo": 0.26614584724108376,
+            "hi": 0.2671875139077505
+          },
+          {
+            "centre": 0.2750000059604645,
+            "lo": 0.2744791726271311,
+            "hi": 0.27552083929379784
+          },
+          {
+            "centre": 0.28333333134651184,
+            "lo": 0.2828124980131785,
+            "hi": 0.2838541646798452
+          },
+          {
+            "centre": 0.30000001192092896,
+            "lo": 0.2994791785875956,
+            "hi": 0.3005208452542623
+          },
+          {
+            "centre": 0.3083333373069763,
+            "lo": 0.30781250397364296,
+            "hi": 0.3088541706403097
+          },
+          {
+            "centre": 0.3166666626930237,
+            "lo": 0.3161458293596903,
+            "hi": 0.31718749602635704
+          },
+          {
+            "centre": 0.32499998807907104,
+            "lo": 0.3244791547457377,
+            "hi": 0.3255208214124044
+          },
+          {
+            "centre": 0.34166666865348816,
+            "lo": 0.3411458353201548,
+            "hi": 0.3421875019868215
+          },
+          {
+            "centre": 0.3499999940395355,
+            "lo": 0.34947916070620216,
+            "hi": 0.3505208273728689
+          },
+          {
+            "centre": 0.3583333194255829,
+            "lo": 0.3578124860922495,
+            "hi": 0.35885415275891624
+          },
+          {
+            "centre": 0.36666667461395264,
+            "lo": 0.3661458412806193,
+            "hi": 0.367187507947286
+          },
+          {
+            "centre": 0.38333332538604736,
+            "lo": 0.382812492052714,
+            "hi": 0.3838541587193807
+          },
+          {
+            "centre": 0.3916666805744171,
+            "lo": 0.39114584724108376,
+            "hi": 0.3921875139077505
+          },
+          {
+            "centre": 0.4000000059604645,
+            "lo": 0.3994791726271311,
+            "hi": 0.40052083929379784
+          },
+          {
+            "centre": 0.40833333134651184,
+            "lo": 0.4078124980131785,
+            "hi": 0.4088541646798452
+          },
+          {
+            "centre": 0.42500001192092896,
+            "lo": 0.4244791785875956,
+            "hi": 0.4255208452542623
+          },
+          {
+            "centre": 0.4333333373069763,
+            "lo": 0.43281250397364296,
+            "hi": 0.4338541706403097
+          },
+          {
+            "centre": 0.4416666626930237,
+            "lo": 0.4411458293596903,
+            "hi": 0.44218749602635704
+          },
+          {
+            "centre": 0.44999998807907104,
+            "lo": 0.4494791547457377,
+            "hi": 0.4505208214124044
+          },
+          {
+            "centre": 0.46666666865348816,
+            "lo": 0.4661458353201548,
+            "hi": 0.4671875019868215
+          },
+          {
+            "centre": 0.4749999940395355,
+            "lo": 0.47447916070620216,
+            "hi": 0.4755208273728689
+          },
+          {
+            "centre": 0.4833333194255829,
+            "lo": 0.4828124860922495,
+            "hi": 0.48385415275891624
+          },
+          {
+            "centre": 0.49166667461395264,
+            "lo": 0.4911458412806193,
+            "hi": 0.492187507947286
+          },
+          {
+            "centre": 0.5083333253860474,
+            "lo": 0.5078124920527141,
+            "hi": 0.5088541587193807
+          },
+          {
+            "centre": 0.5166666507720947,
+            "lo": 0.5161458174387614,
+            "hi": 0.517187484105428
+          },
+          {
+            "centre": 0.5249999761581421,
+            "lo": 0.5244791428248088,
+            "hi": 0.5255208094914754
+          },
+          {
+            "centre": 0.5333333611488342,
+            "lo": 0.5328125278155009,
+            "hi": 0.5338541944821675
+          },
+          {
+            "centre": 0.550000011920929,
+            "lo": 0.5494791785875957,
+            "hi": 0.5505208452542623
+          },
+          {
+            "centre": 0.5583333373069763,
+            "lo": 0.557812503973643,
+            "hi": 0.5588541706403096
+          },
+          {
+            "centre": 0.5666666626930237,
+            "lo": 0.5661458293596904,
+            "hi": 0.567187496026357
+          },
+          {
+            "centre": 0.574999988079071,
+            "lo": 0.5744791547457377,
+            "hi": 0.5755208214124043
+          },
+          {
+            "centre": 0.5916666388511658,
+            "lo": 0.5911458055178325,
+            "hi": 0.5921874721844991
+          },
+          {
+            "centre": 0.6000000238418579,
+            "lo": 0.5994791905085246,
+            "hi": 0.6005208571751912
+          },
+          {
+            "centre": 0.6083333492279053,
+            "lo": 0.607812515894572,
+            "hi": 0.6088541825612386
+          },
+          {
+            "centre": 0.6166666746139526,
+            "lo": 0.6161458412806193,
+            "hi": 0.6171875079472859
+          },
+          {
+            "centre": 0.6333333253860474,
+            "lo": 0.6328124920527141,
+            "hi": 0.6338541587193807
+          },
+          {
+            "centre": 0.6416666507720947,
+            "lo": 0.6411458174387614,
+            "hi": 0.642187484105428
+          },
+          {
+            "centre": 0.6499999761581421,
+            "lo": 0.6494791428248088,
+            "hi": 0.6505208094914754
+          },
+          {
+            "centre": 0.6583333611488342,
+            "lo": 0.6578125278155009,
+            "hi": 0.6588541944821675
+          },
+          {
+            "centre": 0.675000011920929,
+            "lo": 0.6744791785875957,
+            "hi": 0.6755208452542623
+          },
+          {
+            "centre": 0.6833333373069763,
+            "lo": 0.682812503973643,
+            "hi": 0.6838541706403096
+          },
+          {
+            "centre": 0.6916666626930237,
+            "lo": 0.6911458293596904,
+            "hi": 0.692187496026357
+          },
+          {
+            "centre": 0.699999988079071,
+            "lo": 0.6994791547457377,
+            "hi": 0.7005208214124043
+          },
+          {
+            "centre": 0.7166666388511658,
+            "lo": 0.7161458055178325,
+            "hi": 0.7171874721844991
+          },
+          {
+            "centre": 0.7250000238418579,
+            "lo": 0.7244791905085246,
+            "hi": 0.7255208571751912
+          },
+          {
+            "centre": 0.7333333492279053,
+            "lo": 0.732812515894572,
+            "hi": 0.7338541825612386
+          },
+          {
+            "centre": 0.7416666746139526,
+            "lo": 0.7411458412806193,
+            "hi": 0.7421875079472859
+          },
+          {
+            "centre": 0.7583333253860474,
+            "lo": 0.7578124920527141,
+            "hi": 0.7588541587193807
+          },
+          {
+            "centre": 0.7666666507720947,
+            "lo": 0.7661458174387614,
+            "hi": 0.767187484105428
+          },
+          {
+            "centre": 0.7749999761581421,
+            "lo": 0.7744791428248088,
+            "hi": 0.7755208094914754
+          },
+          {
+            "centre": 0.7833333611488342,
+            "lo": 0.7828125278155009,
+            "hi": 0.7838541944821675
+          },
+          {
+            "centre": 0.800000011920929,
+            "lo": 0.7994791785875957,
+            "hi": 0.8005208452542623
+          },
+          {
+            "centre": 0.8083333373069763,
+            "lo": 0.807812503973643,
+            "hi": 0.8088541706403096
+          },
+          {
+            "centre": 0.8166666626930237,
+            "lo": 0.8161458293596904,
+            "hi": 0.817187496026357
+          },
+          {
+            "centre": 1.1833332777023315,
+            "lo": 1.1828124443689982,
+            "hi": 1.1838541110356648
+          },
+          {
+            "centre": 1.1916667222976685,
+            "lo": 1.1911458889643352,
+            "hi": 1.1921875556310018
+          },
+          {
+            "centre": 1.2000000476837158,
+            "lo": 1.1994792143503825,
+            "hi": 1.2005208810170491
+          },
+          {
+            "centre": 1.2166666984558105,
+            "lo": 1.2161458651224772,
+            "hi": 1.2171875317891439
+          },
+          {
+            "centre": 1.225000023841858,
+            "lo": 1.2244791905085246,
+            "hi": 1.2255208571751912
+          },
+          {
+            "centre": 1.2333333492279053,
+            "lo": 1.232812515894572,
+            "hi": 1.2338541825612386
+          },
+          {
+            "centre": 1.2416666746139526,
+            "lo": 1.2411458412806193,
+            "hi": 1.242187507947286
+          },
+          {
+            "centre": 1.2583333253860474,
+            "lo": 1.257812492052714,
+            "hi": 1.2588541587193807
+          },
+          {
+            "centre": 1.2666666507720947,
+            "lo": 1.2661458174387614,
+            "hi": 1.267187484105428
+          },
+          {
+            "centre": 1.274999976158142,
+            "lo": 1.2744791428248088,
+            "hi": 1.2755208094914754
+          },
+          {
+            "centre": 1.2833333015441895,
+            "lo": 1.2828124682108561,
+            "hi": 1.2838541348775228
+          },
+          {
+            "centre": 1.2999999523162842,
+            "lo": 1.2994791189829509,
+            "hi": 1.3005207856496175
+          },
+          {
+            "centre": 1.3083332777023315,
+            "lo": 1.3078124443689982,
+            "hi": 1.3088541110356648
+          },
+          {
+            "centre": 1.3166667222976685,
+            "lo": 1.3161458889643352,
+            "hi": 1.3171875556310018
+          },
+          {
+            "centre": 1.3250000476837158,
+            "lo": 1.3244792143503825,
+            "hi": 1.3255208810170491
+          },
+          {
+            "centre": 1.3416666984558105,
+            "lo": 1.3411458651224772,
+            "hi": 1.3421875317891439
+          },
+          {
+            "centre": 1.350000023841858,
+            "lo": 1.3494791905085246,
+            "hi": 1.3505208571751912
+          },
+          {
+            "centre": 1.3583333492279053,
+            "lo": 1.357812515894572,
+            "hi": 1.3588541825612386
+          },
+          {
+            "centre": 1.3666666746139526,
+            "lo": 1.3661458412806193,
+            "hi": 1.367187507947286
+          },
+          {
+            "centre": 1.3833333253860474,
+            "lo": 1.382812492052714,
+            "hi": 1.3838541587193807
+          },
+          {
+            "centre": 1.3916666507720947,
+            "lo": 1.3911458174387614,
+            "hi": 1.392187484105428
+          },
+          {
+            "centre": 1.399999976158142,
+            "lo": 1.3994791428248088,
+            "hi": 1.4005208094914754
+          },
+          {
+            "centre": 1.4083333015441895,
+            "lo": 1.4078124682108561,
+            "hi": 1.4088541348775228
+          },
+          {
+            "centre": 1.4249999523162842,
+            "lo": 1.4244791189829509,
+            "hi": 1.4255207856496175
+          },
+          {
+            "centre": 1.4333332777023315,
+            "lo": 1.4328124443689982,
+            "hi": 1.4338541110356648
+          },
+          {
+            "centre": 1.4416667222976685,
+            "lo": 1.4411458889643352,
+            "hi": 1.4421875556310018
+          },
+          {
+            "centre": 1.4500000476837158,
+            "lo": 1.4494792143503825,
+            "hi": 1.4505208810170491
+          },
+          {
+            "centre": 1.4666666984558105,
+            "lo": 1.4661458651224772,
+            "hi": 1.4671875317891439
+          },
+          {
+            "centre": 1.475000023841858,
+            "lo": 1.4744791905085246,
+            "hi": 1.4755208571751912
+          },
+          {
+            "centre": 1.4833333492279053,
+            "lo": 1.482812515894572,
+            "hi": 1.4838541825612386
+          },
+          {
+            "centre": 1.4916666746139526,
+            "lo": 1.4911458412806193,
+            "hi": 1.492187507947286
+          }
+        ]
+      },
+      "temporal": {
+        "source": {
+          "firstInterval": {
+            "t0": 0,
+            "t1": 0.0005208333333333333,
+            "localAngularSpeedDegS": [
+              0,
+              0,
+              0
+            ],
+            "ankleSpeedMS": 0,
+            "ankleYVelocityMS": 0,
+            "footMinY": -1.7251166519794255e-7,
+            "soleVelocityMS": 0
+          },
+          "lastInterval": {
+            "t0": 1.4994791666666667,
+            "t1": 1.5,
+            "localAngularSpeedDegS": [
+              8.121912303406704,
+              10.792590513411126,
+              8.933642875115195
+            ],
+            "ankleSpeedMS": 0.1671740125097595,
+            "ankleYVelocityMS": -0.002520809139348189,
+            "footMinY": -1.7251166519794255e-7,
+            "soleVelocityMS": 0.03682822669175776
+          },
+          "peakJointSpeed": [
+            {
+              "speedDegS": 51.394152493828294,
+              "t0": 1.2239583333333333,
+              "t1": 1.2244791666666666
+            },
+            {
+              "speedDegS": 68.57747414968613,
+              "t0": 1.2104166666666667,
+              "t1": 1.2109375
+            },
+            {
+              "speedDegS": 56.593969688889786,
+              "t0": 1.2276041666666666,
+              "t1": 1.228125
+            }
+          ],
+          "maxAnkleSpeedMS": 1.0550251511452446
+        },
+        "v1": {
+          "firstInterval": {
+            "t0": 0,
+            "t1": 0.0005208333333333333,
+            "localAngularSpeedDegS": [
+              0.000080761865304231,
+              0,
+              0
+            ],
+            "ankleSpeedMS": 0.0001913465805854269,
+            "ankleYVelocityMS": 0.00019089145720130318,
+            "footMinY": -5.5808928380336233e-8,
+            "soleVelocityMS": 0.00022406925468980413
+          },
+          "lastInterval": {
+            "t0": 1.4994791666666667,
+            "t1": 1.5,
+            "localAngularSpeedDegS": [
+              82.0091213126576,
+              189.59023337527688,
+              99.13505509084473
+            ],
+            "ankleSpeedMS": 0.17214365101595516,
+            "ankleYVelocityMS": -0.04079167093387302,
+            "footMinY": -1.7251166519794255e-7,
+            "soleVelocityMS": -0.0014321344704425663
+          },
+          "peakJointSpeed": [
+            {
+              "speedDegS": 137.81076144199963,
+              "t0": 0.8239583333333333,
+              "t1": 0.8244791666666667
+            },
+            {
+              "speedDegS": 198.1684242589641,
+              "t0": 0.5484375,
+              "t1": 0.5489583333333333
+            },
+            {
+              "speedDegS": 109.76603113347576,
+              "t0": 0.5421875,
+              "t1": 0.5427083333333333
+            }
+          ],
+          "maxAnkleSpeedMS": 1.050323942192147
+        },
+        "candidate": {
+          "firstInterval": {
+            "t0": 0,
+            "t1": 0.0005208333333333333,
+            "localAngularSpeedDegS": [
+              0.000014483764599901014,
+              2.647198481909646e-7,
+              1.3425360102972115e-8
+            ],
+            "ankleSpeedMS": 1.3030452799522454e-7,
+            "ankleYVelocityMS": 1.541902605595169e-8,
+            "footMinY": -5.476215376459079e-8,
+            "soleVelocityMS": -1.025941683597566e-9
+          },
+          "lastInterval": {
+            "t0": 1.4994791666666667,
+            "t1": 1.5,
+            "localAngularSpeedDegS": [
+              0.7373626284448654,
+              1.0454791207277225,
+              1.647799314824283
+            ],
+            "ankleSpeedMS": 0.01550901294904818,
+            "ankleYVelocityMS": -0.000398392270213344,
+            "footMinY": -1.7251166519794255e-7,
+            "soleVelocityMS": -0.00002889057126916381
+          },
+          "peakJointSpeed": [
+            {
+              "speedDegS": 71.75676913199545,
+              "t0": 0.7963541666666667,
+              "t1": 0.796875
+            },
+            {
+              "speedDegS": 115.94548762850738,
+              "t0": 1.2125,
+              "t1": 1.2130208333333334
+            },
+            {
+              "speedDegS": 90.98133731574438,
+              "t0": 1.3463541666666667,
+              "t1": 1.346875
+            }
+          ],
+          "maxAnkleSpeedMS": 1.3604375767352437
+        }
+      },
+      "endpointDerivatives": {
+        "source": {
+          "start": {
+            "dt": 0.00001,
+            "jointAngularVelocityDegS": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "ankleVelocityMS": [
+              0,
+              0,
+              0
+            ],
+            "soleVelocityMS": 0
+          },
+          "end": {
+            "dt": 0.000010000000000065512,
+            "jointAngularVelocityDegS": [
+              [
+                -7.997382820093542,
+                -1.4012435685340872,
+                0.20938921480490055
+              ],
+              [
+                -10.583838557377918,
+                -1.4843841680078027,
+                -1.5029887126771806
+              ],
+              [
+                8.843308566358875,
+                0.913521534442966,
+                0.878263668494308
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.0026928877710875707,
+              -0.0025093945421441528,
+              0.1671335853977732
+            ],
+            "soleVelocityMS": 0.03391226390933011
+          }
+        },
+        "v1": {
+          "start": {
+            "dt": 0.00001,
+            "jointAngularVelocityDegS": [
+              [
+                -0.00000507972351716566,
+                -0.000056994585725421775,
+                0.000056993790586751414
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "ankleVelocityMS": [
+              -0.0007043505417803074,
+              0.009937911515933704,
+              0.00015239855887666518
+            ],
+            "soleVelocityMS": 0.011670169209004393
+          },
+          "end": {
+            "dt": 0.000010000000000065512,
+            "jointAngularVelocityDegS": [
+              [
+                67.22530483762681,
+                8.03988099185025,
+                -46.27758232099332
+              ],
+              [
+                -150.37386838680987,
+                -1.6311977710677315,
+                -115.4534346341634
+              ],
+              [
+                81.93309297228245,
+                0.8942336591588707,
+                55.802578870063876
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.0017868966500794235,
+              -0.040285803398501276,
+              0.16723617474086952
+            ],
+            "soleVelocityMS": -0.0038525977756042606
+          }
+        },
+        "candidate": {
+          "start": {
+            "dt": 0.00001,
+            "jointAngularVelocityDegS": [
+              [
+                1.2622826392058329e-9,
+                -2.0323744414551868e-7,
+                2.0657702656105535e-7
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "ankleVelocityMS": [
+              2.5729418595688e-9,
+              3.108624468950438e-10,
+              3.22138149488893e-10
+            ],
+            "soleVelocityMS": -1.4749096189941473e-11
+          },
+          "end": {
+            "dt": 0.000010000000000065512,
+            "jointAngularVelocityDegS": [
+              [
+                -0.01422426739017574,
+                -0.0033608798867449563,
+                0.0005024657778793893
+              ],
+              [
+                -0.020080737360506737,
+                -0.0035606330034179236,
+                -0.003604753938121037
+              ],
+              [
+                0.032508643615373076,
+                0.0021915485406647527,
+                0.0021061893508427967
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.0007367339682713998,
+              -0.009939614437006026,
+              0.0001881959310599973
+            ],
+            "soleVelocityMS": -0.01177836672184263
+          }
+        }
+      },
+      "highestCandidateBoundaryJumps": [
+        {
+          "time": 1.3416666984558105,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.5981946853630728e-8,
+                  9.96844558210819e-8,
+                  1.2797149909402592e-8
+                ],
+                "ankleVelocityJumpMS": 0.0006523985126914222
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.105428467907932,
+                  10.374408968725081,
+                  5.285533265596897
+                ],
+                "ankleVelocityJumpMS": 0.012016426066860623
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  5.512197028317422,
+                  1.3119059665337227,
+                  4.640766189935602
+                ],
+                "ankleVelocityJumpMS": 0.07626339501045032
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  3.994923063784733e-9,
+                  2.494036144848723e-8,
+                  3.2448407128874458e-9
+                ],
+                "ankleVelocityJumpMS": 0.0001630996426618882
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.105428467256109,
+                  10.374408947321806,
+                  5.2855332463036655
+                ],
+                "ankleVelocityJumpMS": 0.012575718036720224
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.4199609717226975,
+                  0.3358147699744633,
+                  1.1926385983102612
+                ],
+                "ankleVelocityJumpMS": 0.019632748870662953
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  9.819267601747659e-10,
+                  6.391142013563913e-9,
+                  7.961398345026375e-10
+                ],
+                "ankleVelocityJumpMS": 0.00004077493293258908
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.105428467692993,
+                  10.374408941025717,
+                  5.285533243041491
+                ],
+                "ankleVelocityJumpMS": 0.012715696711288076
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.357609724794446,
+                  0.08444359442249587,
+                  0.30018758859048017
+                ],
+                "ankleVelocityJumpMS": 0.0049436185876160325
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.6583333611488342,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.5402662219165894e-8,
+                  1.0013401960182744e-7,
+                  7.949695960584655e-8
+                ],
+                "ankleVelocityJumpMS": 0.0006523957216686648
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.1054659030095,
+                  10.37437612965674,
+                  5.285616455523705
+                ],
+                "ankleVelocityJumpMS": 0.01202118482636908
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  5.50824513640151,
+                  1.3158191132121513,
+                  4.642052321950758
+                ],
+                "ankleVelocityJumpMS": 0.07623834855208106
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  3.84832036843872e-9,
+                  2.5027566995113482e-8,
+                  1.9913756723291734e-8
+                ],
+                "ankleVelocityJumpMS": 0.00016309894418475152
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.105465903912205,
+                  10.374376122611734,
+                  5.285616442955013
+                ],
+                "ankleVelocityJumpMS": 0.01258072026997472
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.4189448246253893,
+                  0.3368226205309341,
+                  1.192971536201116
+                ],
+                "ankleVelocityJumpMS": 0.019626319079716494
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  9.468334340667703e-10,
+                  6.200865870294869e-9,
+                  5.109150195773787e-9
+                ],
+                "ankleVelocityJumpMS": 0.000040774753854192056
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.105465904791164,
+                  10.374376121845128,
+                  5.285616440473657
+                ],
+                "ankleVelocityJumpMS": 0.012720759442220758
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.3573539271327908,
+                  0.08469740491993562,
+                  0.3002715367250965
+                ],
+                "ankleVelocityJumpMS": 0.004942000629979491
+              }
+            }
+          ]
+        },
+        {
+          "time": 1.1749999523162842,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.3077202173122953e-8,
+                  4.1600795376564604e-8,
+                  6.6376899204200015e-9
+                ],
+                "ankleVelocityJumpMS": 0.0008372433813396963
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  89.4086075175601,
+                  194.16075743084608,
+                  104.8164154888027
+                ],
+                "ankleVelocityJumpMS": 0.22370424155984353
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.7426064366224057,
+                  0.45330197999039906,
+                  4.998302468353814
+                ],
+                "ankleVelocityJumpMS": 0.006348757019986403
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  5.775396882564686e-9,
+                  1.0315630509727309e-8,
+                  1.8177338817287051e-9
+                ],
+                "ankleVelocityJumpMS": 0.00020931085406886694
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  89.40860770814623,
+                  194.16075717577226,
+                  104.81641534373246
+                ],
+                "ankleVelocityJumpMS": 0.22302714635097914
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.18883596744648767,
+                  0.11482123809076597,
+                  1.2786122822337607
+                ],
+                "ankleVelocityJumpMS": 0.001618246148999021
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.5242705547293707e-9,
+                  2.5790038036674246e-9,
+                  5.905539919312724e-10
+                ],
+                "ankleVelocityJumpMS": 0.00005232770802387133
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  89.40860775720647,
+                  194.1607571121748,
+                  104.81641530662617
+                ],
+                "ankleVelocityJumpMS": 0.22285791092483004
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.047408026380443315,
+                  0.02879885161247566,
+                  0.3214678640340669
+                ],
+                "ankleVelocityJumpMS": 0.0004065033087066541
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.824999988079071,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.3496976496171278e-8,
+                  6.00894909279353e-8,
+                  6.784816391947659e-9
+                ],
+                "ankleVelocityJumpMS": 0.0008372476285458817
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  89.40911375833367,
+                  194.16197749681754,
+                  104.8170355651785
+                ],
+                "ankleVelocityJumpMS": 0.22370525542209363
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.7428233327479957,
+                  0.45339902042031743,
+                  4.998278690947188
+                ],
+                "ankleVelocityJumpMS": 0.006350826368121649
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  5.89859554692002e-9,
+                  1.4976271363936644e-8,
+                  1.8191399983207305e-9
+                ],
+                "ankleVelocityJumpMS": 0.0002093119243381828
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  89.40911395355478,
+                  194.16197741773422,
+                  104.81703542707834
+                ],
+                "ankleVelocityJumpMS": 0.2230280763102212
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.1888913820760246,
+                  0.11484575772438825,
+                  1.278605480494179
+                ],
+                "ankleVelocityJumpMS": 0.0016187766306397578
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.4842339201300093e-9,
+                  3.6707280425254347e-9,
+                  1.5657063966452868e-9
+                ],
+                "ankleVelocityJumpMS": 0.00005232797329226172
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  89.40911400421263,
+                  194.16197739929615,
+                  104.81703539129302
+                ],
+                "ankleVelocityJumpMS": 0.2228588199189598
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.04742195444343069,
+                  0.02880499744548713,
+                  0.3214661090040418
+                ],
+                "ankleVelocityJumpMS": 0.00040663675841406835
+              }
+            }
+          ]
+        },
+        {
+          "time": 1.350000023841858,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.803351431822515e-8,
+                  3.051254144982665e-8,
+                  3.1475291722114616e-9
+                ],
+                "ankleVelocityJumpMS": 0.000652512270706114
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.601135217926739,
+                  11.316228073510102,
+                  5.732833215728067
+                ],
+                "ankleVelocityJumpMS": 0.012770325826084198
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  4.384935397062028,
+                  1.0342531718682013,
+                  1.9434516108884212
+                ],
+                "ankleVelocityJumpMS": 0.047935485695781155
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  4.51581192162623e-9,
+                  7.623473928807991e-9,
+                  8.852370293686498e-10
+                ],
+                "ankleVelocityJumpMS": 0.00016312807180388908
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.601135210010437,
+                  11.3162280473825,
+                  5.732833228009206
+                ],
+                "ankleVelocityJumpMS": 0.013369428545155652
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.1311878742593657,
+                  0.26601159685144765,
+                  0.5032708449362816
+                ],
+                "ankleVelocityJumpMS": 0.01237116837243022
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.1658966150133e-9,
+                  2.035682321686095e-9,
+                  2.0591644968871082e-10
+                ],
+                "ankleVelocityJumpMS": 0.000040782027010291576
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.601135207911488,
+                  11.316228041286886,
+                  5.732833231904914
+                ],
+                "ankleVelocityJumpMS": 0.0135193385044354
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.28498159403603013,
+                  0.0669684178752926,
+                  0.12690570498654657
+                ],
+                "ankleVelocityJumpMS": 0.003116998672247788
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.6499999761581421,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.789468678611944e-8,
+                  3.135833123039694e-8,
+                  4.683543872222829e-8
+                ],
+                "ankleVelocityJumpMS": 0.0006525094811593746
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.601082163741423,
+                  11.31642562672541,
+                  5.732233388139664
+                ],
+                "ankleVelocityJumpMS": 0.012772827200906285
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  4.381867405841788,
+                  1.0321714536216895,
+                  1.9435502252581278
+                ],
+                "ankleVelocityJumpMS": 0.04791016648592602
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  4.466703851754984e-9,
+                  7.846805394075256e-9,
+                  1.1701778376245573e-8
+                ],
+                "ankleVelocityJumpMS": 0.00016312737419765254
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.60108215641096,
+                  11.31642562580779,
+                  5.732233376323576
+                ],
+                "ankleVelocityJumpMS": 0.013372065140036261
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.1303959578327154,
+                  0.2654734161832012,
+                  0.5032969944554928
+                ],
+                "ankleVelocityJumpMS": 0.012364637903410027
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.1289112985583028e-9,
+                  1.985955491683317e-9,
+                  3.142076692535629e-9
+                ],
+                "ankleVelocityJumpMS": 0.00004078185462755236
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.601082154532741,
+                  11.316425625724234,
+                  5.732233374692431
+                ],
+                "ankleVelocityJumpMS": 0.01352200919098541
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.28478205747772545,
+                  0.06683276315783815,
+                  0.1269123356586119
+                ],
+                "ankleVelocityJumpMS": 0.0031153535119761867
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.7916666865348816,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.914141180269591,
+                  3.922162026674793,
+                  3.2165041641930725
+                ],
+                "ankleVelocityJumpMS": 0.05974510602777876
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  2.16363711924136,
+                  6.480226418310642,
+                  4.985308220126585
+                ],
+                "ankleVelocityJumpMS": 0.06504526601860863
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  2.6796287254732785,
+                  4.162486780544046,
+                  1.6295624073926531
+                ],
+                "ankleVelocityJumpMS": 0.007924857294856596
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.914141179055588,
+                  3.9221620270992865,
+                  3.216504161712981
+                ],
+                "ankleVelocityJumpMS": 0.0597084690076114
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  2.1636371163813006,
+                  6.48022641819942,
+                  4.985308221189762
+                ],
+                "ankleVelocityJumpMS": 0.06521844384095463
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.6879102159517564,
+                  1.071264570165974,
+                  0.41557849978215844
+                ],
+                "ankleVelocityJumpMS": 0.0020250289158201752
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.9141411787080527,
+                  3.922162027141879,
+                  3.216504161375217
+                ],
+                "ankleVelocityJumpMS": 0.059700470088995115
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  2.163637116725447,
+                  6.48022641772689,
+                  4.9853082209858
+                ],
+                "ankleVelocityJumpMS": 0.06526269138798202
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.17310274326480707,
+                  0.2697313191240392,
+                  0.10440636915733852
+                ],
+                "ankleVelocityJumpMS": 0.0005090039674858735
+              }
+            }
+          ]
+        },
+        {
+          "time": 1.2083333730697632,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.914394865467205,
+                  3.9223815987711195,
+                  3.2167390807722502
+                ],
+                "ankleVelocityJumpMS": 0.05974960639547957
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  2.1642846747727984,
+                  6.480022280077184,
+                  4.985313248672195
+                ],
+                "ankleVelocityJumpMS": 0.06505200592918291
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  2.675952236814271,
+                  4.162449190849956,
+                  1.6306696749583074
+                ],
+                "ankleVelocityJumpMS": 0.007882580423141808
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.9143948642550157,
+                  3.9223815990276307,
+                  3.2167390784307033
+                ],
+                "ankleVelocityJumpMS": 0.059712969710672505
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  2.1642846723086264,
+                  6.480022279075891,
+                  4.985313249453642
+                ],
+                "ankleVelocityJumpMS": 0.0652252111836502
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.6869622016214536,
+                  1.0712553557392512,
+                  0.41586373539979704
+                ],
+                "ankleVelocityJumpMS": 0.0020141599890256662
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.914394863884193,
+                  3.922381598905952,
+                  3.216739077857327
+                ],
+                "ankleVelocityJumpMS": 0.05970497079203265
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  2.1642846726245244,
+                  6.480022278118964,
+                  4.9853132502288355
+                ],
+                "ankleVelocityJumpMS": 0.06526946564854337
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.17286393398711944,
+                  0.2697290268695353,
+                  0.10447820415291219
+                ],
+                "ankleVelocityJumpMS": 0.000506268070742287
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.5833333134651184,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  11.51907752909694,
+                  15.361325434241843,
+                  12.682720019017305
+                ],
+                "ankleVelocityJumpMS": 0.23731796545022907
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  3.046740393731555,
+                  43.698517653041584,
+                  27.47695363066877
+                ],
+                "ankleVelocityJumpMS": 0.24232663754025152
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.2449897689413738,
+                  3.9269975879800625,
+                  3.2197063110695625
+                ],
+                "ankleVelocityJumpMS": 0.024099544565496577
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  11.519077528815329,
+                  15.36132541812266,
+                  12.682720015655663
+                ],
+                "ankleVelocityJumpMS": 0.23732071560688398
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  3.0467403908397577,
+                  43.69851767886139,
+                  27.47695365144476
+                ],
+                "ankleVelocityJumpMS": 0.24231578006777926
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.06291391663909394,
+                  1.0077842909099053,
+                  0.8254713726557983
+                ],
+                "ankleVelocityJumpMS": 0.0061666363425507045
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  11.51907752874106,
+                  15.361325414001973,
+                  12.682720014926689
+                ],
+                "ankleVelocityJumpMS": 0.2373214302603005
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  3.046740390210024,
+                  43.69851768280375,
+                  27.476953656424925
+                ],
+                "ankleVelocityJumpMS": 0.24231329578639157
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.01583389075091666,
+                  0.25357325520081375,
+                  0.2076518917534829
+                ],
+                "ankleVelocityJumpMS": 0.0015505185128255627
+              }
+            }
+          ]
+        },
+        {
+          "time": 1.4166666269302368,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  11.519320899372367,
+                  15.361566630285681,
+                  12.682840473548756
+                ],
+                "ankleVelocityJumpMS": 0.23732243957368765
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  3.046907957020402,
+                  43.6997569662545,
+                  27.47629693501427
+                ],
+                "ankleVelocityJumpMS": 0.24233124319388988
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.24518145419813697,
+                  3.925768844970821,
+                  3.2214256075580723
+                ],
+                "ankleVelocityJumpMS": 0.02407172339599584
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  11.519320899019437,
+                  15.361566614202994,
+                  12.682840470113211
+                ],
+                "ankleVelocityJumpMS": 0.23732518964448926
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  3.0469079545440687,
+                  43.69975702853589,
+                  27.476296947123927
+                ],
+                "ankleVelocityJumpMS": 0.24232036490306816
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.06297283687590079,
+                  1.0074682255295957,
+                  0.8259148827843951
+                ],
+                "ankleVelocityJumpMS": 0.0061594773166436766
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  11.519320898914366,
+                  15.361566610058912,
+                  12.682840468318267
+                ],
+                "ankleVelocityJumpMS": 0.23732590427611205
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  3.0469079540763304,
+                  43.69975704509435,
+                  27.47629695167015
+                ],
+                "ankleVelocityJumpMS": 0.2423178754272257
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.01584930849977581,
+                  0.2534936838662511,
+                  0.20776362632322679
+                ],
+                "ankleVelocityJumpMS": 0.0015487160227646783
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.8083333373069763,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  4.428240148271038e-8,
+                  3.2291286654565316e-8,
+                  5.569830425221543e-8
+                ],
+                "ankleVelocityJumpMS": 0.0008379843595547182
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.635897462822606,
+                  12.927762883699145,
+                  7.297368923879716
+                ],
+                "ankleVelocityJumpMS": 0.016754285186186314
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  3.8168946001567146,
+                  2.369574620044482,
+                  0.1796747739819504
+                ],
+                "ankleVelocityJumpMS": 0.06120347899928084
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.1068711378994465e-8,
+                  8.082664272400092e-9,
+                  1.406212221289355e-8
+                ],
+                "ankleVelocityJumpMS": 0.00020949610424010997
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.635897459204445,
+                  12.92776286529531,
+                  7.2973689212339465
+                ],
+                "ankleVelocityJumpMS": 0.017389436712968574
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.9776626259701787,
+                  0.6079077510641617,
+                  0.04721225937009331
+                ],
+                "ankleVelocityJumpMS": 0.015681995477955735
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.728469944246243e-9,
+                  2.2767073357960574e-9,
+                  3.730267692232009e-9
+                ],
+                "ankleVelocityJumpMS": 0.00005237404906582498
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.635897460579666,
+                  12.927762861877726,
+                  7.297368920441895
+                ],
+                "ankleVelocityJumpMS": 0.017548839089330717
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.24588059287828393,
+                  0.15294656817163138,
+                  0.011946414681650702
+                ],
+                "ankleVelocityJumpMS": 0.003944319564340186
+              }
+            }
+          ]
+        },
+        {
+          "time": 1.1916667222976685,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  4.407474942477035e-8,
+                  2.6409917273919258e-8,
+                  5.593280195657582e-8
+                ],
+                "ankleVelocityJumpMS": 0.0008379800843712001
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.6358496875167186,
+                  12.927703484729067,
+                  7.297459859641033
+                ],
+                "ankleVelocityJumpMS": 0.016759296289990656
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  3.816370070854329,
+                  2.3702115608528556,
+                  0.18000923979438788
+                ],
+                "ankleVelocityJumpMS": 0.061200919922940106
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.1016958534065859e-8,
+                  6.595188562923767e-9,
+                  1.3867618210449431e-8
+                ],
+                "ankleVelocityJumpMS": 0.0002094950356889825
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.635849687630698,
+                  12.927703451235782,
+                  7.297459853363352
+                ],
+                "ankleVelocityJumpMS": 0.017394540009657893
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.9775282029054905,
+                  0.608070968996078,
+                  0.04729783682641179
+                ],
+                "ankleVelocityJumpMS": 0.015681339646603856
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.816544900128897e-9,
+                  1.6909157144264131e-9,
+                  3.148413805370263e-9
+                ],
+                "ankleVelocityJumpMS": 0.00005237377766417024
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  5.635849689532479,
+                  12.9277034444589,
+                  7.2974598520279805
+                ],
+                "ankleVelocityJumpMS": 0.017553965166600932
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.24584678119297773,
+                  0.15298762154426607,
+                  0.011967931037732502
+                ],
+                "ankleVelocityJumpMS": 0.00394415460034909
+              }
+            }
+          ]
+        }
+      ],
+      "priorAdvisoryBoundary": {
+        "time": 0.824999988079071,
+        "series": [
+          {
+            "h": 0.0005208333333333333,
+            "source": {
+              "jointVelocityVectorJumpDegS": [
+                2.3496976496171278e-8,
+                6.00894909279353e-8,
+                6.784816391947659e-9
+              ],
+              "ankleVelocityJumpMS": 0.0008372476285458817
+            },
+            "v1": {
+              "jointVelocityVectorJumpDegS": [
+                89.40911375833367,
+                194.16197749681754,
+                104.8170355651785
+              ],
+              "ankleVelocityJumpMS": 0.22370525542209363
+            },
+            "candidate": {
+              "jointVelocityVectorJumpDegS": [
+                0.7428233327479957,
+                0.45339902042031743,
+                4.998278690947188
+              ],
+              "ankleVelocityJumpMS": 0.006350826368121649
+            }
+          },
+          {
+            "h": 0.00013020833333333333,
+            "source": {
+              "jointVelocityVectorJumpDegS": [
+                5.89859554692002e-9,
+                1.4976271363936644e-8,
+                1.8191399983207305e-9
+              ],
+              "ankleVelocityJumpMS": 0.0002093119243381828
+            },
+            "v1": {
+              "jointVelocityVectorJumpDegS": [
+                89.40911395355478,
+                194.16197741773422,
+                104.81703542707834
+              ],
+              "ankleVelocityJumpMS": 0.2230280763102212
+            },
+            "candidate": {
+              "jointVelocityVectorJumpDegS": [
+                0.1888913820760246,
+                0.11484575772438825,
+                1.278605480494179
+              ],
+              "ankleVelocityJumpMS": 0.0016187766306397578
+            }
+          },
+          {
+            "h": 0.00003255208333333333,
+            "source": {
+              "jointVelocityVectorJumpDegS": [
+                1.4842339201300093e-9,
+                3.6707280425254347e-9,
+                1.5657063966452868e-9
+              ],
+              "ankleVelocityJumpMS": 0.00005232797329226172
+            },
+            "v1": {
+              "jointVelocityVectorJumpDegS": [
+                89.40911400421263,
+                194.16197739929615,
+                104.81703539129302
+              ],
+              "ankleVelocityJumpMS": 0.2228588199189598
+            },
+            "candidate": {
+              "jointVelocityVectorJumpDegS": [
+                0.04742195444343069,
+                0.02880499744548713,
+                0.3214661090040418
+              ],
+              "ankleVelocityJumpMS": 0.00040663675841406835
+            }
+          }
+        ]
+      }
+    },
+    "Jump": {
+      "duration": 0.23333333432674408,
+      "sampled": {
+        "480": {
+          "hz": 480,
+          "count": 151,
+          "minima": {
+            "source": {
+              "y": -0.005780195643763059,
+              "time": 0.020833333333333332
+            },
+            "v1": {
+              "y": -1.7251166519794255e-7,
+              "time": 0
+            },
+            "candidate": {
+              "y": -0.00008759565655001828,
+              "time": 0.0020833334419876337
+            }
+          },
+          "maxSegmentLengthChangeM": 8.324681061155914e-8,
+          "maxFootWorldErrorRad": 0.03554521230948116,
+          "maxAnkleXZChangeM": 0.00461400440723644,
+          "maxAnkleLiftM": 0.0009827131116909582,
+          "minAnkleLiftM": -0.0008551081225106616,
+          "maxLocalRotationChangeDeg": 2.185164755789293,
+          "sourceFootAbove1mm": {
+            "samples": 122,
+            "maxFootWorldErrorRad": 0.013842922323753214,
+            "maxAnkleXZChangeM": 0.0020883599762231966,
+            "maxLocalRotationChangeDeg": 0.6916169961239967
+          }
+        },
+        "1920": {
+          "hz": 1920,
+          "count": 487,
+          "minima": {
+            "source": {
+              "y": -0.005805765971224123,
+              "time": 0.0203125
+            },
+            "v1": {
+              "y": -0.00006199350267264205,
+              "time": 0.0005208333333333333
+            },
+            "candidate": {
+              "y": -0.00009086952842127466,
+              "time": 0.0026041666666666665
+            }
+          },
+          "maxSegmentLengthChangeM": 8.324681061155914e-8,
+          "maxFootWorldErrorRad": 0.03568204990601644,
+          "maxAnkleXZChangeM": 0.004745074178814574,
+          "maxAnkleLiftM": 0.0010541112143113707,
+          "minAnkleLiftM": -0.0008710546377061479,
+          "maxLocalRotationChangeDeg": 2.21288444183006,
+          "sourceFootAbove1mm": {
+            "samples": 414,
+            "maxFootWorldErrorRad": 0.013842922323753214,
+            "maxAnkleXZChangeM": 0.0022253428773344863,
+            "maxLocalRotationChangeDeg": 0.6916169961239967
+          }
+        },
+        "3840": {
+          "hz": 3840,
+          "count": 935,
+          "minima": {
+            "source": {
+              "y": -0.005805765971224123,
+              "time": 0.0203125
+            },
+            "v1": {
+              "y": -0.00006884724720111778,
+              "time": 0.00078125
+            },
+            "candidate": {
+              "y": -0.00009086952842127466,
+              "time": 0.0026041666666666665
+            }
+          },
+          "maxSegmentLengthChangeM": 8.324681061155914e-8,
+          "maxFootWorldErrorRad": 0.03568204990601644,
+          "maxAnkleXZChangeM": 0.004745074178814574,
+          "maxAnkleLiftM": 0.0010608881885595944,
+          "minAnkleLiftM": -0.0008721634950128454,
+          "maxLocalRotationChangeDeg": 2.21288444183006,
+          "sourceFootAbove1mm": {
+            "samples": 804,
+            "maxFootWorldErrorRad": 0.013842922323753214,
+            "maxAnkleXZChangeM": 0.0022355762518490195,
+            "maxLocalRotationChangeDeg": 0.6916169961239967
+          }
+        }
+      },
+      "refinedClearance": {
+        "status": "PASS_TARGETED_NUMERIC_REFINEMENT",
+        "minimum": {
+          "y": -0.00009113462917252185,
+          "time": 0.0024952276683570334
+        },
+        "windowCount": 2,
+        "evaluations": 100,
+        "method": "Within +/-2/3840s of3840Hzglobalminimum and every near-contact candidate key,33sample localgrids (up to30720Hz) plus32golden-sectioniterations near each local gridminimum. Numerical finite refinement, not analytic clearance proof.",
+        "windows": [
+          {
+            "centre": 0.0026041666666666665,
+            "lo": 0.0020833333333333333,
+            "hi": 0.0031249999999999997
+          },
+          {
+            "centre": 0,
+            "lo": 0,
+            "hi": 0.0005208333333333333
+          }
+        ]
+      },
+      "temporal": {
+        "source": {
+          "firstInterval": {
+            "t0": 0,
+            "t1": 0.0005208333333333333,
+            "localAngularSpeedDegS": [
+              256.99925771252435,
+              157.46042463200124,
+              310.0810821127305
+            ],
+            "ankleSpeedMS": 4.584901012861193,
+            "ankleYVelocityMS": -0.03629329475533183,
+            "footMinY": -0.0002873596938804821,
+            "soleVelocityMS": -0.5513993898533456
+          },
+          "lastInterval": {
+            "t0": 0.2328125,
+            "t1": 0.23333333333333334,
+            "localAngularSpeedDegS": [
+              0.000046124279549517785,
+              0.0005780492204999847,
+              0.000036167285824030854
+            ],
+            "ankleSpeedMS": 0.000003514250705742885,
+            "ankleYVelocityMS": 1.0215870815955022e-7,
+            "footMinY": 0.004043165305785468,
+            "soleVelocityMS": 0.000002582529816663746
+          },
+          "peakJointSpeed": [
+            {
+              "speedDegS": 478.51548151726104,
+              "t0": 0.023958333333333335,
+              "t1": 0.024479166666666666
+            },
+            {
+              "speedDegS": 742.3665798046721,
+              "t0": 0.0515625,
+              "t1": 0.052083333333333336
+            },
+            {
+              "speedDegS": 578.4047176038151,
+              "t0": 0.0171875,
+              "t1": 0.017708333333333333
+            }
+          ],
+          "maxAnkleSpeedMS": 9.518524685395278
+        },
+        "v1": {
+          "firstInterval": {
+            "t0": 0,
+            "t1": 0.0005208333333333333,
+            "localAngularSpeedDegS": [
+              648.1141298305616,
+              1950.8302851463493,
+              1197.0313103767407
+            ],
+            "ankleSpeedMS": 4.604670262968334,
+            "ankleYVelocityMS": 0.397187198657285,
+            "footMinY": -0.00006199350267264205,
+            "soleVelocityMS": -0.11869630273429269
+          },
+          "lastInterval": {
+            "t0": 0.2328125,
+            "t1": 0.23333333333333334,
+            "localAngularSpeedDegS": [
+              0.00007235766791950143,
+              0.0003885910199433737,
+              0
+            ],
+            "ankleSpeedMS": 0.0000045068890609601,
+            "ankleYVelocityMS": 0.0000029407243573587144,
+            "footMinY": 0.004043165218068245,
+            "soleVelocityMS": 0.0000055130943543702155
+          },
+          "peakJointSpeed": [
+            {
+              "speedDegS": 1232.5357381896376,
+              "t0": 0.028645833333333332,
+              "t1": 0.029166666666666667
+            },
+            {
+              "speedDegS": 1950.8302851463493,
+              "t0": 0,
+              "t1": 0.0005208333333333333
+            },
+            {
+              "speedDegS": 1197.0313343557286,
+              "t0": 0.0015625,
+              "t1": 0.0020833333333333333
+            }
+          ],
+          "maxAnkleSpeedMS": 9.562142791694642
+        },
+        "candidate": {
+          "firstInterval": {
+            "t0": 0,
+            "t1": 0.0005208333333333333,
+            "localAngularSpeedDegS": [
+              16.095036495599942,
+              58.953911890575604,
+              77.7712613022971
+            ],
+            "ankleSpeedMS": 0.9820934408971463,
+            "ankleYVelocityMS": 0.010905855711094148,
+            "footMinY": -0.000048321191272855316,
+            "soleVelocityMS": -0.09267154493459587
+          },
+          "lastInterval": {
+            "t0": 0.2328125,
+            "t1": 0.23333333333333334,
+            "localAngularSpeedDegS": [
+              0.0015587298206282184,
+              0.0007566281880443754,
+              0.000005417851628433898
+            ],
+            "ankleSpeedMS": 0.000022394317452018854,
+            "ankleYVelocityMS": -0.000008029391551644978,
+            "footMinY": 0.004043139492953249,
+            "soleVelocityMS": -9.109860066303132e-7
+          },
+          "peakJointSpeed": [
+            {
+              "speedDegS": 521.2179884489192,
+              "t0": 0.027604166666666666,
+              "t1": 0.028125
+            },
+            {
+              "speedDegS": 769.1868254569603,
+              "t0": 0.07760416666666667,
+              "t1": 0.078125
+            },
+            {
+              "speedDegS": 767.3523770122329,
+              "t0": 0.0046875,
+              "t1": 0.005208333333333333
+            }
+          ],
+          "maxAnkleSpeedMS": 10.26005900849796
+        }
+      },
+      "endpointDerivatives": {
+        "source": {
+          "start": {
+            "dt": 0.00001,
+            "jointAngularVelocityDegS": [
+              [
+                247.3690941914087,
+                -22.181255609893956,
+                66.06921618702516
+              ],
+              [
+                154.59389112376536,
+                -17.889562057170338,
+                -23.968265442021107
+              ],
+              [
+                -307.8569672519542,
+                24.69872078320663,
+                27.646673927259982
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.8383995080740724,
+              -0.043953886630365695,
+              -4.507438869232396
+            ],
+            "soleVelocityMS": -0.5520816175496341
+          },
+          "end": {
+            "dt": 0.000010000000000010001,
+            "jointAngularVelocityDegS": [
+              [
+                -7.549021688362659e-7,
+                -0.00003702893201103215,
+                0.000027490567792133158
+              ],
+              [
+                -0.0005719441326701841,
+                0.00006616806080843323,
+                0.000051411360523662274
+              ],
+              [
+                4.611804288117488e-8,
+                -0.00003613921159582715,
+                -0.0000014227416228842452
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.0006164616303532762,
+              -0.017522412198971677,
+              -0.005705620961798785
+            ],
+            "soleVelocityMS": -0.020087948138216467
+          }
+        },
+        "v1": {
+          "start": {
+            "dt": 0.00001,
+            "jointAngularVelocityDegS": [
+              [
+                -523.1781094347442,
+                76.10210685687068,
+                -374.89338109256016
+              ],
+              [
+                1597.8451797189775,
+                -21.80819727655441,
+                -1118.9968798011928
+              ],
+              [
+                -1061.857860263722,
+                22.339525743312144,
+                552.1257153502875
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.8187702873085899,
+              0.3371808331709136,
+              -4.514032047875197
+            ],
+            "soleVelocityMS": -0.1719952608923277
+          },
+          "end": {
+            "dt": 0.000010000000000010001,
+            "jointAngularVelocityDegS": [
+              [
+                -4.963031947667815e-7,
+                -0.00004850898510602917,
+                0.00005368672934277901
+              ],
+              [
+                -0.0003806859296771208,
+                0.00005402009123032956,
+                0.0000562422453939321
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.0006167919550097926,
+              -0.017519361700229184,
+              -0.005705704325670147
+            ],
+            "soleVelocityMS": -0.02007596581613748
+          }
+        },
+        "candidate": {
+          "start": {
+            "dt": 0.00001,
+            "jointAngularVelocityDegS": [
+              [
+                0.26775516258964616,
+                -0.05157779036269704,
+                0.15901626324368942
+              ],
+              [
+                1.1744771827254852,
+                -0.04146127013313206,
+                -0.058554437968281456
+              ],
+              [
+                -1.5437404811465616,
+                0.06060006775030498,
+                0.0650786748710832
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.005990176932257895,
+              0.006214352560318658,
+              -0.4555142207773171
+            ],
+            "soleVelocityMS": -0.11462624075374964
+          },
+          "end": {
+            "dt": 0.000010000000000010001,
+            "jointAngularVelocityDegS": [
+              [
+                -0.000031670832930185104,
+                -1.3000517260469123e-7,
+                1.0289094394524187e-7
+              ],
+              [
+                -0.000015331816630620994,
+                1.886864064776344e-7,
+                1.1368495139544786e-7
+              ],
+              [
+                1.0203368506625451e-7,
+                4.325554366786057e-8,
+                1.749305074803185e-9
+              ]
+            ],
+            "ankleVelocityMS": [
+              0.0006305763702856647,
+              -0.015571139633225841,
+              -0.005013880344235093
+            ],
+            "soleVelocityMS": -0.01750938230236557
+          }
+        }
+      },
+      "highestCandidateBoundaryJumps": [
+        {
+          "time": 0.008333333767950535,
+          "series": [
+            {
+              "h": 0.0005208333022892475,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.0368143466755225e-7,
+                  4.0440918669397194e-7,
+                  2.3766747835735756e-7
+                ],
+                "ankleVelocityJumpMS": 0.015775506727221944
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  67.67206400907155,
+                  136.1720071145204,
+                  68.60864511882856
+                ],
+                "ankleVelocityJumpMS": 0.071914347178878
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  13.276628607422529,
+                  93.90764064063283,
+                  77.68890433083223
+                ],
+                "ankleVelocityJumpMS": 0.4280211237264102
+              }
+            },
+            {
+              "h": 0.00013020832557231188,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.591816528621415e-8,
+                  1.0110374047034012e-7,
+                  5.926786923293456e-8
+                ],
+                "ankleVelocityJumpMS": 0.003943880843808677
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  67.67206402463471,
+                  136.17200790418346,
+                  68.60864433679865
+                ],
+                "ankleVelocityJumpMS": 0.08923292372867687
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  3.3489750301987637,
+                  24.282068803834424,
+                  20.151549842583456
+                ],
+                "ankleVelocityJumpMS": 0.1120072183729663
+              }
+            },
+            {
+              "h": 0.00003255208139307797,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  6.448684490208515e-9,
+                  2.5238937638166764e-8,
+                  1.4329519080611458e-8
+                ],
+                "ankleVelocityJumpMS": 0.000985970256924954
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  67.67206403244185,
+                  136.1720080738583,
+                  68.60864423100925
+                ],
+                "ankleVelocityJumpMS": 0.09357045366937009
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.8391593288592569,
+                  6.120841234531743,
+                  5.083469518300938
+                ],
+                "ankleVelocityJumpMS": 0.0283144473711908
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.0020833334419876337,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  8.140084254164923e-7,
+                  2.253700247962361e-7,
+                  5.311668167250403e-7
+                ],
+                "ankleVelocityJumpMS": 0.015782616914857026
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  456.98198312165493,
+                  925.4768470334621,
+                  468.71195482972604
+                ],
+                "ankleVelocityJumpMS": 0.30956762151934863
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  24.553456634507036,
+                  65.64297143844749,
+                  93.55277443349614
+                ],
+                "ankleVelocityJumpMS": 0.6865175007368245
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.0349565686826937e-7,
+                  5.634199824150456e-8,
+                  1.3280956880158333e-7
+                ],
+                "ankleVelocityJumpMS": 0.003945658399831233
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  456.9819845177718,
+                  925.4768434253501,
+                  468.71195889745246
+                ],
+                "ankleVelocityJumpMS": 0.3729573592571205
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  6.138362189821295,
+                  16.41080385116749,
+                  23.38831489368783
+                ],
+                "ankleVelocityJumpMS": 0.17163127775340942
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  5.08577183748769e-8,
+                  1.4061941534316556e-8,
+                  3.316424571112646e-8
+                ],
+                "ankleVelocityJumpMS": 0.0009864146667634157
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  456.98198468976176,
+                  925.4768426599484,
+                  468.7119601264203
+                ],
+                "ankleVelocityJumpMS": 0.3888071079392191
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.5345905166521288,
+                  4.102701924838508,
+                  5.847080635881021
+                ],
+                "ankleVelocityJumpMS": 0.04290784941281926
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.01666666753590107,
+          "series": [
+            {
+              "h": 0.0005208333022892475,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  221.516210932607,
+                  266.4266390928656,
+                  268.36641373379507
+                ],
+                "ankleVelocityJumpMS": 4.940297708049652
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  182.7056147142643,
+                  398.86349280846485,
+                  339.9963201502085
+                ],
+                "ankleVelocityJumpMS": 4.978482586666521
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  7.86063442101482,
+                  73.81621437717075,
+                  42.46795635668999
+                ],
+                "ankleVelocityJumpMS": 1.0861613417844058
+              }
+            },
+            {
+              "h": 0.00013020832557231188,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  221.51621052026152,
+                  266.4266386932995,
+                  268.3664137943142
+                ],
+                "ankleVelocityJumpMS": 4.940623709481028
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  182.70561288163276,
+                  398.86349332077117,
+                  339.9963190039709
+                ],
+                "ankleVelocityJumpMS": 4.979324146001524
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.997094615309437,
+                  18.977314827686374,
+                  10.95801758385408
+                ],
+                "ankleVelocityJumpMS": 0.7181071195220116
+              }
+            },
+            {
+              "h": 0.00003255208139307797,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  221.51621041423493,
+                  266.4266385919613,
+                  268.3664138073458
+                ],
+                "ankleVelocityJumpMS": 4.940723373276522
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  182.70561239399407,
+                  398.86349343927486,
+                  339.9963187338891
+                ],
+                "ankleVelocityJumpMS": 4.979554089858136
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.501299651362746,
+                  4.777033268221153,
+                  2.760817806300466
+                ],
+                "ankleVelocityJumpMS": 0.6235726589458855
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.05000000074505806,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  459.1604944690442,
+                  124.80139660440116,
+                  318.14731237759366
+                ],
+                "ankleVelocityJumpMS": 5.055180844520987
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  459.1604052901589,
+                  124.80133927998595,
+                  318.14716364785573
+                ],
+                "ankleVelocityJumpMS": 5.055180786770062
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  55.390853172351406,
+                  15.045652417520746,
+                  37.25062416479092
+                ],
+                "ankleVelocityJumpMS": 0.8540812398559198
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  459.1604946302228,
+                  124.80139659209877,
+                  318.147312193714
+                ],
+                "ankleVelocityJumpMS": 5.049528062623756
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  459.16040557464146,
+                  124.80133929480495,
+                  318.1471632703529
+                ],
+                "ankleVelocityJumpMS": 5.049528089657869
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  14.183106932564879,
+                  3.8506275634821754,
+                  9.524965462134308
+                ],
+                "ankleVelocityJumpMS": 0.48794484931018134
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  459.1604946681501,
+                  124.80139658621523,
+                  318.14731214597526
+                ],
+                "ankleVelocityJumpMS": 5.048129872028291
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  459.16040564828324,
+                  124.80133928550771,
+                  318.14716317504735
+                ],
+                "ankleVelocityJumpMS": 5.048129921742852
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  3.566739161929737,
+                  0.9682329275091013,
+                  2.3945108241180546
+                ],
+                "ankleVelocityJumpMS": 0.41805626386899686
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.0062500000931322575,
+          "series": [
+            {
+              "h": 0.0005208333022892475,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.0224200151961056e-7,
+                  3.4474193813453175e-7,
+                  3.355700428746301e-7
+                ],
+                "ankleVelocityJumpMS": 0.015777997397357336
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  92.24057078972173,
+                  185.57142697470917,
+                  93.48052292263418
+                ],
+                "ankleVelocityJumpMS": 0.0888549700826489
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  10.455029610127779,
+                  48.523394783271165,
+                  41.897151136809654
+                ],
+                "ankleVelocityJumpMS": 0.17230327185761013
+              }
+            },
+            {
+              "h": 0.00013020832557231188,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  5.056126266733989e-8,
+                  8.618485914042995e-8,
+                  8.39938519982394e-8
+                ],
+                "ankleVelocityJumpMS": 0.00394450351157369
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  92.24057161015634,
+                  185.5714260833197,
+                  93.48052295681967
+                ],
+                "ankleVelocityJumpMS": 0.1101057212144353
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  2.6137507079564792,
+                  12.1309209298421,
+                  10.474472275380386
+                ],
+                "ankleVelocityJumpMS": 0.043084532456651295
+              }
+            },
+            {
+              "h": 0.00003255208139307797,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.2636969754959597e-8,
+                  2.159395073025686e-8,
+                  2.0612396184188132e-8
+                ],
+                "ankleVelocityJumpMS": 0.0009861259081166106
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  92.2405718387597,
+                  185.57142572569637,
+                  93.48052303599675
+                ],
+                "ankleVelocityJumpMS": 0.1154245246532036
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.6534375723971021,
+                  3.032731369378889,
+                  2.6186209680251755
+                ],
+                "ankleVelocityJumpMS": 0.010771270063777502
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.014583333395421505,
+          "series": [
+            {
+              "h": 0.0005208333022892475,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  0.0000010212925891330345,
+                  5.833309755391466e-7,
+                  5.611402820368374e-8
+                ],
+                "ankleVelocityJumpMS": 0.015767309019719403
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  41.80232209173736,
+                  85.15895933699227,
+                  43.4421546914373
+                ],
+                "ankleVelocityJumpMS": 0.05178305114776477
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  5.62964429551263,
+                  47.295314961370785,
+                  23.75572319920423
+                ],
+                "ankleVelocityJumpMS": 0.33320296860738335
+              }
+            },
+            {
+              "h": 0.00013020832557231188,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.553188071236696e-7,
+                  1.4585457605006084e-7,
+                  1.4178200150278399e-8
+                ],
+                "ankleVelocityJumpMS": 0.003941831410397012
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  41.80232222599961,
+                  85.15895863698952,
+                  43.44215486683373
+                ],
+                "ankleVelocityJumpMS": 0.06417798895317973
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.4073985643822318,
+                  11.82381984238153,
+                  5.938926279965723
+                ],
+                "ankleVelocityJumpMS": 0.08330058190881807
+              }
+            },
+            {
+              "h": 0.00003255208139307797,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  6.382152708361277e-8,
+                  3.6506644497090466e-8,
+                  3.337760535388535e-9
+                ],
+                "ankleVelocityJumpMS": 0.0009854579194901087
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  41.80232215295287,
+                  85.1589584935637,
+                  43.44215493461929
+                ],
+                "ankleVelocityJumpMS": 0.06729038308652854
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.3518494457341828,
+                  2.955954823086015,
+                  1.4847314990315785
+                ],
+                "ankleVelocityJumpMS": 0.020825142986062955
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.010416666977107525,
+          "series": [
+            {
+              "h": 0.0005208333022892475,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  4.0959964739501917e-7,
+                  4.640653879179564e-7,
+                  1.3974038105022014e-7
+                ],
+                "ankleVelocityJumpMS": 0.015772895116071883
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  54.528063703370584,
+                  109.9952671985601,
+                  55.56364572412668
+                ],
+                "ankleVelocityJumpMS": 0.06222341597498488
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  14.042165557846014,
+                  44.833125574683244,
+                  27.873267291078626
+                ],
+                "ankleVelocityJumpMS": 0.10179898639297873
+              }
+            },
+            {
+              "h": 0.00013020832557231188,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.0240965585410133e-7,
+                  1.160017182373622e-7,
+                  3.4980449464673686e-8
+                ],
+                "ankleVelocityJumpMS": 0.003943227947181549
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  54.5280638013944,
+                  109.99526665398051,
+                  55.563645602074715
+                ],
+                "ankleVelocityJumpMS": 0.07719804283197464
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  3.510535063988646,
+                  11.208275110041688,
+                  6.9683024594915715
+                ],
+                "ankleVelocityJumpMS": 0.025449331544901605
+              }
+            },
+            {
+              "h": 0.00003255208139307797,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  2.5631399876524627e-8,
+                  2.9005939818119172e-8,
+                  8.63802686527156e-9
+                ],
+                "ankleVelocityJumpMS": 0.0009858070892895413
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  54.52806386600022,
+                  109.9952664840023,
+                  55.5636455278576
+                ],
+                "ankleVelocityJumpMS": 0.08095138703576281
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.8776336671753804,
+                  2.8020686808011046,
+                  1.742075388861416
+                ],
+                "ankleVelocityJumpMS": 0.006362326444710974
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.11666666716337204,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  216.86340486172185,
+                  347.56017612434505,
+                  48.78081709116474
+                ],
+                "ankleVelocityJumpMS": 1.0326751803679386
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  216.86339016561774,
+                  347.5601079481166,
+                  48.780879862485435
+                ],
+                "ankleVelocityJumpMS": 1.0326337828831638
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  26.18045072088001,
+                  42.11691473575561,
+                  5.906828450739002
+                ],
+                "ankleVelocityJumpMS": 0.49491852378432055
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  216.86340529552507,
+                  347.5601759933565,
+                  48.7808170487477
+                ],
+                "ankleVelocityJumpMS": 1.0335335454082475
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  216.8633898523081,
+                  347.5601077090341,
+                  48.780879780031576
+                ],
+                "ankleVelocityJumpMS": 1.0334909279725286
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  6.703444904575711,
+                  10.78399213213252,
+                  1.5124338106452697
+                ],
+                "ankleVelocityJumpMS": 0.5272580760002745
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  216.8634054050707,
+                  347.56017596136974,
+                  48.78081703810336
+                ],
+                "ankleVelocityJumpMS": 1.0337481113961033
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  216.86338977021381,
+                  347.5601076457894,
+                  48.78087975881534
+                ],
+                "ankleVelocityJumpMS": 1.0337051890136257
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.6857570255373553,
+                  2.7119208899140395,
+                  0.38034137174971266
+                ],
+                "ankleVelocityJumpMS": 0.538543150916012
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.10000000149011612,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  253.80882542047945,
+                  342.56403288062893,
+                  44.158381230124974
+                ],
+                "ankleVelocityJumpMS": 1.179131701260683
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  253.80881540572778,
+                  342.56399175791154,
+                  44.1584092185172
+                ],
+                "ankleVelocityJumpMS": 1.1791234107739532
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  30.56548891092387,
+                  41.57053967622535,
+                  5.347666336296764
+                ],
+                "ankleVelocityJumpMS": 0.42358831907996564
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  253.8088254457439,
+                  342.5640334888283,
+                  44.15838123765751
+                ],
+                "ankleVelocityJumpMS": 1.1809279648630606
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  253.8088153777102,
+                  342.56399086587913,
+                  44.15840923166674
+                ],
+                "ankleVelocityJumpMS": 1.1809195323429593
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  7.826319280563562,
+                  10.644374803565087,
+                  1.36926173369909
+                ],
+                "ankleVelocityJumpMS": 0.45552462217939516
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  253.8088254480827,
+                  342.56403364002387,
+                  44.15838123953312
+                ],
+                "ankleVelocityJumpMS": 1.1813794014452315
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  253.8088153775352,
+                  342.5639906381012,
+                  44.158409235309804
+                ],
+                "ankleVelocityJumpMS": 1.1813709336657752
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.9681390817092916,
+                  2.676827609700399,
+                  0.3443370056924327
+                ],
+                "ankleVelocityJumpMS": 0.4681513598399133
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.01875000074505806,
+          "series": [
+            {
+              "h": 0.0005208333022892475,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  0.0000017648493930868253,
+                  0.0000014728541062615029,
+                  4.668427540446774e-7
+                ],
+                "ankleVelocityJumpMS": 0.06984487778325381
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  138.61646584549297,
+                  284.67085160933505,
+                  146.41337092293753
+                ],
+                "ankleVelocityJumpMS": 0.17798627919197954
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  7.391376542885403,
+                  38.95604412009132,
+                  21.168352740168626
+                ],
+                "ankleVelocityJumpMS": 0.31922101139734277
+              }
+            },
+            {
+              "h": 0.00013020832557231188,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  4.4123178852034866e-7,
+                  3.6821833790192926e-7,
+                  1.1658236685756687e-7
+                ],
+                "ankleVelocityJumpMS": 0.01746130848124774
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  138.61646420576704,
+                  284.67085075255784,
+                  146.41337141868573
+                ],
+                "ankleVelocityJumpMS": 0.23044020017915792
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.8478392399059813,
+                  9.739018037915626,
+                  5.292110451234648
+                ],
+                "ankleVelocityJumpMS": 0.07981008456891586
+              }
+            },
+            {
+              "h": 0.00003255208139307797,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  1.103661925768167e-7,
+                  9.199447778730889e-8,
+                  2.8486335305540327e-8
+                ],
+                "ankleVelocityJumpMS": 0.004365328536236763
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  138.61646397374136,
+                  284.6708505043374,
+                  146.4133716211355
+                ],
+                "ankleVelocityJumpMS": 0.24367238181901665
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  0.4619597334778196,
+                  2.4347546197089884,
+                  1.3230279624573913
+                ],
+                "ankleVelocityJumpMS": 0.019952596768155386
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.06666667014360428,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  253.70578133231024,
+                  11.170450324345124,
+                  45.791578140458306
+                ],
+                "ankleVelocityJumpMS": 3.2509210632080077
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  253.70565610363593,
+                  11.17061944717686,
+                  45.791643112304676
+                ],
+                "ankleVelocityJumpMS": 3.250921093394334
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  30.710196786739044,
+                  1.3502236935077052,
+                  5.550803821415139
+                ],
+                "ankleVelocityJumpMS": 0.6984306715627515
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  253.70578077063212,
+                  11.170450303476878,
+                  45.79157807161953
+                ],
+                "ankleVelocityJumpMS": 3.2494807090079005
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  253.70565635843616,
+                  11.17061947042677,
+                  45.791642977263265
+                ],
+                "ankleVelocityJumpMS": 3.2494809597131544
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  7.863371403700046,
+                  0.34572020850261875,
+                  1.4212776143993258
+                ],
+                "ankleVelocityJumpMS": 0.4570484698459818
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  253.70578062559596,
+                  11.170450298487166,
+                  45.79157805417127
+                ],
+                "ankleVelocityJumpMS": 3.2491256547581258
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  253.70565642264094,
+                  11.170619475767579,
+                  45.79164294259728
+                ],
+                "ankleVelocityJumpMS": 3.249125962168426
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.9774568103303194,
+                  0.08694034774452501,
+                  0.3574179456663105
+                ],
+                "ankleVelocityJumpMS": 0.40008302403511675
+              }
+            }
+          ]
+        },
+        {
+          "time": 0.03333333507180214,
+          "series": [
+            {
+              "h": 0.0005208333333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  221.51617540111502,
+                  195.36208566430824,
+                  267.6691596383421
+                ],
+                "ankleVelocityJumpMS": 1.5141649017127161
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  299.6454620494557,
+                  355.86799003839013,
+                  184.7162921729714
+                ],
+                "ankleVelocityJumpMS": 1.5103816550967175
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  28.675651473971616,
+                  13.332260237609038,
+                  9.474874416340535
+                ],
+                "ankleVelocityJumpMS": 0.14858332868231278
+              }
+            },
+            {
+              "h": 0.00013020833333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  221.51617487346707,
+                  195.3620856024961,
+                  267.6691593409612
+                ],
+                "ankleVelocityJumpMS": 1.5064314622172272
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  299.64546254221295,
+                  355.86798996199735,
+                  184.7162908616634
+                ],
+                "ankleVelocityJumpMS": 1.4999757583609667
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  7.3484891508422185,
+                  3.400675903424576,
+                  2.464171623467174
+                ],
+                "ankleVelocityJumpMS": 0.10333545133062595
+              }
+            },
+            {
+              "h": 0.00003255208333333333,
+              "source": {
+                "jointVelocityVectorJumpDegS": [
+                  221.5161747376914,
+                  195.36208558814548,
+                  267.66915926742394
+                ],
+                "ankleVelocityJumpMS": 1.504721803592918
+              },
+              "v1": {
+                "jointVelocityVectorJumpDegS": [
+                  299.6454626777074,
+                  355.86798994705595,
+                  184.71629049748054
+                ],
+                "ankleVelocityJumpMS": 1.4975829724984053
+              },
+              "candidate": {
+                "jointVelocityVectorJumpDegS": [
+                  1.8483458107656499,
+                  0.8543954131648828,
+                  0.6220097901872801
+                ],
+                "ankleVelocityJumpMS": 0.15293373295291685
+              }
+            }
+          ]
+        }
+      ],
+      "priorAdvisoryBoundary": {
+        "time": 0.02916666679084301,
+        "series": [
+          {
+            "h": 0.0005208333022892475,
+            "source": {
+              "jointVelocityVectorJumpDegS": [
+                0.0000017545728594639356,
+                1.8940300545790843e-7,
+                0.0000013628369416970916
+              ],
+              "ankleVelocityJumpMS": 0.06960073351626049
+            },
+            "v1": {
+              "jointVelocityVectorJumpDegS": [
+                676.6043669800159,
+                1410.7904017006624,
+                734.3280376078978
+              ],
+              "ankleVelocityJumpMS": 1.0329289570466111
+            },
+            "candidate": {
+              "jointVelocityVectorJumpDegS": [
+                6.228212545392725,
+                5.91175690476577,
+                3.642106661735637
+              ],
+              "ankleVelocityJumpMS": 0.09777583050527539
+            }
+          },
+          {
+            "h": 0.00013020832557231188,
+            "source": {
+              "jointVelocityVectorJumpDegS": [
+                4.386425480478583e-7,
+                4.7358452223499667e-8,
+                3.40853896865026e-7
+              ],
+              "ankleVelocityJumpMS": 0.017400272230696522
+            },
+            "v1": {
+              "jointVelocityVectorJumpDegS": [
+                676.6043688504419,
+                1410.7904053703005,
+                734.3280344611436
+              ],
+              "ankleVelocityJumpMS": 0.9729784993069512
+            },
+            "candidate": {
+              "jointVelocityVectorJumpDegS": [
+                1.5570401638327114,
+                1.4779217664671076,
+                0.910519743447643
+              ],
+              "ankleVelocityJumpMS": 0.024460280555230484
+            }
+          },
+          {
+            "h": 0.00003255208139307797,
+            "source": {
+              "jointVelocityVectorJumpDegS": [
+                1.0964086931126585e-7,
+                1.1851185693602058e-8,
+                8.602941082513123e-8
+              ],
+              "ankleVelocityJumpMS": 0.0043500694437965635
+            },
+            "v1": {
+              "jointVelocityVectorJumpDegS": [
+                676.6043692986019,
+                1410.79040633962,
+                734.3280335653608
+              ],
+              "ankleVelocityJumpMS": 0.9580349445772598
+            },
+            "candidate": {
+              "jointVelocityVectorJumpDegS": [
+                0.38925983824644284,
+                0.3694801689274205,
+                0.2276298271940887
+              ],
+              "ankleVelocityJumpMS": 0.006115325293763415
+            }
+          }
+        ]
+      }
+    }
+  },
+  "method": {
+    "clearance": "480/1920/3840Hz plus all source/v1/candidate keys; all 300 foot-weight>=0.9 vertices per targeted side; root origin planeY0",
+    "temporal": "Actual Three r170 normalized quaternion-log 1920Hz intervals; key neighborhoods at successively quartered finite-difference h; 10us endpoint derivative probes",
+    "cubic": "GLTFLoader handles CUBICSPLINE normalization; only triplet center values are checked as unit quaternions, finite tangent vectors are not unit quaternions"
+  },
+  "limits": [
+    "Finite sampling is not an analytic extrema or acceleration bound",
+    "No artistic smoothness threshold is inferred from speed; compare measured values and inspect media",
+    "Foot-world orientation and ankle-XZ deviations are measured; any relaxation from v1 constraints needs explicit recorded scope",
+    "Unchanged clips retain prior source floor dips; no new Fall/Land/Shoot, runtime or G1 approval"
+  ]
+}

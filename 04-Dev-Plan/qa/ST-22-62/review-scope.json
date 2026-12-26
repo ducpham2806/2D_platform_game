@@ -1,0 +1,428 @@
+{
+  "implementationStatus": "PASS_FINITE_SAME_TIME_NATIVE_REFERENCE",
+  "motionArtStatus": "DRAFT_NO_NEW_MOTION_OR_TARGET_AIM_ACCEPTANCE",
+  "baseCommit": "57852e6d832a25a05e7c66636a88a072bb8c9e0c",
+  "reference": "same-time-native-incoming, NOT oldC0/target",
+  "guideLengthM": 2,
+  "rootMode": "fixed identity/in-place",
+  "workerChecks": 59,
+  "reviewerChecks": 57,
+  "summary": {
+    "profiles": 52,
+    "gridProfiles": 32,
+    "fixtureProfiles": 20,
+    "variants": 4,
+    "traceRows": 19276,
+    "eventRows": 112,
+    "guideLengthM": 2,
+    "maxDirectionNormError": 2.220446049250313e-16,
+    "maxNativeWhenInactive": 0,
+    "maxNativeAtAimFire": 0
+  },
+  "globalMaxByVariant": {
+    "oldC0": {
+      "samples": 4819,
+      "socketSeparationM": {
+        "max": 0.5591588340556585,
+        "witness": {
+          "profileId": "grid-04",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      },
+      "angleRadians": {
+        "max": 1.0459227088834717,
+        "witness": {
+          "profileId": "grid-04",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      },
+      "tipSeparationM": {
+        "max": 2.548688721249035,
+        "witness": {
+          "profileId": "grid-04",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      }
+    },
+    "constant": {
+      "samples": 4819,
+      "socketSeparationM": {
+        "max": 0.5591588340556585,
+        "witness": {
+          "profileId": "grid-05",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      },
+      "angleRadians": {
+        "max": 1.0459227088834717,
+        "witness": {
+          "profileId": "grid-05",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      },
+      "tipSeparationM": {
+        "max": 2.548688721249035,
+        "witness": {
+          "profileId": "grid-05",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      }
+    },
+    "taper1": {
+      "samples": 4819,
+      "socketSeparationM": {
+        "max": 0.5591588340556585,
+        "witness": {
+          "profileId": "grid-06",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      },
+      "angleRadians": {
+        "max": 1.0459227088834717,
+        "witness": {
+          "profileId": "grid-06",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      },
+      "tipSeparationM": {
+        "max": 2.548688721249035,
+        "witness": {
+          "profileId": "grid-06",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      }
+    },
+    "taper3": {
+      "samples": 4819,
+      "socketSeparationM": {
+        "max": 0.5591588340556585,
+        "witness": {
+          "profileId": "grid-07",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      },
+      "angleRadians": {
+        "max": 1.0459227088834717,
+        "witness": {
+          "profileId": "grid-07",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      },
+      "tipSeparationM": {
+        "max": 2.548688721249035,
+        "witness": {
+          "profileId": "grid-07",
+          "timeSeconds": 0.72,
+          "activeId": "B"
+        }
+      }
+    }
+  },
+  "nativeScopesByVariant": {
+    "oldC0": {
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "constant": {
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "taper1": {
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    },
+    "taper3": {
+      "nonbridge": {
+        "samples": 4435,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "aim-to-fire": {
+        "samples": 373,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-flash": {
+        "samples": 830,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      },
+      "effective-fire-exact": {
+        "samples": 20,
+        "socketSeparationM": {
+          "max": 0,
+          "witness": null
+        },
+        "angleRadians": {
+          "max": 0,
+          "witness": null
+        },
+        "tipSeparationM": {
+          "max": 0,
+          "witness": null
+        }
+      }
+    }
+  },
+  "reviewStats": {
+    "profiles": 52,
+    "traceRows": 19276,
+    "eventRows": 112,
+    "actualWrapperSamples": 19276,
+    "effectiveFireExactRows": 80,
+    "effectiveFlashRows": 3320,
+    "nativeAimRows": 100,
+    "maxActualTraceResidual": 0,
+    "maxRawPositionComponentResidualM": 9.602318939982979e-13,
+    "maxRawDirectionComponentResidual": 3.9063197121436133e-13,
+    "maxRawQuaternionComponentResidual": 2.0550228185811648e-13,
+    "maxRawSocketMetricResidualM": 9.775513731824503e-14,
+    "maxRawAngleResidualRad": 3.345657084707909e-13,
+    "maxRawTipMetricResidualM": 7.467360063628803e-13,
+    "maxRecordedMetricResidual": 1.3322676295501878e-15,
+    "maxClockResidualSeconds": 1.1102230246251565e-16,
+    "maxInactiveNativeGap": 0,
+    "maxAimFireFlashNativeGap": 0,
+    "maxDirectionNormError": 2.220446049250313e-16,
+    "maxAggregateMetricResidual": 5.273559366969494e-13,
+    "maxDeclaredWitnessRawResidual": 5.273559366969494e-13
+  },
+  "frames": 1054,
+  "stills": 41,
+  "panelPoses": 2190,
+  "actorStates": 7626,
+  "renderedFloat32LineEndpoints": 8760,
+  "doubleTipMarkers": 4380,
+  "maxLineQuantizationM": 1.315209135127346e-07,
+  "frozen61ReceiptFieldsIdentical": true,
+  "helperSha256": "0b4863d27f9d180470a1da1cc3b5a6454b98501e6ae6a04e1ec92969948f6805",
+  "recipeSha256": "bc874c5794115dfeee250170c3a86351668eef0fde587f991c6cad57a256431a",
+  "rendererSha256": "68fdb68b1a03b3088dc926ed7bb202d71f6450ac5c5aef38bec686e3aa4d40db",
+  "coreReportSha256": "035abcd205061fe67ea4f0b1cc76be5bf08f8418277a0c15d75efbf47ff3c842",
+  "defaultReportSha256": "3770a3d9e69908ff85180bef8a7c03a537996f99a943ce1824a4e1320069f093",
+  "rapidReportSha256": "2366fc2ddc533ab96a398512e9b72193d98df5ff8a526cf9c5eaf17e2f3425e8",
+  "limits": [
+    "Only sampled fixed-root source/native reference; no new aim target/range/projectile/hit/miss",
+    "Global maximum is common preaim cut; no all-profile improvement claim",
+    "Guide lines ignore depth test, amber draws over cyan when equal; tips may be behind HUD",
+    "Raw guide precision separate from Float32 rendered geometry quantization",
+    "Frozen61 receipt equality is not new continuous skin/contact/velocity proof",
+    "No new model/GLB/animation/runtime/full-state cancellation/performance/C1/C2/art/G1 acceptance",
+    "No provider generation/balance/credit/purchase"
+  ]
+}

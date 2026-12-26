@@ -1,0 +1,11 @@
+ST-22-70 DRAFT / REVIEW ONLY; one-rig tapered angular velocity candidate
+Base: d61aacb970493168eec0ec3ed8025182ba052f89
+Recorded: 2026-12-10T23:10:06.286724+00:00
+Three r170 / Node24 / OhMyGame beta.5.12 ae465347
+Worker: /root/single_rig_velocity_worker; Reviewer: /root/carry_audit_reviewer; Parent: Orchestrator/reproduction/render/plots/integration
+Paired separately captured PC960x57679frames30fps/Pixel7landscape81rows each; hstack1920x576. Not4simultaneousmixers, physicaldeviceperformance orhumanart/G1 acceptance
+Newrenderer render-velocity-carry.mjs; retained10PNGs/3MP4s/2rawreports and plot PNG/SVG/manifest link exact helper/config/input hashes
+Parent openedcontrol/candidateearly,candidatepaused,touchcut andcomparisonplot; capturependinglabels retainedhistorically, finalreviewseparate
+Final helper SHA256:92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31
+Final capture/report binding after completedbridgefix;10PNGbyteidenticaltothosealreadyopened;finalplotinputhashes updatedtonewraw
+Finalized: 2026-12-10T23:24:15.296834+00:00

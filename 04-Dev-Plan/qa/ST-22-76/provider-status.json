@@ -1,0 +1,10 @@
+{
+  "observedAt": "2026-12-11T06:55:45.877052+00:00",
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "result": "curl exit7; connection refused; HTTP000",
+  "tripoLoginCreditsJobs": "NOT_VERIFIED",
+  "activationRetry": false,
+  "jobSubmitted": false,
+  "purchaseOrBalanceAction": false,
+  "independentWork": "Separate coupled inspection camera tool reusing frozen local model/animation/FX; no provider needed"
+}

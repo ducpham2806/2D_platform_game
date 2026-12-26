@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 410" font-family="sans-serif" font-size="16" fill="#e8efff">
+<title>Đỉnh thay đổi vận tốc đầu nòng Unit-K so với bản gốc</title>
+<rect width="846" height="410" rx="16" fill="#101927"/>
+<text x="26" y="40" font-size="23" font-weight="bold">Đỉnh Δv đầu nòng khi dùng Shoot 4 bước</text>
+<text x="26" y="71" fill="#adc4df">Mỗi ô ghi mức tăng so với bản gốc (m/s) và thời điểm đạt đỉnh tính từ lúc bắn.</text>
+<text x="26" y="110">Nâng tay</text>
+<text x="188" y="110" text-anchor="middle">Bước 13</text>
+<text x="26" y="156">0%</text>
+<rect x="142" y="124" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.5613843879573004"/>
+<g text-anchor="middle"><text x="188" y="146" font-weight="bold">+2,60</text>
+<text x="188" y="167" font-size="14">sau 5 bước</text></g>
+<text x="26" y="216">12,5%</text>
+<rect x="142" y="184" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.43644395097121363"/>
+<g text-anchor="middle"><text x="188" y="206" font-weight="bold">+1,86</text>
+<text x="188" y="227" font-size="14">sau 5 bước</text></g>
+<text x="26" y="276">25%</text>
+<rect x="142" y="244" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.3124687196363856"/>
+<g text-anchor="middle"><text x="188" y="266" font-weight="bold">+1,13</text>
+<text x="188" y="287" font-size="14">sau 5 bước</text></g>
+<text x="26" y="336">37,5%</text>
+<rect x="142" y="304" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.1897835685378011"/>
+<g text-anchor="middle"><text x="188" y="326" font-weight="bold">+0,41</text>
+<text x="188" y="347" font-size="14">sau 5 bước</text></g>
+<text x="286" y="110" text-anchor="middle">Bước 14</text>
+<rect x="240" y="124" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.3250757550549412"/>
+<g text-anchor="middle"><text x="286" y="146" font-weight="bold">+1,21</text>
+<text x="286" y="167" font-size="14">sau 4 bước</text></g>
+<rect x="240" y="184" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.2671496439794317"/>
+<g text-anchor="middle"><text x="286" y="206" font-weight="bold">+0,87</text>
+<text x="286" y="227" font-size="14">sau 5 bước</text></g>
+<rect x="240" y="244" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.3150946879221487"/>
+<g text-anchor="middle"><text x="286" y="266" font-weight="bold">+1,15</text>
+<text x="286" y="287" font-size="14">sau 1 bước</text></g>
+<rect x="240" y="304" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.45658497181712604"/>
+<g text-anchor="middle"><text x="286" y="326" font-weight="bold">+1,98</text>
+<text x="286" y="347" font-size="14">sau 1 bước</text></g>
+<text x="384" y="110" text-anchor="middle">Bước 15</text>
+<rect x="338" y="124" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.5466446164046156"/>
+<g text-anchor="middle"><text x="384" y="146" font-weight="bold">+2,51</text>
+<text x="384" y="167" font-size="14">sau 2 bước</text></g>
+<rect x="338" y="184" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.4864023248920445"/>
+<g text-anchor="middle"><text x="384" y="206" font-weight="bold">+2,16</text>
+<text x="384" y="227" font-size="14">sau 2 bước</text></g>
+<rect x="338" y="244" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.42908907445057054"/>
+<g text-anchor="middle"><text x="384" y="266" font-weight="bold">+1,82</text>
+<text x="384" y="287" font-size="14">sau 2 bước</text></g>
+<rect x="338" y="304" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.5052220351617245"/>
+<g text-anchor="middle"><text x="384" y="326" font-weight="bold">+2,27</text>
+<text x="384" y="347" font-size="14">sau 1 bước</text></g>
+<text x="482" y="110" text-anchor="middle">Bước 16</text>
+<rect x="436" y="124" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.45267380808360536"/>
+<g text-anchor="middle"><text x="482" y="146" font-weight="bold">+1,96</text>
+<text x="482" y="167" font-size="14">sau 5 bước</text></g>
+<rect x="436" y="184" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.45267380808360536"/>
+<g text-anchor="middle"><text x="482" y="206" font-weight="bold">+1,96</text>
+<text x="482" y="227" font-size="14">sau 5 bước</text></g>
+<rect x="436" y="244" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.45267380808360536"/>
+<g text-anchor="middle"><text x="482" y="266" font-weight="bold">+1,96</text>
+<text x="482" y="287" font-size="14">sau 5 bước</text></g>
+<rect x="436" y="304" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.45267380808360536"/>
+<g text-anchor="middle"><text x="482" y="326" font-weight="bold">+1,96</text>
+<text x="482" y="347" font-size="14">sau 5 bước</text></g>
+<text x="580" y="110" text-anchor="middle">Bước 17</text>
+<rect x="534" y="124" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.4473915340276682"/>
+<g text-anchor="middle"><text x="580" y="146" font-weight="bold">+1,93</text>
+<text x="580" y="167" font-size="14">sau 5 bước</text></g>
+<rect x="534" y="184" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.4473915340276682"/>
+<g text-anchor="middle"><text x="580" y="206" font-weight="bold">+1,93</text>
+<text x="580" y="227" font-size="14">sau 5 bước</text></g>
+<rect x="534" y="244" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.4473915340276682"/>
+<g text-anchor="middle"><text x="580" y="266" font-weight="bold">+1,93</text>
+<text x="580" y="287" font-size="14">sau 5 bước</text></g>
+<rect x="534" y="304" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.4473915340276682"/>
+<g text-anchor="middle"><text x="580" y="326" font-weight="bold">+1,93</text>
+<text x="580" y="347" font-size="14">sau 5 bước</text></g>
+<text x="678" y="110" text-anchor="middle">Bước 18</text>
+<rect x="632" y="124" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.40170144269327346"/>
+<g text-anchor="middle"><text x="678" y="146" font-weight="bold">+1,66</text>
+<text x="678" y="167" font-size="14">sau 5 bước</text></g>
+<rect x="632" y="184" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.40170144269327346"/>
+<g text-anchor="middle"><text x="678" y="206" font-weight="bold">+1,66</text>
+<text x="678" y="227" font-size="14">sau 5 bước</text></g>
+<rect x="632" y="244" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.40170144269327346"/>
+<g text-anchor="middle"><text x="678" y="266" font-weight="bold">+1,66</text>
+<text x="678" y="287" font-size="14">sau 5 bước</text></g>
+<rect x="632" y="304" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.40170144269327346"/>
+<g text-anchor="middle"><text x="678" y="326" font-weight="bold">+1,66</text>
+<text x="678" y="347" font-size="14">sau 5 bước</text></g>
+<text x="776" y="110" text-anchor="middle">Bước 19</text>
+<rect x="730" y="124" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.42677033634306083"/>
+<g text-anchor="middle"><text x="776" y="146" font-weight="bold">+1,80</text>
+<text x="776" y="167" font-size="14">sau 5 bước</text></g>
+<rect x="730" y="184" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.42677033634306083"/>
+<g text-anchor="middle"><text x="776" y="206" font-weight="bold">+1,80</text>
+<text x="776" y="227" font-size="14">sau 5 bước</text></g>
+<rect x="730" y="244" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.42677033634306083"/>
+<g text-anchor="middle"><text x="776" y="266" font-weight="bold">+1,80</text>
+<text x="776" y="287" font-size="14">sau 5 bước</text></g>
+<rect x="730" y="304" width="92" height="55" rx="5" fill="#ef774b" fill-opacity="0.42677033634306083"/>
+<g text-anchor="middle"><text x="776" y="326" font-weight="bold">+1,80</text>
+<text x="776" y="347" font-size="14">sau 5 bước</text></g>
+<text x="26" y="390" fill="#adc4df">Cột thể hiện bước nhận lệnh bắn. Chớp lửa tắt sau 5 bước ở 60 Hz.</text></svg>

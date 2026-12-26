@@ -1,0 +1,182 @@
+{
+  "schema": "ST85_METHOD_ONLY_REVIEW_V1",
+  "reviewer": "shoot_sweep_method85",
+  "status": "METHOD_ONLY_READY_WITH_REQUIREMENTS",
+  "baseCommit": "6db35ef7713db3642512977b701c4a6a803e4ba1",
+  "target": "/workspace/work/2D_platform_game",
+  "reviewedProposalFiles": {
+    "static_grid.py": {
+      "path": "/workspace/work/unit-k-shoot85-worker/static_grid.py",
+      "sha256": "b68cfb821a934fa5685a871e7b2caf699811531897560dc00af5ca722525cea2"
+    },
+    "source-preflight.json": {
+      "path": "/workspace/work/unit-k-shoot85-worker/source-preflight.json",
+      "sha256": "0f1ba960a99b372b8c87855e26254df86d9e3e42c27cc85274c84ae8ae9d5840"
+    },
+    "static-grid.json": {
+      "path": "/workspace/work/unit-k-shoot85-worker/static-grid.json",
+      "sha256": "293aaf8ab77aa1925b7e29da990872f076643c4aeca75c76d4805470302f47b4"
+    },
+    "static_bpy_preflight.py": {
+      "path": "/workspace/work/unit-k-shoot85-worker/static_bpy_preflight.py",
+      "sha256": "f00ee0abd68b779e49e7b5d94cdf10512bf2173d2942d61e581863d0807aea14"
+    },
+    "static-bpy-preflight.json": {
+      "path": "/workspace/work/unit-k-shoot85-worker/static-bpy-preflight.json",
+      "sha256": "bb3eb3e1cadc0ef4a1145772cc0c3c6508fcf11c650eb471b7d2c2ec29f4bbe3"
+    },
+    "method-proposal.md": {
+      "path": "/workspace/work/unit-k-shoot85-worker/method-proposal.md",
+      "sha256": "0633c15c1c602ec30df116dc2d6505c641ccba99632c2873029e543458f309de"
+    }
+  },
+  "authorizationBoundary": {
+    "methodReceiptOnly": true,
+    "requiresRootCommittedPlanGOBeforeImplementationOrPose": true,
+    "rootPlanMustPreserveProposalPlusReceiptRequirements": true,
+    "posedEvaluationPerformedByReviewer": false,
+    "bpyImportedByReviewer": false,
+    "copiedActionOrInterventionPerformedByReviewer": false,
+    "freshRuntimeReview": false,
+    "productWrites": false,
+    "sourceInstallNetworkProviderSaveExport": false
+  },
+  "roleAndGuidanceRead": [
+    "Game_Studio_Agent/.codex/agents/studio_qa.toml",
+    "Game_Studio_Agent/.agents/skills/nama-studio-router/SKILL.md",
+    "Game_Studio_Agent/.agents/skills/nama-studio-router/references/graph-and-evidence.md",
+    "Game_Studio_Agent/skills/00-orchestration-and-workflows/router/SKILL.md",
+    "Game_Studio_Agent/skills/09-web-and-other-engines/threejs-gltf-loading/SKILL.md",
+    "Game_Studio_Agent/skills/09-web-and-other-engines/threejs-gltf-loading/references/loaders-and-animation.md",
+    "Game_Studio_Agent/skills/00-orchestration-and-workflows/game-qa-playtest/SKILL.md"
+  ],
+  "versionBoundary": {
+    "installedThree": "0.170.0",
+    "skillBaseline": "r187",
+    "upgradeAuthorized": false,
+    "workerStaticBpyEvidence": {
+      "blender": "4.3.2",
+      "importer": "4.3.47"
+    },
+    "installedCodeSha256": {
+      "game/node_modules/three/src/animation/AnimationAction.js": "2cf89daf2c6313c677883feebbab9436a99719369306af94e0cb506a69f92e85",
+      "game/node_modules/three/src/animation/AnimationMixer.js": "8448a95b7fc00e9ddfb04a582e4d138b2c9d19b040aa5094815b934221bba4d6",
+      "game/node_modules/three/src/math/Interpolant.js": "495436350fd5ddf5d51acecee66b7abba7d3f06ce11dff7a6bd5ef218b5f3d82",
+      "game/node_modules/three/build/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+      "game/node_modules/three/examples/jsm/loaders/GLTFLoader.js": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+      "game/node_modules/three/examples/jsm/utils/SkeletonUtils.js": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991"
+    }
+  },
+  "independentlyVerifiedSourceAndGrid": {
+    "decoder": "Own stdlib struct/json GLB decoder in check-grid.py; no QA81/Worker module imports",
+    "sourceGLBSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "sourceAnimationOrdinal": 8,
+    "sourceDurationSeconds": 0.6000000238418579,
+    "channels": 39,
+    "stepChannels": 37,
+    "stepTimesAll": [
+      0.0,
+      0.6000000238418579
+    ],
+    "stepEndpointOutputsPackedFloat32ExactConstant": true,
+    "stepExactOutputChanges": 0,
+    "cubicChannels": [
+      {
+        "channel": 10,
+        "node": 3,
+        "name": "Arm.R",
+        "input": 414,
+        "output": 426
+      },
+      {
+        "channel": 13,
+        "node": 2,
+        "name": "Forearm.R",
+        "input": 414,
+        "output": 429
+      }
+    ],
+    "sharedEightSourceTimes": [
+      0.0,
+      0.12999999523162842,
+      0.18000000715255737,
+      0.19499999284744263,
+      0.25,
+      0.3100000023841858,
+      0.3799999952316284,
+      0.6000000238418579
+    ],
+    "sourceZero4DTangentTuples": 32,
+    "gridCounts": {
+      "phaseRows": 19,
+      "sourceCubicKeys": 8,
+      "segmentMidpoints": 7,
+      "internalKeyOffsets": 12,
+      "ST84ActualTimeControl": 1,
+      "aliasesBeforeDedup": 47,
+      "logicalRequestedRows": 45
+    },
+    "exactF64GridMatchToWorker": true,
+    "dedup": "Packed little-endian Float64 requested seconds only; only endpoint duplicates merge; preserve all aliases and logical rows thereafter",
+    "independentGridSha256": "67c5d59610a426dd970850ab7569363ec9a7a43e31b5c992359eab211bb23286",
+    "independentScriptSha256": "e7a150b307560118b184bf02fa6941946298a3cdfd5b7610c6c7ebf315025784"
+  },
+  "workerStaticEvidenceInspectedNotIndependentlyExecuted": {
+    "freshDataOnlyBpyRepeatJsonEqualsPinnedST84Bytes": true,
+    "packedFloat32ScalarKeyValues": 64,
+    "packedFloat32ScalarKeyFrames": 64,
+    "targetCurves": 8,
+    "keysEach": 8,
+    "sequentialSignsAllPlusOne": true,
+    "mapped32FourDimensionalTangentsZero": true,
+    "BpyIdsAndClockUnchanged": true,
+    "scope": "Pinned ST84 data-only importer conversion and saved-key comparison only; reviewer did not execute Bpy. Repeat in posed runner before copy/assignment."
+  },
+  "clockAnalysis": {
+    "arithmeticPredictionOnly": true,
+    "predictionBasis": "Float32 total-frame arithmetic, inferred from retained ST82/ST84 clock evidence; not an executed Bpy readback",
+    "predictedUniqueActualFrames": 44,
+    "predictedCollisionLogicalRows": [
+      "Shoot85::04",
+      "Shoot85::05"
+    ],
+    "predictedCollisionFrame": 2.117647171020508,
+    "predictedCollisionSeconds": 0.08823529879252116,
+    "all12PredictedNearKeysRetainIntendedSideOfBothSourceTimeAndSavedFrame": true,
+    "requiredActualProof": "Fresh Bpy requested/frame/subframe/fps/base/actual seconds in B0/B1/B2 on all45rows, exact same row clock; native input must be measured B0 actual seconds. Assert all12 actual side inequalities, no repair/replacement; report actual clock collision groups and counts separately from requested category coverage.",
+    "nativeInstalledSemantics": "Fresh owned clone/mixer/action per logical row; one setTime update. LoopOnce clamps positive at/past duration, sets paused=true with clamp, keeps enabled=true, while cached effectiveTimeScale may remain1 because calculated before pause. Zero delta does not finish. setTime alone resets times but does not reset paused state; no reuse across rows without fresh/reset controls.",
+    "endpointRequirement": "Retain Bpy actual input, mixer time, action time, duration, raw/cached scales, weight, pause/enabled, loop, clamp and active counts. Derive expectation from actual input including clamp. Do not force action time/unpause/cache, run a corrective update, normalize original sampler data or assume endpoint parity.",
+    "brackets": "Retain native action-time source bracket/u and Bpy actual-frame saved bracket/u per row; right segment at internal exact keys, last segment at final endpoint; preserve out-of-domain/clamp flags."
+  },
+  "mandatoryRuntimeRequirements": [
+    "Root committed plan GO precedes implementation, copy/assignment and posed measurement. Bind exact proposal/grid/tool/source pins and this receipt; no policy or grid change chosen after pose. Repeat static source/count/packed-co/sign/zero/ID/clock checks in the runtime Bpy process; any mismatch is NEEDS_WORK.",
+    "One owned original Shoot.copy(), patched once with unchanged ST84 zero-tangent FREE-handle policy, reused unchanged across45 logical rows. Eight scalar curves/64keys only; keep BEZIER, all co bits and122other curves exact. X saved-frame thirds; Y own saved keyY with stored sign; unused endpoint handles own co. Preserve requested/actual Float32 handles and rounding, exact ST84 target snapshots/digests.",
+    "Every row supplies fresh full6832 ordinal world vertices plus Muzzle origin in native N and Bpy B0/B1/B2, correct fixed C(x,y,z)=(x,-z,y), GLTFLoader association/weights/material/triangle correspondence and pins. No source edits; full arrays remain only external transient.",
+    "Four separate effects B0-N, B1-N, B1-B0, B2-B0, each valid6832 finite values, Euclidean max/RMS/Kahan squared sum/maxabscomponent, deterministic lowest-ordinal exact-distance-tie witness with primitive/local/global ordinal and vectors, fixed3934 and Muzzle points/deltas/norms, unfloored displacement-algebra residual. Missing/nonfinite input must not become zero or a dropped row.",
+    "Tie sets use lossless sorted disjoint inclusive ordinal ranges with explicit count/lowest. Rollback zero ties encode[0,6831] and count6832. Across-row ties and all row maxima use deterministic ascending logical row ID then global ordinal; no tolerance ties.",
+    "Explicit ST84 actual-time control must reproduce all four ST84 effect metrics, N/B0/B1/B2 full-coordinate digests, fixed3934 and Muzzle vectors/norms/algebra exactly, permitting only lossless tie-list/range conversion and owned-copy name. Native/B0 must also match ST82 control; compute fresh arrays, never substitute history.",
+    "Each logical row B2 full coordinate digest and Muzzle exactly equal B0 and all rollback metrics exactly zero. Fingerprint original Shoot per row; all11original actions before/after sweep; copy before/after and eligible-field/122other-curve invariants. In finally detach/remove only owned copy, clear every evaluated mesh, restore exact opening action/influence/blend/NLA/frame/subframe/basis, verify original authoring fingerprints and Bpy IDs.",
+    "For each effect retain max-over-row Euclidean distance, maximum per-row RMS with deterministic row ties, and pooled RMS as distinct named fields. Pooled RMS=sqrt(Kahan(sum row squared-distance sums)/sum row valid counts), denominator45*6832=307440 and all45rows required. Duplicate realized clock still has two logical weights. Label nonuniform logical requested-grid statistic; not a time integral or independent-clock estimator. Retain maxabscomponent and maximum Muzzle norm/ties separately.",
+    "Report finite-grid results descriptively with no quality threshold, promised reduction, policy winner, adaptive sample addition or extra cases. Control/nonfinite/timeout/cleanup failure is explicit NEEDS_WORK and blocks a quality conclusion. Fresh independent runtime reviewer after freeze is required; method receipt is not that review."
+  ],
+  "notApproved": [
+    "whole curve or C1 continuity",
+    "nonzero tangent behavior",
+    "general STEP/CUBIC or importer correctness",
+    "historical ST79 importer identity or quantitative cause",
+    "isolated channel contribution",
+    "contact/aim/PBR/neutral",
+    "roundtrip/export or persisted repair",
+    "runtime/performance",
+    "human/art/G1"
+  ],
+  "preservation": {
+    "guardedFiles": 62,
+    "changedFiles": [],
+    "recordSha256": "893d95b405796aeb517ffd8ea16f2f83091beac496c00775c57e0ea788121a09"
+  },
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "diagnosticAndModelArt": "DRAFT",
+  "finalRuntimeApproval": "NOT_PERFORMED"
+}

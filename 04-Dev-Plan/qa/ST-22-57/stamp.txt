@@ -1,0 +1,12 @@
+ST-22-57 evidence stamp
+Base commit: 8391027adfc479f1fbd434da8de271110746b7a2
+Scope: finite review scene only; immutable model/helper/clock/recipe/VFX inputs. Source GLBs/runtime not changed.
+No claim of human gameplay/G1 or continuous movie/art acceptance.
+
+48c7185993b05f17e6f17bcd80a17c06c8656324426d1383768c201601182571  04-Dev-Plan/qa/ST-22-57/render-retrigger.mjs
+77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef  05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs
+0a3e211eb3f4928b97686b19bc31e2b431c39777154ca777d727d28b59a3779a  05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-scenarios.json
+c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971  05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb
+3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904  05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs
+ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503  05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs
+19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f  05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb

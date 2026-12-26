@@ -1,0 +1,59 @@
+{
+  "status": "PASS_OPENED_FINITE_IMAGES_WITH_LIMITS",
+  "case": "rapid",
+  "bases": {
+    "render": "Parent frozen media root (contains default/rapid)",
+    "review": "This media-review package root"
+  },
+  "actuallyOpened": [
+    {
+      "base": "review",
+      "path": "rapid/media/exact-time-stills.png",
+      "sha256": "9499d5db5b86f90a67a93ece23f9fb8275a6cd4e61588433c55c1f518bbe10b4",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "review",
+      "path": "rapid/media/decoded-threequarter-sequence.png",
+      "sha256": "f5a6ca568d2a845119cac9676c83122b3a681630f23c1e607b255eb4487d3bc3",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "render",
+      "path": "rapid/frames/taper3-arc-vs-c0-witness.png",
+      "sha256": "f65ce51dceca41d9d133b1c9b65ca5c90bf382091eef4a12f52706ecb4ba1caa",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "render",
+      "path": "rapid/frames/taper3-vs-constant-witness.png",
+      "sha256": "0270bc56594f4710081241e0041c79f26e21726bd00717f0a291d1445cb92e95",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "review",
+      "path": "rapid/media/decoded-cut-C-05x.png",
+      "sha256": "771c2afb95ca97753259964e6d383943b952c495a98938c7889d64039360ef2e",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    },
+    {
+      "base": "review",
+      "path": "rapid/media/decoded-last-burst-1x.png",
+      "sha256": "5f1520e7a52914e8817400b98bafdd85ccdce41073606ed30df965e9b22b4aba",
+      "method": "Actually opened at supplied full resolution with view_image; sheets inspected as finite sampled sequences."
+    }
+  ],
+  "observations": [
+    "Both panel labels show constant angular prediction left and integrated cubic taper p3 right; neither panel is the C0 baseline.",
+    "Opened sheets show a single visible rig in each panel, the compact teal/off-white Unit-K prototype, and no duplicate rig silhouette.",
+    "Opened final burst images show the cyan/white effect attached to the forearm muzzle; no detached or hidden-outgoing burst is visible in these inspected images.",
+    "The .3375 s and .36 s full-resolution side witnesses show a lower, more downward-pointing forearm/muzzle on p3 than on the constant panel. This is a finite visible trajectory difference, not proof of natural movement.",
+    "The exact/decoded C-cut samples retain their own prior carry histories and already differ between panels. A/B flash is absent; C aim/fire/burst later matches across modes.",
+    "The .17030787846 m value is independently computed against a nonrendered raw C0 oracle at .3375 s. It is not the panel-to-panel gap. At .36 s the rendered panel gap is .19271556531 m."
+  ],
+  "limits": [
+    "No continuous playback, natural-motion/art approval, universal C1/C2, collision/contact/aim, runtime/performance or G1 acceptance.",
+    "Sheets and sampled decoded pixels cover finite times; numeric all-frame receipt checks are separate evidence.",
+    "Prediction rate metadata belongs only to the prediction branch, not to native Shoot clip speed or final blended-pose derivative."
+  ]
+}

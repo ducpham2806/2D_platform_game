@@ -1,0 +1,13 @@
+{
+  "oldAssets": 127,
+  "newAssets": 128,
+  "oldNodes": 193,
+  "newNodes": 196,
+  "addedIds": [
+    "unit-k-import81-heatmap",
+    "unit-k-import81-packet",
+    "unit-k-import81-qa"
+  ],
+  "plotIsDiagnosticReferenceNotProductionModel": true,
+  "oldNodesAssetsEdgesLayoutViewportIndexJobsChanged": false
+}

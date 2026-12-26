@@ -1,0 +1,161 @@
+{
+  "protectedRepoFiles": {
+    "04-Dev-Plan/qa/ST-22-81/README.md": "929cd27a20dca42250bc2449756890ee7a5903043614d3da29a1c449b7262801",
+    "04-Dev-Plan/qa/ST-22-81/SHA256SUMS": "3434fbc24f583b30b5c44393a6c8465ed9fc38d442b0e2c05668a1a7d7586468",
+    "04-Dev-Plan/qa/ST-22-81/audit-integration.py": "e274d6723afc0bb77b96924d22b8f1c008205407dad47d21a4c286b3a0994b63",
+    "04-Dev-Plan/qa/ST-22-81/canvas-append.json": "49670927e2fa0e8d637c8d42875ac531410acd6fc363398481c88e223ab531ef",
+    "04-Dev-Plan/qa/ST-22-81/checks/assets-check.txt": "ca4622313af926a7e071e5933e3c7784e79e2c5f7f97e4da1b27beff086f8a25",
+    "04-Dev-Plan/qa/ST-22-81/checks/build.txt": "3baeacf114f7f2377d22e440b8941956a153eb74e8477c9c07f1f0c4b5337f89",
+    "04-Dev-Plan/qa/ST-22-81/checks/format-check.txt": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402",
+    "04-Dev-Plan/qa/ST-22-81/checks/lint.txt": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608",
+    "04-Dev-Plan/qa/ST-22-81/checks/test.txt": "9e977af50927d69fbb4aac01495fe1b00efa2dae25118ea1dc0a9fc00582b7ae",
+    "04-Dev-Plan/qa/ST-22-81/docs-check.txt": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388",
+    "04-Dev-Plan/qa/ST-22-81/environment-episode.json": "5493077f0eb878839a1199b2d761dcb57e2bb743b68ef48fb3cfde4dc031ced9",
+    "04-Dev-Plan/qa/ST-22-81/final-format-check.txt": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402",
+    "04-Dev-Plan/qa/ST-22-81/game-checks.json": "ef0be0310483ae0c36529f72fa0de22a316f1882125be9d7bf8ebef9d87ea677",
+    "04-Dev-Plan/qa/ST-22-81/handoff.json": "58c7a22ebd863730e852e39eab5031558e69c255b663497247f02ee21a42224f",
+    "04-Dev-Plan/qa/ST-22-81/integration-audit.json": "64d7a37445e16819b4f649c617be468d12564b869ed9218f60524349e6bf8157",
+    "04-Dev-Plan/qa/ST-22-81/manifest.json": "b171893e8b2489bb604c378cfaf608c1082301c46d56373dc7c53e17761534be",
+    "04-Dev-Plan/qa/ST-22-81/measurement-plan.json": "358cb7d4e6281c0ea1dfe84cda82bee74110404cf0eaf27aa675ca44659564c4",
+    "04-Dev-Plan/qa/ST-22-81/parent-reproduction.json": "36f607487f577c77bd79e0ea70bf02f8087ed77dac7299b174c433d2d35f64ae",
+    "04-Dev-Plan/qa/ST-22-81/parent-reviewer-reproduction.json": "44a77f91d8f36c1355e0ee775f18b27e865596e22f58a66c797b6f2aaad023b1",
+    "04-Dev-Plan/qa/ST-22-81/parent-reviewer-run.log": "0c3d898eaf6b8449ce6f27985a05421b72bbf57661e770c911d641ceb3bd8a07",
+    "04-Dev-Plan/qa/ST-22-81/parent-run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "04-Dev-Plan/qa/ST-22-81/parent-visual-review.json": "dde18e3d932a58d48e85073f4e742b73455db0fe708640533f4100ec7a8b22b4",
+    "04-Dev-Plan/qa/ST-22-81/plan-review.json": "28931fe9b46b290755273112f3676375e9b21c0a06ed6ab2dc79323bcbc0e14f",
+    "04-Dev-Plan/qa/ST-22-81/predeclaration.md": "785fd7aaed52aeeaa97129319d967fecce82b246695d17daeaa5c99894c5e31a",
+    "04-Dev-Plan/qa/ST-22-81/protected-files.json": "ff7c0bc6d51e12417725ffbd8c64a77e494bb348bb4c5a4fdb42642caa456d83",
+    "04-Dev-Plan/qa/ST-22-81/provider-status.json": "46624366ccf6067c26f485b9c2b0abbc7b94aab23ca75c6503eb82d83872da6a",
+    "04-Dev-Plan/qa/ST-22-81/review-scope.json": "4c3efc8dc089ef57b8d420fcbf1915c90de658a64d25f1a01e240aa9adbca33f",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/README.md": "53984199a8deed670ace1ed166e1f2b4725729472e24c5f6c9a03d1276a1f0ca",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/SHA256SUMS": "382ef15df1139c6923ac2ec7347b550f012618c89cd8ebd41a6c77b6b2aaaa21",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/__pycache__/raw.cpython-312.pyc": "ad4777ceb0afb962bff454e24c6118642bdd25100232232b41f48b00b02e83db",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/audit.py": "1013ff570b794c75ba64736866059d9dc4b83153b5f09d2983b9413a43f49f51",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/final-stamp.json": "146e91841f90670de4d144179f81285ddfabe633868b640588d26057a6af7ece",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/manifest.json": "438e2d1ea38f6a512b2e3cb86819069b23cf048ca189d955198a424254f8c763",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/plot-visual-receipt.json": "6d43b4c6631e73a102fb43157e526aee1b9c51298590d207fdb2e62665d2d12d",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/raw.py": "11a42aa384e599efaca100b7ef0d2ad17e7c72bdebce58b71197cd1fae3b5bee",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/reproduce.py": "4a35cabb5f5e5a3df430bc85e8cdae1174946a002efcc7278b9d326c0887f1e0",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/coverage-audit.json": "ca1546447b9c1df87368baf0ab61085bf2a932311d4835bbe6cbe8fed64f5e3a",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/findings.json": "7371692720520e7d5d25ed5e1c8e7693962e2e0224352ffe844ecf92a652c2b9",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/input-pins.json": "8570a57e0cef767272128ca02a6aef46c31ea621c0a507103f664bf4be7ce9e6",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/metrics-audit.json": "5aeea29fb95e20a74c874840b3a030f6065cd12bf58fe4238d72767e50d851dd",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/plot-data-audit.json": "d462743c7a7daab9dc74e2eea1fe46d4442a563d19470617780cbab98e90ea7f",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/preservation-audit.json": "ff4c43f6ebcdaf552bdaa3ad467ec745fbac5a86f92115e0cb08e0d06cc48358",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/provenance-audit.json": "f6cc68a4628882b0af9b1ed89c2f1c4d4ab068e7fd9d7f38f7802bcd8a8b7061",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/reproduction-audit.json": "bb31b3c1631b0233cd4e44dd3b35061f80d4b36759a2f1d812dd934e9a2208e8",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/selected-backend-audit.json": "6f17506365e9f1e4de5caa9ba7058a8038ddd17c6806f195e69ddbde03644cd8",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/results/technical-conclusion.json": "b11474ac90b44ee11390e20ced4f9cedeb0cc35c2adf2da3ded46d9501d57f20",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/review-execution.json": "d554d8661f06280c7ec1ea82b43f4b6b49879c046dc793562f6cdddaad0b8d3b",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/revision-comparison.json": "d1b8903863c31efae318b7d55ceefc788b0f0a6938eb76c41632907c83a0ee49",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/selected-bpy.py": "9be805294c30502fe602aa27aebbe5ded2ab10fc4dbf0a678fc401f5be8cfd55",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/selected-native.mjs": "5d2d1d32151e322abbec3a28dad409ef643911af8487abad31b635364bb74bd4",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/source-review.md": "39dd87ba3995f9704463f606c58d9d813e61d3e2fdc4f42cb5322668f30e2b27",
+    "04-Dev-Plan/qa/ST-22-81/stamp.txt": "4d5cf74e0daa4e57f9d60d9edeed20869a177d8aa8161db4eed70a1580f9a6e2",
+    "04-Dev-Plan/qa/ST-22-81/studio-check.txt": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3",
+    "04-Dev-Plan/qa/ST-22-81/validation-summary.json": "a90065bc7416844aa13d10b1149356bb75c8944924ea30991698a7268aebb4c2",
+    "04-Dev-Plan/qa/ST-22-81/whitespace-review.json": "2cf08491e95c9d03932a279afd3a60b259c00904619957ca09d5450fef5b9cdc",
+    "04-Dev-Plan/qa/ST-22-82/README.md": "31bfc9e4248f960efee21be5dc82a2397ed21c3ffa39c0f496d37a4addaf0998",
+    "04-Dev-Plan/qa/ST-22-82/SHA256SUMS": "dbe551417ea9b5e37869a08ced4f5403e94cd2d75d6936fbcf27db46a424d2c4",
+    "04-Dev-Plan/qa/ST-22-82/audit-integration.py": "f6224b31e6289bf35d103f46cc7cc6e6ea41ce8f1de9f0db8df7630e54a7034c",
+    "04-Dev-Plan/qa/ST-22-82/checks/assets-check.txt": "e84a3a1bb5241c934cbceb79c792ee8689ac16319a6bdc049208b59c666dbe42",
+    "04-Dev-Plan/qa/ST-22-82/checks/build.txt": "31410ee5b8a8764cb354d6c12301cf515025d5d12abe0971beb334e0718ddf0f",
+    "04-Dev-Plan/qa/ST-22-82/checks/format-check.txt": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402",
+    "04-Dev-Plan/qa/ST-22-82/checks/lint.txt": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608",
+    "04-Dev-Plan/qa/ST-22-82/checks/test.txt": "2ad80dc7a5e4c76edeb9aab98b7adda3b37a62169eaee222d5d45e0dda29b711",
+    "04-Dev-Plan/qa/ST-22-82/docs-check.txt": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388",
+    "04-Dev-Plan/qa/ST-22-82/final-format-check.txt": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402",
+    "04-Dev-Plan/qa/ST-22-82/game-checks.json": "4ec970dae56f95f277a8138e3887dfc11dfa7b9d830878d524f640b0852a145b",
+    "04-Dev-Plan/qa/ST-22-82/handoff.json": "02285745f742f8fe1764d20e9c62cff8ad476cc693a49c6b2bb63102cf4ce9c9",
+    "04-Dev-Plan/qa/ST-22-82/integration-audit.json": "9637e9788239750ee7ed8a274f578271465cd86173061b755bbc7fb240f581d7",
+    "04-Dev-Plan/qa/ST-22-82/manifest.json": "15f857ff9db6de8bc0a53734d357f38721e0e764e2dbfef01cadb5380c64eef9",
+    "04-Dev-Plan/qa/ST-22-82/parent-reproduction.json": "177ca3d100c96ec27adcea8d395bad7e22fee2c9b9f365f27972c9f70cd601c7",
+    "04-Dev-Plan/qa/ST-22-82/parent-reviewer-reproduction.json": "f9fd79d28f9ef739348ffe63a707596de84d2fc155b75d77c3140040b5e59821",
+    "04-Dev-Plan/qa/ST-22-82/parent-reviewer-run.log": "703a4a2bbe56c90b19a88d8b6197c439031146216154913255b5f81e496d442a",
+    "04-Dev-Plan/qa/ST-22-82/parent-run.log": "524605eaabdf234bb04920b79cd8e3e145fd3b8d25d0b1cd34ef81072c13fe8c",
+    "04-Dev-Plan/qa/ST-22-82/plan.md": "b8dd146c51cd080540f69c655f427ae6c3afc323aa8c323d77b1ec285b498dfb",
+    "04-Dev-Plan/qa/ST-22-82/protected-files.json": "5d1fb753d09fc538603ba360f4ef9ae29c18b50a40562dabc823b4a3b8ff37c8",
+    "04-Dev-Plan/qa/ST-22-82/provider-status.json": "7dd86842927aeed68fb976cad3350201dd22ddeae6ac73f3951d93d3abde5c9b",
+    "04-Dev-Plan/qa/ST-22-82/review-scope.json": "09e55f29318a96dc1ff0acff8aa54e02b0eba9278dbfad65a6ca9e117212cf10",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/README.md": "3024161d78c028321a5757d72f365e239b9bc6852c56ebd837e26a1f58164737",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/SHA256SUMS": "33ef7b654b860e3fca69db1d6c6e528dc67605a5e9b2fb762255186ea879f3df",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/audit.py": "7df6d5cb0e82fc0e7c306c89e23962c7b89dc5893a462c5ed75cc6f87424a696",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/execution.json": "ed0be2347e46fb764269bca97a080fc56777c8fba14e7822a9bdff372dcd4d5a",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/final-stamp.json": "e7427d04052aec4e004d537dcda331f9d51abbe8261cdcba17f5928742d82a97",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/manifest.json": "e65696cf705be4d1a944794089ff33e6dfc04bd4aafaeb3cefd68c9564c1463c",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/native-probe.mjs": "84c75fdea4873407f0b77e572d645282f4f3ad59327b73bf8b8c68afce50bc19",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/results/audit.json": "cbec17f2e4b821251b5b6ce9fe76ac05ba4f9afc8c0ade7c450e3cbdfce7cf72",
+    "04-Dev-Plan/qa/ST-22-82/reviewer/source-review.md": "5bed5e0d236791df391ce4a917883933dd453333195ffe6f9026e595fb4acaec",
+    "04-Dev-Plan/qa/ST-22-82/stamp.txt": "0fd7845e87cd1505ced78a3e29bd15ce7dcc87420d429f56b573829ca9f266a6",
+    "04-Dev-Plan/qa/ST-22-82/studio-check.txt": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3",
+    "04-Dev-Plan/qa/ST-22-82/validation-summary.json": "76221a2434aeae15274f8321f0a664fd17b522bce04dcc5e4cf6ec6f1692ce4e",
+    "04-Dev-Plan/qa/ST-22-82/whitespace-review.json": "26f32411b764ae20e990cc05b9f8c1bef68e6d63db66516ba81ceffdd1e57576",
+    "04-Dev-Plan/qa/ST-22-82/worker/README.md": "ebd9c3cb0340e9459d143e1a12d0277d75c17bbbfc761fb0c0d6a7a3c9175540",
+    "04-Dev-Plan/qa/ST-22-82/worker/SHA256SUMS": "2738273b7ca33bd74263133a14aec5415315016864f4d371bdc5e6e5ac145d70",
+    "04-Dev-Plan/qa/ST-22-82/worker/implementation-history.json": "d9da74ad2694122ed071a0ff1540e2229cdfd5c6dcdd242c30c0becaf68369e9",
+    "04-Dev-Plan/qa/ST-22-82/worker/manifest.json": "b1e6bbd8af59189cb31efc5126a6fb8cb7c7b1f3c65ae2a6a8e12e898e5e1c3e",
+    "04-Dev-Plan/qa/ST-22-82/worker/results/commands.json": "665d4f462b13a1491d0445a8f1989d8a6bf0c6a95448c8dd49d8c20c403fff04",
+    "04-Dev-Plan/qa/ST-22-82/worker/results/pins.json": "2b04daa580f5373198ef9510b6aa5a85ddf0e9dc1f63182a57d96f0058f1f656",
+    "04-Dev-Plan/qa/ST-22-82/worker/results/preservation.json": "087fa738845e9a3db203fbe5acc36484428348f4c7b0775995f4638d2f1cad50",
+    "04-Dev-Plan/qa/ST-22-82/worker/results/summary.json": "3feba9320d9ba9417408376253365be5eb233c5abeceb1fd3fd3f0c7895f4e8d",
+    "04-Dev-Plan/qa/ST-22-82/worker/run.py": "e5cd4b3222d9659a73504399b0d8d9c6347e47999117ead626cff8d2a73a09d6",
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+    "04-Dev-Plan/qa/ST-22-83/plan.md": "0b87e448077242ef8bfe57c553b891c2fd5aa857de72c356a9195f0b3d08f649",
+    "04-Dev-Plan/qa/ST-22-83/method-review/method-review.json": "c857b66fbd8e5124922c9ac85eff56e1cd2b866df63942a69821a674b3abf693"
+  },
+  "workerPackage": {
+    "README.md": {
+      "sha256": "c3e67c631ca470fe186c0403c6f1ed428c6a0b53f23ec927e57e2f26ba8f9b1e",
+      "bytes": 6936
+    },
+    "SHA256SUMS": {
+      "sha256": "7b982f8a3dc0f1a8c478a8d3c1ab689c9f84f39e1d62b7c59a24b7f34328c8ee",
+      "bytes": 998
+    },
+    "bpy_probe.py": {
+      "sha256": "4625e2cbdfb79981380b9051db380bc124bf6f3d4d02992f34d508683722735d",
+      "bytes": 6349
+    },
+    "implementation-history.json": {
+      "sha256": "df47f0633166bd3910990ef78836c0eaa888fe00cd8cc8c87e3c70ae2c7299e9",
+      "bytes": 1399
+    },
+    "manifest.json": {
+      "sha256": "79ea1adb9fc02da57427b488f469c084fbfe542ce97208c5f338025f5c226e69",
+      "bytes": 2149
+    },
+    "native.mjs": {
+      "sha256": "a95cba343ad8e97a32530ab34c08e1838ef5776ba0527cbdd6ac7de55a944ef7",
+      "bytes": 4108
+    },
+    "results/bpy.json": {
+      "sha256": "f9f4a7956816c94bf8e88589424f98671bb71bfe5acdff3875c2235cb4de582b",
+      "bytes": 63461
+    },
+    "results/commands.json": {
+      "sha256": "bc3d9318f85d0bc4d0ac0e7af562d670937028d638c59aa7ff48fb8de2e30518",
+      "bytes": 843
+    },
+    "results/native.json": {
+      "sha256": "839c9a4861d26611d36504bc4dba0544f6c53854dc5a4532b35f13f8b65eb98e",
+      "bytes": 36792
+    },
+    "results/pins.json": {
+      "sha256": "9038e945de6b6001aa912bca0b9d9a71f13c2b9cefa9714c8bd6c567a23a547d",
+      "bytes": 1526
+    },
+    "results/preservation.json": {
+      "sha256": "410037d2a70d875fef07041e84c23d071b144305d1fecb5eb0247549edc5c343",
+      "bytes": 771
+    },
+    "results/report.json": {
+      "sha256": "cea7c7fa1ec7679bc3d5137131b61532ba002785e8831be0d8d97887034a627a",
+      "bytes": 127782
+    },
+    "run.py": {
+      "sha256": "15a801d46d2352ddbcd1d59636fb37769aa86296edd0eb94d807dd86d9b0af2e",
+      "bytes": 15842
+    }
+  }
+}

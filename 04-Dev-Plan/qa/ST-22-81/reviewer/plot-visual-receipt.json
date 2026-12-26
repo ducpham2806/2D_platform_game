@@ -1,0 +1,28 @@
+{
+  "status": "PASS_PLOT_VALIDITY_DRAFT",
+  "reviewer": "import_diagnostic_reviewer81 independent studio_qa",
+  "method": "functions.view_image actually opened final Worker max-distance-heatmap.png; no browser or render substituted",
+  "workerPackageRevision": 2,
+  "workerShaListSha256": "818c865037ebfc8f71fb76e83e69605800c04098f16754a795464b930fd777ba",
+  "imageRelativeToWorkerPackage": "results/max-distance-heatmap.png",
+  "imageSha256": "0563cfc5044c93455b2e49f5e3803375f346de76291e2a1e092b8740bbd1e932",
+  "imageDimensions": [
+    2850,
+    1200
+  ],
+  "observations": [
+    "All eleven source-clip row labels and nineteen categorical rational-phase columns visible. Title, phase description, axis labels and linear millimeter colorbar visible without clipping.",
+    "Shoot at 5/34 is the brightest cell, annotated 40.158 mm; this matches raw 40.15767560807953 mm.",
+    "Jump at 3/34 is annotated 1.857 mm and remains on the same linear scale.",
+    "All 209 cells contain measurements; no actual missing cell is required. Code inspection confirms missing values would be masked gray/N/M.",
+    "Several small values are visibly annotated 0.000. Data audit finds 92 strictly positive values rounded this way; they are not true zeros.",
+    "Categorical columns correctly avoid implying equal physical durations between clips."
+  ],
+  "dataCorroboration": "results/plot-data-audit.json checks all 209 cell values and IDs",
+  "revision2Continuity": "V1 and V2 PNG hashes identical; reviewed actual final PNG bytes remain unchanged",
+  "meaning": "Plot/data validity review only; no artist or human asset approval",
+  "visualReceiptCount": 1,
+  "artistApproval": false,
+  "humanApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

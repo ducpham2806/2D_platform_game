@@ -35,6 +35,8 @@ Nhạc bắt đầu khi vào chơi. Trận Verdant thêm lớp nhạc khi Thorna
 
 ## Kiểm tra
 
+Repo đã có cấu hình [OhMyGame Studio](../04-Dev-Plan/qa/ST-21-02c/README.md) và canvas Kai. Mở folder repo trong app để dùng cùng bản game. `npm run studio:check -- /path/to/ohmygame` kiểm hợp đồng với upstream đã ghim; `?ohmygamePlaytest=1` mở snapshot chỉ đọc cho công cụ chơi thử.
+
 ```sh
 npm test
 npm run lint
@@ -48,6 +50,8 @@ Sau khi build, chạy `npm run smoke` để kiểm nhanh cả hai phòng với b
 Kiểm trọn tuyến bằng lệnh riêng `npm run route -- all`: bàn phím và cảm ứng đi qua bục, relay, checkpoint, lướt, một lượt rơi/hồi sinh, về đích và thử lại. Có thể chọn `pc` hoặc `touch`, dùng `--out` đổi nơi lưu báo cáo/ảnh. Runner dùng chất lượng thấp có sẵn; PC dùng RAF tự nhiên, cảm ứng dùng đồng hồ ảo điều khiển RAF, giữ nguyên mô phỏng/input; kết quả là hồi quy chức năng, không phải FPS/độ trễ hoặc G1. [Chi tiết ST-21-02b](../04-Dev-Plan/qa/ST-21-02b/README.md). Kịch bản ST-22-06 cũ giữ làm bằng chứng lịch sử.
 
 Kiểm hợp đồng năm model prototype bằng `npm run assets-check` (thêm `-- --out <report.json>` để lưu JSON); `npm run assets-test` kiểm các fixture lỗi. Cổng đọc manifest/GLB trực tiếp, không cần build hoặc Blender; CI chạy trước build. Đây là kiểm kỹ thuật theo hợp đồng nội bộ, không duyệt tạo hình, topology hay thay glTF Validator. [ST-22-33](../04-Dev-Plan/stories/ST-22-33-asset-contract.md).
+
+Preflight hoạt ảnh chỉ đọc bằng `npm run assets:animation-check -- FILE.glb` (thêm `--require-kai-clips` để kiểm các tên clip Kai trong manifest). `npm run assets:animation-test` kiểm ca lỗi và hồi quy ST88/ST89. Công cụ báo CUBICSPLINE rotation adjacent dot âm để review, không tự sửa asset; PASS không nghiệm thu pose/rig/art hoặc full runtime contract. [Quy tắc, exit code và phạm vi](../05-Assets/prototype-3d/review/kai-unit-k/export-animation-policy/README.md).
 
 `dist/index.html` là trang chơi duy nhất. GitHub Pages và các site đặt dưới thư mục con mở trực tiếp từ gốc site.
 

@@ -1,0 +1,21 @@
+{
+  "status": "PASS_READ_ONLY_PHASE1_ROOT_BASELINE",
+  "initialBase": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "guardedOtherTrackedFiles": 3656,
+  "rootBaselineSha256": "fe33420d6aebaccaaabc165608e1ffd5cc20d5f34849fe6e00ce04f4127e67b5",
+  "excludedRootMutablePaths": [
+    "04-Dev-Plan/00-Bat-dau.md",
+    "04-Dev-Plan/01-Ke-hoach-lam-viec.md",
+    "04-Dev-Plan/06-Nhat-ky-phien.md",
+    "04-Dev-Plan/luu-tru/06-Nhat-ky-phien-luu-tru.md",
+    "05-Assets/prototype-3d/review/kai-unit-k/README.md",
+    "canvas/boards/kai-motion-library.json",
+    "canvas/documents/unit-k-production.md",
+    "game/CONTEXT.md"
+  ],
+  "changedFiles": [],
+  "unchanged": true,
+  "sourceGLBAndBlendUnchanged": true,
+  "workerRepoWrites": 0,
+  "candidateCreated": false
+}

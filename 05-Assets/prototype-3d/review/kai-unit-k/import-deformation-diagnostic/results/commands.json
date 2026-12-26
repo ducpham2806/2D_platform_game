@@ -1,0 +1,96 @@
+[
+  {
+    "name": "native-preflight",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-import81-worker/package/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-import81-worker/package/results",
+      "/workspace/work/unit-k-import81-worker/transient/run-4",
+      "preflight"
+    ],
+    "exitCode": 0,
+    "elapsedSeconds": 0.20725781400687993,
+    "log": "native-preflight.log"
+  },
+  {
+    "name": "blender-preflight",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-import81-worker/package/blender_sample.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-import81-worker/package/results",
+      "/workspace/work/unit-k-import81-worker/transient/run-4"
+    ],
+    "exitCode": 0,
+    "elapsedSeconds": 1.613713831990026,
+    "log": "blender-preflight.log"
+  },
+  {
+    "name": "mandatory-preflight",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/work/unit-k-import81-worker/package/analyze.py",
+      "/workspace/work/unit-k-import81-worker/package/results",
+      "/workspace/work/unit-k-import81-worker/transient/run-4",
+      "preflight"
+    ],
+    "exitCode": 0,
+    "elapsedSeconds": 0.22350796099635772,
+    "log": "mandatory-preflight.log"
+  },
+  {
+    "name": "native-sample",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-import81-worker/package/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-import81-worker/package/results",
+      "/workspace/work/unit-k-import81-worker/transient/run-4",
+      "sample"
+    ],
+    "exitCode": 0,
+    "elapsedSeconds": 0.8929354220017558,
+    "log": "native-sample.log"
+  },
+  {
+    "name": "blender-sample",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-import81-worker/package/blender_sample.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-import81-worker/package/results",
+      "/workspace/work/unit-k-import81-worker/transient/run-4"
+    ],
+    "exitCode": 0,
+    "elapsedSeconds": 5.98125507698569,
+    "log": "blender-sample.log"
+  },
+  {
+    "name": "metrics-and-plot",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/work/unit-k-import81-worker/package/analyze.py",
+      "/workspace/work/unit-k-import81-worker/package/results",
+      "/workspace/work/unit-k-import81-worker/transient/run-4",
+      "metrics"
+    ],
+    "exitCode": 0,
+    "elapsedSeconds": 2.901828977992409,
+    "log": "metrics-and-plot.log"
+  }
+]

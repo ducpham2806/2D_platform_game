@@ -1,0 +1,59 @@
+{
+  "width": 915,
+  "scrollWidth": 915,
+  "buttons": [
+    {
+      "id": "scenario",
+      "tag": "SELECT",
+      "width": 298,
+      "height": 44
+    },
+    {
+      "id": "play",
+      "tag": "BUTTON",
+      "width": 58.03125,
+      "height": 44
+    },
+    {
+      "id": "previous",
+      "tag": "BUTTON",
+      "width": 89.875,
+      "height": 44
+    },
+    {
+      "id": "next",
+      "tag": "BUTTON",
+      "width": 89.703125,
+      "height": 44
+    },
+    {
+      "id": "restart",
+      "tag": "BUTTON",
+      "width": 72.8125,
+      "height": 44
+    },
+    {
+      "id": "export",
+      "tag": "BUTTON",
+      "width": 144.828125,
+      "height": 58
+    },
+    {
+      "id": "",
+      "tag": "SUMMARY",
+      "width": 887,
+      "height": 44
+    }
+  ],
+  "stages": [
+    {
+      "width": 435.5,
+      "height": 200
+    },
+    {
+      "width": 435.5,
+      "height": 200
+    }
+  ],
+  "stamps": true
+}

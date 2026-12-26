@@ -1,0 +1,362 @@
+{
+  "status": "MEASURED_NOT_GAMEPLAY_APPROVED",
+  "librarySha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "threeRevision": "170",
+  "scope": "Recovered asset-space, root at source origin. Endpoint comparisons have no blending; foot markers are source foot-weighted sole vertices selected in bind pose, not physics contacts.",
+  "footMarkerCounts": {
+    "L": 30,
+    "R": 30
+  },
+  "loops": [
+    {
+      "clip": "Idle",
+      "maxLocalBoneTranslationM": 0,
+      "maxLocalBoneRotationDeg": 0.0000024148365394514667,
+      "maxLocalScaleDelta": 0,
+      "maxSkinnedVertexGapM": 0,
+      "muzzleGapM": 0
+    },
+    {
+      "clip": "Run",
+      "maxLocalBoneTranslationM": 1.490433044585731e-7,
+      "maxLocalBoneRotationDeg": 0.000016643112294063943,
+      "maxLocalScaleDelta": 1.7881393432617188e-7,
+      "maxSkinnedVertexGapM": 3.483540684870154e-7,
+      "muzzleGapM": 1.6615478743896108e-7
+    }
+  ],
+  "transitions": [
+    {
+      "from": "Dash",
+      "to": "DashToIdle",
+      "maxLocalBoneTranslationM": 0,
+      "maxLocalBoneRotationDeg": 0.0000024148365394514667,
+      "maxLocalScaleDelta": 0,
+      "maxSkinnedVertexGapM": 0,
+      "muzzleGapM": 0
+    },
+    {
+      "from": "DashToIdle",
+      "to": "Idle",
+      "maxLocalBoneTranslationM": 0,
+      "maxLocalBoneRotationDeg": 0.0000024148365394514667,
+      "maxLocalScaleDelta": 0,
+      "maxSkinnedVertexGapM": 0,
+      "muzzleGapM": 0
+    },
+    {
+      "from": "Dash",
+      "to": "DashToFall",
+      "maxLocalBoneTranslationM": 0,
+      "maxLocalBoneRotationDeg": 0.0000024148365394514667,
+      "maxLocalScaleDelta": 0,
+      "maxSkinnedVertexGapM": 0,
+      "muzzleGapM": 0
+    },
+    {
+      "from": "DashToFall",
+      "to": "AirLand",
+      "maxLocalBoneTranslationM": 0,
+      "maxLocalBoneRotationDeg": 0.0000029575586669421963,
+      "maxLocalScaleDelta": 0,
+      "maxSkinnedVertexGapM": 0,
+      "muzzleGapM": 0
+    },
+    {
+      "from": "AirLand",
+      "to": "Idle",
+      "maxLocalBoneTranslationM": 0,
+      "maxLocalBoneRotationDeg": 0.0000024148365394514667,
+      "maxLocalScaleDelta": 0,
+      "maxSkinnedVertexGapM": 0,
+      "muzzleGapM": 0
+    }
+  ],
+  "clips": [
+    {
+      "clip": "Pose_Check",
+      "duration": 1.5,
+      "samples": 91,
+      "soleMinYRange": {
+        "L": [
+          -0.01397354167133058,
+          0.029557348500753436
+        ],
+        "R": [
+          -1.7251166519794255e-7,
+          0.04363482081018818
+        ]
+      },
+      "minima": {
+        "L": {
+          "time": 1.3,
+          "minY": -0.01397354167133058,
+          "center": [
+            0.2020709796105412,
+            0.007018629788309448,
+            -0.08742253081755387
+          ]
+        },
+        "R": {
+          "time": 1.5,
+          "minY": -1.7251166519794255e-7,
+          "center": [
+            -0.20499938881516697,
+            -1.0194719031077782e-7,
+            0.05400011304367863
+          ]
+        }
+      }
+    },
+    {
+      "clip": "Run",
+      "duration": 0.6000000238418579,
+      "samples": 38,
+      "soleMinYRange": {
+        "L": [
+          -1.382177148775976e-7,
+          0.38999945679022735
+        ],
+        "R": [
+          -1.1256158752304124e-7,
+          0.38999949306010906
+        ]
+      },
+      "minima": {
+        "L": {
+          "time": 0.43333333333333335,
+          "minY": -1.382177148775976e-7,
+          "center": [
+            0.2049990902697427,
+            0.029966429055835176,
+            -0.22022159413203662
+          ]
+        },
+        "R": {
+          "time": 0.13333333333333333,
+          "minY": -1.1256158752304124e-7,
+          "center": [
+            -0.20499907411422927,
+            0.02996643712433943,
+            -0.22022157137467824
+          ]
+        }
+      }
+    },
+    {
+      "clip": "Jump",
+      "duration": 0.23333333432674408,
+      "samples": 16,
+      "soleMinYRange": {
+        "L": [
+          -1.7251166519794255e-7,
+          0.2089570784473116
+        ],
+        "R": [
+          -0.0050406175764120455,
+          0.04769968778534886
+        ]
+      },
+      "minima": {
+        "L": {
+          "time": 0,
+          "minY": -1.7251166519794255e-7,
+          "center": [
+            0.20499938881516686,
+            -1.0194719031077782e-7,
+            0.0540001130436786
+          ]
+        },
+        "R": {
+          "time": 0.016666666666666666,
+          "minY": -0.0050406175764120455,
+          "center": [
+            -0.18841967295544623,
+            0.0010367564743223696,
+            -0.025696361214137483
+          ]
+        }
+      }
+    },
+    {
+      "clip": "Dash",
+      "duration": 0.20000000298023224,
+      "samples": 14,
+      "soleMinYRange": {
+        "L": [
+          -1.7251166519794255e-7,
+          0.051647891345736205
+        ],
+        "R": [
+          -3.7679787118216623e-7,
+          6.351131397706877e-8
+        ]
+      },
+      "minima": {
+        "L": {
+          "time": 0,
+          "minY": -1.7251166519794255e-7,
+          "center": [
+            0.20499938881516686,
+            -1.0194719031077782e-7,
+            0.0540001130436786
+          ]
+        },
+        "R": {
+          "time": 0.06666666666666667,
+          "minY": -3.7679787118216623e-7,
+          "center": [
+            -0.07221739757172592,
+            0.05058020902261944,
+            -0.42892109578745624
+          ]
+        }
+      }
+    },
+    {
+      "clip": "DashToIdle",
+      "duration": 0.2666666805744171,
+      "samples": 18,
+      "soleMinYRange": {
+        "L": [
+          -2.692471247566462e-7,
+          0.055145447719166706
+        ],
+        "R": [
+          -2.444767925151303e-7,
+          0.005692655746417708
+        ]
+      },
+      "minima": {
+        "L": {
+          "time": 0.25,
+          "minY": -2.692471247566462e-7,
+          "center": [
+            0.20427527913250615,
+            0.00020509945987709217,
+            0.05142658016975594
+          ]
+        },
+        "R": {
+          "time": 0.08333333333333333,
+          "minY": -2.444767925151303e-7,
+          "center": [
+            -0.23341506731195422,
+            0.004412692357100852,
+            -0.0999525756034656
+          ]
+        }
+      }
+    },
+    {
+      "clip": "Idle",
+      "duration": 1.2000000476837158,
+      "samples": 74,
+      "soleMinYRange": {
+        "L": [
+          -1.7251166519794255e-7,
+          -1.7251166519794255e-7
+        ],
+        "R": [
+          -1.7251166519794255e-7,
+          -1.7251166519794255e-7
+        ]
+      },
+      "minima": {
+        "L": {
+          "time": 1.2000000476837158,
+          "minY": -1.7251166519794255e-7,
+          "center": [
+            0.20499938881516686,
+            -1.0194719031077782e-7,
+            0.0540001130436786
+          ]
+        },
+        "R": {
+          "time": 1.2000000476837158,
+          "minY": -1.7251166519794255e-7,
+          "center": [
+            -0.20499938881516697,
+            -1.0194719031077782e-7,
+            0.05400011304367863
+          ]
+        }
+      }
+    },
+    {
+      "clip": "DashToFall",
+      "duration": 0.21666666865348816,
+      "samples": 15,
+      "soleMinYRange": {
+        "L": [
+          0.029896863851504106,
+          0.23202014537273868
+        ],
+        "R": [
+          -6.578463539186341e-8,
+          0.10393130395270833
+        ]
+      },
+      "minima": {
+        "L": {
+          "time": 0.21666666666666667,
+          "minY": 0.029896863851504106,
+          "center": [
+            0.1554119258891867,
+            0.03280160681583757,
+            0.0847861059331748
+          ]
+        },
+        "R": {
+          "time": 0,
+          "minY": -6.578463539186341e-8,
+          "center": [
+            -0.07187968151667404,
+            0.05853589887876221,
+            -0.4590185285158617
+          ]
+        }
+      }
+    },
+    {
+      "clip": "AirLand",
+      "duration": 0.30000001192092896,
+      "samples": 20,
+      "soleMinYRange": {
+        "L": [
+          -1.7251166519794255e-7,
+          0.02989696199901562
+        ],
+        "R": [
+          -1.8289480043558575e-7,
+          0.001151149906066331
+        ]
+      },
+      "minima": {
+        "L": {
+          "time": 0.30000001192092896,
+          "minY": -1.7251166519794255e-7,
+          "center": [
+            0.20499938881516686,
+            -1.0194719031077782e-7,
+            0.0540001130436786
+          ]
+        },
+        "R": {
+          "time": 0.3,
+          "minY": -1.8289480043558575e-7,
+          "center": [
+            -0.20499938158641298,
+            -1.160187657917945e-7,
+            0.05400008150234813
+          ]
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Numbers do not establish stride matching, visual quality or in-game foot slip without world motion/collision and blending.",
+    "AirLand and DashToFall names are retained; no Fall/Land/Shoot runtime clip substituted."
+  ],
+  "samplesCsv": "unit-k-motion-quality.csv"
+}

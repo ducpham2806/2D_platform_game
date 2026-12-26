@@ -1,0 +1,16 @@
+{
+  "baseMain": "953ec98bafef82ec091e3401f871c9e769a226f4",
+  "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "scope": "Hashes of merged runtime and scripts tested before final merge commit. Smoke commit field identifies first parent; this manifest identifies the tested file contents.",
+  "sha256": {
+    "game/src/prototype3d/main.ts": "ee7d36bb1205021c16aaf1c3c436d314fc7146c9495af9a74bbe6aa9204cc2dc",
+    "game/src/prototype3d/ohmygame-playtest.ts": "d0b72684eae35009b344b9720b9b75131bbe991bac78d40da5fb189b775d7829",
+    "game/scripts/smoke-check.mjs": "161558fbb48fa672a1f726a5b16b4e185a9e24511baa60b4867d8eb92b1cc072",
+    "game/scripts/ohmygame-check.mjs": "c90e845a35197b1ae91aa34a75ff8101b9ef284feb3b88bc8d199216d0a62e4d",
+    "game/src/prototype3d/input.ts": "001e3a73ac3567e265ba30e43704fde053b647af54175b3649dcdbfcb310eef3",
+    "game/src/prototype3d/view.ts": "0bf517e48ae768a14efa18bd8758301a51a44b54e74958b5dbeec66c6e1dc966",
+    "game/src/prototype3d/models.ts": "fe6321859e7995d84b8058862f0c7f78aad602f73c24c971521f1f85b30615f2",
+    "game/public/assets/prototype3d/kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "game/dist/index.html": "10fe239df1a79b93648dc3a8f6de5201fbed80968fa6b583958ea36cfb05d278"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "baseCommit": "ff92f5219bb42062430d76031bb73011802044d6",
+  "tests": 895,
+  "files": 78,
+  "checks": {
+    "test": {
+      "exitCode": 0,
+      "log": "checks/test.txt"
+    },
+    "lint": {
+      "exitCode": 0,
+      "log": "checks/lint.txt"
+    },
+    "format-check": {
+      "exitCode": 0,
+      "log": "checks/format-check.txt"
+    },
+    "build": {
+      "exitCode": 0,
+      "log": "checks/build.txt"
+    },
+    "assets-check": {
+      "exitCode": 0,
+      "log": "checks/assets-check.txt"
+    }
+  },
+  "runtimeChanged": false,
+  "scope": "Existing game regressions; art evidence packet separately reviewed, no art approval"
+}

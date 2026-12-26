@@ -1,0 +1,39 @@
+{
+  "status": "PASS_FINITE_TOOL_SCOPE_ASSETS_DRAFT",
+  "baseCommit": "32bfe1c852cc42f5da10791691b3001a925258a3",
+  "engine": "Three.js0.170.0/Vite8.3.5",
+  "nativeOhMyGame": {
+    "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+    "project": "PASS",
+    "preview": "PASS",
+    "canvas": "PASS",
+    "boards": 3,
+    "assets": 116,
+    "motionNodes": 169
+  },
+  "workerSelfGroups": 19,
+  "freshReviewerPASS": 13,
+  "freshReviewerTechnical": 12,
+  "freshReviewerVisual": 1,
+  "needsWork": 0,
+  "notVerifiedScopes": 2,
+  "reviewerInputPins": 26,
+  "parentByteIdenticalOutputs": 2,
+  "game": {
+    "tests": 895,
+    "testFiles": 78,
+    "lint": "PASS",
+    "format": "PASS",
+    "build": "PASS",
+    "assets": "PASS",
+    "docsWarnings": 0
+  },
+  "protectedFiles": 369,
+  "protectedGitRoots": 6,
+  "assetStatus": "DRAFT_REVIEW_ONLY",
+  "profileWinner": null,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "providerJobOrPurchase": false,
+  "ci": "NOT_ASSERTED",
+  "buildOrPreviewPublished": false
+}

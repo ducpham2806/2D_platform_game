@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "parentReportSha256": "50b65a1793d97633eba98588d77178fd53b83f04f1a5b98f7294fd809c654a04",
+  "inputHashes": {
+    "helper": "7d7d891ba8cd417d9696f08ed8537fe0edc65e4877188a104d741a8ca2c3ac25",
+    "model": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "fit": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "three": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "loader": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "skeleton": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+    "recipe": "24ec437a41d307246c6ade9b10437ebd30e2856cb7c72f8c4daebb6998c2bd74",
+    "renderer": "c67dba56a058623ba91a055b8aa7e94b71e2f5ec77bf41c6fcbc22efd76ab610"
+  },
+  "scope": "Independent native Three replay of actual browser receipts, raw node/mount alignment, two UI traces and selected encoded frames. Visual notes are recorded separately in review.md.",
+  "checks": [
+    {
+      "name": "Parent final capture passes and uses the reviewed immutable source/helper/Three bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "All81 browser rows: independent native clocks/actions, six raw nodes, animated source FX, fitted mount and visible skinned/projection bounds",
+      "status": "PASS"
+    },
+    {
+      "name": "PC and touch real button traces demonstrate an active burst expiring while the authored clock is held",
+      "status": "PASS"
+    },
+    {
+      "name": "Encoded movie is independently counted as79 H264 frames at960x576/30fps with monotonic PTS",
+      "status": "PASS"
+    },
+    {
+      "name": "Six PC stills match their raw frame files and selected encoded frames; two touch captures retained",
+      "status": "PASS"
+    }
+  ],
+  "raw": {
+    "rows": 81,
+    "characterNodes": 444,
+    "sampledVertices": 508868,
+    "maxNodeResidual": 1.3322676295501878e-15,
+    "maxMountResidual": 7.771561172376096e-16,
+    "maxReceiptResidual": 0,
+    "maxBoundsResidual": 7.91033905045424e-16
+  },
+  "encoded": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 576,
+    "r_frame_rate": "30/1",
+    "nb_read_frames": "79",
+    "ptsCount": 79,
+    "sha256": "37a000095403c3ba0183b8d079ce5508426dc1e198f32f472f1a1ad680581b39"
+  },
+  "ui": [
+    {
+      "mode": "pc",
+      "pausedClock": 0.06666666666666667,
+      "heldClock": 0.06666666666666667,
+      "expiredClock": 0.06666666666666667,
+      "burstBefore": 0.03333333333333333,
+      "burstHeld": 0.06666666666666667,
+      "expiredVisible": false
+    },
+    {
+      "mode": "touch",
+      "pausedClock": 0.06666666666666667,
+      "heldClock": 0.06666666666666667,
+      "expiredClock": 0.06666666666666667,
+      "burstBefore": 0.03333333333333333,
+      "burstHeld": 0.06666666666666667,
+      "expiredVisible": false
+    }
+  ],
+  "media": [
+    {
+      "file": "pc-idle.png",
+      "sha256": "b30d6e7318ed884ecac74ca55b7e625024546c55e30c008c168251bb56e1333c",
+      "frame": 0,
+      "encodedSsim": 0.99847
+    },
+    {
+      "file": "pc-paused-burst.png",
+      "sha256": "3428659ab20eeba89bcdf89c086478a850c61837df403d94f787dda0aee8a2c8",
+      "frame": 26,
+      "encodedSsim": 0.998453
+    },
+    {
+      "file": "pc-paused-expired.png",
+      "sha256": "cfdfcecadd6a576d9091f38b8576e899d181c76f2954ae8c629b27ce01585b3b",
+      "frame": 31,
+      "encodedSsim": 0.998533
+    },
+    {
+      "file": "pc-retrigger.png",
+      "sha256": "4edf786899dc83aac7124edf1889b8a30ca96c265ec02d82f7cd97f8187c569d",
+      "frame": 45,
+      "encodedSsim": 0.997958
+    },
+    {
+      "file": "pc-retry.png",
+      "sha256": "272e1a9900ee70cb1c9406faba96d6015984f5b244e4629f33bb860077defdf9",
+      "frame": 54,
+      "encodedSsim": 0.998516
+    },
+    {
+      "file": "pc-disposed.png",
+      "sha256": "36f155bb184bce1d7bbc62423d65ca867cf38aa436cd236107e8b51478599c1e",
+      "frame": 72,
+      "encodedSsim": 0.998872
+    },
+    {
+      "file": "touch-paused-burst.png",
+      "sha256": "dc4765b9c48400969aa646bcaa7afc6db096f6368251884390a5823be35de7d9"
+    },
+    {
+      "file": "touch-retry.png",
+      "sha256": "aa4e8de1db60cf9ecadfa7e0e9a5e151a2c1b843398f91e11cebebfc1b8a062b"
+    }
+  ],
+  "limits": [
+    "One fixed-root native full-body study; not ST55 retiming/ST56 partial overlay/ST61 taper/ST63 multi-rig motion equivalence.",
+    "Full source burst duration ~0.20s differs from production primitive cue0.09s; no gameplay fire/cadence policy.",
+    "Raw effect mount alignment plus captured animated effect fields do not prove continuous art/contact/aim acceptance or performance.",
+    "Disposed blank scene and Node cache checks do not prove GPU release, GC or browser BFcache/history cleanup."
+  ],
+  "metadataRepin": {
+    "previousReportSha256": "8d25c83d82c6c7c918a2ce98856365a6f24519ef7be8f28d8515987851e677dc",
+    "status": "PASS_METADATA_ONLY_REPIN",
+    "verified": "All81frames, twoUI traces, schedule/errors/encoded equal; all8PNG/movie bytes identical; added recipe/renderer hashes match actual files. No recapture or broad proof rerun required."
+  }
+}

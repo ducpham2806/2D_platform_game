@@ -1,0 +1,45 @@
+{
+  "baseCommit": "ca801ef089fb22ebac3226fa339ac01e947d2bd4",
+  "predeclarationCommit": "2c1e47774539aaf6bb1c8b86e0fa173ae88e7ce6",
+  "pinnedRepoInputs": {
+    "04-Dev-Plan/qa/ST-22-82/plan.md": "b8dd146c51cd080540f69c655f427ae6c3afc323aa8c323d77b1ec285b498dfb",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/selected-native.mjs": "5d2d1d32151e322abbec3a28dad409ef643911af8487abad31b635364bb74bd4",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/selected-bpy.py": "9be805294c30502fe602aa27aebbe5ded2ab10fc4dbf0a678fc401f5be8cfd55",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/raw.py": "11a42aa384e599efaca100b7ef0d2ad17e7c72bdebce58b71197cd1fae3b5bee",
+    "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/metrics.jsonl": "453b3f692f8742f6a0773e2193007947a1804d204273655ba2eb546fc4496315",
+    "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/blender-preflight.json": "98dd4dae8218d4147928a323272b94db7e9fd218844b3685fc868fefdc993aaf",
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad"
+  },
+  "runnerSha256": "e5cd4b3222d9659a73504399b0d8d9c6347e47999117ead626cff8d2a73a09d6",
+  "reusedSharedProbeCode": "ST81 reviewer probes, not new independent review code",
+  "mapping": "All6832 ordinals fixed primitive.offset+local; no nearest neighbor/best fit",
+  "actualTools": {
+    "node": "v24.22.3",
+    "three": "170",
+    "blender": "4.3.2",
+    "importer": [
+      4,
+      3,
+      47
+    ],
+    "python": "3.12.14"
+  },
+  "freshSharedPreflight": {
+    "allWeightsExact": true,
+    "triangleMultisetDigest": "c6cf9996567b35625e56c2111737130beb58f80f40ba62ecb928955b3f7129fb",
+    "weightsDigest": "d8a778652d1733fa73c2e742096f58962e1ec78126e7ad8fbab5d9c858882316",
+    "rawToSavedMaxAbsComponentMeters": 1.5422701835632324e-06,
+    "actions": 11,
+    "cleanup": {
+      "activeAction": null,
+      "frame": 0,
+      "subframe": 0.0,
+      "allNlaMuted": true,
+      "saved": false,
+      "evaluatedMeshesCleared": true
+    }
+  },
+  "rawCoordinatesOutsidePackage": true,
+  "newAssetOrSourceSaveExport": false
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS_BYTE_EXACT_MATH_JSON_CSV_FRESH_PROCESS",
+  "files": {
+    "default": {
+      "aim-render-verification.json": "b3cf0955b58ae3c3e95463798a986057584e2ba72d42b111f3a8a4e0a1e328e9",
+      "aim-render-verification.csv": "d65cff1b7655c02b8ba9048c6cb359ec389d2f0409d7b11882b97b9f8e5b9d0c"
+    },
+    "rapid": {
+      "aim-render-verification.json": "b55f7358f496b110ea511535c1978377fcb3f713d26f7459d85371ebf4b604ba",
+      "aim-render-verification.csv": "87fbd667d6e817b8793d1cc1f82bdd01e86da662b0281e421df3d62e3947ebe2"
+    }
+  },
+  "excludedScratch": ".scratch"
+}

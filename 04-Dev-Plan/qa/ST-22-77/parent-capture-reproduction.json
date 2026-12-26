@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "runner": "art-review-packet/run-capture.mjs",
+  "outputs": [
+    {
+      "file": "capture-report.json",
+      "sha256": "6b094b86e8a038991f69af927431132cc0d30893cb43c65c9da8ce31311224bf",
+      "byteIdentical": true
+    },
+    {
+      "file": "glb-inventory.json",
+      "sha256": "566ee5f5d27c26ec3f736c0d194e62bf0899168f45eaed299b4bb0f44700d637",
+      "byteIdentical": true
+    },
+    {
+      "file": "captures/front-z-plus.png",
+      "sha256": "2e37e6424d7cf87793aa35097e461e672bd262599946e61826c4c723f7057dd9",
+      "byteIdentical": true
+    },
+    {
+      "file": "captures/back-z-minus.png",
+      "sha256": "00d37f520010197561796448ba1271d0810b3ff8e5003829a605c9e0802cfdad",
+      "byteIdentical": true
+    },
+    {
+      "file": "captures/side-x-plus.png",
+      "sha256": "eb4fee57af8c6664fb73c5cdf55da4e4350361c8eb1dcdd08ea498ebf80999c1",
+      "byteIdentical": true
+    },
+    {
+      "file": "captures/side-x-minus.png",
+      "sha256": "87ac31eaa7931156c894f44fee4387e1eb6f2da3add1f9b37612c4df6aeb71d8",
+      "byteIdentical": true
+    },
+    {
+      "file": "captures/helmet-detail.png",
+      "sha256": "d467a663e8bfaa5f8ee6c1141e7b3ff53771dd24c377f27619add631090aa0d0",
+      "byteIdentical": true
+    },
+    {
+      "file": "captures/cannon-detail.png",
+      "sha256": "d63794b2fdf593d5dea34e60c627a75242df694f638c018f16bbec9479448b31",
+      "byteIdentical": true
+    }
+  ],
+  "sameEnvironmentRasterOnly": true,
+  "artAcceptance": "NOT_VERIFIED",
+  "parentIsIndependentArtReviewer": false,
+  "sourceChanged": false
+}

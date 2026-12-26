@@ -1,0 +1,29 @@
+{
+  "status": "DRAFT_CANDIDATE_FINITE_TECHNICAL_REVIEW_PASS",
+  "baseCommit": "20c163e126b49275e5b712465e9baaf725062f50",
+  "soleChangedConfigField": {
+    "bridgeDurationSeconds": {
+      "control": 0.12,
+      "candidate": 0.08
+    }
+  },
+  "sameImmutableHelper": true,
+  "helperForkOrGlbRuntimePolicyChange": false,
+  "passGroups": 28,
+  "independentGroups": 27,
+  "supplementalSharedCliGroups": 1,
+  "needsWork": 0,
+  "notVerifiedScopes": 2,
+  "workerSelfCheckExecutions": 50,
+  "workerGuardRejections": 8,
+  "parentNumericOutputsByteIdentical": 2,
+  "parentReviewerReportsByteIdentical": 5,
+  "reviewerInputPins": 54,
+  "candidatePackageFiles": 11,
+  "reviewerBundleFiles": 28,
+  "frozenOldFiles": 277,
+  "protectedGitRoots": 6,
+  "profileWinnerSelected": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "providerGenerationOrPurchases": false
+}

@@ -1,0 +1,64 @@
+{
+  "task": "ST-22-87",
+  "status": "PASS_READONLY_PREFLIGHT_EXPORT_NOT_RUN",
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3145,
+      "sha256": "678568090bf93c5e9a4c92c0bd4762b9bfaa35c1443a6a798749ea13b4eabd7f"
+    },
+    {
+      "path": "clip-map.json",
+      "bytes": 2426,
+      "sha256": "b3670c303d734f7e7c633c1e89d4ffff46f3773d48049a53f692213128deeb29"
+    },
+    {
+      "path": "inspect_bpy.py",
+      "bytes": 7174,
+      "sha256": "00f8630d0210b9f18dd6b9e7dba9cc02757a39c7f9c54598a3e4125923e42d82"
+    },
+    {
+      "path": "proposed-settings.json",
+      "bytes": 838,
+      "sha256": "0b43d79c13cbff906c91d72de64222a4ddec6abd87bb06082f10ca1fb8af3601"
+    },
+    {
+      "path": "results/commands.json",
+      "bytes": 540,
+      "sha256": "bb87de973e9d250cf14a92f30c489debf8b867f1f7437fe15864da6055b65bc0"
+    },
+    {
+      "path": "results/operator-rna.json",
+      "bytes": 26487,
+      "sha256": "6b6efcd501056dcb9c34de59691d1e7ead45f1f891ed787016e0aa6cceed866f"
+    },
+    {
+      "path": "results/pins.json",
+      "bytes": 13682,
+      "sha256": "4b76770e169fd752173956c2f27983efbbe38f82eeef0ab1e92b20b8f9f2e15c"
+    },
+    {
+      "path": "results/preservation.json",
+      "bytes": 656,
+      "sha256": "717410bb283ef0f1905dd2afc89869aeb1d209a64e179f91ca0193428cb6dc0f"
+    },
+    {
+      "path": "results/report.json",
+      "bytes": 1684,
+      "sha256": "eb601060b4c96542ad47161ab79c1ef8f7d732e54c27f7577f0486297acca0b0"
+    },
+    {
+      "path": "results/source.json",
+      "bytes": 2266,
+      "sha256": "684a53a5b0222b2fc0c8d3b80f76a567f16dbfe4b6037f9cb527a4bc8e0aa77f"
+    },
+    {
+      "path": "run.py",
+      "bytes": 8158,
+      "sha256": "daec69ff66c71f900de40dffc124f9a0a0999b2f6ebc2bbd828a25ac2ac26bd2"
+    }
+  ],
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

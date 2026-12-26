@@ -1,0 +1,305 @@
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import {
+  AnimationMixer,
+  LoopOnce,
+  Vector3,
+  Quaternion,
+  REVISION,
+  InterpolateLinear,
+} from "../../../game/node_modules/three/build/three.module.js";
+import { GLTFLoader } from "../../../game/node_modules/three/examples/jsm/loaders/GLTFLoader.js";
+import { clone } from "../../../game/node_modules/three/examples/jsm/utils/SkeletonUtils.js";
+
+const qa = new URL("../", import.meta.url);
+const assets = new URL("../../05-Assets/prototype-3d/review/kai-unit-k/", qa);
+const json = (url) => JSON.parse(readFileSync(url, "utf8"));
+const sha = (b) => createHash("sha256").update(b).digest("hex");
+const profile = json(new URL("pose-thigh-study/draft-profile.json", assets));
+async function load(path, hash) {
+  const b = readFileSync(new URL(path, assets));
+  assert.equal(sha(b), hash);
+  const { scene, animations } = await new GLTFLoader().parseAsync(
+    b.buffer.slice(b.byteOffset, b.byteOffset + b.length),
+    "",
+  );
+  const clips = new Map(animations.map((c) => [c.name, c]));
+  assert.equal(animations.length, 11);
+  assert.equal(clips.size, 11);
+  assert.deepEqual(
+    Object.fromEntries(animations.map((c) => [c.name, c.duration])),
+    profile.clips,
+  );
+  return { scene, clips, hash };
+}
+
+const draft = await load(
+  "pose-thigh-study/Unit-K-Pose-Thigh-draft.glb",
+  "aa68df68e2269f8790767116ae1cfdee1645e548798c3c5a4f64633fa5bd572d",
+);
+assert.equal(REVISION, "170");
+const run = draft.clips.get("Run");
+const bytes = readFileSync(new URL("ST-22-109/results.json", qa));
+assert.equal(
+  sha(bytes),
+  "3f1d0d5b3dff54dc90ea0c4fbf4cefb10f86d346b295497a86c3deeaef635b49",
+);
+const { source, results, selected } = JSON.parse(bytes);
+assert.equal(source, draft.hash);
+const { patch: values, weights, eligible, peakShiftMm } = results[2];
+assert(eligible);
+assert.deepEqual(weights, selected);
+const trial = run.clone();
+const times = run.tracks.find((t) => t.name === "ShinR.quaternion").times;
+assert.equal(times.at(-1), run.duration);
+for (const [name, patch] of Object.entries(values)) {
+  const track = trial.tracks.find((t) => t.name === name + ".quaternion");
+  assert.deepEqual(track.times, times);
+  assert.equal(track.getInterpolation(), InterpolateLinear);
+  track.values.set(patch.flat(), 23 * 4);
+}
+const vertices = 6995;
+function sampler(clip) {
+  const root = clone(draft.scene),
+    mixer = new AnimationMixer(root);
+  mixer.clipAction(clip).setLoop(LoopOnce, 1).play().clampWhenFinished = true;
+  const list = [],
+    v = new Vector3();
+  root.updateMatrixWorld(true);
+  root.traverse((m) => {
+    if (!m.isSkinnedMesh) return;
+    const {
+      skinIndex,
+      skinWeight,
+      _st88_source_vertex: ids,
+    } = m.geometry.attributes;
+    for (let i = 0; i < ids.count; i++) {
+      let dominant,
+        largest = 0;
+      let weight = 0,
+        leftWeight = 0;
+      for (let j = 0; j < 4; j++) {
+        const bone = m.skeleton.bones[skinIndex.getComponent(i, j)];
+        if (skinWeight.getComponent(i, j) > largest) {
+          largest = skinWeight.getComponent(i, j);
+          dominant = bone.name;
+        }
+        if (bone.name === "FootL") leftWeight += skinWeight.getComponent(i, j);
+        if (bone.name === "FootR") weight += skinWeight.getComponent(i, j);
+      }
+      list.push({
+        m,
+        i,
+        dominant,
+        weights: [leftWeight, weight],
+      });
+    }
+  });
+  assert.equal(list.length, vertices);
+  return {
+    list,
+    root,
+    mixer,
+    read() {
+      root.updateMatrixWorld(true);
+      root.traverse((m) => {
+        if (m.isSkinnedMesh) m.skeleton.update();
+      });
+      const xyz = new Float64Array(vertices * 3);
+      list.forEach(({ m, i }, k) =>
+        m
+          .getVertexPosition(i, v)
+          .applyMatrix4(m.matrixWorld)
+          .toArray(xyz, 3 * k),
+      );
+      assert(xyz.every(Number.isFinite));
+      return {
+        xyz,
+        mu: root.getObjectByName("Muzzle").getWorldPosition(v).toArray(),
+      };
+    },
+  };
+}
+const { root, mixer, read, list } = sampler(trial);
+const feet = ["FootL", "FootR"].map((name, s) => {
+  const bone = root.getObjectByName(name);
+  assert.equal(bone.children.length, 0);
+  const ids = list.flatMap(({ weights }, i) => (weights[s] >= 0.9 ? [i] : []));
+  assert.equal(ids.length, 302);
+  return { bone, ids };
+});
+// Clearance in mm. Zero slope at the floor on both sides.
+// Round the max(0.6, 0.02-y) corner over a 0.1 mm band.
+function clearance(y) {
+  if (y >= 1) return 0;
+  if (y > 0) return 0.6 * (1 - y * y * (3 - 2 * y));
+  const d = 0.02 - y - 0.6;
+  if (d <= -0.05) return 0.6;
+  if (d >= 0.05) return 0.02 - y;
+  return 0.6 + (d + 0.05) ** 2 / 0.2;
+}
+const pos = (b) => b.getWorldPosition(new Vector3());
+const rot = (b) => b.getWorldQuaternion(new Quaternion()).normalize();
+function aim(bone, child, target) {
+  const p = pos(bone);
+  const delta = new Quaternion().setFromUnitVectors(
+    pos(child).sub(p).normalize(),
+    target.clone().sub(p).normalize(),
+  );
+  const local = rot(bone.parent).invert().multiply(delta).multiply(rot(bone));
+  bone.quaternion.copy(local.normalize());
+}
+const peakLiftMm = [0, 0],
+  peakLengthChangeMm = [0, 0];
+let maxErrorMm = 0;
+function solve({ bone, ids }, s, xyz, offset, swivel) {
+  const lift = clearance(1000 * Math.min(...ids.map((i) => xyz[3 * i + 1])));
+  if (!lift && !(s === 1 && offset)) return;
+  peakLiftMm[s] = Math.max(peakLiftMm[s], lift);
+  const shin = bone.parent,
+    thigh = shin.parent;
+  const h = pos(thigh),
+    k = pos(shin),
+    a = pos(bone),
+    q = rot(bone);
+  const upper = h.distanceTo(k),
+    lower = k.distanceTo(a);
+  const target = a.clone();
+  target.y += lift / 1000;
+  if (s === 1 && offset) target.add(offset);
+  const axis = target.clone().sub(h),
+    length = axis.length();
+  assert(length > Math.abs(upper - lower) && length < upper + lower);
+  axis.normalize();
+  const bend = k.clone().sub(h).projectOnPlane(axis);
+  assert(bend.length() > 1e-6);
+  // Rotate in the plane perpendicular to the hip-to-target axis.
+  // Lengths and ankle target stay fixed while the knee pole changes.
+  if (s === 1 && swivel) bend.applyAxisAngle(axis, swivel);
+  const along = (upper ** 2 - lower ** 2 + length ** 2) / (2 * length);
+  const knee = h
+    .clone()
+    .addScaledVector(axis, along)
+    .addScaledVector(bend.normalize(), Math.sqrt(upper ** 2 - along ** 2));
+  aim(thigh, shin, knee);
+  aim(shin, bone, target);
+  bone.quaternion.copy(rot(shin).invert().multiply(q).normalize());
+  const newK = pos(shin),
+    newA = pos(bone);
+  maxErrorMm = Math.max(maxErrorMm, 1000 * newA.distanceTo(target));
+  peakLengthChangeMm[s] = Math.max(
+    peakLengthChangeMm[s],
+    1000 * Math.abs(h.distanceTo(newK) - upper),
+    1000 * Math.abs(newK.distanceTo(newA) - lower),
+  );
+}
+const bones = feet.flatMap(({ bone }) => [
+  bone,
+  bone.parent,
+  bone.parent.parent,
+]);
+import { measure, velocity } from "../ST-22-113/metrics.mjs";
+const duration = run.duration;
+const step = [times[1], duration - times.at(-2)];
+const right = feet[1].ids;
+const frame = (t, data, bone) => ({
+  t,
+  xyz: data.xyz,
+  ankle: pos(bone).toArray(),
+});
+function ik(t, data, offset, swivel = 0) {
+  const saved = bones.map((b) => b.quaternion.clone());
+  feet.forEach((f, s) => solve(f, s, data.xyz, offset, swivel));
+  const result = read();
+  const f = frame(t, result, feet[1].bone);
+  bones.forEach((b, i) => b.quaternion.copy(saved[i]));
+  root.updateMatrixWorld(true);
+  assert.deepEqual(data.mu, result.mu);
+  return f;
+}
+const levels = [64, 128, 256, 512, 1024, 2048];
+const at = (side, i, n) =>
+  side ? duration - (step[1] * i) / n : (step[0] * i) / n;
+const velocities = [0, 1].map((side) =>
+  velocity(
+    [0, 1, 2, 3].map((i) => {
+      const t = at(side, i, 1024);
+      if (!i) return { t };
+      mixer.setTime(t);
+      return ik(t, read());
+    }),
+    true,
+  ),
+);
+const half = new Vector3()
+  .fromArray(velocities[1])
+  .sub(new Vector3().fromArray(velocities[0]))
+  .multiplyScalar(0.5)
+  .setY(0);
+function envelope(t) {
+  const side = t > duration / 2 ? 1 : 0;
+  const dist = side ? duration - t : t;
+  const u = (8 * dist) / step[side];
+  return u >= 1 ? 0 : dist * (1 - u) ** 2;
+}
+const probes = [
+  ...new Set(
+    levels.flatMap((n) =>
+      [0, 1].flatMap((s) => [0, 1, 2, 3].map((i) => at(s, i, n))),
+    ),
+  ),
+].sort((a, b) => a - b);
+const steps = [0.01, 0.005];
+const trials = { old: [0, 0, 0], zero: [0, 0, 0], XZ: [1, 1, 0] };
+for (const h of steps)
+  for (const axis of [0, 1, 2])
+    for (const sign of [-1, 1]) {
+      const v = [0, 0, 0];
+      v[axis] = h * sign;
+      trials[[h, axis, sign].join("/")] = v;
+    }
+const frames = new Map();
+for (const t of probes) {
+  mixer.setTime(t);
+  const data = read(),
+    factor = envelope(t),
+    row = {};
+  const old = ik(t, data);
+  for (const [label, [x, z, w]] of Object.entries(trials)) {
+    // Pass a zero translation for swivel-only probes, including airborne poses.
+    row[label] =
+      !factor || label === "old"
+        ? old
+        : ik(
+            t,
+            data,
+            new Vector3(x * half.x * factor, 0, z * half.z * factor),
+            w * factor,
+          );
+  }
+  frames.set(t, row);
+}
+const rows = [];
+for (const n of levels)
+  for (const mode of ["endpoint", "interior"]) {
+    const samples = {};
+    for (const label of Object.keys(trials)) {
+      const [start, end] = [0, 1].map((s) =>
+        [0, 1, 2, 3].map((i) => frames.get(at(s, i, n))[label]),
+      );
+      samples[label] = measure(start, end, mode === "interior", right);
+    }
+    rows.push({ n, mode, samples });
+  }
+console.log(
+  JSON.stringify({
+    source,
+    steps,
+    scale: [half.x, half.z, 1],
+    bones: list.map((v) => v.dominant),
+    maxErrorMm,
+    peakLengthChangeMm,
+    rows,
+  }),
+);

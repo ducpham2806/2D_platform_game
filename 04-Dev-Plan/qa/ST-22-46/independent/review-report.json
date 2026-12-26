@@ -1,0 +1,272 @@
+{
+  "status": "PASS_INDEPENDENT_SOURCE_PRESERVATION_REVIEW",
+  "scope": "Independent raw skin/hierarchy/topology/track audit plus all skinned vertices and muzzle at source keys and interpolation midpoints. Review-only recovered assets.",
+  "sourceCommit": "dbb53bd085f7dbd286f088675fa586f47f02b291",
+  "threeRevision": "170",
+  "librarySha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "originalFiles": [
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+      "sha256": "ac1de09baa32cb07c7dc94ad4f6ca03213be8b963f78e0cfcb26fb71071143d8",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/run-v1/Unit-K-Run.glb",
+      "sha256": "9ea93e33609f00867ca4be78d0e88f220ac32440687afa684be35db549732283",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/jump-v1/Unit-K-Jump.glb",
+      "sha256": "e8284dc200fd43089a17a1a9ff7c1a096195097a6c92a0605807ebdfe1587612",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "sha256": "2e770ef4929e6868532d526e7a3cb29da106acd6ebf5ea9ecc540e2c8e5f1473",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "sha256": "06f0164be17619489c9c042c835af36caaf450d6d47869dc5f3de037d4eca658",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/kai.glb",
+      "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "unchangedFromHEAD": true
+    }
+  ],
+  "sources": [
+    {
+      "file": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+      "sha256": "ac1de09baa32cb07c7dc94ad4f6ca03213be8b963f78e0cfcb26fb71071143d8",
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "inverseBindExact": true,
+      "geometricTopologyAndWindingPreserved": true,
+      "matchedSkinWeightsExact": true,
+      "maxBindPositionErrorMeters": 0,
+      "vertexOrderMayDiffer": true
+    },
+    {
+      "file": "05-Assets/prototype-3d/review/kai-unit-k/run-v1/Unit-K-Run.glb",
+      "sha256": "9ea93e33609f00867ca4be78d0e88f220ac32440687afa684be35db549732283",
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "inverseBindExact": true,
+      "geometricTopologyAndWindingPreserved": true,
+      "matchedSkinWeightsExact": true,
+      "maxBindPositionErrorMeters": 0,
+      "vertexOrderMayDiffer": true
+    },
+    {
+      "file": "05-Assets/prototype-3d/review/kai-unit-k/jump-v1/Unit-K-Jump.glb",
+      "sha256": "e8284dc200fd43089a17a1a9ff7c1a096195097a6c92a0605807ebdfe1587612",
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "inverseBindExact": true,
+      "geometricTopologyAndWindingPreserved": true,
+      "matchedSkinWeightsExact": true,
+      "maxBindPositionErrorMeters": 0,
+      "vertexOrderMayDiffer": true
+    },
+    {
+      "file": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "sha256": "2e770ef4929e6868532d526e7a3cb29da106acd6ebf5ea9ecc540e2c8e5f1473",
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "inverseBindExact": true,
+      "geometricTopologyAndWindingPreserved": true,
+      "matchedSkinWeightsExact": true,
+      "maxBindPositionErrorMeters": 0,
+      "vertexOrderMayDiffer": true
+    },
+    {
+      "file": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "sha256": "06f0164be17619489c9c042c835af36caaf450d6d47869dc5f3de037d4eca658",
+      "joints": [
+        "Pelvis",
+        "Spine",
+        "Helmet",
+        "Arm.R",
+        "Forearm.R",
+        "Arm.L",
+        "Forearm.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L"
+      ],
+      "inverseBindExact": true,
+      "geometricTopologyAndWindingPreserved": true,
+      "matchedSkinWeightsExact": true,
+      "maxBindPositionErrorMeters": 0,
+      "vertexOrderMayDiffer": true
+    }
+  ],
+  "clips": [
+    {
+      "name": "Pose_Check",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+      "duration": 1.5,
+      "channels": 39,
+      "rawSamplerBytesAndInterpolationExact": true,
+      "samples": 73,
+      "vertexComparisons": 498736,
+      "maxVertexErrorMeters": 0,
+      "maxSocketErrorMeters": 0,
+      "maxSocketAxisVectorError": 0
+    },
+    {
+      "name": "Run",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/run-v1/Unit-K-Run.glb",
+      "duration": 0.6000000238418579,
+      "channels": 39,
+      "rawSamplerBytesAndInterpolationExact": true,
+      "samples": 73,
+      "vertexComparisons": 498736,
+      "maxVertexErrorMeters": 0,
+      "maxSocketErrorMeters": 3.331999832887593e-8,
+      "maxSocketAxisVectorError": 3.7680727981486266e-8
+    },
+    {
+      "name": "Jump",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/jump-v1/Unit-K-Jump.glb",
+      "duration": 0.23333333432674408,
+      "channels": 39,
+      "rawSamplerBytesAndInterpolationExact": true,
+      "samples": 29,
+      "vertexComparisons": 198128,
+      "maxVertexErrorMeters": 0,
+      "maxSocketErrorMeters": 3.332000010087755e-8,
+      "maxSocketAxisVectorError": 3.768072207555866e-8
+    },
+    {
+      "name": "Dash",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "duration": 0.20000000298023224,
+      "channels": 39,
+      "rawSamplerBytesAndInterpolationExact": true,
+      "samples": 25,
+      "vertexComparisons": 170800,
+      "maxVertexErrorMeters": 0,
+      "maxSocketErrorMeters": 0,
+      "maxSocketAxisVectorError": 0
+    },
+    {
+      "name": "DashToIdle",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "duration": 0.2666666805744171,
+      "channels": 39,
+      "rawSamplerBytesAndInterpolationExact": true,
+      "samples": 33,
+      "vertexComparisons": 225456,
+      "maxVertexErrorMeters": 0,
+      "maxSocketErrorMeters": 0,
+      "maxSocketAxisVectorError": 0
+    },
+    {
+      "name": "Idle",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/dash-v1/Unit-K-Dash.glb",
+      "duration": 1.2000000476837158,
+      "channels": 39,
+      "rawSamplerBytesAndInterpolationExact": true,
+      "samples": 145,
+      "vertexComparisons": 990640,
+      "maxVertexErrorMeters": 0,
+      "maxSocketErrorMeters": 0,
+      "maxSocketAxisVectorError": 0
+    },
+    {
+      "name": "DashToFall",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "duration": 0.21666666865348816,
+      "channels": 39,
+      "rawSamplerBytesAndInterpolationExact": true,
+      "samples": 27,
+      "vertexComparisons": 184464,
+      "maxVertexErrorMeters": 0,
+      "maxSocketErrorMeters": 3.331999523678936e-8,
+      "maxSocketAxisVectorError": 3.768073013832613e-8
+    },
+    {
+      "name": "AirLand",
+      "source": "05-Assets/prototype-3d/review/kai-unit-k/air-v1/Unit-K-Air.glb",
+      "duration": 0.30000001192092896,
+      "channels": 39,
+      "rawSamplerBytesAndInterpolationExact": true,
+      "samples": 37,
+      "vertexComparisons": 252784,
+      "maxVertexErrorMeters": 0,
+      "maxSocketErrorMeters": 3.332000010087755e-8,
+      "maxSocketAxisVectorError": 3.768072531872606e-8
+    }
+  ],
+  "totalSamples": 442,
+  "totalVertexComparisons": 3019744,
+  "missingRuntimeClips": [
+    "Fall",
+    "Land",
+    "Shoot"
+  ],
+  "limitations": [
+    "No retarget or newly authored motion",
+    "No Tripo result",
+    "Loop, transition, foot-contact and gameplay acceptance are separate",
+    "No runtime model or source asset modified"
+  ]
+}

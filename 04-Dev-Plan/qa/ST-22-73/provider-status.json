@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-11T03:58:33.480493+00:00",
+  "catalogExitCode": 7,
+  "catalogError": "curl: (7) Failed to connect to 127.0.0.1 port 43110 after 0 ms: Could not connect to server",
+  "tripoLoginCreditsJobs": "NOT_VERIFIED",
+  "publicMcp": "NOT_REACTIVATED_AFTER_PRIOR_APP_START_ERROR",
+  "generationSubmitted": false,
+  "purchaseMade": false,
+  "agentReview": "New independent reviewer accepted task; no balance/refill queried, provider credits remain separate"
+}

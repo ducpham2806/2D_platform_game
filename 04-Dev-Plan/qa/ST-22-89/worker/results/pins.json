@@ -1,0 +1,29 @@
+{
+  "baseCommit": "be2e7d93a61a36c058b9229d3fd7ad86e6b30e5c",
+  "predeclarationCommit": "8d5d068271dabcf26947f764cc6ae083fe991b99",
+  "codeAndSettingsSha256": {
+    "run.py": "bd26727272649a3b1040907f634617e44a4cf5f539cf33a78a0a61686c7d0631",
+    "patch.py": "d3e054d29943e9f5f8a916ef2225e13befb81d8fb95f28a7010f67206a0419cf",
+    "04-Dev-Plan/qa/ST-22-88/worker/export_bpy.py": "c68869b44de5191dd80464f517f475c739e7a5a909ed2b0bc63792dad650b07b",
+    "04-Dev-Plan/qa/ST-22-88/worker/native.mjs": "93f23bb64880c1d6a5bf21f415d0074d0750c7df5f0702728666273906d2df92",
+    "04-Dev-Plan/qa/ST-22-88/worker/pipeline.py": "f756374181e59d4008a291308780004c07489fec63183ea1c56dbf3fa8f477f7",
+    "04-Dev-Plan/qa/ST-22-88/worker/settings.json": "f80f54c3c2d6e3e0af2658bec6baaaf22dbdb7be6ae02c041e1b6245030e89e5"
+  },
+  "sourceSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "candidateSha256": "6134a5ea96409051258977dab243c29a1d17f698e96eb3addf56df3256f12f5d",
+  "blender": "4.3.2",
+  "exporter": [
+    4,
+    3,
+    47
+  ],
+  "embeddedPython": "3.13.5",
+  "orchestratorPython": "3.12.14",
+  "node": "v24.22.3",
+  "three": "170",
+  "shared88MeasurementHelpersUnmodified": true,
+  "budgetsSeconds": {
+    "backend": 180,
+    "overall": 540
+  }
+}

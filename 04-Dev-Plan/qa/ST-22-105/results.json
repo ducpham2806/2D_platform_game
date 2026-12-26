@@ -1,0 +1,246 @@
+{
+  "three": "170",
+  "draft": "aa68df68e2269f8790767116ae1cfdee1645e548798c3c5a4f64633fa5bd572d",
+  "clips": [
+    {
+      "name": "Idle",
+      "endpoint": {
+        "vertexMm": 0,
+        "muzzleMm": 0
+      },
+      "exact": 3,
+      "halfStep": 3,
+      "angular": [
+        {
+          "track": "Spine.quaternion",
+          "radPerSec": 0.010034759829664511
+        },
+        {
+          "track": "ArmL.quaternion",
+          "radPerSec": 0.007264955367629595
+        },
+        {
+          "track": "Helmet.quaternion",
+          "radPerSec": 0.007027049220513107
+        },
+        {
+          "track": "ForearmR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ArmR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ForearmL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "FootR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ShinR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ThighR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "FootL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ShinL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ThighL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "Pelvis.quaternion",
+          "radPerSec": 0
+        }
+      ],
+      "velocity": [
+        {
+          "hz": 480,
+          "vertexMmPerSec": 7.147886326651226,
+          "muzzleMmPerSec": 2.4799351180691716
+        },
+        {
+          "hz": 960,
+          "vertexMmPerSec": 7.132471367106324,
+          "muzzleMmPerSec": 2.4799351179477513
+        },
+        {
+          "hz": 1920,
+          "vertexMmPerSec": 7.102639322818264,
+          "muzzleMmPerSec": 2.479935118138769
+        }
+      ]
+    },
+    {
+      "name": "Run",
+      "endpoint": {
+        "vertexMm": 0.00029954204151343784,
+        "muzzleMm": 0.000199531879802651
+      },
+      "exact": 3,
+      "halfStep": 3,
+      "angular": [
+        {
+          "track": "ShinR.quaternion",
+          "radPerSec": 24.911295295135005
+        },
+        {
+          "track": "FootR.quaternion",
+          "radPerSec": 13.507935311319805
+        },
+        {
+          "track": "ThighR.quaternion",
+          "radPerSec": 12.836274917951387
+        },
+        {
+          "track": "ShinL.quaternion",
+          "radPerSec": 9.991817175891864
+        },
+        {
+          "track": "FootL.quaternion",
+          "radPerSec": 7.627242189558126
+        },
+        {
+          "track": "ThighL.quaternion",
+          "radPerSec": 3.937383190725842
+        },
+        {
+          "track": "ArmL.quaternion",
+          "radPerSec": 0.9545748247558704
+        },
+        {
+          "track": "ArmR.quaternion",
+          "radPerSec": 0.604535895217523
+        },
+        {
+          "track": "Spine.quaternion",
+          "radPerSec": 0.35001367282155316
+        },
+        {
+          "track": "ForearmL.quaternion",
+          "radPerSec": 0.3181912941132216
+        },
+        {
+          "track": "Pelvis.quaternion",
+          "radPerSec": 0.19092668837906898
+        },
+        {
+          "track": "ForearmR.quaternion",
+          "radPerSec": 0.19088729054806455
+        },
+        {
+          "track": "Helmet.quaternion",
+          "radPerSec": 0.15910824851625946
+        }
+      ],
+      "velocity": [
+        {
+          "hz": 480,
+          "vertexMmPerSec": 4686.096571816412,
+          "muzzleMmPerSec": 1648.1497426596384
+        },
+        {
+          "hz": 960,
+          "vertexMmPerSec": 4685.379660408985,
+          "muzzleMmPerSec": 1648.1532131155243
+        },
+        {
+          "hz": 1920,
+          "vertexMmPerSec": 4685.185231814724,
+          "muzzleMmPerSec": 1648.160328674837
+        }
+      ]
+    },
+    {
+      "name": "Fall",
+      "endpoint": {
+        "vertexMm": 0.00007811466717675658,
+        "muzzleMm": 0.000015506326588035234
+      },
+      "exact": 3,
+      "halfStep": 3,
+      "angular": [
+        {
+          "track": "Helmet.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ForearmR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ArmR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ForearmL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ArmL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "Spine.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "FootR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ShinR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ThighR.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "FootL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ShinL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "ThighL.quaternion",
+          "radPerSec": 0
+        },
+        {
+          "track": "Pelvis.quaternion",
+          "radPerSec": 0
+        }
+      ],
+      "velocity": [
+        {
+          "hz": 480,
+          "vertexMmPerSec": 0.057156737739766664,
+          "muzzleMmPerSec": 0.011934652321066427
+        },
+        {
+          "hz": 960,
+          "vertexMmPerSec": 0.11270480010453263,
+          "muzzleMmPerSec": 0.022464034644746146
+        },
+        {
+          "hz": 1920,
+          "vertexMmPerSec": 0.22502495009628617,
+          "muzzleMmPerSec": 0.044690114841690796
+        }
+      ]
+    }
+  ]
+}

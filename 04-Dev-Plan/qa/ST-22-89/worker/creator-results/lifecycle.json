@@ -1,0 +1,10 @@
+{
+  "mode": "CREATE",
+  "exclusiveCandidateFileWrites": 1,
+  "exportCalls": 0,
+  "sourceBlendSaves": 0,
+  "sourceReadonlyBpyCaptures": 1,
+  "freshNativeRigs": 90,
+  "rawStreamsExternal": true,
+  "independentReview": "NOT_VERIFIED"
+}

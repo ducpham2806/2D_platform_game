@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "method": "Fresh output regenerated with the checked-in builder after output-root guard was tightened.",
+  "derivativeSha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f",
+  "sourceSha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "runtimeKaiSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+  "outputGuards": [
+    {
+      "output": "/workspace/work/2D_platform_game",
+      "rejectedBeforeWrite": true
+    },
+    {
+      "output": "/workspace/work/2D_platform_game/work-forbidden-output",
+      "rejectedBeforeWrite": true
+    }
+  ]
+}

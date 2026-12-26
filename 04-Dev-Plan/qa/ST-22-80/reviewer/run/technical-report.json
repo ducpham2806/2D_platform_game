@@ -1,0 +1,694 @@
+{
+  "schema": "ST79_INDEPENDENT_DCC_TECHNICAL_REVIEW_V1",
+  "status": "PASS_FINITE_SAVED_IMPORTED_DRAFT_HANDOFF",
+  "technicalPassGroups": 18,
+  "needsWorkGroups": 0,
+  "productDefectsInReviewedScope": 0,
+  "groups": [
+    {
+      "id": "T01",
+      "status": "PASS",
+      "detail": "13-file closed packet, manifest and SHA256SUMS verified; original GLB and script/tool pins verified"
+    },
+    {
+      "id": "T02",
+      "status": "PASS",
+      "detail": "Blender4.3.2 and bundled glTF importer4.3.47; Three0.170.0 project, no runtime change"
+    },
+    {
+      "id": "T03",
+      "status": "PASS",
+      "detail": "Raw GLB decoded independently:1mesh/6primitives/6832vertices/3626triangles/13joints/6materials"
+    },
+    {
+      "id": "T04",
+      "status": "PASS",
+      "detail": "Saved editable local mesh/deform armature/material slots/skin groups and armature modifier present"
+    },
+    {
+      "id": "T05",
+      "status": "PASS",
+      "detail": "Linked42vertex/80triangle Icosphere is custom shape for13bones, hidden glTF_not_exported helper, separate from model"
+    },
+    {
+      "id": "T06",
+      "status": "PASS",
+      "detail": "Two review cameras isolated from imported model; saved fullbody camera and original Workbench configuration retained"
+    },
+    {
+      "id": "T07",
+      "status": "PASS",
+      "detail": "All11 raw source clips map to saved actions,130component Fcurves each;24fps ranges agree within2e-6frame"
+    },
+    {
+      "id": "T08",
+      "status": "PASS",
+      "detail": "Raw GLB extras and sampler interpolation independently decoded and equal action metadata/Worker inventory; no curve/event parity claim"
+    },
+    {
+      "id": "T09",
+      "status": "PASS",
+      "detail": "All actions persist with fake users and one muted NLA track each; strip1/action0 timing offset recorded"
+    },
+    {
+      "id": "T10",
+      "status": "PASS",
+      "detail": "Saved opening frame0/no active action/all NLA muted/identity matrix_basis; imported reference display only"
+    },
+    {
+      "id": "T11",
+      "status": "PASS",
+      "detail": "Muzzle Empty retains Forearm.R bone attachment; local aim equivalence is outside this finite check"
+    },
+    {
+      "id": "T12",
+      "status": "PASS",
+      "detail": "Independent6832ordinal static coordinate comparison measured1.5422701835632324e-6m maximum component residual;10um post-measurement diagnostic only"
+    },
+    {
+      "id": "T13",
+      "status": "PASS",
+      "detail": "In-memory Run midpoint and Dash endpoint independently evaluate finite changed rig matrices and6832vertex geometry"
+    },
+    {
+      "id": "T14",
+      "status": "PASS",
+      "detail": "Clear action/reset matrix_basis/frame0 restores identical evaluated reference geometry/bones/Muzzle in RAM; no save"
+    },
+    {
+      "id": "T15",
+      "status": "PASS",
+      "detail": "Fresh fullbody1280x800 render completed from saved camera/config after exact reference reset; all6832points inside camera"
+    },
+    {
+      "id": "T16",
+      "status": "PASS",
+      "detail": "Portable Worker inspector rerun in another fresh Blender process exits0 and reproduces frozen reopen-report byte-for-byte"
+    },
+    {
+      "id": "T17",
+      "status": "PASS",
+      "detail": "All6 Worker guard cases independently reject before output writes; temporary fixtures removed"
+    },
+    {
+      "id": "T18",
+      "status": "PASS",
+      "detail": "README links exist including mutable QA79 root document; source/packet closed inventory unchanged and no __pycache__ after both inspectors/render/smokes"
+    }
+  ],
+  "sourceInventory": {
+    "meshRecords": 1,
+    "primitives": 6,
+    "vertices": 6832,
+    "triangles": 3626,
+    "skinJoints": [
+      "Pelvis",
+      "Spine",
+      "Helmet",
+      "Arm.R",
+      "Forearm.R",
+      "Arm.L",
+      "Forearm.L",
+      "Thigh.R",
+      "Shin.R",
+      "Foot.R",
+      "Thigh.L",
+      "Shin.L",
+      "Foot.L"
+    ],
+    "materials": 6,
+    "images": 0,
+    "textures": 0
+  },
+  "clips": [
+    {
+      "sourceClip": "Pose_Check",
+      "action": "Pose_Check_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 1.5,
+      "sourceDurationSeconds": 1.5,
+      "sourceInterpolation": [
+        "CUBICSPLINE",
+        "LINEAR",
+        "STEP"
+      ],
+      "sourceExtras": {},
+      "actionFrameRange": [
+        0.0,
+        36.0
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "BEZIER": 2172,
+        "CONSTANT": 164,
+        "LINEAR": 1332
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "Run",
+      "action": "Run_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.6000000238418579,
+      "sourceDurationSeconds": 0.6000000238418579,
+      "sourceInterpolation": [
+        "LINEAR",
+        "STEP"
+      ],
+      "sourceExtras": {},
+      "actionFrameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "CONSTANT": 150,
+        "LINEAR": 2035
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "Jump",
+      "action": "Jump_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.23333333432674408,
+      "sourceDurationSeconds": 0.23333333432674408,
+      "sourceInterpolation": [
+        "CUBICSPLINE",
+        "LINEAR",
+        "STEP"
+      ],
+      "sourceExtras": {},
+      "actionFrameRange": [
+        0.0,
+        5.599999904632568
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "BEZIER": 348,
+        "CONSTANT": 156,
+        "LINEAR": 600
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "Dash",
+      "action": "Dash_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.20000000298023224,
+      "sourceDurationSeconds": 0.20000000298023224,
+      "sourceInterpolation": [
+        "LINEAR",
+        "STEP"
+      ],
+      "sourceExtras": {},
+      "actionFrameRange": [
+        0.0,
+        4.800000190734863
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "CONSTANT": 150,
+        "LINEAR": 715
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "DashToIdle",
+      "action": "DashToIdle_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.2666666805744171,
+      "sourceDurationSeconds": 0.2666666805744171,
+      "sourceInterpolation": [
+        "LINEAR",
+        "STEP"
+      ],
+      "sourceExtras": {},
+      "actionFrameRange": [
+        0.0,
+        6.40000057220459
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "CONSTANT": 150,
+        "LINEAR": 935
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "Idle",
+      "action": "Idle_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 1.2000000476837158,
+      "sourceDurationSeconds": 1.2000000476837158,
+      "sourceInterpolation": [
+        "LINEAR",
+        "STEP"
+      ],
+      "sourceExtras": {},
+      "actionFrameRange": [
+        0.0,
+        28.80000114440918
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "CONSTANT": 236,
+        "LINEAR": 876
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "DashToFall",
+      "action": "DashToFall_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.21666666865348816,
+      "sourceDurationSeconds": 0.21666666865348816,
+      "sourceInterpolation": [
+        "LINEAR",
+        "STEP"
+      ],
+      "sourceExtras": {},
+      "actionFrameRange": [
+        0.0,
+        5.199999809265137
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "CONSTANT": 150,
+        "LINEAR": 770
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "AirLand",
+      "action": "AirLand_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.30000001192092896,
+      "sourceDurationSeconds": 0.30000001192092896,
+      "sourceInterpolation": [
+        "LINEAR",
+        "STEP"
+      ],
+      "sourceExtras": {},
+      "actionFrameRange": [
+        0.0,
+        7.200000286102295
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "CONSTANT": 150,
+        "LINEAR": 1045
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "Shoot",
+      "action": "Shoot_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.6000000238418579,
+      "sourceDurationSeconds": 0.6000000238418579,
+      "sourceInterpolation": [
+        "CUBICSPLINE",
+        "STEP"
+      ],
+      "sourceExtras": {
+        "reviewOnly": true,
+        "referencePose": "Idle t=0",
+        "fireTimeSeconds": 0.18,
+        "aimWindowSeconds": [
+          0.13,
+          0.38
+        ],
+        "flashWindowSeconds": [
+          0.18,
+          0.38
+        ],
+        "recoilPeakSeconds": 0.25,
+        "durationSeconds": 0.6,
+        "eventPurpose": "Art-preview only; not gameplay pacing or accepted combat timing",
+        "movingJoints": [
+          "Arm.R",
+          "Forearm.R"
+        ]
+      },
+      "actionFrameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "BEZIER": 64,
+        "CONSTANT": 244
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "Fall",
+      "action": "Fall_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.800000011920929,
+      "sourceDurationSeconds": 0.800000011920929,
+      "sourceInterpolation": [
+        "CUBICSPLINE",
+        "STEP"
+      ],
+      "sourceExtras": {
+        "reviewOnly": true,
+        "referenceClip": "Jump",
+        "referenceTimeSeconds": 0.23333333432674408,
+        "nominalDurationSeconds": 0.8,
+        "rootMode": "fixed",
+        "gravity": "none baked; controller responsibility",
+        "movingJoints": [
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Arm.R",
+          "Arm.L"
+        ],
+        "loop": "one periodic airborne flex/brace; no foot planting",
+        "landStillMissing": true
+      },
+      "actionFrameRange": [
+        0.0,
+        19.200000762939453
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "BEZIER": 544,
+        "CONSTANT": 196
+      },
+      "fakeUser": true
+    },
+    {
+      "sourceClip": "Land",
+      "action": "Land_Unit-K Rig",
+      "sourceChannels": 39,
+      "sourceStartSeconds": 0.0,
+      "sourceEndSeconds": 0.6000000238418579,
+      "sourceDurationSeconds": 0.6000000238418579,
+      "sourceInterpolation": [
+        "CUBICSPLINE"
+      ],
+      "sourceExtras": {
+        "reviewOnly": true,
+        "study": "Replace only sourceLand: airborne recenter followed by fixed Idle-foot target phase; no contact/controller acceptance",
+        "replacesSourceClip": "Land",
+        "plantTimeSeconds": 0.30000001192092896,
+        "nominalPlantTimeSeconds": 0.3,
+        "nominalDurationSeconds": 0.6,
+        "keyCount": 129,
+        "rootMode": "identity asset scene/root; Pelvis local cushion -25mm sin^4",
+        "worldGravity": "none baked",
+        "footTargets": "Beforeplant quintic recenter plusclearance; at/postplant constant Idle0 ankleXYZ/worldfootq targets",
+        "requiredClipNamesPresent": [
+          "Idle",
+          "Run",
+          "Jump",
+          "Fall",
+          "Land",
+          "Dash",
+          "Shoot"
+        ]
+      },
+      "actionFrameRange": [
+        0.0,
+        14.40000057220459
+      ],
+      "fcurves": 130,
+      "blenderKeyInterpolationCounts": {
+        "BEZIER": 16770
+      },
+      "fakeUser": true
+    }
+  ],
+  "nla": [
+    {
+      "name": "Land",
+      "muted": true,
+      "action": "Land_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        15.40000057220459
+      ],
+      "actionFrames": [
+        0.0,
+        14.40000057220459
+      ]
+    },
+    {
+      "name": "Fall",
+      "muted": true,
+      "action": "Fall_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        20.200000762939453
+      ],
+      "actionFrames": [
+        0.0,
+        19.200000762939453
+      ]
+    },
+    {
+      "name": "Shoot",
+      "muted": true,
+      "action": "Shoot_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        15.40000057220459
+      ],
+      "actionFrames": [
+        0.0,
+        14.40000057220459
+      ]
+    },
+    {
+      "name": "AirLand",
+      "muted": true,
+      "action": "AirLand_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        8.200000762939453
+      ],
+      "actionFrames": [
+        0.0,
+        7.200000286102295
+      ]
+    },
+    {
+      "name": "DashToFall",
+      "muted": true,
+      "action": "DashToFall_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        6.199999809265137
+      ],
+      "actionFrames": [
+        0.0,
+        5.199999809265137
+      ]
+    },
+    {
+      "name": "Idle",
+      "muted": true,
+      "action": "Idle_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        29.80000114440918
+      ],
+      "actionFrames": [
+        0.0,
+        28.80000114440918
+      ]
+    },
+    {
+      "name": "DashToIdle",
+      "muted": true,
+      "action": "DashToIdle_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        7.40000057220459
+      ],
+      "actionFrames": [
+        0.0,
+        6.40000057220459
+      ]
+    },
+    {
+      "name": "Dash",
+      "muted": true,
+      "action": "Dash_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        5.800000190734863
+      ],
+      "actionFrames": [
+        0.0,
+        4.800000190734863
+      ]
+    },
+    {
+      "name": "Jump",
+      "muted": true,
+      "action": "Jump_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        6.599999904632568
+      ],
+      "actionFrames": [
+        0.0,
+        5.599999904632568
+      ]
+    },
+    {
+      "name": "Run",
+      "muted": true,
+      "action": "Run_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        15.40000057220459
+      ],
+      "actionFrames": [
+        0.0,
+        14.40000057220459
+      ]
+    },
+    {
+      "name": "Pose_Check",
+      "muted": true,
+      "action": "Pose_Check_Unit-K Rig",
+      "stripFrames": [
+        1.0,
+        37.0
+      ],
+      "actionFrames": [
+        0.0,
+        36.0
+      ]
+    }
+  ],
+  "render": {
+    "bytes": 1026444,
+    "sha256": "bbbaa57765c57818b190486ede0c57afec6d37e27990bc7efc6482c77059e31c",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "camera": "DRAFT Front - imported reference",
+    "configuration": {
+      "engine": "BLENDER_WORKBENCH",
+      "resolution": [
+        1280,
+        800,
+        100
+      ],
+      "lighting": "STUDIO",
+      "studioLight": "paint.sl",
+      "colorType": "MATERIAL",
+      "viewTransform": "Standard",
+      "camera": "DRAFT Front - imported reference"
+    },
+    "modelVerticesInsideSavedCamera": 6832,
+    "sameAsFrozenFrontPng": false,
+    "frustumIsOcclusionProof": false,
+    "gpuOrPerformanceVerified": false
+  },
+  "workerInspector": {
+    "freshProcessExitCode": 0,
+    "reportByteIdentical": true,
+    "observedEglBadMatchLines": 0
+  },
+  "guards": [
+    {
+      "case": "existing-output",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Fresh output required"
+    },
+    {
+      "case": "repo-contained-output",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Fresh external output required"
+    },
+    {
+      "case": "repo-dotdot-alias",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Fresh external output required"
+    },
+    {
+      "case": "filesystem-root",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Fresh external output required"
+    },
+    {
+      "case": "symlink-ancestor",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "No symlink output or ancestors"
+    },
+    {
+      "case": "bad-source-pin",
+      "status": "PASS_REJECTED_BEFORE_WRITE",
+      "reason": "Pinned source GLB mismatch"
+    }
+  ],
+  "readmeLinks": [
+    {
+      "target": "../../../../../04-Dev-Plan/qa/ST-22-79/README.md",
+      "exists": true,
+      "mutableRootDocumentNotPinned": true
+    },
+    {
+      "target": "renders/reference-front-DRAFT.png",
+      "exists": true,
+      "mutableRootDocumentNotPinned": false
+    },
+    {
+      "target": "renders/reference-left-hand-DRAFT.png",
+      "exists": true,
+      "mutableRootDocumentNotPinned": false
+    },
+    {
+      "target": "DELIVERABLES.json",
+      "exists": true,
+      "mutableRootDocumentNotPinned": false
+    },
+    {
+      "target": "SHA256SUMS",
+      "exists": true,
+      "mutableRootDocumentNotPinned": false
+    }
+  ],
+  "preservation": {
+    "sourceUnchanged": true,
+    "packetInventoryHashesUnchanged": true,
+    "blendUnchanged": true,
+    "noBytecodeCacheInPacket": true,
+    "noBlendSaved": true
+  },
+  "notVerified": [
+    "Original authoring history/control rig reconstruction",
+    "Anatomical neutral/T-pose/bind pose",
+    "Full animation curves/events, C0/C1/contact/aim or PBR/GLB roundtrip parity",
+    "Concept fidelity/anatomy/topology/skin quality and art approval",
+    "Runtime/asset gate promotion, device performance",
+    "Human/model/profile/G1 approval"
+  ],
+  "visualObservationStatus": "DRAFT_REQUIRES_IMAGE_REVIEW_RECEIPT",
+  "humanApprovals": 0,
+  "modelApprovals": 0,
+  "profileApprovals": 0,
+  "g1Approvals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

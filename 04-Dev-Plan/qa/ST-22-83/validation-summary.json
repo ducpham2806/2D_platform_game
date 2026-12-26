@@ -1,0 +1,79 @@
+{
+  "story": "ST-22-83",
+  "status": "PASS_ONE_CASE_JOINT_AFFINE_DIAGNOSTIC_ART_DRAFT",
+  "baseCommit": "938ae68a36d8596ec9fc67b93319ba68343c0236",
+  "predeclarationCommit": "d5a8477331e71d3bd2f656e50c33e99e67ab7318",
+  "planImmutable": true,
+  "methodReviewer": "joint_method_reviewer83",
+  "methodStatus": "PLAN_ONLY_READY_WITH_REQUIREMENTS",
+  "methodShaList": "6699b639cfce26ac0ea866807bde335b7873c5fd6c3ab97c982c5e6f961abbf1",
+  "workerShaList": "7b982f8a3dc0f1a8c478a8d3c1ab689c9f84f39e1d62b7c59a24b7f34328c8ee",
+  "workerFiles": 13,
+  "workerBytes": 268956,
+  "freshRuntimeReviewer": "joint_runtime_reviewer83",
+  "reviewerShaList": "c13e38adb13017f9c457a6c0039e69e3933dfcd5bbadee094b55c311d1fe4e46",
+  "reviewerFiles": 15,
+  "reviewerBytes": 152956,
+  "completedIndependentRuntimeReviewers": 1,
+  "parentIsAdditionalIndependentReviewer": false,
+  "rowId": "Shoot::mid-02",
+  "seconds": 0.08823529879252116,
+  "jointRows": 13,
+  "rankingTops": {
+    "world_linearFrobenius": {
+      "joint": "Forearm.R",
+      "value": 0.09817414556743578,
+      "unit": "dimensionless"
+    },
+    "world_translationComponentNorm": {
+      "joint": "Forearm.R",
+      "value": 0.010934640711117329,
+      "unit": "world-space meters of normalized-frame origin residual"
+    },
+    "local_linearFrobenius": {
+      "joint": "Arm.R",
+      "value": 0.06287283377822016,
+      "unit": "dimensionless"
+    },
+    "local_translationComponentNorm": {
+      "joint": "Forearm.R",
+      "value": 2.1221686539997858e-07,
+      "unit": "native parent-coordinate source units (numerically meters before parent transform; not world displacement)"
+    }
+  },
+  "sourceAnglesOrTRSEquality": "NOT_MEASURED",
+  "quantitativeSourceCauseProved": false,
+  "referenceClosureIsByConstruction": true,
+  "pointAndClockControlsExactST82": true,
+  "parentStableWorkerReportsExact": 5,
+  "protectedOtherTrackedFiles": 3458,
+  "sourceModelAnimationVfxRuntimeChanged": false,
+  "canvas": {
+    "boards": 3,
+    "assets": 128,
+    "motionNodes": 198,
+    "addedQaFileNodes": 1,
+    "addedMediaAssets": 0
+  },
+  "currentImporterTangentDrop": "STATIC_BEHAVIOR_NOT_CAUSE_OR_HISTORICAL_PROOF",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchase": false,
+  "CI": "NOT_ASSERTED",
+  "next": "Test tangent-handling counterfactual for two CUBIC channels in scratch before source repair or candidate export.",
+  "game": {
+    "tests": 895,
+    "files": 78,
+    "lint": "PASS",
+    "format": "PASS",
+    "build": "PASS",
+    "assets": "PASS",
+    "docsWarnings": 0
+  },
+  "nativeOhMyGame": {
+    "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+    "project": "PASS",
+    "preview": "PASS",
+    "canvas": "PASS"
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "purpose": "Finite diagnostic plots only; no C1, art or G1 acceptance",
+  "inputs": {
+    "velocity-poses.csv.gz": "67705176522670e5702b248c2655ab37d525c9c6c09a472658f8c3098cac2525",
+    "velocity-metrics.csv.gz": "6992446c56dbf1f666dedf3c888c2a23710ac9489e567670a4437d9da434b44d"
+  },
+  "figures": [
+    {
+      "name": "muzzle-convergence",
+      "data": [
+        {
+          "seam": "default-cut-1",
+          "h_ms": [
+            4.166666666666667,
+            1.0416666666666667,
+            0.2604166666666667,
+            0.06510416666666667
+          ],
+          "actual_gap_mps": [
+            0.07503730270690208,
+            0.007953993645157285,
+            0.0005110955904259883,
+            3.216150985975833e-05
+          ],
+          "native_run_gap_mps": [
+            0.15941376648713307,
+            2.0233637664580377e-08,
+            3.1811166390785464e-10,
+            1.2294137965975345e-11
+          ],
+          "left_right_crossings_interleaved": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "pose_row_ids": [
+            [
+              "default-cut-1@0.004166666666666667:minus2",
+              "default-cut-1@0.004166666666666667:minus1",
+              "default-cut-1@0.004166666666666667:old-anchor",
+              "default-cut-1@0.004166666666666667:new-anchor",
+              "default-cut-1@0.004166666666666667:plus1",
+              "default-cut-1@0.004166666666666667:plus2"
+            ],
+            [
+              "default-cut-1@0.0010416666666666667:minus2",
+              "default-cut-1@0.0010416666666666667:minus1",
+              "default-cut-1@0.0010416666666666667:old-anchor",
+              "default-cut-1@0.0010416666666666667:new-anchor",
+              "default-cut-1@0.0010416666666666667:plus1",
+              "default-cut-1@0.0010416666666666667:plus2"
+            ],
+            [
+              "default-cut-1@0.00026041666666666666:minus2",
+              "default-cut-1@0.00026041666666666666:minus1",
+              "default-cut-1@0.00026041666666666666:old-anchor",
+              "default-cut-1@0.00026041666666666666:new-anchor",
+              "default-cut-1@0.00026041666666666666:plus1",
+              "default-cut-1@0.00026041666666666666:plus2"
+            ],
+            [
+              "default-cut-1@0.00006510416666666667:minus2",
+              "default-cut-1@0.00006510416666666667:minus1",
+              "default-cut-1@0.00006510416666666667:old-anchor",
+              "default-cut-1@0.00006510416666666667:new-anchor",
+              "default-cut-1@0.00006510416666666667:plus1",
+              "default-cut-1@0.00006510416666666667:plus2"
+            ]
+          ]
+        },
+        {
+          "seam": "early-cut-1",
+          "h_ms": [
+            4.166666666666667,
+            1.0416666666666667,
+            0.2604166666666667,
+            0.06510416666666667
+          ],
+          "actual_gap_mps": [
+            6.010253127080303,
+            5.674190880732735,
+            5.660592080362644,
+            5.659780803453577
+          ],
+          "native_run_gap_mps": [
+            0.10477240445363545,
+            6.391685341191442e-10,
+            1.226195850415734e-11,
+            1.5465693491492846e-11
+          ],
+          "left_right_crossings_interleaved": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "pose_row_ids": [
+            [
+              "early-cut-1@0.004166666666666667:minus2",
+              "early-cut-1@0.004166666666666667:minus1",
+              "early-cut-1@0.004166666666666667:old-anchor",
+              "early-cut-1@0.004166666666666667:new-anchor",
+              "early-cut-1@0.004166666666666667:plus1",
+              "early-cut-1@0.004166666666666667:plus2"
+            ],
+            [
+              "early-cut-1@0.0010416666666666667:minus2",
+              "early-cut-1@0.0010416666666666667:minus1",
+              "early-cut-1@0.0010416666666666667:old-anchor",
+              "early-cut-1@0.0010416666666666667:new-anchor",
+              "early-cut-1@0.0010416666666666667:plus1",
+              "early-cut-1@0.0010416666666666667:plus2"
+            ],
+            [
+              "early-cut-1@0.00026041666666666666:minus2",
+              "early-cut-1@0.00026041666666666666:minus1",
+              "early-cut-1@0.00026041666666666666:old-anchor",
+              "early-cut-1@0.00026041666666666666:new-anchor",
+              "early-cut-1@0.00026041666666666666:plus1",
+              "early-cut-1@0.00026041666666666666:plus2"
+            ],
+            [
+              "early-cut-1@0.00006510416666666667:minus2",
+              "early-cut-1@0.00006510416666666667:minus1",
+              "early-cut-1@0.00006510416666666667:old-anchor",
+              "early-cut-1@0.00006510416666666667:new-anchor",
+              "early-cut-1@0.00006510416666666667:plus1",
+              "early-cut-1@0.00006510416666666667:plus2"
+            ]
+          ]
+        },
+        {
+          "seam": "late-cut-1",
+          "h_ms": [
+            4.166666666666667,
+            1.0416666666666667,
+            0.2604166666666667,
+            0.06510416666666667
+          ],
+          "actual_gap_mps": [
+            3.006199910153286,
+            2.8898397905782955,
+            2.8863994877248396,
+            2.8861674870159093
+          ],
+          "native_run_gap_mps": [
+            0.14100262707573344,
+            2.0298742631578384e-08,
+            3.1599058753049163e-10,
+            1.370224141509328e-11
+          ],
+          "left_right_crossings_interleaved": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "pose_row_ids": [
+            [
+              "late-cut-1@0.004166666666666667:minus2",
+              "late-cut-1@0.004166666666666667:minus1",
+              "late-cut-1@0.004166666666666667:old-anchor",
+              "late-cut-1@0.004166666666666667:new-anchor",
+              "late-cut-1@0.004166666666666667:plus1",
+              "late-cut-1@0.004166666666666667:plus2"
+            ],
+            [
+              "late-cut-1@0.0010416666666666667:minus2",
+              "late-cut-1@0.0010416666666666667:minus1",
+              "late-cut-1@0.0010416666666666667:old-anchor",
+              "late-cut-1@0.0010416666666666667:new-anchor",
+              "late-cut-1@0.0010416666666666667:plus1",
+              "late-cut-1@0.0010416666666666667:plus2"
+            ],
+            [
+              "late-cut-1@0.00026041666666666666:minus2",
+              "late-cut-1@0.00026041666666666666:minus1",
+              "late-cut-1@0.00026041666666666666:old-anchor",
+              "late-cut-1@0.00026041666666666666:new-anchor",
+              "late-cut-1@0.00026041666666666666:plus1",
+              "late-cut-1@0.00026041666666666666:plus2"
+            ],
+            [
+              "late-cut-1@0.00006510416666666667:minus2",
+              "late-cut-1@0.00006510416666666667:minus1",
+              "late-cut-1@0.00006510416666666667:old-anchor",
+              "late-cut-1@0.00006510416666666667:new-anchor",
+              "late-cut-1@0.00006510416666666667:plus1",
+              "late-cut-1@0.00006510416666666667:plus2"
+            ]
+          ]
+        },
+        {
+          "seam": "recursive-cut-2",
+          "h_ms": [
+            4.166666666666667,
+            1.0416666666666667,
+            0.2604166666666667,
+            0.06510416666666667
+          ],
+          "actual_gap_mps": [
+            5.018498739056188,
+            4.9993076060424935,
+            5.002207716137299,
+            5.002395275965164
+          ],
+          "native_run_gap_mps": [
+            0.11524823078960542,
+            1.026134444059918e-09,
+            2.044504345993003e-11,
+            1.8534442908837483e-11
+          ],
+          "left_right_crossings_interleaved": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "pose_row_ids": [
+            [
+              "recursive-cut-2@0.004166666666666667:minus2",
+              "recursive-cut-2@0.004166666666666667:minus1",
+              "recursive-cut-2@0.004166666666666667:old-anchor",
+              "recursive-cut-2@0.004166666666666667:new-anchor",
+              "recursive-cut-2@0.004166666666666667:plus1",
+              "recursive-cut-2@0.004166666666666667:plus2"
+            ],
+            [
+              "recursive-cut-2@0.0010416666666666667:minus2",
+              "recursive-cut-2@0.0010416666666666667:minus1",
+              "recursive-cut-2@0.0010416666666666667:old-anchor",
+              "recursive-cut-2@0.0010416666666666667:new-anchor",
+              "recursive-cut-2@0.0010416666666666667:plus1",
+              "recursive-cut-2@0.0010416666666666667:plus2"
+            ],
+            [
+              "recursive-cut-2@0.00026041666666666666:minus2",
+              "recursive-cut-2@0.00026041666666666666:minus1",
+              "recursive-cut-2@0.00026041666666666666:old-anchor",
+              "recursive-cut-2@0.00026041666666666666:new-anchor",
+              "recursive-cut-2@0.00026041666666666666:plus1",
+              "recursive-cut-2@0.00026041666666666666:plus2"
+            ],
+            [
+              "recursive-cut-2@0.00006510416666666667:minus2",
+              "recursive-cut-2@0.00006510416666666667:minus1",
+              "recursive-cut-2@0.00006510416666666667:old-anchor",
+              "recursive-cut-2@0.00006510416666666667:new-anchor",
+              "recursive-cut-2@0.00006510416666666667:plus1",
+              "recursive-cut-2@0.00006510416666666667:plus2"
+            ]
+          ]
+        }
+      ],
+      "sha256": {
+        "png": "a42bf4a1c5d525ba64a73f8a94328db644f92d8e75f91c46b36ebe8b60f47f9c",
+        "svg": "e113182915474c4c488feadc794f60f1473c801edf67066ddd796e5e8bf7bf00"
+      }
+    },
+    {
+      "name": "arm-rate-gaps",
+      "data": [
+        {
+          "joint": "ArmR",
+          "seams": [
+            "default-cut-1",
+            "early-cut-1",
+            "late-cut-1",
+            "recursive-cut-2"
+          ],
+          "h_s": [
+            6.510416666666667e-05,
+            6.510416666666667e-05,
+            6.510416666666667e-05,
+            6.510416666666667e-05
+          ],
+          "gap_radps": [
+            4.8590965126052835e-05,
+            7.8656822512655244,
+            4.800820726535127,
+            5.869894026530323
+          ],
+          "pose_row_ids": [
+            [
+              "default-cut-1@0.00006510416666666667:minus2",
+              "default-cut-1@0.00006510416666666667:minus1",
+              "default-cut-1@0.00006510416666666667:old-anchor",
+              "default-cut-1@0.00006510416666666667:new-anchor",
+              "default-cut-1@0.00006510416666666667:plus1",
+              "default-cut-1@0.00006510416666666667:plus2"
+            ],
+            [
+              "early-cut-1@0.00006510416666666667:minus2",
+              "early-cut-1@0.00006510416666666667:minus1",
+              "early-cut-1@0.00006510416666666667:old-anchor",
+              "early-cut-1@0.00006510416666666667:new-anchor",
+              "early-cut-1@0.00006510416666666667:plus1",
+              "early-cut-1@0.00006510416666666667:plus2"
+            ],
+            [
+              "late-cut-1@0.00006510416666666667:minus2",
+              "late-cut-1@0.00006510416666666667:minus1",
+              "late-cut-1@0.00006510416666666667:old-anchor",
+              "late-cut-1@0.00006510416666666667:new-anchor",
+              "late-cut-1@0.00006510416666666667:plus1",
+              "late-cut-1@0.00006510416666666667:plus2"
+            ],
+            [
+              "recursive-cut-2@0.00006510416666666667:minus2",
+              "recursive-cut-2@0.00006510416666666667:minus1",
+              "recursive-cut-2@0.00006510416666666667:old-anchor",
+              "recursive-cut-2@0.00006510416666666667:new-anchor",
+              "recursive-cut-2@0.00006510416666666667:plus1",
+              "recursive-cut-2@0.00006510416666666667:plus2"
+            ]
+          ]
+        },
+        {
+          "joint": "ForearmR",
+          "seams": [
+            "default-cut-1",
+            "early-cut-1",
+            "late-cut-1",
+            "recursive-cut-2"
+          ],
+          "h_s": [
+            6.510416666666667e-05,
+            6.510416666666667e-05,
+            6.510416666666667e-05,
+            6.510416666666667e-05
+          ],
+          "gap_radps": [
+            1.3728240122950804e-05,
+            7.506626618463898,
+            4.52829022676016,
+            3.3754491969779283
+          ],
+          "pose_row_ids": [
+            [
+              "default-cut-1@0.00006510416666666667:minus2",
+              "default-cut-1@0.00006510416666666667:minus1",
+              "default-cut-1@0.00006510416666666667:old-anchor",
+              "default-cut-1@0.00006510416666666667:new-anchor",
+              "default-cut-1@0.00006510416666666667:plus1",
+              "default-cut-1@0.00006510416666666667:plus2"
+            ],
+            [
+              "early-cut-1@0.00006510416666666667:minus2",
+              "early-cut-1@0.00006510416666666667:minus1",
+              "early-cut-1@0.00006510416666666667:old-anchor",
+              "early-cut-1@0.00006510416666666667:new-anchor",
+              "early-cut-1@0.00006510416666666667:plus1",
+              "early-cut-1@0.00006510416666666667:plus2"
+            ],
+            [
+              "late-cut-1@0.00006510416666666667:minus2",
+              "late-cut-1@0.00006510416666666667:minus1",
+              "late-cut-1@0.00006510416666666667:old-anchor",
+              "late-cut-1@0.00006510416666666667:new-anchor",
+              "late-cut-1@0.00006510416666666667:plus1",
+              "late-cut-1@0.00006510416666666667:plus2"
+            ],
+            [
+              "recursive-cut-2@0.00006510416666666667:minus2",
+              "recursive-cut-2@0.00006510416666666667:minus1",
+              "recursive-cut-2@0.00006510416666666667:old-anchor",
+              "recursive-cut-2@0.00006510416666666667:new-anchor",
+              "recursive-cut-2@0.00006510416666666667:plus1",
+              "recursive-cut-2@0.00006510416666666667:plus2"
+            ]
+          ]
+        }
+      ],
+      "sha256": {
+        "png": "61d3a03e875d76252d6ce40387b6547f1669639edcb7a813cc5aa6e3601b2fb1",
+        "svg": "21ddfa02afb2566ee725d067a3c2793aaba05cf40071b55510179aa80d7b2d0f"
+      }
+    },
+    {
+      "name": "raw-branch-stencil",
+      "data": [
+        {
+          "axis": "x",
+          "side": "left",
+          "time_offset_ms": [
+            -8.333333333333359,
+            -4.166666666666652,
+            0.0
+          ],
+          "position_offset_mm": [
+            -7.549414543511879,
+            -4.066094518510699,
+            0.0
+          ],
+          "pose_row_ids": [
+            "recursive-cut-2@0.004166666666666667:minus2",
+            "recursive-cut-2@0.004166666666666667:minus1",
+            "recursive-cut-2@0.004166666666666667:old-anchor"
+          ]
+        },
+        {
+          "axis": "x",
+          "side": "right",
+          "time_offset_ms": [
+            0.0,
+            4.166666666666652,
+            8.333333333333359
+          ],
+          "position_offset_mm": [
+            0.0,
+            0.5437629389635212,
+            1.0542742177088171
+          ],
+          "pose_row_ids": [
+            "recursive-cut-2@0.004166666666666667:new-anchor",
+            "recursive-cut-2@0.004166666666666667:plus1",
+            "recursive-cut-2@0.004166666666666667:plus2"
+          ]
+        },
+        {
+          "axis": "y",
+          "side": "left",
+          "time_offset_ms": [
+            -8.333333333333359,
+            -4.166666666666652,
+            0.0
+          ],
+          "position_offset_mm": [
+            -27.00221965276228,
+            -14.563649975075421,
+            0.0
+          ],
+          "pose_row_ids": [
+            "recursive-cut-2@0.004166666666666667:minus2",
+            "recursive-cut-2@0.004166666666666667:minus1",
+            "recursive-cut-2@0.004166666666666667:old-anchor"
+          ]
+        },
+        {
+          "axis": "y",
+          "side": "right",
+          "time_offset_ms": [
+            0.0,
+            4.166666666666652,
+            8.333333333333359
+          ],
+          "position_offset_mm": [
+            0.0,
+            1.8209712282558632,
+            4.038015750498891
+          ],
+          "pose_row_ids": [
+            "recursive-cut-2@0.004166666666666667:new-anchor",
+            "recursive-cut-2@0.004166666666666667:plus1",
+            "recursive-cut-2@0.004166666666666667:plus2"
+          ]
+        },
+        {
+          "axis": "z",
+          "side": "left",
+          "time_offset_ms": [
+            -8.333333333333359,
+            -4.166666666666652,
+            0.0
+          ],
+          "position_offset_mm": [
+            -26.450066948005833,
+            -14.03370223749123,
+            0.0
+          ],
+          "pose_row_ids": [
+            "recursive-cut-2@0.004166666666666667:minus2",
+            "recursive-cut-2@0.004166666666666667:minus1",
+            "recursive-cut-2@0.004166666666666667:old-anchor"
+          ]
+        },
+        {
+          "axis": "z",
+          "side": "right",
+          "time_offset_ms": [
+            0.0,
+            4.166666666666652,
+            8.333333333333359
+          ],
+          "position_offset_mm": [
+            0.0,
+            -0.5917186131205177,
+            -1.9360905955558283
+          ],
+          "pose_row_ids": [
+            "recursive-cut-2@0.004166666666666667:new-anchor",
+            "recursive-cut-2@0.004166666666666667:plus1",
+            "recursive-cut-2@0.004166666666666667:plus2"
+          ]
+        }
+      ],
+      "sha256": {
+        "png": "41da8516a5f0d42f9e58a881670f6ec9e390a32ee5ffcf5ca9925e5281716a53",
+        "svg": "00909a2e497f9764b7ada848fd74d35d0b7d94ad592abf175781b1f386e97ad8"
+      }
+    }
+  ]
+}

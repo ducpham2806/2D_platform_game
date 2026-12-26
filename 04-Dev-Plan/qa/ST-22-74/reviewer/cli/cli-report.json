@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "supplementary frozen shared CLI exact report and gzip reproduction",
+      "status": "PASS"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "short-bridge-report.json",
+      "sha256": "99cc8cd4d2a19f5e06bf426176de88626e88b3816a44519525c4b5ed5ea5071b"
+    },
+    {
+      "name": "short-bridge-raw.csv.gz",
+      "sha256": "6da2e2da978219f1e427357ef0db9d6e76a9338cc5e7119270e77c433856fe2e"
+    }
+  ],
+  "limits": [
+    "Shares Worker CLI/helper/math/observer; independent results are in core-report.json"
+  ]
+}

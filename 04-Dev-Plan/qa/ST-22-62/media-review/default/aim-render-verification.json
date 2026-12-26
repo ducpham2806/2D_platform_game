@@ -1,0 +1,75 @@
+{
+  "status": "PASS_FINITE_RAW_AIM_GUIDE_AND_FROZEN_MOTION_RECEIPTS",
+  "case": "default",
+  "reportSha256": "3770a3d9e69908ff85180bef8a7c03a537996f99a943ce1824a4e1320069f093",
+  "frozenInputs": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/tapered-velocity-study/tapered-velocity-carry-player.mjs": "2968e4ae4a0faac258419ed85d6c6cd936ea814cc9dbababd3b8942a5e74e3a7",
+    "04-Dev-Plan/qa/ST-22-61/media-review/taper-carry-math.mjs": "abb3e2008f815328b7b7eb2eb848d6891dd1f0c9c4112cb6efe6d9fad3841114",
+    "04-Dev-Plan/qa/ST-22-56/media-review/gltf-audit-lib.mjs": "f51e37ab33ade516cfb88c3e079d3473cde9b8dc2a169883bcb377fa09615fb9",
+    "04-Dev-Plan/qa/ST-22-56/media-review/overlay-math.mjs": "bb029b0c94c8aae41efdcde9d798e2304a486787db9f77a9aadcb08843e05d21",
+    "04-Dev-Plan/qa/ST-22-56/media-review/blend-math.mjs": "be9d300063b822bb8b93a25da445ff445fe18ed2d400f19dc7991ee78ab43b61",
+    "04-Dev-Plan/qa/ST-22-56/media-review/retime-math.mjs": "380e108dfe3f6850f2d5fcd046ecc1f88bb0d78412cc07d0efff5dbd6fa20375"
+  },
+  "reference": "same-time selected incoming native pose; not oldC0 or a gameplay target",
+  "guideLengthM": 2,
+  "frames": 548,
+  "stills": 19,
+  "panelPoses": 1134,
+  "frozenExactTimePanelComparisons": 1134,
+  "maskedQuaternionSamples": 2268,
+  "actorStateChecks": 3402,
+  "maxRawActualMuzzleErrorM": 1.176809760750075e-10,
+  "maxRawNativeMuzzleErrorM": 1.176809760750075e-10,
+  "maxRawForwardComponentError": 2.23914442543105e-10,
+  "maxRawAngleErrorRad": 3.2529534621517087e-14,
+  "maxRecordedMetricRecomputationResidual": 1.1102230246251565e-16,
+  "maxRecordedTipErrorM": 0,
+  "maxRenderedFloat32EndpointErrorM": 1.26994546117353e-7,
+  "renderedGuideLineEndpoints": 4536,
+  "renderedTipMarkers": 2268,
+  "maxRawMaskedQuaternionComponentError": 1.8703982807011243e-10,
+  "counts": {
+    "bridge": 100,
+    "nonbridge": 1034,
+    "effectiveFlash": 166,
+    "nativeAim": 400
+  },
+  "maxima": {
+    "socketSeparationM": 0.5517732887035655,
+    "angleRadians": 0.9821131591771148,
+    "tipSeparationM": 2.4220835729566548
+  },
+  "witnesses": {
+    "socketSeparationM": {
+      "kind": "frame",
+      "index": 162,
+      "panel": 0,
+      "timeSeconds": 0.44166666666666665,
+      "mode": "velocity-carry",
+      "value": 0.5517732887035655
+    },
+    "angleRadians": {
+      "kind": "frame",
+      "index": 33,
+      "panel": 0,
+      "timeSeconds": 0.45000000000000007,
+      "mode": "velocity-carry",
+      "value": 0.9821131591771148
+    },
+    "tipSeparationM": {
+      "kind": "frame",
+      "index": 33,
+      "panel": 0,
+      "timeSeconds": 0.45000000000000007,
+      "mode": "velocity-carry",
+      "value": 2.4220835729566548
+    }
+  },
+  "limits": [
+    "Fixed-root, finite default/rapid guide preview only. Diagnostic length2m is not weapon range, target miss, projectile or hit result.",
+    "Native reference is same-time incoming native pose; neither guide is a target or the old pose-only C0 reference.",
+    "Frozen raw scalar interpolation and FK are independent of Worker and renderer. Source quaternion norms stay raw; comparison residuals are not an acceptance threshold.",
+    "Matching sampled native aim/fire and decoded images does not establish natural motion, universal C1/C2, collision/contact, gameplay cadence, runtime/performance or G1 acceptance."
+  ]
+}

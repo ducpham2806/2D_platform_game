@@ -1,0 +1,22 @@
+{
+  "status": "PASS_FROZEN_HISTORY_CONSISTENCY_ONLY",
+  "frozenHistorySha256": "47ab48989d80df323ab37acf1c6c568399fac2b422fe8a6e0c20a71ab3e0951f",
+  "buildCodePinsSha256": "e38816409d27967a0a980001fb45f559a0aafbebc8edee841d09beb630baff2b",
+  "createCLIOverallExitCodes": [
+    1,
+    1,
+    1
+  ],
+  "memoryCopyAttempts": 2,
+  "actualSuccessfulSaveAsCount": 1,
+  "builderAttempt3ExitCode": 0,
+  "attempt3ReopenExitCode": 1,
+  "finalReadonlyAttempt4ExitCode": 0,
+  "actualProducerCodeMatchesFinalForDeclaredBuilderFiles": true,
+  "onlyPostSaveCodeDifference": "One readonly transient=tmp alias in reopen_bpy.py; removing line reproduces at-build code pin.",
+  "originalInputsJSONSeparatelyArchived": false,
+  "reconstructedOriginalInputsJsonHashConsistent": true,
+  "builderRecipeOverallFinalRecreateStatus": "NOT_VERIFIED",
+  "reviewerInvokedBuilderOrSave": false,
+  "interpretation": "Receipt/code-pin consistency verified; reviewer did not witness historical execution or rerun create.py. Final create+reopen CLI was not rerun successfully. Reviewed artifact and fresh readonly evidence can independently pass bounded checks."
+}

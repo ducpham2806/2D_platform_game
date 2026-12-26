@@ -1,0 +1,1116 @@
+{
+  "source": "aa68df68e2269f8790767116ae1cfdee1645e548798c3c5a4f64633fa5bd572d",
+  "isolatedRates": {
+    "thigh": [
+      0.10008768683399291,
+      24.911296024188722
+    ],
+    "shin": [
+      12.836275092825733,
+      0.19424010634268446
+    ]
+  },
+  "rates": [
+    {
+      "before": 12.836275092825733,
+      "after": 0.10008768683399291,
+      "name": "ThighR",
+      "start": [
+        -6.128959119869409,
+        0.20944007705798492,
+        0.6448169793629828
+      ],
+      "end": [
+        6.525191138071912,
+        0.5111475518920383,
+        -1.4885859670421369
+      ],
+      "half": [
+        6.327075128970661,
+        0.15085373741702668,
+        -1.06670147320256
+      ]
+    },
+    {
+      "before": 24.911296024188722,
+      "after": 0.19424010634268446,
+      "name": "ShinR",
+      "start": [
+        24.792496150744974,
+        -0.5053148372141936,
+        -2.387011852540711
+      ],
+      "end": [
+        -0.005556633709202994,
+        -0.05249888838588868,
+        -0.05802727831852224
+      ],
+      "half": [
+        -12.39902639222709,
+        0.22640797441415245,
+        1.1644922871110945
+      ]
+    }
+  ],
+  "original": {
+    "minYmm": 0.019872900616290518,
+    "contacts": [
+      [
+        [
+          2300,
+          3715
+        ]
+      ],
+      [
+        [
+          0,
+          1411
+        ],
+        [
+          4604,
+          4608
+        ]
+      ]
+    ]
+  },
+  "variants": {
+    "both": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.37740767125715097
+    },
+    "locked": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0.07462576222124329
+    },
+    "zero": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 0
+    },
+    "thigh": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 1.2092282619651284
+    },
+    "shin": {
+      "minYmm": 0.019872900616290518,
+      "contacts": [
+        [
+          [
+            2300,
+            3715
+          ]
+        ],
+        [
+          [
+            0,
+            1411
+          ],
+          [
+            4604,
+            4608
+          ]
+        ]
+      ],
+      "peakXZmm": 1.2818695903904682
+    }
+  },
+  "angles": {
+    "both": {
+      "pre": 0.0018628005330630537,
+      "post": 0.0018628046472352762
+    },
+    "locked": {
+      "pre": 8.928914961707622e-7,
+      "post": 0.000003190829380696995
+    },
+    "zero": {
+      "pre": 0,
+      "post": 0.000003190829380696995
+    },
+    "thigh": {
+      "pre": 8.929123177897306e-7,
+      "post": 0.000003190829380696995
+    },
+    "shin": {
+      "pre": 8.928995008294151e-7,
+      "post": 0.000003190829380696995
+    }
+  },
+  "peakYErrorMm": {
+    "locked": 0.000009850397109101294,
+    "thigh": 0.000009857642591093452,
+    "shin": 0.000009841967296697618
+  },
+  "maxErrorMm": 0.00018462488342030844,
+  "peakLengthChangeMm": [
+    0.00006262706037096777,
+    0.00010121189913947504
+  ],
+  "rows": [
+    {
+      "n": 64,
+      "endpoint": {
+        "old": {
+          "body": 2947.865227659726,
+          "right": 777.5028062209411,
+          "ankle": 669.227797341448
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 4317.418786888946,
+          "right": 4256.614926607058,
+          "ankle": 2511.0874317322277,
+          "worse": 1221,
+          "maxIncrease": 3565.2132931818014,
+          "groups": {
+            "ThighR": 231,
+            "ShinR": 688,
+            "FootR": 302
+          }
+        },
+        "locked": {
+          "body": 2527.6565463825236,
+          "right": 597.0407461362406,
+          "ankle": 433.7898943388063,
+          "worse": 232,
+          "maxIncrease": 293.34757478258575,
+          "groups": {
+            "ThighR": 92,
+            "ShinR": 140
+          }
+        },
+        "zero": {
+          "body": 2947.865227659726,
+          "right": 777.5028062209411,
+          "ankle": 669.227797341448,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 12153.694494040514,
+          "right": 8163.922800285139,
+          "ankle": 8113.0072441929415,
+          "worse": 1243,
+          "maxIncrease": 9499.258068108698,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 672,
+            "FootR": 302
+          },
+          "sharedWithLocked": 205,
+          "sharedGroups": {
+            "ThighR": 81,
+            "ShinR": 124
+          }
+        },
+        "shin": {
+          "body": 9237.716395304089,
+          "right": 7771.4001300509335,
+          "ankle": 7559.807130123726,
+          "worse": 1135,
+          "maxIncrease": 8384.920778974481,
+          "groups": {
+            "ThighR": 235,
+            "ShinR": 598,
+            "FootR": 302
+          },
+          "sharedWithLocked": 226,
+          "sharedGroups": {
+            "ThighR": 86,
+            "ShinR": 140
+          }
+        }
+      },
+      "interior": {
+        "old": {
+          "body": 7920.074045167155,
+          "right": 4098.930510781327,
+          "ankle": 3953.751744953755
+        },
+        "forcedError": 0.2694900304932162,
+        "both": {
+          "body": 10767.73969297467,
+          "right": 6070.0184351724865,
+          "ankle": 4655.862785784545,
+          "worse": 1086,
+          "maxIncrease": 2847.6656478075147,
+          "groups": {
+            "ThighR": 262,
+            "ShinR": 688,
+            "FootR": 136
+          }
+        },
+        "locked": {
+          "body": 8378.017680097508,
+          "right": 4079.0820653270152,
+          "ankle": 3922.341405422576,
+          "worse": 775,
+          "maxIncrease": 457.94363493035235,
+          "groups": {
+            "ThighR": 264,
+            "ShinR": 511
+          }
+        },
+        "zero": {
+          "body": 7920.074045167155,
+          "right": 4098.930510781327,
+          "ankle": 3953.751744953755,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 8799.779535105157,
+          "right": 8115.0488373995095,
+          "ankle": 8020.385908055591,
+          "worse": 583,
+          "maxIncrease": 5958.368353633413,
+          "groups": {
+            "ThighR": 30,
+            "FootR": 302,
+            "ShinR": 251
+          },
+          "sharedWithLocked": 95,
+          "sharedGroups": {
+            "ThighR": 21,
+            "ShinR": 74
+          }
+        },
+        "shin": {
+          "body": 16939.2641802107,
+          "right": 7709.066990785907,
+          "ankle": 7490.526981164959,
+          "worse": 1160,
+          "maxIncrease": 9019.190135043544,
+          "groups": {
+            "ThighR": 268,
+            "ShinR": 590,
+            "FootR": 302
+          },
+          "sharedWithLocked": 769,
+          "sharedGroups": {
+            "ThighR": 258,
+            "ShinR": 511
+          }
+        }
+      }
+    },
+    {
+      "n": 128,
+      "endpoint": {
+        "old": {
+          "body": 4142.512973005253,
+          "right": 567.2573099475326,
+          "ankle": 518.9333891069538
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3629.0095309656963,
+          "right": 3629.0095309656963,
+          "ankle": 1784.5087140661326,
+          "worse": 695,
+          "maxIncrease": 3235.6235871758795,
+          "groups": {
+            "ThighR": 107,
+            "FootR": 299,
+            "ShinR": 289
+          }
+        },
+        "locked": {
+          "body": 3697.424027574164,
+          "right": 369.6104211234235,
+          "ankle": 86.96604153764247,
+          "worse": 186,
+          "maxIncrease": 269.6321647542877,
+          "groups": {
+            "ThighR": 48,
+            "ShinR": 138
+          }
+        },
+        "zero": {
+          "body": 4142.512973005253,
+          "right": 567.2573099475326,
+          "ankle": 518.9333891069538,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 13826.688623816357,
+          "right": 8330.895179481744,
+          "ankle": 8286.35756698437,
+          "worse": 1239,
+          "maxIncrease": 9684.67986500485,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 668,
+            "FootR": 302
+          },
+          "sharedWithLocked": 155,
+          "sharedGroups": {
+            "ThighR": 37,
+            "ShinR": 118
+          }
+        },
+        "shin": {
+          "body": 9196.175421478669,
+          "right": 7970.232141918651,
+          "ankle": 7741.805784150116,
+          "worse": 995,
+          "maxIncrease": 7934.643644773999,
+          "groups": {
+            "ThighR": 219,
+            "ShinR": 474,
+            "FootR": 302
+          },
+          "sharedWithLocked": 180,
+          "sharedGroups": {
+            "ThighR": 42,
+            "ShinR": 138
+          }
+        }
+      },
+      "interior": {
+        "old": {
+          "body": 2417.2171140145724,
+          "right": 945.6035074048146,
+          "ankle": 828.6893188029816
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 5596.79044355413,
+          "right": 4649.119789669336,
+          "ankle": 2949.4000169017236,
+          "worse": 1225,
+          "maxIncrease": 3823.7144290924152,
+          "groups": {
+            "ThighR": 235,
+            "ShinR": 688,
+            "FootR": 302
+          }
+        },
+        "locked": {
+          "body": 2114.677433235118,
+          "right": 816.3524565678478,
+          "ankle": 654.741561660033,
+          "worse": 212,
+          "maxIncrease": 215.9668228607572,
+          "groups": {
+            "ThighR": 99,
+            "ShinR": 113
+          }
+        },
+        "zero": {
+          "body": 2417.2171140145724,
+          "right": 945.6035074048146,
+          "ankle": 828.6893188029816,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 11318.868618417528,
+          "right": 8089.659540268053,
+          "ankle": 8035.562405172181,
+          "worse": 1248,
+          "maxIncrease": 9299.884738818022,
+          "groups": {
+            "ThighR": 266,
+            "ShinR": 680,
+            "FootR": 302
+          },
+          "sharedWithLocked": 190,
+          "sharedGroups": {
+            "ThighR": 85,
+            "ShinR": 105
+          }
+        },
+        "shin": {
+          "body": 9266.62584486864,
+          "right": 7682.309637639055,
+          "ankle": 7479.3731999438405,
+          "worse": 1162,
+          "maxIncrease": 8474.912932389918,
+          "groups": {
+            "ThighR": 238,
+            "ShinR": 622,
+            "FootR": 302
+          },
+          "sharedWithLocked": 206,
+          "sharedGroups": {
+            "ThighR": 93,
+            "ShinR": 113
+          }
+        }
+      }
+    },
+    {
+      "n": 256,
+      "endpoint": {
+        "old": {
+          "body": 4469.428131130172,
+          "right": 598.258793620472,
+          "ankle": 539.9486740044103
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3429.244165190796,
+          "right": 3429.244165190796,
+          "ankle": 1551.709059319944,
+          "worse": 629,
+          "maxIncrease": 3054.5817268640944,
+          "groups": {
+            "ThighR": 99,
+            "FootR": 293,
+            "ShinR": 237
+          }
+        },
+        "locked": {
+          "body": 3993.9585063869276,
+          "right": 471.25101693180494,
+          "ankle": 166.85749207716646,
+          "worse": 176,
+          "maxIncrease": 271.86292670244075,
+          "groups": {
+            "ThighR": 42,
+            "ShinR": 134
+          }
+        },
+        "zero": {
+          "body": 4469.428131130172,
+          "right": 598.258793620472,
+          "ankle": 539.9486740044103,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 14254.462662375157,
+          "right": 8379.31772620968,
+          "ankle": 8335.324989808998,
+          "worse": 1222,
+          "maxIncrease": 9785.034531244986,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 651,
+            "FootR": 302
+          },
+          "sharedWithLocked": 128,
+          "sharedGroups": {
+            "ThighR": 31,
+            "ShinR": 97
+          }
+        },
+        "shin": {
+          "body": 9193.474105005778,
+          "right": 8021.7803418651365,
+          "ankle": 7789.952463099502,
+          "worse": 918,
+          "maxIncrease": 7812.119861993577,
+          "groups": {
+            "ThighR": 177,
+            "ShinR": 439,
+            "FootR": 302
+          },
+          "sharedWithLocked": 170,
+          "sharedGroups": {
+            "ThighR": 36,
+            "ShinR": 134
+          }
+        }
+      },
+      "interior": {
+        "old": {
+          "body": 3988.21781683466,
+          "right": 576.6048392853631,
+          "ankle": 516.6641664081753
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3742.2029355963355,
+          "right": 3742.2029355963355,
+          "ankle": 1913.7878237604523,
+          "worse": 774,
+          "maxIncrease": 3328.354434166415,
+          "groups": {
+            "ThighR": 126,
+            "FootR": 302,
+            "ShinR": 346
+          }
+        },
+        "locked": {
+          "body": 3551.9535939938773,
+          "right": 322.7226226574627,
+          "ankle": 84.40982738885528,
+          "worse": 190,
+          "maxIncrease": 265.60777367197966,
+          "groups": {
+            "ThighR": 56,
+            "ShinR": 134
+          }
+        },
+        "zero": {
+          "body": 3988.21781683466,
+          "right": 576.6048392853631,
+          "ankle": 516.6641664081753,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 13608.748682609406,
+          "right": 8306.911488482852,
+          "ankle": 8261.479413686355,
+          "worse": 1239,
+          "maxIncrease": 9629.18253089188,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 668,
+            "FootR": 302
+          },
+          "sharedWithLocked": 159,
+          "sharedGroups": {
+            "ThighR": 45,
+            "ShinR": 114
+          }
+        },
+        "shin": {
+          "body": 9198.537182609929,
+          "right": 7946.322346666587,
+          "ankle": 7719.341110383172,
+          "worse": 1012,
+          "maxIncrease": 8000.174328296502,
+          "groups": {
+            "ThighR": 223,
+            "ShinR": 487,
+            "FootR": 302
+          },
+          "sharedWithLocked": 184,
+          "sharedGroups": {
+            "ThighR": 50,
+            "ShinR": 134
+          }
+        }
+      }
+    },
+    {
+      "n": 512,
+      "endpoint": {
+        "old": {
+          "body": 4550.9988516860785,
+          "right": 619.210062892024,
+          "ankle": 552.6703695108531
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3369.013195888534,
+          "right": 3369.013195888534,
+          "ankle": 1483.4371200488524,
+          "worse": 613,
+          "maxIncrease": 2990.7958654409094,
+          "groups": {
+            "ThighR": 99,
+            "FootR": 293,
+            "ShinR": 221
+          }
+        },
+        "locked": {
+          "body": 4072.9820621608424,
+          "right": 499.02754467339275,
+          "ankle": 195.5798507335657,
+          "worse": 176,
+          "maxIncrease": 279.4684629627199,
+          "groups": {
+            "ThighR": 42,
+            "ShinR": 134
+          }
+        },
+        "zero": {
+          "body": 4550.9988516860785,
+          "right": 619.210062892024,
+          "ankle": 552.6703695108531,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 14365.281020762484,
+          "right": 8396.467082989564,
+          "ankle": 8351.397238151867,
+          "worse": 1222,
+          "maxIncrease": 9814.282169076407,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 651,
+            "FootR": 302
+          },
+          "sharedWithLocked": 128,
+          "sharedGroups": {
+            "ThighR": 31,
+            "ShinR": 97
+          }
+        },
+        "shin": {
+          "body": 9191.378061891717,
+          "right": 8030.462838901286,
+          "ankle": 7798.77054332234,
+          "worse": 899,
+          "maxIncrease": 7779.632819711955,
+          "groups": {
+            "ThighR": 174,
+            "ShinR": 423,
+            "FootR": 302
+          },
+          "sharedWithLocked": 170,
+          "sharedGroups": {
+            "ThighR": 36,
+            "ShinR": 134
+          }
+        }
+      },
+      "interior": {
+        "old": {
+          "body": 4428.826948289077,
+          "right": 586.6821789286815,
+          "ankle": 531.9902183581938
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3463.296949549691,
+          "right": 3463.296949549691,
+          "ankle": 1589.0413363581597,
+          "worse": 653,
+          "maxIncrease": 3090.9115559451056,
+          "groups": {
+            "ThighR": 99,
+            "FootR": 293,
+            "ShinR": 261
+          }
+        },
+        "locked": {
+          "body": 3956.0374931984866,
+          "right": 458.5929125850267,
+          "ankle": 151.01685611210885,
+          "worse": 176,
+          "maxIncrease": 271.66243963742147,
+          "groups": {
+            "ThighR": 42,
+            "ShinR": 134
+          }
+        },
+        "zero": {
+          "body": 4428.826948289077,
+          "right": 586.6821789286815,
+          "ankle": 531.9902183581938,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 14197.697145203903,
+          "right": 8368.603323185984,
+          "ankle": 8325.28189350441,
+          "worse": 1230,
+          "maxIncrease": 9768.870196914826,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 659,
+            "FootR": 302
+          },
+          "sharedWithLocked": 136,
+          "sharedGroups": {
+            "ThighR": 31,
+            "ShinR": 105
+          }
+        },
+        "shin": {
+          "body": 9195.711301134994,
+          "right": 8020.055421879695,
+          "ankle": 7787.593674261211,
+          "worse": 931,
+          "maxIncrease": 7830.675736807178,
+          "groups": {
+            "ThighR": 184,
+            "ShinR": 445,
+            "FootR": 302
+          },
+          "sharedWithLocked": 170,
+          "sharedGroups": {
+            "ThighR": 36,
+            "ShinR": 134
+          }
+        }
+      }
+    },
+    {
+      "n": 1024,
+      "endpoint": {
+        "old": {
+          "body": 4570.84974442973,
+          "right": 636.082000006409,
+          "ankle": 564.0305103040305
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3344.912400340293,
+          "right": 3344.912400340293,
+          "ankle": 1460.218728241564,
+          "worse": 597,
+          "maxIncrease": 2959.3064929198886,
+          "groups": {
+            "ThighR": 95,
+            "FootR": 293,
+            "ShinR": 209
+          }
+        },
+        "locked": {
+          "body": 4094.2721245650428,
+          "right": 508.474331997827,
+          "ankle": 209.94231641493218,
+          "worse": 180,
+          "maxIncrease": 283.5721754812807,
+          "groups": {
+            "ThighR": 42,
+            "ShinR": 138
+          }
+        },
+        "zero": {
+          "body": 4570.84974442973,
+          "right": 636.082000006409,
+          "ankle": 564.0305103040305,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 14395.655417925906,
+          "right": 8410.411260100196,
+          "ankle": 8362.666910785416,
+          "worse": 1222,
+          "maxIncrease": 9824.805673496176,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 651,
+            "FootR": 302
+          },
+          "sharedWithLocked": 132,
+          "sharedGroups": {
+            "ThighR": 31,
+            "ShinR": 101
+          }
+        },
+        "shin": {
+          "body": 9186.821277465368,
+          "right": 8027.644526162728,
+          "ankle": 7794.015628175638,
+          "worse": 893,
+          "maxIncrease": 7762.733480864465,
+          "groups": {
+            "ThighR": 171,
+            "ShinR": 420,
+            "FootR": 302
+          },
+          "sharedWithLocked": 174,
+          "sharedGroups": {
+            "ThighR": 36,
+            "ShinR": 138
+          }
+        }
+      },
+      "interior": {
+        "old": {
+          "body": 4541.408841047766,
+          "right": 605.1076542506546,
+          "ankle": 542.577704266965
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3385.9303343291144,
+          "right": 3385.9303343291144,
+          "ankle": 1498.2568295662234,
+          "worse": 613,
+          "maxIncrease": 3014.5198616248704,
+          "groups": {
+            "ThighR": 99,
+            "FootR": 293,
+            "ShinR": 221
+          }
+        },
+        "locked": {
+          "body": 4061.6639871284183,
+          "right": 494.2789653802382,
+          "ankle": 184.6304002646003,
+          "worse": 176,
+          "maxIncrease": 276.8283436928911,
+          "groups": {
+            "ThighR": 42,
+            "ShinR": 134
+          }
+        },
+        "zero": {
+          "body": 4541.408841047766,
+          "right": 605.1076542506546,
+          "ankle": 542.577704266965,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 14348.727643755292,
+          "right": 8384.443361046011,
+          "ankle": 8341.644070828088,
+          "worse": 1222,
+          "maxIncrease": 9807.318802707527,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 651,
+            "FootR": 302
+          },
+          "sharedWithLocked": 128,
+          "sharedGroups": {
+            "ThighR": 31,
+            "ShinR": 97
+          }
+        },
+        "shin": {
+          "body": 9195.999935748257,
+          "right": 8038.951034138204,
+          "ankle": 7805.155439781209,
+          "worse": 902,
+          "maxIncrease": 7793.071664182659,
+          "groups": {
+            "ThighR": 174,
+            "ShinR": 426,
+            "FootR": 302
+          },
+          "sharedWithLocked": 170,
+          "sharedGroups": {
+            "ThighR": 36,
+            "ShinR": 134
+          }
+        }
+      }
+    },
+    {
+      "n": 2048,
+      "endpoint": {
+        "old": {
+          "body": 4574.652179032275,
+          "right": 660.4545739895867,
+          "ankle": 582.9372063792414
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3322.4401107285166,
+          "right": 3322.4401107285166,
+          "ankle": 1444.1572729143115,
+          "worse": 587,
+          "maxIncrease": 2922.2886514214715,
+          "groups": {
+            "ThighR": 95,
+            "FootR": 290,
+            "ShinR": 202
+          }
+        },
+        "locked": {
+          "body": 4101.997583742902,
+          "right": 519.1227682104677,
+          "ankle": 228.30188037238312,
+          "worse": 180,
+          "maxIncrease": 286.79658138137336,
+          "groups": {
+            "ThighR": 38,
+            "ShinR": 142
+          }
+        },
+        "zero": {
+          "body": 4574.652179032275,
+          "right": 660.4545739895867,
+          "ankle": 582.9372063792414,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 14407.717984977995,
+          "right": 8435.704726295498,
+          "ankle": 8379.979123121995,
+          "worse": 1222,
+          "maxIncrease": 9833.06580594572,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 651,
+            "FootR": 302
+          },
+          "sharedWithLocked": 132,
+          "sharedGroups": {
+            "ThighR": 27,
+            "ShinR": 105
+          }
+        },
+        "shin": {
+          "body": 9177.527731219117,
+          "right": 8016.882743946018,
+          "ankle": 7778.888956607689,
+          "worse": 890,
+          "maxIncrease": 7740.983669254603,
+          "groups": {
+            "ThighR": 168,
+            "ShinR": 420,
+            "FootR": 302
+          },
+          "sharedWithLocked": 174,
+          "sharedGroups": {
+            "ThighR": 32,
+            "ShinR": 142
+          }
+        }
+      },
+      "interior": {
+        "old": {
+          "body": 4569.631845924633,
+          "right": 612.5443128684378,
+          "ankle": 545.6050783656098
+        },
+        "forcedError": 0,
+        "both": {
+          "body": 3365.518720598123,
+          "right": 3365.518720598123,
+          "ankle": 1474.2712281066558,
+          "worse": 601,
+          "maxIncrease": 2993.735514937691,
+          "groups": {
+            "ThighR": 95,
+            "FootR": 293,
+            "ShinR": 213
+          }
+        },
+        "locked": {
+          "body": 4089.0635808003503,
+          "right": 503.4743190849949,
+          "ankle": 193.28520767245797,
+          "worse": 180,
+          "maxIncrease": 280.7892675434963,
+          "groups": {
+            "ThighR": 42,
+            "ShinR": 138
+          }
+        },
+        "zero": {
+          "body": 4569.631845924633,
+          "right": 612.5443128684378,
+          "ankle": 545.6050783656098,
+          "worse": 0,
+          "maxIncrease": 0,
+          "groups": {}
+        },
+        "thigh": {
+          "body": 14387.098589136076,
+          "right": 8388.4267580307,
+          "ankle": 8345.757472131616,
+          "worse": 1222,
+          "maxIncrease": 9817.466743211444,
+          "groups": {
+            "ThighR": 269,
+            "ShinR": 651,
+            "FootR": 302
+          },
+          "sharedWithLocked": 132,
+          "sharedGroups": {
+            "ThighR": 31,
+            "ShinR": 101
+          }
+        },
+        "shin": {
+          "body": 9196.14770346347,
+          "right": 8043.704622167798,
+          "ankle": 7809.578274260323,
+          "worse": 896,
+          "maxIncrease": 7783.61580779182,
+          "groups": {
+            "ThighR": 174,
+            "ShinR": 420,
+            "FootR": 302
+          },
+          "sharedWithLocked": 174,
+          "sharedGroups": {
+            "ThighR": 36,
+            "ShinR": 138
+          }
+        }
+      }
+    }
+  ]
+}

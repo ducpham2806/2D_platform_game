@@ -1,0 +1,9 @@
+{
+  "originalPrettyReportSha256": "33fc92d8eecf0e0480c807e48a50daf84836383ab7b39f221b31f0678bba367c",
+  "archivedReportSha256": "8b418ae18058e5eabd2423cee5bcdac384519fb8b9ef63eda1903c3c80a39c10",
+  "parsedDataUnchanged": true,
+  "operation": "Whitespace-only JSON compaction; no data/schema/timing edits",
+  "movieSha256": "1985916e97836bfa0b4c350040c6c11cfc625ee9b68e0cce65ede77fb959a7cb",
+  "frames": 476,
+  "stills": 14
+}

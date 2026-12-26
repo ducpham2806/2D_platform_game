@@ -1,0 +1,27 @@
+--- creator-executed-code/export_bpy.py
++++ export_bpy.py
+@@ -12,6 +12,7 @@
+ candidate=repo/'05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend'
+ assert (not artifact.exists()) if mode=='CREATE' else artifact.is_file();bpy.ops.wm.open_mainfile(filepath=str(candidate),load_ui=False,use_scripts=False)
+ rig=bpy.data.objects['Unit-K Rig'];model=bpy.data.objects['Unit-K Skin'];socket=bpy.data.objects['Muzzle'];scene=bpy.context.scene;ad=rig.animation_data;action=bpy.data.actions[common.NEW]
++settings=json.loads((here/'settings.json').read_text())
+ before=snap.snapshot();opening=common.opening();ids=common.ids();refs=common.references();selected=[o.name for o in bpy.context.selected_objects];active=bpy.context.view_layer.objects.active;original=model.data;owned=None;rows=[];export_calls=0
+ assert snap.digest(before)=='1accae94e15b92d4c86763fa224eea1cf23c706796738091dff5b3e7307cfefc'
+ grid=json.loads((repo/'04-Dev-Plan/qa/ST-22-85/sampling-grid.json').read_text());old=json.loads((repo/'04-Dev-Plan/qa/ST-22-86/worker/results/bpy.json').read_text())
+@@ -46,7 +47,7 @@
+   for obj in bpy.context.view_layer.objects:obj.select_set(False)
+   for obj in [rig,model,socket]:obj.select_set(True)
+   bpy.context.view_layer.objects.active=rig
+-  settings=json.loads((here/'settings.json').read_text());export_calls+=1
++  export_calls+=1
+   result=bpy.ops.export_scene.gltf(filepath=str(artifact),check_existing=False,**settings)
+   assert result=={'FINISHED'} and artifact.exists() and artifact.read_bytes()[:4]==b'glTF'
+ finally:
+@@ -60,6 +61,7 @@
+  scene.frame_set(opening['frame'],subframe=opening['subframe']);bpy.context.view_layer.update()
+  for obj in bpy.context.view_layer.objects:obj.select_set(obj.name in selected)
+  bpy.context.view_layer.objects.active=active
++ assert [o.name for o in bpy.context.selected_objects]==selected and bpy.context.view_layer.objects.active==active
+  assert common.ids()==ids and common.references()==refs and common.opening()==opening
+  common.exact(before,snap.snapshot(),tmp/'authoring-diff.json','Source full authoring after export cleanup')
+ import io_scene_gltf2

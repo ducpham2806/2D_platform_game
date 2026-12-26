@@ -1,0 +1,67 @@
+{
+  "status": "DRAFT_BOUNDED_EXPERIMENT_PRESELECTED",
+  "baseCommit": "20c163e126b49275e5b712465e9baaf725062f50",
+  "candidateFilename": "single-rig-short-bridge-scenarios.json",
+  "candidateSha256": "088fcdd154d79cfd00b82a1258345bffc93b5ed1743548cfebc7c8baa593272e",
+  "variantOrder": [
+    "control70",
+    "short74"
+  ],
+  "bridgeDurationSeconds": {
+    "control70": 0.12,
+    "short74": 0.08
+  },
+  "pins": {
+    "canonical70": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json",
+      "sha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+    },
+    "helper70": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs",
+      "sha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31"
+    },
+    "cli70": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/run-velocity-carry-study.mjs",
+      "sha256": "c1ebb91027a31e8d339c8dd9c3d5891908b3ba5e032bcac93cdf5e5740442b77"
+    },
+    "recipe69": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json",
+      "sha256": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24"
+    },
+    "math69": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-math.mjs",
+      "sha256": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668"
+    },
+    "observer71": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs",
+      "sha256": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc"
+    },
+    "recipe71": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json",
+      "sha256": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61"
+    },
+    "cli71": {
+      "relative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/run-single-rig-aim-cue.mjs",
+      "sha256": "aa66938ea2d78eaabdde60b8c26e2b427cf61ca66338660ebe0d63a562ec08cb"
+    }
+  },
+  "holdoutStepSeconds": 1.6276041666666666e-05,
+  "holdoutSeamIds": [
+    "default-cut-1",
+    "early-cut-1",
+    "rapid-cut-1",
+    "recursive-cut-2"
+  ],
+  "fairGrid": "Exact Set union of 1/240 and both bridge ends / source cues / explicit commands at boundary +/-1/1920; preserve near-equal doubles",
+  "provenance": "Adapted source70 six-slot CLI and source71 observer/trace CLI; unchanged imported helper70 and observer71. Shared-code finite diagnostic, not independent review/oracle.",
+  "limits": [
+    "Single preselected .08 candidate versus .12; no parameter search/winner/profile/runtime/policy selection",
+    "Candidate config retains frozen70 metadata and trajectoryOffsets verbatim; study recipe provides truthful experiment metadata",
+    "Finite branch/sampled angle/socket/tip2m and actual deltaT rates only; no C1/C2/globalcontinuity/art/contact/target/performance/human/G1 claim",
+    "Native incoming reference may jump; 2m diagnostic is not range/target/miss/hit",
+    "Source AGE cues are annotation only; explicit manual FX remains separate",
+    "Global character mixer time plus local shot/carry ages are not absolute source-wall time",
+    "Estimator at1/15360 has known finite bias; selected1/61440 holdout is not monotonic proof",
+    "Source/model/media DRAFT; fresh independent reviewer has not audited this package"
+  ]
+}

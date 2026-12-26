@@ -1,0 +1,420 @@
+{
+  "schema": "ST84_FRESH_INDEPENDENT_RUNTIME_REVIEW_V1",
+  "reviewer": "tangent_runtime_reviewer84",
+  "status": "PASS_BOUNDED_MEASURED_COUNTERFACTUAL_DRAFT",
+  "predeclarationCommit": "9db491f4c78fcc3b88db34316be3ffac9355b7ff",
+  "fixedClock": {
+    "seconds": 0.08823529879252116,
+    "frame": 2.117647171020508,
+    "fps": 24,
+    "phase": [
+      5,
+      34
+    ],
+    "newTimeGrid": false
+  },
+  "workerFiveStableOutputsExact": {
+    "report.json": "f9aaac8d0cd316ef059986455ebf79bba5bf3376ab2efef41e24750bd40c5412",
+    "native.json": "79689af3782940989e4959d22b389597ab9480976c92eb3d51d133383b74ba5e",
+    "bpy.json": "8d6794ddf5e6767bfbd6f9a9e54d6a3f8f48ec307bd8ee1229e41f39e9df8928",
+    "pins.json": "f16b7a077ea986c725f74660899f52173819c3cf0d5e72cc05433182eaec3922",
+    "preservation.json": "784af9e8355a46cb32ae70472968ef3fd1bb47b81f684d5daa73f8cf8f396377"
+  },
+  "independence": {
+    "newReducer": "stdlib math.dist and math.fsum over all four fresh 6832-vertex streams; no Worker reducer import",
+    "newRawDecoder": "bounded GLB/accessor decoder in this audit, no QA81/raw import",
+    "newNativeProbe": "actual GLTFLoader r170 direct newly loaded owned scene/one mixer/action; full digest and six selected ordinals",
+    "newBpyProbe": "fresh script, original/copy/original, handles only, full digests and six ordinals, all Bpy ID collections/opening state/original actions checked",
+    "reusedEvidence": "Worker executes immutable PHASE1 static-preflight.py and QA81 raw decoder. Reviewer inspects/revalidates their output and source identity; does not call this independent full mapping implementation."
+  },
+  "sourceChannels": [
+    {
+      "name": "Arm.R",
+      "node": 3,
+      "channel": 10,
+      "input": 414,
+      "output": 426,
+      "times": [
+        0.0,
+        0.12999999523162842,
+        0.18000000715255737,
+        0.19499999284744263,
+        0.25,
+        0.3100000023841858,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "zeroFourDimensionalTangents": 16,
+      "finiteStrictlyIncreasing": true
+    },
+    {
+      "name": "Forearm.R",
+      "node": 2,
+      "channel": 13,
+      "input": 414,
+      "output": 429,
+      "times": [
+        0.0,
+        0.12999999523162842,
+        0.18000000715255737,
+        0.19499999284744263,
+        0.25,
+        0.3100000023841858,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "zeroFourDimensionalTangents": 16,
+      "finiteStrictlyIncreasing": true
+    }
+  ],
+  "sourceZeroTangentCount": 32,
+  "coordinateDigests": {
+    "N": "f84bac36638558a3912f57990d2c928b86302139c4d6630ec1c20c324819869a",
+    "B0": "903128c004e5ada0eddd4a3fc0f4b78990715323917106a31e9538194f48d943",
+    "B1": "e39b3ad140949163ba971a96b3344c04bd59b8a0d7a1d862d2eb112945c5b468",
+    "B2": "903128c004e5ada0eddd4a3fc0f4b78990715323917106a31e9538194f48d943"
+  },
+  "baselineExactST82": true,
+  "rollbackAllCoordinatesAndMuzzleExactB0": true,
+  "independentVertexMetrics": [
+    {
+      "name": "baseline_B0_minus_N",
+      "left": "B0",
+      "right": "N",
+      "validVertices": 6832,
+      "maxDistanceMeters": 0.04015768275001159,
+      "rmsMeters": 0.005198420147710051,
+      "sumSquaredDistances": 0.18462504412342876,
+      "maxAbsoluteComponentMeters": 0.03399647506271242,
+      "witness": {
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "globalOrdinal": 3934
+      },
+      "tieCount": 3,
+      "exactTies": [
+        3934,
+        3935,
+        3936
+      ],
+      "witnessDelta": [
+        -0.008223919724361817,
+        0.024784046235944768,
+        -0.030508321494182256
+      ],
+      "fixed3934Delta": [
+        -0.008223919724361817,
+        0.024784046235944768,
+        -0.030508321494182256
+      ],
+      "muzzleDelta": [
+        -0.008929240569209795,
+        0.018127402271709947,
+        -0.03219219123605832
+      ],
+      "muzzleNormMeters": 0.03800883090601666
+    },
+    {
+      "name": "interventionResidual_B1_minus_N",
+      "left": "B1",
+      "right": "N",
+      "validVertices": 6832,
+      "maxDistanceMeters": 2.799628085685146e-07,
+      "rmsMeters": 1.0779564288192081e-07,
+      "sumSquaredDistances": 7.938716106539936e-11,
+      "maxAbsoluteComponentMeters": 2.53583154474768e-07,
+      "witness": {
+        "primitive": 1,
+        "localOrdinal": 1721,
+        "globalOrdinal": 3879
+      },
+      "tieCount": 3,
+      "exactTies": [
+        3879,
+        3880,
+        3881
+      ],
+      "witnessDelta": [
+        2.0724222338230902e-08,
+        2.53583154474768e-07,
+        -1.1681294687093668e-07
+      ],
+      "fixed3934Delta": [
+        -2.8466122070636146e-08,
+        1.3691511346891616e-07,
+        7.75155223342594e-08
+      ],
+      "muzzleDelta": [
+        -7.735166523969994e-08,
+        2.047010472239208e-08,
+        -1.9943002804723164e-07
+      ],
+      "muzzleNormMeters": 2.1488285503878597e-07
+    },
+    {
+      "name": "response_B1_minus_B0",
+      "left": "B1",
+      "right": "B0",
+      "validVertices": 6832,
+      "maxDistanceMeters": 0.04015765131062678,
+      "rmsMeters": 0.005198414813074639,
+      "sumSquaredDistances": 0.18462466519799947,
+      "maxAbsoluteComponentMeters": 0.03399658203125,
+      "witness": {
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "globalOrdinal": 3934
+      },
+      "tieCount": 3,
+      "exactTies": [
+        3934,
+        3935,
+        3936
+      ],
+      "witnessDelta": [
+        0.008223891258239746,
+        -0.0247839093208313,
+        0.03050839900970459
+      ],
+      "fixed3934Delta": [
+        0.008223891258239746,
+        -0.0247839093208313,
+        0.03050839900970459
+      ],
+      "muzzleDelta": [
+        0.008929163217544556,
+        -0.018127381801605225,
+        0.03219199180603027
+      ],
+      "muzzleNormMeters": 0.03800863406104249
+    },
+    {
+      "name": "rollback_B2_minus_B0",
+      "left": "B2",
+      "right": "B0",
+      "validVertices": 6832,
+      "maxDistanceMeters": 0.0,
+      "rmsMeters": 0.0,
+      "sumSquaredDistances": 0.0,
+      "maxAbsoluteComponentMeters": 0.0,
+      "witness": {
+        "primitive": 0,
+        "localOrdinal": 0,
+        "globalOrdinal": 0
+      },
+      "tieCount": 6832,
+      "exactTies": {
+        "inclusiveRange": [
+          0,
+          6831
+        ],
+        "all6832": true
+      },
+      "witnessDelta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fixed3934Delta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "muzzleDelta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "muzzleNormMeters": 0.0
+    }
+  ],
+  "numericComparisons": [
+    {
+      "name": "baseline_B0_minus_N/maxDistanceMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 2.8533749762979417e-16
+    },
+    {
+      "name": "baseline_B0_minus_N/rmsMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 3.693699673384324e-17
+    },
+    {
+      "name": "baseline_B0_minus_N/sumSquaredDistances",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.3118398394129028e-15
+    },
+    {
+      "name": "baseline_B0_minus_N/maxAbsoluteComponentMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 2.4155948397259704e-16
+    },
+    {
+      "name": "baseline_B0_minus_N/MuzzleNorm",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 2.7006898695004124e-16
+    },
+    {
+      "name": "interventionResidual_B1_minus_N/maxDistanceMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.9892553991135357e-21
+    },
+    {
+      "name": "interventionResidual_B1_minus_N/rmsMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 7.659341099633878e-22
+    },
+    {
+      "name": "interventionResidual_B1_minus_N/sumSquaredDistances",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 5.640797060763657e-25
+    },
+    {
+      "name": "interventionResidual_B1_minus_N/maxAbsoluteComponentMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.8018166832317773e-21
+    },
+    {
+      "name": "interventionResidual_B1_minus_N/MuzzleNorm",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.526834516872e-21
+    },
+    {
+      "name": "response_B1_minus_B0/maxDistanceMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 2.8533727423952923e-16
+    },
+    {
+      "name": "response_B1_minus_B0/rmsMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 3.693695882897884e-17
+    },
+    {
+      "name": "response_B1_minus_B0/sumSquaredDistances",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.311837146985791e-15
+    },
+    {
+      "name": "response_B1_minus_B0/maxAbsoluteComponentMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 2.415602440297704e-16
+    },
+    {
+      "name": "response_B1_minus_B0/MuzzleNorm",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 2.700675882823766e-16
+    },
+    {
+      "name": "rollback_B2_minus_B0/maxDistanceMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.6e-322
+    },
+    {
+      "name": "rollback_B2_minus_B0/rmsMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.6e-322
+    },
+    {
+      "name": "rollback_B2_minus_B0/sumSquaredDistances",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.6e-322
+    },
+    {
+      "name": "rollback_B2_minus_B0/maxAbsoluteComponentMeters",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.6e-322
+    },
+    {
+      "name": "rollback_B2_minus_B0/MuzzleNorm",
+      "absoluteDifference": 0.0,
+      "roundoffBudget": 1.6e-322
+    }
+  ],
+  "roundoffBudgetMeaning": "32 binary64 epsilons times result magnitude; reducer rounding budget only, never art/geometry acceptance tolerance. Witnesses/ties/coordinates/digests/controls require exact agreement.",
+  "algebra": {
+    "formula": "B1-N=(B0-N)+(B1-B0)",
+    "maxAbsoluteVertexResidualMeters": 0.0,
+    "muzzleResidual": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "sampleParameters": [
+    {
+      "name": "Arm.R",
+      "segment": 0,
+      "sourceSecondsBracket": [
+        0.0,
+        0.12999999523162842
+      ],
+      "savedFrameBracket": [
+        0.0,
+        3.119999885559082
+      ],
+      "sourceDeltaSeconds": 0.12999999523162842,
+      "savedDeltaFrames": 3.119999885559082,
+      "uSource": 0.6787330925305597,
+      "uBpy": 0.6787330925305596
+    },
+    {
+      "name": "Forearm.R",
+      "segment": 0,
+      "sourceSecondsBracket": [
+        0.0,
+        0.12999999523162842
+      ],
+      "savedFrameBracket": [
+        0.0,
+        3.119999885559082
+      ],
+      "sourceDeltaSeconds": 0.12999999523162842,
+      "savedDeltaFrames": 3.119999885559082,
+      "uSource": 0.6787330925305597,
+      "uBpy": 0.6787330925305596
+    }
+  ],
+  "curveControls": {
+    "all64CoPackedFloat32Exact": true,
+    "eligibleHandleOnlyCurves": 8,
+    "keys": 64,
+    "otherCurvesExact": 122,
+    "originalActionsExact": 11,
+    "ownHandlesExactlyMatchWorker": true,
+    "BEZIERRetained": true,
+    "FREEHandles": true,
+    "unusedEndpointOwnCo": true
+  },
+  "serializerCoverage": {
+    "reviewed": "Worker traverses writable noncollection RNA plus action custom properties/groups/curves/keys/samples/modifiers. Read-only/computed fields excluded. Struct references serialize identity rather than recursively arbitrary children.",
+    "contextCorroborated": "Own Bpy snapshot also includes pose markers; all11 actions have no pose markers, asset data, action animation data, modifiers, sample points, libraries or overrides. All Bpy ID collections and opening animation/NLA/frame/basis restored.",
+    "limit": "Coverage is current concrete authoring state, not a generic complete serializer of every possible Blender RNA tree."
+  },
+  "ownProbeSelectedOrdinals": [
+    0,
+    2158,
+    3879,
+    3934,
+    3958,
+    6831
+  ],
+  "ownBackendFullDigestsExact": true,
+  "ownMuzzleExact": true,
+  "currentImporterSourcePinned": true,
+  "historicalST79ImporterIdentityVerified": false,
+  "preservation": {
+    "criticalFiles": 177,
+    "unchanged": true
+  },
+  "findings": [],
+  "limits": [
+    "One combined two-channel intervention at one predeclared clock; no isolated per-channel effects, policy search, new time grid or full-curve validation.",
+    "All32 source tangent tuples are zero; no nonzero-tangent mapping evaluator claim. Symbolic fixed Hamilton map is real-linear, while Float32 mathutils arithmetic rounds.",
+    "uSource and uBpy differ; handles have Float32 rounding. No exact common-source-time parity claim.",
+    "Measured response does not prove historical79 importer identity, sole cause or whole-importer correctness.",
+    "Muzzle origin only; aim/axis/hit/range unverified.",
+    "No persisted candidate, source repair, save/reimport/export, network/install/provider, art/whole-curve/C1/contact/PBR/neutral/roundtrip/runtime/performance/human/G1 acceptance."
+  ],
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

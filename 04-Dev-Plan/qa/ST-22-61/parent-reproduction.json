@@ -1,0 +1,10 @@
+{
+  "status": "PASS_BYTE_EXACT",
+  "frozenSourceHead": "fc3cea07eedba8d3dc5c6c69c271f5974e5e64bb",
+  "artifacts": {
+    "tapered-velocity-audit.json": "66da0a3eb68c09a5cb3a2692fc63b4e1bb24e363fac4cfecf2e2b3f37501bd60",
+    "tapered-velocity-poses.csv.gz": "0c2f5f1dd83d6b6b09d757b605726ac010c74c8f74b93187f5f2c4ea3dbdc3a3",
+    "tapered-velocity-metrics.csv.gz": "f112b8fc43f1fb621a460d5fd177f0f1981fc31f83e62bea2c6dad0bc28331ec",
+    "tapered-velocity-events.csv": "236783f577f85e22402f9d653f2f5cc0a4f451865ad3e6d03d0247b782884f6b"
+  }
+}

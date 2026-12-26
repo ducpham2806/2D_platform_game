@@ -1,0 +1,79 @@
+{
+  "checks": [
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 10.42,
+      "log": "test.txt"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 5.453,
+      "log": "lint.txt"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 6.083,
+      "log": "format:check.txt"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 6.396,
+      "log": "build.txt"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "docs-check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.3,
+      "log": "docs-check.txt"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assets-check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.33,
+      "log": "assets-check.txt"
+    }
+  ],
+  "unitTests": {
+    "files": 78,
+    "passed": 895,
+    "newActualGlbTests": 5
+  },
+  "buildWarnings": [
+    "Existing Vite config native warning",
+    "Existing bundle chunk-size warning"
+  ],
+  "postHarnessWaitFix": {
+    "lint": "PASS",
+    "format": "PASS",
+    "docs": "PASS",
+    "smoke": "PASS_8_OF_8",
+    "runtimeBuildUnchanged": true
+  }
+}

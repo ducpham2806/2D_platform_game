@@ -1,0 +1,19 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "testedBaseCommit": "6e9060fc9be5d43554b0ebcc72e4d54eaa2ae31d",
+  "reviewer": "aim_frozen_reviewer73",
+  "independentGroups": 18,
+  "supplementalSharedCliGroups": 2,
+  "passGroups": 20,
+  "needsWork": 0,
+  "notVerifiedScopes": 2,
+  "parentRerunReportsByteIdentical": 4,
+  "inputPins": 43,
+  "vendoredReviewerFilesIncludingChecksums": 25,
+  "frozenFiles": 227,
+  "protectedGitRoots": 6,
+  "sourceMotionModelRuntimeChanged": false,
+  "oldCaptionStatus": "Historical; current bounded technical review in73",
+  "modelAndG1": "DRAFT_NOT_ACCEPTED",
+  "providerGenerationOrPurchase": false
+}

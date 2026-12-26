@@ -1,0 +1,32 @@
+{
+  "worker": {
+    "path": "04-Dev-Plan/qa/ST-22-86/worker",
+    "files": 28,
+    "bytes": 1262628,
+    "shaList": "f4fb85ede8dd29c60a22e37e1d2d4c708fa7651b915935c3cef3698a7e0530c9"
+  },
+  "reviewer": {
+    "path": "04-Dev-Plan/qa/ST-22-86/reviewer",
+    "files": 19,
+    "bytes": 206796,
+    "shaList": "85e1b41b8b52eb334a75d7ada2f7f1d2b0ca9442fbbffd90d87e6ad662bfb286"
+  },
+  "method-review": {
+    "path": "04-Dev-Plan/qa/ST-22-86/method-review",
+    "files": 5,
+    "bytes": 29446,
+    "shaList": "cd77f719a4ebb1fba2edd7d14649ce25221281e69b18b611b09040bbdfa01d04"
+  },
+  "static-preflight": {
+    "path": "04-Dev-Plan/qa/ST-22-86/static-preflight",
+    "files": 11,
+    "bytes": 49334,
+    "shaList": "c35d30304560c8fd33b29044fec3ded351c0b852883b9771b48ed9e420af7e67"
+  },
+  "candidate": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate",
+    "files": 5,
+    "bytes": 3948175,
+    "shaList": "78cca8faf1470ad2a4a6c428a9eb535a599a60da7fdd77a86e2b966b3183412a"
+  }
+}

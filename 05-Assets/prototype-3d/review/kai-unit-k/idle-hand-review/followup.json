@@ -1,0 +1,192 @@
+{
+  "schema": "ST78_IDLE_HAND_FOLLOWUP_V1",
+  "status": "AI_DRAFT_NOT_HUMAN_APPROVAL",
+  "baseCommit": "bad781e42cdb0638db3b184e72ce10e656d49937",
+  "source": {
+    "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+  },
+  "sourcePose": {
+    "clip": "Idle",
+    "authoredTimeSeconds": 0,
+    "durationSeconds": 1.2000000476837158,
+    "channels": 39,
+    "targetJoints": 13,
+    "allFirstKeyTimes": 0,
+    "mixerTime": 0,
+    "actionTime": 0,
+    "effectiveWeight": 1,
+    "meaning": "Author-specified native clip frame only; NOT verified neutral/T-pose/bind pose"
+  },
+  "scope": "Separate new evidence for two open ST77 questions; source ST77 findings and statuses remain unchanged",
+  "openedForDraftObservation": {
+    "allSixCaptures": true,
+    "conceptPaths": [
+      "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+      "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-left.png",
+      "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png"
+    ]
+  },
+  "evidenceStatus": "NEW_EVIDENCE_CAPTURED_HUMAN_REVIEW_PENDING",
+  "records": [
+    {
+      "id": "ART78-06-FOLLOWUP",
+      "mapsTo": "ART77-06",
+      "title": "Cận cẳng/bàn tay trái ở source Idle@0",
+      "status": "NEW_EVIDENCE_CAPTURED_HUMAN_REVIEW_PENDING",
+      "author": "AI_DRAFT_NOT_HUMAN_APPROVAL",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "role": "PRIMARY_SELECTED_CONCEPT_2026_12_03",
+          "region": "Toàn thân trước/sau: sứ trắng, petrol, cyan; vai trái lớn, pháo phải, bàn tay trái"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-left.png",
+          "sha256": "045470d0ef35a8fb1e989d2673223dc3ee0036d406db02c156c253f5ae54be54",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF",
+          "region": "Cẳng/bàn tay trái nhìn bên"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "id": "side-x-plus",
+          "file": "captures/side-x-plus.png",
+          "pngSha256": "1d747954a9090bbe3fe522d611680e0458c187394eed52befdaa26efa35f1003",
+          "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a"
+        },
+        {
+          "id": "left-hand-front-oblique",
+          "file": "captures/left-hand-front-oblique.png",
+          "pngSha256": "afd6c6152158ff9ef455e2ba2d9d5b82d6d5228059df14f7a76d4be4da628bbc",
+          "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a"
+        },
+        {
+          "id": "left-hand-rear-oblique",
+          "file": "captures/left-hand-rear-oblique.png",
+          "pngSha256": "319ca5290f025ca4ed906beb3fd03f04019e7f49bb332c33ed3a2a09da8eaa3a",
+          "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a"
+        }
+      ],
+      "visibleObservation": "Hai góc ngoài phía +X phóng lớn cẳng/bàn tay trái: viền cuff sáng, khối bàn tay tối và các khối đầu ngón có thể nhìn thấy. Các khối ở hai góc có phần chồng nhau và một số mặt tối dưới ánh sáng cố định. Góc +X toàn thân đặt phần này ở bên ngoài thân.",
+      "draftQuestion": "Người duyệt cần xác nhận hình khối, độ tách và mức chi tiết bàn tay so concept; nếu ảnh vẫn chưa đủ, chỉ định kiểm trong DCC/ứng viên mới. Chưa xác định mặt lòng/mu tay bằng tên góc camera.",
+      "framingEvidence": {
+        "forearmLeftWeightGreaterThan": 0.5,
+        "weightedRegionVertices": 842,
+        "lowerWorldYFraction": 0.45,
+        "lowerBandVertices": 624,
+        "bothDetailViewsBandInsideFrustum": 624,
+        "meaning": "Chỉ là heuristic chọn vùng và camera; không phân đoạn giải phẫu, đếm ngón hay chứng minh không bị che khuất"
+      },
+      "limits": [
+        "Bóng tối và che khuất một phần còn tồn tại; không chỉnh pose, tách mesh hoặc đổi material để lộ ngón",
+        "Không kết luận số ngón, articulation, topology, skin quality hoặc hình chi tiết phía bị khuất từ ảnh",
+        "13 skin joints không chứng minh bàn tay đạt yêu cầu",
+        "Đây là source Idle@0, chưa là tư thế neutral được duyệt"
+      ],
+      "nextReviewAction": "Người duyệt mở concept chính + aux left và hai ảnh cận mới để ghi quyết định bàn tay; ART77-06 tiếp tục NOT_VERIFIED.",
+      "artAcceptance": "NOT_VERIFIED",
+      "sourceRecordStatusChanged": false
+    },
+    {
+      "id": "ART78-07-FOLLOWUP",
+      "mapsTo": "ART77-07",
+      "title": "Bốn góc toàn thân ở source Idle@0",
+      "status": "NEW_EVIDENCE_CAPTURED_HUMAN_REVIEW_PENDING",
+      "author": "AI_DRAFT_NOT_HUMAN_APPROVAL",
+      "references": [
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/concept/Kai-Unit-K-concept-review.png",
+          "sha256": "b13b83e4016a3690ad2c964caf7c646d8f9f6e3f159a4ac7be1e7bfa67a7a8fc",
+          "role": "PRIMARY_SELECTED_CONCEPT_2026_12_03",
+          "region": "Toàn thân trước/sau: sứ trắng, petrol, cyan; vai trái lớn, pháo phải, bàn tay trái"
+        },
+        {
+          "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/views/Unit-K-front.png",
+          "sha256": "d26845bf57bd6428f66312f79e2cc22c2c2cf990ce60cac2ca0029da3bc75756",
+          "role": "AUXILIARY_GENERATED_VIEW_NOT_MESH_PROOF",
+          "region": "Toàn thân đứng nhìn trước"
+        }
+      ],
+      "renderEvidence": [
+        {
+          "id": "front-z-plus",
+          "file": "captures/front-z-plus.png",
+          "pngSha256": "37e98ada8849952f9b5d1cbf44ea7c4b2a423e6a5c889b8ee88f3b0285cec823",
+          "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a"
+        },
+        {
+          "id": "back-z-minus",
+          "file": "captures/back-z-minus.png",
+          "pngSha256": "423c0fa383659167b1733c1ac86b22f6553459848c4e34b4ec5466635032d89f",
+          "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a"
+        },
+        {
+          "id": "side-x-plus",
+          "file": "captures/side-x-plus.png",
+          "pngSha256": "1d747954a9090bbe3fe522d611680e0458c187394eed52befdaa26efa35f1003",
+          "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a"
+        },
+        {
+          "id": "side-x-minus",
+          "file": "captures/side-x-minus.png",
+          "pngSha256": "b570a330ab6be9f39b85fe50ee8ae38924b713cbf4bcb42f3c20058e8d38ad87",
+          "poseSha256": "369abf47fdd38f753cee101c2fb37b597243097df8dfdae6156cb1a95318788a"
+        }
+      ],
+      "visibleObservation": "Bốn góc cùng tâm/khoảng cách cho thấy trọn đầu, thân, tay và cả hai chân ở source Idle@0: hai chân hướng xuống, tay hạ thấp; góc sau có mảng sáng dạng V và vùng lưng tối. Đây là pose khác bộ ST77 Run phase 0,12 nên khác biệt tư thế được chờ đợi.",
+      "draftQuestion": "Người duyệt có cần một tư thế neutral do art chỉ định hoặc kiểm trong DCC trước khi quyết định độ gọn và tỉ lệ đầu/thân/tay/chân hay không? Idle@0 không tự đáp ứng yêu cầu neutral.",
+      "framingEvidence": {
+        "deformedBodyVertices": 6832,
+        "allFourFullBodyInsideFrustum": 6832,
+        "sameBodyCenterAndDistance": true,
+        "cameraFovDegrees": 40,
+        "cameraUp": [
+          0,
+          1,
+          0
+        ],
+        "meaning": "Kiểm finite/frustum ở một pose này; không đo tỉ lệ art, không chứng minh không che khuất hay mọi pose"
+      },
+      "limits": [
+        "Native Idle@0 không phải neutral/T-pose/bind pose đã xác minh",
+        "Không đo IoU, palette hex, pixel proportion hay đặt ngưỡng chấp nhận hình thể",
+        "Concept và ảnh aux khác camera/pose/ánh sáng; aux là ảnh sinh, không chứng minh một mesh thống nhất",
+        "Không kết luận chất lượng animation, contact/root drift hoặc silhouette mọi pose từ khung tĩnh"
+      ],
+      "nextReviewAction": "Người duyệt xem đủ bốn ảnh, chốt yêu cầu tư thế và camera để duyệt độ gọn/tỉ lệ ứng viên; ART77-07 tiếp tục NOT_VERIFIED.",
+      "artAcceptance": "NOT_VERIFIED",
+      "sourceRecordStatusChanged": false
+    }
+  ],
+  "technicalEvidence": {
+    "nativeSourceEndpointResidual": {
+      "positionM": 0,
+      "quaternion": 0,
+      "scale": 0,
+      "worldMatrix": 0
+    },
+    "residualMeaning": "Actual same-author reconstruction result for all13 raw joint TRS and Muzzle; 1e-7 numerical check tolerance is not an art criterion",
+    "ownedRenderedRigs": 1,
+    "mixers": 1,
+    "actions": 1,
+    "elapsedTimeAdvance": false,
+    "noFX": true,
+    "sourceSceneClipMaterialFingerprintUnchanged": true,
+    "sourceFilesUnchanged": true,
+    "pageConsoleErrors": 0,
+    "externalRequests": 0,
+    "disposeOwnedRigMixerBeforeBrowserServerClose": true,
+    "sourceTemplateRetainedUntilPageClose": true
+  },
+  "independentReview": "PENDING_FRESH_REVIEWER_AT_SOURCE_FREEZE; self checks are not independent human art review",
+  "modelArtAccepted": false,
+  "humanFeedbackCollected": false,
+  "g1": "OPEN_NOT_ACCEPTED",
+  "globalLimits": [
+    "Hash matches establish identity, not gap resolution or art acceptance",
+    "Frozen ST77 packet and VFX/helper/game runtime remain unchanged",
+    "No new asset/provider/credit job or purchase; no memory/GPU/GC/performance claim"
+  ]
+}

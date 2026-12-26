@@ -1,0 +1,66 @@
+{
+  "initialBase": "b80c65ae3652b6d686dc2dbbef6ea634a8277603",
+  "repoInputs": {
+    "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/Unit-K-DCC-review-draft.blend": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+    "04-Dev-Plan/qa/ST-22-81/reviewer/raw.py": "11a42aa384e599efaca100b7ef0d2ad17e7c72bdebce58b71197cd1fae3b5bee",
+    "04-Dev-Plan/qa/ST-22-84/static-preflight/preflight.py": "87dcfaaff93a510f623b1470516a4a1e6010d0f5aeb5bdf19bbd0c5e3db39fbd",
+    "04-Dev-Plan/qa/ST-22-84/static-preflight/static-preflight.json": "b76b6dfd3375106112a5d3f74bd9a0dbbdac3a8bed135ad2945251fabacdd2e2",
+    "04-Dev-Plan/qa/ST-22-84/worker/bpy_probe.py": "c46e390f40a5827cd4a49845c95665e3633cbca6abf52fcd28a68b05cdad02b2",
+    "04-Dev-Plan/qa/ST-22-84/worker/native.mjs": "75f5ce744486766ddc1e10d2651785b406cbf6b82ea745a0d34267a36a410a48",
+    "04-Dev-Plan/qa/ST-22-84/worker/results/report.json": "f9aaac8d0cd316ef059986455ebf79bba5bf3376ab2efef41e24750bd40c5412",
+    "04-Dev-Plan/qa/ST-22-84/worker/results/bpy.json": "8d6794ddf5e6767bfbd6f9a9e54d6a3f8f48ec307bd8ee1229e41f39e9df8928",
+    "04-Dev-Plan/qa/ST-22-82/worker/results/summary.json": "3feba9320d9ba9417408376253365be5eb233c5abeceb1fd3fd3f0c7895f4e8d",
+    "04-Dev-Plan/qa/ST-22-85/plan.md": "a1ea872577a6ad4082f6edf7e6b35c2c971f5e52376893faf81c4dabc42e8b61",
+    "04-Dev-Plan/qa/ST-22-85/sampling-grid.json": "293aaf8ab77aa1925b7e29da990872f076643c4aeca75c76d4805470302f47b4",
+    "04-Dev-Plan/qa/ST-22-85/method-review/method-review.json": "207ffdff527c84700432e0372c626ede7d0b202b93ad3478f5f88ba6685febba",
+    "05-Assets/prototype-3d/review/kai-unit-k/import-deformation-diagnostic/results/blender-preflight.json": "98dd4dae8218d4147928a323272b94db7e9fd218844b3685fc868fefdc993aaf",
+    "game/node_modules/three/build/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "game/node_modules/three/examples/jsm/loaders/GLTFLoader.js": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "game/node_modules/three/examples/jsm/utils/SkeletonUtils.js": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+    "04-Dev-Plan/qa/ST-22-85/method-review/SHA256SUMS": "819b01998bf45055584881390deace7c059640eb976944ace9cbf4047725d4de",
+    "04-Dev-Plan/qa/ST-22-85/method-review/check-grid.py": "e7a150b307560118b184bf02fa6941946298a3cdfd5b7610c6c7ebf315025784",
+    "04-Dev-Plan/qa/ST-22-85/method-review/independent-grid.json": "67c5d59610a426dd970850ab7569363ec9a7a43e31b5c992359eab211bb23286",
+    "04-Dev-Plan/qa/ST-22-85/method-review/preservation.json": "893d95b405796aeb517ffd8ea16f2f83091beac496c00775c57e0ea788121a09",
+    "04-Dev-Plan/qa/ST-22-85/method-review/read-only-baseline.json": "56a173c0fbc9c42a1072670ba9b51bfb1cfd14994918ea80e69c4712bd651bd4",
+    "CLAUDE.md": "4603747bdd200c72d29b973af1c3d486378ac3dc6ad33eaae385cc3763306f7f",
+    "04-Dev-Plan/qa/ST-22-85/README.md": "0b2753ffcc7c08830b7f60edc7e0fe370a985a13190962492cb8826ebd6f3eb6",
+    "04-Dev-Plan/qa/ST-22-85/worker/run.py": "5f82a2c081356fb1dddde2acf35fe8faf28c87bc6d5e0bd2fad589212a98d8d4",
+    "04-Dev-Plan/qa/ST-22-85/worker/bpy_probe.py": "529f42420df6b8052a68f3afb6e465577b7221b498fbc6ad22149659365f30e2",
+    "04-Dev-Plan/qa/ST-22-85/worker/native.mjs": "8936c5977ccf8ee0934f9e82f44aaaa4c06598c8d631ff813d1e818e85404316",
+    "04-Dev-Plan/qa/ST-22-85/worker/component_witnesses.py": "ebec9d9465619be205a5ede11cc47a8f0d6229aefcca253204908a35def7ba09",
+    "04-Dev-Plan/qa/ST-22-85/worker/results/report.json": "858ffb4dd023c6499a119442de6b88cd4d87613ba7d2853545fd5e62b91c14b3",
+    "04-Dev-Plan/qa/ST-22-85/worker/results/bpy.json": "fc0bc9f045aca80bd8bc7f5665d98bcbc6052278b67deb16107c9158f4b8d505",
+    "04-Dev-Plan/qa/ST-22-85/worker/results/native.json": "0d1756a211ad294477fddcaefbb35163f25e5335662265641b5b3dda073fb583",
+    "04-Dev-Plan/qa/ST-22-85/worker/static-preflight/static_bpy_preflight.py": "f00ee0abd68b779e49e7b5d94cdf10512bf2173d2942d61e581863d0807aea14",
+    "04-Dev-Plan/qa/ST-22-85/worker/static-preflight/static-bpy-preflight.json": "bb3eb3e1cadc0ef4a1145772cc0c3c6508fcf11c650eb471b7d2c2ec29f4bbe3",
+    "05-Assets/prototype-3d/review/kai-unit-k/dcc-review-handoff/README.md": "6eca44833859db6c2c79cb2fdb2eb6f2cf45adcc4be40c991f47686f6083511a"
+  },
+  "hubReadInputs": {
+    "AGENTS.md": "23583d8facaad2bd1980ff7230a9234a22b7353bf6b72a2137b00b29f99cadbf",
+    ".agents/skills/nama-studio-router/SKILL.md": "bf04cfbe2087b23c5684445a8c10f8a0828f2908dde6f638726715e2878135d5",
+    ".agents/skills/nama-studio-router/references/source-pins.md": "6c162529e56303dbca86c684039aec5066ed09dd3418b3e04ea4a4f795e0907a",
+    ".codex/agents/studio_gameplay.toml": "d2601b1a9a7a0c5936dd839bb66ff17184fe809ab57fef6cf43196d5903fd1b8",
+    ".codex/agents/studio_qa.toml": "9161cec9a8b5508412d9a25bd14a12fa09da9ba8f0e25d91b679b0da7773fb7f",
+    "skills/00-orchestration-and-workflows/game-studio-orchestrator/SKILL.md": "17b826ed5f59721e3b0a5d3085c27346e410cb5ac43884e174f37b397c7437ec",
+    "skills/00-orchestration-and-workflows/game-qa-playtest/SKILL.md": "0058470ce3d64ef35dc8e9a91e106dab0bbdddc8dc9f4d24b808761bbf3c6207"
+  },
+  "actualTools": {
+    "orchestratorPython": "3.12.14",
+    "blenderEmbeddedPython": "3.13.5",
+    "blender": "4.3.2",
+    "importer": [
+      4,
+      3,
+      47
+    ],
+    "node": "v24.22.3",
+    "three": "0.170.0"
+  },
+  "finalWorkerCode": {
+    "authoring_snapshot.py": "bc5424008ced8ed2c17274e6935f0122c227f746748fb236e2a91963f251983d",
+    "source_preflight.py": "e9da8cea493b658f7ac06c6041caf6517572af45743ff2ed74ca95c84ea2e15a",
+    "method-proposal.md": "a617ba7e6de05475a4ec7c6c184eb457b88a6df4373cff3330b85ca106541341"
+  },
+  "saveAndPoseStatus": "NOT_EXECUTED_PHASE1_ONLY"
+}

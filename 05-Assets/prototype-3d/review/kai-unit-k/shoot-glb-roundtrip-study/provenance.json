@@ -1,0 +1,22 @@
+{
+  "task": "ST-22-88",
+  "status": "DRAFT_QUARANTINED_NEEDS_WORK_POSE_MUZZLE_PARITY",
+  "artifact": "Unit-K-Shoot-Roundtrip-draft.glb",
+  "bytes": 446136,
+  "sha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "predeclarationCommit": "0ac0fabc7b762d40314cf3371d9c7bf32156e707",
+  "candidateSourceSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "blender": "4.3.2",
+  "exporter": "4.3.47",
+  "actualExports": 1,
+  "sourceSaveAs": 0,
+  "originalSourceModified": false,
+  "clipNames": [
+    "Shoot"
+  ],
+  "diagnosticAttribute": "_ST88_SOURCE_VERTEX",
+  "fullKaiRuntimeProfile": false,
+  "independentReview": "NOT_VERIFIED",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

@@ -1,0 +1,1292 @@
+{
+  "status": "SELF_VERIFIED_INDEPENDENT_REVIEW_NOT_VERIFIED",
+  "baseCommit": "a44d32761d9882db6fe2ebac1f940058d30bd157",
+  "implementation": "Parent serial fallback after workspace agent credit error",
+  "independentReview": "NOT_VERIFIED",
+  "recipeSha256": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61",
+  "observerSha256": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc",
+  "cliSha256": "aa66938ea2d78eaabdde60b8c26e2b427cf61ca66338660ebe0d63a562ec08cb",
+  "inputHashes": {
+    "diagnostic69Recipe": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24",
+    "helper67": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+    "helper70": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+    "recipe70": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+    "oracle66": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9",
+    "previewEvents": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+    "model": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "fit": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "weight": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "runtimeCue": "edf29322590749deae069697ff4e7430e62f35d6b2281718163edff46b4cd3d6",
+    "three": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "loader": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "skeleton": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991"
+  },
+  "sourcePreview": {
+    "clip": "Shoot",
+    "fireTime": 0.18,
+    "aimWindow": [
+      0.13,
+      0.38
+    ],
+    "duration": 0.6,
+    "flashWindow": [
+      0.18,
+      0.38
+    ],
+    "recoilPeakTime": 0.25,
+    "status": "DRAFT / REVIEW ONLY",
+    "timingPurpose": "Art preview only; not gameplay pacing"
+  },
+  "actualSourceClipDurationSeconds": 0.6000000238418579,
+  "actualFxDurationSeconds": 0.20000000298023224,
+  "runtimeCueReference": {
+    "relative": "game/src/prototype3d/models.ts",
+    "sha256": "edf29322590749deae069697ff4e7430e62f35d6b2281718163edff46b4cd3d6",
+    "seconds": 0.09,
+    "role": "Existing runtime flash only; not source FX duration or new game policy"
+  },
+  "guideSemantics": "2m diagnostic only; same-time native masked target, not enemy/range/miss/hit",
+  "counts": {
+    "unpausedProfiles": 10,
+    "variants": 2,
+    "manualFixtures": 1,
+    "traceRows": 7688,
+    "ledgerRows": 322
+  },
+  "stats": {
+    "maxNativeOracleMatrixResidual": 0,
+    "maxOutsideBridgeAngleRad": 0,
+    "maxOutsideBridgeTipM": 0,
+    "maxDirectionNormResidual": 3.3306690738754696e-16,
+    "maxEffectAxisResidual": 2.886579864025407e-15
+  },
+  "groups": [
+    {
+      "name": "01 pure affine/parallel/antiparallel/orthogonal/translation/nonunit-scale/invalid/immutability fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "02 observer has zero update/clone/mixer side effects and copied outputs",
+      "status": "PASS"
+    },
+    {
+      "name": "03 copied native FK respects transformed/nonuniform external parent and rejects stale TRS",
+      "status": "PASS"
+    },
+    {
+      "name": "04 ten frozen profiles plus separate manual wall/authored fixture and ownership retired",
+      "status": "PASS"
+    },
+    {
+      "name": "05 native ghost matches separate frozen66 oracle on every live row",
+      "status": "PASS"
+    },
+    {
+      "name": "06 directions normalized after transform; outside bridge geometry matches native",
+      "status": "PASS"
+    },
+    {
+      "name": "07 source preview cue reachability/ties are annotations, never dispatch",
+      "status": "PASS"
+    },
+    {
+      "name": "08 exact command order and separate same-time before/after snapshots",
+      "status": "PASS"
+    },
+    {
+      "name": "09 explicit manual FX is distinct from source age annotations; pause and reset epoch retained",
+      "status": "PASS"
+    },
+    {
+      "name": "10 source scene/transforms/tracks and all pinned input bytes unchanged",
+      "status": "PASS"
+    }
+  ],
+  "groupCount": 10,
+  "summaries": [
+    {
+      "variant": "pose67",
+      "scenario": "default",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 290,
+      "maxAngle": {
+        "value": 1.3295682320650368,
+        "time_s": 0.42916666666666664,
+        "sample_id": 121,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.009166666666666656,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.7100124707143873,
+        "time_s": 0.42916666666666664,
+        "sample_id": 121,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.009166666666666656,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 3.1587863355521724,
+        "time_s": 0.42916666666666664,
+        "sample_id": 121,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.009166666666666656,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 29,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 75,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 257,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "early",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 240,
+      "maxAngle": {
+        "value": 0.21748837899786555,
+        "time_s": 0.2,
+        "sample_id": 55,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.11764642917125048,
+        "time_s": 0.2,
+        "sample_id": 55,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 0.5499647183946076,
+        "time_s": 0.2,
+        "sample_id": 55,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 17,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 53,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 202,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "mid",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 265,
+      "maxAngle": {
+        "value": 0.852510018348636,
+        "time_s": 0.3208333333333333,
+        "sample_id": 92,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.47584847093229127,
+        "time_s": 0.3208333333333333,
+        "sample_id": 92,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 2.1166267962887906,
+        "time_s": 0.3208333333333333,
+        "sample_id": 92,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 15,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 54,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 229,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "late",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 365,
+      "maxAngle": {
+        "value": 0.2766380498671934,
+        "time_s": 0.725,
+        "sample_id": 194,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.0050000000000000044,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.15000193078959878,
+        "time_s": 0.725,
+        "sample_id": 194,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.0050000000000000044,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 0.6988812627554666,
+        "time_s": 0.725,
+        "sample_id": 194,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.0050000000000000044,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 30,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 99,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 326,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "shifted",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 262,
+      "maxAngle": {
+        "value": 0.9163338247172504,
+        "time_s": 0.3208333333333333,
+        "sample_id": 94,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.5014887423835692,
+        "time_s": 0.3208333333333333,
+        "sample_id": 94,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 2.257028059426649,
+        "time_s": 0.3208333333333333,
+        "sample_id": 94,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 30,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 76,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 230,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "run-loop",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 367,
+      "maxAngle": {
+        "value": 0.6808502449507697,
+        "time_s": 0.7625,
+        "sample_id": 201,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.03249999999999997,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.37188568994533855,
+        "time_s": 0.7583333333333333,
+        "sample_id": 200,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.02833333333333332,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 1.6985812423196485,
+        "time_s": 0.7625,
+        "sample_id": 201,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.03249999999999997,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 32,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 77,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 335,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "rapid",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 309,
+      "maxAngle": {
+        "value": 0.30756096058682647,
+        "time_s": 0.39166666666666666,
+        "sample_id": 108,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.011666666666666659,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.20349354234863976,
+        "time_s": 0.39166666666666666,
+        "sample_id": 108,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.011666666666666659,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 0.8087988858479487,
+        "time_s": 0.39166666666666666,
+        "sample_id": 108,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.011666666666666659,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 18,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 57,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 247,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "recursive",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 328,
+      "maxAngle": {
+        "value": 0.9832143867783852,
+        "time_s": 0.46249999999999997,
+        "sample_id": 131,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.0024999999999999467,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.5646768348403939,
+        "time_s": 0.46249999999999997,
+        "sample_id": 131,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.0024999999999999467,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 2.438661141323421,
+        "time_s": 0.46249999999999997,
+        "sample_id": 131,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.0024999999999999467,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 15,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 57,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 254,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "equal-time",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 327,
+      "maxAngle": {
+        "value": 1.2899482548825918,
+        "time_s": 0.55,
+        "sample_id": 147,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.6914523277872622,
+        "time_s": 0.55,
+        "sample_id": 147,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 3.0772048903710947,
+        "time_s": 0.55,
+        "sample_id": 147,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 32,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 76,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 293,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "gap",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 408,
+      "maxAngle": {
+        "value": 0,
+        "time_s": 0,
+        "sample_id": 0,
+        "sample_kind": "sample",
+        "carry_active": false,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0,
+        "time_s": 0,
+        "sample_id": 0,
+        "sample_kind": "sample",
+        "carry_active": false,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 0,
+        "time_s": 0,
+        "sample_id": 0,
+        "sample_kind": "sample",
+        "carry_active": false,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 30,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 100,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 408,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "pose67",
+      "scenario": "manual-pause-fx",
+      "profileType": "manual-wall-paused",
+      "rows": 683,
+      "maxAngle": {
+        "value": 1.033508807161889,
+        "time_s": 0.7541666666666667,
+        "sample_id": 212,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.004166666666666652,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.5874269060632054,
+        "time_s": 0.7541666666666667,
+        "sample_id": 212,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.004166666666666652,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 2.5490708434272795,
+        "time_s": 0.7541666666666667,
+        "sample_id": 212,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.004166666666666652,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 12,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 53,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 167,
+        "maxAngleRad": 1.0208364885663002,
+        "maxTipM": 2.5202050870727635
+      },
+      "outsideBridge": {
+        "rows": 437,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "default",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 290,
+      "maxAngle": {
+        "value": 1.3295682873221855,
+        "time_s": 0.42916666666666664,
+        "sample_id": 121,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.009166666666666656,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.7100124893854473,
+        "time_s": 0.42916666666666664,
+        "sample_id": 121,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.009166666666666656,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 3.158786440465122,
+        "time_s": 0.42916666666666664,
+        "sample_id": 121,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.009166666666666656,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 29,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 75,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 257,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "early",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 240,
+      "maxAngle": {
+        "value": 0.2750957915936285,
+        "time_s": 0.2125,
+        "sample_id": 60,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.012499999999999983,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.15060694996996576,
+        "time_s": 0.2125,
+        "sample_id": 60,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.012499999999999983,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 0.6961798635538996,
+        "time_s": 0.2125,
+        "sample_id": 60,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.012499999999999983,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 17,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 53,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 202,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "mid",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 265,
+      "maxAngle": {
+        "value": 0.8525101138785487,
+        "time_s": 0.3208333333333333,
+        "sample_id": 92,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.47584851707355175,
+        "time_s": 0.3208333333333333,
+        "sample_id": 92,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 2.116627015189784,
+        "time_s": 0.3208333333333333,
+        "sample_id": 92,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 15,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 54,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 229,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "late",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 365,
+      "maxAngle": {
+        "value": 0.26658492857458904,
+        "time_s": 0.72,
+        "sample_id": 190,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.1447734081888185,
+        "time_s": 0.72,
+        "sample_id": 190,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 0.6736193460155158,
+        "time_s": 0.72,
+        "sample_id": 190,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 30,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 99,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 326,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "shifted",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 262,
+      "maxAngle": {
+        "value": 0.916333929100678,
+        "time_s": 0.3208333333333333,
+        "sample_id": 94,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.5014887839014951,
+        "time_s": 0.3208333333333333,
+        "sample_id": 94,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 2.25702828718667,
+        "time_s": 0.3208333333333333,
+        "sample_id": 94,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.020833333333333315,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 30,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 76,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 230,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "run-loop",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 367,
+      "maxAngle": {
+        "value": 0.6808503731794704,
+        "time_s": 0.7625,
+        "sample_id": 201,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.03249999999999997,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.3718857422862104,
+        "time_s": 0.7583333333333333,
+        "sample_id": 200,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.02833333333333332,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 1.698581538901015,
+        "time_s": 0.7625,
+        "sample_id": 201,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.03249999999999997,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 32,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 77,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 335,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "rapid",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 309,
+      "maxAngle": {
+        "value": 0.5269851126361078,
+        "time_s": 0.3958333333333333,
+        "sample_id": 109,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.01583333333333331,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.34282010172236926,
+        "time_s": 0.39166666666666666,
+        "sample_id": 108,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.011666666666666659,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 1.3716267638973445,
+        "time_s": 0.3958333333333333,
+        "sample_id": 109,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.01583333333333331,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 18,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 57,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 247,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "recursive",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 328,
+      "maxAngle": {
+        "value": 1.0850543355445297,
+        "time_s": 0.4708333333333333,
+        "sample_id": 133,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.010833333333333306,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.6105202323390968,
+        "time_s": 0.4666666666666667,
+        "sample_id": 132,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.006666666666666654,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 2.6606164836448483,
+        "time_s": 0.4708333333333333,
+        "sample_id": 133,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.010833333333333306,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 15,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 57,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 254,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "equal-time",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 327,
+      "maxAngle": {
+        "value": 1.2899482548825918,
+        "time_s": 0.55,
+        "sample_id": 147,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0.6914523277872622,
+        "time_s": 0.55,
+        "sample_id": 147,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 3.0772048903710947,
+        "time_s": 0.55,
+        "sample_id": 147,
+        "sample_kind": "command-after",
+        "carry_active": true,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 32,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 76,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 293,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "gap",
+      "profileType": "unpaused-shoot-stream",
+      "rows": 408,
+      "maxAngle": {
+        "value": 0,
+        "time_s": 0,
+        "sample_id": 0,
+        "sample_kind": "sample",
+        "carry_active": false,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxSocket": {
+        "value": 0,
+        "time_s": 0,
+        "sample_id": 0,
+        "sample_kind": "sample",
+        "carry_active": false,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "maxTip": {
+        "value": 0,
+        "time_s": 0,
+        "sample_id": 0,
+        "sample_kind": "sample",
+        "carry_active": false,
+        "shot_age_s": 0,
+        "actual_fx_visible": false
+      },
+      "sourceAimToFire": {
+        "rows": 30,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 100,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 0,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "outsideBridge": {
+        "rows": 408,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    },
+    {
+      "variant": "velocity70",
+      "scenario": "manual-pause-fx",
+      "profileType": "manual-wall-paused",
+      "rows": 683,
+      "maxAngle": {
+        "value": 1.1627253834434137,
+        "time_s": 0.7625,
+        "sample_id": 219,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.012499999999999956,
+        "actual_fx_visible": true
+      },
+      "maxSocket": {
+        "value": 0.6449439484174716,
+        "time_s": 0.7625,
+        "sample_id": 219,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.012499999999999956,
+        "actual_fx_visible": true
+      },
+      "maxTip": {
+        "value": 2.8258156323751633,
+        "time_s": 0.7625,
+        "sample_id": 219,
+        "sample_kind": "sample",
+        "carry_active": true,
+        "shot_age_s": 0.012499999999999956,
+        "actual_fx_visible": true
+      },
+      "sourceAimToFire": {
+        "rows": 12,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "sourceFlashAgeWindow": {
+        "rows": 53,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      },
+      "actualManualFx": {
+        "rows": 167,
+        "maxAngleRad": 1.1627253834434137,
+        "maxTipM": 2.8258156323751633
+      },
+      "outsideBridge": {
+        "rows": 437,
+        "maxAngleRad": 0,
+        "maxTipM": 0
+      }
+    }
+  ],
+  "raw": {
+    "trace": {
+      "rows": 7688,
+      "sha256": "8a26bb50877ec3ea2595114bbcfe86d7273427f7b770739c9b611a2bb4237012",
+      "gzipSha256": "ffdced68cca2c1149534c7b40cbccded8aeb25bca84c7e4a6a620f9b7852cec7"
+    },
+    "ledger": {
+      "rows": 322,
+      "sha256": "b6d68de1d2c3c4b781579248cc224004517f463c55f89d5e5ad6df25719c4591"
+    }
+  },
+  "limits": [
+    "2m guide is not range/target/miss/hit/probability or tolerance",
+    "Same-time native masked incoming reference, no new motion/rig/mixer in observer",
+    "Source preview cues are annotations only, no automaticBurst/fire/gameplaydispatch",
+    "Exact milestone-nextShoot ties retain pre/post and are command-order ambiguous",
+    "No globalC1/aim/contact/art/runtime/performance/human/G1 acceptance"
+  ]
+}

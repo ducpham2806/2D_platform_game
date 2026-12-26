@@ -1,0 +1,7 @@
+{
+  "status": "PASS_WITH_RAW_LOG_EXCEPTION",
+  "rawDiagnostic": "04-Dev-Plan/qa/ST-22-79/checks/build.txt:27: trailing whitespace [plugin builtin:vite-reporter] ",
+  "excludedExactPath": "04-Dev-Plan/qa/ST-22-79/checks/build.txt",
+  "scope": "Preserve raw Vite stdout bytes; all other authored/staged paths diff-check exit0.",
+  "allOtherStagedDiffCheckExitCode": 0
+}

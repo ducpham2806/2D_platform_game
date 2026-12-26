@@ -1,0 +1,58 @@
+{
+  "story": "ST-22-82",
+  "status": "PASS_ONE_CASE_TECHNICAL_DIAGNOSTIC_ART_DRAFT",
+  "initialBase": "ca801ef089fb22ebac3226fa339ac01e947d2bd4",
+  "predeclarationCommit": "2c1e477",
+  "planImmutable": true,
+  "workerShaList": "2738273b7ca33bd74263133a14aec5415315016864f4d371bdc5e6e5ac145d70",
+  "workerFiles": 9,
+  "workerBytes": 30584,
+  "reviewerShaList": "33ef7b654b860e3fca69db1d6c6e528dc67605a5e9b2fb762255186ea879f3df",
+  "completedIndependentReviewers": 1,
+  "parentIsAdditionalIndependentReviewer": false,
+  "rowId": "Shoot::mid-02",
+  "validVertices": 6832,
+  "nativeEvaluations": 2,
+  "bpyEvaluations": 1,
+  "clockDeltaSeconds": 1.1687185247355458e-09,
+  "maxDistancesMeters": [
+    0.04015767560807953,
+    7.145318444848352e-09,
+    0.04015768275001159
+  ],
+  "maxReconstructionResidualMeters": 0.0,
+  "baselineCoordinateDigestsAndMuzzleExactST81": true,
+  "parentStableReportsByteIdentical": 3,
+  "protectedTrackedFiles": 3413,
+  "workerGuardedFiles": 3412,
+  "canvas": {
+    "boards": 3,
+    "assets": 128,
+    "motionNodes": 197,
+    "newMedia": 0,
+    "newQaFileNodes": 1
+  },
+  "sourceRuntimeOrDataChanged": false,
+  "sourceCauseIsolated": false,
+  "fullCurveVerified": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchase": false,
+  "CI": "NOT_ASSERTED",
+  "next": "Compare local TRS per joint/channel at this timestamp before curve edits or candidate export.",
+  "game": {
+    "tests": 895,
+    "files": 78,
+    "lint": "PASS",
+    "format": "PASS",
+    "build": "PASS",
+    "assets": "PASS",
+    "docsWarnings": 0
+  },
+  "nativeOhMyGame": {
+    "upstream": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+    "project": "PASS",
+    "preview": "PASS",
+    "canvas": "PASS"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "node": "v24.22.3",
+  "three": "170",
+  "clock": {
+    "seconds": 0.08823529879252116,
+    "time": 0.08823529879252116,
+    "actionTime": 0.08823529879252116,
+    "duration": 0.6000000238418579,
+    "weight": 1,
+    "effectiveTimeScale": 1,
+    "paused": false,
+    "enabled": true,
+    "loop": 2200,
+    "clamp": true,
+    "activeActions": 1
+  },
+  "primitives": [
+    {
+      "primitive": 0,
+      "mesh": 0,
+      "count": 2158,
+      "attributeF64Sha256": {
+        "POSITION": "474de64b54ab387d2d980910b72b9074b92145ecdec632b86adb7f9ff9ad3606",
+        "JOINTS_0": "2ce78c04add913ee414f162b8a79ee5b5fc2761345ab147e1f850922696a615e",
+        "WEIGHTS_0": "5877e6fb600516fd432be30770b2ef209b1c8ddebb99d9306d7db439261c88f3"
+      },
+      "indicesF64Sha256": "9238822c74c0e1397b9959f0602560b66567a9dcc155fce3d8067ac850445468",
+      "materialName": "Graphite | flexible joint",
+      "morphAttributes": [],
+      "offset": 0
+    },
+    {
+      "primitive": 1,
+      "mesh": 0,
+      "count": 1800,
+      "attributeF64Sha256": {
+        "POSITION": "fb4b3e3f5c739af222cee7c49253427a1443b207651b43054574f92d01df9e2e",
+        "JOINTS_0": "c008bda0db8c4a583f9756ac914cbfefa4dd4ac38928960d87e09e31ec77cdbb",
+        "WEIGHTS_0": "9028f1bf8861bfa82057d514980d01f75226357eadeedfcb83e24d6c73d76eeb"
+      },
+      "indicesF64Sha256": "2a90cc132d329c9af715be2fa8ef1a71d23c39ed6c614c54523efb22d0e3a515",
+      "materialName": "Petrol | enamel",
+      "morphAttributes": [],
+      "offset": 2158
+    },
+    {
+      "primitive": 2,
+      "mesh": 0,
+      "count": 1758,
+      "attributeF64Sha256": {
+        "POSITION": "8399f0ddd41dc9e89a96749f86791bd71cfceac02bc5ba25a493a6384c12cc38",
+        "JOINTS_0": "8fb988af6280e5831f8fb47243bad08c2c3307c577dc294ed789b694f4a6e427",
+        "WEIGHTS_0": "aec265fe185e300e710a02c8e5665ed63b6375752fed0330e840e11dcddd6dc0"
+      },
+      "indicesF64Sha256": "29c942818c020028351e7cc0861b72e952044560800468153bc0899cd1b17598",
+      "materialName": "Porcelain | warm satin",
+      "morphAttributes": [],
+      "offset": 3958
+    },
+    {
+      "primitive": 3,
+      "mesh": 0,
+      "count": 644,
+      "attributeF64Sha256": {
+        "POSITION": "1f3ff3ef7d3fdbfa000da49505a422815f3b4b21bab274ab286415d843333de4",
+        "JOINTS_0": "164840be50568779d6ef05579be752f0170b0942f544e98f3268c1a6f395b2cd",
+        "WEIGHTS_0": "1e927ef434dea06591193b7ac08ed3f9789f4663d3614f06345c26354ac4090d"
+      },
+      "indicesF64Sha256": "8100ac537a27daaec110f099f5525758121f5c8623de05f4d2722e7f3ea7d11d",
+      "materialName": "Ice | optical core",
+      "morphAttributes": [],
+      "offset": 5716
+    },
+    {
+      "primitive": 4,
+      "mesh": 0,
+      "count": 280,
+      "attributeF64Sha256": {
+        "POSITION": "20925f2e3fac27dca62022443e65c0a9034e6b04e62dda34dcd5b32b9b213968",
+        "JOINTS_0": "74f44e4025d31d7dd7773371ad3b543a925d0a3b748a7194ead7a7801dc5128c",
+        "WEIGHTS_0": "8fb678d41bc648160f5615a52b32898fb61960cfab7271daaec6940c898a459e"
+      },
+      "indicesF64Sha256": "2ceb83368b89c44ce03404240f06e7f251062fe294a150c8ec3b58e3e6339ddd",
+      "materialName": "Recess | carbon",
+      "morphAttributes": [],
+      "offset": 6360
+    },
+    {
+      "primitive": 5,
+      "mesh": 0,
+      "count": 192,
+      "attributeF64Sha256": {
+        "POSITION": "f0b8589c5b3d4603b9b184d143d82a3dc2cd41fbadda2f5c894030645fb48e79",
+        "JOINTS_0": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+        "WEIGHTS_0": "8917607dad987d0a80e28ded745ea531dafd7e02de727f9441520b14d04b51d0"
+      },
+      "indicesF64Sha256": "3b109fa64204a7ed4cbf30ec42f09b77de5c918f9ca50bacada8b481fdd3f07a",
+      "materialName": "Amber | latch",
+      "morphAttributes": [],
+      "offset": 6640
+    }
+  ],
+  "coordinateF64Sha256": "f84bac36638558a3912f57990d2c928b86302139c4d6630ec1c20c324819869a",
+  "vertex3934": [
+    -0.4323416365634037,
+    -0.5032629547747631,
+    0.9574249207678639
+  ],
+  "muzzleOrigin": [
+    -0.3447920800599101,
+    -0.5283416714329343,
+    1.034048279874364
+  ],
+  "muzzleRawNode": 1,
+  "cleanup": {
+    "activeActions": 0,
+    "stoppedAndUncached": true
+  }
+}

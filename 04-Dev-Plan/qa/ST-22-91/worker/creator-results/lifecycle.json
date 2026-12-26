@@ -1,0 +1,9 @@
+{
+  "mode": "CREATE",
+  "exportInvocations": 1,
+  "exclusiveGuardedFileWrites": 1,
+  "sourceBlendSaves": 0,
+  "sourceBpyRows": 75,
+  "freshNativeRigs": 150,
+  "independentReview": "NOT_VERIFIED"
+}

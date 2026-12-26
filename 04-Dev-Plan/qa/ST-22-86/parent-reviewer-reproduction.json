@@ -1,0 +1,44 @@
+{
+  "status": "PASS_FIVE_REVIEWER_REPORTS_BYTE_EXACT_SAME_FROZEN_CANDIDATE",
+  "exitCode": 0,
+  "subprocessExitCodes": [
+    0,
+    0,
+    0
+  ],
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 REVIEWER/run_review.py REPO WORKER_PACKAGE CANDIDATE FRESH_WORKER_RESULTS FRESH_RAW_STREAMS NEW_RESULTS NEW_TRANSIENT",
+  "stableReports": [
+    {
+      "file": "audit.json",
+      "byteIdentical": true,
+      "sha256": "12e81989f0db6472149c3b5665be10b04cacf516a757bfbe5419f5c41188dfa6"
+    },
+    {
+      "file": "own-bpy.json",
+      "byteIdentical": true,
+      "sha256": "3681e02ee751d8c83575634a8778d443a5e6824bd04947cb56c439b341ede1b9"
+    },
+    {
+      "file": "own-native.json",
+      "byteIdentical": true,
+      "sha256": "c46727536736e57fac6f30d7d26346538aa54b3b39d46a6a5df899eae500ca42"
+    },
+    {
+      "file": "probe-comparison.json",
+      "byteIdentical": true,
+      "sha256": "8a69c70fd6e9295a9f0e69552c3da6f9c8092ca9d45f56361e5d2719f7a02e41"
+    },
+    {
+      "file": "preservation.json",
+      "byteIdentical": true,
+      "sha256": "0a9e854615381e1f6cb13032bcff19fb290079f9dafa00afac6129fcc92692a2"
+    }
+  ],
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "metadataSerializationDifferences": false,
+  "additionalSaves": 0,
+  "parentIsAdditionalIndependentReviewer": false,
+  "finalFullCreateInvocation": "NOT_VERIFIED_NOT_RERUN",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

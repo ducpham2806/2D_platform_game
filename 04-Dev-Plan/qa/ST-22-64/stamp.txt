@@ -1,0 +1,8 @@
+ST-22-64
+Base: a67243e8af6e46e288ba68a9758550f8c564f2a5
+Branch: feat/ohmygame-studio-integration
+Date: 2026-12-10T15:09:11.429319+00:00
+Node: v24.22.3
+Three: r170
+OhMyGame: ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b beta.5.12
+Browser: Chromium /usr/bin/chromium; Playwright; SwiftShader; not device performance.

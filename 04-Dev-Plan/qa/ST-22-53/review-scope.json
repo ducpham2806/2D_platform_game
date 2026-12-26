@@ -1,0 +1,29 @@
+{
+  "status": "TECHNICAL_PASS_DRAFT_REVIEW_ONLY",
+  "candidateSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceSha256": "c2906fdf62c0cb1959ba88edaaba4c10dc10f5aeb542803ee093ef87208a4874",
+  "runtimeKaiSha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+  "builderSha256": "680204d526c358a8337e10a220473f692e7a9ff26a260e214dc1627edfa0f50f",
+  "controlsSha256": "17ef3669c31cc2ff1ded2356e4ae3925df76b410fd879892907a218df814c047",
+  "coreReviewerSha256": "24cd4bd8ddec4c104c59508cdef37d15f2a21abb978c0482be2e2acb8040e14a",
+  "rendererSha256": "a0c79a43241cee85435ba857d1fa51b8170fbfd64f513f2c94f92fb0bf73900a",
+  "technicalCoreChecks": 1047,
+  "frames": 680,
+  "stills": 12,
+  "plantTimeSeconds": 0.30000001192092896,
+  "postPlantMaxFootVertexDriftM": 1.3706806526694012e-06,
+  "replacedClip": "Land",
+  "otherRawClipsPreserved": 10,
+  "rootFixed": true,
+  "displayOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "limits": [
+    "Finite post-event asset target-lock only",
+    "Net whole-clip XZ remains; air recenter faster",
+    "Paused-source diagnostics are not moving-source blend acceptance",
+    "No gravity/contact controller/art/gameplay/G1 or new Tripo model acceptance"
+  ]
+}

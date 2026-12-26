@@ -1,0 +1,31 @@
+{
+  "status": "IMPLEMENTATION_HISTORY_NOT_SOURCE_ASSET_DEFECT",
+  "planCommittedBeforePosedMeasurements": true,
+  "initialRun": {
+    "subprocessExitCodes": [
+      0,
+      0
+    ],
+    "protectedFiles": 3514,
+    "numericalReportProduced": true
+  },
+  "finalRun": {
+    "subprocessExitCodes": [
+      0,
+      0
+    ],
+    "protectedFiles": 3515,
+    "changes": [
+      "Guard canvas/assets.json to align exact eight root-mutable paths.",
+      "Compare canonical serialization digests to retain signed-zero distinctions for all original/copied authoring properties; retain122other per-curve fingerprints.",
+      "Repeat immutable Blender static key/source preflight before first posed backend, then B0/copy/B1/B2, then native.",
+      "Pin retained native module/static provenance/clock inputs before execution; remove tautological redundant metadata assertion."
+    ],
+    "samplingPolicyClockAndMetricDefinitionsUnchanged": true,
+    "allFourNumericalMetricsExactlyEqualToInitialRun": true,
+    "allCoordinateDigestsExactlyEqualToInitialRun": true,
+    "muzzleAndAlgebraExactlyEqualToInitialRun": true
+  },
+  "extraGridOrPerChannelExperiments": false,
+  "newSourceAssetRuntimeChange": false
+}

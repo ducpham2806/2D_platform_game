@@ -1,0 +1,433 @@
+{
+  "status": "PASS_ONE_DRAFT_SAVE_AS_PENDING_FRESH_REOPEN",
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "candidateBytes": 3942552,
+  "sourceCanonicalDigest": "e8d54e15a61998308baa85ca534103c6967272411406dae56fe932a7ce51ad6d",
+  "candidateCanonicalDigest": "1accae94e15b92d4c86763fa224eea1cf23c706796738091dff5b3e7307cfefc",
+  "domainDigests": {
+    "schema": "a19ecdc7884987ecc4d71142bff9f588d3910c36212587b98d4a1174c60fd4c7",
+    "actions": "9b1a21fb85c4fae3df23a89e56c8e2af14bce563119dd37ff7136812c3a0412e",
+    "actionExtraAuthored": "2d7c6465ac0a4d58d0d42ac99012133e294620d086b592347a7d218ae9fe1b05",
+    "objects": "a448dacb2a2fd8c64ddd6b048eebb1e48d85cb54eeca83869da6b2660ce5d62d",
+    "meshes": "cd3b5edc7184c34483f9faf4012fe10c1c52bdea4e2e0b116531c6175819d220",
+    "armatures": "05890080c9350955239d28c2e81b7de6acb4fe3fd8dcfb85f6d2c3da55281eee",
+    "materials": "a8d8a5a1b8f122f701319c073dbdea21c7d8edb1c51bfc012b2e0f9063574915",
+    "collections": "ba41f9e679bfcdc096ca312e5036a888f189d20681906e9024532f8a0c32b3df",
+    "scenes": "cf8b7b64af8f93f7270af1c15a2de542faf286e1b0dca7a2588de2bfa107e2a8",
+    "worlds": "0775e4c192e9cdf90fc87ae8231587e56d9004df34cc3158682d4edfc2ea0e11",
+    "cameras": "db7829dacef3b013091449836583c16bf8400f96de3ea91e38c76f1a634e0b8b",
+    "lights": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "images": "1f6e74af8ec19fd5a89d6be5d2f752e67eb765b2a2a9cd04c805f7d09f1f5a7a",
+    "textures": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "curves": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "node_groups": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "texts": "d44ae7555811adc7a6a629000db4eba7de22106beceeb61e859e61f1f8c62124",
+    "inventory": "5038ce64bef0624a9fd18b5b0166e14cc027f8641ef95901d83f3a9a785f22bb"
+  },
+  "originalActionCount": 11,
+  "savedActionCount": 12,
+  "allActionCurves": {
+    "AirLand_Unit-K Rig": 130,
+    "Dash_Unit-K Rig": 130,
+    "DashToFall_Unit-K Rig": 130,
+    "DashToIdle_Unit-K Rig": 130,
+    "Fall_Unit-K Rig": 130,
+    "Idle_Unit-K Rig": 130,
+    "Jump_Unit-K Rig": 130,
+    "Land_Unit-K Rig": 130,
+    "Pose_Check_Unit-K Rig": 130,
+    "Run_Unit-K Rig": 130,
+    "Shoot_Unit-K Rig": 130,
+    "Unit-K.Shoot.ZeroTangent.DRAFT": 130
+  },
+  "newAction": "Unit-K.Shoot.ZeroTangent.DRAFT",
+  "actionCopyCount": 1,
+  "policyPatchCount": 1,
+  "SaveAsCount": 1,
+  "saveOptions": {
+    "check_existing": false,
+    "compress": false,
+    "relative_remap": false,
+    "copy": false
+  },
+  "newActionReferenceReadback": {
+    "users": 1,
+    "useFakeUser": true,
+    "activeObjectRefs": [],
+    "nlaStripRefs": []
+  },
+  "originalActionRefsExactSource": true,
+  "allOriginalActionsExact85": true,
+  "sourceOnlyIntentionalDiffNewAction": true,
+  "frozen85CurveDiffAndAll64HandlesExact": true,
+  "opening": {
+    "frame": 0,
+    "subframe": 0.0,
+    "objectAnimation": [
+      {
+        "name": "Unit-K Rig",
+        "action": null,
+        "influence": 1.0,
+        "blend": "REPLACE",
+        "nlaMutes": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "basis": {
+      "Pelvis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Spine": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Helmet": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Arm.R": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Forearm.R": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Arm.L": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Forearm.L": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Thigh.R": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Shin.R": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Foot.R": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Thigh.L": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Shin.L": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Foot.L": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "sourceGLBSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceBlendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+  "noGLBExportOrRuntimePromotion": true,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

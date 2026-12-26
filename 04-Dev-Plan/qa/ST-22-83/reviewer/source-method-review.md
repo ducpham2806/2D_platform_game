@@ -1,0 +1,15 @@
+# Source and method review
+
+Target: CyberVanguard `/workspace/work/2D_platform_game`; predeclaration `04-Dev-Plan/qa/ST-22-83/plan.md` is byte-equal to commit d5a8477331e71d3bd2f656e50c33e99e67ab7318, based on 938ae68a36d8596ec9fc67b93319ba68343c0236. The plan-only `method-review.json` was read before the runtime audit and is source-pinned.
+
+Role/skill read: GameStudioAgents `studio_qa.toml`; `nama-studio-router/SKILL.md` and graph-and-evidence reference; `threejs-gltf-loading/SKILL.md`. The task keeps the project's actual Three r170 pin; the loading skill's examples target r187 and trigger no upgrade/install. Installed tool versions are Node v24.22.3, Three170, Blender4.3.2/importer4.3.47, Python3.12.14, NumPy2.3.5.
+
+Worker source review: `run.py`, `native.mjs`, `bpy_probe.py`, README, manifest/SHA and compact outputs. Worker K uses only static default/edit-rest data; posed data is not fitted. Native uses actual parser associations for every raw joint; Bpy references saved bone matrix_local and depsgraph pose matrices. The Worker reuses ST81 raw decoder and shared historical static context. This fact is distinguished from the new independent reviewer GLB decoder, algebra and selected backend probe code.
+
+The reviewer uses solve(C·G0,H0) for K, solve(Kᵀ,H(t)ᵀ)ᵀ for Jhat, solve(parent,child) for local frames, and separate Frobenius/translation norms. Full input/computed affine/invertibility, IBM/default residual, K singular values/determinants/conditions, exact report ranking/ties, lower numerical rank ambiguity, flags, units and raw bases are audited. There is no rotation-angle/TRS-parity inference or invented acceptance threshold. Selected fresh backend code operates only on default/edit-rest and the already declared posed clock.
+
+Current installed importer four-file hashes and exact stripped-statement locations match method review; the runtime audit rechecks dispatch, values[1::3], vnode/base-rotation and edit-bone conversion, make_fcurve and BEZIER/AUTO creation. This is current static source behavior, not historical ST79 implementation identity or quantitative causal proof. The historical importer hash was not retained.
+
+Audit development history: the first all-row audit stopped on an overly strict demand that inverse- and solve-based arithmetic give identical order for every near-zero lower rank. The only such pair is documented in findings/audit JSON. The auditor was corrected to verify exact report sort/ties separately, require independent maxima and all orders outside its explicit arithmetic tolerance, and retain reordered pairs. No Worker, source, metric definition, posed backend data, quality threshold or case scope changed. Final audit exited0. Fresh backend observations already existed, so no redundant pipeline or new pose experiment was needed for that correction.
+
+Protected source receipts include all old QA81/82 files, GLB, blend, plan, method review and frozen Worker inventory before/after. No product edit/save/reimport/export, installation, network/provider call, purchase, external messaging, commit or push was performed. Root handles integration and commit.

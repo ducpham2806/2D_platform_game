@@ -1,0 +1,15 @@
+{
+  "gameTests": 895,
+  "animationTests": 15,
+  "assetTests": 17,
+  "existingRuntimeGlbs": 5,
+  "docsWarnings": 0,
+  "ohmygame": "ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b",
+  "canvasNodes": 211,
+  "rawPreflight": "NEEDS_WORK",
+  "guardedPreflight": "PASS_NAMES_AND_SIGN_ONLY",
+  "review": "SELF_ONLY",
+  "next": "Predeclare read-only midpoint and near-boundary samples for five intervals. Keep both GLBs frozen.",
+  "runtimeEligible": false,
+  "G1": "OPEN"
+}

@@ -1,0 +1,18 @@
+ST-22-78 evidence verification; model/followups DRAFT, no human art approval
+Base:bad781e42cdb0638db3b184e72ce10e656d49937
+Native Idle@0: one owned/rendered rig + one mixer + one native action weight1; no elapsed advance/overlay/FX. Source/templates retained; not one total rig in memory or GPU/GC/performance proof.
+PC1280x800/DPR1:96px caption +1280x704 viewport; 4fullbody +2leftforearm/hand closeups. Six final PNGs opened by root.
+Source77/findings77/76/model/helper/clip/material/VFX/runtime unchanged. Idle0 is not verified neutral/T-pose/bind pose.
+6832wholebody/842ForearmLweight>0.5/624lower45%Yband; heuristic framing only, no anatomical segmentation, occlusion/allpose/art acceptance.
+Capture parent rerun:9report/PNG outputs byte-identical in same environment; not crossGPU/browser guarantee or independent/human judgment.
+Source package frozen at17files; QA78 records current review separately from source handoff pending label.
+6a9395c6ecd60518edbf64fe19730eed5743707f3939fc69557a51c3d1f7132f  05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/capture.mjs
+952430827d7d987150c78bea72c531b37dd2eaff4dad60d549b3e6cf266d24fe  05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/probe.mjs
+18e26e505b65e72194883871df4e173d7f523d8a69c2438e06dc1e535386a09d  05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/capture-report.json
+71f549bde79b257236dfad48ba4a141d68b8ad0dc4fac368a79d4c2265582955  05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/pose-report.json
+0d952d8fccebbc74e85c0c67ff390846e0239199727a91ce1560230a72d7c683  05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/framing-report.json
+1ba247be26da800ab342380644f055e5628c3137c23ae4b7cb4222c6d8ab4bb3  05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/followup.json
+88c81236a34f391fbaa89ca492f06688f256855f38cabe98b9ef0f7fb8d81b18  05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/input-pins.json
+b7b033b8a9a63a20a887e09cff45237cc85d7af5a282d39deac5e77adc0cc3dc  05-Assets/prototype-3d/review/kai-unit-k/idle-hand-review/SHA256SUMS
+Fresh Reviewer9technicalPASS,3visualDRAFT/12images opened,0product defects in scope; parent6JSON+3PNG exact. Reviewer bundle/stamp/SHA retained unchanged; not secondReviewer or human art approval.
+Independent NDC max1.3322676295501878e-15; raw quaternion length residual3.487399813373315e-8 retained. No normalization/repair/general exactness claim.

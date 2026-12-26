@@ -1,0 +1,260 @@
+{
+  "status": "MEASURED_ONE_CASE_CLOCK_SUBSTITUTION_DRAFT",
+  "rowId": "Shoot::mid-02",
+  "phase": {
+    "n": 5,
+    "d": 34
+  },
+  "requestedSeconds": 0.08823529762380264,
+  "actualBpySeconds": 0.08823529879252116,
+  "actualBpyCombinedFrame": 2.117647171020508,
+  "fps": 24,
+  "fpsBase": 1.0,
+  "clockDeltaSeconds": 1.1687185247355458e-09,
+  "nativeClockStates": [
+    {
+      "time": 0.08823529762380264,
+      "actionTime": 0.08823529762380264,
+      "duration": 0.6000000238418579,
+      "weight": 1,
+      "effectiveTimeScale": 1,
+      "paused": false,
+      "enabled": true,
+      "loop": 2200,
+      "clamp": true,
+      "activeActions": 1
+    },
+    {
+      "time": 0.08823529879252116,
+      "actionTime": 0.08823529879252116,
+      "duration": 0.6000000238418579,
+      "weight": 1,
+      "effectiveTimeScale": 1,
+      "paused": false,
+      "enabled": true,
+      "loop": 2200,
+      "clamp": true,
+      "activeActions": 1
+    }
+  ],
+  "bpyClockState": {
+    "frame": 2.117647171020508,
+    "requestedFrame": 2.117647142971263,
+    "fps": 24,
+    "fpsBase": 1.0,
+    "action": "Shoot_Unit-K Rig",
+    "influence": 1.0,
+    "blend": "REPLACE",
+    "allNlaMuted": true
+  },
+  "coordinateDigests": {
+    "Nrequested": "68c349a5db5d7818dc75d7006ff486b39758c0de286a7bc4b408f3bca7b6ec5f",
+    "Nactual": "f84bac36638558a3912f57990d2c928b86302139c4d6630ec1c20c324819869a",
+    "B": "903128c004e5ada0eddd4a3fc0f4b78990715323917106a31e9538194f48d943"
+  },
+  "baselineNativeAndBpyDigestsMatchST81": true,
+  "baselineMuzzleOriginsMatchST81": true,
+  "vertexMetrics": [
+    {
+      "name": "baseline_B_minus_Nrequested",
+      "validVertices": 6832,
+      "maxDistanceMeters": 0.04015767560807953,
+      "rmsMeters": 0.005198419222669988,
+      "sumSquaredDistances": 0.18462497841671688,
+      "maxAbsoluteComponentMeters": 0.03399646897417741,
+      "witness": {
+        "globalOrdinal": 3934,
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "left": [
+          -0.4405655562877655,
+          -0.47847890853881836,
+          0.9269165992736816
+        ],
+        "right": [
+          -0.43234163810455556,
+          -0.503262950536308,
+          0.957424915225669
+        ],
+        "delta": [
+          -0.008223918183209944,
+          0.024784041997489625,
+          -0.03050831595198733
+        ],
+        "exactTiedGlobalOrdinals": [
+          3934,
+          3935,
+          3936
+        ]
+      }
+    },
+    {
+      "name": "nativeClockResponse_Nactual_minus_Nrequested",
+      "validVertices": 6832,
+      "maxDistanceMeters": 7.145318444848352e-09,
+      "rmsMeters": 9.254517112835858e-10,
+      "sumSquaredDistances": 5.851340663277846e-15,
+      "maxAbsoluteComponentMeters": 6.088535009496354e-09,
+      "witness": {
+        "globalOrdinal": 3934,
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "left": [
+          -0.4323416365634037,
+          -0.5032629547747631,
+          0.9574249207678639
+        ],
+        "right": [
+          -0.43234163810455556,
+          -0.503262950536308,
+          0.957424915225669
+        ],
+        "delta": [
+          1.5411518727859175e-09,
+          -4.2384551424135e-09,
+          5.5421949252121294e-09
+        ],
+        "exactTiedGlobalOrdinals": [
+          3934,
+          3935,
+          3936
+        ]
+      }
+    },
+    {
+      "name": "remaining_B_minus_Nactual",
+      "validVertices": 6832,
+      "maxDistanceMeters": 0.04015768275001159,
+      "rmsMeters": 0.005198420147710051,
+      "sumSquaredDistances": 0.18462504412342876,
+      "maxAbsoluteComponentMeters": 0.03399647506271242,
+      "witness": {
+        "globalOrdinal": 3934,
+        "primitive": 1,
+        "localOrdinal": 1776,
+        "left": [
+          -0.4405655562877655,
+          -0.47847890853881836,
+          0.9269165992736816
+        ],
+        "right": [
+          -0.4323416365634037,
+          -0.5032629547747631,
+          0.9574249207678639
+        ],
+        "delta": [
+          -0.008223919724361817,
+          0.024784046235944768,
+          -0.030508321494182256
+        ],
+        "exactTiedGlobalOrdinals": [
+          3934,
+          3935,
+          3936
+        ]
+      }
+    }
+  ],
+  "originalWitness3934": {
+    "ordinal": 3934,
+    "B": [
+      -0.4405655562877655,
+      -0.47847890853881836,
+      0.9269165992736816
+    ],
+    "Nrequested": [
+      -0.43234163810455556,
+      -0.503262950536308,
+      0.957424915225669
+    ],
+    "Nactual": [
+      -0.4323416365634037,
+      -0.5032629547747631,
+      0.9574249207678639
+    ],
+    "baseline": [
+      -0.008223918183209944,
+      0.024784041997489625,
+      -0.03050831595198733
+    ],
+    "nativeClockResponse": [
+      1.5411518727859175e-09,
+      -4.2384551424135e-09,
+      5.5421949252121294e-09
+    ],
+    "remaining": [
+      -0.008223919724361817,
+      0.024784046235944768,
+      -0.030508321494182256
+    ],
+    "reconstruction": [
+      -0.008223918183209944,
+      0.024784041997489625,
+      -0.03050831595198733
+    ],
+    "reconstructionResidual": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maxAbsReconstructionResidualMeters": 0.0
+  },
+  "maxVertexReconstructionResidualMeters": 0.0,
+  "muzzleOrigin": {
+    "ordinal": null,
+    "B": [
+      -0.3537213206291199,
+      -0.5102142691612244,
+      1.0018560886383057
+    ],
+    "Nrequested": [
+      -0.34479208171414677,
+      -0.5283416683924689,
+      1.034048274069279
+    ],
+    "Nactual": [
+      -0.3447920800599101,
+      -0.5283416714329343,
+      1.034048279874364
+    ],
+    "baseline": [
+      -0.008929238914973103,
+      0.018127399231244512,
+      -0.03219218543097324
+    ],
+    "nativeClockResponse": [
+      1.6542366920724305e-09,
+      -3.0404654349780458e-09,
+      5.80508507930233e-09
+    ],
+    "remaining": [
+      -0.008929240569209795,
+      0.018127402271709947,
+      -0.03219219123605832
+    ],
+    "reconstruction": [
+      -0.008929238914973103,
+      0.018127399231244512,
+      -0.03219218543097324
+    ],
+    "reconstructionResidual": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maxAbsReconstructionResidualMeters": 0.0,
+    "normsMeters": {
+      "baseline": 0.03800882415060692,
+      "nativeClockResponse": 6.7586937992953574e-09,
+      "remaining": 0.03800883090601666
+    }
+  },
+  "limits": [
+    "One predeclared sample only; native-clock substitution, not a general clock error bound.",
+    "Remaining differences do not isolate interpolation/import/skin/FP/backend causes or prove a source defect.",
+    "No acceptance threshold, full curve, C1, aim/contact, art/neutral/PBR/roundtrip/runtime or human/G1 approval.",
+    "Muzzle origin only; not aim direction or hit/range."
+  ],
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

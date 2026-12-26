@@ -1,0 +1,118 @@
+{
+  "policyGridChanges": 0,
+  "candidateBuildAttempts": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "NEEDS_WORK_HARNESS",
+      "reason": "Incorrect embedded-Python assumption; no source opened.",
+      "exitCode": 1,
+      "logSha256": "43ec2fc35b1186420d847a1bc52701b9d3442ac8d5d21d9bf8312a160466fe50",
+      "scope": {
+        "actionAssignments": 0,
+        "actionCopies": 0,
+        "posedMeshEvaluations": 0,
+        "saveOrExport": false,
+        "candidateCreated": false
+      }
+    },
+    {
+      "attempt": 2,
+      "status": "NEEDS_WORK_HARNESS",
+      "reason": "RNA modifier does not support IDProperties; static preflight passed, no pose/copy/save.",
+      "exitCode": 1,
+      "logSha256": "e1aac0181e41e09178fd2b4a8f4198842d0cc97d8e1ffb4faa7b6feeac015d60",
+      "scope": {
+        "actionAssignments": 0,
+        "actionCopies": 0,
+        "posedMeshEvaluations": 0,
+        "saveOrExport": false,
+        "candidateCreated": false
+      }
+    },
+    {
+      "attempt": 3,
+      "status": "NEEDS_WORK_HARNESS",
+      "reason": "Group-valued cycles IDProperty has no UI-data API; static preflight passed, no pose/copy/save.",
+      "exitCode": 1,
+      "logSha256": "b60b6fb44886cfdeedd9a5b4b43d52576833523aecc3b1b1f502ac594d9e14e3",
+      "scope": {
+        "actionAssignments": 0,
+        "actionCopies": 0,
+        "posedMeshEvaluations": 0,
+        "saveOrExport": false,
+        "candidateCreated": false
+      }
+    },
+    {
+      "attempt": 4,
+      "status": "NEEDS_WORK_HARNESS",
+      "reason": "Image has no animation_data RNA attribute; static preflight passed, no pose/copy/save.",
+      "exitCode": 1,
+      "logSha256": "653f8454947a33d60bab15644523a431c9bf5371c4a58259f4d205ae42fe5f70",
+      "scope": {
+        "actionAssignments": 0,
+        "actionCopies": 0,
+        "posedMeshEvaluations": 0,
+        "saveOrExport": false,
+        "candidateCreated": false
+      }
+    },
+    {
+      "attempt": 5,
+      "status": "PASS_STATIC_ONLY",
+      "reason": "Initial serializer passed; before bounded coverage additions.",
+      "exitCode": 0,
+      "logSha256": "522a9670e5522c3b360ebdfc6efe2289a8af10b117704950a152b9ccf5d47a1c",
+      "scope": {
+        "actionAssignments": 0,
+        "actionCopies": 0,
+        "posedMeshEvaluations": 0,
+        "saveOrExport": false,
+        "candidateCreated": false
+      }
+    },
+    {
+      "attempt": 6,
+      "status": "PASS_STATIC_ONLY",
+      "reason": "Bounded coverage/ref controls passed; before save API schema record.",
+      "exitCode": 0,
+      "logSha256": "522a9670e5522c3b360ebdfc6efe2289a8af10b117704950a152b9ccf5d47a1c",
+      "scope": {
+        "actionAssignments": 0,
+        "actionCopies": 0,
+        "posedMeshEvaluations": 0,
+        "saveOrExport": false,
+        "candidateCreated": false
+      }
+    },
+    {
+      "attempt": 7,
+      "status": "PASS_STATIC_ONLY",
+      "reason": "Final frozen scripts passed; first fresh source report and snapshot.",
+      "exitCode": 0,
+      "logSha256": "522a9670e5522c3b360ebdfc6efe2289a8af10b117704950a152b9ccf5d47a1c",
+      "scope": {
+        "actionAssignments": 0,
+        "actionCopies": 0,
+        "posedMeshEvaluations": 0,
+        "saveOrExport": false,
+        "candidateCreated": false
+      }
+    },
+    {
+      "attempt": 8,
+      "status": "PASS_STATIC_ONLY",
+      "reason": "Final frozen scripts passed; second fresh source report and snapshot byte-exact.",
+      "exitCode": 0,
+      "logSha256": "522a9670e5522c3b360ebdfc6efe2289a8af10b117704950a152b9ccf5d47a1c",
+      "scope": {
+        "actionAssignments": 0,
+        "actionCopies": 0,
+        "posedMeshEvaluations": 0,
+        "saveOrExport": false,
+        "candidateCreated": false
+      }
+    }
+  ]
+}

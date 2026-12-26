@@ -1,0 +1,315 @@
+{
+  "status": "PASS_STATIC_SOURCE_ONLY_NO_CANDIDATE",
+  "startup": {
+    "blender": "4.3.2",
+    "python": "3.13.5",
+    "importer": [
+      4,
+      3,
+      47
+    ],
+    "fileLoaded": false,
+    "ids": {
+      "actions": [],
+      "objects": [
+        "Camera",
+        "Cube",
+        "Light"
+      ],
+      "scenes": [
+        "Scene"
+      ],
+      "meshes": [
+        "Cube"
+      ],
+      "armatures": []
+    }
+  },
+  "staticST85RepeatExact": true,
+  "sourceAuthoringSchema": "ST86_SOURCE_AUTHORING_CANONICAL_V1",
+  "sourceAuthoringDigest": "e8d54e15a61998308baa85ca534103c6967272411406dae56fe932a7ce51ad6d",
+  "domainDigests": {
+    "schema": "a19ecdc7884987ecc4d71142bff9f588d3910c36212587b98d4a1174c60fd4c7",
+    "actions": "17caf8589bfdef1cf153c1d43a6a53979377aaf57ae41b3cdf2d0ae8bdb65830",
+    "actionExtraAuthored": "3dc9fad24867f660556f119873ce39476baae38329ef79f6675035865f405cc7",
+    "objects": "a448dacb2a2fd8c64ddd6b048eebb1e48d85cb54eeca83869da6b2660ce5d62d",
+    "meshes": "cd3b5edc7184c34483f9faf4012fe10c1c52bdea4e2e0b116531c6175819d220",
+    "armatures": "05890080c9350955239d28c2e81b7de6acb4fe3fd8dcfb85f6d2c3da55281eee",
+    "materials": "a8d8a5a1b8f122f701319c073dbdea21c7d8edb1c51bfc012b2e0f9063574915",
+    "collections": "ba41f9e679bfcdc096ca312e5036a888f189d20681906e9024532f8a0c32b3df",
+    "scenes": "cf8b7b64af8f93f7270af1c15a2de542faf286e1b0dca7a2588de2bfa107e2a8",
+    "worlds": "0775e4c192e9cdf90fc87ae8231587e56d9004df34cc3158682d4edfc2ea0e11",
+    "cameras": "db7829dacef3b013091449836583c16bf8400f96de3ea91e38c76f1a634e0b8b",
+    "lights": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "images": "1f6e74af8ec19fd5a89d6be5d2f752e67eb765b2a2a9cd04c805f7d09f1f5a7a",
+    "textures": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "curves": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "node_groups": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "texts": "d44ae7555811adc7a6a629000db4eba7de22106beceeb61e859e61f1f8c62124",
+    "inventory": "d8117dcda65a29705217f8d0b7aa164460e93fe76e22d2fd7b23f15514e5b910"
+  },
+  "originalActionsPerActionDigestsExactST85": {
+    "AirLand_Unit-K Rig": "5ba074b663ceffb36bed8a24c247c840a0822d382bbb7de71c631339a464a686",
+    "Dash_Unit-K Rig": "bd4286e4e441918888467b5b9e88b799baaacf4710f0b1470d442f359cde45a4",
+    "DashToFall_Unit-K Rig": "f03f76f448707e53ee8f28f7b837bcdc5af86cb3bbf004e66b758f157bf14798",
+    "DashToIdle_Unit-K Rig": "fe5cebcfb866e4e89e2cd77bc4d3265dd3dae196fc873a9f1e2becb682e94013",
+    "Fall_Unit-K Rig": "d1db0ced9ea64790e9d0460240dace9da446dc54bf08afb85df33bac3d0542a0",
+    "Idle_Unit-K Rig": "2edc2a08247e4e1e0c7d7398016942b9dd12316e757b3d95c9abf9bd1766644d",
+    "Jump_Unit-K Rig": "787d81af6c7b961d3167146b393137efd12dfaedca231c0d022b734e7b0c8b02",
+    "Land_Unit-K Rig": "5b84e72ec2f920718b19aa46dcf66116db5fc943f5687187b4d52f7d44be8cdf",
+    "Pose_Check_Unit-K Rig": "ff30f87ab49cc3b688cf172bf69de0ecac3de01107fe9cac0a88709f4a237c34",
+    "Run_Unit-K Rig": "33d5e6ea1956d0fa1c08991b7538eb9c92e50621430675c4daf68f53534edca7",
+    "Shoot_Unit-K Rig": "cc9662263e1374aa346ca94465de147218be6e98e6ae94cec7546e6bbf1fe5fe"
+  },
+  "sourceSavedState": {
+    "frame": 0,
+    "subframe": 0.0,
+    "activeAction": null,
+    "nlaTracks": 11,
+    "allNlaMuted": true,
+    "identityPoseBases": true
+  },
+  "counts": {
+    "objects": 7,
+    "actions": 11,
+    "armatures": 1,
+    "meshes": 2,
+    "materials": 6,
+    "images": 1,
+    "collections": 3,
+    "scenes": 1,
+    "cameras": 2,
+    "lights": 0,
+    "texts": 1,
+    "worlds": 1,
+    "textures": 0,
+    "curves": 0,
+    "node_groups": 0
+  },
+  "boundedCoverage": {
+    "requiredAbsentDomains": {
+      "shape_keys": 0,
+      "node_groups": 0,
+      "curves": 0,
+      "textures": 0,
+      "libraries": 0,
+      "fonts": 0,
+      "metaballs": 0,
+      "lattices": 0,
+      "particles": 0,
+      "hair_curves": 0,
+      "pointclouds": 0,
+      "volumes": 0,
+      "grease_pencils": 0
+    },
+    "allIDLibraryOverrides": 0,
+    "objectAndPoseConstraintCount": 0,
+    "nonRenderImages": [],
+    "imageReadback": [
+      {
+        "name": "Render Result",
+        "type": "RENDER_RESULT",
+        "source": "VIEWER",
+        "filepath": "",
+        "packed": false,
+        "pixelCount": 0
+      }
+    ],
+    "objectModifierTypes": {
+      "Unit-K Skin": [
+        "ARMATURE"
+      ]
+    },
+    "materialNodeTypes": {
+      "Amber | latch": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "Graphite | flexible joint": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "Ice | optical core": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "Petrol | enamel": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "Porcelain | warm satin": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "Recess | carbon": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ]
+    },
+    "worldNodeTypes": {
+      "ST79 Review Background - DRAFT": []
+    }
+  },
+  "saveAsReadOnlyAPISchema": {
+    "check_existing": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "compress": {
+      "type": "BOOLEAN",
+      "default": false
+    },
+    "relative_remap": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "copy": {
+      "type": "BOOLEAN",
+      "default": false
+    }
+  },
+  "rawActionUsersAndDurableRefs": {
+    "AirLand_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "AirLand",
+          "strip": "AirLand_Unit-K Rig"
+        }
+      ]
+    },
+    "Dash_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "Dash",
+          "strip": "Dash_Unit-K Rig"
+        }
+      ]
+    },
+    "DashToFall_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "DashToFall",
+          "strip": "DashToFall_Unit-K Rig"
+        }
+      ]
+    },
+    "DashToIdle_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "DashToIdle",
+          "strip": "DashToIdle_Unit-K Rig"
+        }
+      ]
+    },
+    "Fall_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "Fall",
+          "strip": "Fall_Unit-K Rig"
+        }
+      ]
+    },
+    "Idle_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "Idle",
+          "strip": "Idle_Unit-K Rig"
+        }
+      ]
+    },
+    "Jump_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "Jump",
+          "strip": "Jump_Unit-K Rig"
+        }
+      ]
+    },
+    "Land_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "Land",
+          "strip": "Land_Unit-K Rig"
+        }
+      ]
+    },
+    "Pose_Check_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "Pose_Check",
+          "strip": "Pose_Check_Unit-K Rig"
+        }
+      ]
+    },
+    "Run_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "Run",
+          "strip": "Run_Unit-K Rig"
+        }
+      ]
+    },
+    "Shoot_Unit-K Rig": {
+      "users": 2,
+      "useFakeUser": true,
+      "activeObjectRefs": [],
+      "nlaStripRefs": [
+        {
+          "object": "Unit-K Rig",
+          "track": "Shoot",
+          "strip": "Shoot_Unit-K Rig"
+        }
+      ]
+    }
+  },
+  "sourceGLBSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "sourceBlendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+  "idsUnchangedWithinProcess": true,
+  "scope": {
+    "activeActionAssignments": 0,
+    "actionCopies": 0,
+    "posedMeshEvaluations": 0,
+    "saveOrExportCalls": 0,
+    "candidateCreated": false
+  }
+}

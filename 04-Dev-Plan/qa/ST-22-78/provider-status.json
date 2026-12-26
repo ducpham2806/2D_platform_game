@@ -1,0 +1,10 @@
+{
+  "observedAt": "2026-12-11T08:59:12.762679+00:00",
+  "catalogUrl": "http://127.0.0.1:43110/model3d-models/catalog",
+  "result": "curl7/connectionrefused/HTTP000",
+  "tripoLoginCreditsJobs": "NOT_VERIFIED",
+  "activationRetry": false,
+  "jobSubmitted": false,
+  "balanceRefillPurchase": false,
+  "independentWork": "Original local GLB native Idle@0 static capture +left forearm/hand evidence"
+}

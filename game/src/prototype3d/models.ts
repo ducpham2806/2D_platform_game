@@ -149,6 +149,30 @@ export class KaiActor {
     this.current = 'Idle';
   }
 
+  get snapshot() {
+    return {
+      currentClip: this.current ?? null,
+      mixerTime: this.mixer?.time ?? null,
+      rootVisible: this.root.visible,
+      rootPosition: this.root.position.toArray() as [number, number, number],
+      yaw: this.root.rotation.y,
+      shotFlash: {
+        visible: this.flash.visible,
+        remainingSeconds: this.flashTime,
+        opacity: this.flash.material.opacity,
+        previousShots: this.previousShots,
+      },
+      actions: Array.from(this.actions, ([clip, action]) => ({
+        clip,
+        time: action.time,
+        effectiveWeight: action.getEffectiveWeight(),
+        enabled: action.enabled,
+        paused: action.paused,
+        running: action.isRunning(),
+      })),
+    };
+  }
+
   get barrel(): THREE.Vector3 {
     return this.flash.getWorldPosition(new THREE.Vector3());
   }

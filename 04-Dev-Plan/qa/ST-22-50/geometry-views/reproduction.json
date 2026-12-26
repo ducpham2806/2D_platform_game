@@ -1,0 +1,30 @@
+{
+  "status": "PASS_RENDERED_AFTER_PATH_ONLY_ADAPTATION",
+  "candidateSha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+  "views": [
+    {
+      "view": "front",
+      "originalSha256": "608286d8b7359ce79f5bd10214cea9edf8fd24513d52c3ae85ffaefb1a24b38a",
+      "reproducedSha256": "b5db18328158b3203116721076999a6078ce7a8336f840e58d4c35d8e83a5c69",
+      "byteExact": false
+    },
+    {
+      "view": "right",
+      "originalSha256": "d2348b9da32fb209ad703f83d8d983056846e5c042c24186df79a771255dcab5",
+      "reproducedSha256": "8fd75fae71e5dd6afe90690b6471f43c940b5ff3c8f95ccc7f26a88ee5e0674e",
+      "byteExact": false
+    },
+    {
+      "view": "rear",
+      "originalSha256": "c727e5ed85ecc3956495e2615390328caa986d2b774690b61b16d3f6630dc3d1",
+      "reproducedSha256": "ceb5aec0f7c14415bd4e559b264c797b09238815b110e11e1cda938f6f215525",
+      "byteExact": false
+    },
+    {
+      "view": "threequarter",
+      "originalSha256": "e75793fe8f329b2ade696a6a6156e91a9a7c3aa82535b0f4fbda2b5e8b7f64f5",
+      "reproducedSha256": "fbd45da69d2e8f609af3edae5a543ddcc8b8b604cf513c7af9e54defd230b3c8",
+      "byteExact": false
+    }
+  ]
+}

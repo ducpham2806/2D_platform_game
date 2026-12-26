@@ -1,0 +1,461 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "source": {
+    "path": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/smooth-motion-study/Unit-K-Motion-Smooth-draft.glb",
+    "sha256": "35ec673c982c41ba3e2ecbd69d2f0ba4c25526b3710bedad55432f3ce5070bf9",
+    "bytes": 546260,
+    "originalBinaryPrefixBytes": 458764
+  },
+  "candidate": {
+    "filename": "Unit-K-Shoot-draft.glb",
+    "sha256": "ae8a355fd9495bb5b42390d626c393159f35e2d49d04d4f27d9ad993dff2933a",
+    "bytes": 557140,
+    "joints": 13,
+    "triangles": 3626,
+    "clips": [
+      "Pose_Check",
+      "Run",
+      "Jump",
+      "Dash",
+      "DashToIdle",
+      "Idle",
+      "DashToFall",
+      "AirLand",
+      "Shoot"
+    ],
+    "newClipChannels": 39
+  },
+  "authoring": {
+    "filename": "authoring-shoot.json",
+    "sha256": "c804e672260a2a5c5014e2571948d608ce5baf3dd7d6c92172c1a2cd9b5aa598",
+    "method": "Minimal-twist upper-arm direction alignment to normalized [-0.32,-0.72,0.616]; minimal-twist forearm +Y alignment to world +Z; recoil world-X upper-arm -1.5 degrees, forearm -4 degrees; hemisphere aligned; component-Hermite zero shared tangents ease each mechanical phase."
+  },
+  "event": {
+    "fireTimeSeconds": 0.18,
+    "aimWindowSeconds": [
+      0.13,
+      0.38
+    ],
+    "flashWindowSeconds": [
+      0.18,
+      0.38
+    ],
+    "recoilPeakSeconds": 0.25,
+    "nominalDurationSeconds": 0.6,
+    "packedDurationSeconds": 0.6000000238418579,
+    "purpose": "Art-preview timing only; no game pacing acceptance"
+  },
+  "preservation": {
+    "originalBinaryPrefixByteExact": true,
+    "originalEightAnimationJsonAndDataByteExact": true,
+    "originalAccessorAndBufferViewDefinitionsExact": true,
+    "staticMeshMaterialSkinHierarchyJsonExact": true,
+    "staticIdle0TRSExact": true,
+    "runtimeHashesBefore": {
+      "kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+    },
+    "runtimeHashesAfter": {
+      "kai.glb": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "terrain-kit.glb": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+      "thorna.glb": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+      "verdant-kit.glb": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+      "verdant-scenery.glb": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+    }
+  },
+  "measurements": {
+    "sampleHz": 1920,
+    "samples": 1164,
+    "skinnedVertices": 6832,
+    "footVertices": 600,
+    "maxStaticLocalTRSGap": 0,
+    "maxBodyMatrixGap": 0,
+    "maxFootDisplacementMetres": 0,
+    "minReferenceFootYMetres": -1.7251166519794255e-7,
+    "maxSegmentLengthGapMetres": 6.143024666727115e-8,
+    "endpointGaps": [
+      {
+        "time": 0,
+        "maxSkinnedVertexGapMetres": 8.557828963257252e-8
+      },
+      {
+        "time": 0.6000000238418579,
+        "maxSkinnedVertexGapMetres": 0
+      }
+    ],
+    "minAimDotZOverAimWindow": 0.9975640628785436,
+    "fire": {
+      "time": 0.18,
+      "muzzlePosition": [
+        -0.3086954517769273,
+        1.1579350303549527,
+        0.5754886619199279
+      ],
+      "muzzleForward": [
+        -1.3109979723828956e-8,
+        -1.1181268247017276e-7,
+        0.9999999999999938
+      ],
+      "aimDotZ": 0.9999999999999938,
+      "armDegreesFromIdle": 38.72366790352189,
+      "forearmDegreesFromIdle": 22.3602971105637
+    },
+    "recoil": {
+      "time": 0.25,
+      "muzzlePosition": [
+        -0.3086954693753219,
+        1.1917471777472874,
+        0.5790316122330323
+      ],
+      "muzzleForward": [
+        -5.1789102370697445e-8,
+        0.06975629328777885,
+        0.9975640628785436
+      ],
+      "aimDotZ": 0.9975640628785436,
+      "armDegreesFromIdle": 40.105977513406394,
+      "forearmDegreesFromIdle": 24.85956851210318
+    },
+    "maxArmDegreesFromIdle": 40.105977513406394,
+    "maxForearmDegreesFromIdle": 24.85956851210318,
+    "maxMuzzleDisplacementMetres": 0.5865465012351264
+  },
+  "analyticQuaternionNorms": [
+    {
+      "node": "Arm.R",
+      "minInterpolationNorm": 0.9857595595961796,
+      "minAdjacentNormalizedDot": 0.9434437089053052,
+      "proof": "Zero derivative Hermite is a convex combination; exact minimum of squared chord norm per segment. All internal input/output derivatives equal; endpoints zero."
+    },
+    {
+      "node": "Forearm.R",
+      "minInterpolationNorm": 0.9952442995050373,
+      "minAdjacentNormalizedDot": 0.9810223934414357,
+      "proof": "Zero derivative Hermite is a convex combination; exact minimum of squared chord norm per segment. All internal input/output derivatives equal; endpoints zero."
+    }
+  ],
+  "keyPoses": [
+    {
+      "time": 0,
+      "muzzlePosition": [
+        -0.4125882306274732,
+        0.7495287179955343,
+        0.20797112089175407
+      ],
+      "muzzleForward": [
+        -0.20044147558146078,
+        -0.8418541897123091,
+        0.5011035203733438
+      ],
+      "aimDotZ": 0.5011035203733438,
+      "armDegreesFromIdle": 0,
+      "forearmDegreesFromIdle": 0,
+      "phase": "source Idle reference",
+      "armLocalQuaternion": [
+        -0.9596966804727682,
+        0.19599849870513936,
+        0.19599857321094302,
+        0.04638350239207694
+      ],
+      "forearmLocalQuaternion": [
+        -0.2770138321642837,
+        0.10401616015449285,
+        0.004314058830539807,
+        0.9552095917194192
+      ],
+      "shoulder": [
+        -0.22999997437000275,
+        1.3350000977516174,
+        -0.002999997464939952
+      ],
+      "elbow": [
+        -0.3269998532005889,
+        1.1090001181282807,
+        -0.006000011206298278
+      ]
+    },
+    {
+      "time": 0.13,
+      "muzzlePosition": [
+        -0.3086954517769272,
+        1.1579350303549527,
+        0.5754886619199281
+      ],
+      "muzzleForward": [
+        -1.310997950178432e-8,
+        -1.118126825811951e-7,
+        0.9999999999999938
+      ],
+      "aimDotZ": 0.9999999999999938,
+      "armDegreesFromIdle": 38.72366790352189,
+      "forearmDegreesFromIdle": 22.3602971105637,
+      "phase": "aim locked",
+      "armLocalQuaternion": [
+        -0.8928634295788692,
+        0.25580801905030864,
+        0.2504971559298026,
+        -0.2731452514346475
+      ],
+      "forearmLocalQuaternion": [
+        -0.4236333978791565,
+        0.12749721147596724,
+        0.11213462087912912,
+        0.8897780802354633
+      ],
+      "shoulder": [
+        -0.22999997437000275,
+        1.3350000977516174,
+        -0.002999997464939952
+      ],
+      "elbow": [
+        -0.3086955297455918,
+        1.1579349793729086,
+        0.14848901462176775
+      ]
+    },
+    {
+      "time": 0.18,
+      "muzzlePosition": [
+        -0.3086954517769273,
+        1.1579350303549527,
+        0.5754886619199279
+      ],
+      "muzzleForward": [
+        -1.3109979723828956e-8,
+        -1.1181268247017276e-7,
+        0.9999999999999938
+      ],
+      "aimDotZ": 0.9999999999999938,
+      "armDegreesFromIdle": 38.72366790352189,
+      "forearmDegreesFromIdle": 22.3602971105637,
+      "phase": "art-preview fire event",
+      "armLocalQuaternion": [
+        -0.8928634295788691,
+        0.2558080190503086,
+        0.25049715592980254,
+        -0.2731452514346474
+      ],
+      "forearmLocalQuaternion": [
+        -0.4236333978791565,
+        0.12749721147596724,
+        0.11213462087912913,
+        0.8897780802354633
+      ],
+      "shoulder": [
+        -0.22999997437000275,
+        1.3350000977516174,
+        -0.002999997464939952
+      ],
+      "elbow": [
+        -0.3086955297455918,
+        1.1579349793729086,
+        0.1484890146217677
+      ]
+    },
+    {
+      "time": 0.195,
+      "muzzlePosition": [
+        -0.3086954517769272,
+        1.1579350303549543,
+        0.5754886619199284
+      ],
+      "muzzleForward": [
+        -1.3109979446273178e-8,
+        -1.1181267902848062e-7,
+        0.9999999999999938
+      ],
+      "aimDotZ": 0.9999999999999938,
+      "armDegreesFromIdle": 38.723667903521935,
+      "forearmDegreesFromIdle": 22.3602971105639,
+      "phase": "kick begins",
+      "armLocalQuaternion": [
+        -0.8928634295788691,
+        0.2558080190503088,
+        0.25049715592980243,
+        -0.2731452514346481
+      ],
+      "forearmLocalQuaternion": [
+        -0.4236333978791573,
+        0.1274972114759674,
+        0.11213462087912979,
+        0.889778080235463
+      ],
+      "shoulder": [
+        -0.22999997437000275,
+        1.3350000977516174,
+        -0.002999997464939952
+      ],
+      "elbow": [
+        -0.30869552974559183,
+        1.1579349793729086,
+        0.14848901462176797
+      ]
+    },
+    {
+      "time": 0.25,
+      "muzzlePosition": [
+        -0.3086954693753219,
+        1.1917471777472874,
+        0.5790316122330323
+      ],
+      "muzzleForward": [
+        -5.1789102370697445e-8,
+        0.06975629328777885,
+        0.9975640628785436
+      ],
+      "aimDotZ": 0.9975640628785436,
+      "armDegreesFromIdle": 40.105977513406394,
+      "forearmDegreesFromIdle": 24.85956851210318,
+      "phase": "4 degree upward cannon recoil peak",
+      "armLocalQuaternion": [
+        -0.8892115871583741,
+        0.2590649999013635,
+        0.24712726254251777,
+        -0.28480905041384
+      ],
+      "forearmLocalQuaternion": [
+        -0.4388168137307458,
+        0.13007110301441646,
+        0.12439173406602114,
+        0.8803681097381124
+      ],
+      "shoulder": [
+        -0.22999997437000275,
+        1.3350000977516174,
+        -0.002999997464939952
+      ],
+      "elbow": [
+        -0.3086955308280123,
+        1.1619611667376504,
+        0.15307211763783246
+      ]
+    },
+    {
+      "time": 0.31,
+      "muzzlePosition": [
+        -0.3086954517769273,
+        1.157935030354953,
+        0.5754886619199282
+      ],
+      "muzzleForward": [
+        -1.3109979612806688e-8,
+        -1.1181268224812815e-7,
+        0.9999999999999938
+      ],
+      "aimDotZ": 0.9999999999999938,
+      "armDegreesFromIdle": 38.72366790352189,
+      "forearmDegreesFromIdle": 22.3602971105639,
+      "phase": "re-aimed",
+      "armLocalQuaternion": [
+        -0.8928634295788692,
+        0.2558080190503087,
+        0.2504971559298026,
+        -0.2731452514346476
+      ],
+      "forearmLocalQuaternion": [
+        -0.42363339787915655,
+        0.12749721147596726,
+        0.11213462087912919,
+        0.8897780802354633
+      ],
+      "shoulder": [
+        -0.22999997437000275,
+        1.3350000977516174,
+        -0.002999997464939952
+      ],
+      "elbow": [
+        -0.30869552974559183,
+        1.1579349793729086,
+        0.1484890146217678
+      ]
+    },
+    {
+      "time": 0.38,
+      "muzzlePosition": [
+        -0.3086954517769274,
+        1.1579350303549523,
+        0.5754886619199278
+      ],
+      "muzzleForward": [
+        -1.3109979945873638e-8,
+        -1.1181268363590727e-7,
+        0.9999999999999938
+      ],
+      "aimDotZ": 0.9999999999999938,
+      "armDegreesFromIdle": 38.72366790352182,
+      "forearmDegreesFromIdle": 22.360297110563764,
+      "phase": "flash ends / lower begins",
+      "armLocalQuaternion": [
+        -0.8928634295788693,
+        0.25580801905030853,
+        0.2504971559298025,
+        -0.2731452514346471
+      ],
+      "forearmLocalQuaternion": [
+        -0.4236333978791563,
+        0.1274972114759672,
+        0.112134620879129,
+        0.8897780802354636
+      ],
+      "shoulder": [
+        -0.22999997437000275,
+        1.3350000977516174,
+        -0.002999997464939952
+      ],
+      "elbow": [
+        -0.30869552974559183,
+        1.1579349793729086,
+        0.14848901462176756
+      ]
+    },
+    {
+      "time": 0.6,
+      "muzzlePosition": [
+        -0.4125882306274724,
+        0.7495287179955421,
+        0.20797112089177316
+      ],
+      "muzzleForward": [
+        -0.20044147558145853,
+        -0.8418541897122911,
+        0.501103520373375
+      ],
+      "aimDotZ": 0.501103520373375,
+      "armDegreesFromIdle": 0,
+      "forearmDegreesFromIdle": 0,
+      "phase": "source Idle reference restored",
+      "armLocalQuaternion": [
+        -0.9596966804727678,
+        0.19599849870514185,
+        0.19599857321094535,
+        0.046383502392065755
+      ],
+      "forearmLocalQuaternion": [
+        -0.27701383216428904,
+        0.10401616015449373,
+        0.0043140588305436165,
+        0.9552095917194174
+      ],
+      "shoulder": [
+        -0.22999997437000275,
+        1.3350000977516174,
+        -0.002999997464939952
+      ],
+      "elbow": [
+        -0.32699985320058905,
+        1.1090001181282807,
+        -0.00600001120629252
+      ]
+    }
+  ],
+  "limitations": [
+    "Review-only authored clip; no runtime integration, provider job, paid generation or G1 approval",
+    "Only right upper arm and forearm rotation moves; no chest/left brace secondary motion",
+    "Mechanical posing, intersection, silhouette, blend and pacing need visual review",
+    "Finite playback sampling is not proof of every world-space geometric extremum; local zero-tangent chord norm proof is analytic",
+    "Source body/feet are held at Idle 0; the source Idle floor level is retained, not corrected"
+  ]
+}

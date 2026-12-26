@@ -1,0 +1,31 @@
+[
+  {
+    "name": "native",
+    "argv": [
+      "node",
+      "/workspace/work/unit-k-joint83-worker/package/native.mjs",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-joint83-worker/run3-results/native.json"
+    ],
+    "exitCode": 0,
+    "externalLog": "/workspace/work/unit-k-joint83-worker/run3-transient/native.log"
+  },
+  {
+    "name": "bpy",
+    "argv": [
+      "blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/work/unit-k-joint83-worker/package/bpy_probe.py",
+      "--",
+      "/workspace/work/2D_platform_game",
+      "/workspace/work/unit-k-joint83-worker/run3-results/bpy.json"
+    ],
+    "exitCode": 0,
+    "externalLog": "/workspace/work/unit-k-joint83-worker/run3-transient/bpy.log"
+  }
+]

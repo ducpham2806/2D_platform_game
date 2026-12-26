@@ -1,0 +1,56 @@
+{
+  "status": "PASS_FINITE_OPENED_IMAGE_REVIEW_WITH_LIMITS",
+  "case": "rapid",
+  "images": [
+    {
+      "location": "review-package",
+      "path": "rapid/media/exact-time-stills.png",
+      "sha256": "0b59d68155747439c51590de20e93488537415a7e0c353c4b36d8061d823aa76",
+      "openedAndInspected": true
+    },
+    {
+      "location": "review-package",
+      "path": "rapid/media/decoded-threequarter-sequence.png",
+      "sha256": "39b7d3de04cc9cb04d9a9ad28b11636f8e728141a090fa2f2fa838292d65c0bb",
+      "openedAndInspected": true
+    },
+    {
+      "location": "review-package",
+      "path": "rapid/media/decoded-cut-C-05x.png",
+      "sha256": "696f5f611b885e249660162f521f5c83fa3fef2439338b581ec0665743d140c4",
+      "openedAndInspected": true
+    },
+    {
+      "location": "review-package",
+      "path": "rapid/media/decoded-last-burst-1x.png",
+      "sha256": "204ba26cdc017ef94d7420519ce3b60c9ef767cb42cb7ad5c6a292ddccf586a5",
+      "openedAndInspected": true
+    },
+    {
+      "location": "render-media-root",
+      "path": "rapid/frames/cut-C.png",
+      "sha256": "9dcc28a48044ebe97a3ae5e57bac1aaf5044a3ec1a14aea1f7db5315f488c62d",
+      "openedAndInspected": true
+    },
+    {
+      "location": "render-media-root",
+      "path": "rapid/frames/last-bridge-mid.png",
+      "sha256": "6851989f7c07258f8ecdf4661ea523a8781ca175f0cbeff766f0de3fa6c776db",
+      "openedAndInspected": true
+    }
+  ],
+  "sheetCoverage": {
+    "exactTimeStills": 20,
+    "decodedThreeQuarterCells": 16
+  },
+  "observations": [
+    "At exact cut C (.32 s), the candidate retains a more advanced right arm than pose-only control because B already had different velocity-aware history. This across-mode pose difference is expected; each mode must instead be compared with its own outgoing pose.",
+    "The opened mid-bridge and decoded side 0.5x cut-C sample (.325 s) show distinct arm paths while the paired torso, legs and ground placement remain matched.",
+    "A and B flashes are suppressed in the sampled sequence. The last native aim/fire and attached cyan/white burst coincide between panels after the bridge; the decoded burst at .533333 s shows no detached flash or duplicate rig silhouette."
+  ],
+  "limits": [
+    "Images were opened and inspected; no continuous movie playback claim.",
+    "Finite images support correspondence and visible attachment only; no universal C1, natural movement/art, continuous contact/collision/aim or G1 acceptance.",
+    "Pixel observations do not establish velocity continuity. Numerical outgoing-pose, schedule and socket checks are separate evidence."
+  ]
+}

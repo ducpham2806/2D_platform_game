@@ -1,0 +1,62 @@
+{
+  "status": "SELF_VERIFIED_VISUAL_SAMPLES",
+  "reviewer": "Parent agent (same author), not human or independent OWR",
+  "opened": [
+    {
+      "path": "media/candidate/pc-paused-carry.png",
+      "sha256": "100a4bbd9556d3f1e6ee29b235965c8ff0d09ea77165a12516c7df3f621d3aec",
+      "size": [
+        960,
+        576
+      ]
+    },
+    {
+      "path": "media/candidate/touch-cut.png",
+      "sha256": "6ba1a20119418b1bdfb6993b905c4448a83375741974b6c54097409623ce80f8",
+      "size": [
+        2265,
+        945
+      ]
+    },
+    {
+      "path": "media/control/pc-early-carry.png",
+      "sha256": "5f9fa76c11feb455d54ef4deb6dc0e609ef1327a0687fc30a045a55fd2114c37",
+      "size": [
+        960,
+        576
+      ]
+    },
+    {
+      "path": "media/candidate/pc-post-bridge.png",
+      "sha256": "1d9398d5847d59256a2de9093fd645e163872661103bc1370460be5caca607a5",
+      "size": [
+        960,
+        576
+      ]
+    },
+    {
+      "path": "media/compare-cut.png",
+      "sha256": "82bb80141f1517788576392ddfcd5c71d16f9b98bf3601c73fa4519a6754ec4b",
+      "size": [
+        1920,
+        576
+      ]
+    }
+  ],
+  "observations": [
+    "Cyan solid actual and amber dashed native guide/markers visible, stats and buttons readable",
+    "Paused model with actualFX visible and source-age annotations false; afterbridge guides overlap at zero gap",
+    "Encoded comparison frame23 labels/controlleft-candidateright consistent with raw; not exactcut or dense71 maxima"
+  ],
+  "earlierOpenedCandidateStillsByteIdenticalToFinal": [
+    "pc-paused-carry.png",
+    "touch-cut.png"
+  ],
+  "notVerified": [
+    "all11stills independently reviewed",
+    "fresh peer audit",
+    "human play",
+    "real phone",
+    "target/art/contact/performance/G1 acceptance"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PARSED_DATA_PRESERVED",
+  "originalRenderReportSha256": "f9a3ff030ef53085e18815a4e5f29fe4a6d2cd4840f5649ba81c02241da0e569",
+  "archivedRenderReportSha256": "e75e704ebdb479a3eae4366fbd699694ccb7a934ba1bdc51712ffe78020edf3e",
+  "parsedDataEqual": true,
+  "format": "one frame/still object per line; metadata unchanged",
+  "omitted": [
+    "generated index.html",
+    ".vite",
+    "initial duplicate-Three warning trial"
+  ],
+  "inputsUnchanged": true
+}

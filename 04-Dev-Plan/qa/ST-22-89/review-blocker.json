@@ -1,0 +1,10 @@
+{
+  "status": "INDEPENDENT_REVIEW_NOT_VERIFIED",
+  "lastObservedWorkspaceAgentErrorFrom87": "Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "restoredCreditEvidence": false,
+  "newAgentRetryReplacementRefillPurchase": false,
+  "completedIndependentReviewers": 0,
+  "rootWorkflow": "Serial method, implementation and self-QA under Game Studio router; root is not an independent reviewer",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

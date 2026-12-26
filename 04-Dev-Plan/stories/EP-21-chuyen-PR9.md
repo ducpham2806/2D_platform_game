@@ -9,6 +9,7 @@
 | ST-21-01 | Chuỗi hướng dẫn khi chơi lại (QB-88) | `bc49696` | `tutorial-manager.ts` | — | 0,5 phiên | DONE (14/11/2026) |
 | ST-21-02 | [Smoke ngắn hai phòng 3D, job CI không chặn](ST-21-02-smoke-3d.md) | `040901c`, `4cc3468` (ý tưởng) | `game/scripts/`, CI | — | 1 phiên | DONE (02/12/2026, smoke ngắn hai phòng) |
 | ST-21-02b | [Hồi quy trọn tuyến 3D PC/cảm ứng](ST-21-02b-route-3d.md) | Kịch bản ST-22-06 và ST-21-02 | `game/scripts/`, QA | — | 1 phiên | DONE (02/12/2026, hồi quy chức năng) |
+| ST-21-02c | [OhMyGame Studio và snapshot QA](ST-21-02c-ohmygame.md) | Yêu cầu dùng OhMyGame; nối công cụ QA hiện có | canvas, project settings, snapshot | — | 1 phiên | DONE phần tích hợp (03/12/2026), Tripo chờ nhà cung cấp |
 | ST-21-03 | Âm thanh tổng hợp làm bộ âm tạm cho EP-12 | `038bf62` (`sfx-player.ts`, `feedback.json`) | EP-12 ST-12-01…03 | tuyến 3D phù hợp | gộp vào EP-12 | Một phần: Thorna/môi trường đã có, ST-12-03a đã có chín cue Trạm phản lực; danh mục MVP chưa đủ |
 | ST-21-04 | Hiệu ứng phản hồi: hạt, co giãn hình Kai | `038bf62` (`logic/feel/*`) | lớp scene | quyết định G1 (đụng cảm giác) | 1 phiên | Chưa |
 | ST-21-06 | Bảng chuỗi vi/en cho HUD, tạm dừng, hội thoại, Kết quả | `af4daff` (`strings.json`, `logic/i18n.ts`) | EP-14 (i18n nền) | tuyến 3D phù hợp | gộp vào EP-14 | Chưa |

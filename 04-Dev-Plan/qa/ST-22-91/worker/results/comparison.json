@@ -1,0 +1,295 @@
+{
+  "status": "MEASURED_FULL_BUNDLE_DRAFT_NOT_QUALITY_ACCEPTANCE",
+  "baseCommit": "5121bd4f789f91832d2ae55f2289f6f0a0d509b1",
+  "predeclarationCommit": "f39dd86dd2aba43cf873276ef8693f6ebaa80a8a",
+  "rawSha256": "27cb377fd7d0f976e5ace8f17da3c378b04bdb4b9430ffe3def1220aa8bea0fb",
+  "guardedSha256": "fb11fe45e1f27654719b76360c079c16296992657a2cb22e56d42a035d94d930",
+  "clipNames": [
+    "Pose_Check",
+    "Run",
+    "Jump",
+    "Dash",
+    "DashToIdle",
+    "Idle",
+    "DashToFall",
+    "AirLand",
+    "Shoot",
+    "Fall",
+    "Land"
+  ],
+  "coveragePerVariant": {
+    "logicalRows": 75,
+    "sourceAliases": 77,
+    "actualBpyClockGroups": 74,
+    "clockCollisions": [
+      [
+        "Shoot85::04",
+        "Shoot85::05"
+      ]
+    ],
+    "exportedVerticesPerRow": 6995,
+    "coveredSourceVertexIds": 6832,
+    "vertexPairs": 524625,
+    "muzzlePairs": 75,
+    "freshNativeRigs": 75,
+    "sourceShoot45BpyExact86": true
+  },
+  "raw": {
+    "maxDistanceMeters": 1.3417195655072174,
+    "exactMaxDistanceRows": [
+      "Shoot85::03"
+    ],
+    "maximumPerRowRmsMeters": 0.1827258739854006,
+    "exactMaximumPerRowRmsRows": [
+      "Shoot85::40"
+    ],
+    "pooledRmsMeters": 0.03671233307670638,
+    "pooledSumSquared": 707.0871616909147,
+    "pooledDenominator": 524625,
+    "maxAbsoluteComponentMeters": 0.9944776701188912,
+    "maximumMuzzleNormMeters": 1.2617066172813884,
+    "maxDuplicateSourceIdComponentGap": 0.0
+  },
+  "guarded": {
+    "maxDistanceMeters": 5.811584294973445e-07,
+    "exactMaxDistanceRows": [
+      "Full91::Jump::end"
+    ],
+    "maximumPerRowRmsMeters": 2.120567950654695e-07,
+    "exactMaximumPerRowRmsRows": [
+      "Full91::Jump::end"
+    ],
+    "pooledRmsMeters": 1.1210481783829932e-07,
+    "pooledSumSquared": 6.593219537024634e-09,
+    "pooledDenominator": 524625,
+    "maxAbsoluteComponentMeters": 5.405733101149224e-07,
+    "maximumMuzzleNormMeters": 6.304871093782708e-07,
+    "maxDuplicateSourceIdComponentGap": 0.0
+  },
+  "perClip": {
+    "Pose_Check": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 2.5892083390046405e-07,
+        "maximumPerRowRmsMeters": 1.1308090106954953e-07,
+        "pooledRmsMeters": 9.601368465856557e-08,
+        "pooledSumSquared": 1.9345290106137815e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.168814305501517e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 2.5892083390046405e-07,
+        "maximumPerRowRmsMeters": 1.1308090106954953e-07,
+        "pooledRmsMeters": 9.601368465856557e-08,
+        "pooledSumSquared": 1.9345290106137815e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.168814305501517e-07
+      }
+    },
+    "Run": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 5.531040782972739e-07,
+        "maximumPerRowRmsMeters": 1.7927086665447124e-07,
+        "pooledRmsMeters": 1.728104741247123e-07,
+        "pooledSumSquared": 6.26684707411857e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 2.502542380837355e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 5.531040782972739e-07,
+        "maximumPerRowRmsMeters": 1.7927086665447124e-07,
+        "pooledRmsMeters": 1.728104741247123e-07,
+        "pooledSumSquared": 6.26684707411857e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 2.502542380837355e-07
+      }
+    },
+    "Jump": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 5.811584294973445e-07,
+        "maximumPerRowRmsMeters": 2.120567950654695e-07,
+        "pooledRmsMeters": 1.5904786452432728e-07,
+        "pooledSumSquared": 5.308412440565778e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 6.304871093782708e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 5.811584294973445e-07,
+        "maximumPerRowRmsMeters": 2.120567950654695e-07,
+        "pooledRmsMeters": 1.5904786452432728e-07,
+        "pooledSumSquared": 5.308412440565778e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 6.304871093782708e-07
+      }
+    },
+    "Dash": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 4.181338949307616e-07,
+        "maximumPerRowRmsMeters": 1.7820140700586868e-07,
+        "pooledRmsMeters": 1.5352493793080472e-07,
+        "pooledSumSquared": 4.946144893013063e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.0066017412314587e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 4.181338949307616e-07,
+        "maximumPerRowRmsMeters": 1.7820140700586868e-07,
+        "pooledRmsMeters": 1.5352493793080472e-07,
+        "pooledSumSquared": 4.946144893013063e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.0066017412314587e-07
+      }
+    },
+    "DashToIdle": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 4.181338949307616e-07,
+        "maximumPerRowRmsMeters": 1.773292388735054e-07,
+        "pooledRmsMeters": 1.2988605131377941e-07,
+        "pooledSumSquared": 3.5402505704871225e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.0066017412314587e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 4.181338949307616e-07,
+        "maximumPerRowRmsMeters": 1.773292388735054e-07,
+        "pooledRmsMeters": 1.2988605131377941e-07,
+        "pooledSumSquared": 3.5402505704871225e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.0066017412314587e-07
+      }
+    },
+    "Idle": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 2.7039290913721906e-07,
+        "maximumPerRowRmsMeters": 1.106799348193186e-07,
+        "pooledRmsMeters": 9.533569904098047e-08,
+        "pooledSumSquared": 1.90730472311606e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 2.167209357267186e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 2.7039290913721906e-07,
+        "maximumPerRowRmsMeters": 1.106799348193186e-07,
+        "pooledRmsMeters": 9.533569904098047e-08,
+        "pooledSumSquared": 1.90730472311606e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 2.167209357267186e-07
+      }
+    },
+    "DashToFall": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 4.65029851998368e-07,
+        "maximumPerRowRmsMeters": 1.786066864363862e-07,
+        "pooledRmsMeters": 1.6713189992403303e-07,
+        "pooledSumSquared": 5.861755153369736e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.7663378819359587e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 4.65029851998368e-07,
+        "maximumPerRowRmsMeters": 1.786066864363862e-07,
+        "pooledRmsMeters": 1.6713189992403303e-07,
+        "pooledSumSquared": 5.861755153369736e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.7663378819359587e-07
+      }
+    },
+    "AirLand": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 4.65029851998368e-07,
+        "maximumPerRowRmsMeters": 1.786066864363862e-07,
+        "pooledRmsMeters": 1.3877197195615315e-07,
+        "pooledSumSquared": 4.0412199930957743e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.7663378819359587e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 4.65029851998368e-07,
+        "maximumPerRowRmsMeters": 1.786066864363862e-07,
+        "pooledRmsMeters": 1.3877197195615315e-07,
+        "pooledSumSquared": 4.0412199930957743e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.7663378819359587e-07
+      }
+    },
+    "Shoot": {
+      "raw": {
+        "logicalRows": 45,
+        "maxDistanceMeters": 1.3417195655072174,
+        "maximumPerRowRmsMeters": 0.1827258739854006,
+        "pooledRmsMeters": 0.04739541820203438,
+        "pooledSumSquared": 707.0871616869327,
+        "pooledDenominator": 314775,
+        "maximumMuzzleNormMeters": 1.2617066172813884
+      },
+      "guarded": {
+        "logicalRows": 45,
+        "maxDistanceMeters": 3.574656037943821e-07,
+        "maximumPerRowRmsMeters": 1.072509487672298e-07,
+        "pooledRmsMeters": 9.107962830697913e-08,
+        "pooledSumSquared": 2.6112156009434837e-09,
+        "pooledDenominator": 314775,
+        "maximumMuzzleNormMeters": 4.1301325643368423e-07
+      }
+    },
+    "Fall": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 3.5191152021929475e-07,
+        "maximumPerRowRmsMeters": 1.3203931568280389e-07,
+        "pooledRmsMeters": 1.2621870223237807e-07,
+        "pooledSumSquared": 3.3431540924584167e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.482397780949568e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 3.5191152021929475e-07,
+        "maximumPerRowRmsMeters": 1.3203931568280389e-07,
+        "pooledRmsMeters": 1.2621870223237807e-07,
+        "pooledSumSquared": 3.3431540924584167e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.482397780949568e-07
+      }
+    },
+    "Land": {
+      "raw": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 3.584610840515908e-07,
+        "maximumPerRowRmsMeters": 1.2871771003344304e-07,
+        "pooledRmsMeters": 1.1280683484171498e-07,
+        "pooledSumSquared": 2.6704214099732004e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.5444435267889394e-07
+      },
+      "guarded": {
+        "logicalRows": 3,
+        "maxDistanceMeters": 3.584610840515908e-07,
+        "maximumPerRowRmsMeters": 1.2871771003344304e-07,
+        "pooledRmsMeters": 1.1280683484171498e-07,
+        "pooledSumSquared": 2.6704214099732004e-10,
+        "pooledDenominator": 20985,
+        "maximumMuzzleNormMeters": 4.5444435267889394e-07
+      }
+    }
+  },
+  "sampleWeighting": "Shoot45rows,other10clips3rows each;notuniformclipweighting/timeintegration",
+  "independentReview": "NOT_VERIFIED",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

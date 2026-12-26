@@ -1,0 +1,80 @@
+{
+  "status": "STATIC_PREFLIGHT_EXACT_ST84_REPEAT_NO_POSED_MEASUREMENT",
+  "blender": "4.3.2",
+  "importerVersion": [
+    4,
+    3,
+    47
+  ],
+  "ST84PreflightScriptSha256": "87dcfaaff93a510f623b1470516a4a1e6010d0f5aeb5bdf19bbd0c5e3db39fbd",
+  "ST84ReferenceJsonSha256": "b76b6dfd3375106112a5d3f74bd9a0dbbdac3a8bed135ad2945251fabacdd2e2",
+  "freshRepeatJsonSha256": "b76b6dfd3375106112a5d3f74bd9a0dbbdac3a8bed135ad2945251fabacdd2e2",
+  "freshRepeatExactlyEqualsST84Reference": true,
+  "matchedScalarValues": 64,
+  "matchedScalarFrames": 64,
+  "packedFloat32ValueAndFrameEquality": true,
+  "targetCurveCount": 8,
+  "keysPerTargetCurve": 8,
+  "originalActionCount": 11,
+  "sourceStepChannels": 37,
+  "sourceStepAdjacentVectorsConstant": true,
+  "all32Source4DTangentsZero": true,
+  "all32Mapped4DTangentsZero": true,
+  "allKeySequentialImporterSignsPlusOne": true,
+  "originalShootUnassigned": true,
+  "allNlaMuted": true,
+  "identityPoseBases": true,
+  "savedClockBefore": [
+    0,
+    0.0
+  ],
+  "savedClockAfter": [
+    0,
+    0.0
+  ],
+  "bpyDatablockCountsBefore": {
+    "objects": 7,
+    "actions": 11,
+    "armatures": 1,
+    "meshes": 2,
+    "materials": 6,
+    "images": 1,
+    "collections": 3,
+    "scenes": 1,
+    "cameras": 2,
+    "lights": 0
+  },
+  "bpyDatablockCountsAfter": {
+    "objects": 7,
+    "actions": 11,
+    "armatures": 1,
+    "meshes": 2,
+    "materials": 6,
+    "images": 1,
+    "collections": 3,
+    "scenes": 1,
+    "cameras": 2,
+    "lights": 0
+  },
+  "bpyDatablockIdentityBeforeAfterExact": true,
+  "sourceGLBSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "savedBlendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+  "currentInstalledSourcePins": {
+    "io/imp/gltf2_io_gltf.py": "12e8fa6304419323019db88f07bb0e8b24f7cc68b4230c04fb8bf3e6d9212382",
+    "io/imp/gltf2_io_binary.py": "ce95a9a794f5161be00f3480556261769ede4ce46c9bca2734ba14b9909fc99a",
+    "blender/imp/blender_gltf.py": "9598d4de7d0ae818dc8b0547b9d9e983c33597c29a028e432e8f934b9cb135a2",
+    "blender/imp/scene.py": "8b277800b899de183e80b7cd1e32064075dce5dcd2df08a902e9fac98169a5d0",
+    "blender/imp/vnode.py": "0d067cba15fa43e9690ee4e0644ede2d4104b6cf03e0e49d19acea6dc8a28866",
+    "blender/imp/animation_node.py": "d840648409511a6bd1748d9014ca1b5b303f60a1dee2dae9922c2af698543021",
+    "blender/imp/animation_utils.py": "bbecf3076e1a5a14aa1a1d1362fd1c37e682d0ffa69a3ce66864c288264a9ba0"
+  },
+  "historicalST79ImporterSourceHashRetained": false,
+  "scope": {
+    "objectImportCalls": 0,
+    "createdBpyDatablocks": 0,
+    "activeActionAssignments": 0,
+    "actionCopies": 0,
+    "posedMeshEvaluations": 0,
+    "saveExport": false
+  }
+}

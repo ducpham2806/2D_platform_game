@@ -1,0 +1,109 @@
+{
+  "status": "DRAFT_DIAGNOSTIC_ONLY",
+  "threeRevision": "170",
+  "reviewedCommit": "e618fd45fad28d4b12114a1739991434fb410658",
+  "frozenHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-session.mjs",
+  "frozenHelperSha256": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+  "frozenRecipeRelative": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-scenarios.json",
+  "frozenRecipeSha256": "b4df65d292e9984aaf5df665ffa8e31c6715983acf63b66a70459ca8ec4d06f6",
+  "mathSha256": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668",
+  "stepsSeconds": [
+    0.004166666666666667,
+    0.0010416666666666667,
+    0.00026041666666666666,
+    6.510416666666667e-05
+  ],
+  "markers": [
+    "Muzzle",
+    "Pelvis",
+    "FootL",
+    "FootR"
+  ],
+  "joints": [
+    "ArmR",
+    "ForearmR"
+  ],
+  "seamEpsilonSeconds": 1e-12,
+  "nearKeyToleranceSeconds": 1e-07,
+  "scenarios": [
+    {
+      "id": "default",
+      "shootTimesSeconds": [
+        0.17,
+        0.42
+      ]
+    },
+    {
+      "id": "early",
+      "shootTimesSeconds": [
+        0.17,
+        0.2
+      ]
+    },
+    {
+      "id": "mid",
+      "shootTimesSeconds": [
+        0.17,
+        0.3
+      ]
+    },
+    {
+      "id": "late",
+      "shootTimesSeconds": [
+        0.17,
+        0.72
+      ]
+    },
+    {
+      "id": "shifted",
+      "shootTimesSeconds": [
+        0.05,
+        0.3
+      ]
+    },
+    {
+      "id": "run-loop",
+      "shootTimesSeconds": [
+        0.48,
+        0.73
+      ]
+    },
+    {
+      "id": "rapid",
+      "shootTimesSeconds": [
+        0.3,
+        0.34,
+        0.38
+      ]
+    },
+    {
+      "id": "recursive",
+      "shootTimesSeconds": [
+        0.3,
+        0.38,
+        0.46
+      ]
+    },
+    {
+      "id": "equal-time",
+      "shootTimesSeconds": [
+        0.3,
+        0.55,
+        0.55
+      ]
+    },
+    {
+      "id": "gap",
+      "shootTimesSeconds": [
+        0.17,
+        0.9
+      ]
+    }
+  ],
+  "limits": [
+    "Read-only finite branch diagnostic of unchanged ST67, no new motion or game policy",
+    "No C1/C2/globalC0/natural motion/aim/contact/art/runtime/performance/G1 acceptance",
+    "Exact and near raw Float32 key flags accompany the full h-series",
+    "Internal equal-time cuts lack a positive displayed branch and are skipped, retained as receipts"
+  ]
+}

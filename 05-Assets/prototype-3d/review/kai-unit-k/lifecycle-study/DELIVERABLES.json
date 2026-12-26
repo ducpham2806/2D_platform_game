@@ -1,0 +1,35 @@
+{
+  "status": "DRAFT_REVIEW_ONLY",
+  "task": "ST-22-63",
+  "frozenSourceHead": "b44744a635945e4d2d5dbe6f6629567e4044f202",
+  "files": [
+    "README.md",
+    "lifecycle-review-session.mjs",
+    "lifecycle-scenarios.json",
+    "run-lifecycle-study.mjs",
+    "verify-study.mjs",
+    "lifecycle-audit.json",
+    "lifecycle-trace.csv.gz",
+    "lifecycle-events.csv",
+    "lifecycle-operations.json",
+    "verification.json",
+    "DELIVERABLES.json",
+    "SHA256SUMS"
+  ],
+  "excluded": [
+    ".scratch"
+  ],
+  "scope": "Review-only monotonic cancellation/reset/disposal; hard cancel cut is not C0/gameplay/runtime/G1 acceptance",
+  "artifactHashes": {
+    "README.md": "733d266a305ca9e1d141f9953498bf61c819e7229c24dba6442a533beed5406b",
+    "lifecycle-review-session.mjs": "3c8b16b47dbf09f726fa9308a8fdc0b3f0ae99ed390b74575612d71caee3c4b7",
+    "lifecycle-scenarios.json": "7300e3672d41852860b619d2eedd3e51d6ffceb441718dcf932c8f95028bb1db",
+    "run-lifecycle-study.mjs": "5ad739170adcfdebb6d1b411be2335cccc608d0d8eeb6f7d804342db2b31771a",
+    "verify-study.mjs": "b349eb97f8dd29bfc663a37bb02309d470112ebaf7f28bdfea430f86d4a39ab6",
+    "lifecycle-audit.json": "4680087bdb6fa94171886ed052e355940d3763162b51d8a1e4da1ced36bad544",
+    "lifecycle-trace.csv.gz": "1b8d6deee3274a02eb38a1d66b886906c02b8014de36f1f58faee8e2adc5d812",
+    "lifecycle-events.csv": "1e0622829dab23117f4d0ea59f597b80436fe9da776564ae216a6f07c04677d5",
+    "lifecycle-operations.json": "add60f24c996fb19c7b2cb96814d5ffe15a237d518e4c88fe74e20325ec503d9",
+    "verification.json": "50f2c35a32c47730e63cc8f20f2a440a0dfdcf73260381358702fa66f6845577"
+  }
+}

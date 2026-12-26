@@ -1,0 +1,63 @@
+{
+  "status": "SELF_REPRODUCED_INDEPENDENT_REVIEW_NOT_VERIFIED",
+  "counts": {
+    "unpausedProfiles": 10,
+    "variants": 2,
+    "triggerReceiptsPerVariant": 23,
+    "seamsPerVariant": 19,
+    "primaryStencilsPerVariant": 76,
+    "holdoutStencilsPerVariant": 4,
+    "poseRows": 960,
+    "metricRows": 960,
+    "traceRows": 7784,
+    "liveTraceRows": 7682,
+    "cueRows": 322,
+    "trajectoryRows": 3841,
+    "rateIntervals": 5346,
+    "combinedRawRows": 19693
+  },
+  "outputGuardChecks": [
+    {
+      "name": "filesystem root",
+      "status": "SELF_CHECKED_REJECTED"
+    },
+    {
+      "name": "repository root",
+      "status": "SELF_CHECKED_REJECTED"
+    },
+    {
+      "name": "repository descendant",
+      "status": "SELF_CHECKED_REJECTED"
+    },
+    {
+      "name": "repository ancestor",
+      "status": "SELF_CHECKED_REJECTED"
+    },
+    {
+      "name": "symlink ancestry",
+      "status": "SELF_CHECKED_REJECTED"
+    },
+    {
+      "name": "symlink output file",
+      "status": "SELF_CHECKED_REJECTED"
+    },
+    {
+      "name": "hardlink output file",
+      "status": "SELF_CHECKED_REJECTED"
+    },
+    {
+      "name": "directory output target",
+      "status": "SELF_CHECKED_REJECTED"
+    }
+  ],
+  "reproduction": {
+    "short-bridge-report.json": {
+      "sha256": "99cc8cd4d2a19f5e06bf426176de88626e88b3816a44519525c4b5ed5ea5071b",
+      "byteIdentical": true
+    },
+    "short-bridge-raw.csv.gz": {
+      "sha256": "6da2e2da978219f1e427357ef0db9d6e76a9338cc5e7119270e77c433856fe2e",
+      "byteIdentical": true
+    }
+  }
+}

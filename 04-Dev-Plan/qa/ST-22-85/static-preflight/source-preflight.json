@@ -1,0 +1,630 @@
+{
+  "status": "SOURCE_STATIC_ONLY_NO_POSED_MEASUREMENT",
+  "baseCommit": "6db35ef7713db3642512977b701c4a6a803e4ba1",
+  "sourceGLBSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "savedBlendSha256": "92ab5db7f2b6e3acb04c45dc83274bf0059fb60d9bc6ccabb701cb442c582aad",
+  "sharedDecoder": "04-Dev-Plan/qa/ST-22-81/reviewer/raw.py",
+  "sharedDecoderSha256": "11a42aa384e599efaca100b7ef0d2ad17e7c72bdebce58b71197cd1fae3b5bee",
+  "channels": 39,
+  "stepChannelCount": 37,
+  "allStepTimesExactlySourceEndpoints": true,
+  "allStepAdjacentVectorsPackedFloat32ExactConstant": true,
+  "step": [
+    {
+      "channel": 0,
+      "node": 13,
+      "name": "Pelvis",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "7e24d43ee7176ff8201b296e07a8d36039f1e72494b5178020727ce7dd9bf25c",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 1,
+      "node": 13,
+      "name": "Pelvis",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "bf2022dccf9d8fba203301d60bd02bc2f5a8ad2b80747468c8cd27115ff848a3",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 2,
+      "node": 13,
+      "name": "Pelvis",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "f46913286d895f62d646314f400fc3d7a543cf34eb4ae56df87f43dc4582a36b",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 3,
+      "node": 6,
+      "name": "Spine",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "344400d5ebda33ec1d9b910612020fb3fd60dd6dd953c9e83063e72831cec53c",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 4,
+      "node": 6,
+      "name": "Spine",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "bf2022dccf9d8fba203301d60bd02bc2f5a8ad2b80747468c8cd27115ff848a3",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 5,
+      "node": 6,
+      "name": "Spine",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "f46913286d895f62d646314f400fc3d7a543cf34eb4ae56df87f43dc4582a36b",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 6,
+      "node": 0,
+      "name": "Helmet",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "725adbd68f1dc9baa82a461c51bba17f7d3f22e69c8119377923ea208a0239ae",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 7,
+      "node": 0,
+      "name": "Helmet",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "97f31308d23d470bb07892264cab4f58814e2fd47dad6bf25bc5c8fc1e2d6b5d",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 8,
+      "node": 0,
+      "name": "Helmet",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "f46913286d895f62d646314f400fc3d7a543cf34eb4ae56df87f43dc4582a36b",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 9,
+      "node": 3,
+      "name": "Arm.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "3477be698d08839b3275ddf4252811cd11f678fe4e512e21b8095bd0d2c5923a",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 11,
+      "node": 3,
+      "name": "Arm.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "9c17e13bd0e3284a27e3081961209e10e675f4468cab05ed0ba04588e593611f",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 12,
+      "node": 2,
+      "name": "Forearm.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "3ed5f016d67573ed7dda8ffcf7c6e506998e9038ce7d3d70d939abc93b6a5ae4",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 14,
+      "node": 2,
+      "name": "Forearm.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "b3648e912941900ed51239c837a79bc1ea037862d87ff33619cbc2e3ef673d51",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 15,
+      "node": 5,
+      "name": "Arm.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "641e9436d495fdd19ff7ec496a9c5236afa196b55a1e316625ab56d13512d198",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 16,
+      "node": 5,
+      "name": "Arm.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "8806b7e170265f3a5e07168b49e6a988df8068389b5660b78c4f41314c9ce54a",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 17,
+      "node": 5,
+      "name": "Arm.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "9c17e13bd0e3284a27e3081961209e10e675f4468cab05ed0ba04588e593611f",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 18,
+      "node": 4,
+      "name": "Forearm.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "642d3130df509165c0fabb8a073819c2538dc18c66f7c523b72a1910a47e075b",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 19,
+      "node": 4,
+      "name": "Forearm.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "5caed427e193c6d954c72ac7489831e0e87f50d90e48a57e817f447dbd84b345",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 20,
+      "node": 4,
+      "name": "Forearm.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "e0db37354fccdbcc283ae292ecdf86d57425c61f6e56c386ee77176943fbbe6d",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 21,
+      "node": 9,
+      "name": "Thigh.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "f70a706393c3d801944f1cc1a61713a538909692d34e5aff88ecee77774e8861",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 22,
+      "node": 9,
+      "name": "Thigh.R",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "e62f6ac096cf594c764ed823d824e02aecd01f4d7f2451deb72419f3d6ae928e",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 23,
+      "node": 9,
+      "name": "Thigh.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "1d7092c79a3549d1a2aafb242d9040af972cd30fffc5763fb7836c5c53686f81",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 24,
+      "node": 8,
+      "name": "Shin.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "003c2f4244450df7924fdb31af01fe98e7a19416de9103e38855d4588a166180",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 25,
+      "node": 8,
+      "name": "Shin.R",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "44733819e3ea634f199411df4fc68c6b348adffd27635b4668b959c5f1a8c343",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 26,
+      "node": 8,
+      "name": "Shin.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "cba3a88793254cf49914ae0dcbe0d50a8483316498d5b2ce3536e51a122b4088",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 27,
+      "node": 7,
+      "name": "Foot.R",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "4d951c80d66ba217cc7ca7fb0070b809e0eefe3eb3b40eaee41c00d3187a58ef",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 28,
+      "node": 7,
+      "name": "Foot.R",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "e2840172c2e075c5d53a1089ed08d08744f54a414a1efbcdeaca7cbf1c60b7fb",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 29,
+      "node": 7,
+      "name": "Foot.R",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "f99440900cb6afd9e2fb0c3aa97288e363bc4cd31c7f793599d91f1982b808e4",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 30,
+      "node": 12,
+      "name": "Thigh.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "3344f1aaeef4241d7a6c209344749a714f542f54f74d1d80f7fa755029720b9a",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 31,
+      "node": 12,
+      "name": "Thigh.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "0017658b1f57c5d2414d0fa8b7a9852355075c97a756410051a8d82fb90b5698",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 32,
+      "node": 12,
+      "name": "Thigh.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "1d7092c79a3549d1a2aafb242d9040af972cd30fffc5763fb7836c5c53686f81",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 33,
+      "node": 11,
+      "name": "Shin.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "ba6c75b5bf51f6bd87897721a77a2c1c8126787a2bf26d863f6d90a64db6aa34",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 34,
+      "node": 11,
+      "name": "Shin.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "16a5b8a5f7ff650a6437a9028f463d4f8839e3a745c7edd6aabcff3665f81b27",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 35,
+      "node": 11,
+      "name": "Shin.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "cba3a88793254cf49914ae0dcbe0d50a8483316498d5b2ce3536e51a122b4088",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 36,
+      "node": 10,
+      "name": "Foot.L",
+      "path": "translation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "4332f53a9b1df56696c5c78edc82051565c3b756cdfede57aebbed2bd547dd32",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 37,
+      "node": 10,
+      "name": "Foot.L",
+      "path": "rotation",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "6bfc4c11cb001a2f83e9e04cb332478126eed7117d603bc8cab2e77ff58a694a",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    },
+    {
+      "channel": 38,
+      "node": 10,
+      "name": "Foot.L",
+      "path": "scale",
+      "interpolation": "STEP",
+      "times": [
+        0.0,
+        0.6000000238418579
+      ],
+      "outputVectors": 2,
+      "sourceOutputF32Sha256": "f99440900cb6afd9e2fb0c3aa97288e363bc4cd31c7f793599d91f1982b808e4",
+      "adjacentOutputVectorsPackedFloat32ExactConstant": true
+    }
+  ],
+  "cubicChannelCount": 2,
+  "sharedCubicTimes": [
+    0.0,
+    0.12999999523162842,
+    0.18000000715255737,
+    0.19499999284744263,
+    0.25,
+    0.3100000023841858,
+    0.3799999952316284,
+    0.6000000238418579
+  ],
+  "all32Source4DTangentsNumericallyZero": true,
+  "cubic": [
+    {
+      "channel": 10,
+      "node": 3,
+      "name": "Arm.R",
+      "path": "rotation",
+      "interpolation": "CUBICSPLINE",
+      "times": [
+        0.0,
+        0.12999999523162842,
+        0.18000000715255737,
+        0.19499999284744263,
+        0.25,
+        0.3100000023841858,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "outputVectors": 24,
+      "sourceOutputF32Sha256": "1df5e234e3906f6bd6e79ecab755d1d736a222359eb061e294ba20ca6cf916f9",
+      "all16Source4DTangentsNumericallyZero": true,
+      "sourceTangentsF32Hex": [
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000"
+      ]
+    },
+    {
+      "channel": 13,
+      "node": 2,
+      "name": "Forearm.R",
+      "path": "rotation",
+      "interpolation": "CUBICSPLINE",
+      "times": [
+        0.0,
+        0.12999999523162842,
+        0.18000000715255737,
+        0.19499999284744263,
+        0.25,
+        0.3100000023841858,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "outputVectors": 24,
+      "sourceOutputF32Sha256": "cbeb9b668e7b3982c9ecb5ef23646e671a13dd0b9368c3e8ecaee5ee7703af82",
+      "all16Source4DTangentsNumericallyZero": true,
+      "sourceTangentsF32Hex": [
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000"
+      ]
+    }
+  ],
+  "noDiscontinuousStepOutputInThisSource": true,
+  "scope": {
+    "sourceReadOnly": true,
+    "posedEvaluations": 0,
+    "actionAssignments": 0,
+    "actionCopies": 0,
+    "saveExport": false
+  }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#d8e2f3">
+<rect width="960" height="500" fill="#0c192b"/>
+<text x="40" y="42" font-size="23" font-weight="bold">Unit-K nháp · Góc lệch giữa nòng súng và hướng đạn</text>
+<text x="40" y="77" fill="#a6b9cf">Bắn ở bước 13 sau Dash · 60 Hz · Góc càng nhỏ, nòng súng càng sát hướng đạn</text>
+<rect x="80" y="120" width="400" height="270" fill="#322d29"/>
+<text x="280" y="110" fill="#ffd18b" text-anchor="middle">Chớp lửa đang bật</text>
+<path d="M80 390h800" stroke="#405066"/><text x="67" y="395" text-anchor="end">0°</text>
+<path d="M80 345h800" stroke="#405066"/><text x="67" y="350" text-anchor="end">15°</text>
+<path d="M80 300h800" stroke="#405066"/><text x="67" y="305" text-anchor="end">30°</text>
+<path d="M80 255h800" stroke="#405066"/><text x="67" y="260" text-anchor="end">45°</text>
+<path d="M80 210h800" stroke="#405066"/><text x="67" y="215" text-anchor="end">60°</text>
+<path d="M80 165h800" stroke="#405066"/><text x="67" y="170" text-anchor="end">75°</text>
+<path d="M80 120h800" stroke="#405066"/><text x="67" y="125" text-anchor="end">90°</text>
+<text x="80" y="416" text-anchor="middle">0</text>
+<text x="160" y="416" text-anchor="middle">1</text>
+<text x="240" y="416" text-anchor="middle">2</text>
+<text x="320" y="416" text-anchor="middle">3</text>
+<text x="400" y="416" text-anchor="middle">4</text>
+<text x="480" y="416" text-anchor="middle">5</text>
+<text x="560" y="416" text-anchor="middle">6</text>
+<text x="640" y="416" text-anchor="middle">7</text>
+<text x="720" y="416" text-anchor="middle">8</text>
+<text x="800" y="416" text-anchor="middle">9</text>
+<text x="880" y="416" text-anchor="middle">10</text>
+<text x="480" y="444" text-anchor="middle">Số bước kể từ lúc bắn</text>
+<polyline points="80,140.36618892828255 160,168.2886400529502 240,209.33584246821692 320,265.1341540276824 400,333.38080509170817 480,366.0386144229976 560,384.8854575131244 640,389.59698640178254 720,389.69132221830387 800,389.76357669334146 880,389.8189184431516" stroke="#50e7d1"  stroke-width="3" fill="none"/><path d="M155 473h50" stroke="#50e7d1" stroke-width="3" /><text x="219" y="478" fill="#50e7d1">KaiActor với GLB nháp</text>
+<circle cx="80" cy="140.36618892828255" r="4" fill="#50e7d1"/>
+<circle cx="160" cy="168.2886400529502" r="4" fill="#50e7d1"/>
+<circle cx="240" cy="209.33584246821692" r="4" fill="#50e7d1"/>
+<circle cx="320" cy="265.1341540276824" r="4" fill="#50e7d1"/>
+<circle cx="400" cy="333.38080509170817" r="4" fill="#50e7d1"/>
+<circle cx="480" cy="366.0386144229976" r="4" fill="#50e7d1"/>
+<circle cx="560" cy="384.8854575131244" r="4" fill="#50e7d1"/>
+<circle cx="640" cy="389.59698640178254" r="4" fill="#50e7d1"/>
+<circle cx="720" cy="389.69132221830387" r="4" fill="#50e7d1"/>
+<circle cx="800" cy="389.76357669334146" r="4" fill="#50e7d1"/>
+<circle cx="880" cy="389.8189184431516" r="4" fill="#50e7d1"/>
+<polyline points="80,218.79134647031367 160,239.7539292050672 240,269.5826761410923 320,303.7448433872669 400,337.4802230825922 480,366.0386144229976 560,384.8854575131244 640,389.59698640178254 720,389.69132221830387 800,389.76357669334146 880,389.8189184431516" stroke="#ffbb69" stroke-dasharray="8 6" stroke-width="3" fill="none"/><path d="M545 473h50" stroke="#ffbb69" stroke-width="3" stroke-dasharray="8 6"/><text x="609" y="478" fill="#ffbb69">Clip Shoot phát riêng</text>
+<circle cx="80" cy="218.79134647031367" r="4" fill="#ffbb69"/>
+<circle cx="160" cy="239.7539292050672" r="4" fill="#ffbb69"/>
+<circle cx="240" cy="269.5826761410923" r="4" fill="#ffbb69"/>
+<circle cx="320" cy="303.7448433872669" r="4" fill="#ffbb69"/>
+<circle cx="400" cy="337.4802230825922" r="4" fill="#ffbb69"/>
+<circle cx="480" cy="366.0386144229976" r="4" fill="#ffbb69"/>
+<circle cx="560" cy="384.8854575131244" r="4" fill="#ffbb69"/>
+<circle cx="640" cy="389.59698640178254" r="4" fill="#ffbb69"/>
+<circle cx="720" cy="389.69132221830387" r="4" fill="#ffbb69"/>
+<circle cx="800" cy="389.76357669334146" r="4" fill="#ffbb69"/>
+<circle cx="880" cy="389.8189184431516" r="4" fill="#ffbb69"/>
+</svg>

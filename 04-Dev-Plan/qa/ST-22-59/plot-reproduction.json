@@ -1,0 +1,41 @@
+{
+  "status": "PASS_BYTE_EXACT_PLOTS_AFTER_SVG_FORMAT_FIX",
+  "scope": "Fresh Matplotlib export through updated whitespace normalization matches archived PNG/SVG/plot report; raw audit unchanged.",
+  "files": [
+    {
+      "path": "default-seam-velocity.png",
+      "byteExact": true,
+      "sha256": "ae73b833f96b03c01664caafbed7f7733b719b97bae121e19b2b5209e4433a2d"
+    },
+    {
+      "path": "default-seam-velocity.svg",
+      "byteExact": true,
+      "sha256": "0f1a1bdbb7c14072fdac284b9f24d241ee14f70d40f3945210079d73638b8248"
+    },
+    {
+      "path": "grid-finest-velocity.png",
+      "byteExact": true,
+      "sha256": "ab3ae46d50bed804f6843e2bfc1675e1e278ac499f5b94f1679beb7e4ad92c35"
+    },
+    {
+      "path": "grid-finest-velocity.svg",
+      "byteExact": true,
+      "sha256": "9263694619d357878dcd60098eeb09e1ac25c031ca0f68a3272e8878108e550c"
+    },
+    {
+      "path": "plot-report.json",
+      "byteExact": true,
+      "sha256": "a5a12cd23e8489523c3eed6b3ea33f6e0bdd2f37d70b502b37716e924dd73603"
+    },
+    {
+      "path": "rapid-seam-velocity.png",
+      "byteExact": true,
+      "sha256": "28446948182fbd07840bcdfc9977e91a85c4a3e2a987cb2a3cb1685b52390c95"
+    },
+    {
+      "path": "rapid-seam-velocity.svg",
+      "byteExact": true,
+      "sha256": "e50c44d4a952534d4923e5933671699cd2e64e40b3d2b24fd68c69acd3be47b4"
+    }
+  ]
+}

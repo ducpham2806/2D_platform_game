@@ -1,0 +1,32 @@
+{
+  "status": "SUPPORTED_VISIBLE_OBSERVATIONS_ONLY",
+  "openedConceptReferences": 5,
+  "openedPacketCaptures": [
+    "captures/front-z-plus.png",
+    "captures/back-z-minus.png",
+    "captures/side-x-plus.png",
+    "captures/side-x-minus.png",
+    "captures/helmet-detail.png",
+    "captures/cannon-detail.png"
+  ],
+  "checkedFindingIds": [
+    "ART77-01",
+    "ART77-02",
+    "ART77-03",
+    "ART77-04",
+    "ART77-05",
+    "ART77-06",
+    "ART77-07",
+    "ART77-08"
+  ],
+  "observations": [
+    "Helmet dark seam/visor, shoulder asymmetry, cannon casing/slots/opening and back panel are visible as described",
+    "Palette notes are family-level; no colorimetry/roughness equivalence claimed",
+    "Hand detail and neutral proportions remain NOT_VERIFIED due scale/pose/crop limits",
+    "Runphase0.12 and fixedlighting differ from concept; bothvariants samepose atframe0 is expected"
+  ],
+  "noNewArtDecision": true,
+  "humanFeedbackCollected": false,
+  "modelArtAccepted": false,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

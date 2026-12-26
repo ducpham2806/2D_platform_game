@@ -1,0 +1,27 @@
+{
+  "status": "SAMPLED_VISUAL_REVIEW_ONLY",
+  "reviewer": "blend_media_reviewer",
+  "reportSha256": "6c1f494b2ef4a8432d584fba7f4d523618f6ed69c8a54efe46cfc8a087a4252b",
+  "openedImages": [
+    "media/exact-time-stills.png",
+    "media/decoded-threequarter-sequence.png",
+    "media/decoded-side-quarter-05x.png"
+  ],
+  "coverage": {
+    "exactTimeStillCells": 12,
+    "decodedHalfSpeedSequenceCells": 16,
+    "fullResolutionDecodedFrames": [
+      "side quarter at0.5x, frame283"
+    ]
+  },
+  "observations": [
+    "Both LINEAR/QUINTIC labels and clocks are visible; paired source stance transitions toward the same Land target and final standing pose.",
+    "Inspected samples show assembled limbs and cannon, with no obvious collapsed joint or cannon-through-torso at those samples.",
+    "The trajectory/envelope differences are subtle in thumbnails; full-resolution quarter shows distinct weights and foot heights. This is not a subjective smoothness verdict."
+  ],
+  "limits": [
+    "No continuous real-time movie viewing or artistic/contact/G1 acceptance.",
+    "Only default phase0.4/fade0.12s was rendered; fullgrid and eight0.36s advisory cases belong separate core review.",
+    "Screenshots and finite decoded sequence do not establish continuous collision, self-intersection, gravity or gameplay state policy."
+  ]
+}

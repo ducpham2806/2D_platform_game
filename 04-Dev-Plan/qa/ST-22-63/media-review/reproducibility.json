@@ -1,0 +1,9 @@
+{
+  "status": "PASS_BYTE_EXACT_FRESH_NODE_PROCESSES",
+  "reportSha256": "e36c3e56fdf8b587abd9dddbb3d06ed94ac19c75a6a6cd7135f2e55dc72ddfa4",
+  "outputs": {
+    "render-verification.json": "998fe8d96836f70fd6464966b625cfeb6e962f238fa095e9eab660051cf8f028",
+    "render-verification.csv": "040740986b46ba617d1cf89fff8b582497ab673951f2c705c47627c6de4759e3"
+  },
+  "scope": "Independent mathematical JSON/CSV only; input movie is frozen, not re-rendered by reviewer."
+}

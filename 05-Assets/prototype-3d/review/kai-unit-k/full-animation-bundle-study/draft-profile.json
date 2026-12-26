@@ -1,0 +1,58 @@
+{
+  "status": "DRAFT_DIAGNOSTIC_ONLY",
+  "runtimeEligible": false,
+  "fullRuntimeContract": "NOT_VERIFIED",
+  "clips": {
+    "AirLand": 0.30000001192092896,
+    "Dash": 0.20000000298023224,
+    "DashToFall": 0.21666665375232697,
+    "DashToIdle": 0.2666666805744171,
+    "Fall": 0.800000011920929,
+    "Idle": 1.2000000476837158,
+    "Jump": 0.23333333432674408,
+    "Land": 0.6000000238418579,
+    "Pose_Check": 1.5,
+    "Run": 0.6000000238418579,
+    "Shoot": 0.6000000238418579
+  },
+  "requiredKaiNamesPresent": true,
+  "vertices": 6995,
+  "coveredSourceVertexIds": 6832,
+  "triangles": 3626,
+  "meshPrimitives": 6,
+  "sourceJointNames": [
+    "Pelvis",
+    "Spine",
+    "Helmet",
+    "Arm.R",
+    "Forearm.R",
+    "Arm.L",
+    "Forearm.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L"
+  ],
+  "materials": [
+    "Graphite | flexible joint",
+    "Petrol | enamel",
+    "Porcelain | warm satin",
+    "Ice | optical core",
+    "Recess | carbon",
+    "Amber | latch"
+  ],
+  "exportUp": "+Y",
+  "forwardAxis": "NOT_VERIFIED",
+  "Muzzle": {
+    "originComparedRows": 75,
+    "directionAim": "NOT_VERIFIED"
+  },
+  "diagnosticAttribute": "_ST88_SOURCE_VERTEX",
+  "sourceEditable": "05-Assets/prototype-3d/review/kai-unit-k/shoot-zero-tangent-candidate/Unit-K-Shoot-ZeroTangent-draft.blend",
+  "otherTenClipsOnlyThreeTimesEach": true,
+  "openNewSignBoundaryInteriors": 5,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

@@ -1,0 +1,2143 @@
+{
+  "schema": "ST83_INDEPENDENT_RUNTIME_REVIEW_V1",
+  "status": "PASS_FINITE_DIAGNOSTIC_WITH_LIMITS",
+  "reviewer": "joint_runtime_reviewer83",
+  "scope": "One predeclared Shoot5/34 clock only; 13 default-reference-normalized affine joint rows",
+  "newWorkerModuleImports": false,
+  "sharedHistoricalProbeImports": false,
+  "freshWorkerStableOutputs": {
+    "report.json": {
+      "sha256": "cea7c7fa1ec7679bc3d5137131b61532ba002785e8831be0d8d97887034a627a",
+      "equalsFrozenBytes": true
+    },
+    "native.json": {
+      "sha256": "839c9a4861d26611d36504bc4dba0544f6c53854dc5a4532b35f13f8b65eb98e",
+      "equalsFrozenBytes": true
+    },
+    "bpy.json": {
+      "sha256": "f9f4a7956816c94bf8e88589424f98671bb71bfe5acdff3875c2235cb4de582b",
+      "equalsFrozenBytes": true
+    },
+    "pins.json": {
+      "sha256": "9038e945de6b6001aa912bca0b9d9a71f13c2b9cefa9714c8bd6c567a23a547d",
+      "equalsFrozenBytes": true
+    },
+    "preservation.json": {
+      "sha256": "410037d2a70d875fef07041e84c23d071b144305d1fecb5eb0247549edc5c343",
+      "equalsFrozenBytes": true
+    }
+  },
+  "protectedFiles": {
+    "repoFiles": 103,
+    "repoInventorySha256": "755fe4a155680533e20af9b78c476d7bec7180158f26ce23517bac5f20edb586",
+    "workerPackageFiles": 13,
+    "workerPackageBytes": 268956,
+    "workerPackageInventorySha256": "db6b48430fb960b78b1003a06d956cee3cec6d52335663eab78039f397c2382b",
+    "beforeEqualsAfter": true
+  },
+  "numericAudit": {
+    "comparisonTolerance": {
+      "absolute": 5e-13,
+      "relative": 5e-13,
+      "meaning": "Arithmetic equivalence tolerance for independent solver versus Worker inverse; no asset quality threshold"
+    },
+    "all13RowsChecked": true,
+    "maxReportNumericDifference": 9.270779842863053e-16,
+    "rawDefaultTreeMaxMatrixDifference": 1.1102230246251565e-16,
+    "allInputAndComputedMatricesFiniteAffineInvertible": true,
+    "matrixControls": [
+      {
+        "matrix": "nativeDefault:13",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "nativeDefault:6",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "nativeDefault:0",
+        "linearDeterminant": 1.0000000000189004,
+        "linearConditionNumber": 1.0000000000094502,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeDefault:3",
+        "linearDeterminant": 0.9999993754128946,
+        "linearConditionNumber": 1.0000002710284763,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeDefault:2",
+        "linearDeterminant": 0.9999993313066269,
+        "linearConditionNumber": 1.0000002708461846,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeDefault:5",
+        "linearDeterminant": 0.9999993754128946,
+        "linearConditionNumber": 1.0000002710284763,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeDefault:4",
+        "linearDeterminant": 0.999999266759232,
+        "linearConditionNumber": 1.0000003700854303,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeDefault:9",
+        "linearDeterminant": 0.9999911676925908,
+        "linearConditionNumber": 1.0000084862832757,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeDefault:8",
+        "linearDeterminant": 0.9999911079943905,
+        "linearConditionNumber": 1.0000084863346217,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeDefault:7",
+        "linearDeterminant": 0.9999910680992323,
+        "linearConditionNumber": 1.0000084667964613,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeDefault:12",
+        "linearDeterminant": 0.9999911676925908,
+        "linearConditionNumber": 1.0000084862832757,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeDefault:11",
+        "linearDeterminant": 0.9999911079943905,
+        "linearConditionNumber": 1.0000084863346217,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeDefault:10",
+        "linearDeterminant": 0.9999910680992323,
+        "linearConditionNumber": 1.0000084667964613,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeDefault:15",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "nativePosed:13",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "nativePosed:6",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "nativePosed:0",
+        "linearDeterminant": 1.0000000000189004,
+        "linearConditionNumber": 1.0000000000094502,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativePosed:3",
+        "linearDeterminant": 0.9999995827675077,
+        "linearConditionNumber": 1.0000003576279963,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativePosed:2",
+        "linearDeterminant": 0.9999992251398268,
+        "linearConditionNumber": 1.0000002988113612,
+        "inverseClosureMaxAbs": 3.850224487081901e-17
+      },
+      {
+        "matrix": "nativePosed:5",
+        "linearDeterminant": 0.9999998292884879,
+        "linearConditionNumber": 1.000000470517754,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativePosed:4",
+        "linearDeterminant": 0.9999999590533166,
+        "linearConditionNumber": 1.0000005454038563,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativePosed:9",
+        "linearDeterminant": 0.9999910998681444,
+        "linearConditionNumber": 1.0000085418359628,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativePosed:8",
+        "linearDeterminant": 0.99999086135656,
+        "linearConditionNumber": 1.0000084826128601,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativePosed:7",
+        "linearDeterminant": 0.9999907613149841,
+        "linearConditionNumber": 1.0000084565788052,
+        "inverseClosureMaxAbs": 3.0634515201226737e-17
+      },
+      {
+        "matrix": "nativePosed:12",
+        "linearDeterminant": 0.9999910998681444,
+        "linearConditionNumber": 1.0000085418359628,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativePosed:11",
+        "linearDeterminant": 0.99999086135656,
+        "linearConditionNumber": 1.0000084826128601,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativePosed:10",
+        "linearDeterminant": 0.9999907613149841,
+        "linearConditionNumber": 1.0000084565788052,
+        "inverseClosureMaxAbs": 3.0634515201226737e-17
+      },
+      {
+        "matrix": "nativePosed:15",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "bpyEditRest:13",
+        "linearDeterminant": 1.000000000000001,
+        "linearConditionNumber": 1.000000034228546,
+        "inverseClosureMaxAbs": 2.100615749353166e-24
+      },
+      {
+        "matrix": "bpyEditRest:6",
+        "linearDeterminant": 1.000000000000001,
+        "linearConditionNumber": 1.0000000342285464,
+        "inverseClosureMaxAbs": 2.100612009420652e-24
+      },
+      {
+        "matrix": "bpyEditRest:0",
+        "linearDeterminant": 1.0000000201608514,
+        "linearConditionNumber": 1.0000000683872352,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyEditRest:3",
+        "linearDeterminant": 1.0000007692030912,
+        "linearConditionNumber": 1.0000005144875128,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyEditRest:2",
+        "linearDeterminant": 1.000000892880224,
+        "linearConditionNumber": 1.000000468991991,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "bpyEditRest:5",
+        "linearDeterminant": 0.9999996711655939,
+        "linearConditionNumber": 1.0000002752234902,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyEditRest:4",
+        "linearDeterminant": 0.9999997331380831,
+        "linearConditionNumber": 1.0000003358161509,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyEditRest:9",
+        "linearDeterminant": 0.9999977003360807,
+        "linearConditionNumber": 1.0000020662167308,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyEditRest:8",
+        "linearDeterminant": 0.9999977051335824,
+        "linearConditionNumber": 1.0000020391732494,
+        "inverseClosureMaxAbs": 2.7755575615628914e-17
+      },
+      {
+        "matrix": "bpyEditRest:7",
+        "linearDeterminant": 0.9999975982220078,
+        "linearConditionNumber": 1.0000020931440317,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "bpyEditRest:12",
+        "linearDeterminant": 0.9999977897468547,
+        "linearConditionNumber": 1.000001994594997,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyEditRest:11",
+        "linearDeterminant": 0.9999978198522814,
+        "linearConditionNumber": 1.0000019123602946,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyEditRest:10",
+        "linearDeterminant": 0.9999976571850338,
+        "linearConditionNumber": 1.0000020296421885,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "bpyEditRest:15",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "bpyPosed:13",
+        "linearDeterminant": 1.000000000000001,
+        "linearConditionNumber": 1.000000034228546,
+        "inverseClosureMaxAbs": 2.100615749353166e-24
+      },
+      {
+        "matrix": "bpyPosed:6",
+        "linearDeterminant": 1.000000000000001,
+        "linearConditionNumber": 1.0000000342285464,
+        "inverseClosureMaxAbs": 2.100612009420652e-24
+      },
+      {
+        "matrix": "bpyPosed:0",
+        "linearDeterminant": 1.0000000201608514,
+        "linearConditionNumber": 1.0000000683872352,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyPosed:3",
+        "linearDeterminant": 1.0000002735012303,
+        "linearConditionNumber": 1.0000002116583058,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyPosed:2",
+        "linearDeterminant": 0.999999967444642,
+        "linearConditionNumber": 1.000000333309975,
+        "inverseClosureMaxAbs": 7.306193859616295e-17
+      },
+      {
+        "matrix": "bpyPosed:5",
+        "linearDeterminant": 0.9999992037192782,
+        "linearConditionNumber": 1.0000006178135386,
+        "inverseClosureMaxAbs": 2.8507246218784426e-17
+      },
+      {
+        "matrix": "bpyPosed:4",
+        "linearDeterminant": 0.999999362032224,
+        "linearConditionNumber": 1.0000007047308317,
+        "inverseClosureMaxAbs": 4.326606906011279e-17
+      },
+      {
+        "matrix": "bpyPosed:9",
+        "linearDeterminant": 0.9999885181858448,
+        "linearConditionNumber": 1.0000103563616678,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "bpyPosed:8",
+        "linearDeterminant": 0.9999882502904301,
+        "linearConditionNumber": 1.0000102588593238,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyPosed:7",
+        "linearDeterminant": 0.9999881257564033,
+        "linearConditionNumber": 1.0000102949763838,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "bpyPosed:12",
+        "linearDeterminant": 0.9999886075964072,
+        "linearConditionNumber": 1.0000103002314764,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "bpyPosed:11",
+        "linearDeterminant": 0.9999883649796198,
+        "linearConditionNumber": 1.0000101470498601,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "bpyPosed:10",
+        "linearDeterminant": 0.9999883031187037,
+        "linearConditionNumber": 1.0000101315924728,
+        "inverseClosureMaxAbs": 5.214868520228692e-17
+      },
+      {
+        "matrix": "bpyPosed:15",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "IBM:13",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "K:13",
+        "linearDeterminant": 1.000000000000001,
+        "linearConditionNumber": 1.000000034228546,
+        "inverseClosureMaxAbs": 1.7033502761811854e-24
+      },
+      {
+        "matrix": "aligned:13",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "alignedDefault:13",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "nativeLocal:13",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "alignedLocal:13",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "IBM:6",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "K:6",
+        "linearDeterminant": 1.000000000000001,
+        "linearConditionNumber": 1.0000000342285462,
+        "inverseClosureMaxAbs": 1.7033621090947637e-24
+      },
+      {
+        "matrix": "aligned:6",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "alignedDefault:6",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "nativeLocal:6",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "alignedLocal:6",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "IBM:0",
+        "linearDeterminant": 0.9999999589963814,
+        "linearConditionNumber": 1.00000002050181,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:0",
+        "linearDeterminant": 1.0000000201419512,
+        "linearConditionNumber": 1.0000000683872352,
+        "inverseClosureMaxAbs": 6.385510451004916e-24
+      },
+      {
+        "matrix": "aligned:0",
+        "linearDeterminant": 1.0000000000189002,
+        "linearConditionNumber": 1.0000000000094502,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedDefault:0",
+        "linearDeterminant": 1.0000000000189002,
+        "linearConditionNumber": 1.0000000000094502,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeLocal:0",
+        "linearDeterminant": 1.0000000000189004,
+        "linearConditionNumber": 1.0000000000094502,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedLocal:0",
+        "linearDeterminant": 1.0000000000189002,
+        "linearConditionNumber": 1.00000000000945,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "IBM:3",
+        "linearDeterminant": 1.0000004639931916,
+        "linearConditionNumber": 1.0000003845399688,
+        "inverseClosureMaxAbs": 5.704128316324822e-17
+      },
+      {
+        "matrix": "K:3",
+        "linearDeterminant": 1.0000013937910668,
+        "linearConditionNumber": 1.0000007817257857,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "aligned:3",
+        "linearDeterminant": 0.9999988797117249,
+        "linearConditionNumber": 1.0000007003201232,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "alignedDefault:3",
+        "linearDeterminant": 0.9999993754128947,
+        "linearConditionNumber": 1.0000002710284759,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeLocal:3",
+        "linearDeterminant": 0.9999995827675077,
+        "linearConditionNumber": 1.0000003576279963,
+        "inverseClosureMaxAbs": 9.482919640017898e-17
+      },
+      {
+        "matrix": "alignedLocal:3",
+        "linearDeterminant": 0.9999988797117249,
+        "linearConditionNumber": 1.0000007003201232,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "IBM:2",
+        "linearDeterminant": 1.0000004661232624,
+        "linearConditionNumber": 1.0000003735320118,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:2",
+        "linearDeterminant": 1.0000015615746412,
+        "linearConditionNumber": 1.0000007355069112,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "aligned:2",
+        "linearDeterminant": 0.9999984058724902,
+        "linearConditionNumber": 1.0000006429670654,
+        "inverseClosureMaxAbs": 1.3761293891820264e-16
+      },
+      {
+        "matrix": "alignedDefault:2",
+        "linearDeterminant": 0.9999993313066268,
+        "linearConditionNumber": 1.0000002708461848,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeLocal:2",
+        "linearDeterminant": 0.99999964237217,
+        "linearConditionNumber": 1.0000001192093115,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedLocal:2",
+        "linearDeterminant": 0.9999995261602349,
+        "linearConditionNumber": 1.000000398208611,
+        "inverseClosureMaxAbs": 1.2652323058612616e-16
+      },
+      {
+        "matrix": "IBM:5",
+        "linearDeterminant": 1.0000004639931916,
+        "linearConditionNumber": 1.0000003845399688,
+        "inverseClosureMaxAbs": 5.704128316324822e-17
+      },
+      {
+        "matrix": "K:5",
+        "linearDeterminant": 1.0000002957528844,
+        "linearConditionNumber": 1.0000001007391146,
+        "inverseClosureMaxAbs": 3.2022473338144095e-23
+      },
+      {
+        "matrix": "aligned:5",
+        "linearDeterminant": 0.9999989079667168,
+        "linearConditionNumber": 1.000000621588339,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedDefault:5",
+        "linearDeterminant": 0.9999993754128942,
+        "linearConditionNumber": 1.000000271028476,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "nativeLocal:5",
+        "linearDeterminant": 0.9999998292884879,
+        "linearConditionNumber": 1.000000470517754,
+        "inverseClosureMaxAbs": 4.564958505553267e-17
+      },
+      {
+        "matrix": "alignedLocal:5",
+        "linearDeterminant": 0.9999989079667168,
+        "linearConditionNumber": 1.000000621588339,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "IBM:4",
+        "linearDeterminant": 1.0000003835923603,
+        "linearConditionNumber": 1.0000004346530493,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:4",
+        "linearDeterminant": 1.000000466379193,
+        "linearConditionNumber": 1.0000001281028426,
+        "inverseClosureMaxAbs": 2.803964223506733e-23
+      },
+      {
+        "matrix": "aligned:4",
+        "linearDeterminant": 0.9999988956535462,
+        "linearConditionNumber": 1.0000007531759756,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "alignedDefault:4",
+        "linearDeterminant": 0.9999992667592323,
+        "linearConditionNumber": 1.0000003700854303,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeLocal:4",
+        "linearDeterminant": 1.0000001297648502,
+        "linearConditionNumber": 1.000000120961943,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedLocal:4",
+        "linearDeterminant": 0.9999999876868156,
+        "linearConditionNumber": 1.000000201665794,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "IBM:9",
+        "linearDeterminant": 1.0000091350384064,
+        "linearConditionNumber": 1.0000088333040527,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:9",
+        "linearDeterminant": 1.0000065327011887,
+        "linearConditionNumber": 1.000006612476919,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "aligned:9",
+        "linearDeterminant": 0.9999819856023385,
+        "linearConditionNumber": 1.0000168783158885,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "alignedDefault:9",
+        "linearDeterminant": 0.9999911676925908,
+        "linearConditionNumber": 1.0000084862832757,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeLocal:9",
+        "linearDeterminant": 0.9999910998681444,
+        "linearConditionNumber": 1.0000085418359628,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "alignedLocal:9",
+        "linearDeterminant": 0.9999819856023385,
+        "linearConditionNumber": 1.0000168783158885,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "IBM:8",
+        "linearDeterminant": 1.0000091283122337,
+        "linearConditionNumber": 1.0000088292496412,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:8",
+        "linearDeterminant": 1.0000065971978547,
+        "linearConditionNumber": 1.0000066080965493,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "aligned:8",
+        "linearDeterminant": 0.9999816532136133,
+        "linearConditionNumber": 1.0000168071136728,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "alignedDefault:8",
+        "linearDeterminant": 0.9999911079943902,
+        "linearConditionNumber": 1.0000084863346217,
+        "inverseClosureMaxAbs": 5.551115123125783e-17
+      },
+      {
+        "matrix": "nativeLocal:8",
+        "linearDeterminant": 0.9999997614862928,
+        "linearConditionNumber": 1.0000001788257602,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedLocal:8",
+        "linearDeterminant": 0.9999996676052869,
+        "linearConditionNumber": 1.0000002390441944,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "IBM:7",
+        "linearDeterminant": 1.0000089824621021,
+        "linearConditionNumber": 1.0000088438271817,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:7",
+        "linearDeterminant": 1.0000065301811023,
+        "linearConditionNumber": 1.000006573655602,
+        "inverseClosureMaxAbs": 1.114556932716985e-22
+      },
+      {
+        "matrix": "aligned:7",
+        "linearDeterminant": 0.9999815956954846,
+        "linearConditionNumber": 1.0000167728226905,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "alignedDefault:7",
+        "linearDeterminant": 0.9999910680992324,
+        "linearConditionNumber": 1.0000084667964615,
+        "inverseClosureMaxAbs": 6.905838756150381e-17
+      },
+      {
+        "matrix": "nativeLocal:7",
+        "linearDeterminant": 0.9999998999575097,
+        "linearConditionNumber": 1.0000000798096547,
+        "inverseClosureMaxAbs": 2.8492830087320324e-17
+      },
+      {
+        "matrix": "alignedLocal:7",
+        "linearDeterminant": 0.9999999424808158,
+        "linearConditionNumber": 1.0000000520847026,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "IBM:12",
+        "linearDeterminant": 1.0000091350384064,
+        "linearConditionNumber": 1.0000088333040527,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:12",
+        "linearDeterminant": 1.0000066221127526,
+        "linearConditionNumber": 1.0000066777525456,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "aligned:12",
+        "linearDeterminant": 0.9999819856029482,
+        "linearConditionNumber": 1.0000168783152779,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedDefault:12",
+        "linearDeterminant": 0.9999911676925906,
+        "linearConditionNumber": 1.0000084862832757,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeLocal:12",
+        "linearDeterminant": 0.9999910998681444,
+        "linearConditionNumber": 1.0000085418359628,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "alignedLocal:12",
+        "linearDeterminant": 0.9999819856029482,
+        "linearConditionNumber": 1.000016878315278,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "IBM:11",
+        "linearDeterminant": 1.0000091283122337,
+        "linearConditionNumber": 1.0000088292496412,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:11",
+        "linearDeterminant": 1.0000067119175737,
+        "linearConditionNumber": 1.0000067134638004,
+        "inverseClosureMaxAbs": 7.537813632036642e-23
+      },
+      {
+        "matrix": "aligned:11",
+        "linearDeterminant": 0.9999816531851885,
+        "linearConditionNumber": 1.0000168119437265,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedDefault:11",
+        "linearDeterminant": 0.9999911079943901,
+        "linearConditionNumber": 1.0000084863346217,
+        "inverseClosureMaxAbs": 5.551115123125783e-17
+      },
+      {
+        "matrix": "nativeLocal:11",
+        "linearDeterminant": 0.9999997614862928,
+        "linearConditionNumber": 1.0000001788257602,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "alignedLocal:11",
+        "linearDeterminant": 0.9999996675762519,
+        "linearConditionNumber": 1.0000002385302553,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "IBM:10",
+        "linearDeterminant": 1.0000089824621021,
+        "linearConditionNumber": 1.0000088438271817,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "K:10",
+        "linearDeterminant": 1.0000065891446548,
+        "linearConditionNumber": 1.000006624287085,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "aligned:10",
+        "linearDeterminant": 0.9999817140945376,
+        "linearConditionNumber": 1.000016667213175,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "alignedDefault:10",
+        "linearDeterminant": 0.9999910680992324,
+        "linearConditionNumber": 1.0000084667964617,
+        "inverseClosureMaxAbs": 1.1102230246251565e-16
+      },
+      {
+        "matrix": "nativeLocal:10",
+        "linearDeterminant": 0.9999998999575097,
+        "linearConditionNumber": 1.0000000798096547,
+        "inverseClosureMaxAbs": 2.8492830087320324e-17
+      },
+      {
+        "matrix": "alignedLocal:10",
+        "linearDeterminant": 1.0000000609104667,
+        "linearConditionNumber": 1.0000001677522574,
+        "inverseClosureMaxAbs": 2.220446049250313e-16
+      },
+      {
+        "matrix": "virtualParentK",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "virtualParentAligned",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      },
+      {
+        "matrix": "virtualParentAlignedDefault",
+        "linearDeterminant": 1.0,
+        "linearConditionNumber": 1.0,
+        "inverseClosureMaxAbs": 0.0
+      }
+    ],
+    "rows": [
+      {
+        "jointOrdinal": 0,
+        "node": 13,
+        "name": "Pelvis",
+        "parentNode": 15,
+        "worldResidual": {
+          "linearFrobenius": 0.0,
+          "translationComponentNorm": 0.0,
+          "translationDelta": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linearDeltaRows": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 0.0,
+          "translationComponentNorm": 0.0,
+          "translationDelta": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "linearDeltaRows": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              0.0
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 0.0,
+        "defaultTimesInverseBindResidualFrobenius": 0.0,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 1.7033502761811854e-24
+      },
+      {
+        "jointOrdinal": 1,
+        "node": 6,
+        "name": "Spine",
+        "parentNode": 13,
+        "worldResidual": {
+          "linearFrobenius": 0.0,
+          "translationComponentNorm": 3.5709977963840537e-25,
+          "translationDelta": [
+            0.0,
+            -3.5709977963840537e-25,
+            0.0
+          ],
+          "linearDeltaRows": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 0.0,
+          "translationComponentNorm": 3.5709977963840537e-25,
+          "translationDelta": [
+            0.0,
+            0.0,
+            3.5709977963840537e-25
+          ],
+          "linearDeltaRows": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              0.0
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 3.5709977963840537e-25,
+        "defaultTimesInverseBindResidualFrobenius": 0.0,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 1.7033621090948196e-24
+      },
+      {
+        "jointOrdinal": 2,
+        "node": 0,
+        "name": "Helmet",
+        "parentNode": 6,
+        "worldResidual": {
+          "linearFrobenius": 1.110223024625175e-16,
+          "translationComponentNorm": 8.941181766987538e-08,
+          "translationDelta": [
+            6.489894973457525e-17,
+            9.313225702786698e-10,
+            8.940696716308594e-08
+          ],
+          "linearDeltaRows": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0350996751148278e-23,
+              0.0,
+              0.0
+            ],
+            [
+              -2.5341453198802204e-31,
+              -1.1102230246251565e-16,
+              0.0
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 1.110223024625175e-16,
+          "translationComponentNorm": 8.941181766987538e-08,
+          "translationDelta": [
+            6.489894973457525e-17,
+            8.940696716308594e-08,
+            -9.313225702786698e-10
+          ],
+          "linearDeltaRows": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -2.5341453198802204e-31,
+              -1.1102230246251565e-16,
+              0.0
+            ],
+            [
+              -2.0350996751148278e-23,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 1.111069734701287e-16,
+        "defaultTimesInverseBindResidualFrobenius": 8.417253474046684e-08,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 2.2211386310335915e-16
+      },
+      {
+        "jointOrdinal": 3,
+        "node": 3,
+        "name": "Arm.R",
+        "parentNode": 6,
+        "worldResidual": {
+          "linearFrobenius": 0.06287283377822017,
+          "translationComponentNorm": 2.084043622493993e-07,
+          "translationDelta": [
+            1.0257952831604911e-07,
+            -3.745698265444908e-09,
+            -1.8137196122758326e-07
+          ],
+          "linearDeltaRows": [
+            [
+              0.0064427313366974825,
+              -0.0074030395961581785,
+              0.01434947201350989
+            ],
+            [
+              0.008540211266313491,
+              0.039463837672309154,
+              0.018591499943556355
+            ],
+            [
+              0.014821984831341783,
+              -0.019085814905027698,
+              0.03302785143659295
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 0.06287283377822017,
+          "translationComponentNorm": 2.084043622493993e-07,
+          "translationDelta": [
+            1.0257952831604911e-07,
+            -1.8137196122758326e-07,
+            3.745698265444908e-09
+          ],
+          "linearDeltaRows": [
+            [
+              0.0064427313366974825,
+              -0.0074030395961581785,
+              0.01434947201350989
+            ],
+            [
+              0.014821984831341783,
+              -0.019085814905027698,
+              0.03302785143659295
+            ],
+            [
+              -0.008540211266313491,
+              -0.039463837672309154,
+              -0.018591499943556355
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 3.502595287175881e-16,
+        "defaultTimesInverseBindResidualFrobenius": 2.2408753550257876e-07,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 9.270779842863053e-16
+      },
+      {
+        "jointOrdinal": 4,
+        "node": 2,
+        "name": "Forearm.R",
+        "parentNode": 3,
+        "worldResidual": {
+          "linearFrobenius": 0.09817414556743587,
+          "translationComponentNorm": 0.010934640711117345,
+          "translationDelta": [
+            -0.0018205917761594526,
+            0.009706454250123953,
+            -0.004694311339915158
+          ],
+          "linearDeltaRows": [
+            [
+              0.00259295419118144,
+              -0.016647197548259537,
+              0.007042575530922801
+            ],
+            [
+              0.017359646335661394,
+              0.019721664737946898,
+              0.06420619623029428
+            ],
+            [
+              0.007182927842681042,
+              -0.06439727887172161,
+              0.01712808793663989
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 0.03696443770752642,
+          "translationComponentNorm": 2.1221686538414632e-07,
+          "translationDelta": [
+            7.030017186832058e-08,
+            -2.0002517753248128e-07,
+            9.15489715162399e-09
+          ],
+          "linearDeltaRows": [
+            [
+              0.00311322775636802,
+              0.015810308418966107,
+              0.005564438203741917
+            ],
+            [
+              -0.00881204657399711,
+              0.017174792895101487,
+              -0.015754699753208423
+            ],
+            [
+              0.008687711005636312,
+              0.011757643020874675,
+              0.01553041889631579
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 2.830537722816877e-16,
+        "defaultTimesInverseBindResidualFrobenius": 3.0194656906472154e-07,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 5.551115123125783e-16
+      },
+      {
+        "jointOrdinal": 5,
+        "node": 5,
+        "name": "Arm.L",
+        "parentNode": 6,
+        "worldResidual": {
+          "linearFrobenius": 5.551011877430401e-07,
+          "translationComponentNorm": 1.2441977706671267e-07,
+          "translationDelta": [
+            -1.0430809083139536e-07,
+            3.2363433314763074e-08,
+            -5.960462479137618e-08
+          ],
+          "linearDeltaRows": [
+            [
+              -2.980231856852811e-07,
+              -5.024659294194933e-08,
+              -8.589012345794345e-08
+            ],
+            [
+              2.2906047209003688e-07,
+              1.4359212735515214e-08,
+              -2.2880950023562718e-07
+            ],
+            [
+              -1.4549472771019367e-07,
+              2.8841412946789546e-07,
+              -6.1299173792495054e-09
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 5.551011877430401e-07,
+          "translationComponentNorm": 1.2441977706671267e-07,
+          "translationDelta": [
+            -1.0430809083139536e-07,
+            -5.960462479137618e-08,
+            -3.2363433314763074e-08
+          ],
+          "linearDeltaRows": [
+            [
+              -2.980231856852811e-07,
+              -5.024659294194933e-08,
+              -8.589012345794345e-08
+            ],
+            [
+              -1.4549472771019367e-07,
+              2.8841412946789546e-07,
+              -6.1299173792495054e-09
+            ],
+            [
+              -2.2906047209003688e-07,
+              -1.4359212735515214e-08,
+              2.2880950023562718e-07
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 4.639990104917081e-16,
+        "defaultTimesInverseBindResidualFrobenius": 2.2408753550257876e-07,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 3.3306690738754696e-16
+      },
+      {
+        "jointOrdinal": 6,
+        "node": 4,
+        "name": "Forearm.L",
+        "parentNode": 5,
+        "worldResidual": {
+          "linearFrobenius": 6.488845025844443e-07,
+          "translationComponentNorm": 1.0398892208717302e-07,
+          "translationDelta": [
+            -4.410129889054204e-08,
+            -6.324447880939194e-08,
+            6.977755551140774e-08
+          ],
+          "linearDeltaRows": [
+            [
+              -4.23333901933276e-07,
+              4.598848848957893e-08,
+              -3.611393128988283e-10
+            ],
+            [
+              1.647000387738906e-07,
+              5.8896670096508785e-08,
+              -2.701686905304257e-07
+            ],
+            [
+              -9.286414395792697e-08,
+              3.25884093599349e-07,
+              1.459938358816526e-07
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 1.2404826730626135e-07,
+          "translationComponentNorm": 1.360523262041531e-07,
+          "translationDelta": [
+            1.2143784178664793e-07,
+            -2.62942862760962e-08,
+            -5.542288838551317e-08
+          ],
+          "linearDeltaRows": [
+            [
+              -9.466382366873916e-08,
+              4.6734554046135024e-08,
+              1.4382371793519866e-08
+            ],
+            [
+              -3.5801243108979364e-08,
+              -2.4458098879520662e-08,
+              -1.581600822531115e-08
+            ],
+            [
+              -4.268688727493419e-08,
+              7.823707404153168e-09,
+              4.7230797051156514e-09
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 2.5311660479439344e-16,
+        "defaultTimesInverseBindResidualFrobenius": 3.065743003429892e-07,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 4.440892098500626e-16
+      },
+      {
+        "jointOrdinal": 7,
+        "node": 9,
+        "name": "Thigh.R",
+        "parentNode": 13,
+        "worldResidual": {
+          "linearFrobenius": 8.585155025365519e-06,
+          "translationComponentNorm": 8.196165001810017e-08,
+          "translationDelta": [
+            -6.966649479522857e-14,
+            9.313121888260278e-10,
+            -8.195635869956419e-08
+          ],
+          "linearDeltaRows": [
+            [
+              -8.409497020411827e-06,
+              2.9772533161054326e-08,
+              4.4878482374777207e-08
+            ],
+            [
+              -1.198758805082134e-06,
+              1.0021181516550737e-08,
+              -2.3634614609857607e-07
+            ],
+            [
+              1.1839592051199332e-06,
+              2.959509033395591e-07,
+              4.154171400535395e-09
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 8.585155025365519e-06,
+          "translationComponentNorm": 8.196165001810017e-08,
+          "translationDelta": [
+            -6.966649479522857e-14,
+            -8.195635869956419e-08,
+            -9.313121888260278e-10
+          ],
+          "linearDeltaRows": [
+            [
+              -8.409497020411827e-06,
+              2.9772533161054326e-08,
+              4.4878482374777207e-08
+            ],
+            [
+              1.1839592051199332e-06,
+              2.959509033395591e-07,
+              4.154171400535395e-09
+            ],
+            [
+              1.198758805082134e-06,
+              -1.0021181516550737e-08,
+              2.3634614609857607e-07
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 1.153297605929378e-16,
+        "defaultTimesInverseBindResidualFrobenius": 2.2847043740268525e-06,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 1.1102230246251565e-16
+      },
+      {
+        "jointOrdinal": 8,
+        "node": 8,
+        "name": "Shin.R",
+        "parentNode": 9,
+        "worldResidual": {
+          "linearFrobenius": 8.595635215286165e-06,
+          "translationComponentNorm": 4.204756819406951e-08,
+          "translationDelta": [
+            2.144863694986121e-08,
+            -3.026291870676754e-09,
+            3.6038805772964366e-08
+          ],
+          "linearDeltaRows": [
+            [
+              -8.406570374486222e-06,
+              -3.227424709428828e-07,
+              -2.315733854396651e-07
+            ],
+            [
+              -1.195133754627875e-06,
+              -5.940032208467949e-08,
+              -2.949748835190391e-07
+            ],
+            [
+              1.1689971187306414e-06,
+              4.1330988187482376e-07,
+              2.162785255749311e-08
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 7.196039750081153e-08,
+          "translationComponentNorm": 1.6700623087922633e-08,
+          "translationDelta": [
+            7.925458825766824e-09,
+            -1.159673757022972e-08,
+            -9.034024111831435e-09
+          ],
+          "linearDeltaRows": [
+            [
+              -7.480119745828517e-09,
+              -4.60719635358986e-09,
+              1.0921728285651078e-08
+            ],
+            [
+              1.9599190395624966e-09,
+              -6.705452049171612e-08,
+              6.137405236805726e-09
+            ],
+            [
+              -5.331675198561037e-09,
+              -6.966231633209752e-09,
+              -1.91588966913514e-08
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 2.745134005812683e-16,
+        "defaultTimesInverseBindResidualFrobenius": 2.265468840171495e-06,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 4.440892098500626e-16
+      },
+      {
+        "jointOrdinal": 9,
+        "node": 7,
+        "name": "Foot.R",
+        "parentNode": 8,
+        "worldResidual": {
+          "linearFrobenius": 8.599829928419191e-06,
+          "translationComponentNorm": 1.8509976780026295e-07,
+          "translationDelta": [
+            -6.593104220908863e-08,
+            -2.4980153230658164e-08,
+            1.7114617628655182e-07
+          ],
+          "linearDeltaRows": [
+            [
+              -8.345705509449353e-06,
+              6.374782593153439e-07,
+              -8.791952804676484e-07
+            ],
+            [
+              -1.1745844213095769e-06,
+              4.1710065201705504e-07,
+              -7.013527336674485e-08
+            ],
+            [
+              1.1462658734973097e-06,
+              -1.336986834021836e-07,
+              4.863848384051295e-07
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 2.710018110142014e-07,
+          "translationComponentNorm": 2.8247216617615702e-08,
+          "translationDelta": [
+            2.6893158674944154e-08,
+            7.61936191917556e-09,
+            -4.075363428137182e-09
+          ],
+          "linearDeltaRows": [
+            [
+              -3.0148199492430194e-09,
+              1.2032633639469381e-09,
+              1.5437494345349467e-08
+            ],
+            [
+              4.186019111201977e-09,
+              1.9606260631688244e-07,
+              -2.178373748051854e-08
+            ],
+            [
+              -1.1119601545095392e-08,
+              7.987409378351629e-08,
+              1.6660435886439728e-07
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 2.37549462997806e-16,
+        "defaultTimesInverseBindResidualFrobenius": 2.250744026668731e-06,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 5.551115123125783e-16
+      },
+      {
+        "jointOrdinal": 10,
+        "node": 12,
+        "name": "Thigh.L",
+        "parentNode": 13,
+        "worldResidual": {
+          "linearFrobenius": 8.585154414880859e-06,
+          "translationComponentNorm": 8.196165024440691e-08,
+          "translationDelta": [
+            6.862566070964249e-14,
+            9.313125652610221e-10,
+            -8.19563589216088e-08
+          ],
+          "linearDeltaRows": [
+            [
+              -8.409496425443308e-06,
+              -2.9772533161054326e-08,
+              -4.48773503913813e-08
+            ],
+            [
+              1.1987587030248825e-06,
+              1.002118151308129e-08,
+              -2.363463049714909e-07
+            ],
+            [
+              -1.1839591183004927e-06,
+              2.959509033395591e-07,
+              4.1543315580129525e-09
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 8.585154414880859e-06,
+          "translationComponentNorm": 8.196165024440691e-08,
+          "translationDelta": [
+            6.862566070964249e-14,
+            -8.19563589216088e-08,
+            -9.313125652610221e-10
+          ],
+          "linearDeltaRows": [
+            [
+              -8.409496425443308e-06,
+              -2.9772533161054326e-08,
+              -4.48773503913813e-08
+            ],
+            [
+              -1.1839591183004927e-06,
+              2.959509033395591e-07,
+              4.1543315580129525e-09
+            ],
+            [
+              -1.1987587030248825e-06,
+              -1.002118151308129e-08,
+              2.363463049714909e-07
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 1.178495344697609e-16,
+        "defaultTimesInverseBindResidualFrobenius": 2.2847043740268525e-06,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 2.220446049250313e-16
+      },
+      {
+        "jointOrdinal": 11,
+        "node": 11,
+        "name": "Shin.L",
+        "parentNode": 12,
+        "worldResidual": {
+          "linearFrobenius": 8.598103877700088e-06,
+          "translationComponentNorm": 4.204756879630104e-08,
+          "translationDelta": [
+            -2.1448638171106538e-08,
+            -3.026291582642181e-09,
+            3.6038805772964366e-08
+          ],
+          "linearDeltaRows": [
+            [
+              -8.406569400487562e-06,
+              3.2274252471931053e-07,
+              2.4647443090664023e-07
+            ],
+            [
+              1.202584171258736e-06,
+              -5.9400324742275856e-08,
+              -2.9497486631058223e-07
+            ],
+            [
+              -1.1764475080500159e-06,
+              4.1330988642673816e-07,
+              2.1627839533189253e-08
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 7.224441407692192e-08,
+          "translationComponentNorm": 1.6700623398883145e-08,
+          "translationDelta": [
+            -7.925458949581918e-09,
+            -1.1596737847785477e-08,
+            -9.034024221771547e-09
+          ],
+          "linearDeltaRows": [
+            [
+              -9.542083900804244e-09,
+              4.607217801710917e-09,
+              3.69022278706721e-09
+            ],
+            [
+              5.254034693424892e-09,
+              -6.705451793820316e-08,
+              8.186825335709802e-09
+            ],
+            [
+              1.2729472045891477e-08,
+              -6.966227553140136e-09,
+              -1.708375396702877e-08
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 2.4952211019638857e-16,
+        "defaultTimesInverseBindResidualFrobenius": 2.265468840171495e-06,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 4.440892098500626e-16
+      },
+      {
+        "jointOrdinal": 12,
+        "node": 10,
+        "name": "Foot.L",
+        "parentNode": 11,
+        "worldResidual": {
+          "linearFrobenius": 8.488719927138265e-06,
+          "translationComponentNorm": 1.8509976698835487e-07,
+          "translationDelta": [
+            6.593104573404673e-08,
+            -2.4980150841943938e-08,
+            1.7114617439917268e-07
+          ],
+          "linearDeltaRows": [
+            [
+              -8.226496475916001e-06,
+              -6.598300167706683e-07,
+              8.866457820166929e-07
+            ],
+            [
+              1.182034903200735e-06,
+              4.1710063825028953e-07,
+              -7.013525288313005e-08
+            ],
+            [
+              -1.1537163449176768e-06,
+              -1.336986700795073e-07,
+              4.863848187541819e-07
+            ]
+          ]
+        },
+        "localResidual": {
+          "linearFrobenius": 2.9369698724222937e-07,
+          "translationComponentNorm": 2.8247230821676015e-08,
+          "translationDelta": [
+            -2.6893173197700514e-08,
+            7.619364250643912e-09,
+            -4.075361685487013e-09
+          ],
+          "linearDeltaRows": [
+            [
+              1.1372273645005038e-07,
+              -9.627439179205055e-09,
+              -1.3720531176486528e-08
+            ],
+            [
+              7.904744178666157e-09,
+              1.9465906014870527e-07,
+              -2.114651276308166e-08
+            ],
+            [
+              2.2742789235197236e-08,
+              7.85443241557715e-08,
+              1.6720007167680961e-07
+            ]
+          ]
+        },
+        "referenceWorldClosureFrobenius": 2.9894173125394496e-16,
+        "defaultTimesInverseBindResidualFrobenius": 2.250744026668731e-06,
+        "allComparedReportValuesAgree": true,
+        "maxReportNumericDifference": 3.3306690738754696e-16
+      }
+    ],
+    "KDiagnostics": [
+      {
+        "node": 13,
+        "name": "Pelvis",
+        "linearDeterminant": 1.000000000000001,
+        "linearConditionNumber": 1.000000034228546,
+        "linearSingularValues": [
+          1.000000017114273,
+          1.0000000000000004,
+          0.9999999828857277
+        ],
+        "linearOrthogonalityResidualFrobenius": 4.840647302799107e-08,
+        "translationNormNativeJointCoordinates": 0.0
+      },
+      {
+        "node": 6,
+        "name": "Spine",
+        "linearDeterminant": 1.000000000000001,
+        "linearConditionNumber": 1.0000000342285462,
+        "linearSingularValues": [
+          1.000000017114273,
+          1.0000000000000004,
+          0.9999999828857276
+        ],
+        "linearOrthogonalityResidualFrobenius": 4.840647358174957e-08,
+        "translationNormNativeJointCoordinates": 4.7919952450570236e-09
+      },
+      {
+        "node": 0,
+        "name": "Helmet",
+        "linearDeterminant": 1.0000000201419512,
+        "linearConditionNumber": 1.0000000683872352,
+        "linearSingularValues": [
+          1.0000000442645895,
+          1.0000000000000064,
+          0.999999975877356
+        ],
+        "linearOrthogonalityResidualFrobenius": 1.008217422742969e-07,
+        "translationNormNativeJointCoordinates": 1.254626670408222e-07
+      },
+      {
+        "node": 3,
+        "name": "Arm.R",
+        "linearDeterminant": 1.0000013937910668,
+        "linearConditionNumber": 1.0000007817257857,
+        "linearSingularValues": [
+          1.0000009456163974,
+          1.0000002842837155,
+          1.0000001638904836
+        ],
+        "linearOrthogonalityResidualFrobenius": 2.0018676935098023e-06,
+        "translationNormNativeJointCoordinates": 1.5067871501041323e-07
+      },
+      {
+        "node": 2,
+        "name": "Forearm.R",
+        "linearDeterminant": 1.0000015615746412,
+        "linearConditionNumber": 1.0000007355069112,
+        "linearSingularValues": [
+          1.000000951796275,
+          1.000000393488496,
+          1.0000002162892048
+        ],
+        "linearOrthogonalityResidualFrobenius": 2.1047862587501778e-06,
+        "translationNormNativeJointCoordinates": 3.0061956330626224e-07
+      },
+      {
+        "node": 5,
+        "name": "Arm.L",
+        "linearDeterminant": 1.0000002957528844,
+        "linearConditionNumber": 1.0000001007391146,
+        "linearSingularValues": [
+          1.0000001550113669,
+          1.0000000864692444,
+          1.0000000542722467
+        ],
+        "linearOrthogonalityResidualFrobenius": 3.7121926334476585e-07,
+        "translationNormNativeJointCoordinates": 1.5067871501041323e-07
+      },
+      {
+        "node": 4,
+        "name": "Forearm.L",
+        "linearDeterminant": 1.000000466379193,
+        "linearConditionNumber": 1.0000001281028426,
+        "linearSingularValues": [
+          1.000000224794163,
+          1.0000001448936535,
+          1.000000096691308
+        ],
+        "linearOrthogonalityResidualFrobenius": 5.687734556147071e-07,
+        "translationNormNativeJointCoordinates": 1.1337066860416702e-07
+      },
+      {
+        "node": 9,
+        "name": "Thigh.R",
+        "linearDeterminant": 1.0000065327011887,
+        "linearConditionNumber": 1.000006612476919,
+        "linearSingularValues": [
+          1.0000065730612844,
+          0.9999999990555435,
+          0.9999999605846261
+        ],
+        "linearOrthogonalityResidualFrobenius": 1.3146402261200711e-05,
+        "translationNormNativeJointCoordinates": 5.96337609247925e-08
+      },
+      {
+        "node": 8,
+        "name": "Shin.R",
+        "linearDeterminant": 1.0000065971978547,
+        "linearConditionNumber": 1.0000066080965493,
+        "linearSingularValues": [
+          1.00000656945291,
+          1.0000000663881485,
+          0.9999999613566163
+        ],
+        "linearOrthogonalityResidualFrobenius": 1.3139847146917676e-05,
+        "translationNormNativeJointCoordinates": 9.928349334160314e-08
+      },
+      {
+        "node": 7,
+        "name": "Foot.R",
+        "linearDeterminant": 1.0000065301811023,
+        "linearConditionNumber": 1.000006573655602,
+        "linearSingularValues": [
+          1.0000065262258704,
+          1.0000000513846283,
+          0.99999995257058
+        ],
+        "linearOrthogonalityResidualFrobenius": 1.3053243582505591e-05,
+        "translationNormNativeJointCoordinates": 1.1571450022870443e-07
+      },
+      {
+        "node": 12,
+        "name": "Thigh.L",
+        "linearDeterminant": 1.0000066221127526,
+        "linearConditionNumber": 1.0000066777525456,
+        "linearSingularValues": [
+          1.0000066404326229,
+          1.0000000189999259,
+          0.9999999626803264
+        ],
+        "linearOrthogonalityResidualFrobenius": 1.3281173440074652e-05,
+        "translationNormNativeJointCoordinates": 5.96119394094069e-08
+      },
+      {
+        "node": 11,
+        "name": "Shin.L",
+        "linearDeterminant": 1.0000067119175737,
+        "linearConditionNumber": 1.0000067134638004,
+        "linearSingularValues": [
+          1.0000066790212,
+          1.0000000673385252,
+          0.9999999655576309
+        ],
+        "linearOrthogonalityResidualFrobenius": 1.3358943504959865e-05,
+        "translationNormNativeJointCoordinates": 9.936129481422324e-08
+      },
+      {
+        "node": 10,
+        "name": "Foot.L",
+        "linearDeterminant": 1.0000065891446548,
+        "linearConditionNumber": 1.000006624287085,
+        "linearSingularValues": [
+          1.0000065809806484,
+          1.0000000514701046,
+          0.9999999566938501
+        ],
+        "linearOrthogonalityResidualFrobenius": 1.316269211213485e-05,
+        "translationNormNativeJointCoordinates": 1.163859737293666e-07
+      }
+    ],
+    "fourSeparateRankings": {
+      "world_linearFrobenius": {
+        "unit": "dimensionless",
+        "winner": "Forearm.R",
+        "jointOrdinal": 4,
+        "value": 0.09817414556743587,
+        "reportedExactRankingOrdinals": [
+          4,
+          3,
+          9,
+          11,
+          8,
+          7,
+          10,
+          12,
+          6,
+          5,
+          2,
+          1,
+          0
+        ],
+        "independentSolverRankingOrdinals": [
+          4,
+          3,
+          9,
+          11,
+          8,
+          7,
+          10,
+          12,
+          6,
+          5,
+          2,
+          0,
+          1
+        ],
+        "roundoffOnlyReorderedPairs": [
+          {
+            "reportedFirst": 1,
+            "reportedSecond": 0,
+            "reportedValues": [
+              1.7033621090948196e-24,
+              1.7033502761811854e-24
+            ],
+            "independentValues": [
+              0.0,
+              0.0
+            ],
+            "classification": "near-zero order differs within numerical audit tolerance; exact report sort and tie bookkeeping verified separately"
+          }
+        ],
+        "exactTiedMaxOrdinals": [
+          4
+        ]
+      },
+      "world_translationComponentNorm": {
+        "unit": "world-space meters of normalized-frame origin residual",
+        "winner": "Forearm.R",
+        "jointOrdinal": 4,
+        "value": 0.010934640711117345,
+        "reportedExactRankingOrdinals": [
+          4,
+          3,
+          9,
+          12,
+          5,
+          6,
+          2,
+          10,
+          7,
+          11,
+          8,
+          1,
+          0
+        ],
+        "independentSolverRankingOrdinals": [
+          4,
+          3,
+          9,
+          12,
+          5,
+          6,
+          2,
+          10,
+          7,
+          11,
+          8,
+          1,
+          0
+        ],
+        "roundoffOnlyReorderedPairs": [],
+        "exactTiedMaxOrdinals": [
+          4
+        ]
+      },
+      "local_linearFrobenius": {
+        "unit": "dimensionless",
+        "winner": "Arm.R",
+        "jointOrdinal": 3,
+        "value": 0.06287283377822017,
+        "reportedExactRankingOrdinals": [
+          3,
+          4,
+          7,
+          10,
+          5,
+          12,
+          9,
+          6,
+          11,
+          8,
+          2,
+          0,
+          1
+        ],
+        "independentSolverRankingOrdinals": [
+          3,
+          4,
+          7,
+          10,
+          5,
+          12,
+          9,
+          6,
+          11,
+          8,
+          2,
+          0,
+          1
+        ],
+        "roundoffOnlyReorderedPairs": [],
+        "exactTiedMaxOrdinals": [
+          3
+        ]
+      },
+      "local_translationComponentNorm": {
+        "unit": "native parent-coordinate source units (numerically meters before parent transform; not world displacement)",
+        "winner": "Forearm.R",
+        "jointOrdinal": 4,
+        "value": 2.1221686538414632e-07,
+        "reportedExactRankingOrdinals": [
+          4,
+          3,
+          6,
+          5,
+          2,
+          10,
+          7,
+          12,
+          9,
+          11,
+          8,
+          1,
+          0
+        ],
+        "independentSolverRankingOrdinals": [
+          4,
+          3,
+          6,
+          5,
+          2,
+          10,
+          7,
+          12,
+          9,
+          11,
+          8,
+          1,
+          0
+        ],
+        "roundoffOnlyReorderedPairs": [],
+        "exactTiedMaxOrdinals": [
+          4
+        ]
+      }
+    },
+    "exactTiesCheckedByLowestSourceOrdinal": true,
+    "referenceClosure": "By construction only; not independent parity proof",
+    "TRSBases": "native XYZW parent coordinates versus Bpy WXYZ pose-basis; angle/TRS equality NOT_MEASURED"
+  },
+  "targetedBackendCorroboration": {
+    "probes": "new independent source code using fresh loaded APIs; no Worker or historical probe module import",
+    "selected": [
+      {
+        "name": "Pelvis",
+        "node": 13,
+        "referenceAndPosedExact": true,
+        "flagsAndParentExact": true
+      },
+      {
+        "name": "Spine",
+        "node": 6,
+        "referenceAndPosedExact": true,
+        "flagsAndParentExact": true
+      },
+      {
+        "name": "Arm.R",
+        "node": 3,
+        "referenceAndPosedExact": true,
+        "flagsAndParentExact": true
+      },
+      {
+        "name": "Forearm.R",
+        "node": 2,
+        "referenceAndPosedExact": true,
+        "flagsAndParentExact": true
+      }
+    ],
+    "virtualParentAndArmatureMatricesExact": true,
+    "clocksExact": {
+      "seconds": 0.08823529879252116,
+      "bpyFrame": 2.117647171020508
+    },
+    "pointControls": "Fresh Worker and independently probed source vertex3934 and Muzzle Nactual/B exactly equal frozen ST82",
+    "sourcePointValues": {
+      "vertex3934Native": [
+        -0.4323416365634037,
+        -0.5032629547747631,
+        0.9574249207678639
+      ],
+      "vertex3934Bpy": [
+        -0.4405655562877655,
+        -0.47847890853881836,
+        0.9269165992736816
+      ],
+      "muzzleNative": [
+        -0.3447920800599101,
+        -0.5283416714329343,
+        1.034048279874364
+      ],
+      "muzzleBpy": [
+        -0.3537213206291199,
+        -0.5102142691612244,
+        1.0018560886383057
+      ]
+    }
+  },
+  "staticEvidence": {
+    "sourceChannels": {
+      "total": 39,
+      "STEP": 37,
+      "CUBICSPLINE": 2,
+      "cubicTargets": [
+        "Arm.R.rotation",
+        "Forearm.R.rotation"
+      ]
+    },
+    "savedQuaternionCurves": {
+      "count": 8,
+      "keysEach": 8,
+      "interpolation": "BEZIER",
+      "handles": "AUTO"
+    },
+    "currentImporterSource": [
+      {
+        "relativePath": "blender/imp/animation.py",
+        "sha256": "684f3654d839b802b4b94d576673e3b36ac40800c7a9010f53d1027d9df29483",
+        "methodReviewStatementsAndLinesReverified": true
+      },
+      {
+        "relativePath": "blender/imp/animation_node.py",
+        "sha256": "d840648409511a6bd1748d9014ca1b5b303f60a1dee2dae9922c2af698543021",
+        "methodReviewStatementsAndLinesReverified": true
+      },
+      {
+        "relativePath": "blender/imp/animation_utils.py",
+        "sha256": "bbecf3076e1a5a14aa1a1d1362fd1c37e682d0ffa69a3ce66864c288264a9ba0",
+        "methodReviewStatementsAndLinesReverified": true
+      },
+      {
+        "relativePath": "blender/imp/vnode.py",
+        "sha256": "0d067cba15fa43e9690ee4e0644ede2d4104b6cf03e0e49d19acea6dc8a28866",
+        "methodReviewStatementsAndLinesReverified": true
+      }
+    ],
+    "historicalST79ImporterHashKnown": false,
+    "causalAttribution": "NOT_MEASURED: current static source/saved curves do not prove historical implementation identity or quantitative posed cause"
+  },
+  "findings": [
+    "All 13 reported matrix rows, K diagnostics, inverse-bind residuals and effective local/world metrics are independently reproduced. Exact report ranks/ties and independent maxima are verified; lower near-zero solver reorderings are retained explicitly.",
+    "Fresh separately authored backend probes exactly corroborate four selected joints at static reference and the single posed clock, plus virtual parent and original source point controls.",
+    "The observed local linear maximum is Arm.R; world linear and origin maxima are Forearm.R. Residuals are finite diagnostic measurements, not a quality decision."
+  ],
+  "limits": [
+    "World origin residual uses normalized frames and may inherit ancestor differences; it is not an anatomical joint-head or mesh-vertex distance.",
+    "Local translation is a component norm in reconstructed native parent coordinates, not world displacement under affine/nonuniform parent scale.",
+    "K is static default-reference normalization, can carry scale/shear/translation, and is not proven importer-axis/roll correction, original authoring transform or bind identity.",
+    "No isolated interpolation/import/skin/FP/backend cause, new time grid, curve ablation, repair, export, full-curve/C1/contact/aim/PBR/neutral/roundtrip/runtime/performance or human/art/G1 acceptance."
+  ],
+  "productWrites": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

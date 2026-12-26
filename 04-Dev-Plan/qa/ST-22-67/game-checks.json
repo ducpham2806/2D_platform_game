@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "seconds": 19.025
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "seconds": 7.375
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "exitCode": 0,
+      "seconds": 6.0
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 6.812
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assets-check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.318
+    }
+  ],
+  "unitTests": {
+    "files": 78,
+    "passed": 895
+  },
+  "warnings": [
+    "Existing Vite config-native warning",
+    "Existing bundle chunk-size warning"
+  ],
+  "finalDocsCheck": {
+    "exitCode": 0,
+    "warnings": 0
+  },
+  "finalFormatCheck": {
+    "exitCode": 0
+  },
+  "nativeOhMyGame": {
+    "project": true,
+    "previewRunnable": true,
+    "canvasIssues": 0,
+    "boards": 3,
+    "media": 98
+  }
+}

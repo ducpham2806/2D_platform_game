@@ -1,0 +1,23 @@
+{
+  "story": "ST-22-82",
+  "scope": "One-case native clock substitution at frozen ST81 Shoot::mid-02",
+  "initialBase": "ca801ef089fb22ebac3226fa339ac01e947d2bd4",
+  "predeclarationCommit": "2c1e477",
+  "planImmutable": true,
+  "OWR": {
+    "orchestrator": "root",
+    "worker": "clock_worker82",
+    "freshReviewer": "clock_reviewer82"
+  },
+  "writeSets": {
+    "worker": "/workspace/work/unit-k-clock82-worker",
+    "reviewer": "separate owned scratch",
+    "root": "QA82/story82/8named docs-canvas files"
+  },
+  "sourceOrRuntimeChanges": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchase": false,
+  "status": "PASS_ONE_CASE_TECHNICAL_DIAGNOSTIC_ART_DRAFT",
+  "next": "Compare local TRS per joint/channel at this timestamp before curve edits or candidate export."
+}

@@ -1,0 +1,34 @@
+{
+  "baseCommit": "35b4adbe0d9a57b4c25d9f88e7787b1454e073db",
+  "predeclarationCommit": "0ac0fabc7b762d40314cf3371d9c7bf32156e707",
+  "candidateSha256": "8dc90067aed37b30bc9974edf55295eca2caaf64858248bcd00a722c0b70d892",
+  "assetSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "codeAndSettingsSha256": {
+    "pipeline.py": "f756374181e59d4008a291308780004c07489fec63183ea1c56dbf3fa8f477f7",
+    "create.py": "fa62660b0f7ce1c21b5ea1cc27f4f34fd871addbc1bd06d2f35a0ec50bd12c80",
+    "run.py": "fea6e19ead8c7bc6cfdd3ec9c50251a9d03343845b10395167682da306ef377a",
+    "export_bpy.py": "d6cd1b9917e0929ac29573aa5c726a9076b3032df6644bfbc347118885a8b749",
+    "native.mjs": "93f23bb64880c1d6a5bf21f415d0074d0750c7df5f0702728666273906d2df92",
+    "settings.json": "f80f54c3c2d6e3e0af2658bec6baaaf22dbdb7be6ae02c041e1b6245030e89e5"
+  },
+  "tools": {
+    "node": "v24.22.3",
+    "three": "170",
+    "blender": "4.3.2",
+    "embeddedPython": "3.13.5",
+    "exporter": [
+      4,
+      3,
+      47
+    ],
+    "orchestratorPython": "3.12.14"
+  },
+  "sharedHelpers": "PinnedST86authoring_snapshot/bpy_common;installedexporter/Three;rootserialrolesnotindependent",
+  "noNetworkInstallProviderRuntimePromotion": true,
+  "budgetsSeconds": {
+    "backend": 180,
+    "overall": 540
+  },
+  "rawFullArraysAndTopology": "Externaltransientonly",
+  "rebuildByteIdentityClaim": false
+}

@@ -1,0 +1,117 @@
+{
+  "status": "CAPTURED_ACTUAL_R170_PAIRED_SCENE_DRAFT",
+  "assetSha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "referenceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "frames": [
+    {
+      "name": "reference-zero",
+      "png": "reference-zero.png",
+      "sha256": "a2e41a6b26bc7b3f24921ed0111019b7265321cab6b86cd9e25c6defeda9dc9d",
+      "seconds": 0,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand",
+          "Shoot",
+          "Fall",
+          "Land"
+        ],
+        [
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "cameraPosition": [
+        0.42780542284259065,
+        1.455420399109612,
+        4.041903980257218
+      ],
+      "center": [
+        -0.04826932466855882,
+        0.8999998603466042,
+        0.07461441766430657
+      ],
+      "bounds": [
+        [
+          -1.6615385079337122,
+          -3.0415982294111357e-7,
+          -0.14699999772307115
+        ],
+        [
+          1.5649998585965945,
+          1.8000000248530312,
+          0.2962288330516843
+        ]
+      ]
+    },
+    {
+      "name": "explicit84-clock",
+      "png": "explicit84-clock.png",
+      "sha256": "2b28b2e93f5847d746b85d56fb98e253a384940e23d8d8461584013ce27d5ee7",
+      "seconds": 0.08823529879252116,
+      "skinnedMeshes": 12,
+      "clips": [
+        [
+          "Pose_Check",
+          "Run",
+          "Jump",
+          "Dash",
+          "DashToIdle",
+          "Idle",
+          "DashToFall",
+          "AirLand",
+          "Shoot",
+          "Fall",
+          "Land"
+        ],
+        [
+          "Shoot"
+        ]
+      ],
+      "three": "170",
+      "viewport": [
+        1280,
+        800
+      ],
+      "cameraPosition": [
+        0.443983030939422,
+        1.4475190451084545,
+        4.157906416171165
+      ],
+      "center": [
+        -0.02531912742787834,
+        0.8999998603466042,
+        0.24705509644366186
+      ],
+      "bounds": [
+        [
+          -1.6156381134523512,
+          -3.0415982294111357e-7,
+          -0.14699999772307115
+        ],
+        [
+          1.5649998585965945,
+          1.8000000248530312,
+          0.6411101906103949
+        ]
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "browser": "156.0.8078.79",
+  "headless": true,
+  "softwareRendererRequested": true,
+  "artHumanG1Approval": false,
+  "limits": "Technical screenshot only; no performance/PBR/quality approval or imagebyteidentityacrossGPUs"
+}

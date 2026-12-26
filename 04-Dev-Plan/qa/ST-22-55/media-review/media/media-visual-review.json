@@ -1,0 +1,35 @@
+{
+  "status": "SAMPLED_VISUAL_REVIEW_ONLY",
+  "reviewer": "retime_media_reviewer",
+  "reportSha256": "6857d395fd447bc6543e153b407c8511099532f43e3cd92f0b5e6068443517f2",
+  "opened": [
+    {
+      "path": "exact-time-stills.png",
+      "sha256": "786de0fe2fd544578ba5ec94241375c62e016fa1138b45da5735a2ef2528ab86"
+    },
+    {
+      "path": "decoded-threequarter-sequence.png",
+      "sha256": "dba8d8882e76e32c832e7a63f3181f5e4059bff2fe4fb2a23ce18fee18afbe18"
+    },
+    {
+      "path": "decoded-side-witness-05x.png",
+      "sha256": "d59896e98d546df149bb6c717c859ecde2cc74cc736ec7043b6e7b8b606362de"
+    }
+  ],
+  "coverage": {
+    "exactTimeStillCells": 12,
+    "decodedHalfSpeedSequenceCells": 16,
+    "fullResolutionDecodedFrames": 1
+  },
+  "observations": [
+    "Assembled limbs/cannon remain readable in samples; no obvious collapsed joint or cannon-through-torso at samples.",
+    "Same wall time and requested fade show different target phases; retimed stance/recovery reaches Idle later.",
+    "Baseline negative/retimed positive witness foot Y is numeric FK evidence shown by captions, not an exact depth inferred from pixels."
+  ],
+  "limits": [
+    "No continuous real-time movie/art/smoothness/contact/G1 acceptance",
+    "Only default sourcephase0.6/fade0.36/linear media",
+    "Baseline witness occurs before old plant; no claim dip only begins afterplant",
+    "Finite sampled floor witness is not continuous-extrema or world contact proof"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "ST79_INDEPENDENT_RAM_ACTION_SMOKE_V1",
+  "samples": [
+    {
+      "sourceClip": "Run",
+      "action": "Run_Unit-K Rig",
+      "fractionOfAction": 0.5,
+      "requestedFrame": 7.200000286102295,
+      "evaluatedFrame": 7.200000286102295,
+      "evaluatedVertices": 6832,
+      "finiteRigAndGeometry": true,
+      "maximumWorldVertexComponentDeltaFromReferenceMeters": 0.6321850121021271,
+      "maximumPoseMatrixComponentDeltaFromReference": 1.3432239294052124,
+      "stateDigest": "269563fb469428364076f6b374bab3a436af03f2078c32d8c2bec73ee81afe6e"
+    },
+    {
+      "sourceClip": "Dash",
+      "action": "Dash_Unit-K Rig",
+      "fractionOfAction": 1.0,
+      "requestedFrame": 4.800000190734863,
+      "evaluatedFrame": 4.800000190734863,
+      "evaluatedVertices": 6832,
+      "finiteRigAndGeometry": true,
+      "maximumWorldVertexComponentDeltaFromReferenceMeters": 0.528410479426384,
+      "maximumPoseMatrixComponentDeltaFromReference": 0.7377301706001163,
+      "stateDigest": "418ee40172614e9661ca7c9ba6b8a9b3aeb66acc591b52402b29ff43dd493d5f"
+    }
+  ],
+  "restoredSavedReferenceExactly": true,
+  "referenceStateDigest": "690f5b9271ebaa9796d11d04ee086a65662e9c0b4032d37f7f568f3c0da6a629",
+  "restoredStateDigest": "690f5b9271ebaa9796d11d04ee086a65662e9c0b4032d37f7f568f3c0da6a629",
+  "actionCleared": true,
+  "frame": 0,
+  "allNlaMuted": true,
+  "matrixBasisIdentity": true,
+  "blendSaved": false,
+  "limits": "Two selected points only, not full motion, event, contact, aim, C0/C1, or curve parity"
+}

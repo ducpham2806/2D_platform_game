@@ -1,0 +1,10 @@
+{
+  "status": "INDEPENDENT_REVIEW_89_90_91_NOT_VERIFIED",
+  "lastObservedErrorFrom87": "Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "restoredCreditEvidence": false,
+  "newAgentRetryReplacementRefillPurchase": false,
+  "completedIndependentReviewers": 0,
+  "OWR": "Serial root method/implementation/self-QA, not an independent reviewer",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

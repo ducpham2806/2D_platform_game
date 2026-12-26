@@ -1,0 +1,44 @@
+{
+  "status": "PASS_SAME_ENVIRONMENT_TECHNICAL_REPRODUCTION",
+  "runnerSha256": "f33eb4a042e15d7facdba3e7a99b2dc36124d3a1d5cf00b36d6b0d7688403a85",
+  "corroborationScriptSha256": "cd933bfb6118eba614c4c19c84ee66171a0b907918610c2173722520a3db1c14",
+  "byteIdenticalStableOutputs": [
+    {
+      "file": "run/input-pins.json",
+      "sha256": "e01bab553a9bda6960794743ab16aa1d7b08fc79825e68c3eefef0a72a68021b",
+      "byteIdentical": true
+    },
+    {
+      "file": "run/coordinate-measurement.json",
+      "sha256": "2c208289e5405947ef6f0bca9cc4dc7f99a9334c6ff90561d7b26aab4aa0e337",
+      "byteIdentical": true
+    },
+    {
+      "file": "run/action-smoke.json",
+      "sha256": "69b26e5c988f2f1a963e704af38fd19c69116f47a979ee0ad5d9b56485086d04",
+      "byteIdentical": true
+    },
+    {
+      "file": "run/worker-reopen.json",
+      "sha256": "03e8c5f725bf5b7fb09d4936844ec2c232ba70e4c7484302030d9ff3fb735aec",
+      "byteIdentical": true
+    },
+    {
+      "file": "corroboration.json",
+      "sha256": "ea59f5efdbdd470e3ea89426e62143002ebd1f1f51dc94a3e9816f9a6f5b6f89",
+      "byteIdentical": true
+    }
+  ],
+  "technicalReportDifferentFields": [
+    "/render/sha256"
+  ],
+  "freshPngFileByteIdentical": false,
+  "decodedRgbaSameInPair": true,
+  "decodedRgbaSha256": "674a80d7cca1a50010fb66df223f581d63f5113ee4b72343e6fda2b93502028c",
+  "rebuiltBlendByteIdenticalClaim": false,
+  "crossEnvironmentPixelGuarantee": false,
+  "parentIsSecondIndependentReviewer": false,
+  "completedIndependentReviewers": 1,
+  "humanArtApprovals": 0,
+  "g1": "OPEN_NOT_ACCEPTED"
+}

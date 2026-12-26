@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "id": "kai-vfx-fit",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "unit-k-vfx-fit",
+      "type": "document",
+      "title": "Kết quả kiểm và giới hạn",
+      "data": {
+        "documentId": "unit-k-vfx-fit"
+      }
+    },
+    {
+      "id": "unit-k-fit-model",
+      "type": "asset",
+      "title": "GLB lắp thử · rig phục hồi và VFX",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game.",
+      "data": {
+        "assetId": "unit-k-fit-model",
+        "mediaType": "model"
+      }
+    },
+    {
+      "id": "unit-k-fit-fullbody",
+      "type": "asset",
+      "title": "Toàn thân · bản thử lắp VFX",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game.",
+      "data": {
+        "assetId": "unit-k-fit-fullbody",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-fit-muzzle",
+      "type": "asset",
+      "title": "Cận nòng · bản thử lắp VFX",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game.",
+      "data": {
+        "assetId": "unit-k-fit-muzzle",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-fit-dash",
+      "type": "asset",
+      "title": "Hướng vệt lướt · bản thử lắp VFX",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game.",
+      "data": {
+        "assetId": "unit-k-fit-dash",
+        "mediaType": "image"
+      }
+    },
+    {
+      "id": "unit-k-fit-video",
+      "type": "asset",
+      "title": "Video kiểm 2 giây · Pose_Check và nhịp VFX xem thử",
+      "description": "Nguồn Blender và rig Unit-K phục hồi. Bản kiểm vị trí/hướng; chưa có model Tripo, animation gameplay mới hoặc nghiệm thu trong game.",
+      "data": {
+        "assetId": "unit-k-fit-video",
+        "mediaType": "video"
+      }
+    },
+    {
+      "id": "fit-blender",
+      "type": "file",
+      "title": "Nguồn cảnh kiểm Blender",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.blend"
+      }
+    },
+    {
+      "id": "fit-build",
+      "type": "file",
+      "title": "Mã dựng tái lập",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/build_fit_study.py"
+      }
+    },
+    {
+      "id": "fit-audit",
+      "type": "file",
+      "title": "Đo socket, trục, scale và nguồn",
+      "data": {
+        "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/fit-audit.json"
+      }
+    },
+    {
+      "id": "fit-review",
+      "type": "file",
+      "title": "Review độc lập bằng Three.js",
+      "data": {
+        "path": "04-Dev-Plan/qa/ST-22-45/reviewer-audit.json"
+      }
+    }
+  ],
+  "edges": []
+}

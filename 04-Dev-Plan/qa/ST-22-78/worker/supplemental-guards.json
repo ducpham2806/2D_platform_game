@@ -1,0 +1,42 @@
+{
+  "schema": "ST78_SUPPLEMENTAL_GUARDS_V1",
+  "sourcePackageImmutable": true,
+  "checks": [
+    {
+      "id": "existing-output",
+      "status": "PASS",
+      "expectedRejection": "Fresh output required"
+    },
+    {
+      "id": "repo-output",
+      "status": "PASS",
+      "expectedRejection": "Fresh external output required"
+    },
+    {
+      "id": "filesystem-root",
+      "status": "PASS",
+      "expectedRejection": "Fresh external output required"
+    },
+    {
+      "id": "symlink-ancestor",
+      "status": "PASS",
+      "expectedRejection": "No symlink output ancestors"
+    },
+    {
+      "id": "bad-source-pin",
+      "status": "PASS",
+      "expectedRejection": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb"
+    },
+    {
+      "id": "bad-probe-script-pin",
+      "status": "PASS",
+      "expectedRejection": "probe.mjs"
+    },
+    {
+      "id": "frozen-packet-manifest",
+      "status": "PASS",
+      "fileHashes": 16,
+      "shaListSha256": "b7b033b8a9a63a20a887e09cff45237cc85d7af5a282d39deac5e77adc0cc3dc"
+    }
+  ]
+}

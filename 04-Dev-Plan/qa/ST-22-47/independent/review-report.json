@@ -1,0 +1,1661 @@
+{
+  "status": "NUMERIC_PASS_VISUAL_REVIEW_REQUIRED",
+  "threeRevision": "170",
+  "source": {
+    "path": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/motion-library-draft/Unit-K-Motion-Library-draft.glb",
+    "sha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8"
+  },
+  "candidate": {
+    "path": "/workspace/work/unit-k-clearance-study/Unit-K-Motion-Clearance-draft.glb",
+    "sha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f"
+  },
+  "checks": [
+    {
+      "ok": true,
+      "message": "Entire original binary prefix retained byte-for-byte"
+    },
+    {
+      "ok": true,
+      "message": "Expected immutable motion-library source SHA"
+    },
+    {
+      "ok": true,
+      "message": "Static asset exact"
+    },
+    {
+      "ok": true,
+      "message": "Static scene exact"
+    },
+    {
+      "ok": true,
+      "message": "Static scenes exact"
+    },
+    {
+      "ok": true,
+      "message": "Static nodes exact"
+    },
+    {
+      "ok": true,
+      "message": "Static materials exact"
+    },
+    {
+      "ok": true,
+      "message": "Static textures exact"
+    },
+    {
+      "ok": true,
+      "message": "Static images exact"
+    },
+    {
+      "ok": true,
+      "message": "Static samplers exact"
+    },
+    {
+      "ok": true,
+      "message": "Static extensionsUsed exact"
+    },
+    {
+      "ok": true,
+      "message": "Static extensionsRequired exact"
+    },
+    {
+      "ok": true,
+      "message": "All mesh/index/skin-weight attributes exact"
+    },
+    {
+      "ok": true,
+      "message": "Skin joint order and inverse bind matrices exact"
+    },
+    {
+      "ok": true,
+      "message": "Eight clip names and order exact"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check target set exact"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Thigh.L:rotation change is allowed"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Shin.L:rotation change is allowed"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Foot.L:rotation change is allowed"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Thigh.L:rotation normalized key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Thigh.L:rotation hemisphere-continuous key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Shin.L:rotation normalized key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Shin.L:rotation hemisphere-continuous key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Foot.L:rotation normalized key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check Foot.L:rotation hemisphere-continuous key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Run target set exact"
+    },
+    {
+      "ok": true,
+      "message": "Jump target set exact"
+    },
+    {
+      "ok": true,
+      "message": "Jump Thigh.R:rotation change is allowed"
+    },
+    {
+      "ok": true,
+      "message": "Jump Shin.R:rotation change is allowed"
+    },
+    {
+      "ok": true,
+      "message": "Jump Foot.R:rotation change is allowed"
+    },
+    {
+      "ok": true,
+      "message": "Jump Thigh.R:rotation normalized key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Jump Thigh.R:rotation hemisphere-continuous key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Jump Shin.R:rotation normalized key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Jump Shin.R:rotation hemisphere-continuous key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Jump Foot.R:rotation normalized key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Jump Foot.R:rotation hemisphere-continuous key quaternions"
+    },
+    {
+      "ok": true,
+      "message": "Dash target set exact"
+    },
+    {
+      "ok": true,
+      "message": "DashToIdle target set exact"
+    },
+    {
+      "ok": true,
+      "message": "Idle target set exact"
+    },
+    {
+      "ok": true,
+      "message": "DashToFall target set exact"
+    },
+    {
+      "ok": true,
+      "message": "AirLand target set exact"
+    },
+    {
+      "ok": true,
+      "message": "L foot selection preserved (weight >=0.9, sole within 4 mm)"
+    },
+    {
+      "ok": true,
+      "message": "R foot selection preserved (weight >=0.9, sole within 4 mm)"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check exact duration"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check endpoint at 0 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check endpoint at 1.5 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Run exact duration"
+    },
+    {
+      "ok": true,
+      "message": "Run endpoint at 0 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Run endpoint at 0.6000000238418579 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Jump exact duration"
+    },
+    {
+      "ok": true,
+      "message": "Jump endpoint at 0 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Jump endpoint at 0.23333333432674408 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Dash exact duration"
+    },
+    {
+      "ok": true,
+      "message": "Dash endpoint at 0 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Dash endpoint at 0.20000000298023224 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "DashToIdle exact duration"
+    },
+    {
+      "ok": true,
+      "message": "DashToIdle endpoint at 0 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "DashToIdle endpoint at 0.2666666805744171 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Idle exact duration"
+    },
+    {
+      "ok": true,
+      "message": "Idle endpoint at 0 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Idle endpoint at 1.2000000476837158 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "DashToFall exact duration"
+    },
+    {
+      "ok": true,
+      "message": "DashToFall endpoint at 0 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "DashToFall endpoint at 0.21666666865348816 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "AirLand exact duration"
+    },
+    {
+      "ok": true,
+      "message": "AirLand endpoint at 0 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "AirLand endpoint at 0.30000001192092896 preserved within roundoff"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check upper body and muzzle unchanged"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check leg lengths preserved"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check world foot orientation preserved"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check L clearance >= -0.1 mm at 240 Hz + source/candidate keys"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check L clearance >= -0.1 mm at 480 Hz + source/candidate keys"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check L clearance >= -0.1 mm at 1920 Hz + source/candidate keys"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check no gross adjacent joint step at maximum sampled rate"
+    },
+    {
+      "ok": true,
+      "message": "Pose_Check no gross bent-knee pole step at maximum sampled rate"
+    },
+    {
+      "ok": true,
+      "message": "Run upper body and muzzle unchanged"
+    },
+    {
+      "ok": true,
+      "message": "Run leg lengths preserved"
+    },
+    {
+      "ok": true,
+      "message": "Run world foot orientation preserved"
+    },
+    {
+      "ok": true,
+      "message": "Jump upper body and muzzle unchanged"
+    },
+    {
+      "ok": true,
+      "message": "Jump leg lengths preserved"
+    },
+    {
+      "ok": true,
+      "message": "Jump world foot orientation preserved"
+    },
+    {
+      "ok": true,
+      "message": "Jump R clearance >= -0.1 mm at 240 Hz + source/candidate keys"
+    },
+    {
+      "ok": true,
+      "message": "Jump R clearance >= -0.1 mm at 480 Hz + source/candidate keys"
+    },
+    {
+      "ok": true,
+      "message": "Jump R clearance >= -0.1 mm at 1920 Hz + source/candidate keys"
+    },
+    {
+      "ok": true,
+      "message": "Jump no gross adjacent joint step at maximum sampled rate"
+    },
+    {
+      "ok": true,
+      "message": "Jump no gross bent-knee pole step at maximum sampled rate"
+    },
+    {
+      "ok": true,
+      "message": "Dash upper body and muzzle unchanged"
+    },
+    {
+      "ok": true,
+      "message": "Dash leg lengths preserved"
+    },
+    {
+      "ok": true,
+      "message": "Dash world foot orientation preserved"
+    },
+    {
+      "ok": true,
+      "message": "DashToIdle upper body and muzzle unchanged"
+    },
+    {
+      "ok": true,
+      "message": "DashToIdle leg lengths preserved"
+    },
+    {
+      "ok": true,
+      "message": "DashToIdle world foot orientation preserved"
+    },
+    {
+      "ok": true,
+      "message": "Idle upper body and muzzle unchanged"
+    },
+    {
+      "ok": true,
+      "message": "Idle leg lengths preserved"
+    },
+    {
+      "ok": true,
+      "message": "Idle world foot orientation preserved"
+    },
+    {
+      "ok": true,
+      "message": "DashToFall upper body and muzzle unchanged"
+    },
+    {
+      "ok": true,
+      "message": "DashToFall leg lengths preserved"
+    },
+    {
+      "ok": true,
+      "message": "DashToFall world foot orientation preserved"
+    },
+    {
+      "ok": true,
+      "message": "AirLand upper body and muzzle unchanged"
+    },
+    {
+      "ok": true,
+      "message": "AirLand leg lengths preserved"
+    },
+    {
+      "ok": true,
+      "message": "AirLand world foot orientation preserved"
+    }
+  ],
+  "errors": [],
+  "channelReport": [
+    {
+      "clip": "Pose_Check",
+      "changedChannels": [
+        "Thigh.L:rotation",
+        "Shin.L:rotation",
+        "Foot.L:rotation"
+      ],
+      "channelCount": 39
+    },
+    {
+      "clip": "Run",
+      "changedChannels": [],
+      "channelCount": 39
+    },
+    {
+      "clip": "Jump",
+      "changedChannels": [
+        "Thigh.R:rotation",
+        "Shin.R:rotation",
+        "Foot.R:rotation"
+      ],
+      "channelCount": 39
+    },
+    {
+      "clip": "Dash",
+      "changedChannels": [],
+      "channelCount": 39
+    },
+    {
+      "clip": "DashToIdle",
+      "changedChannels": [],
+      "channelCount": 39
+    },
+    {
+      "clip": "Idle",
+      "changedChannels": [],
+      "channelCount": 39
+    },
+    {
+      "clip": "DashToFall",
+      "changedChannels": [],
+      "channelCount": 39
+    },
+    {
+      "clip": "AirLand",
+      "changedChannels": [],
+      "channelCount": 39
+    }
+  ],
+  "rotationKeyStats": [
+    {
+      "clip": "Pose_Check",
+      "channel": "Thigh.L:rotation",
+      "keys": 181,
+      "maxNormError": 3.487399813373315e-8,
+      "minAdjacentDot": 0.9999497415266738
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": "Shin.L:rotation",
+      "keys": 181,
+      "maxNormError": 2.9338190099537087e-8,
+      "minAdjacentDot": 0.9998961446288779
+    },
+    {
+      "clip": "Pose_Check",
+      "channel": "Foot.L:rotation",
+      "keys": 181,
+      "maxNormError": 3.6020506577472133e-8,
+      "minAdjacentDot": 0.9999681289631766
+    },
+    {
+      "clip": "Jump",
+      "channel": "Thigh.R:rotation",
+      "keys": 40,
+      "maxNormError": 3.487399813373315e-8,
+      "minAdjacentDot": 0.9994330628840598
+    },
+    {
+      "clip": "Jump",
+      "channel": "Shin.R:rotation",
+      "keys": 40,
+      "maxNormError": 2.860776016078148e-8,
+      "minAdjacentDot": 0.9985430829388314
+    },
+    {
+      "clip": "Jump",
+      "channel": "Foot.R:rotation",
+      "keys": 40,
+      "maxNormError": 3.769506973227976e-8,
+      "minAdjacentDot": 0.999742566870651
+    }
+  ],
+  "footCounts": {
+    "L": {
+      "sourceAll": 300,
+      "candidateAll": 300,
+      "sourceSole": 30,
+      "candidateSole": 30
+    },
+    "R": {
+      "sourceAll": 300,
+      "candidateAll": 300,
+      "sourceSole": 30,
+      "candidateSole": 30
+    }
+  },
+  "endpoints": [
+    {
+      "clip": "Pose_Check",
+      "time": 0,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "Pose_Check",
+      "time": 1.5,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "Run",
+      "time": 0,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000024148365394514667
+    },
+    {
+      "clip": "Run",
+      "time": 0.6000000238418579,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0
+    },
+    {
+      "clip": "Jump",
+      "time": 0,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "Jump",
+      "time": 0.23333333432674408,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0
+    },
+    {
+      "clip": "Dash",
+      "time": 0,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "Dash",
+      "time": 0.20000000298023224,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000024148365394514667
+    },
+    {
+      "clip": "DashToIdle",
+      "time": 0,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000024148365394514667
+    },
+    {
+      "clip": "DashToIdle",
+      "time": 0.2666666805744171,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "Idle",
+      "time": 0,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "Idle",
+      "time": 1.2000000476837158,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "DashToFall",
+      "time": 0,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000024148365394514667
+    },
+    {
+      "clip": "DashToFall",
+      "time": 0.21666666865348816,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "AirLand",
+      "time": 0,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    },
+    {
+      "clip": "AirLand",
+      "time": 0.30000001192092896,
+      "maxSkinnedVertexGapM": 0,
+      "maxLocalRotationErrorDeg": 0.0000017075472925031877
+    }
+  ],
+  "clips": [
+    {
+      "clip": "Pose_Check",
+      "duration": 1.5,
+      "rates": [
+        {
+          "hz": 240,
+          "samples": 529,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.013973541791704881,
+                "time": 1.2999999523162842
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -0.013973541791704881,
+                "time": 1.2999999523162842
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 1.1680757106002915e-7,
+          "maxFootOrientationErrorDeg": 0.00021687195098543102,
+          "maxAnkleHorizontalChangeM": 0.000004003099043693279,
+          "maxAnkleLiftM": 0.014166775807204324,
+          "minAnkleLiftM": -1.5855476304116323e-7,
+          "maxLocalRotationDeltaDeg": 14.401114862276208,
+          "maxCandidateLocalStepDeg": 0.8257017662637348,
+          "maxSourceLocalStepDeg": 0.4239882838044728,
+          "maxPoleStepDeg": 1.0532333310142603,
+          "poleSamples": 1056
+        },
+        {
+          "hz": 480,
+          "samples": 889,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.013975061715925111,
+                "time": 1.2979166666666666
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -0.013975061715925111,
+                "time": 1.2979166666666666
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 1.1680757106002915e-7,
+          "maxFootOrientationErrorDeg": 0.00021687195098543102,
+          "maxAnkleHorizontalChangeM": 0.000004003099043693279,
+          "maxAnkleLiftM": 0.014166775807204324,
+          "minAnkleLiftM": -1.5855476304116323e-7,
+          "maxLocalRotationDeltaDeg": 14.401114862276208,
+          "maxCandidateLocalStepDeg": 0.41285088365599254,
+          "maxSourceLocalStepDeg": 0.21199414209363548,
+          "maxPoleStepDeg": 0.5363027488117118,
+          "poleSamples": 1776
+        },
+        {
+          "hz": 1920,
+          "samples": 3049,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.01397538270888194,
+                "time": 1.2984375
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -0.01397538270888194,
+                "time": 1.2984375
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 1.1680757106002915e-7,
+          "maxFootOrientationErrorDeg": 0.00021687195098543102,
+          "maxAnkleHorizontalChangeM": 0.000004003099043693279,
+          "maxAnkleLiftM": 0.014166775807204324,
+          "minAnkleLiftM": -1.5855476304116323e-7,
+          "maxLocalRotationDeltaDeg": 14.401114862276208,
+          "maxCandidateLocalStepDeg": 0.10321272095503521,
+          "maxSourceLocalStepDeg": 0.05299853551600883,
+          "maxPoleStepDeg": 0.13594534564961575,
+          "poleSamples": 6096
+        }
+      ]
+    },
+    {
+      "clip": "Run",
+      "duration": 0.6000000238418579,
+      "rates": [
+        {
+          "hz": 240,
+          "samples": 179,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.004536364835747073,
+                "time": 0.30833333333333335
+              },
+              "candidateAll": {
+                "y": -0.004536364835747073,
+                "time": 0.30833333333333335
+              },
+              "sourceSole": {
+                "y": -0.004536364835747073,
+                "time": 0.30833333333333335
+              },
+              "candidateSole": {
+                "y": -0.004536364835747073,
+                "time": 0.30833333333333335
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.004536299991081353,
+                "time": 0.008333333333333333
+              },
+              "candidateAll": {
+                "y": -0.004536299991081353,
+                "time": 0.008333333333333333
+              },
+              "sourceSole": {
+                "y": -0.004536299991081353,
+                "time": 0.008333333333333333
+              },
+              "candidateSole": {
+                "y": -0.004536299991081353,
+                "time": 0.008333333333333333
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 9.790062111467213,
+          "maxSourceLocalStepDeg": 9.790062111467213,
+          "maxPoleStepDeg": 9.305756283155617,
+          "poleSamples": 356
+        },
+        {
+          "hz": 480,
+          "samples": 323,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.004536364835747073,
+                "time": 0.30833333333333335
+              },
+              "candidateAll": {
+                "y": -0.004536364835747073,
+                "time": 0.30833333333333335
+              },
+              "sourceSole": {
+                "y": -0.004536364835747073,
+                "time": 0.30833333333333335
+              },
+              "candidateSole": {
+                "y": -0.004536364835747073,
+                "time": 0.30833333333333335
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.004536299991081353,
+                "time": 0.008333333333333333
+              },
+              "candidateAll": {
+                "y": -0.004536299991081353,
+                "time": 0.008333333333333333
+              },
+              "sourceSole": {
+                "y": -0.004536299991081353,
+                "time": 0.008333333333333333
+              },
+              "candidateSole": {
+                "y": -0.004536299991081353,
+                "time": 0.008333333333333333
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000029575586669421963,
+          "maxCandidateLocalStepDeg": 4.895031060987754,
+          "maxSourceLocalStepDeg": 4.895031060987754,
+          "maxPoleStepDeg": 4.653381921370989,
+          "poleSamples": 644
+        }
+      ]
+    },
+    {
+      "clip": "Jump",
+      "duration": 0.23333333432674408,
+      "rates": [
+        {
+          "hz": 240,
+          "samples": 95,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.000046149268959087066,
+                "time": 0.004166666666666667
+              },
+              "candidateAll": {
+                "y": -0.000046149268959087066,
+                "time": 0.004166666666666667
+              },
+              "sourceSole": {
+                "y": -0.000046149268959087066,
+                "time": 0.004166666666666667
+              },
+              "candidateSole": {
+                "y": -0.000046149268959087066,
+                "time": 0.004166666666666667
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.005780195643763059,
+                "time": 0.020833333333333332
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -0.005780195643763059,
+                "time": 0.020833333333333332
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 1.0934473854140592e-7,
+          "maxFootOrientationErrorDeg": 0.00011722532910879499,
+          "maxAnkleHorizontalChangeM": 8.814256569272523e-8,
+          "maxAnkleLiftM": 0.005964436133529816,
+          "minAnkleLiftM": -1.26041038439606e-7,
+          "maxLocalRotationDeltaDeg": 9.145376838598134,
+          "maxCandidateLocalStepDeg": 4.835403427271197,
+          "maxSourceLocalStepDeg": 4.835403427271197,
+          "maxPoleStepDeg": 6.101045234400033,
+          "poleSamples": 188
+        },
+        {
+          "hz": 480,
+          "samples": 151,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.000046149268959087066,
+                "time": 0.004166666666666667
+              },
+              "candidateAll": {
+                "y": -0.000046149268959087066,
+                "time": 0.004166666666666667
+              },
+              "sourceSole": {
+                "y": -0.000046149268959087066,
+                "time": 0.004166666666666667
+              },
+              "candidateSole": {
+                "y": -0.000046149268959087066,
+                "time": 0.004166666666666667
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.005780195643763059,
+                "time": 0.020833333333333332
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -0.005780195643763059,
+                "time": 0.020833333333333332
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 1.0934473854140592e-7,
+          "maxFootOrientationErrorDeg": 0.0003113968937157856,
+          "maxAnkleHorizontalChangeM": 0.00000986869350671237,
+          "maxAnkleLiftM": 0.005964436133529816,
+          "minAnkleLiftM": -1.26041038439606e-7,
+          "maxLocalRotationDeltaDeg": 9.145376838598134,
+          "maxCandidateLocalStepDeg": 4.064229709688302,
+          "maxSourceLocalStepDeg": 2.4177017204823987,
+          "maxPoleStepDeg": 6.101044969165479,
+          "poleSamples": 300
+        },
+        {
+          "hz": 1920,
+          "samples": 487,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.00005059327490148982,
+                "time": 0.003125
+              },
+              "candidateAll": {
+                "y": -0.00005059327490148982,
+                "time": 0.003125
+              },
+              "sourceSole": {
+                "y": -0.00005059327490148982,
+                "time": 0.003125
+              },
+              "candidateSole": {
+                "y": -0.00005059327490148982,
+                "time": 0.003125
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.005805765971224123,
+                "time": 0.0203125
+              },
+              "candidateAll": {
+                "y": -0.00006199350267264205,
+                "time": 0.0005208333333333333
+              },
+              "sourceSole": {
+                "y": -0.005805765971224123,
+                "time": 0.0203125
+              },
+              "candidateSole": {
+                "y": -0.00006199350267264205,
+                "time": 0.0005208333333333333
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000034150945850063755,
+          "maxSegmentLengthErrorM": 1.0934473854140592e-7,
+          "maxFootOrientationErrorDeg": 0.001953138543256462,
+          "maxAnkleHorizontalChangeM": 0.000012406265363596268,
+          "maxAnkleLiftM": 0.005964436133529816,
+          "minAnkleLiftM": -1.26041038439606e-7,
+          "maxLocalRotationDeltaDeg": 9.145376838598134,
+          "maxCandidateLocalStepDeg": 1.0160574401789564,
+          "maxSourceLocalStepDeg": 0.6044254301800291,
+          "maxPoleStepDeg": 1.7396191873155078,
+          "poleSamples": 972
+        }
+      ]
+    },
+    {
+      "clip": "Dash",
+      "duration": 0.20000000298023224,
+      "rates": [
+        {
+          "hz": 240,
+          "samples": 61,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.00020346438320475882,
+                "time": 0.004166666666666667
+              },
+              "candidateAll": {
+                "y": -0.00020346438320475882,
+                "time": 0.004166666666666667
+              },
+              "sourceSole": {
+                "y": -0.00020346438320475882,
+                "time": 0.004166666666666667
+              },
+              "candidateSole": {
+                "y": -0.00020346438320475882,
+                "time": 0.004166666666666667
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.006096557175279911,
+                "time": 0.025
+              },
+              "candidateAll": {
+                "y": -0.006096557175279911,
+                "time": 0.025
+              },
+              "sourceSole": {
+                "y": -0.006096557175279911,
+                "time": 0.025
+              },
+              "candidateSole": {
+                "y": -0.006096557175279911,
+                "time": 0.025
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000024148365394514667,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000017075472925031877,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 7.841902811128951,
+          "maxSourceLocalStepDeg": 7.841902811128951,
+          "maxPoleStepDeg": 18.792581147987107,
+          "poleSamples": 120
+        },
+        {
+          "hz": 480,
+          "samples": 109,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.00031488129648003316,
+                "time": 0.0020833333333333333
+              },
+              "candidateAll": {
+                "y": -0.00031488129648003316,
+                "time": 0.0020833333333333333
+              },
+              "sourceSole": {
+                "y": -0.00031488129648003316,
+                "time": 0.0020833333333333333
+              },
+              "candidateSole": {
+                "y": -0.00031488129648003316,
+                "time": 0.0020833333333333333
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.006096557175279911,
+                "time": 0.025
+              },
+              "candidateAll": {
+                "y": -0.006096557175279911,
+                "time": 0.025
+              },
+              "sourceSole": {
+                "y": -0.006096557175279911,
+                "time": 0.025
+              },
+              "candidateSole": {
+                "y": -0.006096557175279911,
+                "time": 0.025
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 3.92095141215839,
+          "maxSourceLocalStepDeg": 3.92095141215839,
+          "maxPoleStepDeg": 13.199441180976043,
+          "poleSamples": 216
+        }
+      ]
+    },
+    {
+      "clip": "DashToIdle",
+      "duration": 0.2666666805744171,
+      "rates": [
+        {
+          "hz": 240,
+          "samples": 80,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.0002613891123371091,
+                "time": 0.125
+              },
+              "candidateAll": {
+                "y": -0.0002613891123371091,
+                "time": 0.125
+              },
+              "sourceSole": {
+                "y": -0.0002613891123371091,
+                "time": 0.125
+              },
+              "candidateSole": {
+                "y": -0.0002613891123371091,
+                "time": 0.125
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.002123309451833838,
+                "time": 0.041666666666666664
+              },
+              "candidateAll": {
+                "y": -0.002123309451833838,
+                "time": 0.041666666666666664
+              },
+              "sourceSole": {
+                "y": -0.002123309451833838,
+                "time": 0.041666666666666664
+              },
+              "candidateSole": {
+                "y": -0.002123309451833838,
+                "time": 0.041666666666666664
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000024148365394514667,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 2.109649457516976,
+          "maxSourceLocalStepDeg": 2.109649457516976,
+          "maxPoleStepDeg": 2.126309119089485,
+          "poleSamples": 158
+        },
+        {
+          "hz": 480,
+          "samples": 144,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.0002613891123371091,
+                "time": 0.125
+              },
+              "candidateAll": {
+                "y": -0.0002613891123371091,
+                "time": 0.125
+              },
+              "sourceSole": {
+                "y": -0.0002613891123371091,
+                "time": 0.125
+              },
+              "candidateSole": {
+                "y": -0.0002613891123371091,
+                "time": 0.125
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.002123309451833838,
+                "time": 0.041666666666666664
+              },
+              "candidateAll": {
+                "y": -0.002123309451833838,
+                "time": 0.041666666666666664
+              },
+              "sourceSole": {
+                "y": -0.002123309451833838,
+                "time": 0.041666666666666664
+              },
+              "candidateSole": {
+                "y": -0.002123309451833838,
+                "time": 0.041666666666666664
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 1.0548247294415165,
+          "maxSourceLocalStepDeg": 1.0548247294415165,
+          "maxPoleStepDeg": 1.0995156942900224,
+          "poleSamples": 286
+        }
+      ]
+    },
+    {
+      "clip": "Idle",
+      "duration": 1.2000000476837158,
+      "rates": [
+        {
+          "hz": 240,
+          "samples": 357,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0,
+          "maxCandidateLocalStepDeg": 0,
+          "maxSourceLocalStepDeg": 0,
+          "maxPoleStepDeg": 0,
+          "poleSamples": 712
+        },
+        {
+          "hz": 480,
+          "samples": 645,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -1.7251166519794255e-7,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0,
+          "maxCandidateLocalStepDeg": 0,
+          "maxSourceLocalStepDeg": 0,
+          "maxPoleStepDeg": 0,
+          "poleSamples": 1288
+        }
+      ]
+    },
+    {
+      "clip": "DashToFall",
+      "duration": 0.21666666865348816,
+      "rates": [
+        {
+          "hz": 240,
+          "samples": 66,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": 0.029896863851504106,
+                "time": 0.18333333730697632
+              },
+              "candidateAll": {
+                "y": 0.029896863851504106,
+                "time": 0.18333333730697632
+              },
+              "sourceSole": {
+                "y": 0.029896863851504106,
+                "time": 0.18333333730697632
+              },
+              "candidateSole": {
+                "y": 0.029896863851504106,
+                "time": 0.18333333730697632
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -6.578463539186341e-8,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -6.578463539186341e-8,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -6.578463539186341e-8,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -6.578463539186341e-8,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000024148365394514667,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 2.985653353236265,
+          "maxSourceLocalStepDeg": 2.985653353236265,
+          "maxPoleStepDeg": 2.1736675244353494,
+          "poleSamples": 130
+        },
+        {
+          "hz": 480,
+          "samples": 118,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": 0.029896863851504106,
+                "time": 0.18333333730697632
+              },
+              "candidateAll": {
+                "y": 0.029896863851504106,
+                "time": 0.18333333730697632
+              },
+              "sourceSole": {
+                "y": 0.029896863851504106,
+                "time": 0.18333333730697632
+              },
+              "candidateSole": {
+                "y": 0.029896863851504106,
+                "time": 0.18333333730697632
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -6.578463539186341e-8,
+                "time": 0
+              },
+              "candidateAll": {
+                "y": -6.578463539186341e-8,
+                "time": 0
+              },
+              "sourceSole": {
+                "y": -6.578463539186341e-8,
+                "time": 0
+              },
+              "candidateSole": {
+                "y": -6.578463539186341e-8,
+                "time": 0
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000024148365394514667,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 1.4928266899141298,
+          "maxSourceLocalStepDeg": 1.4928266899141298,
+          "maxPoleStepDeg": 1.0872904353127788,
+          "poleSamples": 234
+        }
+      ]
+    },
+    {
+      "clip": "AirLand",
+      "duration": 0.30000001192092896,
+      "rates": [
+        {
+          "hz": 240,
+          "samples": 90,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.00020844332168721072,
+                "time": 0.20833333333333334
+              },
+              "candidateAll": {
+                "y": -0.00020844332168721072,
+                "time": 0.20833333333333334
+              },
+              "sourceSole": {
+                "y": -0.00020844332168721072,
+                "time": 0.20833333333333334
+              },
+              "candidateSole": {
+                "y": -0.00020844332168721072,
+                "time": 0.20833333333333334
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.0011455808980287419,
+                "time": 0.025
+              },
+              "candidateAll": {
+                "y": -0.0011455808980287419,
+                "time": 0.025
+              },
+              "sourceSole": {
+                "y": -0.0011455808980287419,
+                "time": 0.025
+              },
+              "candidateSole": {
+                "y": -0.0011455808980287419,
+                "time": 0.025
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 3.1958155847241656,
+          "maxSourceLocalStepDeg": 3.1958155847241656,
+          "maxPoleStepDeg": 2.14810595705233,
+          "poleSamples": 178
+        },
+        {
+          "hz": 480,
+          "samples": 162,
+          "feet": {
+            "L": {
+              "sourceAll": {
+                "y": -0.00020844332168721072,
+                "time": 0.20833333333333334
+              },
+              "candidateAll": {
+                "y": -0.00020844332168721072,
+                "time": 0.20833333333333334
+              },
+              "sourceSole": {
+                "y": -0.00020844332168721072,
+                "time": 0.20833333333333334
+              },
+              "candidateSole": {
+                "y": -0.00020844332168721072,
+                "time": 0.20833333333333334
+              }
+            },
+            "R": {
+              "sourceAll": {
+                "y": -0.0011455808980287419,
+                "time": 0.025
+              },
+              "candidateAll": {
+                "y": -0.0011455808980287419,
+                "time": 0.025
+              },
+              "sourceSole": {
+                "y": -0.0011455808980287419,
+                "time": 0.025
+              },
+              "candidateSole": {
+                "y": -0.0011455808980287419,
+                "time": 0.025
+              }
+            }
+          },
+          "maxUpperPositionM": 0,
+          "maxUpperAngleDeg": 0.0000029575586669421963,
+          "maxSegmentLengthErrorM": 0,
+          "maxFootOrientationErrorDeg": 0.0000024148365394514667,
+          "maxAnkleHorizontalChangeM": 0,
+          "maxAnkleLiftM": 0,
+          "minAnkleLiftM": 0,
+          "maxLocalRotationDeltaDeg": 0.0000024148365394514667,
+          "maxCandidateLocalStepDeg": 1.5979077945659292,
+          "maxSourceLocalStepDeg": 1.5979077945659292,
+          "maxPoleStepDeg": 1.1115228165225597,
+          "poleSamples": 322
+        }
+      ]
+    }
+  ],
+  "tolerances": {
+    "clearanceM": -0.0001,
+    "footWorldOrientationRad": 0.0001,
+    "segmentLengthM": 0.000001,
+    "endpointMeshM": 0.000001,
+    "hemisphereAdjacentDotMin": 0,
+    "quaternionNorm": 0.000001
+  },
+  "limitations": [
+    "Finite 240/480 Hz (1920 Hz for affected clips) + key sampling does not prove continuous clearance, derivative smoothness, anatomical limits, aesthetics, rig controls or absence of future blend artifacts.",
+    "Foot orientation/segment checks use asset-space source-root origin; do not establish in-game foot-slip, collision, root motion, production status or G1 acceptance.",
+    "Only Pose_Check left and Jump right triplets are permitted; unchanged clips may retain existing floor penetrations.",
+    "Visual comparison remains required and will be reported separately."
+  ]
+}

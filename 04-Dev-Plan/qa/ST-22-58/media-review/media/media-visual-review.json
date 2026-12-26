@@ -1,0 +1,47 @@
+{
+  "status": "PASS_SAMPLED_VISUAL_CORRESPONDENCE_WITH_LIMITS",
+  "observedAt": "2026-12-04T13:05:22.613750+00:00",
+  "reportSha256": "3f2f292ee38bad8c1880694326bcfeb2b9c6c5b8339ae4dd2f7399ffc2773740",
+  "openedImages": [
+    {
+      "area": "review-media",
+      "path": "media/exact-time-stills.png",
+      "sha256": "420b502935be7da099477f844587a628aeb5d76c4636e46fc0976e5fb290af4f"
+    },
+    {
+      "area": "review-media",
+      "path": "media/decoded-threequarter-sequence.png",
+      "sha256": "e5f6bf2659bb514a46edfc513a59754501afc48ba2110b214c1b140ef17e9edd"
+    },
+    {
+      "area": "source-media",
+      "path": "frames/replacement-before.png",
+      "sha256": "477779d3fb346b65ef5bed040a08b472accd58e8c9a1121399bd589d4c3c8aa9"
+    },
+    {
+      "area": "source-media",
+      "path": "frames/replacement.png",
+      "sha256": "5d52ba096b3b63a840a072da1e5b055414f1e7fcce1c88d8a0da03cba31907ef"
+    },
+    {
+      "area": "review-media",
+      "path": "media/decoded-replacement-1x.png",
+      "sha256": "ed1629cef40a468641d4f006685f427a414c12c52e28b0eaeb56332ffd0a1808"
+    },
+    {
+      "area": "review-media",
+      "path": "media/decoded-second-burst-1x.png",
+      "sha256": "f75f87140aa48f4df49eeeeea006e5111c1418bfecadb0a411d9f5d3f84ad2fc"
+    }
+  ],
+  "observations": [
+    "Before replacement the arms are raised with attached flashes in both panels.",
+    "At replacement hard restart lowers its right arm while the carry candidate retains the outgoing raised arm. Both old flashes disappear.",
+    "The inspected intermediate carry images approach the incoming pose; the later second burst has matching poses and attached muzzle VFX in both panels.",
+    "Lower-body stance aligns across the inspected image pairs. No duplicate rig silhouette or detached ghost flash is visible in these samples."
+  ],
+  "limits": [
+    "Only the opened sheets and four full-resolution samples were visually inspected; no continuous movie or C1/velocity acceptance.",
+    "Not art, natural movement, aim/contact/collision/support, real-device performance, full-state cancellation, gameplay cadence or G1 approval."
+  ]
+}

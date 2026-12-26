@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "tool": "Blender 4.3.2 / local prototype",
+  "results": [
+    {
+      "file": "Unit-K-MuzzleBurst.glb",
+      "root": "UnitK_MuzzleVFX",
+      "clip": "MuzzleBurst",
+      "duration": 0.2,
+      "stats": {
+        "bytes": 13040,
+        "triangles": 112,
+        "mesh_primitives": 9,
+        "textures": 0,
+        "clips": [
+          "MuzzleBurst"
+        ],
+        "rig_joints": 0
+      },
+      "sha256": "01f740b5a4f4788fe64dbb2faa38edf9f9c802f85ff6025e09b4330f9c50e371",
+      "reachable_nodes": 10,
+      "module_triangles": {}
+    },
+    {
+      "file": "Unit-K-DashWake.glb",
+      "root": "UnitK_DashVFX",
+      "clip": "DashWake",
+      "duration": 0.3,
+      "stats": {
+        "bytes": 14228,
+        "triangles": 160,
+        "mesh_primitives": 8,
+        "textures": 0,
+        "clips": [
+          "DashWake"
+        ],
+        "rig_joints": 0
+      },
+      "sha256": "b06ad4173c30d351f4d5ed5be68e1fb7c0e8101385e8ad617c8d14c1569e04b8",
+      "reachable_nodes": 9,
+      "module_triangles": {}
+    }
+  ]
+}

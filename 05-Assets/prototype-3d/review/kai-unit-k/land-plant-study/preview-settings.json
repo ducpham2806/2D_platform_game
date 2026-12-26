@@ -1,0 +1,23 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "sourceClip": "Fall",
+  "sourceDuration": 0.800000011920929,
+  "clip": "Land",
+  "duration": 0.6,
+  "packedDuration": 0.6000000238418579,
+  "referenceStart": "Fall0 = raw Jump END",
+  "plantTimeSeconds": 0.3,
+  "packedPlantTimeSeconds": 0.30000001192092896,
+  "clearanceLiftMetres": 0.035,
+  "referenceEnd": "Idle0",
+  "idleHoldSeconds": 0.3,
+  "rootMode": "identity asset scene/root",
+  "displayGroupOffset": [
+    0,
+    0,
+    0
+  ],
+  "pelvisLocalCushionMetres": 0.025,
+  "footPolicy": "Beforeplant airborne recenter; at/postplant constantIdle ankleXYZ/worldfootq targets. Technicaltargetlock, not acceptedcontact.",
+  "worldGravity": "none"
+}

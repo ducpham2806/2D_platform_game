@@ -1,0 +1,11 @@
+{
+  "task": "ST-22-87",
+  "agent": "export_worker87",
+  "status": "BLOCKED_WORKSPACE_AGENT_CREDIT",
+  "exactError": "Your workspace is out of credits. Ask your workspace owner to refill in order to continue.",
+  "workerFinalArtifactOrMethodHandoff": false,
+  "partialWorkerDirectoryEmpty": true,
+  "freshIndependentReview": "NOT_VERIFIED",
+  "rootContinuation": "Bounded read-only clip mapping and exporter preflight; no export or posed sampling",
+  "agentRetryReplacementRefillPurchase": false
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "runner": "reviewer/review-art-packet.mjs",
+  "outputs": [
+    {
+      "file": "report.json",
+      "sha256": "28575ad6130fbd39c8336fa3543e77919ff722f2e9565da478bedb95c1d6c86d",
+      "byteIdentical": true
+    },
+    {
+      "file": "input-pins.json",
+      "sha256": "bdcec74cab8ca026520514c7596f1497b5d7c7429930a7eccd128ebeea34bed2",
+      "byteIdentical": true
+    },
+    {
+      "file": "independent-inventory.json",
+      "sha256": "522accf5734828c5cde6caede34d360c7b74529069600b726b2a3c2605b72a6e",
+      "byteIdentical": true
+    },
+    {
+      "file": "fresh-selected-snapshots.json",
+      "sha256": "d64e7cba9265a9f53e1a3c58ded5f284ebdcd2e60283d4949137f97a6bceb10d",
+      "byteIdentical": true
+    }
+  ],
+  "parentIsSecondReviewer": false,
+  "independentReviewerCount": 1,
+  "humanArtApprovals": 0,
+  "note": "Parent reran vendored technical runner once; four outputs exact. This does not reproduce human judgment or approve model art."
+}

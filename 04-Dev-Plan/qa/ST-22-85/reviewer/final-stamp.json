@@ -1,0 +1,32 @@
+{
+  "schema": "ST85_RUNTIME_REVIEW_FINAL_STAMP_V1",
+  "reviewer": "shoot_sweep_runtime85",
+  "rootPredeclarationCommit": "ba52b37f1026f1a344ed8f7ba169d5419fe148d5",
+  "status": "PASS_BOUNDED_FINITE_DIAGNOSTIC_DRAFT",
+  "workerFrozenReportSha256": "858ffb4dd023c6499a119442de6b88cd4d87613ba7d2853545fd5e62b91c14b3",
+  "allRequiredRuntimeChecksCompleted": true,
+  "independentImplementation": "Own decoder/reducer/probes; no Worker module imports. Frozen CLI reproduction separately disclosed.",
+  "freshWorkerBackendSubprocesses": {
+    "bpyExitCode": 0,
+    "nativeExitCode": 0
+  },
+  "finalOwnSubprocesses": {
+    "audit": 0,
+    "own-bpy": 0,
+    "own-native": 0
+  },
+  "stableOutputFiles": [
+    "audit.json",
+    "own-bpy.json",
+    "own-native.json",
+    "probe-comparison.json",
+    "preservation.json"
+  ],
+  "actualCommandsFile": "results/commands.json",
+  "criticalGuardedFiles": 246,
+  "criticalChangedFiles": [],
+  "blockingFindings": [],
+  "partialApproval": false,
+  "artHumanG1Acceptance": false,
+  "savedCandidate": false
+}

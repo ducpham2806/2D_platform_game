@@ -1,0 +1,18 @@
+{
+  "status": "DRAFT_REVIEW_ARCHIVAL_ONLY",
+  "candidateSha256": "2a7b258bc161d8d7fe2b76a314fde9382d373d7eddca15faea187388715d047f",
+  "sourceSha256": "249131fbcf1a041f4c614acf6829411e4d8fdb650a629c82fb46eab33ecce7a8",
+  "builderSha256": "7f224a54e119270c3f49c5110e13c4573037b8bb2d63766b6ae8078c6eb3b83c",
+  "independentReviewerSha256": "0a3c15e839e1f11cd91be953efbfd37185804ef606073b1d2978cd0dd64279bc",
+  "renderHarnessSha256": "d71c8fb12d81e11889181565c93ec88cce4bb4347f03b2cf42fb8bb994e86ea5",
+  "reviewChecksPassed": 101,
+  "webglFrames": 6,
+  "reproduction": "Fresh builder output matched the independently reviewed candidate byte-for-byte after tightening the output-directory guard.",
+  "notApproved": [
+    "whole-library contact",
+    "continuous playback and motion quality",
+    "gameplay blending",
+    "concept/model acceptance",
+    "G1"
+  ]
+}

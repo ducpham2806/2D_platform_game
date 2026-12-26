@@ -1,0 +1,19 @@
+{
+  "story": "ST-22-84",
+  "baseCommit": "3a2818527f14241f6f43ef73bf28d32927e43a24",
+  "predeclarationCommit": "9db491f4c78fcc3b88db34316be3ffac9355b7ff",
+  "planImmutable": true,
+  "OWR": {
+    "root": "root",
+    "worker": "tangent_worker84",
+    "methodReviewer": "tangent_method_reviewer84",
+    "runtimeReviewer": "tangent_runtime_reviewer84"
+  },
+  "scope": "One sample,source-zero-tangenthandle-onlymemoryactioncopy,no source repair/export",
+  "sourceRuntimeChanges": false,
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED",
+  "providerActivationGenerationRefillPurchase": false,
+  "status": "PASS_ONE_CASE_ZERO_TANGENT_COUNTERFACTUAL_DIAGNOSTIC_ART_DRAFT",
+  "next": "Predeclare finite Shoot samples/keys/segments for this fixed policy before Save As candidate; no source repair/export yet."
+}

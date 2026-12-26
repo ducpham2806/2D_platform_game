@@ -1,0 +1,224 @@
+{
+  "status": "PASS_UI_ONLY",
+  "scope": "Local media viewer loading, seeking and controls; no animation-quality or gameplay approval.",
+  "errors": [],
+  "checks": [
+    {
+      "check": "Two paused H264 videos load decoded data at960x540",
+      "videos": [
+        {
+          "duration": 24.1,
+          "width": 960,
+          "height": 540,
+          "paused": true
+        },
+        {
+          "duration": 5.2,
+          "width": 960,
+          "height": 540,
+          "paused": true
+        }
+      ]
+    },
+    {
+      "check": "All six segment buttons seek correct view/rate",
+      "video": "pose-temporal-comparison.mp4"
+    },
+    {
+      "check": "All six segment buttons seek correct view/rate",
+      "video": "jump-temporal-comparison.mp4"
+    },
+    {
+      "check": "All local evidence links resolve",
+      "count": 3
+    },
+    {
+      "check": "Native play advances media clock and pauses"
+    },
+    {
+      "check": "390px viewport has no horizontal overflow"
+    }
+  ],
+  "seekSamples": [
+    {
+      "video": 0,
+      "segment": 0,
+      "target": 0,
+      "time": 0.004166,
+      "selected": [
+        "true",
+        "false",
+        "false",
+        "false",
+        "false",
+        "false"
+      ],
+      "label": "3/4 · 1× thời gian clip · 0.00 s trong tệp"
+    },
+    {
+      "video": 0,
+      "segment": 1,
+      "target": 1.7666666666666666,
+      "time": 1.770833,
+      "selected": [
+        "false",
+        "true",
+        "false",
+        "false",
+        "false",
+        "false"
+      ],
+      "label": "3/4 · 0.25× thời gian clip · 1.77 s trong tệp"
+    },
+    {
+      "video": 0,
+      "segment": 2,
+      "target": 8.033333333333333,
+      "time": 8.0375,
+      "selected": [
+        "false",
+        "false",
+        "true",
+        "false",
+        "false",
+        "false"
+      ],
+      "label": "Ngang · 1× thời gian clip · 8.04 s trong tệp"
+    },
+    {
+      "video": 0,
+      "segment": 3,
+      "target": 9.8,
+      "time": 9.804166,
+      "selected": [
+        "false",
+        "false",
+        "false",
+        "true",
+        "false",
+        "false"
+      ],
+      "label": "Ngang · 0.25× thời gian clip · 9.80 s trong tệp"
+    },
+    {
+      "video": 0,
+      "segment": 4,
+      "target": 16.066666666666666,
+      "time": 16.070833,
+      "selected": [
+        "false",
+        "false",
+        "false",
+        "false",
+        "true",
+        "false"
+      ],
+      "label": "Sau · 1× thời gian clip · 16.07 s trong tệp"
+    },
+    {
+      "video": 0,
+      "segment": 5,
+      "target": 17.833333333333332,
+      "time": 17.8375,
+      "selected": [
+        "false",
+        "false",
+        "false",
+        "false",
+        "false",
+        "true"
+      ],
+      "label": "Sau · 0.25× thời gian clip · 17.84 s trong tệp"
+    },
+    {
+      "video": 1,
+      "segment": 0,
+      "target": 0,
+      "time": 0.004166,
+      "selected": [
+        "true",
+        "false",
+        "false",
+        "false",
+        "false",
+        "false"
+      ],
+      "label": "3/4 · 1× thời gian clip · 0.00 s trong tệp"
+    },
+    {
+      "video": 1,
+      "segment": 1,
+      "target": 0.5166666666666667,
+      "time": 0.520833,
+      "selected": [
+        "false",
+        "true",
+        "false",
+        "false",
+        "false",
+        "false"
+      ],
+      "label": "3/4 · 0.25× thời gian clip · 0.52 s trong tệp"
+    },
+    {
+      "video": 1,
+      "segment": 2,
+      "target": 1.7333333333333334,
+      "time": 1.7375,
+      "selected": [
+        "false",
+        "false",
+        "true",
+        "false",
+        "false",
+        "false"
+      ],
+      "label": "Ngang · 1× thời gian clip · 1.74 s trong tệp"
+    },
+    {
+      "video": 1,
+      "segment": 3,
+      "target": 2.25,
+      "time": 2.254166,
+      "selected": [
+        "false",
+        "false",
+        "false",
+        "true",
+        "false",
+        "false"
+      ],
+      "label": "Ngang · 0.25× thời gian clip · 2.25 s trong tệp"
+    },
+    {
+      "video": 1,
+      "segment": 4,
+      "target": 3.466666666666667,
+      "time": 3.470833,
+      "selected": [
+        "false",
+        "false",
+        "false",
+        "false",
+        "true",
+        "false"
+      ],
+      "label": "Sau · 1× thời gian clip · 3.47 s trong tệp"
+    },
+    {
+      "video": 1,
+      "segment": 5,
+      "target": 3.9833333333333334,
+      "time": 3.9875,
+      "selected": [
+        "false",
+        "false",
+        "false",
+        "false",
+        "false",
+        "true"
+      ],
+      "label": "Sau · 0.25× thời gian clip · 3.99 s trong tệp"
+    }
+  ]
+}

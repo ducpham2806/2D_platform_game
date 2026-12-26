@@ -1,0 +1,86 @@
+{
+  "story": "ST-22-77",
+  "status": "PASS_BOUNDED_DRAFT_OBSERVATION_REVIEW_NOT_ART_APPROVAL",
+  "findingsSha256": "c6ada194107ac1b643db5c03ee3ddab2fdba7097eedfd94ded27ad8f37d45a7a",
+  "reviewer": "art_packet_reviewer77 / fresh studio_qa AI",
+  "method": "Opened main selected concept,4 auxiliary view images and all6 actual packet captures separately; reviewed each visible claim, interpretation, limit and next action. No pixel proportions, palette hex or topology inference.",
+  "records": [
+    {
+      "id": "ART77-01",
+      "disposition": "SUPPORTED_VISIBLE_OBSERVATION_AS_DRAFT",
+      "evidence": "helmet-detail shows pale faceted helmet panels and a dark vertical center line; selected concept has helmet panel divisions.",
+      "qualification": "The question about seam emphasis is subjective and remains a human art decision. A screenshot does not establish a hole, gap or manifold defect.",
+      "artAcceptance": "NOT_VERIFIED",
+      "revisionRequested": false
+    },
+    {
+      "id": "ART77-02",
+      "disposition": "SUPPORTED_VISIBLE_OBSERVATION_AS_DRAFT",
+      "evidence": "helmet-detail shows an angular bright band across a dark face; the selected concept has a cyan V-shaped visor band.",
+      "qualification": "Brightness, thickness and saturation are not compared numerically or accepted as matching under different lighting/tone mapping.",
+      "artAcceptance": "NOT_VERIFIED",
+      "revisionRequested": false
+    },
+    {
+      "id": "ART77-03",
+      "disposition": "SUPPORTED_VISIBLE_OBSERVATION_AS_DRAFT",
+      "evidence": "front-z-plus and helmet-detail show a pale shoulder plate on the non-cannon/hand side opposite a dark petrol plate on the cannon side; the selected concept uses the same broad asymmetry cue.",
+      "qualification": "Plate extent, bevel and shoulder/chest connection need art review in a neutral pose. No width ratio is established from Run phase0.12.",
+      "artAcceptance": "NOT_VERIFIED",
+      "revisionRequested": false
+    },
+    {
+      "id": "ART77-04",
+      "disposition": "SUPPORTED_VISIBLE_OBSERVATION_AS_DRAFT",
+      "evidence": "cannon-detail shows pale angular housing, dark longitudinal slots and a dark muzzle face edged by a bright line; those broad detail families are present in the selected concept.",
+      "qualification": "No exact slot count, bore depth, dimensions, watertightness or gameplay firing direction is asserted. The view intentionally crops the body.",
+      "artAcceptance": "NOT_VERIFIED",
+      "revisionRequested": false
+    },
+    {
+      "id": "ART77-05",
+      "disposition": "SUPPORTED_VISIBLE_OBSERVATION_AS_DRAFT",
+      "evidence": "front-z-plus and cannon-detail visibly separate pale armor, dark petrol areas, dark joints and small bright accents; large polygonal surfaces read in the close view.",
+      "qualification": "This supports color-family/visible-surface description only. File material/texture counts are checked separately and do not establish palette/PBR equivalence or a need for textures.",
+      "artAcceptance": "NOT_VERIFIED",
+      "revisionRequested": false
+    },
+    {
+      "id": "ART77-06",
+      "disposition": "SUPPORTED_NOT_VERIFIED_BOUNDARY",
+      "evidence": "A non-cannon hand silhouette is present, but full-body scale and bent Run arm do not resolve finger separation/articulation adequately.",
+      "qualification": "NOT_VERIFIED is appropriate. Neither absence nor a particular finger count is inferred from13 joints or limited pixels.",
+      "artAcceptance": "NOT_VERIFIED",
+      "revisionRequested": false
+    },
+    {
+      "id": "ART77-07",
+      "disposition": "SUPPORTED_NOT_VERIFIED_BOUNDARY",
+      "evidence": "Whole-body captures show a lifted leg and bent arms in Run; reference images use different standing poses and cameras.",
+      "qualification": "NOT_VERIFIED is appropriate for slenderness and neutral proportions. No silhouette IoU, pixel ratio or new body threshold is introduced.",
+      "artAcceptance": "NOT_VERIFIED",
+      "revisionRequested": false
+    },
+    {
+      "id": "ART77-08",
+      "disposition": "SUPPORTED_VISIBLE_OBSERVATION_AS_DRAFT",
+      "evidence": "back-z-minus shows a pale V-like upper-back panel over darker lower areas; back joints/torso read darker under the fixed source lights. The selected rear concept has a pale upper-back panel.",
+      "qualification": "No wrong material/missing mesh diagnosis is drawn from the dark back. Detailed panel/color/surface acceptance remains pending suitable lighting and human review.",
+      "artAcceptance": "NOT_VERIFIED",
+      "revisionRequested": false
+    }
+  ],
+  "counts": {
+    "recordsReviewed": 8,
+    "supportedDraftVisibleObservations": 6,
+    "supportedNotVerifiedBoundaries": 2,
+    "semanticRevisionsRequested": 0,
+    "humanArtApprovals": 0
+  },
+  "limits": [
+    "AI evidence review is not human feedback or final art approval",
+    "Four auxiliary concept views are generated reference images,not proof of one invariant mesh",
+    "Frame0 Run phase0.12 is not neutral/T-pose; both bridge variants share the same pose and do not decide a winner",
+    "Mesh/skin/animation/contact/target/runtime/performance/C1/G1 acceptance remains NOT_VERIFIED"
+  ]
+}

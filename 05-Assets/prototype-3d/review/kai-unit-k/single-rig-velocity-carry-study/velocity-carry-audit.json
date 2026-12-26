@@ -1,0 +1,4602 @@
+{
+  "status": "PASS_FINITE_CANDIDATE_CHECKS",
+  "modelMotionStatus": "DRAFT_NOT_ART_C1_GLOBALC0_RUNTIME_G1_ACCEPTED",
+  "baseCommit": "d61aacb970493168eec0ec3ed8025182ba052f89",
+  "candidateHelperSha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31",
+  "candidateRecipeSha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021",
+  "sourceInputHashes": {
+    "helper": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae",
+    "recipe": "b4df65d292e9984aaf5df665ffa8e31c6715983acf63b66a70459ca8ec4d06f6",
+    "model": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "fit": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+    "weight": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+    "three": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+    "loader": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+    "clone": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+    "runtime-kai": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+    "runtime-terrain-kit": "79e423dbb6d2c2a26f6ba0d424de1577cb519dceb7f6b89c55b25340dd6dc738",
+    "runtime-thorna": "d1ff86bced51b6ef730c55a100f8c6082c5a957863121383b84d7eb3af190c91",
+    "runtime-verdant-kit": "d26e8e40944b588a178311b717c3b1a4db85fdca3d36e7150e19423c8e228370",
+    "runtime-verdant-scenery": "9d5970ee069985d4538c90cda8b1eedb76f5bfa01d7ec48fe84c718f8c8ea5e1"
+  },
+  "diagnosticMethodProvenance": "Fork of frozenST69 six-slot branch diagnostic, shared12categories repeated for control67/candidate70; no source69 changes",
+  "counts": {
+    "scenarios": 10,
+    "seamsPerVariant": 19,
+    "stencilsPerVariant": 76,
+    "poseRows": 912,
+    "metricRows": 912,
+    "trajectoryRows": 131,
+    "groupCategories": 22
+  },
+  "controlMatchesFrozen69MetricBytes": true,
+  "candidateSamplerStats": {
+    "maxSamplerComponentResidual": 2.7755575615628914e-17,
+    "completedBridgeBoundaryMaxRateResidual": 3.411271265463256e-12,
+    "completedBridgeBoundaryFixtures": 2
+  },
+  "protectedMarkerMaxResidualM": {
+    "candidate": 9.992007221626409e-16,
+    "control": 9.992007221626409e-16
+  },
+  "groups": [
+    {
+      "name": "01 frozen inputs and separate external output validated",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "02 pure branch/quaternion math fixtures, antipodes, multiplication order and raw immutability",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "03 recipe command order and actual carried cuts recorded separately from skipped nonvisible seams",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "04 bounded six-slot stencils with positive explicit-command branch intervals",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "05 sampled cut pose preservation is separate from branch velocity estimates",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "06 protected body and feet positions against independent full Run mixer",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "07 each derivative has six explicit raw row IDs and unit/space labels",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "08 raw Float32 key, exact/near-anchor and side-specific crossing annotations",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "09 pause during active carry preserves authored/actual state while FX advances/expires",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "10 every diagnostic replay retired owned action caches and roots",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "11 unchanged loaded source transforms/parents/geometry/animation arrays",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "12 unchanged source/helper/runtime file bytes",
+      "control67": "PASS",
+      "candidate70": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "13 fresh initial/native shot parity, two owned mixers and exact37/2/2 track split",
+      "status": "PASS"
+    },
+    {
+      "name": "14 Float64 read-only current sampler agrees with rendered native/carry before captures",
+      "status": "PASS"
+    },
+    {
+      "name": "15 capture boundaries: equal/tiny/adaptive plus historical left through just-completed bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "16 zero-delta cache stability through active velocity bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "17 authored pause+active/expiring FX, explicit paused trigger and resume",
+      "status": "PASS"
+    },
+    {
+      "name": "18 bounded recursive reuse, reset stable refs/clocks and clears velocity metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "19 invalid atomicity and pure/copied reads",
+      "status": "PASS"
+    },
+    {
+      "name": "20 invalid constructor and ownership faults preserve source",
+      "status": "PASS"
+    },
+    {
+      "name": "21 terminal owned caches/detach/no shared disposal",
+      "status": "PASS"
+    },
+    {
+      "name": "22 clean finite witness reductions and measured arc tradeoff, no global continuity claim",
+      "status": "PASS"
+    }
+  ],
+  "seams": [
+    {
+      "id": "default-cut-1",
+      "scenario": "default",
+      "kind": "cut",
+      "timeSeconds": 0.42,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.17,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "default-bridge-end-1",
+      "scenario": "default",
+      "kind": "bridge-end",
+      "timeSeconds": 0.54,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.42,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "early-cut-1",
+      "scenario": "early",
+      "kind": "cut",
+      "timeSeconds": 0.2,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.17,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "early-bridge-end-1",
+      "scenario": "early",
+      "kind": "bridge-end",
+      "timeSeconds": 0.32,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.2,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "mid-cut-1",
+      "scenario": "mid",
+      "kind": "cut",
+      "timeSeconds": 0.3,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.17,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "mid-bridge-end-1",
+      "scenario": "mid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.42,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "late-cut-1",
+      "scenario": "late",
+      "kind": "cut",
+      "timeSeconds": 0.72,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.17,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "late-bridge-end-1",
+      "scenario": "late",
+      "kind": "bridge-end",
+      "timeSeconds": 0.84,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.72,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "shifted-cut-1",
+      "scenario": "shifted",
+      "kind": "cut",
+      "timeSeconds": 0.3,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.05,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "shifted-bridge-end-1",
+      "scenario": "shifted",
+      "kind": "bridge-end",
+      "timeSeconds": 0.42,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "run-loop-cut-1",
+      "scenario": "run-loop",
+      "kind": "cut",
+      "timeSeconds": 0.73,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.48,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "run-loop-bridge-end-1",
+      "scenario": "run-loop",
+      "kind": "bridge-end",
+      "timeSeconds": 0.85,
+      "eventIndex": 1,
+      "leftLastIndex": 1,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.73,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "rapid-cut-1",
+      "scenario": "rapid",
+      "kind": "cut",
+      "timeSeconds": 0.34,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": 0.38
+    },
+    {
+      "id": "rapid-cut-2",
+      "scenario": "rapid",
+      "kind": "cut",
+      "timeSeconds": 0.38,
+      "eventIndex": 2,
+      "leftLastIndex": 1,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.34,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "rapid-bridge-end-2",
+      "scenario": "rapid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5,
+      "eventIndex": 2,
+      "leftLastIndex": 2,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.38,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "recursive-cut-1",
+      "scenario": "recursive",
+      "kind": "cut",
+      "timeSeconds": 0.38,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": 0.46
+    },
+    {
+      "id": "recursive-cut-2",
+      "scenario": "recursive",
+      "kind": "cut",
+      "timeSeconds": 0.46,
+      "eventIndex": 2,
+      "leftLastIndex": 1,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.38,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "recursive-bridge-end-2",
+      "scenario": "recursive",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5800000000000001,
+      "eventIndex": 2,
+      "leftLastIndex": 2,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.46,
+      "nextCommandSeconds": null
+    },
+    {
+      "id": "equal-time-bridge-end-2",
+      "scenario": "equal-time",
+      "kind": "bridge-end",
+      "timeSeconds": 0.67,
+      "eventIndex": 2,
+      "leftLastIndex": 2,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.55,
+      "nextCommandSeconds": null
+    }
+  ],
+  "skipped": [
+    {
+      "scenario": "default",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "early",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "mid",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "late",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "shifted",
+      "kind": "trigger",
+      "timeSeconds": 0.05,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "run-loop",
+      "kind": "trigger",
+      "timeSeconds": 0.48,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "rapid",
+      "kind": "trigger",
+      "timeSeconds": 0.3,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "rapid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.46,
+      "eventIndex": 1,
+      "reason": "Replaced by next explicit trigger at or before nominal end"
+    },
+    {
+      "scenario": "recursive",
+      "kind": "trigger",
+      "timeSeconds": 0.3,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "recursive",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5,
+      "eventIndex": 1,
+      "reason": "Replaced by next explicit trigger at or before nominal end"
+    },
+    {
+      "scenario": "equal-time",
+      "kind": "trigger",
+      "timeSeconds": 0.3,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "id": "equal-time-cut-1",
+      "scenario": "equal-time",
+      "kind": "cut",
+      "timeSeconds": 0.55,
+      "eventIndex": 1,
+      "leftLastIndex": 0,
+      "rightLastIndex": 1,
+      "previousCommandSeconds": 0.3,
+      "nextCommandSeconds": 0.55,
+      "reason": "Equal-time internal seam lacks a positive displayed left or right branch"
+    },
+    {
+      "scenario": "equal-time",
+      "kind": "bridge-end",
+      "timeSeconds": 0.67,
+      "eventIndex": 1,
+      "reason": "Replaced by next explicit trigger at or before nominal end"
+    },
+    {
+      "id": "equal-time-cut-2",
+      "scenario": "equal-time",
+      "kind": "cut",
+      "timeSeconds": 0.55,
+      "eventIndex": 2,
+      "leftLastIndex": 1,
+      "rightLastIndex": 2,
+      "previousCommandSeconds": 0.55,
+      "nextCommandSeconds": null,
+      "reason": "Equal-time internal seam lacks a positive displayed left or right branch"
+    },
+    {
+      "scenario": "gap",
+      "kind": "trigger",
+      "timeSeconds": 0.17,
+      "eventIndex": 0,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    },
+    {
+      "scenario": "gap",
+      "kind": "trigger",
+      "timeSeconds": 0.9,
+      "eventIndex": 1,
+      "reason": "No active outgoing shot/carry; no carry seam"
+    }
+  ],
+  "triggerReceipts": {
+    "candidate": [
+      {
+        "scenario": "default",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "default",
+        "eventIndex": 1,
+        "timeSeconds": 0.42,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "early",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "early",
+        "eventIndex": 1,
+        "timeSeconds": 0.2,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "mid",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "mid",
+        "eventIndex": 1,
+        "timeSeconds": 0.3,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "late",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "late",
+        "eventIndex": 1,
+        "timeSeconds": 0.72,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "shifted",
+        "eventIndex": 0,
+        "timeSeconds": 0.05,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "shifted",
+        "eventIndex": 1,
+        "timeSeconds": 0.3,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "run-loop",
+        "eventIndex": 0,
+        "timeSeconds": 0.48,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "run-loop",
+        "eventIndex": 1,
+        "timeSeconds": 0.73,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "rapid",
+        "eventIndex": 0,
+        "timeSeconds": 0.3,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "rapid",
+        "eventIndex": 1,
+        "timeSeconds": 0.34,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "rapid",
+        "eventIndex": 2,
+        "timeSeconds": 0.38,
+        "beforeShotActive": true,
+        "beforeCarryActive": true,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 3,
+        "carryCount": 2
+      },
+      {
+        "scenario": "recursive",
+        "eventIndex": 0,
+        "timeSeconds": 0.3,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "recursive",
+        "eventIndex": 1,
+        "timeSeconds": 0.38,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "recursive",
+        "eventIndex": 2,
+        "timeSeconds": 0.46,
+        "beforeShotActive": true,
+        "beforeCarryActive": true,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 3,
+        "carryCount": 2
+      },
+      {
+        "scenario": "equal-time",
+        "eventIndex": 0,
+        "timeSeconds": 0.3,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "equal-time",
+        "eventIndex": 1,
+        "timeSeconds": 0.55,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "equal-time",
+        "eventIndex": 2,
+        "timeSeconds": 0.55,
+        "beforeShotActive": true,
+        "beforeCarryActive": true,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 3,
+        "carryCount": 2
+      },
+      {
+        "scenario": "gap",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "gap",
+        "eventIndex": 1,
+        "timeSeconds": 0.9,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 0
+      }
+    ],
+    "control": [
+      {
+        "scenario": "default",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "default",
+        "eventIndex": 1,
+        "timeSeconds": 0.42,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "early",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "early",
+        "eventIndex": 1,
+        "timeSeconds": 0.2,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "mid",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "mid",
+        "eventIndex": 1,
+        "timeSeconds": 0.3,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "late",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "late",
+        "eventIndex": 1,
+        "timeSeconds": 0.72,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "shifted",
+        "eventIndex": 0,
+        "timeSeconds": 0.05,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "shifted",
+        "eventIndex": 1,
+        "timeSeconds": 0.3,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "run-loop",
+        "eventIndex": 0,
+        "timeSeconds": 0.48,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "run-loop",
+        "eventIndex": 1,
+        "timeSeconds": 0.73,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "rapid",
+        "eventIndex": 0,
+        "timeSeconds": 0.3,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "rapid",
+        "eventIndex": 1,
+        "timeSeconds": 0.34,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "rapid",
+        "eventIndex": 2,
+        "timeSeconds": 0.38,
+        "beforeShotActive": true,
+        "beforeCarryActive": true,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 3,
+        "carryCount": 2
+      },
+      {
+        "scenario": "recursive",
+        "eventIndex": 0,
+        "timeSeconds": 0.3,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "recursive",
+        "eventIndex": 1,
+        "timeSeconds": 0.38,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "recursive",
+        "eventIndex": 2,
+        "timeSeconds": 0.46,
+        "beforeShotActive": true,
+        "beforeCarryActive": true,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 3,
+        "carryCount": 2
+      },
+      {
+        "scenario": "equal-time",
+        "eventIndex": 0,
+        "timeSeconds": 0.3,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "equal-time",
+        "eventIndex": 1,
+        "timeSeconds": 0.55,
+        "beforeShotActive": true,
+        "beforeCarryActive": false,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 1
+      },
+      {
+        "scenario": "equal-time",
+        "eventIndex": 2,
+        "timeSeconds": 0.55,
+        "beforeShotActive": true,
+        "beforeCarryActive": true,
+        "afterCarryActive": true,
+        "jumpM": 0,
+        "shotCount": 3,
+        "carryCount": 2
+      },
+      {
+        "scenario": "gap",
+        "eventIndex": 0,
+        "timeSeconds": 0.17,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 1,
+        "carryCount": 0
+      },
+      {
+        "scenario": "gap",
+        "eventIndex": 1,
+        "timeSeconds": 0.9,
+        "beforeShotActive": false,
+        "beforeCarryActive": false,
+        "afterCarryActive": false,
+        "jumpM": 0,
+        "shotCount": 2,
+        "carryCount": 0
+      }
+    ]
+  },
+  "sourceKeysAssetSeconds": {
+    "Run": [
+      0,
+      0.01666666753590107,
+      0.03333333507180214,
+      0.05000000074505806,
+      0.06666667014360428,
+      0.0833333358168602,
+      0.10000000149011612,
+      0.11666666716337204,
+      0.13333334028720856,
+      0.15000000596046448,
+      0.1666666716337204,
+      0.18333333730697632,
+      0.20000000298023224,
+      0.21666666865348816,
+      0.23333333432674408,
+      0.25,
+      0.2666666805744171,
+      0.28333333134651184,
+      0.30000001192092896,
+      0.3166666626930237,
+      0.3333333432674408,
+      0.3499999940395355,
+      0.36666667461395264,
+      0.38333332538604736,
+      0.4000000059604645,
+      0.4166666567325592,
+      0.4333333373069763,
+      0.44999998807907104,
+      0.46666666865348816,
+      0.4833333194255829,
+      0.5,
+      0.5166666507720947,
+      0.5333333611488342,
+      0.550000011920929,
+      0.5666666626930237,
+      0.5833333134651184,
+      0.6000000238418579
+    ],
+    "Shoot": [
+      0,
+      0.12999999523162842,
+      0.18000000715255737,
+      0.19499999284744263,
+      0.25,
+      0.3100000023841858,
+      0.3799999952316284,
+      0.6000000238418579
+    ]
+  },
+  "sourceDurationsSeconds": {
+    "Run": 0.6000000238418579,
+    "Shoot": 0.6000000238418579,
+    "burst": 0.20000000298023224
+  },
+  "comparisons": [
+    {
+      "seamId": "default-cut-1",
+      "scenario": "default",
+      "kind": "cut",
+      "timeSeconds": 0.42,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.0350726876372713,
+          "rightSpeed": 1.035039229091046,
+          "velocityGap": 0.00003540788426311489,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.035198258540336,
+          "rightSpeed": 1.0351982585385766,
+          "velocityGap": 1.7788641738797946e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.2127569279476917,
+          "rightSpeed": 3.2127569278268506,
+          "velocityGap": 1.2316564752041136e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344687014977,
+          "rightSpeed": 1.9594344686913425,
+          "velocityGap": 1.0512191016065873e-11,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.000002667744425347115,
+          "rightSpeed": 0.00005339496452673024,
+          "velocityGap": 0.00005097975120935326,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.000004446006863491696,
+          "rightSpeed": 0.00002198706130651841,
+          "velocityGap": 0.000017781472172136986,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.0350726876372713,
+          "rightSpeed": 1.0350426356645488,
+          "velocityGap": 0.00003216150985975833,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.035198258540336,
+          "rightSpeed": 1.0351982585385766,
+          "velocityGap": 1.7788641738797946e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.2127569279476917,
+          "rightSpeed": 3.2127569278268506,
+          "velocityGap": 1.2316564752041136e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344687014977,
+          "rightSpeed": 1.9594344686913425,
+          "velocityGap": 1.0512191016065873e-11,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.000002667744425347115,
+          "rightSpeed": 0.000050979754724267,
+          "velocityGap": 0.000048590965126052835,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.000004446006863491696,
+          "rightSpeed": 0.00001778147128276706,
+          "velocityGap": 0.000013728240122950804,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07503550854179503,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.007957218104434277,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0005143216870345512,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.00003540788426311489,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07503730270690208,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.007953993645157285,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0005110955904259883,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.00003216150985975833,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "default-bridge-end-1",
+      "scenario": "default",
+      "kind": "bridge-end",
+      "timeSeconds": 0.54,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.8990104036454343,
+          "rightSpeed": 1.8990085604175024,
+          "velocityGap": 0.0000021301508119276454,
+          "nativeRunVelocityGap": 1.2397192345943387e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.22390745072655832,
+          "rightSpeed": 0.2239074507279899,
+          "velocityGap": 2.6760013966283515e-12,
+          "nativeRunVelocityGap": 2.5582660799061212e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.703300469455743,
+          "rightSpeed": 4.70330046663309,
+          "velocityGap": 7.10750471641684e-9,
+          "nativeRunVelocityGap": 7.1079057773246e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.8005891652050865,
+          "rightSpeed": 4.800589165112822,
+          "velocityGap": 3.5774977188806507e-10,
+          "nativeRunVelocityGap": 3.412116254510693e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 0,
+          "leftSpeed": 2.1770789042155454,
+          "rightSpeed": 2.1770771608387918,
+          "velocityGap": 0.0000018153013538312046,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 1.2716645326588096,
+          "rightSpeed": 1.2716620663988372,
+          "velocityGap": 0.000002466857025229004,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.8990104036347983,
+          "rightSpeed": 1.8990085604175024,
+          "velocityGap": 0.0000021301334000582367,
+          "nativeRunVelocityGap": 1.2397192345943387e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.22390745072655832,
+          "rightSpeed": 0.2239074507279899,
+          "velocityGap": 2.6760013966283515e-12,
+          "nativeRunVelocityGap": 2.5582660799061212e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.703300469455743,
+          "rightSpeed": 4.70330046663309,
+          "velocityGap": 7.10750471641684e-9,
+          "nativeRunVelocityGap": 7.1079057773246e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.8005891652050865,
+          "rightSpeed": 4.800589165112822,
+          "velocityGap": 3.5774977188806507e-10,
+          "nativeRunVelocityGap": 3.412116254510693e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 0,
+          "leftSpeed": 2.177078904215733,
+          "rightSpeed": 2.1770771608387918,
+          "velocityGap": 0.0000018153014133217708,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 1.2716645326499347,
+          "rightSpeed": 1.2716620663988372,
+          "velocityGap": 0.0000024668481993621433,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07818003431361957,
+          "nativeRunGap": 0.10201518450671299,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005997555281873443,
+          "nativeRunGap": 1.9440056087333605e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00003469467663904368,
+          "nativeRunGap": 2.973242309929451e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021301508119276454,
+          "nativeRunGap": 1.2397192345943387e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07818001746032531,
+          "nativeRunGap": 0.10201518450671299,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005997542777385484,
+          "nativeRunGap": 1.9440056087333605e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00003469459443908111,
+          "nativeRunGap": 2.973242309929451e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021301334000582367,
+          "nativeRunGap": 1.2397192345943387e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "early-cut-1",
+      "scenario": "early",
+      "kind": "cut",
+      "timeSeconds": 0.2,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 6.020063105298955,
+          "rightSpeed": 6.020066755896708,
+          "velocityGap": 0.000009799613742636342,
+          "nativeRunVelocityGap": 1.5465693491492846e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.7696509432767668,
+          "rightSpeed": 0.769650943268395,
+          "velocityGap": 8.530779831705398e-12,
+          "nativeRunVelocityGap": 8.52755359968707e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 5.100450731663952,
+          "rightSpeed": 5.100450731361549,
+          "velocityGap": 1.5954308130337447e-9,
+          "nativeRunVelocityGap": 1.5786726251165916e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.1029407989449,
+          "rightSpeed": 4.102940800628839,
+          "velocityGap": 3.3570999304473196e-9,
+          "nativeRunVelocityGap": 3.3562942298441482e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 5.20417042793042e-17,
+          "leftSpeed": 7.865688949814344,
+          "rightSpeed": 7.8656910948878,
+          "velocityGap": 0.0000027593044164244045,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 1.2143064331837651e-17,
+          "leftSpeed": 7.506633316852447,
+          "rightSpeed": 7.506635669634178,
+          "velocityGap": 0.000002483664731139768,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 6.020063105298955,
+          "rightSpeed": 0.7196550710925473,
+          "velocityGap": 5.659780803453577,
+          "nativeRunVelocityGap": 1.5465693491492846e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.7696509432767668,
+          "rightSpeed": 0.769650943268395,
+          "velocityGap": 8.530779831705398e-12,
+          "nativeRunVelocityGap": 8.52755359968707e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 5.100450731663952,
+          "rightSpeed": 5.100450731361549,
+          "velocityGap": 1.5954308130337447e-9,
+          "nativeRunVelocityGap": 1.5786726251165916e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.1029407989449,
+          "rightSpeed": 4.102940800628839,
+          "velocityGap": 3.3570999304473196e-9,
+          "nativeRunVelocityGap": 3.3562942298441482e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 5.20417042793042e-17,
+          "leftSpeed": 7.865688949814344,
+          "rightSpeed": 0.000006919746342222127,
+          "velocityGap": 7.8656822512655244,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 1.2143064331837651e-17,
+          "leftSpeed": 7.506633316852447,
+          "rightSpeed": 0.000006745472039348401,
+          "velocityGap": 7.506626618463898,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.3744621239697195,
+          "nativeRunGap": 0.10477240445363545,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.015307775966421366,
+          "nativeRunGap": 6.391685341191442e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0008679335203801712,
+          "nativeRunGap": 1.226195850415734e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000009799613742636342,
+          "nativeRunGap": 1.5465693491492846e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 6.010253127080303,
+          "nativeRunGap": 0.10477240445363545,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 5.674190880732735,
+          "nativeRunGap": 6.391685341191442e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 5.660592080362644,
+          "nativeRunGap": 1.226195850415734e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 5.659780803453577,
+          "nativeRunGap": 1.5465693491492846e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "early-bridge-end-1",
+      "scenario": "early",
+      "kind": "bridge-end",
+      "timeSeconds": 0.32,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.5714388077027635,
+          "rightSpeed": 2.5714625905780406,
+          "velocityGap": 0.000025232408790751156,
+          "nativeRunVelocityGap": 4.937285334041267e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9794981671086634,
+          "rightSpeed": 0.979498167106957,
+          "velocityGap": 1.7071750391623668e-12,
+          "nativeRunVelocityGap": 1.705510719937414e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.600013250431663,
+          "rightSpeed": 3.600013250505412,
+          "velocityGap": 3.0989776269530804e-10,
+          "nativeRunVelocityGap": 3.1031762877089663e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.355041053726292,
+          "rightSpeed": 6.355041053401751,
+          "velocityGap": 3.891787495171708e-9,
+          "nativeRunVelocityGap": 3.892063166241837e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.177049166928924,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000028476174503160968,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716432590121132,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000019139108861281867,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.5714465824315407,
+          "rightSpeed": 2.5714625905780406,
+          "velocityGap": 0.000018331781826764273,
+          "nativeRunVelocityGap": 4.937285334041267e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9794981671086634,
+          "rightSpeed": 0.979498167106957,
+          "velocityGap": 1.7071750391623668e-12,
+          "nativeRunVelocityGap": 1.705510719937414e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.600013250431663,
+          "rightSpeed": 3.600013250505412,
+          "velocityGap": 3.0989776269530804e-10,
+          "nativeRunVelocityGap": 3.1031762877089663e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.355041053726292,
+          "rightSpeed": 6.355041053401751,
+          "velocityGap": 3.891787495171708e-9,
+          "nativeRunVelocityGap": 3.892063166241837e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770529206554916,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.0000249327606455611,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716513249167223,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000011459214619282595,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07655287338318638,
+          "nativeRunGap": 0.020212419557099875,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.00616016208276896,
+          "nativeRunGap": 1.8307624327006404e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00039999380755874553,
+          "nativeRunGap": 2.8619508474939627e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000025232408790751156,
+          "nativeRunGap": 4.937285334041267e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.05304240618789133,
+          "nativeRunGap": 0.020212419557099875,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.004460640092138066,
+          "nativeRunGap": 1.8307624327006404e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0002904257660884231,
+          "nativeRunGap": 2.8619508474939627e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000018331781826764273,
+          "nativeRunGap": 4.937285334041267e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "mid-cut-1",
+      "scenario": "mid",
+      "kind": "cut",
+      "timeSeconds": 0.3,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.1100157794240708,
+          "rightSpeed": 1.1100227597676176,
+          "velocityGap": 0.00002142313673872228,
+          "nativeRunVelocityGap": 2.787139543786649e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9214613985296266,
+          "rightSpeed": 0.9214613985279209,
+          "velocityGap": 1.706135029904003e-12,
+          "nativeRunVelocityGap": 5.9685589803848416e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.953476970511281,
+          "rightSpeed": 3.9534769706372574,
+          "velocityGap": 4.569073336207266e-10,
+          "nativeRunVelocityGap": 4.5600863586135396e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.755740286687025,
+          "rightSpeed": 6.755740288127828,
+          "velocityGap": 8.991602095611856e-9,
+          "nativeRunVelocityGap": 9.008592307414585e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 5.551115123125785e-17,
+          "leftSpeed": 0.000003992466475274402,
+          "rightSpeed": 0.00003688354583613526,
+          "velocityGap": 0.00003308230623990547,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 0.000002335717277219132,
+          "rightSpeed": 0.000013428401062852599,
+          "velocityGap": 0.000011552429332222869,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.1100157794240708,
+          "rightSpeed": 1.1100212249096937,
+          "velocityGap": 0.000018120836016547754,
+          "nativeRunVelocityGap": 2.787139543786649e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9214613985296266,
+          "rightSpeed": 0.9214613985279209,
+          "velocityGap": 1.706135029904003e-12,
+          "nativeRunVelocityGap": 5.9685589803848416e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.953476970511281,
+          "rightSpeed": 3.9534769706372574,
+          "velocityGap": 4.569073336207266e-10,
+          "nativeRunVelocityGap": 4.5600863586135396e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.755740286687025,
+          "rightSpeed": 6.755740288127828,
+          "velocityGap": 8.991602095611856e-9,
+          "nativeRunVelocityGap": 9.008592307414585e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 5.551115123125785e-17,
+          "leftSpeed": 0.000003992466475274402,
+          "rightSpeed": 0.000033082312722407,
+          "velocityGap": 0.000029331927401071683,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 0.000002335717277219132,
+          "rightSpeed": 0.000011552427786967185,
+          "velocityGap": 0.000009874534243740271,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.048260231725445135,
+          "nativeRunGap": 0.03879090046878288,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.004302133845333197,
+          "nativeRunGap": 1.6001723478372033e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00027803722348421396,
+          "nativeRunGap": 2.5003077874746725e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.00002142313673872228,
+          "nativeRunGap": 2.787139543786649e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.04825755973936827,
+          "nativeRunGap": 0.03879090046878288,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.00429884562064657,
+          "nativeRunGap": 1.6001723478372033e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00027474822307472406,
+          "nativeRunGap": 2.5003077874746725e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000018120836016547754,
+          "nativeRunGap": 2.787139543786649e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "mid-bridge-end-1",
+      "scenario": "mid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.42,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.931108409846648,
+          "rightSpeed": 0.9311079760903559,
+          "velocityGap": 4.7616814874808665e-7,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351982585402688,
+          "rightSpeed": 1.0351982585385766,
+          "velocityGap": 1.705510719937414e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.212756927924747,
+          "rightSpeed": 3.2127569278268506,
+          "velocityGap": 1.2409802659726352e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344686842302,
+          "rightSpeed": 1.9594344686913425,
+          "velocityGap": 8.737075716532785e-12,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.177077727145772,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 5.66303194334411e-7,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.271662398030852,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 3.316279138720475e-7,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.9311084098365842,
+          "rightSpeed": 0.9311079760903559,
+          "velocityGap": 4.7616011610167254e-7,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351982585402688,
+          "rightSpeed": 1.0351982585385766,
+          "velocityGap": 1.705510719937414e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.212756927924747,
+          "rightSpeed": 3.2127569278268506,
+          "velocityGap": 1.2409802659726352e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344686842302,
+          "rightSpeed": 1.9594344686913425,
+          "velocityGap": 8.737075716532785e-12,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770777271384048,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 5.662958266256387e-7,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716623980317021,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 3.3162876388962994e-7,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.1578518070568365,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.00019678331421472609,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.000008437421115710051,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 4.7616814874808665e-7,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.15785179227490462,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0001967821623673417,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.000008437342216922693,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 4.7616011610167254e-7,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "late-cut-1",
+      "scenario": "late",
+      "kind": "cut",
+      "timeSeconds": 0.72,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.718092491561127,
+          "rightSpeed": 2.7180807746975226,
+          "velocityGap": 0.000012424335589959076,
+          "nativeRunVelocityGap": 1.370224141509328e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351973330020412,
+          "rightSpeed": 1.03519733300711,
+          "velocityGap": 5.115977085941192e-12,
+          "nativeRunVelocityGap": 5.115977085941192e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 1.959423888808055,
+          "rightSpeed": 1.9594238888195592,
+          "velocityGap": 1.1599270118619635e-11,
+          "nativeRunVelocityGap": 1.1599270118619635e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.212746795017899,
+          "rightSpeed": 3.2127467948854274,
+          "velocityGap": 1.2149719813756631e-9,
+          "nativeRunVelocityGap": 1.2149719813756631e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 8.673617379884035e-19,
+          "leftSpeed": 4.800812350273594,
+          "rightSpeed": 4.800801194799884,
+          "velocityGap": 0.00001159033871688715,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 4.528281073855906,
+          "rightSpeed": 4.528269299522209,
+          "velocityGap": 0.000011875062098863946,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.718092491561127,
+          "rightSpeed": 1.0202153233244369,
+          "velocityGap": 2.8861674870159093,
+          "nativeRunVelocityGap": 1.370224141509328e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351973330020412,
+          "rightSpeed": 1.03519733300711,
+          "velocityGap": 5.115977085941192e-12,
+          "nativeRunVelocityGap": 5.115977085941192e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 1.959423888808055,
+          "rightSpeed": 1.9594238888195592,
+          "velocityGap": 1.1599270118619635e-11,
+          "nativeRunVelocityGap": 1.1599270118619635e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.212746795017899,
+          "rightSpeed": 3.2127467948854274,
+          "velocityGap": 1.2149719813756631e-9,
+          "nativeRunVelocityGap": 1.2149719813756631e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 8.673617379884035e-19,
+          "leftSpeed": 4.800812350273594,
+          "rightSpeed": 0.000008947253025979237,
+          "velocityGap": 4.800820726535127,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 4.528281073855906,
+          "rightSpeed": 0.000009282126777781732,
+          "velocityGap": 4.52829022676016,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.16517350255853822,
+          "nativeRunGap": 0.14100262707573344,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0043961291010459,
+          "nativeRunGap": 2.0298742631578384e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00029149088517052275,
+          "nativeRunGap": 3.1599058753049163e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000012424335589959076,
+          "nativeRunGap": 1.370224141509328e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 3.006199910153286,
+          "nativeRunGap": 0.14100262707573344,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 2.8898397905782955,
+          "nativeRunGap": 2.0298742631578384e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 2.8863994877248396,
+          "nativeRunGap": 3.1599058753049163e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 2.8861674870159093,
+          "nativeRunGap": 1.370224141509328e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "late-bridge-end-1",
+      "scenario": "late",
+      "kind": "bridge-end",
+      "timeSeconds": 0.84,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.6115412310842725,
+          "rightSpeed": 1.6115577420680967,
+          "velocityGap": 0.000018455126993016806,
+          "nativeRunVelocityGap": 3.042483924695342e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.22390730058570535,
+          "rightSpeed": 0.22390730058703526,
+          "velocityGap": 1.706135029904003e-12,
+          "nativeRunVelocityGap": 1.706135029904003e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.800589787359842,
+          "rightSpeed": 4.800589787288256,
+          "velocityGap": 3.7016323776141843e-10,
+          "nativeRunVelocityGap": 3.7016323776141843e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.703299063745673,
+          "rightSpeed": 4.7032990609454055,
+          "velocityGap": 7.0875135318665896e-9,
+          "nativeRunVelocityGap": 7.0875135318665896e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770509617057825,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000028128677675168364,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716531342369766,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000011368611838130318,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.6115375843025825,
+          "rightSpeed": 1.6115577420680967,
+          "velocityGap": 0.000021241474926595967,
+          "nativeRunVelocityGap": 3.042483924695342e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.22390730058570535,
+          "rightSpeed": 0.22390730058703526,
+          "velocityGap": 1.706135029904003e-12,
+          "nativeRunVelocityGap": 1.706135029904003e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.800589787359842,
+          "rightSpeed": 4.800589787288256,
+          "velocityGap": 3.7016323776141843e-10,
+          "nativeRunVelocityGap": 3.7016323776141843e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.703299063745673,
+          "rightSpeed": 4.7032990609454055,
+          "velocityGap": 7.0875135318665896e-9,
+          "nativeRunVelocityGap": 7.0875135318665896e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.177050366238845,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.00002697636650718971,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716485920202625,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000013646134624199164,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.059793585593226166,
+          "nativeRunGap": 0.07790557744112624,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.004493673827168657,
+          "nativeRunGap": 1.7941265774290774e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0002924158768379005,
+          "nativeRunGap": 2.7892792899358436e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000018455126993016806,
+          "nativeRunGap": 3.042483924695342e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.056491819364913105,
+          "nativeRunGap": 0.07790557744112624,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0051766069794183306,
+          "nativeRunGap": 1.7941265774290774e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0003366181611824344,
+          "nativeRunGap": 2.7892792899358436e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000021241474926595967,
+          "nativeRunGap": 3.042483924695342e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "shifted-cut-1",
+      "scenario": "shifted",
+      "kind": "cut",
+      "timeSeconds": 0.3,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.1097890465379316,
+          "rightSpeed": 1.109797813602449,
+          "velocityGap": 0.00002262894846331246,
+          "nativeRunVelocityGap": 2.787139543786649e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9214613985253648,
+          "rightSpeed": 0.9214613985313259,
+          "velocityGap": 5.9685589803848416e-12,
+          "nativeRunVelocityGap": 5.9685589803848416e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.9534769705028587,
+          "rightSpeed": 3.953476970635562,
+          "velocityGap": 4.5600863586135396e-10,
+          "nativeRunVelocityGap": 4.5600863586135396e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.755740286674921,
+          "rightSpeed": 6.755740288129668,
+          "velocityGap": 9.008592307414585e-9,
+          "nativeRunVelocityGap": 9.008592307414585e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.0000026677410147377613,
+          "rightSpeed": 0.00003634262935110492,
+          "velocityGap": 0.000034124357232225166,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.0000044460057288758,
+          "rightSpeed": 0.000017199996225751208,
+          "velocityGap": 0.000013291164596416993,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.1097890465379316,
+          "rightSpeed": 1.1097953417996933,
+          "velocityGap": 0.000019519460232317186,
+          "nativeRunVelocityGap": 2.787139543786649e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9214613985253648,
+          "rightSpeed": 0.9214613985313259,
+          "velocityGap": 5.9685589803848416e-12,
+          "nativeRunVelocityGap": 5.9685589803848416e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.9534769705028587,
+          "rightSpeed": 3.953476970635562,
+          "velocityGap": 4.5600863586135396e-10,
+          "nativeRunVelocityGap": 4.5600863586135396e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 6.755740286674921,
+          "rightSpeed": 6.755740288129668,
+          "velocityGap": 9.008592307414585e-9,
+          "nativeRunVelocityGap": 9.008592307414585e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.0000026677410147377613,
+          "rightSpeed": 0.00003412436341881803,
+          "velocityGap": 0.000031974847624907304,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.0000044460057288758,
+          "rightSpeed": 0.000013291167654949231,
+          "velocityGap": 0.000009849073090560756,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.05374003239592303,
+          "nativeRunGap": 0.03879090046878288,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.004874525742701567,
+          "nativeRunGap": 1.6001723478372033e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0003137943083635544,
+          "nativeRunGap": 2.5003077874746725e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.00002262894846331246,
+          "nativeRunGap": 2.787139543786649e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.05373769336761072,
+          "nativeRunGap": 0.03879090046878288,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.004871471417229767,
+          "nativeRunGap": 1.6001723478372033e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00031073824543985796,
+          "nativeRunGap": 2.5003077874746725e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000019519460232317186,
+          "nativeRunGap": 2.787139543786649e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "shifted-bridge-end-1",
+      "scenario": "shifted",
+      "kind": "bridge-end",
+      "timeSeconds": 0.42,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.931109736110508,
+          "rightSpeed": 0.9311079760884501,
+          "velocityGap": 0.0000021299958057695543,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.035198258538629,
+          "rightSpeed": 1.0351982585402817,
+          "velocityGap": 1.7239872586632754e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.2127569279473343,
+          "rightSpeed": 3.2127569278286323,
+          "velocityGap": 1.2314269849908889e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344686999436,
+          "rightSpeed": 1.9594344686962952,
+          "velocityGap": 4.496674629392811e-12,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770789042143694,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.0000018152963330514968,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.271664532656716,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.0000024668508450746384,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.9311097361033563,
+          "rightSpeed": 0.9311079760884501,
+          "velocityGap": 0.0000021299887815685236,
+          "nativeRunVelocityGap": 1.2294137965975345e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.035198258538629,
+          "rightSpeed": 1.0351982585402817,
+          "velocityGap": 1.7239872586632754e-12,
+          "nativeRunVelocityGap": 1.7239872586632754e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.2127569279473343,
+          "rightSpeed": 3.2127569278286323,
+          "velocityGap": 1.2314269849908889e-9,
+          "nativeRunVelocityGap": 1.2314269849908889e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 1.9594344686999436,
+          "rightSpeed": 1.9594344686962952,
+          "velocityGap": 4.496674629392811e-12,
+          "nativeRunVelocityGap": 4.496674629392811e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770789042103917,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.0000018152923895098323,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716645326474523,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.0000024668416259258794,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.16317308352977394,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005993231844349887,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.000034686623734551245,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021299958057695543,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.1631730672091663,
+          "nativeRunGap": 0.15941376648713307,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005993219345973628,
+          "nativeRunGap": 2.0233637664580377e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00003468654409280461,
+          "nativeRunGap": 3.181116639078547e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021299887815685236,
+          "nativeRunGap": 1.2294137965975345e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "run-loop-cut-1",
+      "scenario": "run-loop",
+      "kind": "cut",
+      "timeSeconds": 0.73,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.9980175322547903,
+          "rightSpeed": 0.21393395125369988,
+          "velocityGap": 0.8048754024074414,
+          "nativeRunVelocityGap": 0.7170350046940066,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351973330045812,
+          "rightSpeed": 0.3033700094490166,
+          "velocityGap": 0.7680156391469664,
+          "nativeRunVelocityGap": 0.7680156391469664,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 1.950862893040105,
+          "rightSpeed": 2.2256574436155594,
+          "velocityGap": 0.712421391394065,
+          "nativeRunVelocityGap": 0.712421391394065,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.230702632507706,
+          "rightSpeed": 2.7716132310441086,
+          "velocityGap": 0.4784106677247243,
+          "nativeRunVelocityGap": 0.4784106677247243,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.000002667744425347115,
+          "rightSpeed": 0.00002821092750004162,
+          "velocityGap": 0.000026222778087901914,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.0000044460062294374924,
+          "rightSpeed": 0.000015032195153718448,
+          "velocityGap": 0.0000114452222221372,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 0.9980175322547903,
+          "rightSpeed": 0.21393613790981822,
+          "velocityGap": 0.8048722033025593,
+          "nativeRunVelocityGap": 0.7170350046940066,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.0351973330045812,
+          "rightSpeed": 0.3033700094490166,
+          "velocityGap": 0.7680156391469664,
+          "nativeRunVelocityGap": 0.7680156391469664,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 1.950862893040105,
+          "rightSpeed": 2.2256574436155594,
+          "velocityGap": 0.712421391394065,
+          "nativeRunVelocityGap": 0.712421391394065,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.230702632507706,
+          "rightSpeed": 2.7716132310441086,
+          "velocityGap": 0.4784106677247243,
+          "nativeRunVelocityGap": 0.4784106677247243,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628914e-17,
+          "leftSpeed": 0.000002667744425347115,
+          "rightSpeed": 0.000026222782822986576,
+          "velocityGap": 0.000024364845611188343,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 0.0000044460062294374924,
+          "rightSpeed": 0.000011445223174636098,
+          "velocityGap": 0.000008692139536346201,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.8327532113340784,
+          "nativeRunGap": 0.7174303335608369,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.8072695814823212,
+          "nativeRunGap": 0.717404901963126,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.8053297725492663,
+          "nativeRunGap": 0.7173306014026771,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.8048754024074414,
+          "nativeRunGap": 0.7170350046940066,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.8327499712732483,
+          "nativeRunGap": 0.7174303335608369,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.8072663794698518,
+          "nativeRunGap": 0.717404901963126,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.8053265732742454,
+          "nativeRunGap": 0.7173306014026771,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.8048722033025593,
+          "nativeRunGap": 0.7170350046940066,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "run-loop-bridge-end-1",
+      "scenario": "run-loop",
+      "kind": "bridge-end",
+      "timeSeconds": 0.85,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.8919824426568492,
+          "rightSpeed": 1.8919803219038915,
+          "velocityGap": 0.0000021300597693739365,
+          "nativeRunVelocityGap": 8.942682099218627e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.21149151436938016,
+          "rightSpeed": 0.21149151437009744,
+          "velocityGap": 8.543149943144392e-13,
+          "nativeRunVelocityGap": 8.543149943144392e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.565868482203899,
+          "rightSpeed": 4.5658684822654925,
+          "velocityGap": 2.7350293461760157e-10,
+          "nativeRunVelocityGap": 2.7350293461760157e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.759659335906033,
+          "rightSpeed": 5.759659308608711,
+          "velocityGap": 7.652222951482334e-8,
+          "nativeRunVelocityGap": 7.652222951482334e-8,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.177078904214259,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000001815295696664109,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716645326502531,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000002466844433991977,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.8919824426596894,
+          "rightSpeed": 1.8919803219038915,
+          "velocityGap": 0.000002130063187334812,
+          "nativeRunVelocityGap": 8.942682099218627e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.21149151436938016,
+          "rightSpeed": 0.21149151437009744,
+          "velocityGap": 8.543149943144392e-13,
+          "nativeRunVelocityGap": 8.543149943144392e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.565868482203899,
+          "rightSpeed": 4.5658684822654925,
+          "velocityGap": 2.7350293461760157e-10,
+          "nativeRunVelocityGap": 2.7350293461760157e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.759659335906033,
+          "rightSpeed": 5.759659308608711,
+          "velocityGap": 7.652222951482334e-8,
+          "nativeRunVelocityGap": 7.652222951482334e-8,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770789042108016,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000001815291309666021,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.271664532649472,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000002466843598976157,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07706867026801914,
+          "nativeRunGap": 0.07545826272922787,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.000599570035856737,
+          "nativeRunGap": 4.298339887684938e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00003469052062986758,
+          "nativeRunGap": 6.684362318920518e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021300597693739365,
+          "nativeRunGap": 8.942682099218627e-12,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07706865476430141,
+          "nativeRunGap": 0.07545826272922787,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005995687854326732,
+          "nativeRunGap": 4.298339887684938e-8,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.000034690441949662286,
+          "nativeRunGap": 6.684362318920518e-10,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000002130063187334812,
+          "nativeRunGap": 8.942682099218627e-12,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "rapid-cut-1",
+      "scenario": "rapid",
+      "kind": "cut",
+      "timeSeconds": 0.34,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 6.674655362161346,
+          "rightSpeed": 6.674656005670724,
+          "velocityGap": 0.00002043714826224765,
+          "nativeRunVelocityGap": 4.9411491290768786e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9204420884227517,
+          "rightSpeed": 0.9204420884253084,
+          "velocityGap": 2.5585089000282873e-12,
+          "nativeRunVelocityGap": 2.5585089000282873e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.269426815203281,
+          "rightSpeed": 3.269426815255087,
+          "velocityGap": 3.4508295636603904e-10,
+          "nativeRunVelocityGap": 3.4508295636603904e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.267759902137106,
+          "rightSpeed": 5.267759900816953,
+          "velocityGap": 2.324946784928002e-9,
+          "nativeRunVelocityGap": 2.324946784928002e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.4528309111305756e-17,
+          "leftSpeed": 11.873305663735295,
+          "rightSpeed": 11.873310974728817,
+          "velocityGap": 0.0000061562436287991314,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 3.469446951953616e-18,
+          "leftSpeed": 3.7165142203015864,
+          "rightSpeed": 3.716516840997204,
+          "velocityGap": 0.000005014394674764346,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 6.674655362161346,
+          "rightSpeed": 1.0688362761862737,
+          "velocityGap": 6.941105952892904,
+          "nativeRunVelocityGap": 4.9411491290768786e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.9204420884227517,
+          "rightSpeed": 0.9204420884253084,
+          "velocityGap": 2.5585089000282873e-12,
+          "nativeRunVelocityGap": 2.5585089000282873e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.269426815203281,
+          "rightSpeed": 3.269426815255087,
+          "velocityGap": 3.4508295636603904e-10,
+          "nativeRunVelocityGap": 3.4508295636603904e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.267759902137106,
+          "rightSpeed": 5.267759900816953,
+          "velocityGap": 2.324946784928002e-9,
+          "nativeRunVelocityGap": 2.324946784928002e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.4528309111305756e-17,
+          "leftSpeed": 11.873305663735295,
+          "rightSpeed": 0.000012575939751890674,
+          "velocityGap": 11.873293479215834,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 3.469446951953616e-18,
+          "leftSpeed": 3.7165142203015864,
+          "rightSpeed": 0.000006407024295156469,
+          "velocityGap": 3.7165094480872707,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.3495959632022148,
+          "nativeRunGap": 0.23328799141242948,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.01405638879615206,
+          "nativeRunGap": 1.84254027297383e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0008793972883799607,
+          "nativeRunGap": 2.881456900696336e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.00002043714826224765,
+          "nativeRunGap": 4.9411491290768786e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 7.072348812157665,
+          "nativeRunGap": 0.23328799141242948,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 6.95353939082655,
+          "nativeRunGap": 1.84254027297383e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 6.941877724100024,
+          "nativeRunGap": 2.881456900696336e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 6.941105952892904,
+          "nativeRunGap": 4.9411491290768786e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "rapid-cut-2",
+      "scenario": "rapid",
+      "kind": "cut",
+      "timeSeconds": 0.38,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.0862864207105836,
+          "rightSpeed": 1.339965144304631,
+          "velocityGap": 2.94886029339616,
+          "nativeRunVelocityGap": 2.971449040853479,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.478365503787678,
+          "rightSpeed": 1.4696536905361732,
+          "velocityGap": 2.942688252580559,
+          "nativeRunVelocityGap": 2.942688252580559,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.225683501472319,
+          "rightSpeed": 3.7815508098926163,
+          "velocityGap": 0.7017137352828233,
+          "nativeRunVelocityGap": 0.7017137352828233,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 2.357224367999417,
+          "rightSpeed": 2.7537665647145295,
+          "velocityGap": 0.3996719566003755,
+          "nativeRunVelocityGap": 0.3996719566003755,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.387778780781446e-17,
+          "leftSpeed": 2.05217697319027,
+          "rightSpeed": 2.0522041957021524,
+          "velocityGap": 0.000027353590617321083,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 1.3877787807814454e-17,
+          "leftSpeed": 0.5663133789841569,
+          "rightSpeed": 0.5663208675953629,
+          "velocityGap": 0.00000847777173024658,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.169996837438468,
+          "rightSpeed": 1.4909781389542813,
+          "velocityGap": 3.582537413309041,
+          "nativeRunVelocityGap": 2.971449040853479,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.478365503787678,
+          "rightSpeed": 1.4696536905361732,
+          "velocityGap": 2.942688252580559,
+          "nativeRunVelocityGap": 2.942688252580559,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.225683501472319,
+          "rightSpeed": 3.7815508098926163,
+          "velocityGap": 0.7017137352828233,
+          "nativeRunVelocityGap": 0.7017137352828233,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 2.357224367999417,
+          "rightSpeed": 2.7537665647145295,
+          "velocityGap": 0.3996719566003755,
+          "nativeRunVelocityGap": 0.3996719566003755,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.3852447794681104e-17,
+          "leftSpeed": 2.7991476290022277,
+          "rightSpeed": 0.000017538103698530828,
+          "velocityGap": 2.7991302106005715,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 1.2143064331837647e-17,
+          "leftSpeed": 0.7975898180743876,
+          "rightSpeed": 0.00000554368620208351,
+          "velocityGap": 0.7975852225774975,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 2.88564196956455,
+          "nativeRunGap": 2.971451918150351,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 2.9451554073414927,
+          "nativeRunGap": 2.971449420692698,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 2.948651867555592,
+          "nativeRunGap": 2.971449066130895,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 2.94886029339616,
+          "nativeRunGap": 2.971449040853479,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 3.5008705907271236,
+          "nativeRunGap": 2.971451918150351,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 3.578173711172093,
+          "nativeRunGap": 2.971449420692698,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 3.582296706571899,
+          "nativeRunGap": 2.971449066130895,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 3.582537413309041,
+          "nativeRunGap": 2.971449040853479,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "rapid-bridge-end-2",
+      "scenario": "rapid",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.4411355927601974,
+          "rightSpeed": 1.4411482505042996,
+          "velocityGap": 0.000014701178859015806,
+          "nativeRunVelocityGap": 1.6235396194869295e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.7696515453805017,
+          "rightSpeed": 0.769651545384656,
+          "velocityGap": 4.263261618727853e-12,
+          "nativeRunVelocityGap": 4.263261618727853e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.102944196748669,
+          "rightSpeed": 4.1029441984437724,
+          "velocityGap": 3.35348609292426e-9,
+          "nativeRunVelocityGap": 3.35348609292426e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.100447141019279,
+          "rightSpeed": 5.100447140720551,
+          "velocityGap": 1.6092667115324778e-9,
+          "nativeRunVelocityGap": 1.6092667115324778e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.177061994833444,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000015635193197423397,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.271649461751061,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000012880984513755944,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 1.4411281956074187,
+          "rightSpeed": 1.4411482505042996,
+          "velocityGap": 0.000022168037475967417,
+          "nativeRunVelocityGap": 1.6235396194869295e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.7696515453805017,
+          "rightSpeed": 0.769651545384656,
+          "velocityGap": 4.263261618727853e-12,
+          "nativeRunVelocityGap": 4.263261618727853e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.102944196748669,
+          "rightSpeed": 4.1029441984437724,
+          "velocityGap": 3.35348609292426e-9,
+          "nativeRunVelocityGap": 3.35348609292426e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 5.100447141019279,
+          "rightSpeed": 5.100447140720551,
+          "velocityGap": 1.6092667115324778e-9,
+          "nativeRunVelocityGap": 1.6092667115324778e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770492485639554,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000027997534311674725,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716483360006918,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.00001381066893269243,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.05201025990967619,
+          "nativeRunGap": 0.10653142832569863,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0035581598931852232,
+          "nativeRunGap": 1.0515873199193132e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0002326765046064334,
+          "nativeRunGap": 1.3449226873336283e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000014701178859015806,
+          "nativeRunGap": 1.6235396194869295e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.07456986548541761,
+          "nativeRunGap": 0.10653142832569863,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.005404215953855013,
+          "nativeRunGap": 1.0515873199193132e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0003513222377573685,
+          "nativeRunGap": 1.3449226873336283e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000022168037475967417,
+          "nativeRunGap": 1.6235396194869295e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "recursive-cut-1",
+      "scenario": "recursive",
+      "kind": "cut",
+      "timeSeconds": 0.38,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 7.154646769716422,
+          "rightSpeed": 5.180918619258861,
+          "velocityGap": 2.9446423594374105,
+          "nativeRunVelocityGap": 2.971449040853479,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.478365503787678,
+          "rightSpeed": 1.4696536905361732,
+          "velocityGap": 2.942688252580559,
+          "nativeRunVelocityGap": 2.942688252580559,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.225683501472319,
+          "rightSpeed": 3.7815508098926163,
+          "velocityGap": 0.7017137352828233,
+          "nativeRunVelocityGap": 0.7017137352828233,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 2.357224367999417,
+          "rightSpeed": 2.7537665647145295,
+          "velocityGap": 0.3996719566003755,
+          "nativeRunVelocityGap": 0.3996719566003755,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.3877787807814454e-17,
+          "leftSpeed": 7.429119582496693,
+          "rightSpeed": 7.429148316127758,
+          "velocityGap": 0.000030597903324711045,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.0816681711721682e-17,
+          "leftSpeed": 4.272054850439802,
+          "rightSpeed": 4.272058895552822,
+          "velocityGap": 0.000007986282984625388,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 7.154646769716422,
+          "rightSpeed": 1.5047316890727476,
+          "velocityGap": 8.542524843905232,
+          "nativeRunVelocityGap": 2.971449040853479,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.478365503787678,
+          "rightSpeed": 1.4696536905361732,
+          "velocityGap": 2.942688252580559,
+          "nativeRunVelocityGap": 2.942688252580559,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 4.225683501472319,
+          "rightSpeed": 3.7815508098926163,
+          "velocityGap": 0.7017137352828233,
+          "nativeRunVelocityGap": 0.7017137352828233,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 2.357224367999417,
+          "rightSpeed": 2.7537665647145295,
+          "velocityGap": 0.3996719566003755,
+          "nativeRunVelocityGap": 0.3996719566003755,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.3877787807814454e-17,
+          "leftSpeed": 7.429119582496693,
+          "rightSpeed": 0.00003466813653270902,
+          "velocityGap": 7.429086547865215,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.0816681711721682e-17,
+          "leftSpeed": 4.272054850439802,
+          "rightSpeed": 0.000009481820937302578,
+          "velocityGap": 4.272048332167274,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 2.894839784878857,
+          "nativeRunGap": 2.971451918150351,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 2.94185270382718,
+          "nativeRunGap": 2.971449420692698,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 2.944485130612158,
+          "nativeRunGap": 2.971449066130895,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 2.9446423594374105,
+          "nativeRunGap": 2.971449040853479,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 8.490086259962943,
+          "nativeRunGap": 2.971451918150351,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 8.538821101615316,
+          "nativeRunGap": 2.971449420692698,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 8.542301128133932,
+          "nativeRunGap": 2.971449066130895,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 8.542524843905232,
+          "nativeRunGap": 2.971449040853479,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "recursive-cut-2",
+      "scenario": "recursive",
+      "kind": "cut",
+      "timeSeconds": 0.46,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.980361918409422,
+          "rightSpeed": 2.980389846943956,
+          "velocityGap": 0.000027993541657554812,
+          "nativeRunVelocityGap": 1.8534442908837483e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.4356941610093466,
+          "rightSpeed": 0.4356941610036893,
+          "velocityGap": 5.984485725012648e-12,
+          "nativeRunVelocityGap": 5.975588834376673e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 2.575204807957863,
+          "rightSpeed": 2.5752048079520553,
+          "velocityGap": 1.0908710182849425e-10,
+          "nativeRunVelocityGap": 1.0922010307339121e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.0190749084320982,
+          "rightSpeed": 3.0190749084142117,
+          "velocityGap": 7.350254655406729e-11,
+          "nativeRunVelocityGap": 7.14346746458369e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.7755575615628907e-17,
+          "leftSpeed": 3.210120812596731,
+          "rightSpeed": 3.2101615964863885,
+          "velocityGap": 0.000042280971621323534,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 1.3877787807814457e-17,
+          "leftSpeed": 1.8459538248447804,
+          "rightSpeed": 1.8459628834892785,
+          "velocityGap": 0.000011257644560985172,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 5.224433463419844,
+          "rightSpeed": 0.43520095417411225,
+          "velocityGap": 5.002395275965164,
+          "nativeRunVelocityGap": 1.8534442908837483e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.4356941610093466,
+          "rightSpeed": 0.4356941610036893,
+          "velocityGap": 5.984485725012648e-12,
+          "nativeRunVelocityGap": 5.975588834376673e-12,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 2.575204807957863,
+          "rightSpeed": 2.5752048079520553,
+          "velocityGap": 1.0908710182849425e-10,
+          "nativeRunVelocityGap": 1.0922010307339121e-10,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 3.0190749084320982,
+          "rightSpeed": 3.0190749084142117,
+          "velocityGap": 7.350254655406729e-11,
+          "nativeRunVelocityGap": 7.14346746458369e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 1.3877787807814454e-17,
+          "leftSpeed": 5.869934417908406,
+          "rightSpeed": 0.000041892590582555826,
+          "velocityGap": 5.869894026530323,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.0816681711721682e-17,
+          "leftSpeed": 3.375458026205578,
+          "rightSpeed": 0.000011072137536038953,
+          "velocityGap": 3.3754491969779283,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.02635381341109919,
+          "nativeRunGap": 0.1152482307896054,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0046757068492793786,
+          "nativeRunGap": 1.026134444059918e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.000301349485300184,
+          "nativeRunGap": 2.044504345993003e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.000027993541657554812,
+          "nativeRunGap": 1.8534442908837483e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 5.018498739056188,
+          "nativeRunGap": 0.1152482307896054,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 4.9993076060424935,
+          "nativeRunGap": 1.026134444059918e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 5.002207716137299,
+          "nativeRunGap": 2.044504345993003e-11,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 5.002395275965164,
+          "nativeRunGap": 1.8534442908837483e-11,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "recursive-bridge-end-2",
+      "scenario": "recursive",
+      "kind": "bridge-end",
+      "timeSeconds": 0.5800000000000001,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.435394821519399,
+          "rightSpeed": 2.652409531325917,
+          "velocityGap": 0.2482682666852544,
+          "nativeRunVelocityGap": 0.37817855978045445,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.5001954613887761,
+          "rightSpeed": 0.7538497852178295,
+          "velocityGap": 0.26178282415075915,
+          "nativeRunVelocityGap": 0.2617828241574789,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 7.0932742385761856,
+          "rightSpeed": 6.274898185329927,
+          "velocityGap": 4.816810954066843,
+          "nativeRunVelocityGap": 4.816810954058836,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.518958625296647,
+          "rightSpeed": 4.208970229591318,
+          "velocityGap": 0.47721435392156275,
+          "nativeRunVelocityGap": 0.4772143539125546,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 0,
+          "leftSpeed": 2.1770738341092306,
+          "rightSpeed": 2.1770771608387918,
+          "velocityGap": 0.0000033267295608515865,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 1.2716601149504965,
+          "rightSpeed": 1.2716620663988372,
+          "velocityGap": 0.000001951448340767073,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 2.435389076162819,
+          "rightSpeed": 2.652409531325917,
+          "velocityGap": 0.2482735672393175,
+          "nativeRunVelocityGap": 0.37817855978045445,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 0.5001954613887761,
+          "rightSpeed": 0.7538497852178295,
+          "velocityGap": 0.26178282415075915,
+          "nativeRunVelocityGap": 0.2617828241574789,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 7.0932742385761856,
+          "rightSpeed": 6.274898185329927,
+          "velocityGap": 4.816810954066843,
+          "nativeRunVelocityGap": 4.816810954058836,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.518958625296647,
+          "rightSpeed": 4.208970229591318,
+          "velocityGap": 0.47721435392156275,
+          "nativeRunVelocityGap": 0.4772143539125546,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 0,
+          "leftSpeed": 2.1770668603906467,
+          "rightSpeed": 2.1770771608387918,
+          "velocityGap": 0.00001030044814428949,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 0,
+          "leftSpeed": 1.2716561047706023,
+          "rightSpeed": 1.2716620663988372,
+          "velocityGap": 0.0000059616282348854505,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.2508282740243845,
+          "nativeRunGap": 0.3784397317558093,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.24894024204256285,
+          "nativeRunGap": 0.3783882517990814,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.24841360265788853,
+          "nativeRunGap": 0.37834435328293725,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.2482682666852544,
+          "nativeRunGap": 0.37817855978045445,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.2692831870674431,
+          "nativeRunGap": 0.3784397317558093,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.25024502941762583,
+          "nativeRunGap": 0.3783882517990814,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.24849774582692769,
+          "nativeRunGap": 0.37834435328293725,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.2482735672393175,
+          "nativeRunGap": 0.37817855978045445,
+          "jump": 0
+        }
+      ]
+    },
+    {
+      "seamId": "equal-time-bridge-end-2",
+      "scenario": "equal-time",
+      "kind": "bridge-end",
+      "timeSeconds": 0.67,
+      "candidateFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 3.2800751474492555,
+          "rightSpeed": 3.2800730722140927,
+          "velocityGap": 0.0000021302034836426845,
+          "nativeRunVelocityGap": 2.3100398921333292e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.4783668255520332,
+          "rightSpeed": 1.4783668255520392,
+          "velocityGap": 1.199040866595169e-13,
+          "nativeRunVelocityGap": 1.199040866595169e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.3555862957239224,
+          "rightSpeed": 3.355586291584702,
+          "velocityGap": 5.805707112982777e-9,
+          "nativeRunVelocityGap": 5.805707112982777e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.197976057855661,
+          "rightSpeed": 4.197976057874814,
+          "velocityGap": 7.548853643769541e-11,
+          "nativeRunVelocityGap": 7.548853643769541e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770789042138268,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.0000018152951097850604,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.2716645326502052,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.0000024668443779583163,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "controlFinest": [
+        {
+          "kind": "marker",
+          "name": "Muzzle",
+          "jump": 0,
+          "leftSpeed": 3.2800751474462815,
+          "rightSpeed": 3.2800730722140927,
+          "velocityGap": 0.0000021302001776618835,
+          "nativeRunVelocityGap": 2.3100398921333292e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "Pelvis",
+          "jump": 0,
+          "leftSpeed": 1.4783668255520332,
+          "rightSpeed": 1.4783668255520392,
+          "velocityGap": 1.199040866595169e-13,
+          "nativeRunVelocityGap": 1.199040866595169e-13,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootL",
+          "jump": 0,
+          "leftSpeed": 3.3555862957239224,
+          "rightSpeed": 3.355586291584702,
+          "velocityGap": 5.805707112982777e-9,
+          "nativeRunVelocityGap": 5.805707112982777e-9,
+          "unit": "m/s"
+        },
+        {
+          "kind": "marker",
+          "name": "FootR",
+          "jump": 0,
+          "leftSpeed": 4.197976057855661,
+          "rightSpeed": 4.197976057874814,
+          "velocityGap": 7.548853643769541e-11,
+          "nativeRunVelocityGap": 7.548853643769541e-11,
+          "unit": "m/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ArmR",
+          "jump": 2.775557561562892e-17,
+          "leftSpeed": 2.1770789042108016,
+          "rightSpeed": 2.177077160842578,
+          "velocityGap": 0.000001815291309666021,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        },
+        {
+          "kind": "angular",
+          "name": "ForearmR",
+          "jump": 2.7755575615628926e-17,
+          "leftSpeed": 1.271664532649472,
+          "rightSpeed": 1.2716620664029383,
+          "velocityGap": 0.000002466843598976157,
+          "nativeRunVelocityGap": null,
+          "unit": "rad/s"
+        }
+      ],
+      "candidateMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.3609978565517254,
+          "nativeRunGap": 0.3393205501205636,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005999821245843182,
+          "nativeRunGap": 1.126831042801111e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.0000346989130435602,
+          "nativeRunGap": 1.7556667394181334e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021302034836426845,
+          "nativeRunGap": 2.3100398921333292e-11,
+          "jump": 0
+        }
+      ],
+      "controlMuzzleHSeries": [
+        {
+          "h": 0.004166666666666667,
+          "gap": 0.3609978405470144,
+          "nativeRunGap": 0.3393205501205636,
+          "jump": 0
+        },
+        {
+          "h": 0.0010416666666666667,
+          "gap": 0.0005999808736749166,
+          "nativeRunGap": 1.126831042801111e-7,
+          "jump": 0
+        },
+        {
+          "h": 0.00026041666666666666,
+          "gap": 0.00003469883519534803,
+          "nativeRunGap": 1.7556667394181334e-9,
+          "jump": 0
+        },
+        {
+          "h": 0.00006510416666666667,
+          "gap": 0.0000021302001776618835,
+          "nativeRunGap": 2.3100398921333292e-11,
+          "jump": 0
+        }
+      ]
+    }
+  ],
+  "trajectorySummary": [
+    {
+      "scenario": "default",
+      "maxMuzzleDeviationM": 6.622393078113981e-8,
+      "samples": 13
+    },
+    {
+      "scenario": "early",
+      "maxMuzzleDeviationM": 0.1086954599664573,
+      "samples": 13
+    },
+    {
+      "scenario": "mid",
+      "maxMuzzleDeviationM": 6.43449917946604e-8,
+      "samples": 13
+    },
+    {
+      "scenario": "late",
+      "maxMuzzleDeviationM": 0.05446642931367154,
+      "samples": 13
+    },
+    {
+      "scenario": "shifted",
+      "maxMuzzleDeviationM": 6.6197009395845e-8,
+      "samples": 13
+    },
+    {
+      "scenario": "run-loop",
+      "maxMuzzleDeviationM": 6.6163343213832e-8,
+      "samples": 13
+    },
+    {
+      "scenario": "rapid",
+      "maxMuzzleDeviationM": 0.1455766084053868,
+      "samples": 18
+    },
+    {
+      "scenario": "recursive",
+      "maxMuzzleDeviationM": 0.12014802311279638,
+      "samples": 22
+    },
+    {
+      "scenario": "equal-time",
+      "maxMuzzleDeviationM": 6.620634510240219e-8,
+      "samples": 13
+    },
+    {
+      "scenario": "gap",
+      "maxMuzzleDeviationM": 0,
+      "samples": 0
+    }
+  ],
+  "trajectorySkips": [
+    {
+      "scenario": "equal-time",
+      "eventIndex": 1,
+      "reason": "Zero-duration replaced carry interval"
+    }
+  ],
+  "maxProtectedTrajectoryDeviationM": 0,
+  "raw": {
+    "poses": {
+      "sha256": "660061c656e2894309c8d94b74b9d6d0db8f06b1666f95dcebdb5c4d38992190",
+      "uncompressedSha256": "38fb0977f1ad1efa592a78426498de076dc8181ef4c148d03c950f2adee920e7",
+      "rows": 912
+    },
+    "metrics": {
+      "sha256": "7f25db3fbefc5f99aac292a5827a6cbb7ab66370c69e8077a04c62d170c486c3",
+      "uncompressedSha256": "26a8cc89b32d76732b3e52c7fd78961bc3dc7f6cec596f750672d8224331ba92",
+      "rows": 912
+    },
+    "trajectories": {
+      "sha256": "7676dc5aebfeff4126e89035b7bb71954b138164beaf430e01f381c4aed4e1a8",
+      "uncompressedSha256": "1a2c0fcf4e8c0073ce5169ffc74331016a19f997e4e3d7b6d4d0e3ee3245759b",
+      "rows": 131
+    }
+  },
+  "limits": [
+    "DRAFT candidate one-rig integrated-taper3 angular velocity carry",
+    "Authored unpaused-time rate, not wall-time zero while paused",
+    "Near-start existingcarry reuses captured rate; fresh shot samples nativeRuncontinuation",
+    "Finite source-key-boundary estimates, no global C1/C2/art/contact/aim/runtime/performance/G1 claim"
+  ]
+}

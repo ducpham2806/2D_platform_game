@@ -1,0 +1,12 @@
+{
+  "schema": "ST79_INDEPENDENT_STATIC_COORDINATES_V1",
+  "verticesCompared": 6832,
+  "method": "matching primitive POSITION ordinals versus saved base mesh coordinates; C(x,y,z)=(x,-z,y)",
+  "maxComponentResidualMeters": 1.5422701835632324e-06,
+  "workerReportedResidualAgrees": true,
+  "diagnosticBoundMeters": 1e-05,
+  "boundChosenAfterWorkerInitialMeasurement": true,
+  "artAcceptanceThreshold": false,
+  "bitExactOrLosslessClaim": false,
+  "limits": "Static finite coordinates only; not anatomical neutral/bind, local bone/socket axes, full geometry/material/motion or roundtrip parity"
+}

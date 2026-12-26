@@ -1,0 +1,139 @@
+{
+  "status": "DRAFT / REVIEW ONLY",
+  "sourceRelative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+  "sourceSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "coordinatorHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/retrigger-study/retrigger-review-player.mjs",
+  "coordinatorHelperSha256": "77a7265cd3e1502e05001e903b5d364f01af7e74dfda6b65243fcbd69af024ef",
+  "clockHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/retimed-blend-study/retimed-transition-player.mjs",
+  "clockHelperSha256": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+  "overlayHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs",
+  "overlayHelperSha256": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503",
+  "shootEventsRelative": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json",
+  "shootEventsSha256": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf",
+  "vfxRelative": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+  "vfxSha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+  "sourceClip": "Fall",
+  "targetClip": "Land",
+  "shootClip": "Shoot",
+  "sourcePhasesSeconds": [
+    0,
+    0.6
+  ],
+  "fadeDurationsSeconds": [
+    0.12,
+    0.36
+  ],
+  "requestPairsSeconds": [
+    [
+      0.24,
+      0.44
+    ],
+    [
+      0.54,
+      0.72
+    ]
+  ],
+  "bridgeModes": [
+    "hard-restart",
+    "pose-carry"
+  ],
+  "bridgeDurationsSeconds": [
+    0.06,
+    0.12
+  ],
+  "policy": "restart",
+  "envelope": "quintic",
+  "retiming": true,
+  "overlayMode": "right-arm",
+  "rotationMask": [
+    "ArmR.quaternion",
+    "ForearmR.quaternion"
+  ],
+  "overlayFadeInSeconds": 0.06,
+  "overlayFadeOutSeconds": 0.08,
+  "aimWindowStartSeconds": 0.13,
+  "fireTimeSeconds": 0.18,
+  "flashEndSeconds": 0.38,
+  "maxTargetClockAtFadeEndSeconds": 0.18,
+  "catchUpSeconds": 0.12,
+  "plantTimeSeconds": 0.30000001192092896,
+  "maxRequests": 8,
+  "sampleHz": 240,
+  "postHoldSeconds": 0.2,
+  "preview": {
+    "sourcePhaseSeconds": 0.6,
+    "fadeSeconds": 0.36,
+    "requests": [
+      {
+        "id": "A",
+        "time": 0.24
+      },
+      {
+        "id": "B",
+        "time": 0.44
+      }
+    ],
+    "modes": [
+      "hard-restart",
+      "pose-carry"
+    ],
+    "bridgeDurationSeconds": 0.12,
+    "preRollSeconds": 0.1,
+    "postHoldSeconds": 0.2,
+    "rootMode": "fixed",
+    "worldGravity": "none"
+  },
+  "limits": [
+    "Old/new anchors and positional jumps are separate from branch velocity; jump/h is not emitted as physical velocity",
+    "Local quaternion diagnostic normalizes copies only; recorded pose/raw float quaternions are unchanged",
+    "World marker velocity uses metres/second; spatial parent-frame angular velocity uses radians/second",
+    "All values are finite stencils. Animation key/clock/request/carry crossings are annotated, not treated as proof of differentiability",
+    "No GLB/runtime/physics/provider/policy or G1 changes"
+  ],
+  "poseCarryHelperRelative": "05-Assets/prototype-3d/review/kai-unit-k/pose-carry-study/pose-carry-review-player.mjs",
+  "poseCarryHelperSha256": "3d47d490bf9af0d9692873b10a3e9fd64e16895cfc941ffc5c593dae845bbd50",
+  "hSeconds": [
+    0.004166666666666667,
+    0.0020833333333333333,
+    0.0010416666666666667,
+    0.0005208333333333333,
+    0.00026041666666666666,
+    0.00013020833333333333,
+    6.510416666666667e-05
+  ],
+  "fixtureRequestTimes": {
+    "rapid": [
+      0.24,
+      0.28,
+      0.32
+    ],
+    "equal": [
+      0.24,
+      0.44,
+      0.44
+    ],
+    "gap": [
+      0.24,
+      1
+    ],
+    "end-tie": [
+      0.24,
+      0.8400000238418579
+    ],
+    "fire-tie": [
+      0.24,
+      0.42
+    ]
+  },
+  "markers": [
+    "Muzzle",
+    "Pelvis",
+    "FootL",
+    "FootR"
+  ],
+  "angularJoints": [
+    "ArmR",
+    "ForearmR"
+  ],
+  "scope": "Finite second-order one-sided velocity audit of unchanged ST-22-58; no new motion or C1/art acceptance"
+}

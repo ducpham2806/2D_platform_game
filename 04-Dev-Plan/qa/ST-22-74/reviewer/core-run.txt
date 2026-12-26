@@ -1,0 +1,23 @@
+PASS parameter isolation, immutable inputs, CSV envelope and exact population counts
+PASS independent six-slot spatial derivatives, nativeRun baselines and source/key/wrap/fade/carry flags
+PASS branch pairs retain gap signs, h and homologous boundary times
+PASS independently selected carried seams, explicit skip semantics and branch report summaries
+PASS native angles, sockets, diagnostic tips and distinct sourceAGE/manualFX population summaries
+PASS independent exact-double dense grid, cue ledger and ordered equal-time commands
+PASS same-time paired trajectories, protected body/native reference and global clocks
+PASS independent fixed-grid rates, all per-profile summary witnesses and signed deltas
+PASS separate manual pause/FX expiry/reset/dispose evidence
+{
+  "status": "PASS_WITH_LIMITS",
+  "groups": 9,
+  "native": {
+    "variant": "control70",
+    "scenario": "mid",
+    "sample_id": 87,
+    "time_s": 0.30000000000000004,
+    "sample_kind": "sample",
+    "shot_age_s": 5.551115123125783e-17,
+    "shot_weight": 7.919302844717607e-45,
+    "residual": 8.666619777386586e-08
+  }
+}

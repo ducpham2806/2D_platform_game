@@ -1,0 +1,155 @@
+{
+  "source": "aa68df68e2269f8790767116ae1cfdee1645e548798c3c5a4f64633fa5bd572d",
+  "samples": 2305,
+  "baseline": {
+    "feet": [
+      {
+        "side": "L",
+        "minMm": -4.536675190245205,
+        "at": 18.5,
+        "below": 705,
+        "contactShiftMm": 0,
+        "maxShiftMm": 0,
+        "maxDipIncreaseMm": 0
+      },
+      {
+        "side": "R",
+        "minMm": -4.5367045397807155,
+        "at": 0.5,
+        "below": 705,
+        "contactShiftMm": 0,
+        "maxShiftMm": 0,
+        "maxDipIncreaseMm": 0
+      }
+    ],
+    "joints": [
+      {
+        "k": 0,
+        "angularRadSec": 24.911295295135005,
+        "velocityGapMmSec": 559.8298251253713,
+        "poses": [
+          {
+            "key": 35.5,
+            "leftMm": 294.89347437039055,
+            "rightMm": 13.801941680933227
+          },
+          {
+            "key": 36,
+            "leftMm": 310.6407039501611,
+            "rightMm": -0.00045680024508831796
+          },
+          {
+            "key": 0,
+            "leftMm": 310.6407113662372,
+            "rightMm": -0.00035177806718966753
+          },
+          {
+            "key": 0.5,
+            "leftMm": 324.57217619434607,
+            "rightMm": -4.5367045397807155
+          }
+        ]
+      },
+      {
+        "k": 24,
+        "angularRadSec": 26.2719107373886,
+        "velocityGapMmSec": 6471.052378737722,
+        "poses": [
+          {
+            "key": 23.5,
+            "leftMm": -1.13681463161271,
+            "rightMm": 370.29064590811464
+          },
+          {
+            "key": 24,
+            "leftMm": -0.00004288640814351097,
+            "rightMm": 377.18691854571955
+          },
+          {
+            "key": 24.5,
+            "leftMm": -1.2502827936627798,
+            "rightMm": 361.8157100430879
+          }
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "feet": [
+      {
+        "side": "L",
+        "minMm": -4.536675190245205,
+        "at": 18.5,
+        "below": 705,
+        "contactShiftMm": 0,
+        "maxShiftMm": 0,
+        "maxDipIncreaseMm": 0
+      },
+      {
+        "side": "R",
+        "minMm": -15.95079869973616,
+        "at": 36,
+        "below": 729,
+        "contactShiftMm": 30.57993940638496,
+        "maxShiftMm": 30.57993940638496,
+        "maxDipIncreaseMm": 15.950341899491072
+      }
+    ],
+    "joints": [
+      {
+        "k": 0,
+        "angularRadSec": 18.6834820410364,
+        "velocityGapMmSec": 3793.945163773978,
+        "poses": [
+          {
+            "key": 35.5,
+            "leftMm": 294.89347437039055,
+            "rightMm": 5.181689062369411
+          },
+          {
+            "key": 36,
+            "leftMm": 310.6407039501611,
+            "rightMm": -15.95079869973616
+          },
+          {
+            "key": 0,
+            "leftMm": 310.6407113662372,
+            "rightMm": -15.950682910359602
+          },
+          {
+            "key": 0.5,
+            "leftMm": 324.57217619434607,
+            "rightMm": -11.342596928939505
+          }
+        ]
+      },
+      {
+        "k": 24,
+        "angularRadSec": 19.704031694149194,
+        "velocityGapMmSec": 7047.929486114015,
+        "poses": [
+          {
+            "key": 23.5,
+            "leftMm": -1.13681463161271,
+            "rightMm": 367.0543001882459
+          },
+          {
+            "key": 24,
+            "leftMm": -0.00004288640814351097,
+            "rightMm": 370.49373119894284
+          },
+          {
+            "key": 24.5,
+            "leftMm": -1.2502827936627798,
+            "rightMm": 358.6114068772537
+          }
+        ]
+      }
+    ]
+  },
+  "reasons": [
+    "deeper penetration",
+    "foot displacement over 1 mm",
+    "velocity gap increased"
+  ]
+}

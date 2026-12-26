@@ -1,0 +1,1266 @@
+{
+  "status": "PASS — review-only fit, source preservation and loader/animation checks",
+  "scope": "Review-only recovered Unit-K rig and local Blender VFX. No provider output, runtime swap or game integration claim.",
+  "threeRevision": "170",
+  "sourceCommit": "93ffdc323869203db23bee24d0dfbbc08af0c852",
+  "originalFiles": [
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+      "sha256": "ac1de09baa32cb07c7dc94ad4f6ca03213be8b963f78e0cfcb26fb71071143d8",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.blend",
+      "sha256": "0b7b9ba162997ce494dba579c5393cfe4a6a82edd1660816c04b672b20dea50f",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/Unit-K-MuzzleBurst.glb",
+      "sha256": "01f740b5a4f4788fe64dbb2faa38edf9f9c802f85ff6025e09b4330f9c50e371",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/ohmygame-inputs/vfx/Unit-K-DashWake.glb",
+      "sha256": "b06ad4173c30d351f4d5ed5be68e1fb7c0e8101385e8ad617c8d14c1569e04b8",
+      "unchangedFromHEAD": true
+    },
+    {
+      "path": "game/public/assets/prototype3d/kai.glb",
+      "sha256": "8696927f5364735513196b9fa1acff5de71bc731d720fb47ad895d5db768ec12",
+      "unchangedFromHEAD": true
+    }
+  ],
+  "rig": {
+    "file": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/rig-v1/Unit-K-Rig.glb",
+    "sha256": "ac1de09baa32cb07c7dc94ad4f6ca03213be8b963f78e0cfcb26fb71071143d8",
+    "rootNodes": [
+      "Unit-K"
+    ],
+    "joints": 13,
+    "skinnedMeshes": 6,
+    "bounds": {
+      "min": [
+        -0.51153857,
+        -2.9e-7,
+        -0.147
+      ],
+      "max": [
+        0.41499994,
+        1.79999999,
+        0.29622886
+      ],
+      "size": [
+        0.92653851,
+        1.80000028,
+        0.44322886
+      ]
+    },
+    "clips": [
+      {
+        "name": "Pose_Check",
+        "duration": 1.5,
+        "tracks": 39
+      }
+    ]
+  },
+  "aperture": {
+    "muzzlePosition": [
+      -0.41258828,
+      0.74952873,
+      0.20797115
+    ],
+    "elbowPosition": [
+      -0.3269999,
+      1.10900014,
+      -0.00599999
+    ],
+    "barrelDirection": [
+      -0.20044135,
+      -0.84185407,
+      0.50110377
+    ],
+    "muzzleLocalY": [
+      -0.20044149,
+      -0.84185418,
+      0.50110353
+    ],
+    "muzzleLocalZ": [
+      0.31265657,
+      -0.53970503,
+      -0.78164208
+    ],
+    "rimVertexCount": 32,
+    "maxRimPlaneErrorMeters": 2.6505107408869577e-7,
+    "recessBackMeters": -0.05399985643315669,
+    "requiredCorrection": "VFX glTF +Z maps to recovered socket local +Y; use local Rx(-pi/2) on an unanimated wrapper."
+  },
+  "candidates": [
+    {
+      "file": "/workspace/work/unit-k-vfx-fit/Unit-K-VFX-fit-study.glb",
+      "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f",
+      "rootNodes": [
+        "Unit-K"
+      ],
+      "joints": 13,
+      "skinnedMeshes": 6,
+      "bounds": {
+        "min": [
+          -0.5469022,
+          -7.9e-7,
+          -0.43399999
+        ],
+        "max": [
+          0.41499996,
+          1.8,
+          0.32762524
+        ],
+        "size": [
+          0.96190216,
+          1.80000078,
+          0.76162523
+        ]
+      },
+      "clips": [
+        {
+          "name": "DashWake",
+          "duration": 0.30000001,
+          "tracks": 1
+        },
+        {
+          "name": "Pose_Check",
+          "duration": 1.5,
+          "tracks": 39
+        },
+        {
+          "name": "MuzzleBurst",
+          "duration": 0.2,
+          "tracks": 1
+        }
+      ]
+    }
+  ],
+  "attachment": {
+    "muzzleWrapper": "Fit_MuzzleMount",
+    "dashWrapper": "Fit_DashFeet",
+    "muzzleSamples": [
+      {
+        "frame": 0,
+        "time": 0,
+        "muzzle": [
+          -0.41258841,
+          0.74952872,
+          0.207971
+        ],
+        "anchor": [
+          -0.4129893,
+          0.74784497,
+          0.20897323
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.5e-7
+      },
+      {
+        "frame": 1,
+        "time": 0.03333333,
+        "muzzle": [
+          -0.41259328,
+          0.75299335,
+          0.21605583
+        ],
+        "anchor": [
+          -0.41299324,
+          0.75132556,
+          0.21708477
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.6e-7
+      },
+      {
+        "frame": 2,
+        "time": 0.06666667,
+        "muzzle": [
+          -0.41261585,
+          0.7615236,
+          0.2346994
+        ],
+        "anchor": [
+          -0.41301368,
+          0.75989475,
+          0.23578971
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.2e-7
+      },
+      {
+        "frame": 3,
+        "time": 0.1,
+        "muzzle": [
+          -0.41266311,
+          0.77547286,
+          0.26206736
+        ],
+        "anchor": [
+          -0.41305777,
+          0.77390673,
+          0.26324705
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.1e-7
+      },
+      {
+        "frame": 4,
+        "time": 0.13333333,
+        "muzzle": [
+          -0.41273374,
+          0.79537977,
+          0.29608783
+        ],
+        "anchor": [
+          -0.41312435,
+          0.79390161,
+          0.29737727
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.1e-7
+      },
+      {
+        "frame": 5,
+        "time": 0.16666667,
+        "muzzle": [
+          -0.41281785,
+          0.82172032,
+          0.33450457
+        ],
+        "anchor": [
+          -0.41320362,
+          0.82035651,
+          0.33591573
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.9e-7
+      },
+      {
+        "frame": 6,
+        "time": 0.2,
+        "muzzle": [
+          -0.41291921,
+          0.85530271,
+          0.37559288
+        ],
+        "anchor": [
+          -0.41329942,
+          0.85408217,
+          0.37713104
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.8e-7
+      },
+      {
+        "frame": 7,
+        "time": 0.23333333,
+        "muzzle": [
+          -0.41298427,
+          0.89422027,
+          0.41511389
+        ],
+        "anchor": [
+          -0.4133584,
+          0.89316313,
+          0.41677
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.6e-7
+      },
+      {
+        "frame": 8,
+        "time": 0.26666667,
+        "muzzle": [
+          -0.41298467,
+          0.93735557,
+          0.45119243
+        ],
+        "anchor": [
+          -0.41335225,
+          0.9364769,
+          0.45295113
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.7e-7
+      },
+      {
+        "frame": 9,
+        "time": 0.3,
+        "muzzle": [
+          -0.41290571,
+          0.9831398,
+          0.4824054
+        ],
+        "anchor": [
+          -0.41326641,
+          0.98244804,
+          0.48424702
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.1e-7
+      },
+      {
+        "frame": 10,
+        "time": 0.33333333,
+        "muzzle": [
+          -0.41275095,
+          1.02966848,
+          0.5078775
+        ],
+        "anchor": [
+          -0.41310466,
+          1.02916436,
+          0.50978038
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.5e-7
+      },
+      {
+        "frame": 11,
+        "time": 0.36666667,
+        "muzzle": [
+          -0.41259863,
+          1.07290549,
+          0.5264349
+        ],
+        "anchor": [
+          -0.4129461,
+          1.07257388,
+          0.52837642
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 3e-7
+      },
+      {
+        "frame": 12,
+        "time": 0.4,
+        "muzzle": [
+          -0.41250094,
+          1.11132858,
+          0.53907483
+        ],
+        "anchor": [
+          -0.41284323,
+          1.11114886,
+          0.54103716
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.1e-7
+      },
+      {
+        "frame": 13,
+        "time": 0.43333333,
+        "muzzle": [
+          -0.41254927,
+          1.14303661,
+          0.54667919
+        ],
+        "anchor": [
+          -0.41288805,
+          1.14298134,
+          0.54864956
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.6e-7
+      },
+      {
+        "frame": 14,
+        "time": 0.46666667,
+        "muzzle": [
+          -0.41283971,
+          1.16631967,
+          0.55022378
+        ],
+        "anchor": [
+          -0.41317728,
+          1.16635543,
+          0.55219481
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.8e-7
+      },
+      {
+        "frame": 15,
+        "time": 0.5,
+        "muzzle": [
+          -0.41346369,
+          1.17964353,
+          0.55055444
+        ],
+        "anchor": [
+          -0.41380298,
+          1.17973157,
+          0.55252354
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.5e-7
+      },
+      {
+        "frame": 16,
+        "time": 0.53333333,
+        "muzzle": [
+          -0.41618157,
+          1.17786432,
+          0.54540981
+        ],
+        "anchor": [
+          -0.41653283,
+          1.17794914,
+          0.54737694
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.6e-7
+      },
+      {
+        "frame": 17,
+        "time": 0.56666667,
+        "muzzle": [
+          -0.42120087,
+          1.16600018,
+          0.53529917
+        ],
+        "anchor": [
+          -0.42157454,
+          1.16604636,
+          0.53726346
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.1e-7
+      },
+      {
+        "frame": 18,
+        "time": 0.6,
+        "muzzle": [
+          -0.42796854,
+          1.14533506,
+          0.52019826
+        ],
+        "anchor": [
+          -0.4283734,
+          1.14531096,
+          0.52215675
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.2e-7
+      },
+      {
+        "frame": 19,
+        "time": 0.63333333,
+        "muzzle": [
+          -0.43583714,
+          1.11731009,
+          0.49980221
+        ],
+        "anchor": [
+          -0.43628011,
+          1.11718805,
+          0.50174877
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.8e-7
+      },
+      {
+        "frame": 20,
+        "time": 0.66666667,
+        "muzzle": [
+          -0.44407883,
+          1.08351863,
+          0.47373617
+        ],
+        "anchor": [
+          -0.44456466,
+          1.08327537,
+          0.47566101
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2e-7
+      },
+      {
+        "frame": 21,
+        "time": 0.7,
+        "muzzle": [
+          -0.45198184,
+          1.0449019,
+          0.44120993
+        ],
+        "anchor": [
+          -0.45251327,
+          1.04451596,
+          0.44309907
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2e-7
+      },
+      {
+        "frame": 22,
+        "time": 0.73333333,
+        "muzzle": [
+          -0.45855248,
+          1.00559229,
+          0.40394485
+        ],
+        "anchor": [
+          -0.45912795,
+          1.00505648,
+          0.40578386
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.3e-7
+      },
+      {
+        "frame": 23,
+        "time": 0.76666667,
+        "muzzle": [
+          -0.46332206,
+          0.96743596,
+          0.36290375
+        ],
+        "anchor": [
+          -0.46393782,
+          0.96674961,
+          0.36467857
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.5e-7
+      },
+      {
+        "frame": 24,
+        "time": 0.8,
+        "muzzle": [
+          -0.46604018,
+          0.93202396,
+          0.31952166
+        ],
+        "anchor": [
+          -0.46669072,
+          0.9311926,
+          0.32122043
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.7e-7
+      },
+      {
+        "frame": 25,
+        "time": 0.83333333,
+        "muzzle": [
+          -0.46672425,
+          0.90059832,
+          0.27563419
+        ],
+        "anchor": [
+          -0.467403,
+          0.89963301,
+          0.27724902
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.1e-7
+      },
+      {
+        "frame": 26,
+        "time": 0.86666667,
+        "muzzle": [
+          -0.46577698,
+          0.875273,
+          0.23550989
+        ],
+        "anchor": [
+          -0.46647625,
+          0.87419522,
+          0.23704273
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.3e-7
+      },
+      {
+        "frame": 27,
+        "time": 0.9,
+        "muzzle": [
+          -0.46383587,
+          0.85563599,
+          0.2006147
+        ],
+        "anchor": [
+          -0.46454925,
+          0.85446748,
+          0.20207274
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.2e-7
+      },
+      {
+        "frame": 28,
+        "time": 0.93333333,
+        "muzzle": [
+          -0.46160263,
+          0.84152652,
+          0.17295721
+        ],
+        "anchor": [
+          -0.46232487,
+          0.84029044,
+          0.17435388
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.2e-7
+      },
+      {
+        "frame": 29,
+        "time": 0.96666667,
+        "muzzle": [
+          -0.45977327,
+          0.83273673,
+          0.1543806
+        ],
+        "anchor": [
+          -0.46050038,
+          0.83145732,
+          0.15573509
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.2e-7
+      },
+      {
+        "frame": 30,
+        "time": 1,
+        "muzzle": [
+          -0.45892166,
+          0.82919152,
+          0.14653179
+        ],
+        "anchor": [
+          -0.45965058,
+          0.82789435,
+          0.14786828
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.9e-7
+      },
+      {
+        "frame": 31,
+        "time": 1.03333333,
+        "muzzle": [
+          -0.45826767,
+          0.82793779,
+          0.14804219
+        ],
+        "anchor": [
+          -0.45899033,
+          0.82663421,
+          0.14937585
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.6e-7
+      },
+      {
+        "frame": 32,
+        "time": 1.06666667,
+        "muzzle": [
+          -0.45670071,
+          0.82483756,
+          0.15112924
+        ],
+        "anchor": [
+          -0.45740899,
+          0.82351817,
+          0.15245505
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.8e-7
+      },
+      {
+        "frame": 33,
+        "time": 1.1,
+        "muzzle": [
+          -0.45431363,
+          0.82015391,
+          0.1554866
+        ],
+        "anchor": [
+          -0.45500071,
+          0.81881075,
+          0.15679963
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.7e-7
+      },
+      {
+        "frame": 34,
+        "time": 1.13333333,
+        "muzzle": [
+          -0.45119954,
+          0.81416268,
+          0.16079001
+        ],
+        "anchor": [
+          -0.45185998,
+          0.81278929,
+          0.16208531
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.5e-7
+      },
+      {
+        "frame": 35,
+        "time": 1.16666667,
+        "muzzle": [
+          -0.44745949,
+          0.80714769,
+          0.16671793
+        ],
+        "anchor": [
+          -0.44808928,
+          0.80573917,
+          0.16799059
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.4e-7
+      },
+      {
+        "frame": 36,
+        "time": 1.2,
+        "muzzle": [
+          -0.44314194,
+          0.79927664,
+          0.17305697
+        ],
+        "anchor": [
+          -0.443738,
+          0.79782907,
+          0.17430174
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.9e-7
+      },
+      {
+        "frame": 37,
+        "time": 1.23333333,
+        "muzzle": [
+          -0.43857259,
+          0.79120147,
+          0.17928694
+        ],
+        "anchor": [
+          -0.43913473,
+          0.78971425,
+          0.18050036
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.6e-7
+      },
+      {
+        "frame": 38,
+        "time": 1.26666667,
+        "muzzle": [
+          -0.43389645,
+          0.78318785,
+          0.18521909
+        ],
+        "anchor": [
+          -0.43442567,
+          0.78166174,
+          0.18639854
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.5e-7
+      },
+      {
+        "frame": 39,
+        "time": 1.3,
+        "muzzle": [
+          -0.42926305,
+          0.77547998,
+          0.19070858
+        ],
+        "anchor": [
+          -0.42976137,
+          0.7739169,
+          0.19185254
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.7e-7
+      },
+      {
+        "frame": 40,
+        "time": 1.33333333,
+        "muzzle": [
+          -0.42482169,
+          0.76829758,
+          0.19565127
+        ],
+        "anchor": [
+          -0.42529195,
+          0.76670048,
+          0.19675957
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.9e-7
+      },
+      {
+        "frame": 41,
+        "time": 1.36666667,
+        "muzzle": [
+          -0.42091512,
+          0.76214721,
+          0.19978054
+        ],
+        "anchor": [
+          -0.42136197,
+          0.76052134,
+          0.20085621
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.6e-7
+      },
+      {
+        "frame": 42,
+        "time": 1.4,
+        "muzzle": [
+          -0.41761204,
+          0.75706219,
+          0.20312228
+        ],
+        "anchor": [
+          -0.41804001,
+          0.75541279,
+          0.20416944
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.3e-7
+      },
+      {
+        "frame": 43,
+        "time": 1.43333333,
+        "muzzle": [
+          -0.41504067,
+          0.75317554,
+          0.2056364
+        ],
+        "anchor": [
+          -0.41545454,
+          0.75150834,
+          0.20666079
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.1e-7
+      },
+      {
+        "frame": 44,
+        "time": 1.46666667,
+        "muzzle": [
+          -0.41332508,
+          0.75061782,
+          0.20727537
+        ],
+        "anchor": [
+          -0.41372982,
+          0.748939,
+          0.2082843
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 1.8e-7
+      },
+      {
+        "frame": 45,
+        "time": 1.5,
+        "muzzle": [
+          -0.41258841,
+          0.74952872,
+          0.207971
+        ],
+        "anchor": [
+          -0.4129893,
+          0.74784497,
+          0.20897323
+        ],
+        "directionDot": 1,
+        "clearanceMeters": 0.00200005,
+        "lateralErrorMeters": 0,
+        "sourcePositionErrorMeters": 2.5e-7
+      }
+    ],
+    "flashGeometry": {
+      "vertexCount": 220,
+      "minAheadMeters": 0.00966135,
+      "maxAheadMeters": 0.28546841
+    },
+    "dashGeometry": {
+      "peakTime": 0.06666666666666667,
+      "vertexCount": 288,
+      "bounds": {
+        "min": [
+          -0.31386684,
+          0.0599998,
+          -1.54999989
+        ],
+        "max": [
+          0.30866464,
+          0.37999979,
+          0.04
+        ]
+      },
+      "behindFraction": 0.83333333
+    }
+  },
+  "scaleSamples": [
+    {
+      "clip": "MuzzleBurst",
+      "time": 0,
+      "scale": [
+        0.66000003,
+        0.66000003,
+        0.43000001
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.01666667,
+      "scale": [
+        0.83000001,
+        0.83000001,
+        0.71499999
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.03333333,
+      "scale": [
+        0.99999999,
+        0.99999999,
+        0.99999998
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.05,
+      "scale": [
+        0.92000001,
+        0.92000001,
+        0.98500001
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.06666667,
+      "scale": [
+        0.84000001,
+        0.84000001,
+        0.97000001
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.08333333,
+      "scale": [
+        0.76000001,
+        0.76000001,
+        0.95500002
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.1,
+      "scale": [
+        0.68000001,
+        0.68000001,
+        0.94000002
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.11666667,
+      "scale": [
+        0.6,
+        0.6,
+        0.92500003
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.13333334,
+      "scale": [
+        0.52,
+        0.52,
+        0.91000003
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.15,
+      "scale": [
+        0.39000001,
+        0.39000001,
+        0.68250007
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.16666667,
+      "scale": [
+        0.26000001,
+        0.26000001,
+        0.45500005
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.18333334,
+      "scale": [
+        0.13,
+        0.13,
+        0.22750002
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "MuzzleBurst",
+      "time": 0.2,
+      "scale": [
+        0,
+        0,
+        0
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0,
+      "scale": [
+        0.64999998,
+        0.64999998,
+        0.28
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.025,
+      "scale": [
+        0.78124998,
+        0.78124998,
+        0.55
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.05,
+      "scale": [
+        0.91249999,
+        0.91249999,
+        0.81999999
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.075,
+      "scale": [
+        0.98833334,
+        0.96833334,
+        1.00833333
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.1,
+      "scale": [
+        0.95333334,
+        0.87333333,
+        1.03333334
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.125,
+      "scale": [
+        0.91833334,
+        0.77833333,
+        1.05833335
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.15000001,
+      "scale": [
+        0.88333334,
+        0.68333333,
+        1.08333335
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.17500001,
+      "scale": [
+        0.80625,
+        0.58125,
+        1.10250002
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.20000001,
+      "scale": [
+        0.645,
+        0.465,
+        1.11000001
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.22500001,
+      "scale": [
+        0.48375,
+        0.34875,
+        1.11750001
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.25000001,
+      "scale": [
+        0.3225,
+        0.2325,
+        1.125
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.27500001,
+      "scale": [
+        0.16125,
+        0.11625,
+        1.13249999
+      ],
+      "sourceScaleError": 0
+    },
+    {
+      "clip": "DashWake",
+      "time": 0.30000001,
+      "scale": [
+        0,
+        0,
+        1.13999999
+      ],
+      "sourceScaleError": 0
+    }
+  ],
+  "limitations": [
+    "No character Shoot or Dash animation was created",
+    "No Tripo generation or new rig",
+    "No runtime replacement or in-engine gameplay integration",
+    "Image/video review is separate from these numerical tests"
+  ]
+}

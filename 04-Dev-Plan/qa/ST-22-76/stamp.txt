@@ -1,0 +1,12 @@
+ST-22-76 standalone inspection camera — DRAFT final sourcefreeze
+Base:79582abda3b6587b998021101fed5fe0a5c09623
+Opened parent full-page captures: media/pc-helmet.png frame0/helmet-detail/zoom1; media/pc-cannon.png frame0/cannon-detail/zoom1; media/touch-back.png frame13/back-z-minus/zoom1.
+PC1280x800 / emulatedPixel7 landscape915x412CSS withscroll. Only finite camera/layout observation, not art/runtime/human/G1 acceptance.
+da1f53238e511fb582e40146274748e159449d20215e47c5c06b98669251e34d  05-Assets/prototype-3d/review/kai-unit-k/bridge-inspection-room/app.mjs
+4201d5cf51c136c49dfd7fc3ab94b501a24ce588a7d19e79af58581c33d66fbb  05-Assets/prototype-3d/review/kai-unit-k/bridge-inspection-room/inspection-views.json
+a1ffaa1779cb02d1b22ee3ca49329fa82bf9259d8417123cdce583a0508183c6  05-Assets/prototype-3d/review/kai-unit-k/bridge-inspection-room/index.html
+3f49298e261fb9b61ca3290b516bbef81ca161877a7d413ada6b2e1508f8ac87  05-Assets/prototype-3d/review/kai-unit-k/bridge-inspection-room/style.css
+d81e4ce9906aed7dd744b19385f5f09bed9421f19af67eb58874c09236213a94  05-Assets/prototype-3d/review/kai-unit-k/bridge-inspection-room/build-review-room.mjs
+7847950bcad3ff08d908bc07783ceb443e6f5664867f8ae6a5036156f8d3844e  05-Assets/prototype-3d/review/kai-unit-k/bridge-inspection-room/serve-review-room.mjs
+25da199213a03edcd0eabb6ae22edb8ef415c1138d9ba25f89ae23e9b16b934d  04-Dev-Plan/qa/ST-22-76/capture-room.mjs
+Build input pins:build/build-manifest.json; actualsite hashes:build/site-files.json.

@@ -1,0 +1,110 @@
+{
+  "duration": 0.6000000238418579,
+  "dt": 0.016666666666666666,
+  "runSpeed": 4.65,
+  "settings": {
+    "yawDeg": 27,
+    "height": 7.3,
+    "distance": 9.5,
+    "fovDeg": 46,
+    "lookHeight": 0.55,
+    "lookAhead": 1.7,
+    "follow": 7
+  },
+  "width": 1280,
+  "height": 720,
+  "vertices": 302,
+  "aligned": {
+    "changed": 6,
+    "peakFootPx": 6.827924763946102e-7,
+    "peakTimingPx": 1.5624910692578413e-10,
+    "metrics": {
+      "8": {
+        "wraps": 5,
+        "peakStepPx": 8.374401666614464,
+        "peakWrapStepPx": 5.6417550104001535,
+        "peakWrapChangePx": 0.3238255197393279
+      },
+      "16": {
+        "wraps": 5,
+        "peakStepPx": 8.374401666614464,
+        "peakWrapStepPx": 5.641755010361632,
+        "peakWrapChangePx": 0.32382551976851254
+      },
+      "raw": {
+        "wraps": 5,
+        "peakStepPx": 8.342223270191178,
+        "peakWrapStepPx": 5.6415852223677385,
+        "peakWrapChangePx": 0.32380322976232523
+      },
+      "old": {
+        "wraps": 5,
+        "peakStepPx": 8.374401666614464,
+        "peakWrapStepPx": 5.641754674040502,
+        "peakWrapChangePx": 0.3238257745737722
+      }
+    }
+  },
+  "offset1ms": {
+    "changed": 6,
+    "peakFootPx": 0.000859115690794374,
+    "peakTimingPx": 0,
+    "metrics": {
+      "8": {
+        "wraps": 5,
+        "peakStepPx": 8.403460234417988,
+        "peakWrapStepPx": 4.769669234604147,
+        "peakWrapChangePx": 1.663353220278495
+      },
+      "16": {
+        "wraps": 5,
+        "peakStepPx": 8.403460234417988,
+        "peakWrapStepPx": 4.769669234604147,
+        "peakWrapChangePx": 1.663353220278495
+      },
+      "raw": {
+        "wraps": 5,
+        "peakStepPx": 8.373892518385201,
+        "peakWrapStepPx": 4.7851755852880835,
+        "peakWrapChangePx": 1.7244537940413454
+      },
+      "old": {
+        "wraps": 5,
+        "peakStepPx": 8.403460234417988,
+        "peakWrapStepPx": 4.770511024657695,
+        "peakWrapChangePx": 1.6623833776047836
+      }
+    }
+  },
+  "before1ms": {
+    "changed": 5,
+    "peakFootPx": 0.0007948230899103394,
+    "peakTimingPx": 0.000790141078453428,
+    "metrics": {
+      "8": {
+        "wraps": 5,
+        "peakStepPx": 8.313238339016465,
+        "peakWrapStepPx": 5.57222287518945,
+        "peakWrapChangePx": 0.3233573109556508
+      },
+      "16": {
+        "wraps": 5,
+        "peakStepPx": 8.313238339016465,
+        "peakWrapStepPx": 5.5714427007890315,
+        "peakWrapChangePx": 0.3240967090493071
+      },
+      "raw": {
+        "wraps": 5,
+        "peakStepPx": 8.27303984669181,
+        "peakWrapStepPx": 5.5715571301873235,
+        "peakWrapChangePx": 0.2974544636749607
+      },
+      "old": {
+        "wraps": 5,
+        "peakStepPx": 8.313238339016465,
+        "peakWrapStepPx": 5.571438077546429,
+        "peakWrapChangePx": 0.3241010755940548
+      }
+    }
+  }
+}

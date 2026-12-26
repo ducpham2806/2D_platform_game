@@ -1,0 +1,113 @@
+{
+  "status": "PASS_PARENT_REPRODUCTION",
+  "checks": [
+    {
+      "runner": "core",
+      "status": "PASS_WITH_LIMITS",
+      "groups": 9,
+      "sameSemanticFields": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "c0c8852af66cc976b72e05cc4349eef7ea110b05c4dc83541d822af145155f09",
+      "parentReportSha256": "c0c8852af66cc976b72e05cc4349eef7ea110b05c4dc83541d822af145155f09"
+    },
+    {
+      "runner": "media",
+      "status": "PASS_WITH_LIMITS",
+      "groups": 4,
+      "sameSemanticFields": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "5658bbbfc7a6a4bfa324ee6eabb5fe3d01d9b62895789cd405c59f94a3533c11",
+      "parentReportSha256": "5658bbbfc7a6a4bfa324ee6eabb5fe3d01d9b62895789cd405c59f94a3533c11"
+    },
+    {
+      "runner": "sessions",
+      "status": "PASS_WITH_LIMITS",
+      "groups": 10,
+      "sameSemanticFields": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "d20bd1cdccdd3f1feef5ab98081baf9d83bf1ec9de602e01b3e5f7efe725e846",
+      "parentReportSha256": "d20bd1cdccdd3f1feef5ab98081baf9d83bf1ec9de602e01b3e5f7efe725e846"
+    },
+    {
+      "runner": "render",
+      "status": "PASS_WITH_LIMITS",
+      "groups": 3,
+      "sameSemanticFields": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "643d519286bed7a205923020b77a772ffeff074b34ad4bbcfad5cc42a08fb9ba",
+      "parentReportSha256": "643d519286bed7a205923020b77a772ffeff074b34ad4bbcfad5cc42a08fb9ba"
+    },
+    {
+      "runner": "cli",
+      "status": "PASS",
+      "groups": 1,
+      "sameSemanticFields": true,
+      "reportByteIdentical": true,
+      "reviewerReportSha256": "21c51d844cb0229fdaa1f1a94f882437a7198f2e9e60a789b0ceaa745a981b61",
+      "parentReportSha256": "21c51d844cb0229fdaa1f1a94f882437a7198f2e9e60a789b0ceaa745a981b61"
+    }
+  ],
+  "execution": [
+    {
+      "runner": "core",
+      "command": [
+        "python3",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-74/reviewer/review_core.py",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study",
+        "/workspace/work/unit-k-short74-review-parent/core"
+      ],
+      "exitCode": 0,
+      "seconds": 5.814
+    },
+    {
+      "runner": "media",
+      "command": [
+        "python3",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-74/reviewer/review_media.py",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study",
+        "/workspace/work/unit-k-short74-review-parent/media"
+      ],
+      "exitCode": 0,
+      "seconds": 4.267
+    },
+    {
+      "runner": "sessions",
+      "command": [
+        "node",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-74/reviewer/probe_sessions.mjs",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study",
+        "/workspace/work/unit-k-short74-review-parent/sessions"
+      ],
+      "exitCode": 0,
+      "seconds": 0.173
+    },
+    {
+      "runner": "render",
+      "command": [
+        "node",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-74/reviewer/probe_render.mjs",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study",
+        "/workspace/work/unit-k-short74-review-parent/render"
+      ],
+      "exitCode": 0,
+      "seconds": 4.819
+    },
+    {
+      "runner": "cli",
+      "command": [
+        "node",
+        "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-74/reviewer/reproduce_cli.mjs",
+        "/workspace/work/2D_platform_game",
+        "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study",
+        "/workspace/work/unit-k-short74-review-parent/cli"
+      ],
+      "exitCode": 0,
+      "seconds": 4.155
+    }
+  ],
+  "scope": "Five exact vendored reviewer runners replayed against pinned source. Parent is Orchestrator, not a second independent reviewer."
+}

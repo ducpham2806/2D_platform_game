@@ -1,0 +1,1490 @@
+{
+  "baseCommit": "32bfe1c852cc42f5da10791691b3001a925258a3",
+  "files": [
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/README.md",
+      "sha256": "c8a66cd276176dc7f84ae53f64b96858bab5e6539897c90707efa247193c6164"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/SHA256SUMS",
+      "sha256": "ef5e2ab8820f93f855d07bdc7a28708b4a397b4d696a81d4bca3ff45f83b5093"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/core-audit.json",
+      "sha256": "d5df255bb6740f677a10e48bdde5bef8fddef7234f8b802c618e526fb1ab2c9b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/game-checks.json",
+      "sha256": "5c0235485085abe90850fb72c58766ff278d2abe404c1964ac7f6632cd460558"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/helper-change.diff",
+      "sha256": "896cc459a4d9a78b88a201e259438259d86cf5acc77f1207002b735c53d61746"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media-audit.json",
+      "sha256": "bea931549647fc3b37e7ce284737024b808181ef3000e65656e4bb725208b0c4"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-cut.png",
+      "sha256": "909f8421ebea11bdea9c44e3c423d649e6d3951ff383b4f7528d82d85b0168a8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-disposed.png",
+      "sha256": "98942e07648128152369483d551e55e20949b9d705de94292b2a0e9ea9c176d7"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-paused-carry.png",
+      "sha256": "34304a477d6a6a635edae1fba1f48a002d6d3e806b9ee9cc9c8cc3e1e2c7dec2"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-post-bridge.png",
+      "sha256": "4d41fec6e843bae154a9c6c732ecbb316db6327ec85fedc0a7d253d7a144ee83"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/pc-retry.png",
+      "sha256": "5c1cba34302237f49d19bfc5e1372cf1e5a92c9f102611f3b04ffad523058888"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/render-report.json",
+      "sha256": "1a143463261cb0e6001a33b29076645dc6614e39a994cafcc47cd102b4a66801"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/single-rig-preview.mp4",
+      "sha256": "884d1a6a5a81d72212b9559cc85abf0ab05baeef5dcc150d227c6b334d70100d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/touch-cut.png",
+      "sha256": "6ce08bac4e6dc716446841745aa0dbb1452f41995b55ed7a8b2acf6f02b84b16"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/candidate/touch-retry.png",
+      "sha256": "7e25d74a7fdac5a2202384cb763dc9028d4be8aa75faa30d4fa9eab42948bd5d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/compare.mp4",
+      "sha256": "dbd34cf99c9972ac592f861e190c5298d20378f8c9f4d569b54ec6aeec4c0968"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/pc-cut.png",
+      "sha256": "d23fc99c78db11e4ccc60d278313f1efe20f3f41d8f96297fa9b7693bf197f1b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/pc-post-bridge.png",
+      "sha256": "0af3e7c78e902ada7074fe34ddcd1a20b311b9ab3389a54a97a0f5ac945a9512"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/render-report.json",
+      "sha256": "3ffc005c448855b16dfc1c0f2195a5aeaafdc8e91c96691ebc0c281666425e05"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/media/control/single-rig-preview.mp4",
+      "sha256": "6f2794074e5dd20577e8b2fbd625a358e3a0132c776e17006a5ca949db0916c8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/protected-files.json",
+      "sha256": "b0b431c96c025d84bac15d49cda39d8ed985500ab021d89962a0fc2a71379473"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/provider-status.json",
+      "sha256": "7265f8676d1faaf6691086b0974fca37e5a40382d7332152588d011eebe453c3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/render-pose-carry.mjs",
+      "sha256": "f14ec0926171ca657cd2339157d1bbe341ad3e772d5b2d59dbdcc9c6c7055176"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/review-scope.json",
+      "sha256": "9aba0af49755e6e0f0d180c28c520ab0992a956cad90935d74355c0ed700afc4"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/review-status.json",
+      "sha256": "b27a2113772816dc06a6099d14d7b4e36f3d5bd0492a912067d148df3fc359f4"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/stamp.txt",
+      "sha256": "e78ecb4c61500b5a6734ef7255dbbd7d14293e855b78e66b40dcfd4a37a67544"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/studio-check.txt",
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-67/verify-media.mjs",
+      "sha256": "0db6e31fefc85d5fe00da8121f50f86d9e5d061a835d46f451b23a9ae94cdb58"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/README.md",
+      "sha256": "35140883d5ba3d5cbc79c95387bd4d14c617b2ed5b50cc6db1738aa0381b4ec5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/SHA256SUMS",
+      "sha256": "66e1e9d1493df26e25e6ecc63f9d266d2cf75c95b3e4a364c1e15ed65da42792"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/docs-check.txt",
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/game-checks.json",
+      "sha256": "0072af0e5c304c556848c845c7caac8e9208faa54709f7d168bfd7dffacbf53e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/parent-reproduction.json",
+      "sha256": "5654e4d6401966a2d7fe2c0d2ec8d9e24a81aa9182c6c94207f9b3605ad0a488"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/protected-files.json",
+      "sha256": "323027bfe9059eb7e9ade913490e78718c94af75f915d91efffeb6a5f18148ce"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/provider-status.json",
+      "sha256": "7dc36f690032fcf2f929f37b20b59c5e87552d796339f49fd6cd628280f28f5a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/review-scope.json",
+      "sha256": "1ba80269367b564e3b6ee5c7775ed876d4d4355dae22b59b87859a6917fa1a95"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/reviewer/DELIVERABLES.json",
+      "sha256": "5aa040ab3964a2ec7d5982a779876e3a53f5720582992e08c612478c3477bdbd"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/reviewer/SHA256SUMS",
+      "sha256": "8be198d3006018e8f257f0b4089334f3be6033c5182270b156a725aa5f3ade35"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/reviewer/core-report.json",
+      "sha256": "f00fb4af2b0f1350bcc1881961920f05ba7a7051189a9157215c1647ccc32d19"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/reviewer/media-report.json",
+      "sha256": "8b599307be80f70a27b1606f528cd41bec63bd1a051f108539a9e59206934d4b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/reviewer/review-core.mjs",
+      "sha256": "ec80d0f2326406780b6c049633cb4155b9e959ec5f9ebc80d1fad7253f194706"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/reviewer/review-media.mjs",
+      "sha256": "8c88024f17b50e1c9db815dae2c7efb94eca1ffddea1226602b909b3dc0c98f6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/reviewer/review.md",
+      "sha256": "32310c61034847312f0becd3d35eb951987eba96c47d7b82be3a4abc41bd3572"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/stamp.txt",
+      "sha256": "35647fb77660c79c1de84aef499fa2e9b0ce26531e2c432369a129f7818af96c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-68/studio-check.txt",
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/README.md",
+      "sha256": "1caa2e3880d5f7f0b033f4dadb6040e3c067b71d779ae72498d8d9837f85b08d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/SHA256SUMS",
+      "sha256": "54b26d223b5c97f7146ae6db5078a6419addf28460438e4679072d0a9bf6cc12"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/docs-check.txt",
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/game-checks.json",
+      "sha256": "81a252005b04c61d055fa645a5a456186cb3b97b4544b105fc0451d3a702f938"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/parent-reproduction.json",
+      "sha256": "7ac10ddf661fe306657fb8f80bfe5c65871cc335f41cddc481ea548a7b119350"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/plot-velocity.py",
+      "sha256": "205c50ad7181c937079acc048d662e9355b7ba7c68d1783e4062645eef645f1e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/arm-rate-gaps.png",
+      "sha256": "61d3a03e875d76252d6ce40387b6547f1669639edcb7a813cc5aa6e3601b2fb1"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/arm-rate-gaps.svg",
+      "sha256": "21ddfa02afb2566ee725d067a3c2793aaba05cf40071b55510179aa80d7b2d0f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/muzzle-convergence.png",
+      "sha256": "a42bf4a1c5d525ba64a73f8a94328db644f92d8e75f91c46b36ebe8b60f47f9c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/muzzle-convergence.svg",
+      "sha256": "e113182915474c4c488feadc794f60f1473c801edf67066ddd796e5e8bf7bf00"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/plot-manifest.json",
+      "sha256": "325ca389cf6ceed415b9596a6b2c65405fa96c61128df611d22c2768b2e0353b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/raw-branch-stencil.png",
+      "sha256": "41da8516a5f0d42f9e58a881670f6ec9e390a32ee5ffcf5ca9925e5281716a53"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/plots/raw-branch-stencil.svg",
+      "sha256": "00909a2e497f9764b7ada848fd74d35d0b7d94ad592abf175781b1f386e97ad8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/protected-files.json",
+      "sha256": "4f4aeec5574bc0ebdcee6af0a747a2b1941a1f35f681dd4ad52f6a69a744e84a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/provider-status.json",
+      "sha256": "d4e12d67b5a6552dbb6dba0817252e9e66849f937996fdf3e2feb20087cf07e5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/review-scope.json",
+      "sha256": "e02206c48b4e1ee8da8fbfef1dee3f28aad7f4948b420d5471f143e353064e8b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/reviewer/DELIVERABLES.json",
+      "sha256": "a7592709bbcb8b21105f484d89cd17e4b147e4cb67ffdf917227f4355fc0bb5f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/reviewer/SHA256SUMS",
+      "sha256": "dcaa87044c41dabb39f22e12cc4e49fef1f6040b368fa59edc5c37f919da6bc1"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/reviewer/review-report.json",
+      "sha256": "4b1c53e19cad5d13809bd46ef46950d957a9fb66ac83bc24e8a73ff11a0fbe45"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/reviewer/review-velocity.mjs",
+      "sha256": "7d59b60a79ba30c020181f769d3c6317b6589ed18a7352c2bcd41a2b438508b0"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/reviewer/review.md",
+      "sha256": "2a89d7cfaa94b28cfee2d3f0586dfef38eda4364cbd22262091628f93b3ae75e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/stamp.txt",
+      "sha256": "a46d0e28c68f4753d1d45db449a6660cde81066046ce7f715fa31afe9f6084a6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-69/studio-check.txt",
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/README.md",
+      "sha256": "9c8650a9582b1dba6cde2dacf41e71de1f51f3bee0039754d1fe5b8880aec2fa"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/SHA256SUMS",
+      "sha256": "b8e0a1b9fd42267df3608b3d4308d9378d825686cedc0ba71ba1c806b09f350b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/docs-check.txt",
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/game-checks.json",
+      "sha256": "fa5531f53bb0150cc11b9f96acb710d6409265d79d7166f6c70ac053afff19a1"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/pc-cut.png",
+      "sha256": "31898225342cafda0cc6812c95acee35dbc41553bd7b3cebc457368f48b6e867"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/pc-disposed.png",
+      "sha256": "c65191f2dace8d256b305898d2c3b6152d2d40da179378c416073e9c688b9b9c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/pc-early-carry.png",
+      "sha256": "044b363bcb219f9348527c6f2c63f96e550d7c4539a45bfd1313465f32c7a87e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/pc-paused-carry.png",
+      "sha256": "7476a14a5ea2e821234e7ada252826c6c017e898317e8a385e8d50996ec98eb0"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/pc-post-bridge.png",
+      "sha256": "f4922e5b35255237c38bc344ff3a90724744420fe478345c78f6c49e9ba023ca"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/pc-retry.png",
+      "sha256": "105273ea2fa80208abcfc60bebfc5ea9b6ee3f268625e33ea2ef1f8f703b7de0"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/render-report.json",
+      "sha256": "df64a143967eab3afd1d6da7daa7717a91979d718ea7454efe1c63377f95de40"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/single-rig-preview.mp4",
+      "sha256": "e9dd948428cf2b0184c51d777082841b7276cf85b2416dcf1cf7101fb7f7b3b9"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/touch-cut.png",
+      "sha256": "1b700994062fcc663d8a5bfa0a5b183b845c9fbb174de1489515fd556136d5d0"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/candidate/touch-retry.png",
+      "sha256": "d4207dbfd024a74a5a44121d3f8ea3a8da0257e9b5dd0b34b09e1acc2d2a276f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/compare.mp4",
+      "sha256": "87462e4bb0f6661ae766dbd123551ccac03cdb276a65f90c99492d5acbec1ce1"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/control/pc-cut.png",
+      "sha256": "2a77d7021b64d064915ad32d9928959e0ceb21af65d28ca442dece51b1f6e0b3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/control/pc-early-carry.png",
+      "sha256": "a1528cb787ef0f89bbce54897806a6f9e70d0170a179c3c4141dbfe5cf157b2e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/control/render-report.json",
+      "sha256": "1795aa83b6760c15e0112399dd095f16752490008a9db8f185d4dfda3bb495c0"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/media/control/single-rig-preview.mp4",
+      "sha256": "dbd22e9b55b7e89a9a13cc5198cd0990d42324d7c4463cae7a827bcedcd58fd5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/parent-media-audit.json",
+      "sha256": "b78312c9dadb1443db847057760c5af18f0115d9fe108e5f71f50b40c41c45bf"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/parent-reproduction.json",
+      "sha256": "66d2fa0b3063513dbeb87d1e8ccc36ed392b8c780bfe0e5648944672d315183c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/plot-comparison.py",
+      "sha256": "cd87493aad5a1c607c983acc0fbeec55d2aa5cfdcc02e8a992baa051dc961504"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/plots/plot-manifest.json",
+      "sha256": "fd53b0ad9158adeeee819b77a0fa9d13424c34b3412b6b7c069e23c2939adc77"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/plots/velocity-versus-trajectory.png",
+      "sha256": "e18892fd73fbb770a0403d7d8d208ef389215e0d6be7a138a6a2c50431b56a41"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/plots/velocity-versus-trajectory.svg",
+      "sha256": "455fc6e6cc6748377886ad00ea55f31ec5b26dd18d74504e2a9ccd8d548d33c6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/protected-files.json",
+      "sha256": "82ecd69f91749dea796278a9df0b49e1ff4fcb0427ac3f29482080b28e8377ca"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/provider-status.json",
+      "sha256": "1fd5b6d1a4d1c852ab223eb6932a03e73817344efebf37368e03c1534695aede"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/render-velocity-carry.mjs",
+      "sha256": "bac7a02d29c7330714b61d94fbce1abb2708d8bf50544acb53b10733f593132f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/review-scope.json",
+      "sha256": "ae2cd78994c7bfb35bcbba356d537a682df4a2831d17ea5032187ab0131d43a7"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/reviewer/DELIVERABLES.json",
+      "sha256": "9f74baeac936a01e10421278d80ba1921b6196edae893b50b27e7d6dc94b459d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/reviewer/SHA256SUMS",
+      "sha256": "3e975d5916dd4fff88e36022be095b5c72ecd6dbb7266a2bcd1ba80ad53a4c9c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/reviewer/core-report.json",
+      "sha256": "6ba80862a97a6a1da712cc6197c910a15d0afb46055aa389bd7319d022e8f461"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/reviewer/media-report.json",
+      "sha256": "2c9f3dec9a4b5d9fbe7cb22e43c8b3fa9fb4533c887c5d2acd29bafc07e477df"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/reviewer/review-core.mjs",
+      "sha256": "352f9263adc2e28b14ff0627e3bf0aa7f09a025df94d169c8cb318541cee57d7"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/reviewer/review-media.mjs",
+      "sha256": "fc26ea91a5ac78c5aa1c160006d1cf02248d333262c85b8f4705b5b9bc98e079"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/reviewer/review.md",
+      "sha256": "dad5ef2d3c1c33650c01b523a7d91fa0b8556731b175fc2c7372c4415f5ee0cd"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/stamp.txt",
+      "sha256": "d668321e981376c3f1d445aa854e0285ad6ee28baa57d19f2e26885ec653e9d7"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/studio-check.txt",
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-70/verify-media.mjs",
+      "sha256": "926fa19b3c96a606cb81ffb9349ff746fad78c39e20768cc017f56eac422f47a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/README.md",
+      "sha256": "dc70073750ad9ca7dffd63894c5d03048dccb64046dbe5767022d152defd4658"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/SHA256SUMS",
+      "sha256": "daabfde04804a13dd0f49ff7cb79578d576ff501623386acc10c557eb4fec79b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/canvas-append.json",
+      "sha256": "9a88c79d64c1360444ef938186e460aa4b5ba5049b831e50d66ae4af89d7b185"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/checks/assets-check.txt",
+      "sha256": "ca4622313af926a7e071e5933e3c7784e79e2c5f7f97e4da1b27beff086f8a25"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/checks/build.txt",
+      "sha256": "e6339cfdecd93b236d7f0ae5db5d5480f2f7b291e25ae4c2c28fdbe2f46847c8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/checks/format-check.txt",
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/checks/lint.txt",
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/checks/report.json",
+      "sha256": "6292ea5ecf178f5251b79658bfd2556374b8e9a849b550cb511c208f52af121c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/checks/test.txt",
+      "sha256": "8389454615a77008e4d1a2f747e3b3917d9cfb0c44145e31869373d1d73446c4"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/docs-check.txt",
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/final-format-check.txt",
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/game-checks.json",
+      "sha256": "6292ea5ecf178f5251b79658bfd2556374b8e9a849b550cb511c208f52af121c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/parent-verification.json",
+      "sha256": "00215943d30bb7927696b411677bcf61bb51ebd8738a3f05bea0b2b9a734e875"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plot-aim-cue.py",
+      "sha256": "7a4f95e4a9b6571e5d4c593735c1ef81408fe93c365e9ab24aff762bfad1caaf"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plot-reproduction.json",
+      "sha256": "96675414626f4b37eea9e12b9c04617129a61eeba4427103e0d8ef41174a971a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.png",
+      "sha256": "27116109e27066a3b4241c4aeaf4c79e282706444fbbd15da483f388e8fea52f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/angle-and-cue.svg",
+      "sha256": "1621333683c6caa92997c49f4cf280420726d26cedfd2cbe85f3ce495cd5745f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.png",
+      "sha256": "38629171b7e49dbe3b72695a8399f7b78bf609328b9d85edd2b4543c1d48cf80"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/guide-witnesses.svg",
+      "sha256": "1fbfb26f6fd3f299b15714f5108e034870aac812e9fc1de4369fce5d911ce7f1"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/plots/plot-manifest.json",
+      "sha256": "be7514c71619a4c8fee1510dd7d2186e4384a960f51983eefbd23950cc52cbbf"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/protected-files.json",
+      "sha256": "64171fbc89b304663ca30419f2414077a5526a1d83123f89546cf97c485330dd"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/provider-status.json",
+      "sha256": "80f4c148cf6b7eec9fe7b3b365729973ffdd6278134447674031c54f80a25aba"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/review-scope.json",
+      "sha256": "196dec18530d2e4d54b1dbb051d3f81a0dc72f17ef5a29a9ab4528151f6bd5c6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/review-status.json",
+      "sha256": "31d3a296baef28d6224c8865d2f71cb3e24f211009a44d7bfc081279918936fa"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/self-review.md",
+      "sha256": "7394967e2d61de44f45f7b8ed62586129f5726657b0c4402d29299fa8e99ff1f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/stamp.txt",
+      "sha256": "0235028a59fb5a7e3243ffef4c23df434705db8101863346a884642ede5f0017"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/studio-check.txt",
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/validation-summary.json",
+      "sha256": "c90c60f4872770b1a850bb8b77206ec1bc6c6660824029120731349394dbbbf5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-71/verify-study.mjs",
+      "sha256": "bc292ce5be61bfb10c66171cb2482df8cc0033dd86b1ea978527690661516538"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/README.md",
+      "sha256": "0849e9f266d471d246a279150775f1de6dd4c2c480ffdfb1c2d928015bbea4c8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/SHA256SUMS",
+      "sha256": "b4d163c1531c68f8f6d88e100837196e6e2614aee9454b54d4bb0dd3b0498910"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/audit-media.py",
+      "sha256": "489f082359c9727cf70fb09dcf9eb69121736accd606f5f9af0bbeda053fac76"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/canvas-append.json",
+      "sha256": "5773d3cb2ebb7ad27bfdd0640b5bf1df35c27d3d4b05dfd191f364d960a2b05b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/capture-retention.json",
+      "sha256": "6bcbfe3f794671c50cb1d7d8166f508efe4cbcb98550e93f1da8f7976f341b76"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/checks/assets-check.txt",
+      "sha256": "ca4622313af926a7e071e5933e3c7784e79e2c5f7f97e4da1b27beff086f8a25"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/checks/build.txt",
+      "sha256": "942475388ecac6bb6cab4ebb023f39a7098a52c69cde19b8e91fd2efcad2e836"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/checks/format-check.txt",
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/checks/lint.txt",
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/checks/test.txt",
+      "sha256": "e7ca7b680fb08ad657a07309c49af588e9a963574d33fe19dd42729971d52cfe"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/docs-check.txt",
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/final-format-check.txt",
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/game-checks.json",
+      "sha256": "b555d2053fde8e825ede175e8db551e47c54d9ca6afcd151278245761a9d3956"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/handoff.json",
+      "sha256": "3e473d894d392bc396b6d84a03bee102e68a511569e8d2901616487b2a9bb627"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/manifest.json",
+      "sha256": "b199da097de568aa53c39bc76aa89871a87e49b864200e9185e9ec8129be37b3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media-audit.json",
+      "sha256": "38e6f0306a75064f80d049ef677b46a0f1b4e81e17f5a012d512250f9938c6a3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-cut.png",
+      "sha256": "8d0b8d3f71acaa90419e8e295e4863d692033cb592ea125bc7cf154db755dff3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-disposed.png",
+      "sha256": "6773fa3f405f8a2e658f169bc0abd2548ea5ddf67556fda13bb52e3b96678d6a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-early-carry.png",
+      "sha256": "40fdc70e5aa2f62a0d06d901b670464a69fb9bcab2f1700de921bc0b7b604615"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-paused-carry.png",
+      "sha256": "100a4bbd9556d3f1e6ee29b235965c8ff0d09ea77165a12516c7df3f621d3aec"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-post-bridge.png",
+      "sha256": "1d9398d5847d59256a2de9093fd645e163872661103bc1370460be5caca607a5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/pc-retry.png",
+      "sha256": "53270140fcd067d230a8a8b286057eac83bad17cb42e448d293b550187092cd8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/render-report.json.gz",
+      "sha256": "fb4beb941370f20296f6861567dd7bc47660f2933e72b8fe7c253d6dcb68ec36"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/single-rig-preview.mp4",
+      "sha256": "92854d43d60d82217a91d661c260bcd4646df816bc86350f16701eabd5b9c7a9"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-cut.png",
+      "sha256": "6ba1a20119418b1bdfb6993b905c4448a83375741974b6c54097409623ce80f8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/candidate/touch-retry.png",
+      "sha256": "2077180c37c3ece2cc59c7e2519e8644d728ee95d0edabd4797b5ba64144c15c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/compare-cut.png",
+      "sha256": "82bb80141f1517788576392ddfcd5c71d16f9b98bf3601c73fa4519a6754ec4b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/compare.mp4",
+      "sha256": "c7ce11728a7e1cc8320aefc1fcc87547162b3628a4eceb972d16a79f9483c95a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/control/pc-cut.png",
+      "sha256": "0a9d98fd8ae389dc6a711556f5f6f9e96ac04b29988ab795f2827a6969019471"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/control/pc-early-carry.png",
+      "sha256": "5f9fa76c11feb455d54ef4deb6dc0e609ef1327a0687fc30a045a55fd2114c37"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/control/render-report.json.gz",
+      "sha256": "b599b073a7f498f82f89a197b5ce824d6abec1b225f1aba2f79aa9388429f49a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/media/control/single-rig-preview.mp4",
+      "sha256": "1b023c6e5b40f473d37d1217deabab42ca8c9cb1f5b236b65ea11d55949fb8e5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/parent-reproduction.json",
+      "sha256": "e640602945810d16d76fa7184f6c8a68355f472b5281f0d41d8ddb8e1fb327ba"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/protected-files.json",
+      "sha256": "22f5d51cf44d5cc8a114863496f566a5882ab5bd0b4bbb938cfcead4bdc7d712"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/provider-status.json",
+      "sha256": "7add197cbcf8357d82e760a4c57f843a55e958315f8210fa37b349e9934deddf"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/raw-schema.md",
+      "sha256": "50e601d6866f84af2a48ee2812f301b64c343e5fdb39559fca7de9757fe30e03"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/render-aim-guide.mjs",
+      "sha256": "bc5be9c7f491a7ca5d9eb181be1a2c45aa6e13b0d6b5265fa944909cb1b13b2d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/review-scope.json",
+      "sha256": "306bc7169c3ac817bac049d37944241050af2f881c4fd27e7e0cf88cea671224"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/review-status.json",
+      "sha256": "e90b2f4be8ee258b35b85ccde0640ca212401635e5bd3b7814ed68ff49ab296a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/self-review.md",
+      "sha256": "55fcb92244c2e580af34cb8e793441a8f103a8ad1c98ace2fc7d116905fc55f1"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/stamp.txt",
+      "sha256": "0203cf15671f6d7835f72366f06293c11895b015383e0b73de1ae8b6a4c461c7"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/studio-check.txt",
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/validation-summary.json",
+      "sha256": "a182ca45677e6ce9605519b305b3db7f2416396ba8c68e8433c8aa6e10db439c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-72/visual-review.json",
+      "sha256": "258a9cd56667b2651f5b21af0ffbe79589df819320a24f5818e23fb955e4ba6d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/README.md",
+      "sha256": "b165e735736031e6d7a737d486bcea184cccc60d86a2a567318ed60a8198d396"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/SHA256SUMS",
+      "sha256": "d10e6d482139b051198f5bef512f017d244d185008a08e03f2946d1d9a549df3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/canvas-append.json",
+      "sha256": "e0d632adcbed0e43125d00a45da586b832cbe46fac93865c0a1964dd435a91fa"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/checks/assets-check.txt",
+      "sha256": "ca4622313af926a7e071e5933e3c7784e79e2c5f7f97e4da1b27beff086f8a25"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/checks/build.txt",
+      "sha256": "942475388ecac6bb6cab4ebb023f39a7098a52c69cde19b8e91fd2efcad2e836"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/checks/format-check.txt",
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/checks/lint.txt",
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/checks/test.txt",
+      "sha256": "79f2ef80556c5c029eedb06d5e78312e60edf28293e68f4540b7940f74470f1a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/docs-check.txt",
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/final-format-check.txt",
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/game-checks.json",
+      "sha256": "9a8f36cd04acc13995a75611478aa954632e983da5826038c0951231f5164fbe"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/handoff.json",
+      "sha256": "624a8b9bc60756375525ed4a998c70aecaf5a01d808a164110da4a0e67c58024"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/manifest.json",
+      "sha256": "b0b5f0d708cd782e85ade3eefddc619b96a0831471f30e61e155dce8c1b139a5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/parent-logs/cli-run.txt",
+      "sha256": "b7ea7aaf8f4855fc4d55982f4b9dd7f2481b070a555b00c57244ec6a20a416da"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/parent-logs/observer-run.txt",
+      "sha256": "5e7c108f640036bd4ceba6da2e7bbabc5aa8665d3c53d5ad3a194b24205e7fe7"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/parent-logs/raw-run.txt",
+      "sha256": "1f619ea714d4177c736754cf9e0a9e77d28fd201b5ef38fa8b73042021c6f76e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/parent-logs/render-run.txt",
+      "sha256": "ca47c20cab38f3aeb1ea6c5bf75c100d44bff3b60cf1009004dc63a18fa1faad"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/parent-reproduction.json",
+      "sha256": "1945532b340705969a8586cc21c084ebea76a5652c99520be545c36033a8195b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/protected-files.json",
+      "sha256": "c03904c68fb15bec0376d70f0e14d2d1902dc16dca02a0ee3759a35854218d20"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/provider-status.json",
+      "sha256": "d62b7bb0488505954f59568af83ec3ee713733a541dc8b516926e1e9e3cdd67f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/review-scope.json",
+      "sha256": "bf95cbe1426af46caa96506a1c936cb77afc42d7d405563265183a1d28f4ad3b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/SHA256SUMS",
+      "sha256": "77e2de2ef275b4c06134f4a7655a0ca64e6e26d463cf2152be6f52ad1d5e5eb4"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/cli-final-run.txt",
+      "sha256": "b7ea7aaf8f4855fc4d55982f4b9dd7f2481b070a555b00c57244ec6a20a416da"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/cli/cli-report.json",
+      "sha256": "11e97c27874a3a4eb1baf675de1fe75572291071ad3c4b0840c9e5085468bb18"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/input-pins.json",
+      "sha256": "061eca0701b8dd05c6edf6381083f2867253fa00b4ce25f301a06df49431dfcb"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/observer-final-run.txt",
+      "sha256": "5e7c108f640036bd4ceba6da2e7bbabc5aa8665d3c53d5ad3a194b24205e7fe7"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/observer/observer-report.json",
+      "sha256": "d313ecf62782092d7752f322a357a83ade3e9a0792332935a4e0fd8feadd3a95"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/probe_observer.mjs",
+      "sha256": "24e0ea64c7808a1e6e309de74ff62b2325ec737b7747329767d1a5d1b38930c2"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/probe_render.mjs",
+      "sha256": "33434bd20f6295eae32c71b89720b4e9298f11c84dee99a33e322eb988d6f4db"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/raw-final-run.txt",
+      "sha256": "1f619ea714d4177c736754cf9e0a9e77d28fd201b5ef38fa8b73042021c6f76e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/raw/decoded-candidate-13.png",
+      "sha256": "50ff2d948cc385388b24dd7a5abddfd71117e6ce80183fea871545b93fd679f5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/raw/decoded-candidate-23.png",
+      "sha256": "41751965c57d8a089ac17daf1422f9348d1d831efe53bd8f54811fb12790fdbc"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/raw/decoded-compare-23.png",
+      "sha256": "82bb80141f1517788576392ddfcd5c71d16f9b98bf3601c73fa4519a6754ec4b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/raw/decoded-control-23.png",
+      "sha256": "9df0ce647e2f824e21989397c0fc1bb846854411e651d6a69d5550e639557519"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/raw/raw-report.json",
+      "sha256": "ee54b585ba5fb6db384fdabe76b0029587647c83af0e9c0fa2b634b341adffee"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/render-final-run.txt",
+      "sha256": "ca47c20cab38f3aeb1ea6c5bf75c100d44bff3b60cf1009004dc63a18fa1faad"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/render/live-candidate-13.png",
+      "sha256": "100a4bbd9556d3f1e6ee29b235965c8ff0d09ea77165a12516c7df3f621d3aec"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/render/live-candidate-23.png",
+      "sha256": "8d0b8d3f71acaa90419e8e295e4863d692033cb592ea125bc7cf154db755dff3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/render/live-candidate-72.png",
+      "sha256": "6773fa3f405f8a2e658f169bc0abd2548ea5ddf67556fda13bb52e3b96678d6a"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/render/render-probe-report.json",
+      "sha256": "57720ded65da9fbef83d810dc355054fb42b71abcbacb1d872f7fb61696b9f0f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/render/render-probe.html",
+      "sha256": "3b4b5d758e3cb43f73462e3433c01812c9dfc55c866478e9df5636635963a66c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/report.json",
+      "sha256": "0924f1c00b480ba4bbf8472b85617665d56698f47956234bfd39b61383a8836c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/reproduce_cli.mjs",
+      "sha256": "ad5ecf31648aa38c373f14f80dc9384b354a47ca56a0a964a31bee4510323b1f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/review.md",
+      "sha256": "eced3418a19e2efb1cdbd3d7c04a74e7c5df6d9111dfa981e557414f44e566df"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/review_raw.py",
+      "sha256": "2204f89077165d0f4e560fcab2715d51b64c4c6eaf83159e9926771e06c47c5d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/reviewer/visual-review.json",
+      "sha256": "ee43d1358a8d4500d9fb8551bcd0309f470ed9404c641a6968a5217ac0c72a94"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/stamp.txt",
+      "sha256": "221fdb64f58de41ae619f5f3a8ef501832f4215c216a68c608fcfde0dd5b5352"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/studio-check.txt",
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-73/validation-summary.json",
+      "sha256": "79142332cc23e815a59de20b0284018ceec223da528fd7007a142dbd3f879b2c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/README.md",
+      "sha256": "cfe86a7566804f8c5797e511264c5b3c7f91c4db811a0c8fb5ecb85f4a0dae64"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/SHA256SUMS",
+      "sha256": "096fc109690aea6b28548e83ffafbb52f5baf5f9a90fa3b139b09b0591564a3d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/audit-media.py",
+      "sha256": "d43476e8eb051f11afbc942d55a10c9f6602207253ba2627de3b0099de37c3a6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/canvas-append.json",
+      "sha256": "71fac66e177d1a6870f6dcd00330a963b0676f913feb88b3d8a8c1721fd567a2"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/capture-retention.json",
+      "sha256": "11b34de5cbd7458932d8e1aeba7ec1c3272350b5f0675ca7840e4513e209f775"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/checks/assets-check.txt",
+      "sha256": "ca4622313af926a7e071e5933e3c7784e79e2c5f7f97e4da1b27beff086f8a25"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/checks/build.txt",
+      "sha256": "5094902f76783c6e98b2c095f773bca89927876d33e71005f706909a9c21ecd8"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/checks/format-check.txt",
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/checks/lint.txt",
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/checks/test.txt",
+      "sha256": "76dbef8a65460c8455e1a9dfad13ac97bd2bd9a0d3204dba05db25b79124fa8b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/docs-check.txt",
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/final-format-check.txt",
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/game-checks.json",
+      "sha256": "25defdaba33653affb84219e3f4dff83da4b9cd961a43209722bd1e77ed40b2f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/handoff.json",
+      "sha256": "4067825e71965a710b53c2de85c315aff45cad18e2c9e08a5699879a40727a7d"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/manifest.json",
+      "sha256": "4502201dfce2f9e87de83e0b41888c090a5ede094236c3e3fdc11d1bdd74b497"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/pc-cut.png",
+      "sha256": "b89319c26ff1551e1b6d5c1a496641348c080ea2a1d84b98947cc29b03e21551"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/pc-disposed.png",
+      "sha256": "f24611fa3600b7e16cb2785a686d34497e2db31a01563d82da60f75b58752a61"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/pc-early-carry.png",
+      "sha256": "89fd6f710fb9895dfbe1942d20442d405c4f91f32a763456e7e1a2752ac4c3f7"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/pc-paused-carry.png",
+      "sha256": "e4b76474cd01e4e099630a05f024bdb80acebe1c7828250cb6e74b84e6291da9"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/pc-post-bridge.png",
+      "sha256": "f35f62c033992e093ef96b2138c604f4689915ac518085f1e01e0d3c7c6cf613"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/pc-retry.png",
+      "sha256": "3a32ded41037f059d17ba5d278a2129c00d2ad632d44e09372d52b2d155c1da4"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/render-report.json.gz",
+      "sha256": "bc9203108e7801bad7fec93d01150a09de3947611242399f585c1740c1395de0"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/single-rig-preview.mp4",
+      "sha256": "7d55e7bc319c70296a898721a2b5f95e3431b7ac0957207bd67ec049dfdcb245"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/touch-cut.png",
+      "sha256": "eaa9cdb8fef43058bbef08434ba26e5319d5102ce7f082112a101c134958789c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/candidate/touch-retry.png",
+      "sha256": "9de94f12a0a4974d9cec7ac79852eb235490cf644b8d842c8370f7ab4d158a3b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/compare-cut.png",
+      "sha256": "17a61d8953d152998bd20c71aff791cc57db8380f25f8de7d85d841ccee970d2"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/compare.mp4",
+      "sha256": "a84c446d12eeeae3229eed03a5ee58a220d630b20edab785400338228db7aacf"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/control/pc-cut.png",
+      "sha256": "18ab290a8ca18b61e419389c03dfb89c7e4be386d26e7f69de38b1144795b101"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/control/pc-early-carry.png",
+      "sha256": "5987f80eb818b675df8dad0c0d285c6d2ae71d5c0d6fd9b8d1d6220a31c8cfdd"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/control/render-report.json.gz",
+      "sha256": "8ef205d8a67645e274b8d8ba8b78ff3db7ffd750d8f8c31d3e13ea8e1601de77"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/media/control/single-rig-preview.mp4",
+      "sha256": "cd15550f96eac6c495ffe70577f415baac145d3dd77cc3d2bf5c2d199f26e086"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-media-audit.json",
+      "sha256": "c8838f56c94c4b92b2adb92a4ffa1041277cc428a1abb605d6a67dfde85f9aa3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-media-plot-reproduction.json",
+      "sha256": "7c45afe603462c441fa0ceb11c1c52d5f40a1410000e12c4757830229cf734c2"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-reproduction.json",
+      "sha256": "5dfbedf07ca9d140d5874fc0abf7649ce770f16dd81807d0cdaa1f5b1627d3d5"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-reviewer-logs/cli-run.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-reviewer-logs/core-run.txt",
+      "sha256": "f43a7eac6e284ac05e043077728dd6809e97830f6954b6b5c3b1148e2ccfeaab"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-reviewer-logs/media-run.txt",
+      "sha256": "a68497b0f7c063d71ba0a912daf7a2232ec9a5756b3091675aa4c22864b96f60"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-reviewer-logs/render-run.txt",
+      "sha256": "ca47c20cab38f3aeb1ea6c5bf75c100d44bff3b60cf1009004dc63a18fa1faad"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-reviewer-logs/sessions-run.txt",
+      "sha256": "41ab42e7038e309e200f470299680c964b8ad9a844706e0975da5e0b8b64b4e6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/parent-reviewer-reproduction.json",
+      "sha256": "5ceb90552f79d8cd6d9939ebef01b7cc540d90a67106a85d59cbb26bc9a1568e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/plot-tradeoff.py",
+      "sha256": "5e7bc9c807eda6f6022058134b2d5ca5dcabff356bf59198af94759bc7ca43e3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/plots/plot-manifest.json",
+      "sha256": "b221d08a5e349959b91a6c9fbe2452a38d7aa60e47a215ad3ec953da84c150ce"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/plots/short-bridge-tradeoff.png",
+      "sha256": "c4a68e94524f576faa98e1ef7e79d7feccd9ca6c9d8d5bb138b15b0b4966db51"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/plots/short-bridge-tradeoff.svg",
+      "sha256": "9389ddb62d78f762b6a12275e6fc6a11c77e622afc716991ef4fd8ce4edfc5ad"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/protected-files.json",
+      "sha256": "dd4ea011248e9ae36029363715b56bced4d78df2c5065cea6085965e937557b9"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/provider-status.json",
+      "sha256": "cc685aaba1a09f52551f178c4ebc8ef072124df507ae7af471be1cf28316b494"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/render-short-bridge.mjs",
+      "sha256": "ede6274a898f2845faacc297f75c040903f6758aab6f435471f2c3eb7e31e1a0"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/review-scope.json",
+      "sha256": "d23360a5de00ebbabc2352836958881ad0194b49da17f26819a443f49808696e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/SHA256SUMS",
+      "sha256": "f725d5a990b06dd46c338a905c851e9c3ac91e09bc410218816577fedfc8eb3c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/cli/cli-report.json",
+      "sha256": "21c51d844cb0229fdaa1f1a94f882437a7198f2e9e60a789b0ceaa745a981b61"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/core-run.txt",
+      "sha256": "f43a7eac6e284ac05e043077728dd6809e97830f6954b6b5c3b1148e2ccfeaab"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/core/core-report.json",
+      "sha256": "c0c8852af66cc976b72e05cc4349eef7ea110b05c4dc83541d822af145155f09"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/input-pins.json",
+      "sha256": "10bb204e010e979833fea478077ea36571afd6f41ede97824f4874fd6c7795af"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/media-run.txt",
+      "sha256": "a68497b0f7c063d71ba0a912daf7a2232ec9a5756b3091675aa4c22864b96f60"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/media/decoded-candidate-13.png",
+      "sha256": "75b834b1bd44efba6c64dbb600e24e023ab663b31882c9b71275e8b9f68023c6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/media/decoded-candidate-23.png",
+      "sha256": "6e2f5cf1c0175158a97b276b271a3542b2df04672a3337dada8fe96001ca6d0b"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/media/decoded-compare-23.png",
+      "sha256": "17a61d8953d152998bd20c71aff791cc57db8380f25f8de7d85d841ccee970d2"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/media/decoded-control-23.png",
+      "sha256": "9cb1dc39c672b380a056fa49bb2f1355d77f6ab9c219613b12aa833fcdeaf859"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/media/media-report.json",
+      "sha256": "5658bbbfc7a6a4bfa324ee6eabb5fe3d01d9b62895789cd405c59f94a3533c11"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/probe_render.mjs",
+      "sha256": "efc7cdc5e004fc34063e7897a7b2cfed8c527357a41bfa155d74f784db99d01e"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/probe_sessions.mjs",
+      "sha256": "b6c2783d8fd6a7ee8e8e85ccd62a5cf0422ab53295c6f2b225bcfc81331f062f"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/render-run.txt",
+      "sha256": "ca47c20cab38f3aeb1ea6c5bf75c100d44bff3b60cf1009004dc63a18fa1faad"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/render/live-candidate-13.png",
+      "sha256": "e4b76474cd01e4e099630a05f024bdb80acebe1c7828250cb6e74b84e6291da9"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/render/live-candidate-23.png",
+      "sha256": "b89319c26ff1551e1b6d5c1a496641348c080ea2a1d84b98947cc29b03e21551"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/render/live-candidate-72.png",
+      "sha256": "f24611fa3600b7e16cb2785a686d34497e2db31a01563d82da60f75b58752a61"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/render/live-touch-cut.png",
+      "sha256": "eaa9cdb8fef43058bbef08434ba26e5319d5102ce7f082112a101c134958789c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/render/render-probe-report.json",
+      "sha256": "643d519286bed7a205923020b77a772ffeff074b34ad4bbcfad5cc42a08fb9ba"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/render/render-probe.html",
+      "sha256": "5c606ad83cb4af67971925242c3005f8d8abbd5d93866bdb0cae905359d77567"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/report.json",
+      "sha256": "fdb23653b90c52059eec1f5bfc2552afc3abba6efabe2fee478fddf9b723f9b1"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/reproduce_cli.mjs",
+      "sha256": "2c7dbaeedf54b438610dbeeca9bff64959c83aa9089791512c393092319a8a5c"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/review.md",
+      "sha256": "4a86271627f3f6626e4a578f2ea63087913f78074bd78b0f10ac8bc9b52c10b3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/review_core.py",
+      "sha256": "a84c88d0cbeb794264a3718c033bedd541b22424ab72921a85ff12d679e0da28"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/review_media.py",
+      "sha256": "ce2386bf14b30b3b548696727cd0ccd7a02f805eb30bb78636167e61bdea6bf6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/sessions-run.txt",
+      "sha256": "41ab42e7038e309e200f470299680c964b8ad9a844706e0975da5e0b8b64b4e6"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/sessions/observer-report.json",
+      "sha256": "d20bd1cdccdd3f1feef5ab98081baf9d83bf1ec9de602e01b3e5f7efe725e846"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/reviewer/visual-review.json",
+      "sha256": "209e75688f44ee638db680f92eadd7eb5b920c3385ab3c905366ace9fd65f2e4"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/stamp.txt",
+      "sha256": "0545e0844b9aea26fa00fe61bd45b076359a93bd641215c81020f0bd3b843aa1"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/studio-check.txt",
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "04-Dev-Plan/qa/ST-22-74/validation-summary.json",
+      "sha256": "a3d6ee800ad05b10a1c405883f8be5ac6df0ea262226709cfd648981cdd58c00"
+    },
+    {
+      "path": "04-Dev-Plan/stories/ST-22-71-unit-k-single-rig-aim-cue.md",
+      "sha256": "0ed7b34dc82d16986dc9719d64a1dcab9f4784143571b943d1bd7dfcf2873ca4"
+    },
+    {
+      "path": "04-Dev-Plan/stories/ST-22-72-unit-k-aim-guide-preview.md",
+      "sha256": "88d4fb6982c3d8537eb6425a7ce52ca8815d0c7c485c9d79d8f0e0d55177f251"
+    },
+    {
+      "path": "04-Dev-Plan/stories/ST-22-73-unit-k-aim-review.md",
+      "sha256": "a18038d1afad8b93fd4280ae147bb0930c5b0239e05f4825f00a1e3b357dc8b7"
+    },
+    {
+      "path": "04-Dev-Plan/stories/ST-22-74-unit-k-short-bridge.md",
+      "sha256": "a43a40b537abb8d9970bdfd57f6dd15bc1ca2f97dbfdda142f46e41917ef6c35"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+      "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-motion-study/preview-events.json",
+      "sha256": "594545414c637d519d3d9433531d010c154fae48f8772373e20718fdc54abbaf"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/shoot-overlay-study/shoot-overlay-player.mjs",
+      "sha256": "ba42f438adedd423ef5aef48df6c3acf77278388ad021012366954d3ae25d503"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/README.md",
+      "sha256": "baa2bbd71773a865d25d7e8fc5eb93e196a750fa4b5149db40fd29ec9751df30"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/SHA256SUMS",
+      "sha256": "2b97af1c0948f12acf469d713763560670e957d296c72afa9d074733cc0474f5"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-audit.json",
+      "sha256": "da0bed03ed19667e49c394f864971f2b8ffa4a634be087c6c81e2d0742938cb3"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-ledger.csv",
+      "sha256": "b6d68de1d2c3c4b781579248cc224004517f463c55f89d5e5ad6df25719c4591"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/aim-cue-trace.csv.gz",
+      "sha256": "ffdced68cca2c1149534c7b40cbccded8aeb25bca84c7e4a6a620f9b7852cec7"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/manifest.json",
+      "sha256": "bc8172c1d5140d27420df0c2fae124201e9ed0dce4481f0f38c1fdc4ae138a19"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/run-single-rig-aim-cue.mjs",
+      "sha256": "aa66938ea2d78eaabdde60b8c26e2b427cf61ca66338660ebe0d63a562ec08cb"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-cue-scenarios.json",
+      "sha256": "393951cf9992d140e9e4741f5858947d7ded149ee97212da94c8b4929f6c6a61"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/single-rig-aim-reference.mjs",
+      "sha256": "e98b27dadef735ba882b377ed761a529e665c3d33e49b1bf4ed4d0cba3665fbc"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-aim-cue-study/trace-schema.md",
+      "sha256": "c7bc3b6dd87ca3f69fcbbacd16e8e71eb7040ab726aeef289a238f30e97da403"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/README.md",
+      "sha256": "a0d811ac0da292629f6374723ba5630c6264329be9a86dca210132f50c9bfb21"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/SHA256SUMS",
+      "sha256": "8fdaa4bb8f85677c4facbfab10e981c552d0ea152e0e846376564b03157da4ee"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/single-rig-overlay-scenarios.json",
+      "sha256": "4abdef595c066b8e89e371568890594a2cb34dcdd7b25daa2114453b7ae85db5"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/single-rig-overlay-session.mjs",
+      "sha256": "bc29421aae0fd8f8ec5ede9e9c27adddaf82d766f052823c58abc1ff8b30bec9"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-overlay-study/verify-study.mjs",
+      "sha256": "288d746e9910cca8abea4b940b5aabbdb73210a4c366baee342459774a9e38c1"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/README.md",
+      "sha256": "80355894bf84cb23ed184f6774b050bc315eb1c900e6a8edde7becde9e0d07c3"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/SHA256SUMS",
+      "sha256": "f437f183a67aec6183b4d96280b7864d448524f5d1b9487cae4a8e6f73935425"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-scenarios.json",
+      "sha256": "b4df65d292e9984aaf5df665ffa8e31c6715983acf63b66a70459ca8ec4d06f6"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/single-rig-pose-carry-session.mjs",
+      "sha256": "c7eaf1ba1650e020018a47f371f9be75665141cf19a1b4e4377a1bbf51694bae"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-pose-carry-study/verify-study.mjs",
+      "sha256": "1a44460e9d22ba5008b3a3d4824f349a7bbbe0bb62d4ed371b39953f8f0c0174"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/DELIVERABLES.json",
+      "sha256": "4798f00512d3cf35453a59eaec93bba43441373df67250b5db35277456c21de2"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/README.md",
+      "sha256": "a121f1ca1fe592166c51484d8a09b2e992cf6ff12707e139a6a9c874e3e7d7b3"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/SHA256SUMS",
+      "sha256": "d5c131ead868013adc7c276bbbe38381d6c10fc15f59c596638f20105ae8697d"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/run-short-bridge-study.mjs",
+      "sha256": "b9ec5d6531afa58b9b1ff46b5890d7457dd8458b79c41e634e1637b30bf848d2"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/short-bridge-raw.csv.gz",
+      "sha256": "6da2e2da978219f1e427357ef0db9d6e76a9338cc5e7119270e77c433856fe2e"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/short-bridge-report.json",
+      "sha256": "99cc8cd4d2a19f5e06bf426176de88626e88b3816a44519525c4b5ed5ea5071b"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/short-bridge-study.json",
+      "sha256": "3e24301d36b677bd2336c2499e9de3522e4fa0f7659865633b4d2572dc97c30a"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/short-bridge-verification.json",
+      "sha256": "5dfbedf07ca9d140d5874fc0abf7649ce770f16dd81807d0cdaa1f5b1627d3d5"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/single-rig-short-bridge-scenarios.json",
+      "sha256": "088fcdd154d79cfd00b82a1258345bffc93b5ed1743548cfebc7c8baa593272e"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/trace-schema.md",
+      "sha256": "65bc2866ef1e079de933128f8236e45f92a754b66c7c2e9954040d0a4fea18eb"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-short-bridge-study/verify-short-bridge-study.mjs",
+      "sha256": "e444d696cdda0f33ff4409c3d7400f3dceb43e6819d0e7b640aeaaab456d32e7"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/DELIVERABLES.json",
+      "sha256": "bd6a41f0b1de0556d5a6bb8acfee4cfd27a62701b823d18933b70621b98d29c6"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/README.md",
+      "sha256": "9ce3ec62b9721fc5c3dd5d04decb9452516771bbf9a48cd89ef741027cbb3780"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/SHA256SUMS",
+      "sha256": "0cad4f48ab534ac4d3c2aad4cc4bf2973efc4813aebd6bb6778d5f29431ebceb"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/run-single-rig-velocity.mjs",
+      "sha256": "c33f238c1e681244ba6ff1dc7b0e54a24b80a891f05e43739aa8737de42dda88"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-audit.json",
+      "sha256": "69d34ea063d188afa177408db535c3ff585d639b89e74fb347348ae0b00e89c3"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-math.mjs",
+      "sha256": "aca768afa4959e48e713846d0f9242bc6dce506dc22c144de1dcb4d5ad135668"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-metrics.csv.gz",
+      "sha256": "6992446c56dbf1f666dedf3c888c2a23710ac9489e567670a4437d9da434b44d"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-poses.csv.gz",
+      "sha256": "67705176522670e5702b248c2655ab37d525c9c6c09a472658f8c3098cac2525"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/velocity-scenarios.json",
+      "sha256": "4133e71963c11e3cf95f330653e40f430273779edf0940fdfa71ba08c470fe24"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-audit/verification.json",
+      "sha256": "b22316f7159d22f15e409c4ca014afb400d420e8cb372dfa391d35b8deb52ab7"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/DELIVERABLES.json",
+      "sha256": "5783ffb83519277ef2d205ce0a06bea1749d43614e75f32c2041ef6c89bbf1ab"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/README.md",
+      "sha256": "1cb3828c99ecc6b2180b3a679ff8885ff9286facbb2696197d8277b03cb392c5"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/SHA256SUMS",
+      "sha256": "81d9e2c122c057c4888589bb2c8d42fb1e5c6b1ec90825b9910a1b5a40d50d43"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/run-velocity-carry-study.mjs",
+      "sha256": "c1ebb91027a31e8d339c8dd9c3d5891908b3ba5e032bcac93cdf5e5740442b77"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-scenarios.json",
+      "sha256": "5950932064cfc0229964d5cf761d8369fecd3879337d021ff8b4eaafba014021"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/single-rig-velocity-carry-session.mjs",
+      "sha256": "92c0e60d4abb5ab136b8bbefcaa3eb6924a3961d845f222eb13ecf76ee4eed31"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/velocity-carry-audit.json",
+      "sha256": "ad5163f61e230b62c87986e203d6905fcb3a57db83cd227b8614d9fda6d62f24"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/velocity-carry-metrics.csv.gz",
+      "sha256": "7f25db3fbefc5f99aac292a5827a6cbb7ab66370c69e8077a04c62d170c486c3"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/velocity-carry-poses.csv.gz",
+      "sha256": "660061c656e2894309c8d94b74b9d6d0db8f06b1666f95dcebdb5c4d38992190"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/velocity-carry-trajectories.csv.gz",
+      "sha256": "7676dc5aebfeff4126e89035b7bb71954b138164beaf430e01f381c4aed4e1a8"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/single-rig-velocity-carry-study/verification.json",
+      "sha256": "add490d430cd52b1c9f0dea832bff5c3b5e8adacd64ca8baa4a3c61ab233dd27"
+    },
+    {
+      "path": "05-Assets/prototype-3d/review/kai-unit-k/vfx-fit-study/Unit-K-VFX-fit-study.glb",
+      "sha256": "19fe005fb8b00b9a8147708914095698e8623a43e889aca33938351b2102974f"
+    },
+    {
+      "path": "game/vite.config.ts",
+      "sha256": "d50f9affab417626b1df4c1b4c9e4ffa716fdbc84a0ccc4dab91f86965b8967b"
+    }
+  ],
+  "protectedGitObjectIds": {
+    "game/src": "63340e41ca3e1a286281e91df12e1f630ef28eee",
+    "game/public": "da46a8c4e3b2528051f1a0fb62c851e6465bbdbd",
+    "game/scripts": "373b3800aac69416dec3f1f6ba69868f7e0db517",
+    "game/package.json": "be8c8440317bc1e88c053116b1ab1620b813c67f",
+    "game/package-lock.json": "4eb4e98a16afd274ed85b591e55772f01a38e2d3",
+    "03-Data": "1825bf4ccea3b33e830c337e15aada1923681796"
+  },
+  "sourceRuntimeChanged": false
+}

@@ -1,0 +1,201 @@
+{
+  "task": "ST-22-87",
+  "status": "PASS_BOUNDED_READONLY_PREPARATION_EXPORT_REVIEW_BLOCKED",
+  "qaFilesIncludingOwnManifestAndShaList": 40,
+  "payloadFilesExcludingOwnManifestAndShaList": 38,
+  "preflightShaList": "adbc60228f6f2563201f189e5a60c92e737e8f74fdd0e84164553cac43eaf53d",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6461,
+      "sha256": "f374ab344a94bceb6322d8b4e732c7e502cd7323fcf7112230f70ab4595461f1"
+    },
+    {
+      "path": "audit-integration.py",
+      "bytes": 3042,
+      "sha256": "c6c772e79b0311f5d322cff458d61cd14cf0a6079e6445687bf7b14702c43cfd"
+    },
+    {
+      "path": "checks/assets-check.txt",
+      "bytes": 4766,
+      "sha256": "e84a3a1bb5241c934cbceb79c792ee8689ac16319a6bdc049208b59c666dbe42"
+    },
+    {
+      "path": "checks/build.txt",
+      "bytes": 1826,
+      "sha256": "b46fef605af6066a0ce7b9dc22ee9e098fa11f8d4e788c036e453b243084a3b5"
+    },
+    {
+      "path": "checks/lint.txt",
+      "bytes": 250,
+      "sha256": "0ef8de62c08f71505bb28d8f5255e0d4e1cbdb74bbb17f287bd6debd91a42608"
+    },
+    {
+      "path": "checks/test.txt",
+      "bytes": 1101,
+      "sha256": "7695a55385123a742339fb89ccff4e266ee47a569f6bcb6a68348e671ef13c2c"
+    },
+    {
+      "path": "docs-check.txt",
+      "bytes": 101,
+      "sha256": "6a4b64ed0d94b8f7956f439b1bfa8262cbd45e790a4163325af01061be6ae388"
+    },
+    {
+      "path": "final-format-check.txt",
+      "bytes": 334,
+      "sha256": "7233c5501a0cbc17d84d1403c65b47b98b2dae759d76e7a8cfca3730f8852402"
+    },
+    {
+      "path": "game-checks.json",
+      "bytes": 700,
+      "sha256": "92ce8ebb3bb7a29b8d0ff08c26db6f4c554bf9e572cf7adbb9a72e1a06221c2e"
+    },
+    {
+      "path": "handoff.json",
+      "bytes": 1155,
+      "sha256": "82b2f44dcff4fef57b20e3d8bbc6329582d576e63fe731f5cddd6b3c16d6a9ca"
+    },
+    {
+      "path": "implementation-history.json",
+      "bytes": 1144,
+      "sha256": "7f101a2c9e3c4b60e9d78c8d8b8e5d187b95bc7d929550f21ad3bfbbd2f54fb0"
+    },
+    {
+      "path": "integration-audit.json",
+      "bytes": 839,
+      "sha256": "be8f47267116186655e36c0da52bba682458cf60c92dd3a6b19b470ebe2f4343"
+    },
+    {
+      "path": "parent-reproduction.json",
+      "bytes": 1187,
+      "sha256": "874efb6971612bceef7fad9234593a09e57103e1692f510b6495eb1395b1c9a6"
+    },
+    {
+      "path": "parent-run.log",
+      "bytes": 133,
+      "sha256": "a51abd65a43819f570c11c48b842c7e7af923e0afea12f5bfaf75701ff5a82dc"
+    },
+    {
+      "path": "plan.md",
+      "bytes": 3291,
+      "sha256": "01f6093475dfe580d02c7be8497b721c88b1eef41e3e26eec05e056b30a78dbe"
+    },
+    {
+      "path": "preflight/README.md",
+      "bytes": 3145,
+      "sha256": "678568090bf93c5e9a4c92c0bd4762b9bfaa35c1443a6a798749ea13b4eabd7f"
+    },
+    {
+      "path": "preflight/SHA256SUMS",
+      "bytes": 1007,
+      "sha256": "adbc60228f6f2563201f189e5a60c92e737e8f74fdd0e84164553cac43eaf53d"
+    },
+    {
+      "path": "preflight/clip-map.json",
+      "bytes": 2426,
+      "sha256": "b3670c303d734f7e7c633c1e89d4ffff46f3773d48049a53f692213128deeb29"
+    },
+    {
+      "path": "preflight/inspect_bpy.py",
+      "bytes": 7174,
+      "sha256": "00f8630d0210b9f18dd6b9e7dba9cc02757a39c7f9c54598a3e4125923e42d82"
+    },
+    {
+      "path": "preflight/manifest.json",
+      "bytes": 1895,
+      "sha256": "460c3e72ee8b07fa2c2b066c81fa586d5e2ab1bf30c96a6139f7c28f9b49ba28"
+    },
+    {
+      "path": "preflight/proposed-settings.json",
+      "bytes": 838,
+      "sha256": "0b43d79c13cbff906c91d72de64222a4ddec6abd87bb06082f10ca1fb8af3601"
+    },
+    {
+      "path": "preflight/results/commands.json",
+      "bytes": 540,
+      "sha256": "bb87de973e9d250cf14a92f30c489debf8b867f1f7437fe15864da6055b65bc0"
+    },
+    {
+      "path": "preflight/results/operator-rna.json",
+      "bytes": 26487,
+      "sha256": "6b6efcd501056dcb9c34de59691d1e7ead45f1f891ed787016e0aa6cceed866f"
+    },
+    {
+      "path": "preflight/results/pins.json",
+      "bytes": 13682,
+      "sha256": "4b76770e169fd752173956c2f27983efbbe38f82eeef0ab1e92b20b8f9f2e15c"
+    },
+    {
+      "path": "preflight/results/preservation.json",
+      "bytes": 656,
+      "sha256": "717410bb283ef0f1905dd2afc89869aeb1d209a64e179f91ca0193428cb6dc0f"
+    },
+    {
+      "path": "preflight/results/report.json",
+      "bytes": 1684,
+      "sha256": "eb601060b4c96542ad47161ab79c1ef8f7d732e54c27f7577f0486297acca0b0"
+    },
+    {
+      "path": "preflight/results/source.json",
+      "bytes": 2266,
+      "sha256": "684a53a5b0222b2fc0c8d3b80f76a567f16dbfe4b6037f9cb527a4bc8e0aa77f"
+    },
+    {
+      "path": "preflight/run.py",
+      "bytes": 8158,
+      "sha256": "daec69ff66c71f900de40dffc124f9a0a0999b2f6ebc2bbd828a25ac2ac26bd2"
+    },
+    {
+      "path": "protected-files.json",
+      "bytes": 625290,
+      "sha256": "b6e3866011067bee2b28b677a35bb0f1d50e6ba5fe005efcb221b964d4976724"
+    },
+    {
+      "path": "provider-status.json",
+      "bytes": 262,
+      "sha256": "80515e2a85366e1ef08101584a7dae8711f5823892437f719511b2e753943d06"
+    },
+    {
+      "path": "review-blocker.json",
+      "bytes": 497,
+      "sha256": "00600ac17237e65c8508a5287bd14c4c7d0003d00e13bf92207b98e926f70a29"
+    },
+    {
+      "path": "review-scope.json",
+      "bytes": 2671,
+      "sha256": "8cbcf250cdd02e59c293c29464913c3a99d82775554444dc296604fdf2aa49aa"
+    },
+    {
+      "path": "self-review.md",
+      "bytes": 1419,
+      "sha256": "89f04e93bfb015de2357ede1123c959fd988bd45255537510117df6af2161f08"
+    },
+    {
+      "path": "stamp.txt",
+      "bytes": 1968,
+      "sha256": "615a3fc5448248d311d7e8fc0b7b35e872b0393dc82b02c6115dc1f3fb3f2c97"
+    },
+    {
+      "path": "static-findings.json",
+      "bytes": 2002,
+      "sha256": "ec373ee5656735ad5651e86aa23f398273ca1f6383534854c59efd0c55196413"
+    },
+    {
+      "path": "studio-check.txt",
+      "bytes": 659,
+      "sha256": "ae72c4d43d60d53e0ba5a6b48143b6ec3e1d283bb3bb544c83df511b7e02cdc3"
+    },
+    {
+      "path": "validation-summary.json",
+      "bytes": 3028,
+      "sha256": "33582c5cf4049692a02a83d0941283c2eb5a0c7d31fd92eb76dfd5469ef7023c"
+    },
+    {
+      "path": "whitespace-review.json",
+      "bytes": 306,
+      "sha256": "5bf6332d93d33f5de07a3ea20e774939468ef5976bd0049d6409fd8147546ad7"
+    }
+  ],
+  "independentReview": "NOT_VERIFIED_WORKSPACE_AGENT_CREDIT_BLOCKED",
+  "G1": "OPEN_NOT_ACCEPTED"
+}

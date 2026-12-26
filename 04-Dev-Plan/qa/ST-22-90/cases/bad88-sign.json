@@ -1,0 +1,228 @@
+{
+  "input": "/workspace/work/2D_platform_game/05-Assets/prototype-3d/review/kai-unit-k/shoot-glb-roundtrip-study/Unit-K-Shoot-Roundtrip-draft.glb",
+  "node": "v24.22.3",
+  "clipNameContract": {
+    "requested": false,
+    "scope": "No required clip-name contract requested"
+  },
+  "schemaVersion": 1,
+  "scope": "Embedded uncompressed GLB2 animation shape/time/nonzero-quaternion and conservative CUBICSPLINE rotation sign policy. Negative dots request project review; they are not forbidden by glTF. Optional required names are not the complete Kai runtime contract. No normalization, repair, pose/fullcurve/C1/aim/contact/PBR/performance/art/G1 acceptance or Khronos validation.",
+  "status": "NEEDS_WORK",
+  "ok": false,
+  "bytes": 446136,
+  "sha256": "b097c10994cbc1bc43926880fedfbbe42ff25e0a284a3debbefcfc41a4bda7ac",
+  "scanComplete": true,
+  "clipNames": [
+    "Shoot"
+  ],
+  "requiredClips": [],
+  "missingRequiredClips": [],
+  "summary": {
+    "rotationChannels": 13,
+    "cubicRotationChannels": 2,
+    "cubicRotationKeyPairs": 14
+  },
+  "rotations": [
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 1,
+      "samplerIndex": 1,
+      "nodeIndex": 0,
+      "nodeName": "Helmet",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 5.168082051199008e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 4,
+      "samplerIndex": 4,
+      "nodeIndex": 2,
+      "nodeName": "Forearm.R",
+      "interpolation": "CUBICSPLINE",
+      "keyCount": 8,
+      "minimumAdjacentNormalizedDot": 0.9810223845261173,
+      "maximumAbsKeyNormSquaredMinusOne": 3.047027474778474e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 7,
+      "samplerIndex": 7,
+      "nodeIndex": 3,
+      "nodeName": "Arm.R",
+      "interpolation": "CUBICSPLINE",
+      "keyCount": 8,
+      "minimumAdjacentNormalizedDot": -0.9434436963797512,
+      "maximumAbsKeyNormSquaredMinusOne": 8.002455675892861e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 10,
+      "samplerIndex": 10,
+      "nodeIndex": 4,
+      "nodeName": "Forearm.L",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 3.245177104815866e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 13,
+      "samplerIndex": 13,
+      "nodeIndex": 5,
+      "nodeName": "Arm.L",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 3.051730823599996e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 16,
+      "samplerIndex": 16,
+      "nodeIndex": 6,
+      "nodeName": "Spine",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 0
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 19,
+      "samplerIndex": 19,
+      "nodeIndex": 7,
+      "nodeName": "Foot.R",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 6.323241419359249e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 22,
+      "samplerIndex": 22,
+      "nodeIndex": 8,
+      "nodeName": "Shin.R",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 1.932739024379515e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 25,
+      "samplerIndex": 25,
+      "nodeIndex": 9,
+      "nodeName": "Thigh.R",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 4.0805073542315995e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 28,
+      "samplerIndex": 28,
+      "nodeIndex": 10,
+      "nodeName": "Foot.L",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 6.270765373628251e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 31,
+      "samplerIndex": 31,
+      "nodeIndex": 11,
+      "nodeName": "Shin.L",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 1.604600574633963e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 34,
+      "samplerIndex": 34,
+      "nodeIndex": 12,
+      "nodeName": "Thigh.L",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 2.8388083217478766e-8
+    },
+    {
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 37,
+      "samplerIndex": 37,
+      "nodeIndex": 13,
+      "nodeName": "Pelvis",
+      "interpolation": "STEP",
+      "keyCount": 2,
+      "minimumAdjacentNormalizedDot": 1,
+      "maximumAbsKeyNormSquaredMinusOne": 4.440892098500626e-16
+    }
+  ],
+  "findings": [
+    {
+      "code": "CUBIC_ROTATION_SIGN_DISCONTINUITY",
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 7,
+      "samplerIndex": 7,
+      "nodeIndex": 3,
+      "nodeName": "Arm.R",
+      "keys": [
+        0,
+        1
+      ],
+      "seconds": [
+        0,
+        0.12999999523162842
+      ],
+      "dot": -0.9434437686278495,
+      "normalizedDot": -0.9434436963797512
+    },
+    {
+      "code": "CUBIC_ROTATION_SIGN_DISCONTINUITY",
+      "animationIndex": 0,
+      "clipName": "Shoot",
+      "channelIndex": 7,
+      "samplerIndex": 7,
+      "nodeIndex": 3,
+      "nodeName": "Arm.R",
+      "keys": [
+        6,
+        7
+      ],
+      "seconds": [
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dot": -0.9434437686278495,
+      "normalizedDot": -0.9434436963797512
+    }
+  ],
+  "errors": [],
+  "quaternionNormPolicy": "Nonzero keys required; norm-squared deviation reported without tolerance or normalization.",
+  "fullKaiRuntimeContract": "NOT_VERIFIED",
+  "humanArtApprovals": 0,
+  "G1": "OPEN_NOT_ACCEPTED"
+}

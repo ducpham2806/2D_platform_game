@@ -1,0 +1,24 @@
+{
+  "status": "TECHNICAL_PASS_RETIMED_PRESETS_DRAFT_BASELINES_RETAINED",
+  "modelSha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+  "helperSha256": "3adbaca3022cf94bf50cdd808cf386ea5f65f0b0d150380e0c0664a5f81b1904",
+  "recipeSha256": "ba494273d7d88a1f2048f451c58fd7fa6ed9488a21f506377156ca35c8e88378",
+  "coreReviewerSha256": "4df16e135479ec724aa65e55e1160169c78b833f34c463ab851f6f52d1434cbb",
+  "rendererSha256": "28607892588700299fc6483a1a7a18d7289f8572f96309ebaf4de952320eb48e",
+  "implementationReviewChecks": 97,
+  "retimedProfiles": 32,
+  "baselineProfiles": 32,
+  "baselineNeedsWorkCases": 8,
+  "workerRowsIndependentlyVerified": 29024,
+  "frames": 466,
+  "stills": 12,
+  "panels": 2,
+  "longFadeEventDelaySeconds": 0.21,
+  "noGLBOrRuntimeChanges": true,
+  "limits": [
+    "Finite tested grid only, unchanged baseline failures retained",
+    "Later plant/recovery is latency tradeoff, not gameplay policy",
+    "Custom target retiming is not native warp=false equivalence",
+    "No world-contact/art/G1 or newTripo model acceptance"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "blender",
+    "--background",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-87/preflight/inspect_bpy.py",
+    "--",
+    "/workspace/work/2D_platform_game",
+    "/workspace/work/2D_platform_game/04-Dev-Plan/qa/ST-22-87/preflight",
+    "/workspace/work/export87-preflight-results3"
+  ],
+  "exitCode": 0,
+  "timeoutSeconds": 180,
+  "externalLog": "/workspace/work/export87-preflight-transient3/blender.log"
+}

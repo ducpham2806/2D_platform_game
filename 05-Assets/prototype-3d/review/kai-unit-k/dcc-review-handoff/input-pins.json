@@ -1,0 +1,25 @@
+{
+  "schema": "ST79_SOURCE_TOOL_PINS_V1",
+  "baseCommit": "56b204cc151545d2e1f489631a60903d85529e4e",
+  "source": {
+    "relative": "05-Assets/prototype-3d/review/kai-unit-k/land-plant-study/Unit-K-Land-Plant-draft.glb",
+    "sha256": "c036e1cf11fa47b17a811615cb78eb76183e95f9497eb5b5c81a6c676b46f971",
+    "bytes": 891460
+  },
+  "tools": {
+    "blender": "4.3.2",
+    "glTFImporterVersion": [
+      4,
+      3,
+      47
+    ],
+    "threeRuntime": "0.170.0 (unchanged, DCC output not wired to runtime)"
+  },
+  "scripts": {
+    "build_dcc.py": "22cf231e6a2c4dfa2325bc07b9dfbe4e81ec89ed33c8bdf9439d35ba668c6ca5",
+    "inspect_dcc.py": "b32baa4ae5999937cafc85bacc3281e7789a6fe993d6b7704578c9e2e6ae3b8e",
+    "dcc_common.py": "945ad23e968f65dfa7ca5fa7a8b68f636b2790fea46de3ac429367c487f4bf26"
+  },
+  "noNewGLBExport": true,
+  "noOriginalAuthoringHistoryClaim": true
+}
